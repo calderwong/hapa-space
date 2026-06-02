@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.phase5_canon_game_loop_playtest_rules.v0.1",
+  "title": "Hapa Black Horizon Phase 5 Canon Game Loop Playtest Rules",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "rulesId",
+    "summary",
+    "playtestRules",
+    "playtestChoices",
+    "sampleSession",
+    "acceptance",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.phase5_canon_game_loop_playtest_rules.v0.1"
+    },
+    "truthStatus": {
+      "const": "canon_safe_playtest_contract"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "playtestRules": {
+      "type": "array",
+      "minItems": 6
+    },
+    "playtestChoices": {
+      "type": "array",
+      "minItems": 3
+    },
+    "sampleSession": {
+      "type": "object"
+    },
+    "acceptance": {
+      "type": "object"
+    },
+    "safety": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

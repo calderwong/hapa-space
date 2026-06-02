@@ -1,0 +1,643 @@
+{
+  "generatedAt": "2026-05-31T07:04:47Z",
+  "handshakes": [
+    {
+      "authRequiredVisible": false,
+      "baseUrl": null,
+      "candidateCount": 0,
+      "displayName": "hapa-dev-proto",
+      "handshakeState": "unknown_no_candidate",
+      "liveProbes": [],
+      "nodeId": "hapa-dev-proto",
+      "plannedProbes": [
+        {
+          "authHeader": false,
+          "loopbackOnly": true,
+          "method": "SKIP",
+          "url": null
+        }
+      ],
+      "safety": {
+        "authenticatedRoutesRead": false,
+        "authorizationHeaderSent": false,
+        "credentialAccess": false,
+        "loopbackOnly": true,
+        "serviceStarted": false,
+        "sourceSafety": {
+          "authenticatedRoutesRead": false,
+          "authorizationHeaderSent": false,
+          "credentialAccess": false,
+          "loopbackOnly": true,
+          "serviceStarted": false,
+          "sources": [],
+          "timeoutSeconds": 0.8
+        },
+        "timeoutSeconds": 0.8
+      },
+      "shipClass": "Command Carrier",
+      "sourceCapabilityState": "not_attempted",
+      "sourceRuntimeState": "unknown_no_candidate",
+      "unknownVisible": true
+    },
+    {
+      "authRequiredVisible": false,
+      "baseUrl": "http://127.0.0.1:8730",
+      "candidateCount": 1,
+      "displayName": "hapa-telemetry-node",
+      "handshakeState": "offline_or_unreachable",
+      "liveProbes": [
+        {
+          "allowedFields": {},
+          "attempted": true,
+          "elapsedMs": 6.56,
+          "method": "GET",
+          "rawBodyStored": false,
+          "responseShape": "unavailable",
+          "state": "offline_or_unreachable",
+          "statusCode": null,
+          "summary": "URLError",
+          "url": "http://127.0.0.1:8730/health"
+        },
+        {
+          "allowedFields": {},
+          "attempted": true,
+          "elapsedMs": 0.13,
+          "method": "GET",
+          "rawBodyStored": false,
+          "responseShape": "unavailable",
+          "state": "offline_or_unreachable",
+          "statusCode": null,
+          "summary": "URLError",
+          "url": "http://127.0.0.1:8730/v1/capabilities"
+        },
+        {
+          "allowedFields": {},
+          "attempted": true,
+          "elapsedMs": 0.11,
+          "method": "GET",
+          "rawBodyStored": false,
+          "responseShape": "unavailable",
+          "state": "offline_or_unreachable",
+          "statusCode": null,
+          "summary": "URLError",
+          "url": "http://127.0.0.1:8730/capabilities"
+        }
+      ],
+      "nodeId": "hapa-telemetry-node",
+      "plannedProbes": [
+        {
+          "authHeader": false,
+          "loopbackOnly": true,
+          "method": "GET",
+          "url": "http://127.0.0.1:8730/health"
+        },
+        {
+          "authHeader": false,
+          "loopbackOnly": true,
+          "method": "GET",
+          "url": "http://127.0.0.1:8730/v1/capabilities"
+        },
+        {
+          "authHeader": false,
+          "loopbackOnly": true,
+          "method": "GET",
+          "url": "http://127.0.0.1:8730/capabilities"
+        }
+      ],
+      "safety": {
+        "authenticatedRoutesRead": false,
+        "authorizationHeaderSent": false,
+        "credentialAccess": false,
+        "loopbackOnly": true,
+        "serviceStarted": false,
+        "sourceSafety": {
+          "authenticatedRoutesRead": false,
+          "authorizationHeaderSent": false,
+          "credentialAccess": false,
+          "loopbackOnly": true,
+          "serviceStarted": false,
+          "sources": [
+            "$HAPA_DESKTOP_ROOT/hapa-telemetry-node/README.md default local URL"
+          ],
+          "timeoutSeconds": 0.8
+        },
+        "timeoutSeconds": 0.8
+      },
+      "shipClass": "AWACS Telemetry Picket",
+      "sourceCapabilityState": "not_attempted",
+      "sourceRuntimeState": "offline_or_unreachable",
+      "unknownVisible": false
+    },
+    {
+      "authRequiredVisible": false,
+      "baseUrl": null,
+      "candidateCount": 0,
+      "displayName": "hapa-anvil-node",
+      "handshakeState": "unknown_no_candidate",
+      "liveProbes": [],
+      "nodeId": "hapa-anvil-node",
+      "plannedProbes": [
+        {
+          "authHeader": false,
+          "loopbackOnly": true,
+          "method": "SKIP",
+          "url": null
+        }
+      ],
+      "safety": {
+        "authenticatedRoutesRead": false,
+        "authorizationHeaderSent": false,
+        "credentialAccess": false,
+        "loopbackOnly": true,
+        "serviceStarted": false,
+        "sourceSafety": {
+          "authenticatedRoutesRead": false,
+          "authorizationHeaderSent": false,
+          "credentialAccess": false,
+          "loopbackOnly": true,
+          "serviceStarted": false,
+          "sources": [],
+          "timeoutSeconds": 0.8
+        },
+        "timeoutSeconds": 0.8
+      },
+      "shipClass": "Card Forge Shipyard",
+      "sourceCapabilityState": "not_attempted",
+      "sourceRuntimeState": "unknown_no_candidate",
+      "unknownVisible": true
+    },
+    {
+      "authRequiredVisible": true,
+      "baseUrl": "http://127.0.0.1:8723",
+      "candidateCount": 2,
+      "displayName": "hapa-mlx-station",
+      "handshakeState": "healthy",
+      "liveProbes": [
+        {
+          "allowedFields": {
+            "api_version": "v1",
+            "ok": true,
+            "service": "hapa-media-gen-node",
+            "time": "2026-05-31T07:04:47.066270+00:00"
+          },
+          "attempted": true,
+          "elapsedMs": 12.8,
+          "method": "GET",
+          "rawBodyStored": false,
+          "redactedBodyHash": "0dc22bed5948cfc434002d2db49d5a439240a3724d996c1b7a23002dce861f46",
+          "responseShape": "json",
+          "state": "ok",
+          "statusCode": 200,
+          "summary": "Public loopback endpoint returned normalized response evidence.",
+          "url": "http://127.0.0.1:8723/health"
+        },
+        {
+          "allowedFields": {},
+          "attempted": true,
+          "elapsedMs": 0.53,
+          "method": "GET",
+          "rawBodyStored": false,
+          "redactedBodyHash": "37ec4665a8102d115ffd1ac20dae94c98b4dac64b0c1a68228aa2a531caeb35d",
+          "responseShape": "json",
+          "state": "not_found",
+          "statusCode": 404,
+          "summary": "Endpoint was not found; no credentials were supplied.",
+          "url": "http://127.0.0.1:8723/v1/capabilities"
+        },
+        {
+          "allowedFields": {},
+          "attempted": true,
+          "elapsedMs": 0.6,
+          "method": "GET",
+          "rawBodyStored": false,
+          "redactedBodyHash": "8f399debe52f271e56918a3ef03cd90d60776f7c972e6807b1ef2a7437c1040c",
+          "responseShape": "json",
+          "state": "auth_required",
+          "statusCode": 401,
+          "summary": "Endpoint requires authentication; no credentials were supplied.",
+          "url": "http://127.0.0.1:8723/capabilities"
+        }
+      ],
+      "nodeId": "hapa-mlx-station",
+      "plannedProbes": [
+        {
+          "authHeader": false,
+          "loopbackOnly": true,
+          "method": "GET",
+          "url": "http://127.0.0.1:8723/health"
+        },
+        {
+          "authHeader": false,
+          "loopbackOnly": true,
+          "method": "GET",
+          "url": "http://127.0.0.1:8723/v1/capabilities"
+        },
+        {
+          "authHeader": false,
+          "loopbackOnly": true,
+          "method": "GET",
+          "url": "http://127.0.0.1:8723/capabilities"
+        }
+      ],
+      "safety": {
+        "authenticatedRoutesRead": false,
+        "authorizationHeaderSent": false,
+        "credentialAccess": false,
+        "loopbackOnly": true,
+        "serviceStarted": false,
+        "sourceSafety": {
+          "authenticatedRoutesRead": false,
+          "authorizationHeaderSent": false,
+          "credentialAccess": false,
+          "loopbackOnly": true,
+          "serviceStarted": false,
+          "sources": [
+            "$HAPA_DESKTOP_ROOT/hapa-telemetry-node/hapa_telemetry_node/discovery.py known media hub port",
+            "$HAPA_DESKTOP_ROOT/hapa-telemetry-node/hapa_telemetry_node/discovery.py known port map"
+          ],
+          "timeoutSeconds": 0.8
+        },
+        "timeoutSeconds": 0.8
+      },
+      "shipClass": "Media Foundry Carrier",
+      "sourceCapabilityState": "auth_required",
+      "sourceRuntimeState": "healthy",
+      "unknownVisible": false
+    },
+    {
+      "authRequiredVisible": false,
+      "baseUrl": null,
+      "candidateCount": 0,
+      "displayName": "hapa-keys-node",
+      "handshakeState": "unknown_no_candidate",
+      "liveProbes": [],
+      "nodeId": "hapa-keys-node",
+      "plannedProbes": [
+        {
+          "authHeader": false,
+          "loopbackOnly": true,
+          "method": "SKIP",
+          "url": null
+        }
+      ],
+      "safety": {
+        "authenticatedRoutesRead": false,
+        "authorizationHeaderSent": false,
+        "credentialAccess": false,
+        "loopbackOnly": true,
+        "serviceStarted": false,
+        "sourceSafety": {
+          "authenticatedRoutesRead": false,
+          "authorizationHeaderSent": false,
+          "credentialAccess": false,
+          "loopbackOnly": true,
+          "serviceStarted": false,
+          "sources": [],
+          "timeoutSeconds": 0.8
+        },
+        "timeoutSeconds": 0.8
+      },
+      "shipClass": "Key Vault Shield Ship",
+      "sourceCapabilityState": "not_attempted",
+      "sourceRuntimeState": "unknown_no_candidate",
+      "unknownVisible": true
+    },
+    {
+      "authRequiredVisible": false,
+      "baseUrl": null,
+      "candidateCount": 0,
+      "displayName": "Hapa Worldbuilding Wiki",
+      "handshakeState": "unknown_no_candidate",
+      "liveProbes": [],
+      "nodeId": "hapa-worldbuilding-wiki",
+      "plannedProbes": [
+        {
+          "authHeader": false,
+          "loopbackOnly": true,
+          "method": "SKIP",
+          "url": null
+        }
+      ],
+      "safety": {
+        "authenticatedRoutesRead": false,
+        "authorizationHeaderSent": false,
+        "credentialAccess": false,
+        "loopbackOnly": true,
+        "serviceStarted": false,
+        "sourceSafety": {
+          "authenticatedRoutesRead": false,
+          "authorizationHeaderSent": false,
+          "credentialAccess": false,
+          "loopbackOnly": true,
+          "serviceStarted": false,
+          "sources": [],
+          "timeoutSeconds": 0.8
+        },
+        "timeoutSeconds": 0.8
+      },
+      "shipClass": "Canon Archive Ark",
+      "sourceCapabilityState": "not_attempted",
+      "sourceRuntimeState": "unknown_no_candidate",
+      "unknownVisible": true
+    },
+    {
+      "authRequiredVisible": false,
+      "baseUrl": "http://127.0.0.1:8735",
+      "candidateCount": 1,
+      "displayName": "hapa-open-tasks-node",
+      "handshakeState": "offline_or_unreachable",
+      "liveProbes": [
+        {
+          "allowedFields": {},
+          "attempted": true,
+          "elapsedMs": 0.11,
+          "method": "GET",
+          "rawBodyStored": false,
+          "responseShape": "unavailable",
+          "state": "offline_or_unreachable",
+          "statusCode": null,
+          "summary": "URLError",
+          "url": "http://127.0.0.1:8735/health"
+        },
+        {
+          "allowedFields": {},
+          "attempted": true,
+          "elapsedMs": 0.09,
+          "method": "GET",
+          "rawBodyStored": false,
+          "responseShape": "unavailable",
+          "state": "offline_or_unreachable",
+          "statusCode": null,
+          "summary": "URLError",
+          "url": "http://127.0.0.1:8735/v1/capabilities"
+        },
+        {
+          "allowedFields": {},
+          "attempted": true,
+          "elapsedMs": 0.09,
+          "method": "GET",
+          "rawBodyStored": false,
+          "responseShape": "unavailable",
+          "state": "offline_or_unreachable",
+          "statusCode": null,
+          "summary": "URLError",
+          "url": "http://127.0.0.1:8735/capabilities"
+        }
+      ],
+      "nodeId": "hapa-open-tasks-node",
+      "plannedProbes": [
+        {
+          "authHeader": false,
+          "loopbackOnly": true,
+          "method": "GET",
+          "url": "http://127.0.0.1:8735/health"
+        },
+        {
+          "authHeader": false,
+          "loopbackOnly": true,
+          "method": "GET",
+          "url": "http://127.0.0.1:8735/v1/capabilities"
+        },
+        {
+          "authHeader": false,
+          "loopbackOnly": true,
+          "method": "GET",
+          "url": "http://127.0.0.1:8735/capabilities"
+        }
+      ],
+      "safety": {
+        "authenticatedRoutesRead": false,
+        "authorizationHeaderSent": false,
+        "credentialAccess": false,
+        "loopbackOnly": true,
+        "serviceStarted": false,
+        "sourceSafety": {
+          "authenticatedRoutesRead": false,
+          "authorizationHeaderSent": false,
+          "credentialAccess": false,
+          "loopbackOnly": true,
+          "serviceStarted": false,
+          "sources": [
+            "$HAPA_DESKTOP_ROOT/hapa-telemetry-node/hapa_telemetry_node/registry.py default node registry"
+          ],
+          "timeoutSeconds": 0.8
+        },
+        "timeoutSeconds": 0.8
+      },
+      "shipClass": "Logistics Dispatch Tender",
+      "sourceCapabilityState": "not_attempted",
+      "sourceRuntimeState": "offline_or_unreachable",
+      "unknownVisible": false
+    },
+    {
+      "authRequiredVisible": false,
+      "baseUrl": null,
+      "candidateCount": 0,
+      "displayName": "hapa-chat-app",
+      "handshakeState": "unknown_no_candidate",
+      "liveProbes": [],
+      "nodeId": "hapa-chat-app",
+      "plannedProbes": [
+        {
+          "authHeader": false,
+          "loopbackOnly": true,
+          "method": "SKIP",
+          "url": null
+        }
+      ],
+      "safety": {
+        "authenticatedRoutesRead": false,
+        "authorizationHeaderSent": false,
+        "credentialAccess": false,
+        "loopbackOnly": true,
+        "serviceStarted": false,
+        "sourceSafety": {
+          "authenticatedRoutesRead": false,
+          "authorizationHeaderSent": false,
+          "credentialAccess": false,
+          "loopbackOnly": true,
+          "serviceStarted": false,
+          "sources": [],
+          "timeoutSeconds": 0.8
+        },
+        "timeoutSeconds": 0.8
+      },
+      "shipClass": "Comms Cruiser",
+      "sourceCapabilityState": "not_attempted",
+      "sourceRuntimeState": "unknown_no_candidate",
+      "unknownVisible": true
+    },
+    {
+      "authRequiredVisible": false,
+      "baseUrl": "http://127.0.0.1:8741",
+      "candidateCount": 1,
+      "displayName": "hapa-janus-world-node",
+      "handshakeState": "offline_or_unreachable",
+      "liveProbes": [
+        {
+          "allowedFields": {},
+          "attempted": true,
+          "elapsedMs": 0.08,
+          "method": "GET",
+          "rawBodyStored": false,
+          "responseShape": "unavailable",
+          "state": "offline_or_unreachable",
+          "statusCode": null,
+          "summary": "URLError",
+          "url": "http://127.0.0.1:8741/health"
+        },
+        {
+          "allowedFields": {},
+          "attempted": true,
+          "elapsedMs": 0.09,
+          "method": "GET",
+          "rawBodyStored": false,
+          "responseShape": "unavailable",
+          "state": "offline_or_unreachable",
+          "statusCode": null,
+          "summary": "URLError",
+          "url": "http://127.0.0.1:8741/v1/capabilities"
+        },
+        {
+          "allowedFields": {},
+          "attempted": true,
+          "elapsedMs": 0.08,
+          "method": "GET",
+          "rawBodyStored": false,
+          "responseShape": "unavailable",
+          "state": "offline_or_unreachable",
+          "statusCode": null,
+          "summary": "URLError",
+          "url": "http://127.0.0.1:8741/capabilities"
+        }
+      ],
+      "nodeId": "hapa-janus-world-node",
+      "plannedProbes": [
+        {
+          "authHeader": false,
+          "loopbackOnly": true,
+          "method": "GET",
+          "url": "http://127.0.0.1:8741/health"
+        },
+        {
+          "authHeader": false,
+          "loopbackOnly": true,
+          "method": "GET",
+          "url": "http://127.0.0.1:8741/v1/capabilities"
+        },
+        {
+          "authHeader": false,
+          "loopbackOnly": true,
+          "method": "GET",
+          "url": "http://127.0.0.1:8741/capabilities"
+        }
+      ],
+      "safety": {
+        "authenticatedRoutesRead": false,
+        "authorizationHeaderSent": false,
+        "credentialAccess": false,
+        "loopbackOnly": true,
+        "serviceStarted": false,
+        "sourceSafety": {
+          "authenticatedRoutesRead": false,
+          "authorizationHeaderSent": false,
+          "credentialAccess": false,
+          "loopbackOnly": true,
+          "serviceStarted": false,
+          "sources": [
+            "$HAPA_DESKTOP_ROOT/hapa-janus-world-node/hapa_janus_world_node/config.py default host/port"
+          ],
+          "timeoutSeconds": 0.8
+        },
+        "timeoutSeconds": 0.8
+      },
+      "shipClass": "World Truth Kernel",
+      "sourceCapabilityState": "not_attempted",
+      "sourceRuntimeState": "offline_or_unreachable",
+      "unknownVisible": false
+    },
+    {
+      "authRequiredVisible": false,
+      "baseUrl": null,
+      "candidateCount": 0,
+      "displayName": "hapa-lance-node",
+      "handshakeState": "unknown_no_candidate",
+      "liveProbes": [],
+      "nodeId": "hapa-lance-node",
+      "plannedProbes": [
+        {
+          "authHeader": false,
+          "loopbackOnly": true,
+          "method": "SKIP",
+          "url": null
+        }
+      ],
+      "safety": {
+        "authenticatedRoutesRead": false,
+        "authorizationHeaderSent": false,
+        "credentialAccess": false,
+        "loopbackOnly": true,
+        "serviceStarted": false,
+        "sourceSafety": {
+          "authenticatedRoutesRead": false,
+          "authorizationHeaderSent": false,
+          "credentialAccess": false,
+          "loopbackOnly": true,
+          "serviceStarted": false,
+          "sources": [],
+          "timeoutSeconds": 0.8
+        },
+        "timeoutSeconds": 0.8
+      },
+      "shipClass": "Sensor Archive Lance",
+      "sourceCapabilityState": "not_attempted",
+      "sourceRuntimeState": "unknown_no_candidate",
+      "unknownVisible": true
+    }
+  ],
+  "probePolicy": {
+    "authenticatedRoutesRead": false,
+    "authorizationHeadersSent": false,
+    "capabilityPaths": [
+      "/v1/capabilities",
+      "/capabilities"
+    ],
+    "credentialAccess": false,
+    "liveProbeAttempted": true,
+    "loopbackOnly": true,
+    "method": "GET",
+    "rawBodiesStored": false,
+    "serviceMutation": false,
+    "serviceStarted": false,
+    "timeoutSeconds": 0.8
+  },
+  "schemaVersion": "hapa.black_horizon.phase4_runtime_service_readonly_handshake_pack.v0.1",
+  "source": {
+    "runtimeStateId": "black-horizon-runtime-20260530T211122Z",
+    "runtimeStatePath": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json",
+    "truthRule": "This pack records bounded unauthenticated loopback reads. Unknown/offline/auth-required states remain visible and are not converted into healthy claims."
+  },
+  "summary": {
+    "authRequiredVisibleNodes": 1,
+    "authorizationHeadersSent": 0,
+    "healthyNodes": 1,
+    "liveProbeCount": 12,
+    "nodeCount": 10,
+    "offlineOrUnreachableNodes": 3,
+    "serviceStarts": 0,
+    "unknownNoCandidateNodes": 6
+  },
+  "validation": {
+    "authRequiredVisibleNodes": 1,
+    "authorizationHeadersSent": 0,
+    "credentialReads": 0,
+    "failures": [],
+    "liveProbeCount": 12,
+    "nodeCount": 10,
+    "passed": true,
+    "plannedGetCount": 12,
+    "serviceMutations": 0,
+    "serviceStarts": 0,
+    "unknownVisibleNodes": 6
+  }
+}

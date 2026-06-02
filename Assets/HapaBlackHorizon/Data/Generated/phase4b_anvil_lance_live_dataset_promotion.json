@@ -1,0 +1,455 @@
+{
+  "schemaVersion": "hapa.black_horizon.anvil_lance_live_dataset_promotion.v0.1",
+  "promotionId": "black-horizon-phase4b-anvil-lance-live-dataset-promotion-v1",
+  "generatedAt": "2026-05-31T09:14:20Z",
+  "truthStatus": "live_dataset_promotion_verified",
+  "taskId": "phase4b-anvil-lance-live-dataset-promotion",
+  "summary": {
+    "packageId": "black-horizon-ship-cards-anvil-lance-draft",
+    "targetNodes": [
+      "hapa-anvil-node",
+      "hapa-lance-node"
+    ],
+    "reviewState": "draft_review_required",
+    "canonState": "not_canon",
+    "anvilStandardId": "black-horizon-draft-ship-card-v0",
+    "anvilCardWrites": 10,
+    "anvilStandardWrites": 1,
+    "anvilEvaluationOk": true,
+    "anvilReadbackCardCount": 10,
+    "lanceDataset": "black-horizon-ship-cards-draft",
+    "lanceRows": 10,
+    "lanceSearchMatches": 3,
+    "datasetWritesMade": 12,
+    "liveServiceCallsMade": 19,
+    "credentialFilesRead": 2,
+    "authorizationHeadersSent": 19,
+    "rawCredentialValuesEmitted": 0,
+    "canonPromotionsMade": 0,
+    "generatedAssetPromotionsMade": 0,
+    "rollbackManifestCreatedBeforeWrite": true,
+    "writeSucceeded": true
+  },
+  "authority": {
+    "grantId": "human-authorization-grant-2026-05-31",
+    "grantPath": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
+    "credentialProfile": "anvil-lance-dataset-promoter",
+    "targetClass": "dataset_write",
+    "mode": "live_write",
+    "humanAuthorizedAt": "2026-05-31",
+    "allowedByGrant": true,
+    "secretsPolicy": {
+      "secretValuesStored": 0,
+      "authorizationHeaderValuesStored": false,
+      "credentialFilePathsStored": false,
+      "rawResponseBodiesStored": false
+    },
+    "authorityCrossingActions": [
+      "Read local Anvil token via TestClient app settings.",
+      "Read local Lance token via TestClient app auth.",
+      "Upsert Anvil draft card standard and 10 draft cards.",
+      "Overwrite local Lance draft ship-card dataset from generated JSONL."
+    ]
+  },
+  "operationRecord": {
+    "operationId": "authop-anvil-lance-live-dataset-7fd46c7fb65cc6a9",
+    "grantId": "human-authorization-grant-2026-05-31",
+    "taskId": "phase4b-anvil-lance-live-dataset-promotion",
+    "targetClass": "dataset_write",
+    "targetRef": "hapa-anvil-node:cards + hapa-lance-node:black-horizon-ship-cards-draft",
+    "mode": "live_write",
+    "result": "succeeded",
+    "resultSummary": "Draft Black Horizon ship cards promoted into local Anvil and Lance datasets with rollback evidence.",
+    "startedAt": "2026-05-31T09:14:15Z",
+    "completedAt": "2026-05-31T09:14:20Z",
+    "actor": "Overwatch",
+    "evidenceLinks": [
+      {
+        "label": "Promotion report",
+        "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4B_ANVIL_LANCE_LIVE_DATASET_PROMOTION_REPORT.md"
+      },
+      {
+        "label": "Rollback manifest",
+        "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-anvil-lance-live-dataset-promotion/rollback_manifest.json"
+      },
+      {
+        "label": "Export manifest",
+        "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/anvil_lance_card_export/manifest.json"
+      },
+      {
+        "label": "Human authorization grant",
+        "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md"
+      }
+    ],
+    "rollback": {
+      "required": true,
+      "status": "rollback_available",
+      "manifestPath": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-anvil-lance-live-dataset-promotion/rollback_manifest.json"
+    },
+    "redactionProof": {
+      "secretValuesStored": 0,
+      "secretPathsStored": 0,
+      "redactionPolicyApplied": true,
+      "notes": "Generated evidence stores counts, hashes, and profile ids only; tokens and Authorization values are never written."
+    },
+    "authorityBoundary": {
+      "credentialFilesRead": 2,
+      "authorizationHeadersSent": 19,
+      "liveServiceCallsMade": 19,
+      "datasetWritesMade": 12,
+      "prefabWritesMade": 0,
+      "persistentSceneWritesMade": 0,
+      "canonPromotionsMade": 0,
+      "generatedAssetPromotionsMade": 0
+    }
+  },
+  "targets": {
+    "anvil": {
+      "repoPath": "$HAPA_DESKTOP_ROOT/hapa-anvil-node",
+      "databasePath": "$HAPA_DESKTOP_ROOT/hapa-anvil-node/data/hapa_anvil_node.sqlite3",
+      "result": {
+        "authorizationHeadersSent": 15,
+        "capabilityStatus": 200,
+        "cardWriteCount": 10,
+        "credentialFilePathStored": false,
+        "credentialFileRead": true,
+        "evaluationOk": true,
+        "evaluationSummary": {
+          "gapCount": 0,
+          "rawEvaluationStored": false,
+          "resultKeys": [
+            "cards",
+            "ok",
+            "standard_id",
+            "standard_version",
+            "time"
+          ]
+        },
+        "healthCountsAfter": {
+          "cards": 10,
+          "standards": 1
+        },
+        "healthCountsBefore": {
+          "cards": 0,
+          "standards": 0
+        },
+        "nodeId": "hapa-anvil-node",
+        "ok": true,
+        "rawCredentialValuesEmitted": 0,
+        "readbackCardCount": 10,
+        "readbackStandardFound": true,
+        "standardId": "black-horizon-draft-ship-card-v0",
+        "standardWriteCount": 1,
+        "status": "ok",
+        "tokenGeneratedThisRun": false,
+        "writtenCardIds": [
+          "hapa-ship-card-hapa-dev-proto",
+          "hapa-ship-card-hapa-telemetry-node",
+          "hapa-ship-card-hapa-anvil-node",
+          "hapa-ship-card-hapa-mlx-station",
+          "hapa-ship-card-hapa-keys-node",
+          "hapa-ship-card-hapa-worldbuilding-wiki",
+          "hapa-ship-card-hapa-open-tasks-node",
+          "hapa-ship-card-hapa-chat-app",
+          "hapa-ship-card-hapa-janus-world-node",
+          "hapa-ship-card-hapa-lance-node"
+        ],
+        "returnCode": 0,
+        "stderrHash": null,
+        "stderrStored": false
+      }
+    },
+    "lance": {
+      "repoPath": "$HAPA_DESKTOP_ROOT/hapa-lance-node",
+      "datasetPath": "$HAPA_DESKTOP_ROOT/hapa-lance-node/data/datasets/black-horizon-ship-cards-draft.lance",
+      "result": {
+        "authorizationHeadersSent": 4,
+        "capabilityStatus": 200,
+        "credentialFilePathStored": false,
+        "credentialFileRead": true,
+        "dataset": "black-horizon-ship-cards-draft",
+        "datasetWriteCount": 1,
+        "embedText": true,
+        "fieldCount": 22,
+        "fields": [
+          "canonState",
+          "cardName",
+          "focusStatsJson",
+          "id",
+          "kind",
+          "nodeId",
+          "nodeType",
+          "rarity",
+          "repoPath",
+          "reviewState",
+          "shipClass",
+          "sourceCardHash",
+          "sourcePath",
+          "sourcePointer",
+          "statProfileRef",
+          "statProfileSourceSnapshotId",
+          "statProfileVersion",
+          "tags",
+          "text",
+          "unitStatsJson",
+          "vector",
+          "embedding_model"
+        ],
+        "mode": "overwrite",
+        "nodeId": "hapa-lance-node",
+        "ok": true,
+        "rawCredentialValuesEmitted": 0,
+        "rowCount": 10,
+        "sampleRowsStored": 3,
+        "searchMatchCount": 3,
+        "status": "ok",
+        "textField": "text",
+        "versionCount": 1,
+        "returnCode": 0,
+        "stderrHash": "233c84d3397e390addfae1659668381bb69d41a91ff3df58c9edd38c4ded63d6",
+        "stderrStored": false
+      }
+    }
+  },
+  "rollback": {
+    "rollbackId": "rollback-phase4b-anvil-lance-live-dataset-promotion-8923fb753d77e140",
+    "taskId": "phase4b-anvil-lance-live-dataset-promotion",
+    "createdAt": "2026-05-31T09:14:15Z",
+    "createdBeforeWrite": true,
+    "grantId": "human-authorization-grant-2026-05-31",
+    "credentialProfile": "anvil-lance-dataset-promoter",
+    "targets": {
+      "anvil": {
+        "system": "hapa-anvil-node",
+        "databasePath": "$HAPA_DESKTOP_ROOT/hapa-anvil-node/data/hapa_anvil_node.sqlite3",
+        "backup": {
+          "created": true,
+          "createdAt": "2026-05-31T09:14:15Z",
+          "sourcePath": "$HAPA_DESKTOP_ROOT/hapa-anvil-node/data/hapa_anvil_node.sqlite3",
+          "backupPath": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-anvil-lance-live-dataset-promotion/anvil-before-8923fb753d77e140.sqlite3",
+          "backupSha256": "ba7ec9ace23aaeb49dafd0cf761c33bfdec38d3ec4eab8d247da82b8408c7fc8",
+          "sourceSha256BeforeWrite": "b7d245ea414f747e220e7bfa80a8b44ea0b9736388549c1ed4f8514fe821ab5e"
+        }
+      },
+      "lance": {
+        "system": "hapa-lance-node",
+        "dataset": "black-horizon-ship-cards-draft",
+        "datasetPath": "$HAPA_DESKTOP_ROOT/hapa-lance-node/data/datasets/black-horizon-ship-cards-draft.lance",
+        "backup": {
+          "created": false,
+          "reason": "dataset did not exist before write",
+          "sourcePath": "$HAPA_DESKTOP_ROOT/hapa-lance-node/data/datasets/black-horizon-ship-cards-draft.lance",
+          "backupPath": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-anvil-lance-live-dataset-promotion/lance-before-8923fb753d77e140.lance",
+          "sourceHashBeforeWrite": null,
+          "backupHash": null
+        }
+      }
+    },
+    "plannedWrite": {
+      "anvilStandardId": "black-horizon-draft-ship-card-v0",
+      "anvilCardIds": [
+        "hapa-ship-card-hapa-dev-proto",
+        "hapa-ship-card-hapa-telemetry-node",
+        "hapa-ship-card-hapa-anvil-node",
+        "hapa-ship-card-hapa-mlx-station",
+        "hapa-ship-card-hapa-keys-node",
+        "hapa-ship-card-hapa-worldbuilding-wiki",
+        "hapa-ship-card-hapa-open-tasks-node",
+        "hapa-ship-card-hapa-chat-app",
+        "hapa-ship-card-hapa-janus-world-node",
+        "hapa-ship-card-hapa-lance-node"
+      ],
+      "lanceDataset": "black-horizon-ship-cards-draft",
+      "lanceRecordIds": [
+        "hapa-ship-card-hapa-dev-proto",
+        "hapa-ship-card-hapa-telemetry-node",
+        "hapa-ship-card-hapa-anvil-node",
+        "hapa-ship-card-hapa-mlx-station",
+        "hapa-ship-card-hapa-keys-node",
+        "hapa-ship-card-hapa-worldbuilding-wiki",
+        "hapa-ship-card-hapa-open-tasks-node",
+        "hapa-ship-card-hapa-chat-app",
+        "hapa-ship-card-hapa-janus-world-node",
+        "hapa-ship-card-hapa-lance-node"
+      ],
+      "secretValuesStored": 0
+    },
+    "restorePlan": [
+      "Stop any local Anvil/Lance processes that may hold file handles.",
+      "Restore the Anvil SQLite backup over the target database path if a backup exists.",
+      "Restore the Lance dataset directory from backup, or remove the created dataset if there was no prior dataset.",
+      "Run this generator with --check only after restoration to confirm artifacts still match the recorded evidence, then rerun promotion if desired."
+    ],
+    "status": "rollback_available",
+    "completedAt": "2026-05-31T09:14:20Z",
+    "writeResult": {
+      "anvil": {
+        "ok": true,
+        "standardId": "black-horizon-draft-ship-card-v0",
+        "cardWriteCount": 10,
+        "readbackCardCount": 10,
+        "databaseSha256AfterWrite": "a2a5ef66719adfc558fd244e95fb721c090327c3ab488e5fc6ba960b66aac355"
+      },
+      "lance": {
+        "ok": true,
+        "dataset": "black-horizon-ship-cards-draft",
+        "rowCount": 10,
+        "datasetHashAfterWrite": "056d4dfb0a0ab962b16d44503be47770fd254a7e137d0f7188fa6837546a3a26"
+      }
+    }
+  },
+  "evidence": {
+    "sources": [
+      {
+        "label": "Anvil/Lance export manifest",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/anvil_lance_card_export/manifest.json",
+        "exists": true,
+        "purpose": "Promotion package manifest.",
+        "sha256": "8b09d796606b73eaae43f1220af89321b3293e2f129f0f26178c314317508e48"
+      },
+      {
+        "label": "Anvil draft card standard",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/anvil_lance_card_export/anvil/black_horizon_draft_ship_card_standard.json",
+        "exists": true,
+        "purpose": "Standard upsert payload.",
+        "sha256": "dc7b2140953c074733ec9f2a453c7797e02dd48cbdd2f2b6fd26670814273562"
+      },
+      {
+        "label": "Anvil draft cards",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/anvil_lance_card_export/anvil/cards.json",
+        "exists": true,
+        "purpose": "Card upsert payloads.",
+        "sha256": "1cc40a27b6f852fd623d8aff1f6d63b7bab45307059b241bea0a2b92bcfd8552"
+      },
+      {
+        "label": "Anvil evaluation preview",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/anvil_lance_card_export/anvil/evaluation_preview.json",
+        "exists": true,
+        "purpose": "Prior dry-run evaluation reference.",
+        "sha256": "16643c6eebf8da579583fdf396945225644678cb34c36c257fdbedda07c7ffce"
+      },
+      {
+        "label": "Lance dataset manifest",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/anvil_lance_card_export/lance/dataset_manifest.json",
+        "exists": true,
+        "purpose": "Dataset ingest parameters.",
+        "sha256": "779caba1f5d735d372c35ace00359f666b3a60a9fba849be9c7b043f2cdfbf39"
+      },
+      {
+        "label": "Lance JSONL records",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/anvil_lance_card_export/lance/black_horizon_ship_cards_draft.jsonl",
+        "exists": true,
+        "purpose": "Dataset ingest source.",
+        "sha256": "af8c8775aaf12ee62c7bad60278300ccf80bc39e5d8ec749b336d4e741f1f2f1"
+      },
+      {
+        "label": "Import plan",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/anvil_lance_card_review_import_plan.json",
+        "exists": true,
+        "purpose": "Previous review-only import plan.",
+        "sha256": "065d4c648c3409bf138442b345662d3243d9c35187f8e0f79d36052b1d2814aa"
+      },
+      {
+        "label": "Readiness gates",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase3b_janus_anvil_lance_live_readiness_gates.json",
+        "exists": true,
+        "purpose": "Prior authority gate map.",
+        "sha256": "e27c62a6c85bb74489197bbbef081b543ba25ff677f1aeeb775cef057403689d"
+      },
+      {
+        "label": "Human authorization grant",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
+        "exists": true,
+        "purpose": "Authority source.",
+        "sha256": "569c076feb7634edfdde8e2b5bd51a8f4bdcec4382eab00a09f3cd104d59c325"
+      },
+      {
+        "label": "Authority operation ledger",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_authority_operation_ledger.json",
+        "exists": true,
+        "purpose": "Authority operation shape.",
+        "sha256": "0b9be7496cbfc8b0605a1435e4f5dcfb136edca1515c3814b6110667938dea31"
+      },
+      {
+        "label": "Secret redaction harness",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_secret_profile_redaction_harness.json",
+        "exists": true,
+        "purpose": "Credential profile and redaction policy.",
+        "sha256": "e8efcadb638ee948193019c839a6067823eb24014d1f6e83cd8cee39da850665"
+      },
+      {
+        "label": "Phase 4B architecture pass",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4B_AUTHORITY_ARCHITECTURE_PASS_2026-05-31.md",
+        "exists": true,
+        "purpose": "Authority pass context.",
+        "sha256": "6f2170795e780050586f7fa6646ed7d2d081df0fc9e67d9f3cb35d12bd77e54f"
+      }
+    ],
+    "sourceHashes": {
+      "standard": "dc7b2140953c074733ec9f2a453c7797e02dd48cbdd2f2b6fd26670814273562",
+      "anvilCards": "1cc40a27b6f852fd623d8aff1f6d63b7bab45307059b241bea0a2b92bcfd8552",
+      "lanceJsonl": "af8c8775aaf12ee62c7bad60278300ccf80bc39e5d8ec749b336d4e741f1f2f1",
+      "anvilDatabaseAfterWrite": "a2a5ef66719adfc558fd244e95fb721c090327c3ab488e5fc6ba960b66aac355",
+      "lanceDatasetAfterWrite": "056d4dfb0a0ab962b16d44503be47770fd254a7e137d0f7188fa6837546a3a26"
+    },
+    "priorReadinessSummary": {
+      "systemCount": 3,
+      "systems": [
+        "anvil",
+        "janus",
+        "lance"
+      ],
+      "gateCount": 18,
+      "readyGateCount": 7,
+      "blockingGateCount": 12,
+      "humanAuthorityRequiredGateCount": 12,
+      "boardEvents": 524,
+      "boardReviewCards": 71,
+      "boardBacklogCards": 1,
+      "janusReadOnlyEndpointCount": 4,
+      "janusMutationEndpointCount": 2,
+      "janusAuthRequiredReadEndpointCount": 3,
+      "anvilCardCount": 10,
+      "lanceRecordCount": 10,
+      "validationCheckCount": 9,
+      "humanGateCount": 4,
+      "adrOwnershipDecisionPresent": true,
+      "credentialFilesRead": 0,
+      "authorizationHeadersSent": 0,
+      "liveServiceCallsMade": 0,
+      "liveServiceWritesMade": 0,
+      "datasetWritesMade": 0,
+      "canonPromotionEnabled": false,
+      "readyForReviewGate": true
+    }
+  },
+  "validation": {
+    "sourcePackageExists": true,
+    "rollbackManifestCreatedBeforeWrite": true,
+    "anvilWriteSucceeded": true,
+    "anvilCardCountExpected": 10,
+    "anvilCardCountWritten": 10,
+    "anvilReadbackMatchesExpected": true,
+    "anvilEvaluationOk": true,
+    "lanceWriteSucceeded": true,
+    "lanceRecordCountExpected": 10,
+    "lanceRowCountReadback": 10,
+    "lanceReadbackMatchesExpected": true,
+    "lanceTextSearchReturnedMatches": true,
+    "datasetWritesMade": 12,
+    "liveServiceCallsMade": 19,
+    "credentialFilesRead": 2,
+    "authorizationHeadersSent": 19,
+    "rawCredentialValuesEmitted": 0,
+    "secretPatternHitCount": 0,
+    "authorizationHeaderValuesStored": false,
+    "prefabWritesMade": 0,
+    "persistentSceneWritesMade": 0,
+    "canonPromotionsMade": 0,
+    "generatedAssetPromotionsMade": 0,
+    "externalNetworkCallsMade": 0,
+    "unityCopyWritten": true,
+    "wikiMirrorWritten": true,
+    "passed": true
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.phase5_stack_parity_product_audit.v0.1",
+  "title": "Hapa Black Horizon Phase 5 Stack Parity Product Audit",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "auditId",
+    "summary",
+    "surfaces",
+    "gapCards",
+    "acceptance",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.phase5_stack_parity_product_audit.v0.1"
+    },
+    "auditId": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "surfaces": {
+      "type": "array"
+    },
+    "gapCards": {
+      "type": "array"
+    },
+    "acceptance": {
+      "type": "object"
+    },
+    "safety": {
+      "type": "object"
+    }
+  }
+}

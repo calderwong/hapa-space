@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.generated_ship_prefab_promotion_pipeline.v0.1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "promotionId",
+    "generatedAt",
+    "truthStatus",
+    "summary",
+    "authority",
+    "target",
+    "sourceRecipe",
+    "unityExecution",
+    "validation",
+    "rollback",
+    "evidence"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.generated_ship_prefab_promotion_pipeline.v0.1"
+    },
+    "promotionId": {
+      "type": "string"
+    },
+    "generatedAt": {
+      "type": "string"
+    },
+    "truthStatus": {
+      "const": "generated_ship_prefab_promotion_verified"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "authority": {
+      "type": "object"
+    },
+    "target": {
+      "type": "object"
+    },
+    "sourceRecipe": {
+      "type": "object"
+    },
+    "unityExecution": {
+      "type": "object"
+    },
+    "validation": {
+      "type": "object"
+    },
+    "rollback": {
+      "type": "object"
+    },
+    "evidence": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

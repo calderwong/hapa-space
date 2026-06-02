@@ -1,0 +1,556 @@
+{
+  "schemaVersion": "hapa.black_horizon.phase3b.orbit_epic_progress_binding_v2.v0.1",
+  "generatedAt": "2026-05-31T03:30:05Z",
+  "bindingId": "phase3b-orbit-epic-progress-binding-v2",
+  "truthStatus": "generated_proposal",
+  "source": {
+    "producer": "hapa-fleet-compiler/generate_phase3b_orbit_epic_progress_binding_v2.py",
+    "eventLog": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson",
+    "eventLogHash": "7615a62cbf081357e2d03fddeba2e3f39d1404b6ee62f4a20c0d99570cce83bf",
+    "orbitClock": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/orbit_epic_clock.json",
+    "orbitClockHash": "22189a3540d33fd1bc986663b89cced4a4bf9da1baee8b5d235e76232116472d",
+    "gameMatchLayer": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/game_match_layer.json",
+    "gameMatchLayerHash": "3e065709cf607fb7e907da47c6261dc17cd8c08b8fcad960009f4fb82dcd3be5",
+    "matchLoopV2": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/black_horizon_match_loop_v2_playability.json",
+    "matchLoopV2Hash": "f54ec7a85d77fba2397b5320413cce95f2ab8fcd7249c178ec427a6525b41162",
+    "truthRule": "Board events are projected into orbital progress and visual feedback only. Done advances phase; review/backlog add visible mass; blocked adds drag."
+  },
+  "summary": {
+    "boardEvents": 516,
+    "taskCount": 82,
+    "doneTasks": 10,
+    "reviewTasks": 69,
+    "backlogTasks": 3,
+    "readyTasks": 0,
+    "inProgressTasks": 0,
+    "blockedTasks": 0,
+    "progressFraction": 0.122,
+    "phaseDegrees": 43.9,
+    "previousClockPhaseDegrees": 64.29,
+    "phaseDeltaFromPreviousClock": -20.39,
+    "timeDilationMultiplier": 1.686,
+    "feedbackStateCount": 6,
+    "milestoneMarkerCount": 12,
+    "ownerVectorCount": 4,
+    "unityRuntimeDataOnly": true
+  },
+  "epicClockReadout": {
+    "epicId": "black-horizon-mvp-orbit-01",
+    "label": "Operating Fleet Alpha Orbit - Phase 3B Binding",
+    "orbitIndex": 1,
+    "progressFraction": 0.122,
+    "phaseDegrees": 43.9,
+    "timeDilationMultiplier": 1.686,
+    "humanReadable": "10 of 82 tasks done; 69 in review; 3 in backlog; 0 blocked.",
+    "matchLoopAnchor": {
+      "matchId": "black-horizon-match-loop-v2-7233348123e6d99f",
+      "repeatableSession": true,
+      "selectedChoiceId": "proposal_artifact_truth_scan_001",
+      "proposalOnlyOutcome": "proposal_pressure_only"
+    },
+    "gameLayerAnchor": {
+      "resources": 6,
+      "rules": 4,
+      "proposalTaskTemplates": 0
+    }
+  },
+  "taskStateToGameFeedback": [
+    {
+      "column": "done",
+      "label": "Orbit Advance",
+      "count": 10,
+      "fraction": 0.122,
+      "percent": 12.2,
+      "arc": "completed-orbit",
+      "color": "#5EF3C8",
+      "gameFeedback": "Completed work advances the epic phase around the black hole orbit.",
+      "stationEffect": "Show bright tick marks and stable wake trails.",
+      "truthStatus": "verified_event_projection"
+    },
+    {
+      "column": "review",
+      "label": "Review Mass",
+      "count": 69,
+      "fraction": 0.8415,
+      "percent": 84.15,
+      "arc": "review-pressure",
+      "color": "#F2C14E",
+      "gameFeedback": "Review cards add visible mass until a human Review Gate accepts, revises, promotes, or defers them.",
+      "stationEffect": "Draw dense amber orbit rings and pulse review docks.",
+      "truthStatus": "verified_event_projection"
+    },
+    {
+      "column": "in_progress",
+      "label": "Active Burn",
+      "count": 0,
+      "fraction": 0.0,
+      "percent": 0.0,
+      "arc": "active-burn",
+      "color": "#37D7FF",
+      "gameFeedback": "In-progress work is the live burn window for this orbit slice.",
+      "stationEffect": "Animate cyan thrust arcs from the active station.",
+      "truthStatus": "verified_event_projection"
+    },
+    {
+      "column": "ready",
+      "label": "Ready Window",
+      "count": 0,
+      "fraction": 0.0,
+      "percent": 0.0,
+      "arc": "ready-window",
+      "color": "#A7F3D0",
+      "gameFeedback": "Ready cards are available maneuver windows.",
+      "stationEffect": "Show small green launch windows on the orbital path.",
+      "truthStatus": "verified_event_projection"
+    },
+    {
+      "column": "backlog",
+      "label": "Outer Orbit",
+      "count": 3,
+      "fraction": 0.0366,
+      "percent": 3.66,
+      "arc": "outer-orbit",
+      "color": "#C061FF",
+      "gameFeedback": "Backlog cards remain in outer orbit until selected for active work.",
+      "stationEffect": "Keep proposal objects ghosted at the orbital edge.",
+      "truthStatus": "verified_event_projection"
+    },
+    {
+      "column": "blocked",
+      "label": "Time Dilation Drag",
+      "count": 0,
+      "fraction": 0.0,
+      "percent": 0.0,
+      "arc": "blocker-drag",
+      "color": "#FF5F7A",
+      "gameFeedback": "Blocked cards slow perceived project time and must remain visible.",
+      "stationEffect": "Red drag wells slow rings near blocker markers.",
+      "truthStatus": "verified_event_projection"
+    }
+  ],
+  "orbitBindings": [
+    {
+      "id": "orbit-binding-done",
+      "taskColumn": "done",
+      "taskCount": 10,
+      "orbitArc": "completed-orbit",
+      "weight": 0.122,
+      "displayColor": "#5EF3C8",
+      "stationEffect": "Show bright tick marks and stable wake trails.",
+      "gameFeedback": "Completed work advances the epic phase around the black hole orbit.",
+      "truthStatus": "verified_event_projection"
+    },
+    {
+      "id": "orbit-binding-review",
+      "taskColumn": "review",
+      "taskCount": 69,
+      "orbitArc": "review-pressure",
+      "weight": 0.8415,
+      "displayColor": "#F2C14E",
+      "stationEffect": "Draw dense amber orbit rings and pulse review docks.",
+      "gameFeedback": "Review cards add visible mass until a human Review Gate accepts, revises, promotes, or defers them.",
+      "truthStatus": "verified_event_projection"
+    },
+    {
+      "id": "orbit-binding-in_progress",
+      "taskColumn": "in_progress",
+      "taskCount": 0,
+      "orbitArc": "active-burn",
+      "weight": 0.0,
+      "displayColor": "#37D7FF",
+      "stationEffect": "Animate cyan thrust arcs from the active station.",
+      "gameFeedback": "In-progress work is the live burn window for this orbit slice.",
+      "truthStatus": "verified_event_projection"
+    },
+    {
+      "id": "orbit-binding-ready",
+      "taskColumn": "ready",
+      "taskCount": 0,
+      "orbitArc": "ready-window",
+      "weight": 0.0,
+      "displayColor": "#A7F3D0",
+      "stationEffect": "Show small green launch windows on the orbital path.",
+      "gameFeedback": "Ready cards are available maneuver windows.",
+      "truthStatus": "verified_event_projection"
+    },
+    {
+      "id": "orbit-binding-backlog",
+      "taskColumn": "backlog",
+      "taskCount": 3,
+      "orbitArc": "outer-orbit",
+      "weight": 0.0366,
+      "displayColor": "#C061FF",
+      "stationEffect": "Keep proposal objects ghosted at the orbital edge.",
+      "gameFeedback": "Backlog cards remain in outer orbit until selected for active work.",
+      "truthStatus": "verified_event_projection"
+    },
+    {
+      "id": "orbit-binding-blocked",
+      "taskColumn": "blocked",
+      "taskCount": 0,
+      "orbitArc": "blocker-drag",
+      "weight": 0.0,
+      "displayColor": "#FF5F7A",
+      "stationEffect": "Red drag wells slow rings near blocker markers.",
+      "gameFeedback": "Blocked cards slow perceived project time and must remain visible.",
+      "truthStatus": "verified_event_projection"
+    }
+  ],
+  "ownerVectors": [
+    {
+      "owner": "Blue",
+      "taskCount": 21,
+      "done": 2,
+      "review": 18,
+      "inProgress": 0,
+      "ready": 0,
+      "backlog": 1,
+      "blocked": 0,
+      "reviewMassPercent": 85.71,
+      "truthStatus": "verified_event_projection"
+    },
+    {
+      "owner": "Green",
+      "taskCount": 26,
+      "done": 2,
+      "review": 23,
+      "inProgress": 0,
+      "ready": 0,
+      "backlog": 1,
+      "blocked": 0,
+      "reviewMassPercent": 88.46,
+      "truthStatus": "verified_event_projection"
+    },
+    {
+      "owner": "Overwatch",
+      "taskCount": 17,
+      "done": 3,
+      "review": 14,
+      "inProgress": 0,
+      "ready": 0,
+      "backlog": 0,
+      "blocked": 0,
+      "reviewMassPercent": 82.35,
+      "truthStatus": "verified_event_projection"
+    },
+    {
+      "owner": "Red",
+      "taskCount": 18,
+      "done": 3,
+      "review": 14,
+      "inProgress": 0,
+      "ready": 0,
+      "backlog": 1,
+      "blocked": 0,
+      "reviewMassPercent": 77.78,
+      "truthStatus": "verified_event_projection"
+    }
+  ],
+  "milestoneMarkers": [
+    {
+      "id": "orbit-marker-0488",
+      "sequence": 488,
+      "timestamp": "2026-05-31T01:48:16.070Z",
+      "markerKind": "review_dock_entry",
+      "taskId": "phase3b-unity-scene-contract-smoke-v2",
+      "taskTitle": "Unity scene contract smoke v2",
+      "owner": "Red",
+      "priority": "P0",
+      "columnAtSnapshot": "review",
+      "label": "Unity scene contract smoke v2",
+      "summary": "Unity scene contract smoke v2",
+      "links": [],
+      "truthStatus": "verified_event_projection"
+    },
+    {
+      "id": "orbit-marker-0492",
+      "sequence": 492,
+      "timestamp": "2026-05-31T01:52:54.464Z",
+      "markerKind": "review_dock_entry",
+      "taskId": "phase3b-phone-physical-acceptance-pack",
+      "taskTitle": "Physical phone acceptance evidence pack",
+      "owner": "Green",
+      "priority": "P0",
+      "columnAtSnapshot": "review",
+      "label": "Physical phone acceptance evidence pack",
+      "summary": "Physical phone acceptance evidence pack",
+      "links": [],
+      "truthStatus": "verified_event_projection"
+    },
+    {
+      "id": "orbit-marker-0496",
+      "sequence": 496,
+      "timestamp": "2026-05-31T01:58:41.360Z",
+      "markerKind": "review_dock_entry",
+      "taskId": "phase3b-generated-data-runtime-loader-contract",
+      "taskTitle": "Generated data runtime loader contract",
+      "owner": "Blue",
+      "priority": "P0",
+      "columnAtSnapshot": "review",
+      "label": "Generated data runtime loader contract",
+      "summary": "Generated data runtime loader contract",
+      "links": [],
+      "truthStatus": "verified_event_projection"
+    },
+    {
+      "id": "orbit-marker-0499",
+      "sequence": 499,
+      "timestamp": "2026-05-31T02:10:42.438Z",
+      "markerKind": "evidence_checkpoint",
+      "taskId": "phase3b-review-gate-operator-console-v2",
+      "taskTitle": "Review Gate operator console v2",
+      "owner": "Overwatch",
+      "priority": "P1",
+      "columnAtSnapshot": "review",
+      "label": "Review Gate operator console v2 verified",
+      "summary": "Read-only Review Gate console added to the board UI. It summarizes review pressure, lane counts, evidence coverage, and top human-check candidates; Gate buttons select cards in the existing human Review Decision form without executing review decisions.",
+      "links": [
+        {
+          "label": "Review Gate Operator Console V2 Report",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE3B_REVIEW_GATE_OPERATOR_CONSOLE_V2_REPORT.md"
+        },
+        {
+          "label": "Review Gate Operator Console V2 JSON",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/phase3b_review_gate_operator_console_v2.json"
+        }
+      ],
+      "truthStatus": "verified_event_projection"
+    },
+    {
+      "id": "orbit-marker-0500",
+      "sequence": 500,
+      "timestamp": "2026-05-31T02:10:48.420Z",
+      "markerKind": "review_dock_entry",
+      "taskId": "phase3b-review-gate-operator-console-v2",
+      "taskTitle": "Review Gate operator console v2",
+      "owner": "Overwatch",
+      "priority": "P1",
+      "columnAtSnapshot": "review",
+      "label": "Review Gate operator console v2",
+      "summary": "Review Gate operator console v2",
+      "links": [],
+      "truthStatus": "verified_event_projection"
+    },
+    {
+      "id": "orbit-marker-0503",
+      "sequence": 503,
+      "timestamp": "2026-05-31T02:20:15.101Z",
+      "markerKind": "evidence_checkpoint",
+      "taskId": "phase3b-fleet-scale-expansion-questkeeper-slice",
+      "taskTitle": "Fleet scale expansion Quest Keeper slice",
+      "owner": "Blue",
+      "priority": "P1",
+      "columnAtSnapshot": "review",
+      "label": "Fleet scale Quest Keeper slice verified",
+      "summary": "Generated a proposal-only Quest Keeper fleet expansion slice. Core10 active fleet remains unchanged; Unity receives a generated-data sidecar only.",
+      "links": [
+        {
+          "label": "Fleet Scale Quest Keeper Slice Report",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE3B_FLEET_SCALE_QUESTKEEPER_SLICE_REPORT.md"
+        },
+        {
+          "label": "Fleet Scale Quest Keeper Slice JSON",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase3b_fleet_scale_questkeeper_slice.json"
+        },
+        {
+          "label": "Unity Generated Data Hub",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/unity_generated_data_hub.json"
+        }
+      ],
+      "truthStatus": "verified_event_projection"
+    },
+    {
+      "id": "orbit-marker-0504",
+      "sequence": 504,
+      "timestamp": "2026-05-31T02:20:19.928Z",
+      "markerKind": "review_dock_entry",
+      "taskId": "phase3b-fleet-scale-expansion-questkeeper-slice",
+      "taskTitle": "Fleet scale expansion Quest Keeper slice",
+      "owner": "Blue",
+      "priority": "P1",
+      "columnAtSnapshot": "review",
+      "label": "Fleet scale expansion Quest Keeper slice",
+      "summary": "Fleet scale expansion Quest Keeper slice",
+      "links": [],
+      "truthStatus": "verified_event_projection"
+    },
+    {
+      "id": "orbit-marker-0507",
+      "sequence": 507,
+      "timestamp": "2026-05-31T02:40:35.715Z",
+      "markerKind": "review_dock_entry",
+      "taskId": "phase3b-ship-interior-capability-panels-v2",
+      "taskTitle": "Ship interior capability panels v2",
+      "owner": "Red",
+      "priority": "P1",
+      "columnAtSnapshot": "review",
+      "label": "Ship interior capability panels v2",
+      "summary": "Ship interior capability panels v2",
+      "links": [],
+      "truthStatus": "verified_event_projection"
+    },
+    {
+      "id": "orbit-marker-0511",
+      "sequence": 511,
+      "timestamp": "2026-05-31T03:08:27.721Z",
+      "markerKind": "evidence_checkpoint",
+      "taskId": "phase3b-crew-duty-scheduler-v1",
+      "taskTitle": "Crew duty scheduler v1",
+      "owner": "Blue",
+      "priority": "P1",
+      "columnAtSnapshot": "review",
+      "label": "Crew duty scheduler v1 verified",
+      "summary": "Generated a visual-only crew duty scheduler contract. It turns manifest duties, runtime refresh windows, and observed local automation metadata into schedule cards and replay intents without executing jobs or changing automations.",
+      "links": [
+        {
+          "label": "Crew Duty Scheduler V1 Report",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE3B_CREW_DUTY_SCHEDULER_V1_REPORT.md"
+        },
+        {
+          "label": "Crew Duty Scheduler V1 JSON",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase3b_crew_duty_scheduler_v1.json"
+        },
+        {
+          "label": "Unity Generated Data Hub",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/unity_generated_data_hub.json"
+        }
+      ],
+      "truthStatus": "verified_event_projection"
+    },
+    {
+      "id": "orbit-marker-0512",
+      "sequence": 512,
+      "timestamp": "2026-05-31T03:08:27.738Z",
+      "markerKind": "review_dock_entry",
+      "taskId": "phase3b-crew-duty-scheduler-v1",
+      "taskTitle": "Crew duty scheduler v1",
+      "owner": "Blue",
+      "priority": "P1",
+      "columnAtSnapshot": "review",
+      "label": "Crew duty scheduler v1",
+      "summary": "Crew duty scheduler v1",
+      "links": [],
+      "truthStatus": "verified_event_projection"
+    },
+    {
+      "id": "orbit-marker-0515",
+      "sequence": 515,
+      "timestamp": "2026-05-31T03:29:32.151Z",
+      "markerKind": "evidence_checkpoint",
+      "taskId": "phase3b-orbit-epic-progress-binding-v2",
+      "taskTitle": "Orbit epic progress binding v2",
+      "owner": "Green",
+      "priority": "P1",
+      "columnAtSnapshot": "review",
+      "label": "Orbit epic progress binding v2 verified",
+      "summary": "Generated a Unity-safe orbit/epic progress binding that projects Overwatch board state into orbital arcs, review mass, backlog gravity, milestone markers, and operator commands without accepting review, promoting canon, or mutating repos, services, prefabs, sc",
+      "links": [
+        {
+          "label": "Orbit Epic Progress Binding V2 Report",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE3B_ORBIT_EPIC_PROGRESS_BINDING_V2_REPORT.md"
+        },
+        {
+          "label": "Orbit Epic Progress Binding V2 JSON",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase3b_orbit_epic_progress_binding_v2.json"
+        },
+        {
+          "label": "Unity Generated Data Hub",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/unity_generated_data_hub.json"
+        }
+      ],
+      "truthStatus": "verified_event_projection"
+    },
+    {
+      "id": "orbit-marker-0516",
+      "sequence": 516,
+      "timestamp": "2026-05-31T03:29:36.001Z",
+      "markerKind": "review_dock_entry",
+      "taskId": "phase3b-orbit-epic-progress-binding-v2",
+      "taskTitle": "Orbit epic progress binding v2",
+      "owner": "Green",
+      "priority": "P1",
+      "columnAtSnapshot": "review",
+      "label": "Orbit epic progress binding v2",
+      "summary": "Orbit epic progress binding v2",
+      "links": [],
+      "truthStatus": "verified_event_projection"
+    }
+  ],
+  "operatorCommands": [
+    {
+      "id": "show-orbit-progress",
+      "label": "Show Orbit Progress",
+      "effect": "Focus the orbit clock and render task-state arcs.",
+      "mutatesState": false
+    },
+    {
+      "id": "filter-orbit-by-column",
+      "label": "Filter Orbit By Column",
+      "effect": "Highlight one task column arc and its milestones.",
+      "mutatesState": false
+    },
+    {
+      "id": "preview-milestone-marker",
+      "label": "Preview Milestone Marker",
+      "effect": "Open the evidence links for a marker without accepting review.",
+      "mutatesState": false
+    },
+    {
+      "id": "open-review-gate",
+      "label": "Open Review Gate",
+      "effect": "Route the operator to the existing human Review Gate UI.",
+      "mutatesState": false
+    },
+    {
+      "id": "pause-at-review-mass",
+      "label": "Pause At Review Mass",
+      "effect": "Explain that review mass requires human acceptance before promotion.",
+      "mutatesState": false
+    }
+  ],
+  "unityRuntimeContract": {
+    "loaderHint": "Load from Generated/phase3b_orbit_epic_progress_binding_v2.json and bind by taskColumn or marker id.",
+    "displaySurfaces": [
+      "orbit clock",
+      "Black Horizon table",
+      "operator telemetry dashboard",
+      "review gate console"
+    ],
+    "safeCommands": [
+      "ShowOrbitProgress",
+      "FilterOrbitByColumn",
+      "PreviewMilestone",
+      "OpenReviewGate"
+    ],
+    "forbiddenCommands": [
+      "AcceptReview",
+      "PromoteCanon",
+      "WritePrefab",
+      "SaveScene",
+      "MutateRepository",
+      "StartService"
+    ],
+    "unityGeneratedDataPath": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Data/Generated/phase3b_orbit_epic_progress_binding_v2.json",
+    "boardSnapshot": {
+      "boardEvents": 516,
+      "reviewTasks": 69,
+      "backlogTasks": 3,
+      "blockedTasks": 0
+    }
+  },
+  "safety": {
+    "repoMutationEnabled": false,
+    "serviceExecutionEnabled": false,
+    "credentialAccessEnabled": false,
+    "automationMutationEnabled": false,
+    "prefabWritesEnabled": false,
+    "persistentSceneMutationEnabled": false,
+    "canonPromotionEnabled": false,
+    "canonArtifactOwnershipMutationEnabled": false,
+    "canonFleetMutationEnabled": false,
+    "generatedAssetPromotionEnabled": false,
+    "reviewAutoAcceptanceEnabled": false,
+    "winLossLanguageEnabled": false,
+    "unityGeneratedDataCopyOnly": true
+  }
+}

@@ -1,0 +1,1373 @@
+{
+  "schemaVersion": "hapa.black_horizon.phase7_web_companion_data_contract.v0.1",
+  "contractId": "black-horizon-phase7-web-companion-data-contract-v1",
+  "generatedAt": "2026-06-01T22:09:00Z",
+  "truthStatus": "generated_web_companion_contract",
+  "phase": "Phase 7",
+  "taskId": "phase7-web-generated-data-contract",
+  "summary": {
+    "generatedFleetNodeCount": 10,
+    "runtimeNodeCount": 10,
+    "shipCardCount": 10,
+    "browserHardcodedNodeCount": 8,
+    "sharedNodeCount": 5,
+    "missingGeneratedNodesInBrowser": 5,
+    "legacyBrowserOnlyNodes": 3,
+    "kitModelCount": 9,
+    "missingRuntimeNodes": 0,
+    "missingCardNodes": 0,
+    "missingAssetNodes": 0,
+    "blockingFailureCount": 0
+  },
+  "sourceAnchors": [
+    {
+      "label": "Phase 7 architecture pass",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE7_ARCHITECTURE_PASS_AND_BACKLOG_REFILL_2026-06-01.md",
+      "exists": true,
+      "sha256": "8369f7125f2814987f9fef8f4dc6cf4e372d48f2d6990ab5e841709259a6b35f",
+      "truthLane": "planning_refill"
+    },
+    {
+      "label": "Fleet manifest",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/fleet_manifest.json",
+      "exists": true,
+      "sha256": "5b662bbf4e34afe2a388942fc80b2a5227941de520b1eaf299803d362e541c23",
+      "truthLane": "verified_runtime"
+    },
+    {
+      "label": "Node runtime state",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json",
+      "exists": true,
+      "sha256": "857066ec41475373a36dda4c004b83230cb68972663455249901c63eac3c8378",
+      "truthLane": "verified_runtime"
+    },
+    {
+      "label": "Ship cards draft",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/ship_cards_draft.json",
+      "exists": true,
+      "sha256": "59cb1267cdceab10f9b074a3b26755c7db3646c015fcee64214d17f0dc28f561",
+      "truthLane": "verified_runtime"
+    },
+    {
+      "label": "Browser demo source",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-card-table-prototype/src/blackHorizonWebDemo.ts",
+      "exists": true,
+      "sha256": "5c50659e29e5e211657e152ffb7cd88e61e4a9dcb944b2f9b6011d64c47319a3",
+      "truthLane": "web_runtime"
+    },
+    {
+      "label": "Browser kit asset manifest",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-card-table-prototype/public/assets/creepycat/manifest.json",
+      "exists": true,
+      "sha256": "8e2e8b8dbce7e4f2e7617d911a48dc4f39866fe93e9b642b9db5f21fbc640d39",
+      "truthLane": "web_runtime"
+    }
+  ],
+  "parity": {
+    "generatedNodeIds": [
+      "hapa-dev-proto",
+      "hapa-telemetry-node",
+      "hapa-anvil-node",
+      "hapa-mlx-station",
+      "hapa-keys-node",
+      "hapa-worldbuilding-wiki",
+      "hapa-open-tasks-node",
+      "hapa-chat-app",
+      "hapa-janus-world-node",
+      "hapa-lance-node"
+    ],
+    "currentBrowserNodeIds": [
+      "hapa-agent-registry-node",
+      "hapa-anvil-node",
+      "hapa-dev-proto",
+      "hapa-keys-node",
+      "hapa-lance-node",
+      "hapa-media-node",
+      "hapa-telemetry-node",
+      "hapa-wiki-viewer"
+    ],
+    "sharedNodeIds": [
+      "hapa-anvil-node",
+      "hapa-dev-proto",
+      "hapa-keys-node",
+      "hapa-lance-node",
+      "hapa-telemetry-node"
+    ],
+    "missingGeneratedNodesInBrowser": [
+      "hapa-chat-app",
+      "hapa-janus-world-node",
+      "hapa-mlx-station",
+      "hapa-open-tasks-node",
+      "hapa-worldbuilding-wiki"
+    ],
+    "legacyBrowserOnlyNodes": [
+      "hapa-agent-registry-node",
+      "hapa-media-node",
+      "hapa-wiki-viewer"
+    ],
+    "recommendedAliasNotes": [
+      {
+        "legacyBrowserNode": "hapa-wiki-viewer",
+        "canonicalCandidate": "hapa-worldbuilding-wiki",
+        "confidence": "high",
+        "reason": "Both represent the wiki/archive surface."
+      },
+      {
+        "legacyBrowserNode": "hapa-media-node",
+        "canonicalCandidate": "hapa-mlx-station",
+        "confidence": "medium",
+        "reason": "Both represent media/model production, but the generated node is MLX-specific."
+      },
+      {
+        "legacyBrowserNode": "hapa-agent-registry-node",
+        "canonicalCandidate": "hapa-open-tasks-node",
+        "confidence": "low",
+        "reason": "Registry and task logistics overlap in crew/duty coordination but should not be silently merged."
+      }
+    ]
+  },
+  "webAssets": {
+    "manifestPath": "$HAPA_COMPILER_WORKSPACE/hapa-card-table-prototype/public/assets/creepycat/manifest.json",
+    "models": [
+      {
+        "key": "aquila",
+        "ok": true,
+        "source": "$HAPA_SPACE_ROOT/Assets/Creepy_Cat/3D Scifi Kit Vol 3/Meshes/Spaceship_Aquila_Mark_1.FBX",
+        "url": "/assets/creepycat/models/aquila.glb",
+        "fallback": "runner",
+        "bytes": 1488792
+      },
+      {
+        "key": "valkyrie",
+        "ok": true,
+        "source": "$HAPA_SPACE_ROOT/Assets/Creepy_Cat/3D Scifi Kit Vol 3/Meshes/Spaceship_Valkyrie_Mark_1.FBX",
+        "url": "/assets/creepycat/models/valkyrie.glb",
+        "fallback": "sentinel",
+        "bytes": 79672
+      },
+      {
+        "key": "infinity",
+        "ok": true,
+        "source": "$HAPA_SPACE_ROOT/Assets/Creepy_Cat/3D Scifi Kit Vol 3/Meshes/Spaceship_Infinity_Body_1.FBX",
+        "url": "/assets/creepycat/models/infinity.glb",
+        "fallback": "archive",
+        "bytes": 794548
+      },
+      {
+        "key": "constellation",
+        "ok": true,
+        "source": "$HAPA_SPACE_ROOT/Assets/Creepy_Cat/3D Scifi Kit Vol 3/Meshes/Spaceship_Constellation_Body_1.FBX",
+        "url": "/assets/creepycat/models/constellation.glb",
+        "fallback": "carrier",
+        "bytes": 1221592
+      },
+      {
+        "key": "falabella",
+        "ok": true,
+        "source": "$HAPA_SPACE_ROOT/Assets/Creepy_Cat/3D Scifi Kit Vol 3/Meshes/Spaceship_Falabella_Body_1.FBX",
+        "url": "/assets/creepycat/models/falabella.glb",
+        "fallback": "archive",
+        "bytes": 437256
+      },
+      {
+        "key": "cruiser-command",
+        "ok": true,
+        "source": "$HAPA_SPACE_ROOT/Assets/Creepy_Cat/3D Scifi Kit Vol 3/Meshes/Cruiser_Command_Center_01.FBX",
+        "url": "/assets/creepycat/models/cruiser-command.glb",
+        "fallback": "station",
+        "bytes": 107876
+      },
+      {
+        "key": "biodome",
+        "ok": true,
+        "source": "$HAPA_SPACE_ROOT/Assets/Creepy_Cat/3D Scifi Kit Vol 3/Meshes/Biodome_01.FBX",
+        "url": "/assets/creepycat/models/biodome.glb",
+        "fallback": "station",
+        "bytes": 291580
+      },
+      {
+        "key": "cockpit-tech",
+        "ok": true,
+        "source": "$HAPA_SPACE_ROOT/Assets/Creepy_Cat/3D Scifi Kit Vol 3/Meshes/Cockpit_Tech_03_Rev_A.FBX",
+        "url": "/assets/creepycat/models/cockpit-tech.glb",
+        "fallback": "interior",
+        "bytes": 130892
+      },
+      {
+        "key": "holo-table",
+        "ok": true,
+        "source": "$HAPA_SPACE_ROOT/Assets/Creepy_Cat/3D Scifi Kit Vol 3/Meshes/Holo_Table_01.FBX",
+        "url": "/assets/creepycat/models/holo-table.glb",
+        "fallback": "interior",
+        "bytes": 118248
+      }
+    ]
+  },
+  "nodes": [
+    {
+      "id": "hapa-dev-proto",
+      "displayName": "hapa-dev-proto",
+      "mark": "DP",
+      "nodeType": "Command/App Hub",
+      "shipClass": "Command Carrier",
+      "rarity": "Legendary",
+      "status": "active",
+      "repo": {
+        "path": "$HAPA_DESKTOP_ROOT/hapa-dev-proto",
+        "branch": "master",
+        "commit": "a120150d8af4",
+        "healthState": "repair_required",
+        "dirtyCount": 1185,
+        "summary": "Large dirty working tree; treat as a major repair/coordination signal."
+      },
+      "runtime": {
+        "overall": "observed_warn",
+        "truthStatus": "live_observation",
+        "confidence": "high",
+        "lastObservedAt": "2026-05-30T21:11:22Z",
+        "summary": "Current git observation: 1185 status line(s), treat as a coordination/repair signal.",
+        "freshness": "fresh"
+      },
+      "card": {
+        "id": "hapa-ship-card-hapa-dev-proto",
+        "name": "hapa-dev-proto",
+        "front": {
+          "title": "hapa-dev-proto",
+          "subtitle": "Command Carrier / Command/App Hub",
+          "badges": [
+            "Legendary",
+            "observed_warn",
+            "repair_required"
+          ],
+          "artPrompt": "High quality futuristic metallic Hapa ship card for hapa-dev-proto, Command Carrier / Command/App Hub, gold-cyan rarity lighting, state glow observed_warn, transparent background, game asset concept.",
+          "stats": {
+            "size": 8,
+            "mass": 8,
+            "energy": 10,
+            "armor": 10,
+            "sensors": 10,
+            "cargo": 10,
+            "thrust": 3,
+            "crewCapacity": 10,
+            "complexity": 10,
+            "alignment": 8
+          }
+        },
+        "back": {
+          "repoPath": "$HAPA_DESKTOP_ROOT/hapa-dev-proto",
+          "nodeType": "Command/App Hub",
+          "runtimeState": "observed_warn",
+          "rooms": [
+            "Bridge",
+            "Comms",
+            "Card Bay",
+            "Archive",
+            "Holo Table",
+            "Med Bay"
+          ],
+          "duties": [
+            "App build",
+            "Card route check",
+            "Chat flow test",
+            "SQLite projection check"
+          ],
+          "provenanceSummary": "Current git observation: 1185 status line(s), treat as a coordination/repair signal."
+        }
+      },
+      "web": {
+        "assetKey": "cruiser-command",
+        "assetUrl": "/assets/creepycat/models/cruiser-command.glb",
+        "assetBytes": 107876,
+        "accent": "#35E7FF",
+        "secondary": "#F4C75D",
+        "orbitRadius": 3.4,
+        "orbitSpeed": 0.132,
+        "orbitOffset": 0.0
+      },
+      "stats": {
+        "energy": 10,
+        "armor": 10,
+        "crewCapacity": 10,
+        "mass": 8,
+        "thrust": 3,
+        "complexity": 10
+      },
+      "rooms": [
+        "Bridge",
+        "Comms",
+        "Card Bay",
+        "Archive",
+        "Holo Table",
+        "Med Bay"
+      ],
+      "duties": [
+        "App build",
+        "Card route check",
+        "Chat flow test",
+        "SQLite projection check"
+      ],
+      "terminalLines": [
+        "Current git observation: 1185 status line(s), treat as a coordination/repair signal.",
+        "ship class: Command Carrier",
+        "repo health: repair_required / dirty 1185",
+        "card: hapa-ship-card-hapa-dev-proto"
+      ],
+      "provenance": {
+        "truthStatus": "compiled_from_generated_fleet_runtime_and_cards",
+        "sources": [
+          "fleet_manifest.json",
+          "node_runtime_state.json",
+          "ship_cards_draft.json",
+          "creepycat/manifest.json"
+        ]
+      }
+    },
+    {
+      "id": "hapa-telemetry-node",
+      "displayName": "hapa-telemetry-node",
+      "mark": "TN",
+      "nodeType": "Telemetry/Discovery",
+      "shipClass": "AWACS Telemetry Picket",
+      "rarity": "Rare",
+      "status": "active",
+      "repo": {
+        "path": "$HAPA_DESKTOP_ROOT/hapa-telemetry-node",
+        "branch": "main",
+        "commit": "c1e91229dada",
+        "healthState": "dirty_watch",
+        "dirtyCount": 2,
+        "summary": "Small dirty working tree; safe to inspect, needs owner review before edits."
+      },
+      "runtime": {
+        "overall": "observed_ok",
+        "truthStatus": "live_observation",
+        "confidence": "high",
+        "lastObservedAt": "2026-05-30T21:11:22Z",
+        "summary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits.",
+        "freshness": "fresh"
+      },
+      "card": {
+        "id": "hapa-ship-card-hapa-telemetry-node",
+        "name": "hapa-telemetry-node",
+        "front": {
+          "title": "hapa-telemetry-node",
+          "subtitle": "AWACS Telemetry Picket / Telemetry/Discovery",
+          "badges": [
+            "Rare",
+            "observed_ok",
+            "dirty_watch"
+          ],
+          "artPrompt": "High quality futuristic metallic Hapa ship card for hapa-telemetry-node, AWACS Telemetry Picket / Telemetry/Discovery, cyan rarity lighting, state glow observed_ok, transparent background, game asset concept.",
+          "stats": {
+            "size": 4,
+            "mass": 4,
+            "energy": 5,
+            "armor": 7,
+            "sensors": 10,
+            "cargo": 8,
+            "thrust": 7,
+            "crewCapacity": 4,
+            "complexity": 4,
+            "alignment": 9
+          }
+        },
+        "back": {
+          "repoPath": "$HAPA_DESKTOP_ROOT/hapa-telemetry-node",
+          "nodeType": "Telemetry/Discovery",
+          "runtimeState": "observed_ok",
+          "rooms": [
+            "Bridge",
+            "Sensor Deck",
+            "Navigation",
+            "Med Bay"
+          ],
+          "duties": [
+            "Health patrol",
+            "Node registry scan",
+            "Launcher check",
+            "Service ping"
+          ],
+          "provenanceSummary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits."
+        }
+      },
+      "web": {
+        "assetKey": "valkyrie",
+        "assetUrl": "/assets/creepycat/models/valkyrie.glb",
+        "assetBytes": 79672,
+        "accent": "#46F7B1",
+        "secondary": "#7DD3FC",
+        "orbitRadius": 3.98,
+        "orbitSpeed": 0.188,
+        "orbitOffset": 0.63
+      },
+      "stats": {
+        "energy": 5,
+        "armor": 7,
+        "crewCapacity": 4,
+        "mass": 4,
+        "thrust": 7,
+        "complexity": 4
+      },
+      "rooms": [
+        "Bridge",
+        "Sensor Deck",
+        "Navigation",
+        "Med Bay"
+      ],
+      "duties": [
+        "Health patrol",
+        "Node registry scan",
+        "Launcher check",
+        "Service ping"
+      ],
+      "terminalLines": [
+        "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits.",
+        "ship class: AWACS Telemetry Picket",
+        "repo health: dirty_watch / dirty 2",
+        "card: hapa-ship-card-hapa-telemetry-node"
+      ],
+      "provenance": {
+        "truthStatus": "compiled_from_generated_fleet_runtime_and_cards",
+        "sources": [
+          "fleet_manifest.json",
+          "node_runtime_state.json",
+          "ship_cards_draft.json",
+          "creepycat/manifest.json"
+        ]
+      }
+    },
+    {
+      "id": "hapa-anvil-node",
+      "displayName": "hapa-anvil-node",
+      "mark": "AN",
+      "nodeType": "Card/Forge/Validator",
+      "shipClass": "Card Forge Shipyard",
+      "rarity": "Epic",
+      "status": "active",
+      "repo": {
+        "path": "$HAPA_DESKTOP_ROOT/hapa-anvil-node",
+        "branch": "main",
+        "commit": "c5c02ce530e8",
+        "healthState": "dirty_watch",
+        "dirtyCount": 2,
+        "summary": "Small dirty working tree; safe to inspect, needs owner review before edits."
+      },
+      "runtime": {
+        "overall": "observed_ok",
+        "truthStatus": "live_observation",
+        "confidence": "high",
+        "lastObservedAt": "2026-05-30T21:11:22Z",
+        "summary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits.",
+        "freshness": "fresh"
+      },
+      "card": {
+        "id": "hapa-ship-card-hapa-anvil-node",
+        "name": "hapa-anvil-node",
+        "front": {
+          "title": "hapa-anvil-node",
+          "subtitle": "Card Forge Shipyard / Card/Forge/Validator",
+          "badges": [
+            "Epic",
+            "observed_ok",
+            "dirty_watch"
+          ],
+          "artPrompt": "High quality futuristic metallic Hapa ship card for hapa-anvil-node, Card Forge Shipyard / Card/Forge/Validator, ember-steel rarity lighting, state glow observed_ok, transparent background, game asset concept.",
+          "stats": {
+            "size": 6,
+            "mass": 6,
+            "energy": 8,
+            "armor": 8,
+            "sensors": 8,
+            "cargo": 8,
+            "thrust": 4,
+            "crewCapacity": 6,
+            "complexity": 6,
+            "alignment": 9
+          }
+        },
+        "back": {
+          "repoPath": "$HAPA_DESKTOP_ROOT/hapa-anvil-node",
+          "nodeType": "Card/Forge/Validator",
+          "runtimeState": "observed_ok",
+          "rooms": [
+            "Forge",
+            "Inspection Table",
+            "Cargo Bay",
+            "Holo Table"
+          ],
+          "duties": [
+            "Forge card",
+            "Evaluate artifact",
+            "Validate metadata",
+            "Mint ship card"
+          ],
+          "provenanceSummary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits."
+        }
+      },
+      "web": {
+        "assetKey": "biodome",
+        "assetUrl": "/assets/creepycat/models/biodome.glb",
+        "assetBytes": 291580,
+        "accent": "#FF4ADD",
+        "secondary": "#35E7FF",
+        "orbitRadius": 4.56,
+        "orbitSpeed": 0.146,
+        "orbitOffset": 1.26
+      },
+      "stats": {
+        "energy": 8,
+        "armor": 8,
+        "crewCapacity": 6,
+        "mass": 6,
+        "thrust": 4,
+        "complexity": 6
+      },
+      "rooms": [
+        "Forge",
+        "Inspection Table",
+        "Cargo Bay",
+        "Holo Table"
+      ],
+      "duties": [
+        "Forge card",
+        "Evaluate artifact",
+        "Validate metadata",
+        "Mint ship card"
+      ],
+      "terminalLines": [
+        "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits.",
+        "ship class: Card Forge Shipyard",
+        "repo health: dirty_watch / dirty 2",
+        "card: hapa-ship-card-hapa-anvil-node"
+      ],
+      "provenance": {
+        "truthStatus": "compiled_from_generated_fleet_runtime_and_cards",
+        "sources": [
+          "fleet_manifest.json",
+          "node_runtime_state.json",
+          "ship_cards_draft.json",
+          "creepycat/manifest.json"
+        ]
+      }
+    },
+    {
+      "id": "hapa-mlx-station",
+      "displayName": "hapa-mlx-station",
+      "mark": "MS",
+      "nodeType": "Media Factory",
+      "shipClass": "Media Foundry Carrier",
+      "rarity": "Epic",
+      "status": "active",
+      "repo": {
+        "path": "$HAPA_HOME/hapa-mlx-station",
+        "branch": "main",
+        "commit": "0d0bc85d1882",
+        "healthState": "dirty_attention",
+        "dirtyCount": 27,
+        "summary": "Dirty working tree with notable uncommitted changes."
+      },
+      "runtime": {
+        "overall": "observed_warn",
+        "truthStatus": "live_observation",
+        "confidence": "high",
+        "lastObservedAt": "2026-05-30T21:11:22Z",
+        "summary": "Current git observation: 27 status line(s), treat as a coordination/repair signal.",
+        "freshness": "fresh"
+      },
+      "card": {
+        "id": "hapa-ship-card-hapa-mlx-station",
+        "name": "hapa-mlx-station",
+        "front": {
+          "title": "hapa-mlx-station",
+          "subtitle": "Media Foundry Carrier / Media Factory",
+          "badges": [
+            "Epic",
+            "observed_warn",
+            "dirty_attention"
+          ],
+          "artPrompt": "High quality futuristic metallic Hapa ship card for hapa-mlx-station, Media Foundry Carrier / Media Factory, magenta-cyan rarity lighting, state glow observed_warn, transparent background, game asset concept.",
+          "stats": {
+            "size": 8,
+            "mass": 8,
+            "energy": 9,
+            "armor": 8,
+            "sensors": 9,
+            "cargo": 10,
+            "thrust": 4,
+            "crewCapacity": 7,
+            "complexity": 8,
+            "alignment": 7
+          }
+        },
+        "back": {
+          "repoPath": "$HAPA_HOME/hapa-mlx-station",
+          "nodeType": "Media Factory",
+          "runtimeState": "observed_warn",
+          "rooms": [
+            "Reactor",
+            "Launch Bay",
+            "Cargo Bay",
+            "Armory",
+            "Med Bay"
+          ],
+          "duties": [
+            "Queue image/video job",
+            "Asset download",
+            "Preset review",
+            "Queue health"
+          ],
+          "provenanceSummary": "Current git observation: 27 status line(s), treat as a coordination/repair signal."
+        }
+      },
+      "web": {
+        "assetKey": "constellation",
+        "assetUrl": "/assets/creepycat/models/constellation.glb",
+        "assetBytes": 1221592,
+        "accent": "#FF4ADD",
+        "secondary": "#35E7FF",
+        "orbitRadius": 5.06,
+        "orbitSpeed": 0.146,
+        "orbitOffset": 1.89
+      },
+      "stats": {
+        "energy": 9,
+        "armor": 8,
+        "crewCapacity": 7,
+        "mass": 8,
+        "thrust": 4,
+        "complexity": 8
+      },
+      "rooms": [
+        "Reactor",
+        "Launch Bay",
+        "Cargo Bay",
+        "Armory",
+        "Med Bay"
+      ],
+      "duties": [
+        "Queue image/video job",
+        "Asset download",
+        "Preset review",
+        "Queue health"
+      ],
+      "terminalLines": [
+        "Current git observation: 27 status line(s), treat as a coordination/repair signal.",
+        "ship class: Media Foundry Carrier",
+        "repo health: dirty_attention / dirty 27",
+        "card: hapa-ship-card-hapa-mlx-station"
+      ],
+      "provenance": {
+        "truthStatus": "compiled_from_generated_fleet_runtime_and_cards",
+        "sources": [
+          "fleet_manifest.json",
+          "node_runtime_state.json",
+          "ship_cards_draft.json",
+          "creepycat/manifest.json"
+        ]
+      }
+    },
+    {
+      "id": "hapa-keys-node",
+      "displayName": "hapa-keys-node",
+      "mark": "KN",
+      "nodeType": "Trust/Keys/Crypto",
+      "shipClass": "Key Vault Shield Ship",
+      "rarity": "Rare",
+      "status": "active",
+      "repo": {
+        "path": "$HAPA_DESKTOP_ROOT/hapa-keys-node",
+        "branch": "main",
+        "commit": "edc27a722d06",
+        "healthState": "dirty_watch",
+        "dirtyCount": 2,
+        "summary": "Small dirty working tree; safe to inspect, needs owner review before edits."
+      },
+      "runtime": {
+        "overall": "observed_ok",
+        "truthStatus": "live_observation",
+        "confidence": "high",
+        "lastObservedAt": "2026-05-30T21:11:22Z",
+        "summary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits.",
+        "freshness": "fresh"
+      },
+      "card": {
+        "id": "hapa-ship-card-hapa-keys-node",
+        "name": "hapa-keys-node",
+        "front": {
+          "title": "hapa-keys-node",
+          "subtitle": "Key Vault Shield Ship / Trust/Keys/Crypto",
+          "badges": [
+            "Rare",
+            "observed_ok",
+            "dirty_watch"
+          ],
+          "artPrompt": "High quality futuristic metallic Hapa ship card for hapa-keys-node, Key Vault Shield Ship / Trust/Keys/Crypto, blue-silver rarity lighting, state glow observed_ok, transparent background, game asset concept.",
+          "stats": {
+            "size": 4,
+            "mass": 4,
+            "energy": 5,
+            "armor": 10,
+            "sensors": 9,
+            "cargo": 5,
+            "thrust": 5,
+            "crewCapacity": 4,
+            "complexity": 4,
+            "alignment": 10
+          }
+        },
+        "back": {
+          "repoPath": "$HAPA_DESKTOP_ROOT/hapa-keys-node",
+          "nodeType": "Trust/Keys/Crypto",
+          "runtimeState": "observed_ok",
+          "rooms": [
+            "Shield Core",
+            "Vault",
+            "Bridge",
+            "Proof Console"
+          ],
+          "duties": [
+            "Key audit",
+            "Provider status",
+            "Redacted secret inventory",
+            "Access review"
+          ],
+          "provenanceSummary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits."
+        }
+      },
+      "web": {
+        "assetKey": "valkyrie",
+        "assetUrl": "/assets/creepycat/models/valkyrie.glb",
+        "assetBytes": 79672,
+        "accent": "#46F7B1",
+        "secondary": "#7DD3FC",
+        "orbitRadius": 5.24,
+        "orbitSpeed": 0.16,
+        "orbitOffset": 2.52
+      },
+      "stats": {
+        "energy": 5,
+        "armor": 10,
+        "crewCapacity": 4,
+        "mass": 4,
+        "thrust": 5,
+        "complexity": 4
+      },
+      "rooms": [
+        "Shield Core",
+        "Vault",
+        "Bridge",
+        "Proof Console"
+      ],
+      "duties": [
+        "Key audit",
+        "Provider status",
+        "Redacted secret inventory",
+        "Access review"
+      ],
+      "terminalLines": [
+        "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits.",
+        "ship class: Key Vault Shield Ship",
+        "repo health: dirty_watch / dirty 2",
+        "card: hapa-ship-card-hapa-keys-node"
+      ],
+      "provenance": {
+        "truthStatus": "compiled_from_generated_fleet_runtime_and_cards",
+        "sources": [
+          "fleet_manifest.json",
+          "node_runtime_state.json",
+          "ship_cards_draft.json",
+          "creepycat/manifest.json"
+        ]
+      }
+    },
+    {
+      "id": "hapa-worldbuilding-wiki",
+      "displayName": "Hapa Worldbuilding Wiki",
+      "mark": "WW",
+      "nodeType": "Archive/Wiki/Search",
+      "shipClass": "Canon Archive Ark",
+      "rarity": "Legendary",
+      "status": "active",
+      "repo": {
+        "path": "$HAPA_DESKTOP_ROOT/Hapa_Worldbuilding_Wiki",
+        "branch": "main",
+        "commit": "795f1878b11b",
+        "healthState": "repair_required",
+        "dirtyCount": 77,
+        "summary": "Large dirty working tree; treat as a major repair/coordination signal."
+      },
+      "runtime": {
+        "overall": "observed_warn",
+        "truthStatus": "live_observation",
+        "confidence": "high",
+        "lastObservedAt": "2026-05-30T21:11:22Z",
+        "summary": "Current git observation: 77 status line(s), treat as a coordination/repair signal.",
+        "freshness": "fresh"
+      },
+      "card": {
+        "id": "hapa-ship-card-hapa-worldbuilding-wiki",
+        "name": "Hapa Worldbuilding Wiki",
+        "front": {
+          "title": "Hapa Worldbuilding Wiki",
+          "subtitle": "Canon Archive Ark / Archive/Wiki/Search",
+          "badges": [
+            "Legendary",
+            "observed_warn",
+            "repair_required"
+          ],
+          "artPrompt": "High quality futuristic metallic Hapa ship card for Hapa Worldbuilding Wiki, Canon Archive Ark / Archive/Wiki/Search, violet-gold rarity lighting, state glow observed_warn, transparent background, game asset concept.",
+          "stats": {
+            "size": 10,
+            "mass": 9,
+            "energy": 6,
+            "armor": 10,
+            "sensors": 10,
+            "cargo": 10,
+            "thrust": 1,
+            "crewCapacity": 7,
+            "complexity": 6,
+            "alignment": 9
+          }
+        },
+        "back": {
+          "repoPath": "$HAPA_DESKTOP_ROOT/Hapa_Worldbuilding_Wiki",
+          "nodeType": "Archive/Wiki/Search",
+          "runtimeState": "observed_warn",
+          "rooms": [
+            "Archive",
+            "Lore Bridge",
+            "Holo Table",
+            "Cargo Bay"
+          ],
+          "duties": [
+            "Wiki link repair",
+            "Canon promotion",
+            "Card/source indexing",
+            "Source provenance sweep"
+          ],
+          "provenanceSummary": "Current git observation: 77 status line(s), treat as a coordination/repair signal."
+        }
+      },
+      "web": {
+        "assetKey": "infinity",
+        "assetUrl": "/assets/creepycat/models/infinity.glb",
+        "assetBytes": 794548,
+        "accent": "#35E7FF",
+        "secondary": "#F4C75D",
+        "orbitRadius": 5.58,
+        "orbitSpeed": 0.104,
+        "orbitOffset": 3.15
+      },
+      "stats": {
+        "energy": 6,
+        "armor": 10,
+        "crewCapacity": 7,
+        "mass": 9,
+        "thrust": 1,
+        "complexity": 6
+      },
+      "rooms": [
+        "Archive",
+        "Lore Bridge",
+        "Holo Table",
+        "Cargo Bay"
+      ],
+      "duties": [
+        "Wiki link repair",
+        "Canon promotion",
+        "Card/source indexing",
+        "Source provenance sweep"
+      ],
+      "terminalLines": [
+        "Current git observation: 77 status line(s), treat as a coordination/repair signal.",
+        "ship class: Canon Archive Ark",
+        "repo health: repair_required / dirty 77",
+        "card: hapa-ship-card-hapa-worldbuilding-wiki"
+      ],
+      "provenance": {
+        "truthStatus": "compiled_from_generated_fleet_runtime_and_cards",
+        "sources": [
+          "fleet_manifest.json",
+          "node_runtime_state.json",
+          "ship_cards_draft.json",
+          "creepycat/manifest.json"
+        ]
+      }
+    },
+    {
+      "id": "hapa-open-tasks-node",
+      "displayName": "hapa-open-tasks-node",
+      "mark": "OTN",
+      "nodeType": "Task/Logistics",
+      "shipClass": "Logistics Dispatch Tender",
+      "rarity": "Rare",
+      "status": "active",
+      "repo": {
+        "path": "$HAPA_DESKTOP_ROOT/hapa-open-tasks-node",
+        "branch": "main",
+        "commit": "abba2815026a",
+        "healthState": "dirty_watch",
+        "dirtyCount": 2,
+        "summary": "Small dirty working tree; safe to inspect, needs owner review before edits."
+      },
+      "runtime": {
+        "overall": "observed_ok",
+        "truthStatus": "live_observation",
+        "confidence": "high",
+        "lastObservedAt": "2026-05-30T21:11:22Z",
+        "summary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits.",
+        "freshness": "fresh"
+      },
+      "card": {
+        "id": "hapa-ship-card-hapa-open-tasks-node",
+        "name": "hapa-open-tasks-node",
+        "front": {
+          "title": "hapa-open-tasks-node",
+          "subtitle": "Logistics Dispatch Tender / Task/Logistics",
+          "badges": [
+            "Rare",
+            "observed_ok",
+            "dirty_watch"
+          ],
+          "artPrompt": "High quality futuristic metallic Hapa ship card for hapa-open-tasks-node, Logistics Dispatch Tender / Task/Logistics, amber-cyan rarity lighting, state glow observed_ok, transparent background, game asset concept.",
+          "stats": {
+            "size": 5,
+            "mass": 4,
+            "energy": 6,
+            "armor": 6,
+            "sensors": 9,
+            "cargo": 9,
+            "thrust": 7,
+            "crewCapacity": 5,
+            "complexity": 6,
+            "alignment": 9
+          }
+        },
+        "back": {
+          "repoPath": "$HAPA_DESKTOP_ROOT/hapa-open-tasks-node",
+          "nodeType": "Task/Logistics",
+          "runtimeState": "observed_ok",
+          "rooms": [
+            "Dispatch",
+            "Cargo Bay",
+            "Holo Table",
+            "Crew Desk"
+          ],
+          "duties": [
+            "Triage tasks",
+            "Assign crew duty",
+            "Update Kanban",
+            "Close loop"
+          ],
+          "provenanceSummary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits."
+        }
+      },
+      "web": {
+        "assetKey": "falabella",
+        "assetUrl": "/assets/creepycat/models/falabella.glb",
+        "assetBytes": 437256,
+        "accent": "#46F7B1",
+        "secondary": "#7DD3FC",
+        "orbitRadius": 6.16,
+        "orbitSpeed": 0.188,
+        "orbitOffset": 3.78
+      },
+      "stats": {
+        "energy": 6,
+        "armor": 6,
+        "crewCapacity": 5,
+        "mass": 4,
+        "thrust": 7,
+        "complexity": 6
+      },
+      "rooms": [
+        "Dispatch",
+        "Cargo Bay",
+        "Holo Table",
+        "Crew Desk"
+      ],
+      "duties": [
+        "Triage tasks",
+        "Assign crew duty",
+        "Update Kanban",
+        "Close loop"
+      ],
+      "terminalLines": [
+        "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits.",
+        "ship class: Logistics Dispatch Tender",
+        "repo health: dirty_watch / dirty 2",
+        "card: hapa-ship-card-hapa-open-tasks-node"
+      ],
+      "provenance": {
+        "truthStatus": "compiled_from_generated_fleet_runtime_and_cards",
+        "sources": [
+          "fleet_manifest.json",
+          "node_runtime_state.json",
+          "ship_cards_draft.json",
+          "creepycat/manifest.json"
+        ]
+      }
+    },
+    {
+      "id": "hapa-chat-app",
+      "displayName": "hapa-chat-app",
+      "mark": "CA",
+      "nodeType": "Workroom/Chat",
+      "shipClass": "Comms Cruiser",
+      "rarity": "Rare",
+      "status": "active_prototype",
+      "repo": {
+        "path": "$HAPA_DESKTOP_ROOT/hapa-chat-app",
+        "branch": "main",
+        "commit": "cf25c65a0adb",
+        "healthState": "dirty_watch",
+        "dirtyCount": 2,
+        "summary": "Small dirty working tree; safe to inspect, needs owner review before edits."
+      },
+      "runtime": {
+        "overall": "observed_ok",
+        "truthStatus": "live_observation",
+        "confidence": "high",
+        "lastObservedAt": "2026-05-30T21:11:22Z",
+        "summary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits.",
+        "freshness": "fresh"
+      },
+      "card": {
+        "id": "hapa-ship-card-hapa-chat-app",
+        "name": "hapa-chat-app",
+        "front": {
+          "title": "hapa-chat-app",
+          "subtitle": "Comms Cruiser / Workroom/Chat",
+          "badges": [
+            "Rare",
+            "observed_ok",
+            "dirty_watch"
+          ],
+          "artPrompt": "High quality futuristic metallic Hapa ship card for hapa-chat-app, Comms Cruiser / Workroom/Chat, teal-rose rarity lighting, state glow observed_ok, transparent background, game asset concept.",
+          "stats": {
+            "size": 5,
+            "mass": 4,
+            "energy": 6,
+            "armor": 7,
+            "sensors": 9,
+            "cargo": 7,
+            "thrust": 7,
+            "crewCapacity": 10,
+            "complexity": 7,
+            "alignment": 9
+          }
+        },
+        "back": {
+          "repoPath": "$HAPA_DESKTOP_ROOT/hapa-chat-app",
+          "nodeType": "Workroom/Chat",
+          "runtimeState": "observed_ok",
+          "rooms": [
+            "Comms",
+            "Crew Quarters",
+            "Asset Bay",
+            "Replay Room"
+          ],
+          "duties": [
+            "Open workroom",
+            "Agent visit",
+            "Transcript review",
+            "Worker job dispatch"
+          ],
+          "provenanceSummary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits."
+        }
+      },
+      "web": {
+        "assetKey": "aquila",
+        "assetUrl": "/assets/creepycat/models/aquila.glb",
+        "assetBytes": 1488792,
+        "accent": "#46F7B1",
+        "secondary": "#7DD3FC",
+        "orbitRadius": 6.58,
+        "orbitSpeed": 0.188,
+        "orbitOffset": 4.41
+      },
+      "stats": {
+        "energy": 6,
+        "armor": 7,
+        "crewCapacity": 10,
+        "mass": 4,
+        "thrust": 7,
+        "complexity": 7
+      },
+      "rooms": [
+        "Comms",
+        "Crew Quarters",
+        "Asset Bay",
+        "Replay Room"
+      ],
+      "duties": [
+        "Open workroom",
+        "Agent visit",
+        "Transcript review",
+        "Worker job dispatch"
+      ],
+      "terminalLines": [
+        "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits.",
+        "ship class: Comms Cruiser",
+        "repo health: dirty_watch / dirty 2",
+        "card: hapa-ship-card-hapa-chat-app"
+      ],
+      "provenance": {
+        "truthStatus": "compiled_from_generated_fleet_runtime_and_cards",
+        "sources": [
+          "fleet_manifest.json",
+          "node_runtime_state.json",
+          "ship_cards_draft.json",
+          "creepycat/manifest.json"
+        ]
+      }
+    },
+    {
+      "id": "hapa-janus-world-node",
+      "displayName": "hapa-janus-world-node",
+      "mark": "JWN",
+      "nodeType": "World/Event Kernel",
+      "shipClass": "World Truth Kernel",
+      "rarity": "Epic",
+      "status": "active_prototype",
+      "repo": {
+        "path": "$HAPA_DESKTOP_ROOT/hapa-janus-world-node",
+        "branch": "main",
+        "commit": "5332a50cf863",
+        "healthState": "dirty_watch",
+        "dirtyCount": 2,
+        "summary": "Small dirty working tree; safe to inspect, needs owner review before edits."
+      },
+      "runtime": {
+        "overall": "observed_ok",
+        "truthStatus": "live_observation",
+        "confidence": "high",
+        "lastObservedAt": "2026-05-30T21:11:22Z",
+        "summary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits.",
+        "freshness": "fresh"
+      },
+      "card": {
+        "id": "hapa-ship-card-hapa-janus-world-node",
+        "name": "hapa-janus-world-node",
+        "front": {
+          "title": "hapa-janus-world-node",
+          "subtitle": "World Truth Kernel / World/Event Kernel",
+          "badges": [
+            "Epic",
+            "observed_ok",
+            "dirty_watch"
+          ],
+          "artPrompt": "High quality futuristic metallic Hapa ship card for hapa-janus-world-node, World Truth Kernel / World/Event Kernel, white-cyan rarity lighting, state glow observed_ok, transparent background, game asset concept.",
+          "stats": {
+            "size": 6,
+            "mass": 6,
+            "energy": 7,
+            "armor": 9,
+            "sensors": 10,
+            "cargo": 8,
+            "thrust": 4,
+            "crewCapacity": 6,
+            "complexity": 7,
+            "alignment": 10
+          }
+        },
+        "back": {
+          "repoPath": "$HAPA_DESKTOP_ROOT/hapa-janus-world-node",
+          "nodeType": "World/Event Kernel",
+          "runtimeState": "observed_ok",
+          "rooms": [
+            "Event Core",
+            "Replay Room",
+            "Holo Table",
+            "Fork Lab"
+          ],
+          "duties": [
+            "Append event",
+            "Derive snapshot",
+            "Replay command",
+            "Compare state"
+          ],
+          "provenanceSummary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits."
+        }
+      },
+      "web": {
+        "assetKey": "biodome",
+        "assetUrl": "/assets/creepycat/models/biodome.glb",
+        "assetBytes": 291580,
+        "accent": "#FF4ADD",
+        "secondary": "#35E7FF",
+        "orbitRadius": 7.24,
+        "orbitSpeed": 0.146,
+        "orbitOffset": 5.04
+      },
+      "stats": {
+        "energy": 7,
+        "armor": 9,
+        "crewCapacity": 6,
+        "mass": 6,
+        "thrust": 4,
+        "complexity": 7
+      },
+      "rooms": [
+        "Event Core",
+        "Replay Room",
+        "Holo Table",
+        "Fork Lab"
+      ],
+      "duties": [
+        "Append event",
+        "Derive snapshot",
+        "Replay command",
+        "Compare state"
+      ],
+      "terminalLines": [
+        "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits.",
+        "ship class: World Truth Kernel",
+        "repo health: dirty_watch / dirty 2",
+        "card: hapa-ship-card-hapa-janus-world-node"
+      ],
+      "provenance": {
+        "truthStatus": "compiled_from_generated_fleet_runtime_and_cards",
+        "sources": [
+          "fleet_manifest.json",
+          "node_runtime_state.json",
+          "ship_cards_draft.json",
+          "creepycat/manifest.json"
+        ]
+      }
+    },
+    {
+      "id": "hapa-lance-node",
+      "displayName": "hapa-lance-node",
+      "mark": "LN",
+      "nodeType": "Archive/Wiki/Search",
+      "shipClass": "Sensor Archive Lance",
+      "rarity": "Epic",
+      "status": "active",
+      "repo": {
+        "path": "$HAPA_DESKTOP_ROOT/hapa-lance-node",
+        "branch": "main",
+        "commit": "7841be15e2ea",
+        "healthState": "clean",
+        "dirtyCount": 0,
+        "summary": "Git work tree is clean."
+      },
+      "runtime": {
+        "overall": "observed_ok",
+        "truthStatus": "live_observation",
+        "confidence": "high",
+        "lastObservedAt": "2026-05-30T21:11:22Z",
+        "summary": "Current git observation: work tree is clean.",
+        "freshness": "fresh"
+      },
+      "card": {
+        "id": "hapa-ship-card-hapa-lance-node",
+        "name": "hapa-lance-node",
+        "front": {
+          "title": "hapa-lance-node",
+          "subtitle": "Sensor Archive Lance / Archive/Wiki/Search",
+          "badges": [
+            "Epic",
+            "observed_ok",
+            "clean"
+          ],
+          "artPrompt": "High quality futuristic metallic Hapa ship card for hapa-lance-node, Sensor Archive Lance / Archive/Wiki/Search, indigo-cyan rarity lighting, state glow observed_ok, transparent background, game asset concept.",
+          "stats": {
+            "size": 9,
+            "mass": 8,
+            "energy": 6,
+            "armor": 10,
+            "sensors": 10,
+            "cargo": 10,
+            "thrust": 3,
+            "crewCapacity": 7,
+            "complexity": 6,
+            "alignment": 10
+          }
+        },
+        "back": {
+          "repoPath": "$HAPA_DESKTOP_ROOT/hapa-lance-node",
+          "nodeType": "Archive/Wiki/Search",
+          "runtimeState": "observed_ok",
+          "rooms": [
+            "Sensor Deck",
+            "Archive",
+            "Projection Bay",
+            "Index Lab"
+          ],
+          "duties": [
+            "Rebuild index",
+            "Append records",
+            "Search dataset",
+            "Validate embeddings"
+          ],
+          "provenanceSummary": "Current git observation: work tree is clean."
+        }
+      },
+      "web": {
+        "assetKey": "aquila",
+        "assetUrl": "/assets/creepycat/models/aquila.glb",
+        "assetBytes": 1488792,
+        "accent": "#FF4ADD",
+        "secondary": "#35E7FF",
+        "orbitRadius": 7.26,
+        "orbitSpeed": 0.132,
+        "orbitOffset": 5.67
+      },
+      "stats": {
+        "energy": 6,
+        "armor": 10,
+        "crewCapacity": 7,
+        "mass": 8,
+        "thrust": 3,
+        "complexity": 6
+      },
+      "rooms": [
+        "Sensor Deck",
+        "Archive",
+        "Projection Bay",
+        "Index Lab"
+      ],
+      "duties": [
+        "Rebuild index",
+        "Append records",
+        "Search dataset",
+        "Validate embeddings"
+      ],
+      "terminalLines": [
+        "Current git observation: work tree is clean.",
+        "ship class: Sensor Archive Lance",
+        "repo health: clean / dirty 0",
+        "card: hapa-ship-card-hapa-lance-node"
+      ],
+      "provenance": {
+        "truthStatus": "compiled_from_generated_fleet_runtime_and_cards",
+        "sources": [
+          "fleet_manifest.json",
+          "node_runtime_state.json",
+          "ship_cards_draft.json",
+          "creepycat/manifest.json"
+        ]
+      }
+    }
+  ],
+  "acceptance": {
+    "allGeneratedNodesIncluded": true,
+    "allNodesHaveRuntimeState": true,
+    "allNodesHaveShipCards": true,
+    "allNodesHaveWebAsset": true,
+    "browserMismatchExplicit": true,
+    "publicBrowserCopyExpected": "$HAPA_COMPILER_WORKSPACE/hapa-card-table-prototype/public/assets/generated/phase7_web_companion_data_contract.json",
+    "unityGeneratedCopyExpected": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Data/Generated/phase7_web_companion_data_contract.json"
+  },
+  "safety": {
+    "credentialAccess": false,
+    "liveServiceCalls": false,
+    "datasetWrites": false,
+    "prefabWrites": false,
+    "persistentSceneWrites": false,
+    "canonPromotion": false,
+    "generatedAssetPromotion": false,
+    "physicalPhoneAcceptanceClaimed": false
+  }
+}

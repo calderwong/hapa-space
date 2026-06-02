@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.live_node_service_call_pilot.v0.1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "pilotId",
+    "generatedAt",
+    "truthStatus",
+    "taskId",
+    "target",
+    "authority",
+    "runtimeEvidence",
+    "validation",
+    "sourceAnchors",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.live_node_service_call_pilot.v0.1"
+    },
+    "pilotId": {
+      "type": "string"
+    },
+    "generatedAt": {
+      "type": "string"
+    },
+    "truthStatus": {
+      "const": "live_node_service_call_pilot"
+    },
+    "taskId": {
+      "const": "phase4b-live-node-service-call-pilot"
+    },
+    "target": {
+      "type": "object"
+    },
+    "authority": {
+      "type": "object"
+    },
+    "runtimeEvidence": {
+      "type": "object"
+    },
+    "validation": {
+      "type": "object"
+    },
+    "sourceAnchors": {
+      "type": "array"
+    },
+    "safety": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

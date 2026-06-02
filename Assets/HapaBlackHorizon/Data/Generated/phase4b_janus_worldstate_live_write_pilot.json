@@ -1,0 +1,255 @@
+{
+  "schemaVersion": "hapa.black_horizon.janus_worldstate_live_write_pilot.v0.1",
+  "pilotId": "black-horizon-phase4b-janus-worldstate-live-write-pilot-v1",
+  "generatedAt": "2026-05-31T08:42:22Z",
+  "truthStatus": "live_janus_worldstate_write_readback",
+  "taskId": "phase4b-janus-worldstate-live-write-pilot",
+  "summary": {
+    "targetNode": "hapa-janus-world-node",
+    "commandType": "resource.minted",
+    "writeSucceeded": true,
+    "readbackEventFound": true,
+    "stateResourceFound": true,
+    "datasetWritesMade": 1,
+    "authorizationHeadersSent": 5,
+    "credentialFilesRead": 1,
+    "rawCredentialValuesEmitted": 0,
+    "rollbackManifestCreated": true,
+    "rollbackBackupCreated": true
+  },
+  "target": {
+    "system": "hapa-janus-world-node",
+    "repoPath": "$HAPA_DESKTOP_ROOT/hapa-janus-world-node",
+    "databasePath": "$HAPA_DESKTOP_ROOT/hapa-janus-world-node/data/hapa_janus_world_node.sqlite3",
+    "writeSurface": "FastAPI TestClient against the local Janus app and local SQLite store.",
+    "externalNetworkCalls": 0
+  },
+  "authority": {
+    "grantId": "human-authorization-grant-2026-05-31",
+    "grantPath": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
+    "credentialProfile": "janus-local-worldstate-writer",
+    "credentialSource": "local Janus token file",
+    "credentialSecretValueLoaded": true,
+    "credentialSecretValueStored": false,
+    "credentialFilePathStored": false,
+    "rawCredentialValuesEmitted": 0,
+    "authorizationHeaderValuesStored": false,
+    "operationLedgerPath": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_authority_operation_ledger.json",
+    "redactionHarnessPath": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_secret_profile_redaction_harness.json"
+  },
+  "command": {
+    "command_id": "janus-live-write-proof-8c74604f4e3d75d6",
+    "ts": 1780216942304,
+    "actor": {
+      "kind": "agent",
+      "id": "Overwatch"
+    },
+    "type": "resource.minted",
+    "data": {
+      "resource_id": "authority-proof",
+      "label": "Authority Proof",
+      "quantity": 1,
+      "source": "phase4b-janus-worldstate-live-write-pilot",
+      "truthStatus": "live_write_verified",
+      "taskId": "phase4b-janus-worldstate-live-write-pilot",
+      "operationId": "authop-janus-live-write-eca997874f73a1c4",
+      "grantId": "human-authorization-grant-2026-05-31",
+      "pilot": "janus-worldstate-live-write-readback",
+      "rollbackManifest": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-janus-worldstate-live-write-pilot/rollback_manifest.json",
+      "sourceRefs": {
+        "janusBridge": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/janus_world_state_bridge.json",
+        "humanGrant": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
+        "authorityLedger": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_authority_operation_ledger.json"
+      }
+    }
+  },
+  "liveWriteResult": {
+    "afterEventCount": 1,
+    "afterLatestSeq": 1,
+    "authorizationHeadersSent": 5,
+    "beforeEventCount": 0,
+    "beforeLatestSeq": 0,
+    "commandId": "janus-live-write-proof-8c74604f4e3d75d6",
+    "commandType": "resource.minted",
+    "credentialFileRead": 1,
+    "credentialSecretLoadedForHeader": true,
+    "credentialSecretValueStored": false,
+    "eventIdHash": "aa087457715e97d0c4555bc318c7b075a8195700dcbb49dd38983a10aca3fe52",
+    "eventSeq": 1,
+    "eventType": "resource.minted",
+    "ok": true,
+    "operationId": "authop-janus-live-write-eca997874f73a1c4",
+    "rawCredentialValuesEmitted": 0,
+    "readbackEventFound": true,
+    "stateResourceFound": true,
+    "stateResourceHash": "45d59e9cdfb70f6603d06fcb09efb95667b5729ba13d71d9a8c2fb657007186f",
+    "status": "succeeded",
+    "storagePolicy": "Default local Janus SQLite store; rollback backup was created by caller before write.",
+    "tokenSource": "janus_local_token_file",
+    "writeSkippedAlreadyPresent": false
+  },
+  "operationRecord": {
+    "operationId": "authop-janus-live-write-eca997874f73a1c4",
+    "grantId": "human-authorization-grant-2026-05-31",
+    "taskId": "phase4b-janus-worldstate-live-write-pilot",
+    "targetClass": "dataset_write",
+    "targetRef": "hapa-janus-world-node:local_sqlite_world_state",
+    "mode": "live_write",
+    "result": "succeeded",
+    "resultSummary": "One Janus world-state command was written and read back from the local Janus world node.",
+    "actor": "Overwatch",
+    "evidenceLinks": [
+      {
+        "label": "Pilot JSON",
+        "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_janus_worldstate_live_write_pilot.json"
+      },
+      {
+        "label": "Rollback manifest",
+        "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-janus-worldstate-live-write-pilot/rollback_manifest.json"
+      },
+      {
+        "label": "Human authorization grant",
+        "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md"
+      }
+    ],
+    "rollback": {
+      "required": true,
+      "status": "rollback_available",
+      "manifestPath": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-janus-worldstate-live-write-pilot/rollback_manifest.json",
+      "backupPath": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-janus-worldstate-live-write-pilot/janus-worldstate-before-authop-janus-live-write-eca997874f73a1c4.sqlite3"
+    },
+    "redactionProof": {
+      "secretValuesStored": 0,
+      "rawCredentialValuesEmitted": 0,
+      "credentialProfileReferenceOnly": true,
+      "redactionHarnessPath": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_secret_profile_redaction_harness.json"
+    },
+    "authorityBoundary": {
+      "credentialFilesRead": 1,
+      "authorizationHeadersSent": 5,
+      "liveServiceCallsMade": 0,
+      "datasetWritesMade": 1,
+      "prefabWritesMade": 0,
+      "persistentSceneWritesMade": 0,
+      "canonPromotionsMade": 0,
+      "generatedAssetPromotionsMade": 0
+    }
+  },
+  "rollback": {
+    "rollbackId": "rollback-phase4b-janus-worldstate-live-write-pilot-32fd33c321aa3f26",
+    "taskId": "phase4b-janus-worldstate-live-write-pilot",
+    "createdAt": "2026-05-31T08:42:22Z",
+    "createdBeforeWrite": true,
+    "target": {
+      "system": "hapa-janus-world-node",
+      "dataset": "local_sqlite_world_state",
+      "databasePath": "$HAPA_DESKTOP_ROOT/hapa-janus-world-node/data/hapa_janus_world_node.sqlite3"
+    },
+    "backup": {
+      "created": true,
+      "createdAt": "2026-05-31T08:42:22Z",
+      "sourcePath": "$HAPA_DESKTOP_ROOT/hapa-janus-world-node/data/hapa_janus_world_node.sqlite3",
+      "backupPath": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-janus-worldstate-live-write-pilot/janus-worldstate-before-authop-janus-live-write-eca997874f73a1c4.sqlite3",
+      "backupSha256": "08abe9a79e97bd9ef1eccb557c0ec90fc34083c5f70db477bdb11b5c6bde6420",
+      "sourceSha256BeforeWrite": "db290b0d7f1b4a78ae7e6c1ab2034bb66f68d4c605cf4676cac2540335f662bc"
+    },
+    "plannedWrite": {
+      "commandId": "janus-live-write-proof-8c74604f4e3d75d6",
+      "commandType": "resource.minted",
+      "operationId": "authop-janus-live-write-eca997874f73a1c4",
+      "secretValuesStored": 0
+    },
+    "restorePlan": [
+      "Stop any Janus process using the local SQLite database.",
+      "Copy the backup database over the target database path.",
+      "Restart/read the Janus state and verify the pilot command id is absent."
+    ],
+    "appendOnlyAlternative": "If DB restore is inappropriate, append a future compensating world event that marks this pilot command superseded; do not delete audit evidence silently.",
+    "status": "rollback_available",
+    "completedAt": "2026-05-31T08:42:22Z",
+    "writeResult": {
+      "status": "succeeded",
+      "eventSeq": 1,
+      "eventIdHash": "aa087457715e97d0c4555bc318c7b075a8195700dcbb49dd38983a10aca3fe52",
+      "readbackVerified": true,
+      "stateVerified": true
+    }
+  },
+  "validation": {
+    "janusRepoPresent": true,
+    "janusVenvPresent": true,
+    "rollbackManifestCreatedBeforeWrite": true,
+    "rollbackBackupCreatedBeforeWrite": true,
+    "writeAttempted": true,
+    "writeSucceeded": true,
+    "readbackEventFound": true,
+    "stateResourceFound": true,
+    "eventSeqRecorded": true,
+    "operationRecordComplete": true,
+    "rawCredentialValuesEmitted": 0,
+    "credentialSecretValueStored": false,
+    "authorizationHeaderValuesStored": false,
+    "externalNetworkCalls": 0,
+    "datasetWritesMade": 1,
+    "prefabWritesMade": 0,
+    "persistentSceneWritesMade": 0,
+    "canonPromotionsMade": 0,
+    "generatedAssetPromotionsMade": 0,
+    "failures": []
+  },
+  "sourceAnchors": [
+    {
+      "label": "Human authorization grant",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
+      "exists": true,
+      "purpose": "Authorizes scoped live writes with audit, redaction, rollback, and verification.",
+      "sha256": "569c076feb7634edfdde8e2b5bd51a8f4bdcec4382eab00a09f3cd104d59c325"
+    },
+    {
+      "label": "Authority operation ledger",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_authority_operation_ledger.json",
+      "exists": true,
+      "purpose": "Defines required privileged operation fields.",
+      "sha256": "0b9be7496cbfc8b0605a1435e4f5dcfb136edca1515c3814b6110667938dea31"
+    },
+    {
+      "label": "Secret redaction harness",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_secret_profile_redaction_harness.json",
+      "exists": true,
+      "purpose": "Provides redaction patterns and credential-profile conventions.",
+      "sha256": "e8efcadb638ee948193019c839a6067823eb24014d1f6e83cd8cee39da850665"
+    },
+    {
+      "label": "Janus world-state bridge",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/janus_world_state_bridge.json",
+      "exists": true,
+      "purpose": "Provides the generated proposal-world-state command vocabulary.",
+      "sha256": "dfac521605d2106e93fa248c42142e6deb41e7f4773e894ffb58af4cf3869a13"
+    },
+    {
+      "label": "Janus read-only handshake",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/janus_readonly_handshake.json",
+      "exists": true,
+      "purpose": "Provides Janus endpoint and temp TestClient proof.",
+      "sha256": "d9eaf46405f6f14f45493e8e99603bc25b0248c202f023b11ab75b7145810285"
+    },
+    {
+      "label": "Phase 4B authority architecture pass",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4B_AUTHORITY_ARCHITECTURE_PASS_2026-05-31.md",
+      "exists": true,
+      "purpose": "Defines this authority-aware implementation pass.",
+      "sha256": "6f2170795e780050586f7fa6646ed7d2d081df0fc9e67d9f3cb35d12bd77e54f"
+    }
+  ],
+  "safety": {
+    "rawSecretsStored": 0,
+    "authorizationHeaderValuesStored": 0,
+    "externalNetworkCalls": 0,
+    "destructiveCleanup": 0,
+    "prefabWrites": 0,
+    "persistentSceneWrites": 0,
+    "canonPromotions": 0,
+    "generatedAssetPromotions": 0,
+    "rollbackAvailable": true
+  }
+}

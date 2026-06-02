@@ -1,0 +1,292 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hapa.local/schemas/black-horizon/ship_card_definition.schema.json",
+  "title": "Hapa Ship Card Definition Manifest",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "manifestRef",
+    "cards"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "0.1.0"
+    },
+    "generatedAt": {
+      "type": "string"
+    },
+    "manifestRef": {
+      "type": "object",
+      "required": [
+        "manifestId",
+        "manifestHash"
+      ],
+      "properties": {
+        "manifestId": {
+          "type": "string"
+        },
+        "manifestHash": {
+          "type": "string"
+        },
+        "runtimeStateId": {
+          "type": "string"
+        },
+        "runtimeStateHash": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "cards": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/shipCard"
+      }
+    }
+  },
+  "$defs": {
+    "shipCard": {
+      "type": "object",
+      "required": [
+        "id",
+        "nodeId",
+        "cardName",
+        "rarity",
+        "shipClass",
+        "front",
+        "back",
+        "game",
+        "provenance"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "nodeId": {
+          "type": "string"
+        },
+        "cardName": {
+          "type": "string"
+        },
+        "rarity": {
+          "type": "string"
+        },
+        "shipClass": {
+          "type": "string"
+        },
+        "front": {
+          "$ref": "#/$defs/cardFront"
+        },
+        "back": {
+          "$ref": "#/$defs/cardBack"
+        },
+        "game": {
+          "$ref": "#/$defs/gameFields"
+        },
+        "provenance": {
+          "$ref": "#/$defs/provenance"
+        }
+      },
+      "additionalProperties": false
+    },
+    "cardFront": {
+      "type": "object",
+      "required": [
+        "title",
+        "subtitle",
+        "badges",
+        "artPrompt",
+        "stats"
+      ],
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "subtitle": {
+          "type": "string"
+        },
+        "badges": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "artPrompt": {
+          "type": "string"
+        },
+        "stats": {
+          "type": "object"
+        }
+      },
+      "additionalProperties": false
+    },
+    "cardBack": {
+      "type": "object",
+      "required": [
+        "repoPath",
+        "nodeType",
+        "runtimeState",
+        "rooms",
+        "duties",
+        "provenanceSummary"
+      ],
+      "properties": {
+        "repoPath": {
+          "type": "string"
+        },
+        "nodeType": {
+          "type": "string"
+        },
+        "runtimeState": {
+          "type": "string"
+        },
+        "rooms": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "duties": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "provenanceSummary": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "gameFields": {
+      "type": "object",
+      "required": [
+        "unitStats",
+        "statProfile",
+        "orbit",
+        "effects"
+      ],
+      "properties": {
+        "unitStats": {
+          "type": "object"
+        },
+        "statProfile": {
+          "type": "object",
+          "required": [
+            "version",
+            "roleProfile",
+            "sourceSnapshotId",
+            "sourceBasis",
+            "roleBaseStats",
+            "signals",
+            "thresholds",
+            "focusStats",
+            "unitStats",
+            "provenance"
+          ],
+          "properties": {
+            "version": {
+              "type": "string"
+            },
+            "roleProfile": {
+              "type": "string"
+            },
+            "sourceSnapshotId": {
+              "type": "string"
+            },
+            "sourceBasis": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "roleBaseStats": {
+              "type": "object"
+            },
+            "signals": {
+              "type": "object"
+            },
+            "thresholds": {
+              "type": "object"
+            },
+            "focusStats": {
+              "type": "object"
+            },
+            "unitStats": {
+              "type": "object"
+            },
+            "provenance": {
+              "type": "array"
+            }
+          },
+          "additionalProperties": false
+        },
+        "orbit": {
+          "type": "object"
+        },
+        "effects": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/gameEffect"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "gameEffect": {
+      "type": "object",
+      "required": [
+        "trigger",
+        "text",
+        "safety"
+      ],
+      "properties": {
+        "trigger": {
+          "type": "string"
+        },
+        "text": {
+          "type": "string"
+        },
+        "safety": {
+          "type": "string",
+          "enum": [
+            "read_only",
+            "proposal_only",
+            "requires_confirmation",
+            "forbidden"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "truthStatus",
+        "manifestHash",
+        "sources"
+      ],
+      "properties": {
+        "truthStatus": {
+          "type": "string"
+        },
+        "manifestHash": {
+          "type": "string"
+        },
+        "runtimeStateHash": {
+          "type": "string"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

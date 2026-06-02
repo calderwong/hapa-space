@@ -1,0 +1,1946 @@
+{
+  "schemaVersion": "hapa.black_horizon.phase4_repo_to_ship_rulebook.v0.1",
+  "generatedAt": "2026-05-31T07:43:50Z",
+  "rulebookId": "phase4-repo-to-ship-rulebook-v1-0b3dcb160cd8640c",
+  "truthStatus": "deterministic_rulebook_review_ready",
+  "source": {
+    "producer": "hapa-fleet-compiler/generate_phase4_repo_to_ship_rulebook_v1.py",
+    "anchors": [
+      {
+        "id": "fleet_manifest",
+        "kind": "generated_runtime_source",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/fleet_manifest.json",
+        "sha256": "5b662bbf4e34afe2a388942fc80b2a5227941de520b1eaf299803d362e541c23",
+        "use": "Current 10-node fleet, ship class, rarity, stats, rooms, duties, visual hints, and repo health."
+      },
+      {
+        "id": "ship_cards_draft",
+        "kind": "generated_card_source",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/ship_cards_draft.json",
+        "sha256": "59cb1267cdceab10f9b074a3b26755c7db3646c015fcee64214d17f0dc28f561",
+        "use": "Draft Hapa Ship Cards and card game surfaces."
+      },
+      {
+        "id": "node_metrics_snapshot",
+        "kind": "verified_local_repo_metrics",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_metrics_snapshot.json",
+        "sha256": "98b94e21a635e816be92aa01d83af66a1000cae8e2a3d4830ba67cffc6b12f30",
+        "use": "File counts, bytes, docs, tests, source-like files, package scripts, and dependencies."
+      },
+      {
+        "id": "node_runtime_state",
+        "kind": "read_only_runtime_observation",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json",
+        "sha256": "857066ec41475373a36dda4c004b83230cb68972663455249901c63eac3c8378",
+        "use": "Refresh status, live-state observations, and safe duty cards."
+      },
+      {
+        "id": "room_panel_contract",
+        "kind": "generated_interior_contract",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase3b_ship_interior_capability_panels_v2.json",
+        "sha256": "c821fac3a1dce9889be56daf013410c67365f75da1ef98efaa29eed837c053b9",
+        "use": "Room, panel, socket, and truth-lane contract for walkable ship interiors."
+      },
+      {
+        "id": "crew_duty_replay",
+        "kind": "visual_only_crew_contract",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json",
+        "sha256": "c1a1256b9cb237e485fb456177b2209b9bae4095b699a69d16af540450c1ef85",
+        "use": "Crew seats, duties, and replay intents."
+      },
+      {
+        "id": "orbit_epic_clock",
+        "kind": "overwatch_clock_projection",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/orbit_epic_clock.json",
+        "sha256": "22189a3540d33fd1bc986663b89cced4a4bf9da1baee8b5d235e76232116472d",
+        "use": "Orbit/epic clock projection from board/task state."
+      },
+      {
+        "id": "compile_fleet",
+        "kind": "deterministic_rule_source",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/compile_fleet.py",
+        "sha256": "05a57f24dd05bd4464470ae59e6dc06fc452f1c4ab3af2bd47210dbb4e0eed05",
+        "use": "Source code for role base stats, thresholds, and repo-to-ship stat derivation."
+      }
+    ]
+  },
+  "summary": {
+    "nodeCount": 10,
+    "cardCount": 10,
+    "shipClassCount": 10,
+    "rarityCount": 3,
+    "deterministicRuleCount": 10,
+    "focusStatCount": 5,
+    "coveredNodeCount": 10,
+    "coveredCardCount": 10,
+    "statProfileVersionCount": 1,
+    "orbitPhaseDegrees": 64.29,
+    "activeFleetManifestReplacement": false
+  },
+  "operatorCheatsheet": [
+    "Repo identity decides the ship/card identity.",
+    "Node type decides ship class, hull silhouette, rooms, panels, sockets, and duty surfaces.",
+    "Rarity decides material, card case, neon accent, and visual priority.",
+    "Mass follows role base plus file-count scale.",
+    "Energy follows role reactor plus scripts/dependencies, with a missing-repo penalty.",
+    "Armor follows role plating plus test-like files and clean-repo confidence.",
+    "Crew capacity follows role seats plus room/script thresholds.",
+    "Duty pressure follows dirty severity plus duty/script thresholds.",
+    "Orbit state follows Overwatch task/event projection, not human calendar time."
+  ],
+  "deterministicRules": [
+    {
+      "id": "rule-identity",
+      "label": "Repository identity becomes ship identity",
+      "classification": "verified_repo_fact_then_stable_projection",
+      "sourceRefs": [
+        "fleet_manifest",
+        "ship_cards_draft",
+        "node_metrics_snapshot",
+        "compile_fleet"
+      ],
+      "inputs": [
+        "node.id",
+        "displayName",
+        "repoPath",
+        "branch",
+        "commit",
+        "card.id"
+      ],
+      "output": "A stable Hapa Ship id, card id, visible name, and source provenance block.",
+      "operatorExplanation": "If the repository id changes, the ship id changes. If only repo metrics change, the same ship is re-tuned rather than replaced."
+    },
+    {
+      "id": "rule-ship-class",
+      "label": "Node type becomes ship class and hull silhouette",
+      "classification": "inferred_game_role_from_node_map_and_design_pass",
+      "sourceRefs": [
+        "fleet_manifest",
+        "compile_fleet",
+        "room_panel_contract"
+      ],
+      "inputs": [
+        "nodeType",
+        "catalogEvidence",
+        "visual.prefabHint",
+        "visual.kitFamily"
+      ],
+      "output": "Ship class, prefab hint, kit family, core rooms, room panels, and control sockets.",
+      "operatorExplanation": "The role of the node decides whether it reads as a carrier, archive ark, picket, shipyard, cruiser, or vault ship."
+    },
+    {
+      "id": "rule-rarity",
+      "label": "Strategic importance becomes rarity material",
+      "classification": "inferred_game_role_from_design_pass",
+      "sourceRefs": [
+        "fleet_manifest",
+        "ship_cards_draft",
+        "compile_fleet"
+      ],
+      "inputs": [
+        "rarity",
+        "nodeType",
+        "shipClass",
+        "visual.palette"
+      ],
+      "output": "Card case, metal finish, neon accent, and readability priority.",
+      "operatorExplanation": "Rarity is not monetization. It tells the player which ecosystem assets are identity anchors, specialists, or support craft."
+    },
+    {
+      "id": "rule-mass",
+      "label": "Repository scale becomes mass",
+      "classification": "verified_repo_metrics_plus_deterministic_threshold",
+      "sourceRefs": [
+        "node_metrics_snapshot",
+        "fleet_manifest",
+        "compile_fleet"
+      ],
+      "inputs": [
+        "roleBase.mass",
+        "roleBase.size",
+        "fileCount",
+        "fileScale"
+      ],
+      "thresholds": {
+        "fileScale": [
+          20,
+          50,
+          100,
+          500,
+          1000,
+          5000,
+          50000,
+          200000
+        ]
+      },
+      "formula": "mass = clamp(round((roleBase.mass + max(roleBase.size, 2 + fileScale)) / 2))",
+      "output": "Heavier repositories become visually larger/slower spacecraft.",
+      "operatorExplanation": "Mass should feel like maintenance gravity: more files and a bigger role profile make the ship physically weightier."
+    },
+    {
+      "id": "rule-energy",
+      "label": "Executable complexity becomes energy",
+      "classification": "verified_repo_metrics_plus_deterministic_threshold",
+      "sourceRefs": [
+        "node_metrics_snapshot",
+        "fleet_manifest",
+        "compile_fleet"
+      ],
+      "inputs": [
+        "roleBase.energy",
+        "packageScriptCount",
+        "dependencyCount",
+        "repoHealth.state"
+      ],
+      "thresholds": {
+        "packageScale": [
+          1,
+          8,
+          20,
+          50
+        ]
+      },
+      "formula": "energy = clamp(roleBase.energy + packageScale - missingRepoPenalty)",
+      "output": "More scripts/dependencies produce stronger reactors, brighter panels, and more active systems.",
+      "operatorExplanation": "Energy is the ship's operational appetite, not a claim that the service is healthy."
+    },
+    {
+      "id": "rule-armor",
+      "label": "Tests and repo confidence become armor",
+      "classification": "verified_repo_metrics_plus_deterministic_threshold",
+      "sourceRefs": [
+        "node_metrics_snapshot",
+        "fleet_manifest",
+        "compile_fleet"
+      ],
+      "inputs": [
+        "roleBase.armor",
+        "testLikeFileCount",
+        "repoHealth.state"
+      ],
+      "thresholds": {
+        "testScale": [
+          2,
+          10,
+          50
+        ]
+      },
+      "formula": "armor = clamp(roleBase.armor + testScale + cleanRepoBonus)",
+      "output": "Better-tested or inherently protective nodes get reinforced plating and stronger card frames.",
+      "operatorExplanation": "Armor is confidence and protection. Dirty worktrees reduce alignment elsewhere, but tests can still make a ship sturdy."
+    },
+    {
+      "id": "rule-crew-capacity",
+      "label": "Rooms and scripts become crew capacity",
+      "classification": "verified_repo_metrics_plus_deterministic_threshold",
+      "sourceRefs": [
+        "fleet_manifest",
+        "node_metrics_snapshot",
+        "crew_duty_replay",
+        "compile_fleet"
+      ],
+      "inputs": [
+        "roleBase.crewCapacity",
+        "roomCount",
+        "packageScriptCount"
+      ],
+      "thresholds": {
+        "roomCount": [
+          4,
+          6
+        ],
+        "scriptCount": [
+          4,
+          10
+        ]
+      },
+      "formula": "crewCapacity = clamp(roleBase.crewCapacity + roomThresholds + scriptThresholds)",
+      "output": "The number of avatar/agent/cron seats the ship can plausibly host.",
+      "operatorExplanation": "A node with more surfaces for work and more commands to run can justify a larger crew."
+    },
+    {
+      "id": "rule-duty-pressure",
+      "label": "Dirty state and duties become duty pressure",
+      "classification": "verified_repo_state_plus_deterministic_threshold",
+      "sourceRefs": [
+        "fleet_manifest",
+        "node_runtime_state",
+        "crew_duty_replay",
+        "compile_fleet"
+      ],
+      "inputs": [
+        "repoHealth.severity",
+        "dutyCount",
+        "packageScriptCount"
+      ],
+      "thresholds": {
+        "dutyCount": [
+          3,
+          5
+        ],
+        "scriptCount": [
+          4,
+          10
+        ]
+      },
+      "formula": "dutyPressure = clamp(repoHealth.severity + dutyThresholds + scriptThresholds)",
+      "output": "Maintenance pressure shown as crew duties, warning states, and promotion caution.",
+      "operatorExplanation": "Duty pressure is the operator attention meter. It helps decide what the crew should do before the ship is promoted."
+    },
+    {
+      "id": "rule-rooms-panels-sockets",
+      "label": "Capabilities become walkable rooms and sockets",
+      "classification": "generated_proposal_mirrors_verified_runtime_sources",
+      "sourceRefs": [
+        "room_panel_contract",
+        "crew_duty_replay",
+        "node_runtime_state"
+      ],
+      "inputs": [
+        "rooms",
+        "duties",
+        "capabilityTags",
+        "runtime observations"
+      ],
+      "output": "Readable rooms, source/runtime/proposal/safety panels, duty sockets, card sockets, and phone command sockets.",
+      "operatorExplanation": "Rooms are the human/agent interface to the node; sockets show what cards can be safely staged there."
+    },
+    {
+      "id": "rule-orbit-clock",
+      "label": "Board progression becomes orbit position",
+      "classification": "verified_overwatch_projection",
+      "sourceRefs": [
+        "orbit_epic_clock"
+      ],
+      "inputs": [
+        "taskCounts",
+        "eventCount",
+        "phaseDegrees",
+        "timeDilationMultiplier"
+      ],
+      "output": "Orbit lane, phase, clock marks, and time-dilation language for match or roadmap progress.",
+      "operatorExplanation": "The black-hole orbit is the project clock: work state moves the world forward without pretending it is Earth time."
+    }
+  ],
+  "nodeRuleApplications": [
+    {
+      "nodeId": "hapa-dev-proto",
+      "displayName": "hapa-dev-proto",
+      "repoPath": "$HAPA_DESKTOP_ROOT/hapa-dev-proto",
+      "nodeType": "Command/App Hub",
+      "shipClass": "Command Carrier",
+      "rarity": "Legendary",
+      "cardId": "hapa-ship-card-hapa-dev-proto",
+      "cardName": "hapa-dev-proto",
+      "statProfileVersion": "repo-to-ship-stat-tuning-v1",
+      "shipClassRule": {
+        "prefabHint": "command_carrier",
+        "kitFamily": "station_carrier",
+        "palette": "gold-cyan",
+        "hullGuidance": "Command Carrier should read as command_carrier using station_carrier modules."
+      },
+      "rarityMaterial": {
+        "material": "brushed gold alloy with cyan glass channels",
+        "case": "legendary-command-case",
+        "neon": "#F2C14E/#5EE9FF",
+        "stateRead": "high-authority, high-complexity node; use as a visual anchor."
+      },
+      "focusStats": {
+        "mass": {
+          "value": 8,
+          "bucket": "high",
+          "basis": "Role hull mass averaged with file-count scale.",
+          "inputs": [
+            "roleBase.mass",
+            "roleBase.size",
+            "fileCount",
+            "fileScale"
+          ]
+        },
+        "energy": {
+          "value": 10,
+          "bucket": "elite",
+          "basis": "Role reactor profile plus package/script complexity; missing repos lose one point.",
+          "inputs": [
+            "roleBase.energy",
+            "packageScriptCount",
+            "dependencyCount",
+            "repoHealth.state"
+          ]
+        },
+        "armor": {
+          "value": 10,
+          "bucket": "elite",
+          "basis": "Role armor plus test-like files and clean work-tree confidence.",
+          "inputs": [
+            "roleBase.armor",
+            "testLikeFileCount",
+            "repoHealth.state"
+          ]
+        },
+        "crewCapacity": {
+          "value": 10,
+          "bucket": "elite",
+          "basis": "Role crew profile plus room count and script count.",
+          "inputs": [
+            "roleBase.crewCapacity",
+            "roomCount",
+            "packageScriptCount"
+          ]
+        },
+        "dutyPressure": {
+          "value": 6,
+          "bucket": "medium",
+          "basis": "How much operator attention the ship wants before promotion.",
+          "inputs": [
+            "repoHealth.severity",
+            "dutyCount",
+            "packageScriptCount"
+          ]
+        }
+      },
+      "unitStats": {
+        "size": 8,
+        "mass": 8,
+        "energy": 10,
+        "armor": 10,
+        "sensors": 10,
+        "cargo": 10,
+        "thrust": 3,
+        "crewCapacity": 10,
+        "complexity": 10,
+        "alignment": 8
+      },
+      "thresholdSignals": {
+        "signals": {
+          "fileCount": 6928,
+          "byteCount": 111651041,
+          "markdownFileCount": 143,
+          "testLikeFileCount": 80,
+          "sourceLikeFileCount": 163,
+          "packageScriptCount": 14,
+          "dependencyCount": 54,
+          "readmeLineCount": 401,
+          "roomCount": 6,
+          "dutyCount": 4,
+          "dirtySeverity": 3
+        },
+        "thresholdBuckets": {
+          "fileScale": 6,
+          "cargoScale": 3,
+          "docsScale": 3,
+          "testScale": 3,
+          "packageScale": 4,
+          "sourceScale": 3,
+          "readmeBonus": 1
+        }
+      },
+      "roomsAndSockets": {
+        "rooms": [
+          "Bridge",
+          "Comms",
+          "Card Bay",
+          "Archive",
+          "Holo Table",
+          "Med Bay"
+        ],
+        "roomCount": 6,
+        "duties": [
+          "App build",
+          "Card route check",
+          "Chat flow test",
+          "SQLite projection check"
+        ],
+        "dutyCount": 4,
+        "panelCount": 24,
+        "socketCount": 18,
+        "crewSlots": 4,
+        "readOnlyDutyCards": 2
+      },
+      "runtimeRead": {
+        "overall": "observed_warn",
+        "freshness": "fresh",
+        "observedAt": "2026-05-30T21:11:22Z"
+      },
+      "sourceRefs": [
+        "fleet_manifest",
+        "ship_cards_draft",
+        "node_metrics_snapshot",
+        "node_runtime_state",
+        "room_panel_contract",
+        "crew_duty_replay"
+      ],
+      "ruleRefs": [
+        "rule-identity",
+        "rule-ship-class",
+        "rule-rarity",
+        "rule-mass",
+        "rule-energy",
+        "rule-armor",
+        "rule-crew-capacity",
+        "rule-duty-pressure",
+        "rule-rooms-panels-sockets",
+        "rule-orbit-clock"
+      ],
+      "metricsSnapshotRef": "hapa-dev-proto-20260529"
+    },
+    {
+      "nodeId": "hapa-telemetry-node",
+      "displayName": "hapa-telemetry-node",
+      "repoPath": "$HAPA_DESKTOP_ROOT/hapa-telemetry-node",
+      "nodeType": "Telemetry/Discovery",
+      "shipClass": "AWACS Telemetry Picket",
+      "rarity": "Rare",
+      "cardId": "hapa-ship-card-hapa-telemetry-node",
+      "cardName": "hapa-telemetry-node",
+      "statProfileVersion": "repo-to-ship-stat-tuning-v1",
+      "shipClassRule": {
+        "prefabHint": "radar_picket",
+        "kitFamily": "radar",
+        "palette": "cyan",
+        "hullGuidance": "AWACS Telemetry Picket should read as radar_picket using radar modules."
+      },
+      "rarityMaterial": {
+        "material": "blue-silver alloy with cyan telemetry traces",
+        "case": "rare-utility-case",
+        "neon": "#5EE9FF/#8BD7FF",
+        "stateRead": "operational support node; favor clarity, sensors, and safe command sockets."
+      },
+      "focusStats": {
+        "mass": {
+          "value": 4,
+          "bucket": "medium",
+          "basis": "Role hull mass averaged with file-count scale.",
+          "inputs": [
+            "roleBase.mass",
+            "roleBase.size",
+            "fileCount",
+            "fileScale"
+          ]
+        },
+        "energy": {
+          "value": 5,
+          "bucket": "medium",
+          "basis": "Role reactor profile plus package/script complexity; missing repos lose one point.",
+          "inputs": [
+            "roleBase.energy",
+            "packageScriptCount",
+            "dependencyCount",
+            "repoHealth.state"
+          ]
+        },
+        "armor": {
+          "value": 7,
+          "bucket": "high",
+          "basis": "Role armor plus test-like files and clean work-tree confidence.",
+          "inputs": [
+            "roleBase.armor",
+            "testLikeFileCount",
+            "repoHealth.state"
+          ]
+        },
+        "crewCapacity": {
+          "value": 4,
+          "bucket": "medium",
+          "basis": "Role crew profile plus room count and script count.",
+          "inputs": [
+            "roleBase.crewCapacity",
+            "roomCount",
+            "packageScriptCount"
+          ]
+        },
+        "dutyPressure": {
+          "value": 2,
+          "bucket": "low",
+          "basis": "How much operator attention the ship wants before promotion.",
+          "inputs": [
+            "repoHealth.severity",
+            "dutyCount",
+            "packageScriptCount"
+          ]
+        }
+      },
+      "unitStats": {
+        "size": 4,
+        "mass": 4,
+        "energy": 5,
+        "armor": 7,
+        "sensors": 10,
+        "cargo": 8,
+        "thrust": 7,
+        "crewCapacity": 4,
+        "complexity": 4,
+        "alignment": 9
+      },
+      "thresholdSignals": {
+        "signals": {
+          "fileCount": 35,
+          "byteCount": 2650650422,
+          "markdownFileCount": 5,
+          "testLikeFileCount": 7,
+          "sourceLikeFileCount": 0,
+          "packageScriptCount": 0,
+          "dependencyCount": 0,
+          "readmeLineCount": 315,
+          "roomCount": 4,
+          "dutyCount": 4,
+          "dirtySeverity": 1
+        },
+        "thresholdBuckets": {
+          "fileScale": 1,
+          "cargoScale": 4,
+          "docsScale": 1,
+          "testScale": 1,
+          "packageScale": 0,
+          "sourceScale": 0,
+          "readmeBonus": 1
+        }
+      },
+      "roomsAndSockets": {
+        "rooms": [
+          "Bridge",
+          "Sensor Deck",
+          "Navigation",
+          "Med Bay"
+        ],
+        "roomCount": 4,
+        "duties": [
+          "Health patrol",
+          "Node registry scan",
+          "Launcher check",
+          "Service ping"
+        ],
+        "dutyCount": 4,
+        "panelCount": 16,
+        "socketCount": 12,
+        "crewSlots": 4,
+        "readOnlyDutyCards": 3
+      },
+      "runtimeRead": {
+        "overall": "observed_ok",
+        "freshness": "fresh",
+        "observedAt": "2026-05-30T21:11:22Z"
+      },
+      "sourceRefs": [
+        "fleet_manifest",
+        "ship_cards_draft",
+        "node_metrics_snapshot",
+        "node_runtime_state",
+        "room_panel_contract",
+        "crew_duty_replay"
+      ],
+      "ruleRefs": [
+        "rule-identity",
+        "rule-ship-class",
+        "rule-rarity",
+        "rule-mass",
+        "rule-energy",
+        "rule-armor",
+        "rule-crew-capacity",
+        "rule-duty-pressure",
+        "rule-rooms-panels-sockets",
+        "rule-orbit-clock"
+      ],
+      "metricsSnapshotRef": "hapa-telemetry-node-20260529"
+    },
+    {
+      "nodeId": "hapa-anvil-node",
+      "displayName": "hapa-anvil-node",
+      "repoPath": "$HAPA_DESKTOP_ROOT/hapa-anvil-node",
+      "nodeType": "Card/Forge/Validator",
+      "shipClass": "Card Forge Shipyard",
+      "rarity": "Epic",
+      "cardId": "hapa-ship-card-hapa-anvil-node",
+      "cardName": "hapa-anvil-node",
+      "statProfileVersion": "repo-to-ship-stat-tuning-v1",
+      "shipClassRule": {
+        "prefabHint": "forge_shipyard",
+        "kitFamily": "reactor_crane",
+        "palette": "ember-steel",
+        "hullGuidance": "Card Forge Shipyard should read as forge_shipyard using reactor_crane modules."
+      },
+      "rarityMaterial": {
+        "material": "dark gunmetal with magenta, ember, or violet reactor seams",
+        "case": "epic-specialist-case",
+        "neon": "#C061FF/#FF9A4E",
+        "stateRead": "specialized capability node; show active systems and proposal pressure."
+      },
+      "focusStats": {
+        "mass": {
+          "value": 6,
+          "bucket": "medium",
+          "basis": "Role hull mass averaged with file-count scale.",
+          "inputs": [
+            "roleBase.mass",
+            "roleBase.size",
+            "fileCount",
+            "fileScale"
+          ]
+        },
+        "energy": {
+          "value": 8,
+          "bucket": "high",
+          "basis": "Role reactor profile plus package/script complexity; missing repos lose one point.",
+          "inputs": [
+            "roleBase.energy",
+            "packageScriptCount",
+            "dependencyCount",
+            "repoHealth.state"
+          ]
+        },
+        "armor": {
+          "value": 8,
+          "bucket": "high",
+          "basis": "Role armor plus test-like files and clean work-tree confidence.",
+          "inputs": [
+            "roleBase.armor",
+            "testLikeFileCount",
+            "repoHealth.state"
+          ]
+        },
+        "crewCapacity": {
+          "value": 6,
+          "bucket": "medium",
+          "basis": "Role crew profile plus room count and script count.",
+          "inputs": [
+            "roleBase.crewCapacity",
+            "roomCount",
+            "packageScriptCount"
+          ]
+        },
+        "dutyPressure": {
+          "value": 2,
+          "bucket": "low",
+          "basis": "How much operator attention the ship wants before promotion.",
+          "inputs": [
+            "repoHealth.severity",
+            "dutyCount",
+            "packageScriptCount"
+          ]
+        }
+      },
+      "unitStats": {
+        "size": 6,
+        "mass": 6,
+        "energy": 8,
+        "armor": 8,
+        "sensors": 8,
+        "cargo": 8,
+        "thrust": 4,
+        "crewCapacity": 6,
+        "complexity": 6,
+        "alignment": 9
+      },
+      "thresholdSignals": {
+        "signals": {
+          "fileCount": 24,
+          "byteCount": 293892,
+          "markdownFileCount": 5,
+          "testLikeFileCount": 3,
+          "sourceLikeFileCount": 0,
+          "packageScriptCount": 0,
+          "dependencyCount": 0,
+          "readmeLineCount": 207,
+          "roomCount": 4,
+          "dutyCount": 4,
+          "dirtySeverity": 1
+        },
+        "thresholdBuckets": {
+          "fileScale": 1,
+          "cargoScale": 1,
+          "docsScale": 1,
+          "testScale": 1,
+          "packageScale": 0,
+          "sourceScale": 0,
+          "readmeBonus": 1
+        }
+      },
+      "roomsAndSockets": {
+        "rooms": [
+          "Forge",
+          "Inspection Table",
+          "Cargo Bay",
+          "Holo Table"
+        ],
+        "roomCount": 4,
+        "duties": [
+          "Forge card",
+          "Evaluate artifact",
+          "Validate metadata",
+          "Mint ship card"
+        ],
+        "dutyCount": 4,
+        "panelCount": 16,
+        "socketCount": 12,
+        "crewSlots": 4,
+        "readOnlyDutyCards": 2
+      },
+      "runtimeRead": {
+        "overall": "observed_ok",
+        "freshness": "fresh",
+        "observedAt": "2026-05-30T21:11:22Z"
+      },
+      "sourceRefs": [
+        "fleet_manifest",
+        "ship_cards_draft",
+        "node_metrics_snapshot",
+        "node_runtime_state",
+        "room_panel_contract",
+        "crew_duty_replay"
+      ],
+      "ruleRefs": [
+        "rule-identity",
+        "rule-ship-class",
+        "rule-rarity",
+        "rule-mass",
+        "rule-energy",
+        "rule-armor",
+        "rule-crew-capacity",
+        "rule-duty-pressure",
+        "rule-rooms-panels-sockets",
+        "rule-orbit-clock"
+      ],
+      "metricsSnapshotRef": "hapa-anvil-node-20260529"
+    },
+    {
+      "nodeId": "hapa-mlx-station",
+      "displayName": "hapa-mlx-station",
+      "repoPath": "$HAPA_HOME/hapa-mlx-station",
+      "nodeType": "Media Factory",
+      "shipClass": "Media Foundry Carrier",
+      "rarity": "Epic",
+      "cardId": "hapa-ship-card-hapa-mlx-station",
+      "cardName": "hapa-mlx-station",
+      "statProfileVersion": "repo-to-ship-stat-tuning-v1",
+      "shipClassRule": {
+        "prefabHint": "media_foundry_carrier",
+        "kitFamily": "reactor_cargo",
+        "palette": "magenta-cyan",
+        "hullGuidance": "Media Foundry Carrier should read as media_foundry_carrier using reactor_cargo modules."
+      },
+      "rarityMaterial": {
+        "material": "dark gunmetal with magenta, ember, or violet reactor seams",
+        "case": "epic-specialist-case",
+        "neon": "#C061FF/#FF9A4E",
+        "stateRead": "specialized capability node; show active systems and proposal pressure."
+      },
+      "focusStats": {
+        "mass": {
+          "value": 8,
+          "bucket": "high",
+          "basis": "Role hull mass averaged with file-count scale.",
+          "inputs": [
+            "roleBase.mass",
+            "roleBase.size",
+            "fileCount",
+            "fileScale"
+          ]
+        },
+        "energy": {
+          "value": 9,
+          "bucket": "elite",
+          "basis": "Role reactor profile plus package/script complexity; missing repos lose one point.",
+          "inputs": [
+            "roleBase.energy",
+            "packageScriptCount",
+            "dependencyCount",
+            "repoHealth.state"
+          ]
+        },
+        "armor": {
+          "value": 8,
+          "bucket": "high",
+          "basis": "Role armor plus test-like files and clean work-tree confidence.",
+          "inputs": [
+            "roleBase.armor",
+            "testLikeFileCount",
+            "repoHealth.state"
+          ]
+        },
+        "crewCapacity": {
+          "value": 7,
+          "bucket": "high",
+          "basis": "Role crew profile plus room count and script count.",
+          "inputs": [
+            "roleBase.crewCapacity",
+            "roomCount",
+            "packageScriptCount"
+          ]
+        },
+        "dutyPressure": {
+          "value": 3,
+          "bucket": "low",
+          "basis": "How much operator attention the ship wants before promotion.",
+          "inputs": [
+            "repoHealth.severity",
+            "dutyCount",
+            "packageScriptCount"
+          ]
+        }
+      },
+      "unitStats": {
+        "size": 8,
+        "mass": 8,
+        "energy": 9,
+        "armor": 8,
+        "sensors": 9,
+        "cargo": 10,
+        "thrust": 4,
+        "crewCapacity": 7,
+        "complexity": 8,
+        "alignment": 7
+      },
+      "thresholdSignals": {
+        "signals": {
+          "fileCount": 4520,
+          "byteCount": 3139079679,
+          "markdownFileCount": 11,
+          "testLikeFileCount": 25,
+          "sourceLikeFileCount": 15,
+          "packageScriptCount": 0,
+          "dependencyCount": 0,
+          "readmeLineCount": 243,
+          "roomCount": 5,
+          "dutyCount": 4,
+          "dirtySeverity": 2
+        },
+        "thresholdBuckets": {
+          "fileScale": 5,
+          "cargoScale": 4,
+          "docsScale": 2,
+          "testScale": 2,
+          "packageScale": 0,
+          "sourceScale": 1,
+          "readmeBonus": 1
+        }
+      },
+      "roomsAndSockets": {
+        "rooms": [
+          "Reactor",
+          "Launch Bay",
+          "Cargo Bay",
+          "Armory",
+          "Med Bay"
+        ],
+        "roomCount": 5,
+        "duties": [
+          "Queue image/video job",
+          "Asset download",
+          "Preset review",
+          "Queue health"
+        ],
+        "dutyCount": 4,
+        "panelCount": 20,
+        "socketCount": 15,
+        "crewSlots": 4,
+        "readOnlyDutyCards": 2
+      },
+      "runtimeRead": {
+        "overall": "observed_warn",
+        "freshness": "fresh",
+        "observedAt": "2026-05-30T21:11:22Z"
+      },
+      "sourceRefs": [
+        "fleet_manifest",
+        "ship_cards_draft",
+        "node_metrics_snapshot",
+        "node_runtime_state",
+        "room_panel_contract",
+        "crew_duty_replay"
+      ],
+      "ruleRefs": [
+        "rule-identity",
+        "rule-ship-class",
+        "rule-rarity",
+        "rule-mass",
+        "rule-energy",
+        "rule-armor",
+        "rule-crew-capacity",
+        "rule-duty-pressure",
+        "rule-rooms-panels-sockets",
+        "rule-orbit-clock"
+      ],
+      "metricsSnapshotRef": "hapa-mlx-station-20260529"
+    },
+    {
+      "nodeId": "hapa-keys-node",
+      "displayName": "hapa-keys-node",
+      "repoPath": "$HAPA_DESKTOP_ROOT/hapa-keys-node",
+      "nodeType": "Trust/Keys/Crypto",
+      "shipClass": "Key Vault Shield Ship",
+      "rarity": "Rare",
+      "cardId": "hapa-ship-card-hapa-keys-node",
+      "cardName": "hapa-keys-node",
+      "statProfileVersion": "repo-to-ship-stat-tuning-v1",
+      "shipClassRule": {
+        "prefabHint": "key_vault_shield",
+        "kitFamily": "force_field_vault",
+        "palette": "blue-silver",
+        "hullGuidance": "Key Vault Shield Ship should read as key_vault_shield using force_field_vault modules."
+      },
+      "rarityMaterial": {
+        "material": "blue-silver alloy with cyan telemetry traces",
+        "case": "rare-utility-case",
+        "neon": "#5EE9FF/#8BD7FF",
+        "stateRead": "operational support node; favor clarity, sensors, and safe command sockets."
+      },
+      "focusStats": {
+        "mass": {
+          "value": 4,
+          "bucket": "medium",
+          "basis": "Role hull mass averaged with file-count scale.",
+          "inputs": [
+            "roleBase.mass",
+            "roleBase.size",
+            "fileCount",
+            "fileScale"
+          ]
+        },
+        "energy": {
+          "value": 5,
+          "bucket": "medium",
+          "basis": "Role reactor profile plus package/script complexity; missing repos lose one point.",
+          "inputs": [
+            "roleBase.energy",
+            "packageScriptCount",
+            "dependencyCount",
+            "repoHealth.state"
+          ]
+        },
+        "armor": {
+          "value": 10,
+          "bucket": "elite",
+          "basis": "Role armor plus test-like files and clean work-tree confidence.",
+          "inputs": [
+            "roleBase.armor",
+            "testLikeFileCount",
+            "repoHealth.state"
+          ]
+        },
+        "crewCapacity": {
+          "value": 4,
+          "bucket": "medium",
+          "basis": "Role crew profile plus room count and script count.",
+          "inputs": [
+            "roleBase.crewCapacity",
+            "roomCount",
+            "packageScriptCount"
+          ]
+        },
+        "dutyPressure": {
+          "value": 2,
+          "bucket": "low",
+          "basis": "How much operator attention the ship wants before promotion.",
+          "inputs": [
+            "repoHealth.severity",
+            "dutyCount",
+            "packageScriptCount"
+          ]
+        }
+      },
+      "unitStats": {
+        "size": 4,
+        "mass": 4,
+        "energy": 5,
+        "armor": 10,
+        "sensors": 9,
+        "cargo": 5,
+        "thrust": 5,
+        "crewCapacity": 4,
+        "complexity": 4,
+        "alignment": 10
+      },
+      "thresholdSignals": {
+        "signals": {
+          "fileCount": 21,
+          "byteCount": 252198,
+          "markdownFileCount": 3,
+          "testLikeFileCount": 2,
+          "sourceLikeFileCount": 0,
+          "packageScriptCount": 0,
+          "dependencyCount": 0,
+          "readmeLineCount": 222,
+          "roomCount": 4,
+          "dutyCount": 4,
+          "dirtySeverity": 1
+        },
+        "thresholdBuckets": {
+          "fileScale": 1,
+          "cargoScale": 1,
+          "docsScale": 1,
+          "testScale": 1,
+          "packageScale": 0,
+          "sourceScale": 0,
+          "readmeBonus": 1
+        }
+      },
+      "roomsAndSockets": {
+        "rooms": [
+          "Shield Core",
+          "Vault",
+          "Bridge",
+          "Proof Console"
+        ],
+        "roomCount": 4,
+        "duties": [
+          "Key audit",
+          "Provider status",
+          "Redacted secret inventory",
+          "Access review"
+        ],
+        "dutyCount": 4,
+        "panelCount": 16,
+        "socketCount": 12,
+        "crewSlots": 4,
+        "readOnlyDutyCards": 2
+      },
+      "runtimeRead": {
+        "overall": "observed_ok",
+        "freshness": "fresh",
+        "observedAt": "2026-05-30T21:11:22Z"
+      },
+      "sourceRefs": [
+        "fleet_manifest",
+        "ship_cards_draft",
+        "node_metrics_snapshot",
+        "node_runtime_state",
+        "room_panel_contract",
+        "crew_duty_replay"
+      ],
+      "ruleRefs": [
+        "rule-identity",
+        "rule-ship-class",
+        "rule-rarity",
+        "rule-mass",
+        "rule-energy",
+        "rule-armor",
+        "rule-crew-capacity",
+        "rule-duty-pressure",
+        "rule-rooms-panels-sockets",
+        "rule-orbit-clock"
+      ],
+      "metricsSnapshotRef": "hapa-keys-node-20260529"
+    },
+    {
+      "nodeId": "hapa-worldbuilding-wiki",
+      "displayName": "Hapa Worldbuilding Wiki",
+      "repoPath": "$HAPA_DESKTOP_ROOT/Hapa_Worldbuilding_Wiki",
+      "nodeType": "Archive/Wiki/Search",
+      "shipClass": "Canon Archive Ark",
+      "rarity": "Legendary",
+      "cardId": "hapa-ship-card-hapa-worldbuilding-wiki",
+      "cardName": "Hapa Worldbuilding Wiki",
+      "statProfileVersion": "repo-to-ship-stat-tuning-v1",
+      "shipClassRule": {
+        "prefabHint": "canon_archive_ark",
+        "kitFamily": "archive_spine",
+        "palette": "violet-gold",
+        "hullGuidance": "Canon Archive Ark should read as canon_archive_ark using archive_spine modules."
+      },
+      "rarityMaterial": {
+        "material": "brushed gold alloy with cyan glass channels",
+        "case": "legendary-command-case",
+        "neon": "#F2C14E/#5EE9FF",
+        "stateRead": "high-authority, high-complexity node; use as a visual anchor."
+      },
+      "focusStats": {
+        "mass": {
+          "value": 9,
+          "bucket": "elite",
+          "basis": "Role hull mass averaged with file-count scale.",
+          "inputs": [
+            "roleBase.mass",
+            "roleBase.size",
+            "fileCount",
+            "fileScale"
+          ]
+        },
+        "energy": {
+          "value": 6,
+          "bucket": "medium",
+          "basis": "Role reactor profile plus package/script complexity; missing repos lose one point.",
+          "inputs": [
+            "roleBase.energy",
+            "packageScriptCount",
+            "dependencyCount",
+            "repoHealth.state"
+          ]
+        },
+        "armor": {
+          "value": 10,
+          "bucket": "elite",
+          "basis": "Role armor plus test-like files and clean work-tree confidence.",
+          "inputs": [
+            "roleBase.armor",
+            "testLikeFileCount",
+            "repoHealth.state"
+          ]
+        },
+        "crewCapacity": {
+          "value": 7,
+          "bucket": "high",
+          "basis": "Role crew profile plus room count and script count.",
+          "inputs": [
+            "roleBase.crewCapacity",
+            "roomCount",
+            "packageScriptCount"
+          ]
+        },
+        "dutyPressure": {
+          "value": 4,
+          "bucket": "medium",
+          "basis": "How much operator attention the ship wants before promotion.",
+          "inputs": [
+            "repoHealth.severity",
+            "dutyCount",
+            "packageScriptCount"
+          ]
+        }
+      },
+      "unitStats": {
+        "size": 10,
+        "mass": 9,
+        "energy": 6,
+        "armor": 10,
+        "sensors": 10,
+        "cargo": 10,
+        "thrust": 1,
+        "crewCapacity": 7,
+        "complexity": 6,
+        "alignment": 9
+      },
+      "thresholdSignals": {
+        "signals": {
+          "fileCount": 247575,
+          "byteCount": 12432615119,
+          "markdownFileCount": 57502,
+          "testLikeFileCount": 972,
+          "sourceLikeFileCount": 0,
+          "packageScriptCount": 0,
+          "dependencyCount": 0,
+          "readmeLineCount": 199,
+          "roomCount": 4,
+          "dutyCount": 4,
+          "dirtySeverity": 3
+        },
+        "thresholdBuckets": {
+          "fileScale": 8,
+          "cargoScale": 5,
+          "docsScale": 5,
+          "testScale": 3,
+          "packageScale": 0,
+          "sourceScale": 0,
+          "readmeBonus": 1
+        }
+      },
+      "roomsAndSockets": {
+        "rooms": [
+          "Archive",
+          "Lore Bridge",
+          "Holo Table",
+          "Cargo Bay"
+        ],
+        "roomCount": 4,
+        "duties": [
+          "Wiki link repair",
+          "Canon promotion",
+          "Card/source indexing",
+          "Source provenance sweep"
+        ],
+        "dutyCount": 4,
+        "panelCount": 16,
+        "socketCount": 12,
+        "crewSlots": 4,
+        "readOnlyDutyCards": 2
+      },
+      "runtimeRead": {
+        "overall": "observed_warn",
+        "freshness": "fresh",
+        "observedAt": "2026-05-30T21:11:22Z"
+      },
+      "sourceRefs": [
+        "fleet_manifest",
+        "ship_cards_draft",
+        "node_metrics_snapshot",
+        "node_runtime_state",
+        "room_panel_contract",
+        "crew_duty_replay"
+      ],
+      "ruleRefs": [
+        "rule-identity",
+        "rule-ship-class",
+        "rule-rarity",
+        "rule-mass",
+        "rule-energy",
+        "rule-armor",
+        "rule-crew-capacity",
+        "rule-duty-pressure",
+        "rule-rooms-panels-sockets",
+        "rule-orbit-clock"
+      ],
+      "metricsSnapshotRef": "hapa-worldbuilding-wiki-20260529"
+    },
+    {
+      "nodeId": "hapa-open-tasks-node",
+      "displayName": "hapa-open-tasks-node",
+      "repoPath": "$HAPA_DESKTOP_ROOT/hapa-open-tasks-node",
+      "nodeType": "Task/Logistics",
+      "shipClass": "Logistics Dispatch Tender",
+      "rarity": "Rare",
+      "cardId": "hapa-ship-card-hapa-open-tasks-node",
+      "cardName": "hapa-open-tasks-node",
+      "statProfileVersion": "repo-to-ship-stat-tuning-v1",
+      "shipClassRule": {
+        "prefabHint": "logistics_tender",
+        "kitFamily": "cargo_dock",
+        "palette": "amber-cyan",
+        "hullGuidance": "Logistics Dispatch Tender should read as logistics_tender using cargo_dock modules."
+      },
+      "rarityMaterial": {
+        "material": "blue-silver alloy with cyan telemetry traces",
+        "case": "rare-utility-case",
+        "neon": "#5EE9FF/#8BD7FF",
+        "stateRead": "operational support node; favor clarity, sensors, and safe command sockets."
+      },
+      "focusStats": {
+        "mass": {
+          "value": 4,
+          "bucket": "medium",
+          "basis": "Role hull mass averaged with file-count scale.",
+          "inputs": [
+            "roleBase.mass",
+            "roleBase.size",
+            "fileCount",
+            "fileScale"
+          ]
+        },
+        "energy": {
+          "value": 6,
+          "bucket": "medium",
+          "basis": "Role reactor profile plus package/script complexity; missing repos lose one point.",
+          "inputs": [
+            "roleBase.energy",
+            "packageScriptCount",
+            "dependencyCount",
+            "repoHealth.state"
+          ]
+        },
+        "armor": {
+          "value": 6,
+          "bucket": "medium",
+          "basis": "Role armor plus test-like files and clean work-tree confidence.",
+          "inputs": [
+            "roleBase.armor",
+            "testLikeFileCount",
+            "repoHealth.state"
+          ]
+        },
+        "crewCapacity": {
+          "value": 5,
+          "bucket": "medium",
+          "basis": "Role crew profile plus room count and script count.",
+          "inputs": [
+            "roleBase.crewCapacity",
+            "roomCount",
+            "packageScriptCount"
+          ]
+        },
+        "dutyPressure": {
+          "value": 2,
+          "bucket": "low",
+          "basis": "How much operator attention the ship wants before promotion.",
+          "inputs": [
+            "repoHealth.severity",
+            "dutyCount",
+            "packageScriptCount"
+          ]
+        }
+      },
+      "unitStats": {
+        "size": 5,
+        "mass": 4,
+        "energy": 6,
+        "armor": 6,
+        "sensors": 9,
+        "cargo": 9,
+        "thrust": 7,
+        "crewCapacity": 5,
+        "complexity": 6,
+        "alignment": 9
+      },
+      "thresholdSignals": {
+        "signals": {
+          "fileCount": 40,
+          "byteCount": 486615,
+          "markdownFileCount": 3,
+          "testLikeFileCount": 3,
+          "sourceLikeFileCount": 10,
+          "packageScriptCount": 2,
+          "dependencyCount": 5,
+          "readmeLineCount": 230,
+          "roomCount": 4,
+          "dutyCount": 4,
+          "dirtySeverity": 1
+        },
+        "thresholdBuckets": {
+          "fileScale": 1,
+          "cargoScale": 1,
+          "docsScale": 1,
+          "testScale": 1,
+          "packageScale": 1,
+          "sourceScale": 1,
+          "readmeBonus": 1
+        }
+      },
+      "roomsAndSockets": {
+        "rooms": [
+          "Dispatch",
+          "Cargo Bay",
+          "Holo Table",
+          "Crew Desk"
+        ],
+        "roomCount": 4,
+        "duties": [
+          "Triage tasks",
+          "Assign crew duty",
+          "Update Kanban",
+          "Close loop"
+        ],
+        "dutyCount": 4,
+        "panelCount": 16,
+        "socketCount": 12,
+        "crewSlots": 4,
+        "readOnlyDutyCards": 2
+      },
+      "runtimeRead": {
+        "overall": "observed_ok",
+        "freshness": "fresh",
+        "observedAt": "2026-05-30T21:11:22Z"
+      },
+      "sourceRefs": [
+        "fleet_manifest",
+        "ship_cards_draft",
+        "node_metrics_snapshot",
+        "node_runtime_state",
+        "room_panel_contract",
+        "crew_duty_replay"
+      ],
+      "ruleRefs": [
+        "rule-identity",
+        "rule-ship-class",
+        "rule-rarity",
+        "rule-mass",
+        "rule-energy",
+        "rule-armor",
+        "rule-crew-capacity",
+        "rule-duty-pressure",
+        "rule-rooms-panels-sockets",
+        "rule-orbit-clock"
+      ],
+      "metricsSnapshotRef": "hapa-open-tasks-node-20260529"
+    },
+    {
+      "nodeId": "hapa-chat-app",
+      "displayName": "hapa-chat-app",
+      "repoPath": "$HAPA_DESKTOP_ROOT/hapa-chat-app",
+      "nodeType": "Workroom/Chat",
+      "shipClass": "Comms Cruiser",
+      "rarity": "Rare",
+      "cardId": "hapa-ship-card-hapa-chat-app",
+      "cardName": "hapa-chat-app",
+      "statProfileVersion": "repo-to-ship-stat-tuning-v1",
+      "shipClassRule": {
+        "prefabHint": "comms_cruiser",
+        "kitFamily": "interior_comms",
+        "palette": "teal-rose",
+        "hullGuidance": "Comms Cruiser should read as comms_cruiser using interior_comms modules."
+      },
+      "rarityMaterial": {
+        "material": "blue-silver alloy with cyan telemetry traces",
+        "case": "rare-utility-case",
+        "neon": "#5EE9FF/#8BD7FF",
+        "stateRead": "operational support node; favor clarity, sensors, and safe command sockets."
+      },
+      "focusStats": {
+        "mass": {
+          "value": 4,
+          "bucket": "medium",
+          "basis": "Role hull mass averaged with file-count scale.",
+          "inputs": [
+            "roleBase.mass",
+            "roleBase.size",
+            "fileCount",
+            "fileScale"
+          ]
+        },
+        "energy": {
+          "value": 6,
+          "bucket": "medium",
+          "basis": "Role reactor profile plus package/script complexity; missing repos lose one point.",
+          "inputs": [
+            "roleBase.energy",
+            "packageScriptCount",
+            "dependencyCount",
+            "repoHealth.state"
+          ]
+        },
+        "armor": {
+          "value": 7,
+          "bucket": "high",
+          "basis": "Role armor plus test-like files and clean work-tree confidence.",
+          "inputs": [
+            "roleBase.armor",
+            "testLikeFileCount",
+            "repoHealth.state"
+          ]
+        },
+        "crewCapacity": {
+          "value": 10,
+          "bucket": "elite",
+          "basis": "Role crew profile plus room count and script count.",
+          "inputs": [
+            "roleBase.crewCapacity",
+            "roomCount",
+            "packageScriptCount"
+          ]
+        },
+        "dutyPressure": {
+          "value": 3,
+          "bucket": "low",
+          "basis": "How much operator attention the ship wants before promotion.",
+          "inputs": [
+            "repoHealth.severity",
+            "dutyCount",
+            "packageScriptCount"
+          ]
+        }
+      },
+      "unitStats": {
+        "size": 5,
+        "mass": 4,
+        "energy": 6,
+        "armor": 7,
+        "sensors": 9,
+        "cargo": 7,
+        "thrust": 7,
+        "crewCapacity": 10,
+        "complexity": 7,
+        "alignment": 9
+      },
+      "thresholdSignals": {
+        "signals": {
+          "fileCount": 37,
+          "byteCount": 275744,
+          "markdownFileCount": 3,
+          "testLikeFileCount": 16,
+          "sourceLikeFileCount": 12,
+          "packageScriptCount": 4,
+          "dependencyCount": 1,
+          "readmeLineCount": 283,
+          "roomCount": 4,
+          "dutyCount": 4,
+          "dirtySeverity": 1
+        },
+        "thresholdBuckets": {
+          "fileScale": 1,
+          "cargoScale": 1,
+          "docsScale": 1,
+          "testScale": 2,
+          "packageScale": 1,
+          "sourceScale": 1,
+          "readmeBonus": 1
+        }
+      },
+      "roomsAndSockets": {
+        "rooms": [
+          "Comms",
+          "Crew Quarters",
+          "Asset Bay",
+          "Replay Room"
+        ],
+        "roomCount": 4,
+        "duties": [
+          "Open workroom",
+          "Agent visit",
+          "Transcript review",
+          "Worker job dispatch"
+        ],
+        "dutyCount": 4,
+        "panelCount": 16,
+        "socketCount": 12,
+        "crewSlots": 4,
+        "readOnlyDutyCards": 2
+      },
+      "runtimeRead": {
+        "overall": "observed_ok",
+        "freshness": "fresh",
+        "observedAt": "2026-05-30T21:11:22Z"
+      },
+      "sourceRefs": [
+        "fleet_manifest",
+        "ship_cards_draft",
+        "node_metrics_snapshot",
+        "node_runtime_state",
+        "room_panel_contract",
+        "crew_duty_replay"
+      ],
+      "ruleRefs": [
+        "rule-identity",
+        "rule-ship-class",
+        "rule-rarity",
+        "rule-mass",
+        "rule-energy",
+        "rule-armor",
+        "rule-crew-capacity",
+        "rule-duty-pressure",
+        "rule-rooms-panels-sockets",
+        "rule-orbit-clock"
+      ],
+      "metricsSnapshotRef": "hapa-chat-app-20260529"
+    },
+    {
+      "nodeId": "hapa-janus-world-node",
+      "displayName": "hapa-janus-world-node",
+      "repoPath": "$HAPA_DESKTOP_ROOT/hapa-janus-world-node",
+      "nodeType": "World/Event Kernel",
+      "shipClass": "World Truth Kernel",
+      "rarity": "Epic",
+      "cardId": "hapa-ship-card-hapa-janus-world-node",
+      "cardName": "hapa-janus-world-node",
+      "statProfileVersion": "repo-to-ship-stat-tuning-v1",
+      "shipClassRule": {
+        "prefabHint": "world_truth_kernel",
+        "kitFamily": "holo_ring_core",
+        "palette": "white-cyan",
+        "hullGuidance": "World Truth Kernel should read as world_truth_kernel using holo_ring_core modules."
+      },
+      "rarityMaterial": {
+        "material": "dark gunmetal with magenta, ember, or violet reactor seams",
+        "case": "epic-specialist-case",
+        "neon": "#C061FF/#FF9A4E",
+        "stateRead": "specialized capability node; show active systems and proposal pressure."
+      },
+      "focusStats": {
+        "mass": {
+          "value": 6,
+          "bucket": "medium",
+          "basis": "Role hull mass averaged with file-count scale.",
+          "inputs": [
+            "roleBase.mass",
+            "roleBase.size",
+            "fileCount",
+            "fileScale"
+          ]
+        },
+        "energy": {
+          "value": 7,
+          "bucket": "high",
+          "basis": "Role reactor profile plus package/script complexity; missing repos lose one point.",
+          "inputs": [
+            "roleBase.energy",
+            "packageScriptCount",
+            "dependencyCount",
+            "repoHealth.state"
+          ]
+        },
+        "armor": {
+          "value": 9,
+          "bucket": "elite",
+          "basis": "Role armor plus test-like files and clean work-tree confidence.",
+          "inputs": [
+            "roleBase.armor",
+            "testLikeFileCount",
+            "repoHealth.state"
+          ]
+        },
+        "crewCapacity": {
+          "value": 6,
+          "bucket": "medium",
+          "basis": "Role crew profile plus room count and script count.",
+          "inputs": [
+            "roleBase.crewCapacity",
+            "roomCount",
+            "packageScriptCount"
+          ]
+        },
+        "dutyPressure": {
+          "value": 2,
+          "bucket": "low",
+          "basis": "How much operator attention the ship wants before promotion.",
+          "inputs": [
+            "repoHealth.severity",
+            "dutyCount",
+            "packageScriptCount"
+          ]
+        }
+      },
+      "unitStats": {
+        "size": 6,
+        "mass": 6,
+        "energy": 7,
+        "armor": 9,
+        "sensors": 10,
+        "cargo": 8,
+        "thrust": 4,
+        "crewCapacity": 6,
+        "complexity": 7,
+        "alignment": 10
+      },
+      "thresholdSignals": {
+        "signals": {
+          "fileCount": 24,
+          "byteCount": 1402344,
+          "markdownFileCount": 3,
+          "testLikeFileCount": 2,
+          "sourceLikeFileCount": 0,
+          "packageScriptCount": 0,
+          "dependencyCount": 0,
+          "readmeLineCount": 95,
+          "roomCount": 4,
+          "dutyCount": 4,
+          "dirtySeverity": 1
+        },
+        "thresholdBuckets": {
+          "fileScale": 1,
+          "cargoScale": 2,
+          "docsScale": 1,
+          "testScale": 1,
+          "packageScale": 0,
+          "sourceScale": 0,
+          "readmeBonus": 1
+        }
+      },
+      "roomsAndSockets": {
+        "rooms": [
+          "Event Core",
+          "Replay Room",
+          "Holo Table",
+          "Fork Lab"
+        ],
+        "roomCount": 4,
+        "duties": [
+          "Append event",
+          "Derive snapshot",
+          "Replay command",
+          "Compare state"
+        ],
+        "dutyCount": 4,
+        "panelCount": 16,
+        "socketCount": 12,
+        "crewSlots": 4,
+        "readOnlyDutyCards": 2
+      },
+      "runtimeRead": {
+        "overall": "observed_ok",
+        "freshness": "fresh",
+        "observedAt": "2026-05-30T21:11:22Z"
+      },
+      "sourceRefs": [
+        "fleet_manifest",
+        "ship_cards_draft",
+        "node_metrics_snapshot",
+        "node_runtime_state",
+        "room_panel_contract",
+        "crew_duty_replay"
+      ],
+      "ruleRefs": [
+        "rule-identity",
+        "rule-ship-class",
+        "rule-rarity",
+        "rule-mass",
+        "rule-energy",
+        "rule-armor",
+        "rule-crew-capacity",
+        "rule-duty-pressure",
+        "rule-rooms-panels-sockets",
+        "rule-orbit-clock"
+      ],
+      "metricsSnapshotRef": "hapa-janus-world-node-20260529"
+    },
+    {
+      "nodeId": "hapa-lance-node",
+      "displayName": "hapa-lance-node",
+      "repoPath": "$HAPA_DESKTOP_ROOT/hapa-lance-node",
+      "nodeType": "Archive/Wiki/Search",
+      "shipClass": "Sensor Archive Lance",
+      "rarity": "Epic",
+      "cardId": "hapa-ship-card-hapa-lance-node",
+      "cardName": "hapa-lance-node",
+      "statProfileVersion": "repo-to-ship-stat-tuning-v1",
+      "shipClassRule": {
+        "prefabHint": "sensor_archive_lance",
+        "kitFamily": "radar_archive",
+        "palette": "indigo-cyan",
+        "hullGuidance": "Sensor Archive Lance should read as sensor_archive_lance using radar_archive modules."
+      },
+      "rarityMaterial": {
+        "material": "dark gunmetal with magenta, ember, or violet reactor seams",
+        "case": "epic-specialist-case",
+        "neon": "#C061FF/#FF9A4E",
+        "stateRead": "specialized capability node; show active systems and proposal pressure."
+      },
+      "focusStats": {
+        "mass": {
+          "value": 8,
+          "bucket": "high",
+          "basis": "Role hull mass averaged with file-count scale.",
+          "inputs": [
+            "roleBase.mass",
+            "roleBase.size",
+            "fileCount",
+            "fileScale"
+          ]
+        },
+        "energy": {
+          "value": 6,
+          "bucket": "medium",
+          "basis": "Role reactor profile plus package/script complexity; missing repos lose one point.",
+          "inputs": [
+            "roleBase.energy",
+            "packageScriptCount",
+            "dependencyCount",
+            "repoHealth.state"
+          ]
+        },
+        "armor": {
+          "value": 10,
+          "bucket": "elite",
+          "basis": "Role armor plus test-like files and clean work-tree confidence.",
+          "inputs": [
+            "roleBase.armor",
+            "testLikeFileCount",
+            "repoHealth.state"
+          ]
+        },
+        "crewCapacity": {
+          "value": 7,
+          "bucket": "high",
+          "basis": "Role crew profile plus room count and script count.",
+          "inputs": [
+            "roleBase.crewCapacity",
+            "roomCount",
+            "packageScriptCount"
+          ]
+        },
+        "dutyPressure": {
+          "value": 1,
+          "bucket": "low",
+          "basis": "How much operator attention the ship wants before promotion.",
+          "inputs": [
+            "repoHealth.severity",
+            "dutyCount",
+            "packageScriptCount"
+          ]
+        }
+      },
+      "unitStats": {
+        "size": 9,
+        "mass": 8,
+        "energy": 6,
+        "armor": 10,
+        "sensors": 10,
+        "cargo": 10,
+        "thrust": 3,
+        "crewCapacity": 7,
+        "complexity": 6,
+        "alignment": 10
+      },
+      "thresholdSignals": {
+        "signals": {
+          "fileCount": 94,
+          "byteCount": 955817,
+          "markdownFileCount": 5,
+          "testLikeFileCount": 51,
+          "sourceLikeFileCount": 0,
+          "packageScriptCount": 0,
+          "dependencyCount": 0,
+          "readmeLineCount": 205,
+          "roomCount": 4,
+          "dutyCount": 4,
+          "dirtySeverity": 0
+        },
+        "thresholdBuckets": {
+          "fileScale": 2,
+          "cargoScale": 1,
+          "docsScale": 1,
+          "testScale": 3,
+          "packageScale": 0,
+          "sourceScale": 0,
+          "readmeBonus": 1
+        }
+      },
+      "roomsAndSockets": {
+        "rooms": [
+          "Sensor Deck",
+          "Archive",
+          "Projection Bay",
+          "Index Lab"
+        ],
+        "roomCount": 4,
+        "duties": [
+          "Rebuild index",
+          "Append records",
+          "Search dataset",
+          "Validate embeddings"
+        ],
+        "dutyCount": 4,
+        "panelCount": 16,
+        "socketCount": 12,
+        "crewSlots": 4,
+        "readOnlyDutyCards": 2
+      },
+      "runtimeRead": {
+        "overall": "observed_ok",
+        "freshness": "fresh",
+        "observedAt": "2026-05-30T21:11:22Z"
+      },
+      "sourceRefs": [
+        "fleet_manifest",
+        "ship_cards_draft",
+        "node_metrics_snapshot",
+        "node_runtime_state",
+        "room_panel_contract",
+        "crew_duty_replay"
+      ],
+      "ruleRefs": [
+        "rule-identity",
+        "rule-ship-class",
+        "rule-rarity",
+        "rule-mass",
+        "rule-energy",
+        "rule-armor",
+        "rule-crew-capacity",
+        "rule-duty-pressure",
+        "rule-rooms-panels-sockets",
+        "rule-orbit-clock"
+      ],
+      "metricsSnapshotRef": "hapa-lance-node-20260529"
+    }
+  ],
+  "safety": {
+    "activeFleetManifestReplacement": false,
+    "repositoryMutation": false,
+    "serviceExecution": false,
+    "credentialAccess": false,
+    "datasetWrites": false,
+    "prefabWrites": false,
+    "persistentSceneWrites": false,
+    "canonPromotion": false,
+    "generatedAssetPromotion": false,
+    "unityGeneratedDataCopyOnly": true
+  },
+  "acceptanceProof": {
+    "explainsMass": true,
+    "explainsEnergy": true,
+    "explainsArmor": true,
+    "explainsCrewCapacity": true,
+    "explainsDutyPressure": true,
+    "explainsRarity": true,
+    "explainsShipClass": true,
+    "allRulesHaveSourceRefs": true,
+    "allNodesCovered": true,
+    "allCardsCovered": true,
+    "allNodesHaveStatProfiles": true,
+    "activeFleetManifestReplacementPerformed": false
+  }
+}

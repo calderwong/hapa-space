@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.adr_pack.v0.1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "packId",
+    "truthStatus",
+    "summary",
+    "adrs",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.adr_pack.v0.1"
+    },
+    "truthStatus": {
+      "const": "future_authority_architecture"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "adrs": {
+      "type": "array",
+      "minItems": 5
+    },
+    "safety": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

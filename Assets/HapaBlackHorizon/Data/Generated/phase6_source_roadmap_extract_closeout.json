@@ -1,0 +1,1035 @@
+{
+  "schemaVersion": "hapa.black_horizon.phase6_source_roadmap_extract_closeout.v0.1",
+  "generatedAt": "2026-06-01T10:08:25Z",
+  "taskId": "phase6-source-roadmap-extract-closeout",
+  "phase": "Phase 6",
+  "phaseName": "Release Candidate Flight",
+  "truthStatus": "generated_source_roadmap_closeout",
+  "producer": "hapa-fleet-compiler/generate_phase6_source_roadmap_extract_closeout.py",
+  "sourceReports": {
+    "phase6Architecture": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE6_ARCHITECTURE_PASS_AND_BACKLOG_REFILL_2026-06-01.md",
+    "phase5SourceInventory": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_fleet_scale_source_inventory.json",
+    "phase5SourceInventoryReport": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE5_FLEET_SCALE_SOURCE_INVENTORY_REPORT.md",
+    "phase5StackParity": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_stack_parity_product_audit.json",
+    "phase5FeatureParity": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_hapa_space_feature_parity_matrix.json",
+    "phase6ReleaseCandidateCutline": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase6_release_candidate_cutline.json",
+    "phase6ReviewBurnDown": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase6_review_burn_down_evidence_pack.json",
+    "humanAuthorizationGrant": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
+    "overwatchEventLog": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson"
+  },
+  "summary": {
+    "boardEventCount": 1095,
+    "taskCount": 140,
+    "doneCount": 83,
+    "reviewCount": 45,
+    "readyCount": 0,
+    "inProgressCount": 1,
+    "backlogCount": 8,
+    "blockedCount": 3,
+    "legacyCardFound": true,
+    "legacyCardColumn": "backlog",
+    "sourceInventoryNodeCount": 52,
+    "questKeeperBoardCount": 52,
+    "candidatePoolCount": 42,
+    "nextCandidateCount": 12,
+    "roadmapHintCount": 190,
+    "candidateCardCount": 3,
+    "rankedCandidateSampleCount": 12,
+    "stackParityFailCount": 0,
+    "featureParityMatrixRows": 23,
+    "rcClaimCount": 8,
+    "reviewPackReviewCardCount": 44,
+    "blockingFailureCount": 0
+  },
+  "boardSnapshot": {
+    "columns": {
+      "backlog": 8,
+      "blocked": 3,
+      "done": 83,
+      "in_progress": 1,
+      "review": 45
+    },
+    "legacyRoadmapTask": {
+      "id": "hapa-black-horizon-mvp-source-roadmap-extract",
+      "title": "Extract concrete roadmap from source review",
+      "description": "No readable roadmap docs were found. Start with source inventory, owner intent, and current app state before adding feature work.",
+      "column": "backlog",
+      "owner": "Human",
+      "priority": "P2",
+      "lane": "Docs / Roadmap",
+      "node": "hapa-space",
+      "tags": [
+        "roadmap",
+        "backlog",
+        "human-priority"
+      ],
+      "acceptance": [
+        "Split broad ideas into owner-sized cards",
+        "Mark inferred ideas separately from verified docs",
+        "Preserve human priority and app context"
+      ],
+      "createdEvent": "hapa-black-horizon-mvp_docs_d753bd3ea94b",
+      "createdAt": "2026-05-31T05:05:32.880Z",
+      "historyCount": 1,
+      "lastEventType": "task_created",
+      "lastEventAt": "2026-05-31T05:05:32.880Z"
+    },
+    "currentCloseoutTask": {
+      "id": "phase6-source-roadmap-extract-closeout",
+      "title": "Phase 6 source-roadmap extract closeout",
+      "description": "Resolve the remaining Human P2 source-roadmap backlog by turning current source-roadmap facts into scoped cards or documenting that Phase 5 source inventory supersedes it.",
+      "column": "in_progress",
+      "owner": "Blue",
+      "priority": "P1",
+      "lane": "Phase 6 / Source Truth",
+      "node": "hapa-space",
+      "tags": [
+        "phase6",
+        "roadmap",
+        "source-truth",
+        "docs"
+      ],
+      "acceptance": [
+        "The existing source-roadmap card is linked to current source inventory, docs, and feature parity evidence.",
+        "Any remaining roadmap ideas become scoped, owner-sized backlog cards with verified/inferred labels.",
+        "If superseded, the card has evidence and a clear recommendation for Review Gate or human confirmation.",
+        "No broad new product promises are added without source or human context."
+      ],
+      "createdEvent": "evt_1780300598896_88f4a0d4",
+      "createdAt": "2026-06-01T07:56:38.896Z",
+      "historyCount": 3,
+      "lastEventType": "message",
+      "lastEventAt": "2026-06-01T10:02:34.122Z"
+    },
+    "blockedPhysicalPhoneTasks": [
+      "phase4-physical-phone-device-proof-session",
+      "phase5-physical-phone-controller-alpha",
+      "phase6-physical-phone-artifact-capture-session"
+    ]
+  },
+  "closeoutRecommendation": {
+    "legacyTaskId": "hapa-black-horizon-mvp-source-roadmap-extract",
+    "legacyTaskFound": true,
+    "legacyTaskColumn": "backlog",
+    "legacyTaskOwner": "Human",
+    "recommendedDisposition": "supersede_with_phase5_inventory_and_defer_legacy_card_until_human_review_gate",
+    "humanOwnedContextPreserved": true,
+    "autoMoveLegacyCard": false,
+    "reviewGateRecommendation": {
+      "decision": "defer",
+      "note": "Phase 5 source inventory, stack parity audit, feature parity, and this P6 closeout now satisfy the extraction/proof need. Defer or supersede the broad Human P2 card only through a human Review Gate or explicit confirmation.",
+      "evidence": [
+        "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE5_FLEET_SCALE_SOURCE_INVENTORY_REPORT.md",
+        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_fleet_scale_source_inventory.json",
+        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase6_source_roadmap_extract_closeout.json"
+      ]
+    },
+    "whyNotDoneAutomatically": [
+      "The legacy roadmap card is Human-owned.",
+      "The card asks for owner intent and current app state, so the final roadmap ordering still needs human preference.",
+      "This generator proposes successor cards but does not append them or move the legacy card."
+    ]
+  },
+  "sourceInventoryDigest": {
+    "inventoryId": "black-horizon-phase5-fleet-scale-source-inventory",
+    "truthStatus": "generated_source_inventory",
+    "linkedBacklogCards": [
+      {
+        "taskId": "hapa-black-horizon-mvp-source-roadmap-extract",
+        "column": "backlog",
+        "owner": "Human",
+        "relationship": "linked_not_resolved",
+        "note": "This inventory folds source-roadmap extraction into fleet-scale candidate ranking, but leaves the human-owned backlog card intact."
+      },
+      {
+        "taskId": "hapa-black-horizon-mvp-stack-parity-check",
+        "column": "backlog",
+        "owner": "Overwatch",
+        "relationship": "context_for_next_parity_pass",
+        "note": "Stack parity remains a separate product audit card; this inventory supplies its node/source substrate."
+      }
+    ],
+    "rankingRules": [
+      "Prefer verified node-map and Quest Keeper board coverage.",
+      "Prefer local paths with README, AGENTS, manifests, package scripts, and git visibility.",
+      "Prefer roadmap/next/TODO/parity hints that can become rooms, duties, or cards.",
+      "Exclude current core10 from next-candidate ranking while preserving them as context.",
+      "Keep all generated ship/card mappings proposal-only until Review Gate or explicit promotion."
+    ],
+    "activationPlan": [
+      {
+        "step": "review_inventory",
+        "status": "ready",
+        "result": "Human or Overwatch reviews ranked candidates and linked backlog cards."
+      },
+      {
+        "step": "generate_next_ship_cards",
+        "status": "future_safe_work",
+        "result": "Generate draft Hapa Ship cards for selected candidates with truth labels."
+      },
+      {
+        "step": "unity_preview_slice",
+        "status": "future_safe_work",
+        "result": "Load accepted candidates as ghost/read-only fleet previews, not replacements for core10."
+      },
+      {
+        "step": "roadmap_followup",
+        "status": "human_context_preserved",
+        "result": "Use the source-roadmap backlog card as a human-owned review surface rather than auto-closing it."
+      }
+    ],
+    "summary": {
+      "inventoryNodeCount": 52,
+      "nodeMapNodeCount": 29,
+      "questKeeperBoardCount": 52,
+      "questKeeperUpToProtocolCount": 52,
+      "localPathExistsCount": 52,
+      "missingPathCount": 0,
+      "manifestCount": 1,
+      "packageCount": 20,
+      "readmeCount": 43,
+      "roadmapHintCount": 190,
+      "currentCoreFleetCount": 10,
+      "candidatePoolCount": 42,
+      "nextCandidateCount": 12,
+      "futurePoolPreviewCount": 24,
+      "sourceRoadmapTaskLinked": true,
+      "stackParityTaskLinked": true,
+      "coreFleetUnchanged": true,
+      "blockingFailureCount": 0,
+      "boardEventCount": 1021,
+      "boardColumns": {
+        "backlog": 5,
+        "blocked": 1,
+        "done": 83,
+        "review": 34
+      },
+      "truthLabelCounts": {
+        "generated_ship_mapping": 52,
+        "inferred_roadmap_hints": 42,
+        "verified_local_files": 52,
+        "verified_node_map": 29,
+        "verified_quest_keeper_board": 52
+      }
+    }
+  },
+  "rankedCandidateSample": [
+    {
+      "rank": 1,
+      "nodeId": "hapa-space",
+      "displayName": "hapa-space",
+      "path": "$HAPA_SPACE_ROOT",
+      "candidateScore": 100,
+      "truthLabels": [
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "verifiedSignals": {
+        "sourceCount": 3,
+        "questBoardCoverage": "up_to_protocol",
+        "readme": true,
+        "agents": true,
+        "manifest": true,
+        "package": false,
+        "roadmapHintCount": 8,
+        "gitVisible": true
+      },
+      "proposedShipMapping": {
+        "nodeType": "Game / Spatial Runtime",
+        "shipClass": "Scene Carrier",
+        "palette": "cyan-violet",
+        "rooms": [
+          "Hangar",
+          "Bridge",
+          "Interior Lab",
+          "Capture Bay"
+        ]
+      },
+      "roadmapEvidenceSample": [
+        {
+          "file": "README.md",
+          "line": 1,
+          "text": "# Hapa Black Horizon Fleet MVP",
+          "truthLabel": "inferred_roadmap_hint"
+        },
+        {
+          "file": "README.md",
+          "line": 39,
+          "text": "1. Use `Hapa > Black Horizon > Open MVP Demo` to open the MVP scene.",
+          "truthLabel": "inferred_roadmap_hint"
+        },
+        {
+          "file": "README.md",
+          "line": 40,
+          "text": "2. Use `Hapa > Black Horizon > Launch MVP Demo` to open the scene and enter Play Mode.",
+          "truthLabel": "inferred_roadmap_hint"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "nodeId": "hapa",
+      "displayName": "hapa",
+      "path": "$HAPA_DESKTOP_ROOT/hapa",
+      "candidateScore": 99,
+      "truthLabels": [
+        "verified_node_map",
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "verifiedSignals": {
+        "sourceCount": 2,
+        "questBoardCoverage": "up_to_protocol",
+        "readme": true,
+        "agents": true,
+        "manifest": false,
+        "package": true,
+        "roadmapHintCount": 8,
+        "gitVisible": true
+      },
+      "proposedShipMapping": {
+        "nodeType": "Coordination / Logistics",
+        "shipClass": "Quest Relay Carrier",
+        "palette": "amber-cyan",
+        "rooms": [
+          "Bridge",
+          "Dispatch",
+          "Review Gate",
+          "Comms"
+        ]
+      },
+      "roadmapEvidenceSample": [
+        {
+          "file": "README.md",
+          "line": 21,
+          "text": "3. `docs/FEATURE_PARITY.md`: truthful API/CLI/UI parity status for this repo.",
+          "truthLabel": "inferred_roadmap_hint"
+        },
+        {
+          "file": "README.md",
+          "line": 51,
+          "text": "- Small services/apps with narrow responsibilities: main operator UI, media generation, LLM completions, task tracking, telemetry, keys, agent registry, card forging, world state, chat, songs, wiki growth, etc.",
+          "truthLabel": "inferred_roadmap_hint"
+        },
+        {
+          "file": "README.md",
+          "line": 55,
+          "text": "- Cards, Phamiliars, Names, songs, living comics, Janus/spaceship surfaces, Cymatica spatial media, and future gameplay/economy loops.",
+          "truthLabel": "inferred_roadmap_hint"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "nodeId": "qwen-creative-writer-agent",
+      "displayName": "QwenCreativeWriterAgent",
+      "path": "$HAPA_HOME/Documents/Codex/2026-05-27/you-are-an-expert-hapa-protocol-4",
+      "candidateScore": 96,
+      "truthLabels": [
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "verifiedSignals": {
+        "sourceCount": 2,
+        "questBoardCoverage": "up_to_protocol",
+        "readme": true,
+        "agents": true,
+        "manifest": false,
+        "package": true,
+        "roadmapHintCount": 3,
+        "gitVisible": false
+      },
+      "proposedShipMapping": {
+        "nodeType": "Coordination / Logistics",
+        "shipClass": "Quest Relay Carrier",
+        "palette": "amber-cyan",
+        "rooms": [
+          "Bridge",
+          "Dispatch",
+          "Review Gate",
+          "Comms"
+        ]
+      },
+      "roadmapEvidenceSample": [
+        {
+          "file": "README.md",
+          "line": 87,
+          "text": "- `character_card`: optional roleplay card JSON.",
+          "truthLabel": "inferred_roadmap_hint"
+        },
+        {
+          "file": "README.md",
+          "line": 97,
+          "text": "Set `context.session_id`. The node appends user and assistant messages to Hypercore and injects recent session messages into future turns.",
+          "truthLabel": "inferred_roadmap_hint"
+        },
+        {
+          "file": "docs/FEATURE_PARITY.md",
+          "line": 1,
+          "text": "# Feature Parity",
+          "truthLabel": "inferred_roadmap_hint"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "nodeId": "hapa-wiki-growth-agent",
+      "displayName": "hapa-wiki-growth-agent",
+      "path": "$HAPA_DESKTOP_ROOT/hapa-wiki-growth-agent",
+      "candidateScore": 95,
+      "truthLabels": [
+        "verified_node_map",
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "verifiedSignals": {
+        "sourceCount": 3,
+        "questBoardCoverage": "up_to_protocol",
+        "readme": true,
+        "agents": true,
+        "manifest": false,
+        "package": false,
+        "roadmapHintCount": 8,
+        "gitVisible": true
+      },
+      "proposedShipMapping": {
+        "nodeType": "Coordination / Logistics",
+        "shipClass": "Quest Relay Carrier",
+        "palette": "amber-cyan",
+        "rooms": [
+          "Bridge",
+          "Dispatch",
+          "Review Gate",
+          "Comms"
+        ]
+      },
+      "roadmapEvidenceSample": [
+        {
+          "file": "README.md",
+          "line": 49,
+          "text": "Each pass can also generate card media through the local Hapa LTX Node:",
+          "truthLabel": "inferred_roadmap_hint"
+        },
+        {
+          "file": "README.md",
+          "line": 51,
+          "text": "- card image: `Assets/Hapa Wiki Growth Cards/<pass-id>/<card-slug>.png`",
+          "truthLabel": "inferred_roadmap_hint"
+        },
+        {
+          "file": "README.md",
+          "line": 52,
+          "text": "- looping card video: `Assets/Hapa Wiki Growth Cards/<pass-id>/<card-slug>-loop.mp4`",
+          "truthLabel": "inferred_roadmap_hint"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "nodeId": "hapa-wiki-viewer",
+      "displayName": "hapa-wiki-viewer",
+      "path": "$HAPA_DESKTOP_ROOT/hapa-wiki-viewer",
+      "candidateScore": 92,
+      "truthLabels": [
+        "verified_node_map",
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "verifiedSignals": {
+        "sourceCount": 3,
+        "questBoardCoverage": "up_to_protocol",
+        "readme": true,
+        "agents": false,
+        "manifest": false,
+        "package": true,
+        "roadmapHintCount": 3,
+        "gitVisible": true
+      },
+      "proposedShipMapping": {
+        "nodeType": "Coordination / Logistics",
+        "shipClass": "Quest Relay Carrier",
+        "palette": "amber-cyan",
+        "rooms": [
+          "Bridge",
+          "Dispatch",
+          "Review Gate",
+          "Comms"
+        ]
+      },
+      "roadmapEvidenceSample": [
+        {
+          "file": "README.md",
+          "line": 60,
+          "text": "- Obsidian-style `[[wikilinks]]`, card frontmatter (`card_id`, `retrieval_id`, topics/tags/status), Markdown image references, and local video references.",
+          "truthLabel": "inferred_roadmap_hint"
+        },
+        {
+          "file": "README.md",
+          "line": 61,
+          "text": "- Optional raw libraries used by scripts, including WikiOps SQLite data, artifact libraries, YouTube/Takeout data, MassiveHistory imports, and Hapa Dev Proto card snapshots.",
+          "truthLabel": "inferred_roadmap_hint"
+        },
+        {
+          "file": "README.md",
+          "line": 137,
+          "text": "- [Hapa Anvil Node](file://$HAPA_DESKTOP_ROOT/hapa-anvil-node) \u2014 Card standardization/evaluation/forge node for turning raw card ideas into usable artifacts.",
+          "truthLabel": "inferred_roadmap_hint"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "nodeId": "overwatch",
+      "displayName": ".Overwatch",
+      "path": "$HAPA_DESKTOP_ROOT/.Overwatch",
+      "candidateScore": 91,
+      "truthLabels": [
+        "verified_node_map",
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "verifiedSignals": {
+        "sourceCount": 2,
+        "questBoardCoverage": "up_to_protocol",
+        "readme": true,
+        "agents": false,
+        "manifest": false,
+        "package": false,
+        "roadmapHintCount": 6,
+        "gitVisible": true
+      },
+      "proposedShipMapping": {
+        "nodeType": "Coordination / Logistics",
+        "shipClass": "Quest Relay Carrier",
+        "palette": "amber-cyan",
+        "rooms": [
+          "Bridge",
+          "Dispatch",
+          "Review Gate",
+          "Comms"
+        ]
+      },
+      "roadmapEvidenceSample": [
+        {
+          "file": "README.md",
+          "line": 10,
+          "text": "It is designed so a future agent can rehydrate context quickly and operate safely even after total context loss.",
+          "truthLabel": "inferred_roadmap_hint"
+        },
+        {
+          "file": "README.md",
+          "line": 42,
+          "text": "- **Capabilities**: what each node can do today (and what is planned).",
+          "truthLabel": "inferred_roadmap_hint"
+        },
+        {
+          "file": "README.md",
+          "line": 87,
+          "text": "- `MAC_HAPA_CULTIVATION_SUITE.md`: Pulse Node Proto Dev / Hapa Cultivation Suite (capsules + protocol tooling + parity API + Pulse worker scaffold).",
+          "truthLabel": "inferred_roadmap_hint"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "nodeId": "hapa-overwatch-kanban",
+      "displayName": "hapa-overwatch-kanban",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban",
+      "candidateScore": 90,
+      "truthLabels": [
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "verifiedSignals": {
+        "sourceCount": 2,
+        "questBoardCoverage": "up_to_protocol",
+        "readme": true,
+        "agents": false,
+        "manifest": false,
+        "package": true,
+        "roadmapHintCount": 8,
+        "gitVisible": false
+      },
+      "proposedShipMapping": {
+        "nodeType": "Coordination / Logistics",
+        "shipClass": "Quest Relay Carrier",
+        "palette": "amber-cyan",
+        "rooms": [
+          "Bridge",
+          "Dispatch",
+          "Review Gate",
+          "Comms"
+        ]
+      },
+      "roadmapEvidenceSample": [
+        {
+          "file": "README.md",
+          "line": 11,
+          "text": "- UI/API/CLI parity checks.",
+          "truthLabel": "inferred_roadmap_hint"
+        },
+        {
+          "file": "README.md",
+          "line": 20,
+          "text": "- `seed/<project-id>.events.ndjson` with the initial backlog, protocol note, and checkpoint.",
+          "truthLabel": "inferred_roadmap_hint"
+        },
+        {
+          "file": "README.md",
+          "line": 44,
+          "text": "npm run cli -- move blue-fleet-manifest in_progress Blue",
+          "truthLabel": "inferred_roadmap_hint"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "nodeId": "hapa-agent-registry-node",
+      "displayName": "hapa-agent-registry-node",
+      "path": "$HAPA_DESKTOP_ROOT/hapa-agent-registry-node",
+      "candidateScore": 89,
+      "truthLabels": [
+        "verified_node_map",
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "verifiedSignals": {
+        "sourceCount": 3,
+        "questBoardCoverage": "up_to_protocol",
+        "readme": true,
+        "agents": false,
+        "manifest": false,
+        "package": true,
+        "roadmapHintCount": 2,
+        "gitVisible": true
+      },
+      "proposedShipMapping": {
+        "nodeType": "Agent Dispatch",
+        "shipClass": "Agent Registry Tender",
+        "palette": "cyan-green",
+        "rooms": [
+          "Crew Registry",
+          "Dispatch Bay",
+          "Protocol Console",
+          "Recruitment"
+        ]
+      },
+      "roadmapEvidenceSample": [
+        {
+          "file": "README.md",
+          "line": 152,
+          "text": "- The README previously described capability matching/search. The current verified API does not include a capability search route or agent capability field; that remains a next build objective.",
+          "truthLabel": "inferred_roadmap_hint"
+        },
+        {
+          "file": "README.md",
+          "line": 213,
+          "text": "- [Hapa Anvil Node](file://$HAPA_DESKTOP_ROOT/hapa-anvil-node) \u2014 Card standardization/evaluation/forge node for turning raw card ideas into usable artifacts.",
+          "truthLabel": "inferred_roadmap_hint"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "nodeId": "hapa-quest-keeper",
+      "displayName": "hapa-quest-keeper",
+      "path": "$HAPA_DESKTOP_ROOT/hapa-quest-keeper",
+      "candidateScore": 89,
+      "truthLabels": [
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "verifiedSignals": {
+        "sourceCount": 3,
+        "questBoardCoverage": "up_to_protocol",
+        "readme": true,
+        "agents": true,
+        "manifest": false,
+        "package": true,
+        "roadmapHintCount": 1,
+        "gitVisible": false
+      },
+      "proposedShipMapping": {
+        "nodeType": "Coordination / Logistics",
+        "shipClass": "Quest Relay Carrier",
+        "palette": "amber-cyan",
+        "rooms": [
+          "Bridge",
+          "Dispatch",
+          "Review Gate",
+          "Comms"
+        ]
+      },
+      "roadmapEvidenceSample": [
+        {
+          "file": "AGENTS.md",
+          "line": 31,
+          "text": "Use `$hapa-board-keeper` whenever a human or agent asks to refresh board states, audit all Hapa app boards, fill board backlog from docs, update Quest Keeper metrics, or reconcile Overwatch Kanban history.",
+          "truthLabel": "inferred_roadmap_hint"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "nodeId": "hapa-cultivation-suite",
+      "displayName": "hapa-cultivation-suite",
+      "path": "$HAPA_DESKTOP_ROOT/pulse-node-proto-dev/hapa-cultivation-suite",
+      "candidateScore": 87,
+      "truthLabels": [
+        "verified_node_map",
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "verifiedSignals": {
+        "sourceCount": 2,
+        "questBoardCoverage": "up_to_protocol",
+        "readme": true,
+        "agents": false,
+        "manifest": false,
+        "package": true,
+        "roadmapHintCount": 8,
+        "gitVisible": true
+      },
+      "proposedShipMapping": {
+        "nodeType": "Card / Index Forge",
+        "shipClass": "Card Foundry Cruiser",
+        "palette": "gold-cyan",
+        "rooms": [
+          "Card Forge",
+          "Index Core",
+          "Evaluation Lab",
+          "Vault"
+        ]
+      },
+      "roadmapEvidenceSample": [
+        {
+          "file": "README.md",
+          "line": 15,
+          "text": "- **workers/hapa-parity-api**",
+          "truthLabel": "inferred_roadmap_hint"
+        },
+        {
+          "file": "README.md",
+          "line": 17,
+          "text": "- CLI: `hapa-parity-api` (see `workers/hapa-parity-api/src/cli.ts`).",
+          "truthLabel": "inferred_roadmap_hint"
+        },
+        {
+          "file": "README.md",
+          "line": 22,
+          "text": "- `workers/hapa-parity-api/src/server.ts`",
+          "truthLabel": "inferred_roadmap_hint"
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "nodeId": "hapa-living-comic",
+      "displayName": "hapa-living-comic",
+      "path": "$HAPA_DESKTOP_ROOT/hapa-living-comic",
+      "candidateScore": 87,
+      "truthLabels": [
+        "verified_node_map",
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "verifiedSignals": {
+        "sourceCount": 3,
+        "questBoardCoverage": "up_to_protocol",
+        "readme": true,
+        "agents": true,
+        "manifest": false,
+        "package": false,
+        "roadmapHintCount": 8,
+        "gitVisible": true
+      },
+      "proposedShipMapping": {
+        "nodeType": "Operator App",
+        "shipClass": "Command App Cruiser",
+        "palette": "cyan-white",
+        "rooms": [
+          "Operator Bridge",
+          "Workspace",
+          "Panel Bay",
+          "Comms"
+        ]
+      },
+      "roadmapEvidenceSample": [
+        {
+          "file": "README.md",
+          "line": 127,
+          "text": "## Node-app compliance and parity",
+          "truthLabel": "inferred_roadmap_hint"
+        },
+        {
+          "file": "README.md",
+          "line": 129,
+          "text": "This is an active Hapa prototype node app with partial-but-truthful API / CLI / UI parity:",
+          "truthLabel": "inferred_roadmap_hint"
+        },
+        {
+          "file": "README.md",
+          "line": 147,
+          "text": "Future deeper integration options:",
+          "truthLabel": "inferred_roadmap_hint"
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "nodeId": "hapa-spec-scaffold",
+      "displayName": "hapa-spec-scaffold",
+      "path": "$HAPA_DESKTOP_ROOT/hapa-spec-scaffold",
+      "candidateScore": 87,
+      "truthLabels": [
+        "verified_node_map",
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "verifiedSignals": {
+        "sourceCount": 3,
+        "questBoardCoverage": "up_to_protocol",
+        "readme": true,
+        "agents": true,
+        "manifest": false,
+        "package": false,
+        "roadmapHintCount": 7,
+        "gitVisible": true
+      },
+      "proposedShipMapping": {
+        "nodeType": "Card / Index Forge",
+        "shipClass": "Card Foundry Cruiser",
+        "palette": "gold-cyan",
+        "rooms": [
+          "Card Forge",
+          "Index Core",
+          "Evaluation Lab",
+          "Vault"
+        ]
+      },
+      "roadmapEvidenceSample": [
+        {
+          "file": "README.md",
+          "line": 76,
+          "text": "- Standards/parity note: `docs/FEATURE_PARITY.md`",
+          "truthLabel": "inferred_roadmap_hint"
+        },
+        {
+          "file": "README.md",
+          "line": 88,
+          "text": "- [Hapa Anvil Node](file://$HAPA_DESKTOP_ROOT/hapa-anvil-node) \u2014 Card standardization/evaluation/forge node for turning raw card ideas into usable artifacts.",
+          "truthLabel": "inferred_roadmap_hint"
+        },
+        {
+          "file": "AGENTS.md",
+          "line": 28,
+          "text": "If this repo is later promoted into an active node app, future agents must add real surfaces over the same canonical feature spine before claiming parity:",
+          "truthLabel": "inferred_roadmap_hint"
+        }
+      ]
+    }
+  ],
+  "proposedSuccessorCards": [
+    {
+      "proposedTaskId": "phase7-source-inventory-next-fleet-slice",
+      "title": "Phase 7 source-inventory next fleet slice",
+      "owner": "Blue",
+      "priority": "P1",
+      "truthStatus": "generated_proposal_from_verified_inventory",
+      "reason": "Convert the top source-inventory candidates into a human-selectable next ship/station/card slice.",
+      "sourceEvidence": [
+        "phase5_fleet_scale_source_inventory",
+        "phase6_source_roadmap_extract_closeout"
+      ],
+      "candidateNodeIds": [
+        "hapa-space",
+        "hapa",
+        "qwen-creative-writer-agent",
+        "hapa-wiki-growth-agent"
+      ],
+      "acceptance": [
+        "Human chooses or confirms the next fleet expansion slice.",
+        "Each selected node keeps verified/inferred labels on ship mapping, rooms, duties, and card metadata.",
+        "No core10 fleet replacement, canon promotion, or Unity scene persistence is implied."
+      ]
+    },
+    {
+      "proposedTaskId": "phase7-roadmap-hint-triage-to-room-duty-cards",
+      "title": "Phase 7 roadmap hint triage to rooms and duty cards",
+      "owner": "Overwatch",
+      "priority": "P1",
+      "truthStatus": "generated_proposal_from_inferred_hints",
+      "reason": "Turn the 190 roadmap hints into explicit room, panel, duty, and card candidates with confidence labels.",
+      "sourceEvidence": [
+        "phase5_fleet_scale_source_inventory"
+      ],
+      "candidateNodeIds": [
+        "hapa-space",
+        "hapa",
+        "qwen-creative-writer-agent",
+        "hapa-wiki-growth-agent",
+        "hapa-wiki-viewer",
+        "overwatch"
+      ],
+      "acceptance": [
+        "Verified local-doc hints are separated from inferred game design translations.",
+        "Every proposed room, duty, or card links back to a node/file/line sample where available.",
+        "Ambiguous hints become review questions instead of product promises."
+      ]
+    },
+    {
+      "proposedTaskId": "phase7-hapa-space-roadmap-owner-selection",
+      "title": "Phase 7 Hapa Space roadmap owner selection",
+      "owner": "Human",
+      "priority": "P2",
+      "truthStatus": "human_context_required",
+      "reason": "The original source-roadmap card was Human-owned; keep the final ordering choice human-visible.",
+      "sourceEvidence": [
+        "legacy_source_roadmap_card",
+        "phase5_feature_parity_matrix",
+        "phase5_stack_parity_product_audit"
+      ],
+      "candidateNodeIds": [
+        "hapa-space",
+        "hapa",
+        "qwen-creative-writer-agent",
+        "hapa-wiki-growth-agent",
+        "hapa-wiki-viewer",
+        "overwatch"
+      ],
+      "acceptance": [
+        "Human selects which generated proposals should become actual backlog work.",
+        "Source-roadmap extraction is not marked done without an explicit Review Gate or human confirmation.",
+        "The selected path references the RC cutline and does not reopen already resolved stack-parity work."
+      ]
+    }
+  ],
+  "humanDecisionNeeded": [
+    "Confirm whether the legacy Human P2 card should be deferred as superseded, moved to review, or kept as a long-running source-roadmap prompt.",
+    "Choose which proposed Phase 7 cards should be appended to the board.",
+    "Choose whether the next fleet expansion starts with source inventory ranking, roadmap-hint triage, or human-selected Hapa Space priorities."
+  ],
+  "nonClaims": [
+    "This closeout does not move the Human-owned legacy source-roadmap card.",
+    "This closeout does not create new board cards; proposed cards are data-only until a human/Overwatch refill action.",
+    "This closeout does not claim full physical-phone acceptance.",
+    "This closeout does not mutate repos, services, datasets, prefabs, persistent scenes, canon, or generated asset promotions."
+  ],
+  "acceptance": {
+    "legacyCardFound": true,
+    "legacyCardLeftInPlace": true,
+    "humanOwnedContextPreserved": true,
+    "sourceInventoryExists": true,
+    "sourceInventoryUsable": true,
+    "sourceInventoryLinksLegacyCard": true,
+    "stackParityClosureAvailable": true,
+    "featureParityAvailable": true,
+    "successorCardsProposedOnly": true,
+    "noBoardCardsCreatedByGenerator": true,
+    "physicalPhoneBlockersUntouched": true,
+    "moveCurrentTaskToReviewAllowed": true,
+    "blockingFailures": []
+  },
+  "safety": {
+    "performedByThisSlice": {
+      "credentialFilesRead": 0,
+      "authorizationHeadersSent": 0,
+      "liveServiceCallsMade": 0,
+      "datasetWritesMade": 0,
+      "prefabWritesMade": 0,
+      "persistentSceneWritesMade": 0,
+      "canonPromotionsMade": 0,
+      "generatedAssetPromotionsMade": 0,
+      "reviewDecisionsExecuted": 0,
+      "legacyCardMoved": 0,
+      "boardCardsCreated": 0,
+      "destructiveCleanup": false,
+      "paidExternalActions": false,
+      "rawCredentialValuesEmitted": 0
+    },
+    "authorityBoundary": "Generated-data/report/wiki/Second Brain writes only; legacy Human card disposition remains a Review Gate or explicit human decision."
+  },
+  "sourceAnchors": [
+    {
+      "label": "Phase 6 architecture pass",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE6_ARCHITECTURE_PASS_AND_BACKLOG_REFILL_2026-06-01.md",
+      "purpose": "P6 scope and source-roadmap closeout intent.",
+      "exists": true,
+      "sha256": "2f87fb28beff6f625008548b0db3333a199ea94f7893fbcd9e145cdf5bfc08b7"
+    },
+    {
+      "label": "Phase 5 source inventory JSON",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_fleet_scale_source_inventory.json",
+      "purpose": "Verified source inventory and ranked next candidates.",
+      "exists": true,
+      "sha256": "a1c8764fbe2b7f2feeb44db68201b1094a8f041d8e00ee53762b6cf1b777e1f7"
+    },
+    {
+      "label": "Phase 5 source inventory report",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE5_FLEET_SCALE_SOURCE_INVENTORY_REPORT.md",
+      "purpose": "Human-readable source inventory proof.",
+      "exists": true,
+      "sha256": "cb3bce597ee3165e5262d17b62c8755b1a4785b6df11225285e718385ed8603d"
+    },
+    {
+      "label": "Phase 5 stack parity audit",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_stack_parity_product_audit.json",
+      "purpose": "Legacy stack-parity closure and standards status.",
+      "exists": true,
+      "sha256": "dd30dd2bc23b63e210a09fcdf7c020a5b808e7c356aae58846745e7d445fac34"
+    },
+    {
+      "label": "Phase 5 feature parity matrix proof",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_hapa_space_feature_parity_matrix.json",
+      "purpose": "Hapa Space capability parity matrix proof.",
+      "exists": true,
+      "sha256": "ce6d8a910181d167147d222c8ad54e58ce21867c95b1262928d1094d4365494b"
+    },
+    {
+      "label": "Phase 6 RC cutline",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase6_release_candidate_cutline.json",
+      "purpose": "Release-candidate boundary and non-claims.",
+      "exists": true,
+      "sha256": "87037ad109dfabfeddf9362f7d7397e8f25308e46307d26555c3e3ff393a8705"
+    },
+    {
+      "label": "Phase 6 review burn-down",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase6_review_burn_down_evidence_pack.json",
+      "purpose": "Current review grouping and physical-phone blocker watchlist.",
+      "exists": true,
+      "sha256": "d14dd1dac7aa6bd1479d66b28f3388d1413721c499efb9a006b18a0b4ec1234c"
+    },
+    {
+      "label": "Overwatch event log",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson",
+      "purpose": "Append-only task/event ledger.",
+      "exists": true,
+      "sha256": "6ec0671dd90721b7735beba790e23a13830f2c0b52c5ca8fc4e3dedfd78d97b8"
+    }
+  ],
+  "closeoutHash": "0d2596a9676d08c7"
+}

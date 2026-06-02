@@ -1,0 +1,610 @@
+{
+  "schemaVersion": "hapa.black_horizon.phase6_human_handoff_wiki_index.v0.1",
+  "generatedAt": "2026-06-01T13:41:56Z",
+  "taskId": "phase6-human-handoff-wiki-index",
+  "phase": "Phase 6",
+  "phaseName": "Release Candidate Flight",
+  "indexId": "black-horizon-phase6-human-handoff-index-001",
+  "truthStatus": "human_readable_rc_index",
+  "producer": "hapa-fleet-compiler/generate_phase6_human_handoff_wiki_index.py",
+  "summary": {
+    "sectionCount": 10,
+    "sourceLinkCount": 24,
+    "sectionLinkCount": 24,
+    "reportLinkCount": 12,
+    "requiredLinkCount": 6,
+    "missingLinkCount": 0,
+    "missingRequiredLinkCount": 0,
+    "humanActionCount": 5,
+    "autonomousActionCount": 2,
+    "boardEventCount": 1132,
+    "taskCount": 140,
+    "doneCount": 83,
+    "reviewCount": 53,
+    "readyCount": 0,
+    "inProgressCount": 0,
+    "backlogCount": 1,
+    "blockedCount": 3,
+    "phase6TaskCount": 13,
+    "phase6OpenCount": 1,
+    "phase6SafeOpenCount": 0,
+    "blockedPhoneTaskCount": 3,
+    "wikiMirrorPath": "$HAPA_DESKTOP_ROOT/Hapa_Worldbuilding_Wiki/Operations/Black Horizon Phase 6 Human Handoff Wiki Index.md",
+    "secondBrainMirrorPath": "$HAPA_HOME/Documents/Codex/2026-05-25/can-you-grab-my-1-amazon/hapa_second_brain/wiki_articles/black-horizon-phase-6-human-handoff-wiki-index.md",
+    "blockingFailureCount": 0
+  },
+  "quickStart": {
+    "boardUrl": "http://127.0.0.1:5181/",
+    "unityProject": "$HAPA_SPACE_ROOT",
+    "launchScript": "$HAPA_SPACE_ROOT/scripts/operator_alpha_launch.py",
+    "operatorInstruction": "Launch the Operator Alpha stack, run the Phase 6 demo flight script, then use Review Gate for decisions.",
+    "doNotClaim": [
+      "full physical-phone acceptance without attached real-device artifacts",
+      "unresolved artifact ownership",
+      "unreviewed Review Gate decisions",
+      "new canon, dataset, prefab, persistent scene, or generated-asset promotion without evidence and rollback notes"
+    ]
+  },
+  "sections": [
+    {
+      "id": "orientation",
+      "title": "Start Here",
+      "purpose": "One-page RC context, current truth, board state, and protocol.",
+      "sourceLinkIds": [
+        "phase6_architecture",
+        "next_steps",
+        "next_tasks"
+      ],
+      "operatorUse": "Read this first, then launch only the surfaces named below."
+    },
+    {
+      "id": "launch",
+      "title": "Launch And Smoke",
+      "purpose": "Start the Unity/bridge/board proof stack and verify it before any demo.",
+      "sourceLinkIds": [
+        "operator_launch",
+        "hapa_space_readme",
+        "hapa_space_testing"
+      ],
+      "operatorUse": "Use the launch script and README/TESTING docs as the runtime path, not old chat instructions."
+    },
+    {
+      "id": "demo",
+      "title": "Human Demo Flight",
+      "purpose": "Follow the RC cutline and demo script without reading the full archive.",
+      "sourceLinkIds": [
+        "rc_cutline",
+        "human_demo_script",
+        "operator_recording_pack"
+      ],
+      "operatorUse": "Run the flight script in order; keep truth-lane labels visible."
+    },
+    {
+      "id": "review",
+      "title": "Review Gate",
+      "purpose": "Resolve review cards through evidence-linked human decisions.",
+      "sourceLinkIds": [
+        "review_burn_down",
+        "kanban_protocol",
+        "overwatch_event_log"
+      ],
+      "operatorUse": "Use Review Gate decisions only for human review; do not batch-accept by script."
+    },
+    {
+      "id": "phone",
+      "title": "Phone Gate",
+      "purpose": "Separate local/simulator proof from full physical-phone acceptance.",
+      "sourceLinkIds": [
+        "phone_controller_alpha_gate",
+        "physical_phone_acceptance_pack",
+        "physical_phone_runbook"
+      ],
+      "operatorUse": "Attach real-device screenshots or recordings before accepting physical-phone cards."
+    },
+    {
+      "id": "data",
+      "title": "Generated Data",
+      "purpose": "Use the manifest, hub, and telemetry to find evidence without duplicating it.",
+      "sourceLinkIds": [
+        "generated_data_release_manifest",
+        "unity_generated_data_hub",
+        "operator_telemetry"
+      ],
+      "operatorUse": "Use this as the source map for Unity generated-data and wiki/Second Brain mirrors."
+    },
+    {
+      "id": "unity",
+      "title": "Unity Scene",
+      "purpose": "Show what is actually visible and playable in Operator Alpha.",
+      "sourceLinkIds": [
+        "unity_proof_refresh",
+        "demo_scene_polish"
+      ],
+      "operatorUse": "Use this to confirm focus, interior, labels, docs viewer, and runtime polish."
+    },
+    {
+      "id": "game",
+      "title": "Cards And Canon",
+      "purpose": "Explain card/orbit/crew-duty play without claiming unresolved canon ownership.",
+      "sourceLinkIds": [
+        "canon_match_playtest"
+      ],
+      "operatorUse": "Treat the current match transcript as proposal-only game-tuning evidence."
+    },
+    {
+      "id": "risk",
+      "title": "Risk And Authority",
+      "purpose": "Keep secrets, rollback, physical phone, and authority-crossing actions visible.",
+      "sourceLinkIds": [
+        "risk_register",
+        "human_authorization_grant"
+      ],
+      "operatorUse": "Use the risk register before any authority-crossing action or public capture."
+    },
+    {
+      "id": "next-actions",
+      "title": "Next Actions",
+      "purpose": "Separate human actions from autonomous heartbeat work.",
+      "sourceLinkIds": [
+        "source_roadmap_closeout"
+      ],
+      "operatorUse": "Use human actions for review and device proof; use autonomous work only when cards are ready or safe backlog."
+    }
+  ],
+  "links": {
+    "phase6_architecture": {
+      "id": "phase6_architecture",
+      "label": "Phase 6 Architecture Pass",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE6_ARCHITECTURE_PASS_AND_BACKLOG_REFILL_2026-06-01.md",
+      "reportPath": null,
+      "section": "orientation",
+      "truthLane": "planning_refill",
+      "exists": true,
+      "reportExists": null,
+      "sha256": "2f87fb28beff6f625008548b0db3333a199ea94f7893fbcd9e145cdf5bfc08b7",
+      "hashStrategy": "sha256"
+    },
+    "next_steps": {
+      "id": "next_steps",
+      "label": "MVP Next Steps",
+      "path": "$HAPA_COMPILER_WORKSPACE/HAPA_BLACK_HORIZON_MVP_NEXT_STEPS.md",
+      "reportPath": null,
+      "section": "orientation",
+      "truthLane": "verified_status",
+      "exists": true,
+      "reportExists": null,
+      "sha256": "382467a8989e3a71f59e9e880a33f7ccd55822ef8320a0a5c3654e08f6919a86",
+      "hashStrategy": "sha256"
+    },
+    "next_tasks": {
+      "id": "next_tasks",
+      "label": "MVP Next Tasks",
+      "path": "$HAPA_COMPILER_WORKSPACE/HAPA_BLACK_HORIZON_MVP_NEXT_TASKS.md",
+      "reportPath": null,
+      "section": "orientation",
+      "truthLane": "verified_status",
+      "exists": true,
+      "reportExists": null,
+      "sha256": "c1677ad5370a94fb1f4708bbe26ff8884f0e165b1bea68148c716c563f96c4e8",
+      "hashStrategy": "sha256"
+    },
+    "operator_launch": {
+      "id": "operator_launch",
+      "label": "Operator Alpha Launch Script",
+      "path": "$HAPA_SPACE_ROOT/scripts/operator_alpha_launch.py",
+      "reportPath": null,
+      "section": "launch",
+      "truthLane": "verified_runtime",
+      "exists": true,
+      "reportExists": null,
+      "sha256": "0beeee3571d30b7d7c07e767e4eadc8d4f680aab57ebf0c20870bb27fc69aff0",
+      "hashStrategy": "sha256"
+    },
+    "hapa_space_readme": {
+      "id": "hapa_space_readme",
+      "label": "Hapa Space README",
+      "path": "$HAPA_SPACE_ROOT/README.md",
+      "reportPath": null,
+      "section": "launch",
+      "truthLane": "verified_runtime",
+      "exists": true,
+      "reportExists": null,
+      "sha256": "6fcb213bc3bc5422308781a45cae2ff653f369c07e4b01120fdf3d7b91a0a68c",
+      "hashStrategy": "sha256"
+    },
+    "hapa_space_testing": {
+      "id": "hapa_space_testing",
+      "label": "Hapa Space Testing",
+      "path": "$HAPA_SPACE_ROOT/TESTING.md",
+      "reportPath": null,
+      "section": "launch",
+      "truthLane": "verified_runtime",
+      "exists": true,
+      "reportExists": null,
+      "sha256": "28a28fc9736fcb9f68a6b2a575764d5fecfed5d5a1220b8f25607196251653db",
+      "hashStrategy": "sha256"
+    },
+    "rc_cutline": {
+      "id": "rc_cutline",
+      "label": "Phase 6 Release Candidate Cutline",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase6_release_candidate_cutline.json",
+      "reportPath": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE6_RELEASE_CANDIDATE_CUTLINE_REPORT.md",
+      "section": "demo",
+      "truthLane": "generated_proposal",
+      "exists": true,
+      "reportExists": true,
+      "sha256": "87037ad109dfabfeddf9362f7d7397e8f25308e46307d26555c3e3ff393a8705",
+      "hashStrategy": "sha256"
+    },
+    "human_demo_script": {
+      "id": "human_demo_script",
+      "label": "Phase 6 Human Demo Flight Script",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase6_human_demo_flight_script.json",
+      "reportPath": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE6_HUMAN_DEMO_FLIGHT_SCRIPT_REPORT.md",
+      "section": "demo",
+      "truthLane": "generated_proposal",
+      "exists": true,
+      "reportExists": true,
+      "sha256": "95e5feb75eb809fbe827b68104fa74ee88982d055221c042a8c9a236f376f51e",
+      "hashStrategy": "sha256"
+    },
+    "operator_recording_pack": {
+      "id": "operator_recording_pack",
+      "label": "Phase 6 Operator Demo Recording Pack",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase6_operator_demo_recording_pack.json",
+      "reportPath": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE6_OPERATOR_DEMO_RECORDING_PACK_REPORT.md",
+      "section": "capture",
+      "truthLane": "generated_proposal",
+      "exists": true,
+      "reportExists": true,
+      "sha256": "a3c7bd65c84e9cb00af478d600164fb1faf3f17a6ee9fccece7453378cb548bc",
+      "hashStrategy": "sha256"
+    },
+    "review_burn_down": {
+      "id": "review_burn_down",
+      "label": "Phase 6 Review Burn-Down Evidence Pack",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase6_review_burn_down_evidence_pack.json",
+      "reportPath": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE6_REVIEW_BURN_DOWN_EVIDENCE_PACK_REPORT.md",
+      "section": "review",
+      "truthLane": "generated_proposal",
+      "exists": true,
+      "reportExists": true,
+      "sha256": "d14dd1dac7aa6bd1479d66b28f3388d1413721c499efb9a006b18a0b4ec1234c",
+      "hashStrategy": "sha256"
+    },
+    "generated_data_release_manifest": {
+      "id": "generated_data_release_manifest",
+      "label": "Phase 6 Generated Data Release Manifest",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase6_generated_data_release_manifest.json",
+      "reportPath": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE6_GENERATED_DATA_RELEASE_MANIFEST_REPORT.md",
+      "section": "data",
+      "truthLane": "generated_proposal",
+      "exists": true,
+      "reportExists": true,
+      "sha256": null,
+      "hashStrategy": "omitted_to_avoid_release_manifest_hub_index_cycle"
+    },
+    "unity_generated_data_hub": {
+      "id": "unity_generated_data_hub",
+      "label": "Unity Generated Data Hub",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/unity_generated_data_hub.json",
+      "reportPath": null,
+      "section": "data",
+      "truthLane": "verified_runtime",
+      "exists": true,
+      "reportExists": null,
+      "sha256": null,
+      "hashStrategy": "omitted_to_avoid_summary_refresh_cycle"
+    },
+    "operator_telemetry": {
+      "id": "operator_telemetry",
+      "label": "Operator Telemetry Dashboard",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/operator_telemetry_dashboard_v1.json",
+      "reportPath": null,
+      "section": "data",
+      "truthLane": "verified_runtime",
+      "exists": true,
+      "reportExists": null,
+      "sha256": null,
+      "hashStrategy": "omitted_to_avoid_summary_refresh_cycle"
+    },
+    "unity_proof_refresh": {
+      "id": "unity_proof_refresh",
+      "label": "Phase 6 Unity Play Mode Proof Refresh",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase6_unity_play_mode_proof_refresh.json",
+      "reportPath": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE6_UNITY_PLAY_MODE_PROOF_REFRESH_REPORT.md",
+      "section": "unity",
+      "truthLane": "verified_runtime",
+      "exists": true,
+      "reportExists": true,
+      "sha256": "dbeae71f52395f70f1b3322d49b30f4e939f3a08a8253f660db6396b1853324c",
+      "hashStrategy": "sha256"
+    },
+    "demo_scene_polish": {
+      "id": "demo_scene_polish",
+      "label": "Phase 6 Demo Scene Polish Pass",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase6_demo_scene_polish_pass.json",
+      "reportPath": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE6_DEMO_SCENE_POLISH_PASS_REPORT.md",
+      "section": "unity",
+      "truthLane": "verified_runtime",
+      "exists": true,
+      "reportExists": true,
+      "sha256": "f7f5eba46479a8348e5ab9e0401e563aee755ac468494b185c472551e95f44ae",
+      "hashStrategy": "sha256"
+    },
+    "phone_controller_alpha_gate": {
+      "id": "phone_controller_alpha_gate",
+      "label": "Phase 5 Physical Phone Controller Alpha Gate",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_physical_phone_controller_alpha_gate.json",
+      "reportPath": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE5_PHYSICAL_PHONE_CONTROLLER_ALPHA_GATE_REPORT.md",
+      "section": "phone",
+      "truthLane": "blocked",
+      "exists": true,
+      "reportExists": true,
+      "sha256": "8adea6b3f2c4d61a9fc63637fcfc29a5be0bfe5ae59c035e18c23f66836f78e8",
+      "hashStrategy": "sha256"
+    },
+    "physical_phone_acceptance_pack": {
+      "id": "physical_phone_acceptance_pack",
+      "label": "Physical Phone Acceptance Pack",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/phase3b_phone_physical_acceptance_pack.json",
+      "reportPath": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE3B_PHONE_PHYSICAL_ACCEPTANCE_PACK_REPORT.md",
+      "section": "phone",
+      "truthLane": "blocked",
+      "exists": true,
+      "reportExists": true,
+      "sha256": "cd61ad17b07c0ab217153aa405d6a81dc00bda4dc6dbbf80f4233b51cecc8a1d",
+      "hashStrategy": "sha256"
+    },
+    "physical_phone_runbook": {
+      "id": "physical_phone_runbook",
+      "label": "Physical Phone Playtest Runbook",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHYSICAL_PHONE_PLAYTEST_RUNBOOK.md",
+      "reportPath": null,
+      "section": "phone",
+      "truthLane": "blocked",
+      "exists": true,
+      "reportExists": null,
+      "sha256": "8aecf599038897572180436fab4a97e8dc0a346d658afad6172c1e6460823f57",
+      "hashStrategy": "sha256"
+    },
+    "risk_register": {
+      "id": "risk_register",
+      "label": "Phase 6 Risk Register And Rollback Pack",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase6_risk_register_and_rollback_pack.json",
+      "reportPath": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE6_RISK_REGISTER_AND_ROLLBACK_PACK_REPORT.md",
+      "section": "risk",
+      "truthLane": "generated_proposal",
+      "exists": true,
+      "reportExists": true,
+      "sha256": "f208436f558bc6632c6e925100d58ede256c02b970f7675d27b202a86e736fc2",
+      "hashStrategy": "sha256"
+    },
+    "canon_match_playtest": {
+      "id": "canon_match_playtest",
+      "label": "Phase 6 Canon Match Playtest Session",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase6_canon_match_playtest_session.json",
+      "reportPath": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE6_CANON_MATCH_PLAYTEST_SESSION_REPORT.md",
+      "section": "game",
+      "truthLane": "generated_proposal",
+      "exists": true,
+      "reportExists": true,
+      "sha256": "dcc58505b3d54833216eb4a17184db625c08dabd9cea45a9381f7ac8290f12c1",
+      "hashStrategy": "sha256"
+    },
+    "source_roadmap_closeout": {
+      "id": "source_roadmap_closeout",
+      "label": "Phase 6 Source Roadmap Extract Closeout",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase6_source_roadmap_extract_closeout.json",
+      "reportPath": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE6_SOURCE_ROADMAP_EXTRACT_CLOSEOUT_REPORT.md",
+      "section": "next-actions",
+      "truthLane": "generated_proposal",
+      "exists": true,
+      "reportExists": true,
+      "sha256": "49a7dc1b333d7544238a0a61369e7d41eac3037c49d957bad146e2b97e3e01b3",
+      "hashStrategy": "sha256"
+    },
+    "kanban_protocol": {
+      "id": "kanban_protocol",
+      "label": "Overwatch Kanban Protocol",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/docs/OVERWATCH_KANBAN_PROTOCOL.md",
+      "reportPath": null,
+      "section": "review",
+      "truthLane": "verified_protocol",
+      "exists": true,
+      "reportExists": null,
+      "sha256": "319f5ab884cfbd5b057f9cd54f8780e376b564a9aa94ec57463b5b649d98d725",
+      "hashStrategy": "sha256"
+    },
+    "human_authorization_grant": {
+      "id": "human_authorization_grant",
+      "label": "Human Authorization Grant",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
+      "reportPath": null,
+      "section": "risk",
+      "truthLane": "authority_capable",
+      "exists": true,
+      "reportExists": null,
+      "sha256": "569c076feb7634edfdde8e2b5bd51a8f4bdcec4382eab00a09f3cd104d59c325",
+      "hashStrategy": "sha256"
+    },
+    "overwatch_event_log": {
+      "id": "overwatch_event_log",
+      "label": "Overwatch Event Log",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson",
+      "reportPath": null,
+      "section": "review",
+      "truthLane": "verified_event",
+      "exists": true,
+      "reportExists": null,
+      "sha256": null,
+      "hashStrategy": "omitted_to_avoid_live_event_stream_noise"
+    }
+  },
+  "humanActionItems": [
+    {
+      "id": "run-operator-alpha-demo",
+      "label": "Run one Operator Alpha demo flight",
+      "owner": "Human",
+      "why": "The RC is easiest to judge by the scripted route, not by browsing all proof files.",
+      "links": [
+        "human_demo_script",
+        "operator_launch",
+        "rc_cutline"
+      ]
+    },
+    {
+      "id": "review-gate-burn-down",
+      "label": "Use Review Gate on release candidates",
+      "owner": "Human",
+      "why": "The board currently has 53 review cards that require human evidence-linked decisions.",
+      "links": [
+        "review_burn_down",
+        "kanban_protocol"
+      ]
+    },
+    {
+      "id": "attach-physical-phone-proof",
+      "label": "Attach real-device phone artifacts",
+      "owner": "Human",
+      "why": "3 phone cards remain blocked until screenshots/recordings prove real-device orientation and safe commands.",
+      "links": [
+        "phone_controller_alpha_gate",
+        "physical_phone_runbook"
+      ]
+    },
+    {
+      "id": "decide-source-roadmap-card",
+      "label": "Accept, defer, or supersede the Human-owned source-roadmap card",
+      "owner": "Human",
+      "why": "The source-roadmap closeout is evidence-linked, but the legacy card remains Human-owned.",
+      "links": [
+        "source_roadmap_closeout"
+      ]
+    },
+    {
+      "id": "capture-content-pass",
+      "label": "Capture or delegate the public demo recording",
+      "owner": "Human or capture agent",
+      "why": "The recording pack names safe shots and forbidden claims, but no actual final video was captured by this handoff slice.",
+      "links": [
+        "operator_recording_pack",
+        "risk_register"
+      ]
+    }
+  ],
+  "autonomousHeartbeatItems": [
+    {
+      "id": "phase6-safe-pull-queue",
+      "label": "Phase 6 safe autonomous pull queue",
+      "owner": "Overwatch heartbeat",
+      "status": "empty",
+      "taskIds": [],
+      "instruction": "If empty, pause or delete the P6 heartbeat rather than polling a drained queue."
+    },
+    {
+      "id": "post-p6-architecture-pass",
+      "label": "Define P7 only after human demo/review signal",
+      "owner": "Overwatch",
+      "status": "defer_until_human_signal",
+      "taskIds": [],
+      "instruction": "Do not invent P7 breadth until the RC handoff and review pressure are understood."
+    }
+  ],
+  "boardState": {
+    "columns": {
+      "backlog": 1,
+      "blocked": 3,
+      "done": 83,
+      "review": 53
+    },
+    "openPhase6Tasks": [
+      {
+        "id": "phase6-physical-phone-artifact-capture-session",
+        "title": "Phase 6 physical phone artifact capture session",
+        "column": "blocked",
+        "owner": "Green",
+        "priority": "P1",
+        "tags": [
+          "phase6",
+          "phone",
+          "physical-device",
+          "blocked",
+          "evidence"
+        ],
+        "blockReason": "Requires human physical phone artifact capture; simulator and local bridge proof are already preserved but are not sufficient."
+      }
+    ],
+    "safeOpenPhase6Tasks": [],
+    "blockedPhoneTasks": [
+      {
+        "id": "phase4-physical-phone-device-proof-session",
+        "title": "Phase 4 physical phone device proof session",
+        "column": "blocked",
+        "owner": "Green",
+        "priority": "P1",
+        "tags": [
+          "phase4",
+          "phone",
+          "physical-device"
+        ],
+        "blockReason": "Awaiting attached real-device phone artifacts: screenshot/video, orientation and motion proof, safe card command snippet, phone model/browser/LAN/sensor-permission notes."
+      },
+      {
+        "id": "phase5-physical-phone-controller-alpha",
+        "title": "Phase 5 physical phone controller alpha",
+        "column": "blocked",
+        "owner": "Green",
+        "priority": "P1",
+        "tags": [
+          "phase5",
+          "phone",
+          "controller",
+          "physical-device"
+        ],
+        "blockReason": "Blocked pending attached physical phone evidence: screenshot/video for LAN/session deck load, real orientation/motion proof, one safe card command, tester context, and Unity visual response or explicit Unity-not-attached note. Simulator/bridge proof is preserved but not accepted as physical proof."
+      },
+      {
+        "id": "phase6-physical-phone-artifact-capture-session",
+        "title": "Phase 6 physical phone artifact capture session",
+        "column": "blocked",
+        "owner": "Green",
+        "priority": "P1",
+        "tags": [
+          "phase6",
+          "phone",
+          "physical-device",
+          "blocked",
+          "evidence"
+        ],
+        "blockReason": "Requires human physical phone artifact capture; simulator and local bridge proof are already preserved but are not sufficient."
+      }
+    ]
+  },
+  "acceptance": {
+    "linksRequiredPacks": true,
+    "separatesHumanFromAutonomous": true,
+    "mirrorsHaveStableTitles": true,
+    "avoidsProofArchiveDuplication": true,
+    "physicalPhoneAcceptanceNotClaimed": true,
+    "reviewDecisionsExecuted": 0,
+    "missingRequiredLinkCount": 0,
+    "blockingFailures": []
+  },
+  "safety": {
+    "indexOnly": true,
+    "credentialFilesRead": 0,
+    "authorizationHeadersSent": 0,
+    "liveServiceCallsMade": 0,
+    "datasetWritesMade": 0,
+    "prefabWritesMade": 0,
+    "persistentSceneWritesMade": 0,
+    "canonPromotionsMade": 0,
+    "generatedAssetPromotionsMade": 0,
+    "reviewGateDecisionsMade": 0,
+    "physicalPhoneAcceptanceClaimed": false,
+    "destructiveCleanup": false,
+    "paidExternalActions": false,
+    "rawCredentialValuesEmitted": 0
+  }
+}

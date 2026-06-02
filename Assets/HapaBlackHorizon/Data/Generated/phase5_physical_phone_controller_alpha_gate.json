@@ -1,0 +1,171 @@
+{
+  "schemaVersion": "hapa.black_horizon.phase5_physical_phone_controller_alpha_gate.v0.1",
+  "generatedAt": "2026-06-01T07:42:01Z",
+  "gateId": "black-horizon-phase5-physical-phone-controller-alpha-gate",
+  "taskId": "phase5-physical-phone-controller-alpha",
+  "truthStatus": "physical_device_evidence_gate",
+  "summary": {
+    "localBridgeHealthOk": true,
+    "pairingEndpointOk": true,
+    "lanUrlCount": 2,
+    "controlsSmokeOk": true,
+    "motionSmokeOk": true,
+    "authoritySmokeOk": true,
+    "safeCommandCount": 11,
+    "unsupportedCommandRejected": true,
+    "motionProofSource": "simulated",
+    "unityAttachedDuringFreshSmoke": false,
+    "fullPhysicalPhoneAcceptance": false,
+    "missingPhysicalArtifactCount": 7,
+    "boardEventCount": 1067,
+    "boardColumns": {
+      "backlog": 1,
+      "blocked": 2,
+      "done": 83,
+      "review": 42
+    },
+    "blockingFailureCount": 0
+  },
+  "freshLocalProof": {
+    "health": {
+      "path": "/tmp/hapa_p5_phone_health_0736.json",
+      "ok": true,
+      "unityClients": 0
+    },
+    "pairing": {
+      "path": "/tmp/hapa_p5_phone_pairing_0736.json",
+      "ok": true,
+      "sessionCodePresent": true,
+      "qrPayload": "http://192.168.0.36:5192/?session=F73D-FD78",
+      "lanUrls": [
+        "http://192.168.0.36:5192/?session=F73D-FD78",
+        "http://10.0.0.240:5192/?session=F73D-FD78"
+      ]
+    },
+    "controls": {
+      "path": "/tmp/hapa_p5_phone_controls_0736.log",
+      "ok": true,
+      "acceptedCommands": [
+        "SelectShip",
+        "FocusSelectedShip",
+        "Recenter",
+        "EnterInterior",
+        "ExitInterior",
+        "PlayNodeDutyCard",
+        "PlaySafeDutyCard",
+        "ApplyOverwatchFilter",
+        "CycleOverwatchFilter",
+        "ClearOverwatchFilter",
+        "Cancel"
+      ],
+      "unsupportedRejected": true,
+      "websocketUnityAccepted": false,
+      "unityFileAccepted": false
+    },
+    "motion": {
+      "path": "/tmp/hapa_p5_phone_motion_0736.log",
+      "ok": true,
+      "orientationMode": "over-shoulder-left",
+      "controlIntent": "left shoulder intent",
+      "motion": {
+        "source": "simulated",
+        "permission": "smoke-test",
+        "sensorActive": false,
+        "yaw": 18,
+        "pitch": 64,
+        "roll": -42,
+        "x": 32,
+        "y": -12,
+        "z": 6,
+        "updatedAt": "2026-06-01T07:38:13.753Z"
+      },
+      "motionPrivacy": "local visual-control intent only; no GPS, identity, credential, repo, service, prefab, scene, or asset mutation authority",
+      "websocketUnityAccepted": false,
+      "unityFileAccepted": false
+    },
+    "authority": {
+      "path": "/tmp/hapa_p5_phone_authority_0736.log",
+      "ok": true,
+      "operationId": "generated_asset_promotion_preview",
+      "authorityResult": "request_recorded_no_external_mutation",
+      "rejectedDraft": 400,
+      "rejectedWrongPhrase": 400
+    }
+  },
+  "missingPhysicalArtifacts": [
+    "attached phone screenshot or short recording showing the deck loaded from LAN URL/session",
+    "attached phone screenshot or recording showing orientation mode changes on the real device",
+    "attached phone screenshot or recording showing physical IMU or clearly labeled sensor-permission result",
+    "desktop /api/last-command snippet after Motion Focus from the physical phone",
+    "desktop /api/last-command snippet after one safe card command from the physical phone",
+    "phone model, browser, LAN type/network note, and sensor permission result",
+    "Unity screenshot/log showing visual response when Unity is attached, or explicit Unity-not-attached note"
+  ],
+  "relatedBlockedTasks": [
+    {
+      "taskId": "phase4-physical-phone-device-proof-session",
+      "column": "blocked",
+      "relationship": "same_real_device_evidence_gate"
+    }
+  ],
+  "sourceAnchors": [
+    {
+      "label": "Phase 3B physical phone acceptance pack",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE3B_PHONE_PHYSICAL_ACCEPTANCE_PACK_REPORT.md",
+      "purpose": "Existing review-ready partial phone proof.",
+      "exists": true
+    },
+    {
+      "label": "Physical phone playtest runbook",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHYSICAL_PHONE_PLAYTEST_RUNBOOK.md",
+      "purpose": "Human device-pass instructions.",
+      "exists": true
+    },
+    {
+      "label": "Physical phone evidence checklist",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/physical_phone_playtest_evidence_checklist.json",
+      "purpose": "Required attached artifact checklist.",
+      "exists": true
+    },
+    {
+      "label": "Phone control wiring report",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHONE_CONTROL_WIRING_FIX_REPORT.md",
+      "purpose": "Safe command wiring proof.",
+      "exists": true
+    },
+    {
+      "label": "Phone motion report",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHONE_MOTION_6DOF_PROOF_REPORT.md",
+      "purpose": "Simulated 6DOF/motion proof.",
+      "exists": true
+    },
+    {
+      "label": "Phone authority confirmation report",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4B_PHONE_AUTHORIZED_ACTION_CONFIRMATIONS_REPORT.md",
+      "purpose": "Authorized action confirmation proof.",
+      "exists": true
+    }
+  ],
+  "acceptance": {
+    "localBridgeProofRefreshed": true,
+    "safeControlsVerified": true,
+    "simulatedMotionVerifiedButNotPhysical": true,
+    "authorityRequestsRemainNoExternalMutation": true,
+    "fullPhysicalDeviceEvidenceAttached": false,
+    "missingArtifactListPreserved": true,
+    "moveToReviewAllowed": false,
+    "recommendedBoardColumn": "blocked",
+    "blockingFailures": []
+  },
+  "safety": {
+    "credentialAccessUsed": false,
+    "liveExternalServiceCallsMade": false,
+    "datasetWritesMade": false,
+    "prefabWritesMade": false,
+    "persistentSceneWritesMade": false,
+    "canonPromotionsMade": false,
+    "generatedAssetPromotionsMade": false,
+    "reviewAutoAcceptance": false,
+    "rawCredentialValuesEmitted": false
+  }
+}

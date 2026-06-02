@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.phase5_ship_card_deck_builder_alpha.v0.1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "deckBuilderId",
+    "truthStatus",
+    "summary",
+    "deck",
+    "previewVariants",
+    "promotionBoundary",
+    "acceptance",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.phase5_ship_card_deck_builder_alpha.v0.1"
+    },
+    "truthStatus": {
+      "const": "operator_alpha_deck_builder_contract"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "deck": {
+      "type": "object"
+    },
+    "previewVariants": {
+      "type": "array",
+      "minItems": 3
+    },
+    "acceptance": {
+      "type": "object"
+    },
+    "safety": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

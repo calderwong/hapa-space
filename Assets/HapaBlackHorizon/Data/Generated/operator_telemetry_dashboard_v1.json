@@ -1,0 +1,429 @@
+{
+  "schemaVersion": "hapa.black_horizon.operator_telemetry_dashboard.v0.1",
+  "generatedAt": "2026-06-01T13:41:55Z",
+  "dashboardId": "black-horizon-operator-telemetry-dashboard-v1",
+  "truthStatus": "runtime_dashboard_snapshot",
+  "style": {
+    "system": "Hapa/Astros",
+    "base": "#020617",
+    "panel": "#09111f",
+    "text": "#d6e7ff",
+    "accents": {
+      "runtime_verified": "#5EF3C8",
+      "proposal_only": "#C061FF",
+      "future_authority": "#FF8A4C",
+      "blocked_or_unknown": "#FF5F7A"
+    },
+    "density": "compact operator dashboard"
+  },
+  "source": {
+    "producer": "hapa-fleet-compiler/generate_operator_telemetry_dashboard_v1.py",
+    "sourceAnchors": [
+      {
+        "id": "overwatch_event_log",
+        "label": "Overwatch event log",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson",
+        "use": "Append-only board source.",
+        "exists": true,
+        "truthStatus": "source_anchor_verified"
+      },
+      {
+        "id": "node_runtime_state",
+        "label": "Node runtime state",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json",
+        "use": "Read-only node health and freshness source.",
+        "exists": true,
+        "truthStatus": "source_anchor_verified"
+      },
+      {
+        "id": "unity_generated_data_hub",
+        "label": "Unity generated data hub",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/unity_generated_data_hub.json",
+        "use": "Generated-data integrity source.",
+        "exists": true,
+        "truthStatus": "source_anchor_verified"
+      },
+      {
+        "id": "phase5_control_plane",
+        "label": "Phase 5 live telemetry control plane",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_live_telemetry_control_plane_alpha.json",
+        "use": "Normalized Operator Alpha telemetry/authority source.",
+        "exists": true,
+        "truthStatus": "source_anchor_verified"
+      },
+      {
+        "id": "phone_control_fix",
+        "label": "Phone control fix report",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHONE_CONTROL_WIRING_FIX_REPORT.md",
+        "use": "Phone command proof.",
+        "exists": true,
+        "truthStatus": "source_anchor_verified"
+      },
+      {
+        "id": "focus_interior_fix",
+        "label": "Focus/interior readability report",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/DEMO_FOCUS_INTERIOR_READABILITY_FIX_REPORT.md",
+        "use": "Visual readability proof.",
+        "exists": true,
+        "truthStatus": "source_anchor_verified"
+      },
+      {
+        "id": "asset_protocol",
+        "label": "Asset kit promotion protocol report",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/ASSET_KIT_PROMOTION_PROTOCOL_REPORT.md",
+        "use": "Future authority proof.",
+        "exists": true,
+        "truthStatus": "source_anchor_verified"
+      },
+      {
+        "id": "onboarding_pack",
+        "label": "Operator onboarding content pack v2 report",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/OPERATOR_ONBOARDING_CONTENT_PACK_V2_REPORT.md",
+        "use": "Human demo pack proof.",
+        "exists": true,
+        "truthStatus": "source_anchor_verified"
+      }
+    ]
+  },
+  "summary": {
+    "panelCount": 7,
+    "statusChipCount": 8,
+    "boardEvents": 1132,
+    "totalTasks": 140,
+    "reviewTasks": 53,
+    "doneTasks": 83,
+    "backlogTasks": 1,
+    "blockedTasks": 3,
+    "runtimeNodes": 10,
+    "shipCards": 10,
+    "healthyServices": 1,
+    "unknownOrOfflineServices": 9,
+    "generatedArtifacts": 77,
+    "unityCopiedArtifacts": 75,
+    "missingGeneratedSources": 0,
+    "mismatchedUnityCopies": 0,
+    "phoneBridgeReachable": true,
+    "phoneUnityLinked": true,
+    "controlPlaneLanes": 4,
+    "controlPlaneNodeRows": 10,
+    "controlPlaneLiveLoopback": true,
+    "controlPlaneBoardLinked": true,
+    "controlPlaneUnityLinked": true,
+    "controlPlaneSecretsEmitted": 0,
+    "reviewGateStillRequired": true
+  },
+  "truthLanes": {
+    "runtime_verified": {
+      "label": "Runtime Verified",
+      "accent": "#5EF3C8",
+      "meaning": "Derived from board events, generated data, phone bridge endpoints, or read-only node runtime files."
+    },
+    "proposal_only": {
+      "label": "Proposal Only",
+      "accent": "#C061FF",
+      "meaning": "Useful staged design or match/build state; no live mutation authority."
+    },
+    "future_authority": {
+      "label": "Authority Gated",
+      "accent": "#FF8A4C",
+      "meaning": "Requires explicit human Review Gate approval before any writer or promotion path."
+    },
+    "blocked_or_unknown": {
+      "label": "Blocked / Unknown",
+      "accent": "#FF5F7A",
+      "meaning": "Must remain visible until a human or safe read-only check resolves it."
+    }
+  },
+  "statusChips": [
+    {
+      "label": "Board Events",
+      "value": 1132,
+      "truthLane": "runtime_verified",
+      "accent": "#5EF3C8",
+      "note": "Append-only event count at snapshot time."
+    },
+    {
+      "label": "Review Queue",
+      "value": 53,
+      "truthLane": "runtime_verified",
+      "accent": "#5EF3C8",
+      "note": "Cards ready for human Review Gate."
+    },
+    {
+      "label": "Fleet Nodes",
+      "value": 10,
+      "truthLane": "runtime_verified",
+      "accent": "#5EF3C8",
+      "note": "Read-only runtime node records."
+    },
+    {
+      "label": "Unknown/Offline Services",
+      "value": 9,
+      "truthLane": "blocked_or_unknown",
+      "accent": "#FF5F7A",
+      "note": "Visible unresolved service states."
+    },
+    {
+      "label": "Data Hub Ready",
+      "value": true,
+      "truthLane": "runtime_verified",
+      "accent": "#5EF3C8",
+      "note": "Generated source/Unity data hashes are aligned."
+    },
+    {
+      "label": "Control Plane",
+      "value": "linked",
+      "truthLane": "runtime_verified",
+      "accent": "#5EF3C8",
+      "note": "Board and Unity consume the same normalized artifact."
+    },
+    {
+      "label": "Phone Bridge",
+      "value": "linked",
+      "truthLane": "runtime_verified",
+      "accent": "#5EF3C8",
+      "note": "Phone/WebSocket bridge local state."
+    },
+    {
+      "label": "Mutation Channels",
+      "value": 0,
+      "truthLane": "future_authority",
+      "accent": "#FF8A4C",
+      "note": "Repo/service/prefab/scene/canon/generated-asset mutation disabled."
+    }
+  ],
+  "panels": {
+    "board": {
+      "truthLane": "runtime_verified",
+      "totalEvents": 1132,
+      "totalTasks": 140,
+      "columnCounts": {
+        "backlog": 1,
+        "blocked": 3,
+        "done": 83,
+        "review": 53
+      },
+      "reviewTaskCount": 53,
+      "doneTaskCount": 83,
+      "backlogTaskCount": 1,
+      "blockedTaskCount": 3,
+      "reviewDecisionCount": 72,
+      "progressPercent": 59,
+      "reviewPressurePercent": 38,
+      "oldestReviewAgeHours": 32.75,
+      "newestReviewAgeHours": 0.06,
+      "reviewByOwner": {
+        "Blue": 15,
+        "Green": 12,
+        "Overwatch": 14,
+        "Red": 12
+      },
+      "eventTypeCounts": {
+        "checkpoint": 106,
+        "message": 165,
+        "protocol_note": 5,
+        "review_decision": 72,
+        "task_blocked": 4,
+        "task_comment": 220,
+        "task_created": 140,
+        "task_moved": 340,
+        "task_updated": 1,
+        "telemetry": 79
+      },
+      "actorEventCounts": {
+        "Blue": 48,
+        "Calder": 288,
+        "Green": 63,
+        "Overwatch": 660,
+        "PhoneDeck": 20,
+        "QuestKeeper": 6,
+        "Red": 47
+      },
+      "latestEvent": {
+        "sequence": 1132,
+        "type": "checkpoint",
+        "actor": "Overwatch",
+        "ts": "2026-06-01T13:40:59.407Z"
+      }
+    },
+    "fleet": {
+      "truthLane": "runtime_verified",
+      "runtimeStateId": "black-horizon-runtime-20260530T211122Z",
+      "runtimeGeneratedAt": "2026-05-30T21:11:22Z",
+      "manifestNodes": 10,
+      "shipCards": 10,
+      "runtimeNodes": 10,
+      "liveStateCounts": {
+        "observed_ok": 7,
+        "observed_warn": 3
+      },
+      "freshnessCounts": {
+        "fresh": 10
+      },
+      "serviceEndpointCounts": {
+        "healthy": 1,
+        "offline_or_unreachable": 3,
+        "unknown_no_candidate": 6
+      },
+      "capabilityCounts": {
+        "auth_required": 1,
+        "not_attempted": 9
+      },
+      "highAttentionNodes": [
+        {
+          "nodeId": "hapa-dev-proto",
+          "overall": "observed_warn",
+          "summary": "Current git observation: 1185 status line(s), treat as a coordination/repair signal."
+        },
+        {
+          "nodeId": "hapa-mlx-station",
+          "overall": "observed_warn",
+          "summary": "Current git observation: 27 status line(s), treat as a coordination/repair signal."
+        },
+        {
+          "nodeId": "hapa-worldbuilding-wiki",
+          "overall": "observed_warn",
+          "summary": "Current git observation: 77 status line(s), treat as a coordination/repair signal."
+        }
+      ],
+      "unknownOrOfflineServices": 9,
+      "healthyServices": 1,
+      "authRequiredCapabilities": 1
+    },
+    "generatedData": {
+      "truthLane": "runtime_verified",
+      "hubId": "black-horizon-unity-generated-data-hub-v1",
+      "generatedAt": "not_embedded_to_avoid_telemetry_hub_refresh_cycle",
+      "artifactCount": 77,
+      "unityCopiedArtifactCount": 75,
+      "missingSourceCount": 0,
+      "mismatchedUnityCopyCount": 0,
+      "blockedItemCount": 1,
+      "countsByTruthLane": {
+        "verified_runtime": 21,
+        "generated_proposal": 34,
+        "blocked": 1,
+        "lore_frame": 5,
+        "future_authority": 16
+      },
+      "countsByCategory": {
+        "fleet": 4,
+        "cards": 3,
+        "crew": 4,
+        "release": 7,
+        "content": 2,
+        "standards": 6,
+        "runtime": 3,
+        "telemetry": 2,
+        "phone": 2,
+        "interiors": 4,
+        "canon_scene": 3,
+        "match": 6,
+        "builder": 7,
+        "architecture": 1,
+        "authority": 12,
+        "world_state": 1,
+        "onboarding": 5,
+        "source-truth": 1,
+        "unity": 3,
+        "lore_mechanics": 1
+      },
+      "operatorReady": true
+    },
+    "controlPlane": {
+      "truthLane": "runtime_verified",
+      "controlPlaneId": "black-horizon-phase5-live-telemetry-control-plane-alpha",
+      "laneCount": 4,
+      "nodeRowCount": 10,
+      "liveLoopbackServiceSurfaced": true,
+      "liveLoopbackStatusCode": 200,
+      "authorizedDatasetWritesObserved": 13,
+      "authorizedServiceCallsObserved": 20,
+      "rawCredentialValuesEmitted": 0,
+      "failureUnknownCount": 10,
+      "boardConsumesArtifact": true,
+      "unityConsumesArtifact": true
+    },
+    "phone": {
+      "truthLane": "runtime_verified",
+      "bridgeReachable": true,
+      "pairingReady": true,
+      "safeCommandsOnly": true,
+      "sessionCode": "19F7-3165",
+      "qrPayload": "http://192.168.0.36:5192/?session=19F7-3165",
+      "lanUrls": [
+        "http://127.0.0.1:5192/?session=19F7-3165",
+        "http://192.168.0.36:5192/?session=19F7-3165",
+        "http://10.0.0.240:5192/?session=19F7-3165"
+      ],
+      "orientationModes": [
+        "strategy-landscape",
+        "avatar-portrait",
+        "over-shoulder-left",
+        "over-shoulder-right"
+      ],
+      "webSocketClients": 1,
+      "unityClients": 1,
+      "lastUnityAccepted": true,
+      "lastUnityStatus": {
+        "accepted": true,
+        "processedAtUtc": "2026-06-01T11:04:48.065Z",
+        "source": "HapaWebSocketCommandBridge",
+        "summary": "accepted websocket command",
+        "commandId": "unity-ws-overwatch-filter-command"
+      },
+      "assumptions": [
+        "Desktop and phone must be on the same local network.",
+        "Use the LAN URL from this payload for a physical phone; 127.0.0.1 only works on the desktop.",
+        "This MVP session code scopes UI provenance only; it is not authentication.",
+        "Allowed commands remain limited to the safe HapaInputRouter command list.",
+        "Privileged actions require a confirmation envelope and are recorded as request evidence before execution."
+      ]
+    },
+    "authority": {
+      "truthLane": "future_authority",
+      "repoMutationEnabled": false,
+      "serviceExecutionEnabled": false,
+      "credentialAccessEnabled": false,
+      "prefabWritesEnabled": false,
+      "persistentSceneMutationEnabled": false,
+      "canonPromotionEnabled": false,
+      "generatedAssetPromotionEnabled": false,
+      "humanReviewGateRequired": true,
+      "nextAuthorityWork": "phase3-architecture-decision-record-pack"
+    },
+    "nextAction": {
+      "truthLane": "runtime_verified",
+      "recommendedTaskId": "hapa-black-horizon-mvp-source-roadmap-extract",
+      "reason": "Pull the remaining safe backlog card, then pause for human Review Gate acceptance.",
+      "backlog": [
+        {
+          "id": "hapa-black-horizon-mvp-source-roadmap-extract",
+          "title": "Extract concrete roadmap from source review",
+          "owner": "Human",
+          "priority": "P2"
+        }
+      ]
+    }
+  },
+  "operatorReadouts": [
+    "The board is review-heavy; this is expected until a human accepts or revises review cards.",
+    "The Phase 5 control plane is the shared Operator Alpha telemetry artifact for Unity and the board.",
+    "Unknown/offline/auth-required node states are intentionally visible and are not treated as failures.",
+    "The phone bridge is local visual/control intent only; session code is provenance, not authentication.",
+    "Generated data is operator-ready only while missing sources and mismatched Unity copies remain zero.",
+    "No dashboard panel grants mutation or promotion authority."
+  ],
+  "safety": {
+    "authorityExpanded": false,
+    "repositoryMutationEnabled": false,
+    "serviceExecutionEnabled": false,
+    "credentialAccessEnabled": false,
+    "unityPrefabWriteEnabled": false,
+    "unityPersistentSceneMutationEnabled": false,
+    "canonPromotionEnabled": false,
+    "generatedAssetPromotionEnabled": false,
+    "serviceStartAttempted": false,
+    "reviewGateStillRequired": true
+  }
+}

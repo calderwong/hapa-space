@@ -1,0 +1,287 @@
+{
+  "schemaVersion": "hapa.black_horizon.asset_kit_promotion_protocol.v0.1",
+  "generatedAt": "2026-05-31T00:33:16Z",
+  "protocolId": "asset-kit-promotion-protocol-db95a812ffe2f763",
+  "truthStatus": "future_authority_protocol",
+  "safeMode": true,
+  "promotionEnabled": false,
+  "requiresHumanReviewGate": true,
+  "source": {
+    "assetPack": "Creepy Cat 3D Scifi Kit Vol 3",
+    "assetRoot": "Assets/Creepy_Cat/3D Scifi Kit Vol 3",
+    "libraryId": "black-horizon-kit-modules-v1",
+    "moduleLibraryHash": "17e6e5f938fb393d6e032c2ea9660135aa8e6a588b5a51ba1db1bfc2dd6bb991",
+    "buildPromotionProtocolId": "build-promotion-protocol-4eae49aac08aaf10",
+    "buildPromotionProtocolHash": "07baa6572e15cc9efcada9f42f0c7a244279b77bbade2972365834da79f406d0",
+    "dryRunId": "build-recipe-promotion-dry-run-335c392ce57d9d30",
+    "dryRunHash": "d09d6434cf9156d56d3973732c5ca6a8cb298e75c98a53a6586e94d09b111e80",
+    "builderId": "procedural-fleet-builder-v2-dc2bca5dcd990fea",
+    "builderHash": "fcd6a0288bb8f5ce959bac4ade6753ae1d20ae248dabe63728a9b1c7d6137d13",
+    "validationGeneratedAt": "2026-05-30T22:16:50Z",
+    "validatorVersion": "build-validator.v0"
+  },
+  "summary": {
+    "moduleCount": 12,
+    "modulesWithRequiredMetadata": 12,
+    "vendorAssetRootCount": 1,
+    "promotionLaneCount": 4,
+    "authorityGateCount": 6,
+    "candidateReviewEntries": 3,
+    "candidateMetadataComplete": 3,
+    "rollbackStepCount": 6,
+    "forbiddenActionCount": 8,
+    "mutationChannelsEnabled": 0,
+    "humanReviewRequired": true
+  },
+  "requiredModuleMetadata": {
+    "fields": [
+      "id",
+      "label",
+      "category",
+      "allowedKinds",
+      "roleTags",
+      "canonTags",
+      "prefabPath",
+      "socketsProvided",
+      "cost",
+      "budget",
+      "placement",
+      "symmetry",
+      "scaleRange",
+      "costBand",
+      "intendedNodeRoles",
+      "variantDestination"
+    ],
+    "missingByModule": {}
+  },
+  "candidateReviewRequirements": [
+    {
+      "recipeId": "recipe_hapa_telemetry_picket_awacs_v001",
+      "targetNodeId": "hapa-telemetry-node",
+      "proposedDestination": "Assets/HapaBlackHorizon/Prefabs/GeneratedCandidates/recipe_hapa_telemetry_picket_awacs_v001.prefab",
+      "validatorHash": "cebdf4f14ac1356b",
+      "metadataComplete": true,
+      "missingMetadata": [],
+      "confirmationPhrase": "CONFIRM HAPA PROMOTION recipe_hapa_telemetry_picket_awacs_v001 cebdf4f14ac1356b",
+      "promotionEnabled": false,
+      "authorityState": "awaiting_human_review_gate"
+    },
+    {
+      "recipeId": "recipe_horizon_archive_station_keystone_v001",
+      "targetNodeId": "hapa-worldbuilding-wiki",
+      "proposedDestination": "Assets/HapaBlackHorizon/Prefabs/GeneratedCandidates/recipe_horizon_archive_station_keystone_v001.prefab",
+      "validatorHash": "4a6b5217f27e0aed",
+      "metadataComplete": true,
+      "missingMetadata": [],
+      "confirmationPhrase": "CONFIRM HAPA PROMOTION recipe_horizon_archive_station_keystone_v001 4a6b5217f27e0aed",
+      "promotionEnabled": false,
+      "authorityState": "awaiting_human_review_gate"
+    },
+    {
+      "recipeId": "recipe_hapa_anvil_utility_forge_runner_v001",
+      "targetNodeId": "hapa-anvil-node",
+      "proposedDestination": "Assets/HapaBlackHorizon/Prefabs/GeneratedCandidates/recipe_hapa_anvil_utility_forge_runner_v001.prefab",
+      "validatorHash": "33f58a3bf69d47a0",
+      "metadataComplete": true,
+      "missingMetadata": [],
+      "confirmationPhrase": "CONFIRM HAPA PROMOTION recipe_hapa_anvil_utility_forge_runner_v001 33f58a3bf69d47a0",
+      "promotionEnabled": false,
+      "authorityState": "awaiting_human_review_gate"
+    }
+  ],
+  "promotionLanes": [
+    {
+      "id": "vendor_reference",
+      "label": "Vendor Reference",
+      "truthLane": "local_asset_inventory",
+      "description": "Reference purchased kit assets in place under Assets/Creepy_Cat/3D Scifi Kit Vol 3.",
+      "allowedNow": [
+        "read metadata",
+        "render non-persistent previews",
+        "record prefabPath provenance"
+      ],
+      "forbiddenNow": [
+        "edit vendor prefab",
+        "move vendor files",
+        "overwrite imported kit materials"
+      ],
+      "reviewOwner": "Human asset/license reviewer"
+    },
+    {
+      "id": "hapa_generated_candidate",
+      "label": "Hapa Generated Candidate",
+      "truthLane": "generated_proposal",
+      "description": "Assemble kit-backed variants as generated candidates with source cards, module ids, validator hashes, and dry-run text.",
+      "allowedNow": [
+        "generate JSON/schema",
+        "spawn Play Mode ghost preview",
+        "append proposal telemetry"
+      ],
+      "forbiddenNow": [
+        "write prefab",
+        "persist scene",
+        "claim canon acceptance"
+      ],
+      "reviewOwner": "Human build reviewer"
+    },
+    {
+      "id": "hapa_promoted_prefab",
+      "label": "Hapa Promoted Prefab",
+      "truthLane": "future_authority",
+      "description": "Future authority lane for durable Hapa-prefab variants copied or authored under Assets/HapaBlackHorizon after exact human review.",
+      "allowedNow": [
+        "document requirements",
+        "dry-run exact proposed changes"
+      ],
+      "forbiddenNow": [
+        "copy assets",
+        "write prefabs",
+        "change addressable labels"
+      ],
+      "reviewOwner": "Human canon/build reviewer"
+    },
+    {
+      "id": "canon_game_asset",
+      "label": "Canon Game Asset",
+      "truthLane": "future_authority",
+      "description": "Future lane where a promoted Hapa asset becomes canon/card/game usable while preserving Creepy Cat 3D Scifi Kit Vol 3 provenance.",
+      "allowedNow": [
+        "prepare card/import plan",
+        "link proposed lore state"
+      ],
+      "forbiddenNow": [
+        "canon promotion",
+        "Anvil/Lance service write",
+        "runtime balance mutation"
+      ],
+      "reviewOwner": "Human canon steward"
+    }
+  ],
+  "authorityGates": [
+    {
+      "id": "asset_inventory_license_gate",
+      "label": "Asset Inventory And License",
+      "requiredEvidence": [
+        "asset pack name and local asset root are recorded",
+        "vendor prefab paths remain under the vendor root",
+        "license/usage notes are reviewed by a human before redistribution or published footage claims"
+      ]
+    },
+    {
+      "id": "module_metadata_gate",
+      "label": "Module Metadata Completeness",
+      "requiredEvidence": [
+        "module id, label, category, allowed kinds, and role tags are present",
+        "socket, placement, symmetry, scale, cost, and budget metadata are present",
+        "variantDestination points under Assets/HapaBlackHorizon"
+      ]
+    },
+    {
+      "id": "recipe_validation_gate",
+      "label": "Recipe Validation",
+      "requiredEvidence": [
+        "build recipe validation report remains valid",
+        "validator hash in the selected preview matches the review entry",
+        "source card provenance is visible"
+      ]
+    },
+    {
+      "id": "visual_qa_gate",
+      "label": "Visual And Walkability QA",
+      "requiredEvidence": [
+        "Play Mode ghost preview is visible",
+        "ship/interior labels are readable in focus and interior modes",
+        "walkable boundary, gravity, and control panel affordances are checked where applicable"
+      ]
+    },
+    {
+      "id": "dry_run_gate",
+      "label": "Dry-Run And Exact Confirmation",
+      "requiredEvidence": [
+        "missing/wrong confirmations are refused",
+        "exact confirmation returns text-only proposed changes",
+        "human reviewer enters the exact phrase after checking hashes and destination"
+      ]
+    },
+    {
+      "id": "rollback_gate",
+      "label": "Rollback And Audit",
+      "requiredEvidence": [
+        "rollback steps are written before any future writer is enabled",
+        "board event, report, and generated-data hub links are attached",
+        "review decision remains append-only and reversible by follow-up card"
+      ]
+    }
+  ],
+  "rollbackPlan": [
+    {
+      "step": 1,
+      "action": "Mark the candidate revise/defer in Review Gate with evidence link and reason."
+    },
+    {
+      "step": 2,
+      "action": "Remove or supersede generated candidate metadata through a new generator run, preserving prior hashes."
+    },
+    {
+      "step": 3,
+      "action": "If a future prefab writer exists, delete only Hapa-owned generated candidate prefabs named in the dry-run envelope."
+    },
+    {
+      "step": 4,
+      "action": "Never delete or rewrite vendor-kit source assets during rollback."
+    },
+    {
+      "step": 5,
+      "action": "Refresh Unity generated data hub and rerun board/Unity smoke checks."
+    },
+    {
+      "step": 6,
+      "action": "Append an Overwatch checkpoint that names the reverted candidate ids and surviving canon state."
+    }
+  ],
+  "requiredEvidenceBundle": [
+    "module library metadata report",
+    "build recipe validation report",
+    "build promotion protocol",
+    "build promotion dry-run",
+    "Play Mode visual/walkability check",
+    "human Review Gate note",
+    "fresh board smoke",
+    "fresh Unity compile/smoke evidence when scripts or scenes are touched"
+  ],
+  "forbiddenActions": [
+    "vendor_asset_mutation",
+    "vendor_prefab_overwrite",
+    "prefab_writes_without_gate",
+    "persistent_scene_mutation_without_gate",
+    "repository_mutation",
+    "service_execution",
+    "credential_access",
+    "generated_asset_promotion_without_human_review"
+  ],
+  "boardReviewTemplate": {
+    "taskId": "phase3-asset-kit-promotion-protocol",
+    "actor": "Human asset/canon/build reviewer",
+    "allowedDecisions": [
+      "accept",
+      "revise",
+      "defer",
+      "promote"
+    ],
+    "promotionDecisionNote": "Promote means authorize the next implementation card to design a writer; it does not itself write prefabs or mutate scenes.",
+    "requiredEvidenceHref": "hapa-mvp-demo-notes/ASSET_KIT_PROMOTION_PROTOCOL_REPORT.md"
+  },
+  "safety": {
+    "vendorAssetMutationEnabled": false,
+    "vendorPrefabOverwriteEnabled": false,
+    "prefabWritesEnabled": false,
+    "persistentSceneMutationEnabled": false,
+    "repositoryMutationEnabled": false,
+    "serviceExecutionEnabled": false,
+    "credentialAccessEnabled": false,
+    "canonPromotionEnabled": false,
+    "generatedAssetPromotionEnabled": false,
+    "unityGeneratedDataCopyOnly": true
+  },
+  "mvpAction": "Use this as the authority checklist before any future asset writer, prefab promotion, canon acceptance, or purchased-kit variant publication work begins."
+}

@@ -1,0 +1,409 @@
+{
+  "schemaVersion": "hapa.black_horizon.phase5_stack_parity_product_audit.v0.1",
+  "generatedAt": "2026-06-01T16:14:07Z",
+  "auditId": "black-horizon-phase5-stack-parity-product-audit",
+  "truthStatus": "generated_product_audit",
+  "producer": "hapa-fleet-compiler/generate_phase5_stack_parity_product_audit.py",
+  "summary": {
+    "surfaceCount": 13,
+    "passCount": 12,
+    "partialCount": 1,
+    "failCount": 0,
+    "neededGapCardCount": 0,
+    "filedGapCardCount": 0,
+    "legacyStackParityTaskLinked": true,
+    "legacyStackParityTaskResolved": true,
+    "boardEventCount": 1132,
+    "boardColumns": {
+      "backlog": 1,
+      "blocked": 3,
+      "done": 83,
+      "review": 53
+    },
+    "blockingFailureCount": 0
+  },
+  "linkedBacklogCards": [
+    {
+      "taskId": "hapa-black-horizon-mvp-stack-parity-check",
+      "column": "review",
+      "owner": "Overwatch",
+      "relationship": "resolved_by_phase5_stack_parity_product_audit",
+      "note": "The old stack-parity backlog card is resolved by this Phase 5 audit and remains as source context."
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "docs_readme",
+      "label": "README and source-truth docs",
+      "status": "pass",
+      "evidence": [
+        "README.md"
+      ],
+      "note": "Human-readable project purpose, launch, generated-data boundaries, and safety notes."
+    },
+    {
+      "id": "agent_context",
+      "label": "AI-agent operating context",
+      "status": "pass",
+      "evidence": [
+        "AGENTS.md"
+      ],
+      "note": "Agent boundaries and verification rules are present."
+    },
+    {
+      "id": "node_manifest",
+      "label": "Hapa node manifest",
+      "status": "pass",
+      "evidence": [
+        "hapa.manifest.json"
+      ],
+      "note": "Node identity, launch, tests, source truth, and authority constraints are machine-readable."
+    },
+    {
+      "id": "feature_parity_matrix",
+      "label": "Feature parity matrix",
+      "status": "pass",
+      "evidence": [
+        "docs/FEATURE_PARITY.md"
+      ],
+      "note": "Repo-local parity matrix maps API, CLI, UI, data, auth, verification, and status surfaces."
+    },
+    {
+      "id": "api_surface",
+      "label": "API or bridge surface",
+      "status": "pass",
+      "evidence": [
+        "$HAPA_SPACE_ROOT/docs/API_PARITY.md",
+        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_direct_api_parity_map.json",
+        "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Scripts/Demo/TelemetryPatrolDemo.cs",
+        "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Scripts/Demo/CardSocketController.cs"
+      ],
+      "note": "Direct Unity runtime, companion board API, phone bridge API, generated-data contracts, and future Janus/Anvil/Lance authority boundaries are explicitly mapped."
+    },
+    {
+      "id": "cli_surface",
+      "label": "CLI or scriptable launch/smoke",
+      "status": "pass",
+      "evidence": [
+        "README.md",
+        "hapa.manifest.json",
+        "$HAPA_SPACE_ROOT/scripts/operator_alpha_launch.py",
+        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_one_command_operator_launch.json"
+      ],
+      "note": "Operator Alpha one-command launch/check wrapper coordinates Unity facts, board, phone bridge, generated-data checks, and smoke status."
+    },
+    {
+      "id": "ui_operator_surface",
+      "label": "Operator UI surface",
+      "status": "pass",
+      "evidence": [
+        "Assets/HapaBlackHorizon/Scripts/UI"
+      ],
+      "note": "First-party UI scripts found: 1."
+    },
+    {
+      "id": "ui_docs_viewer",
+      "label": "In-app README/Docs viewer",
+      "status": "pass",
+      "evidence": [
+        "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Scripts/Runtime/HapaDocsViewerHud.cs",
+        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_unity_docs_viewer_surface.json",
+        "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Scripts/UI/NodeCardPanel.cs",
+        "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Scripts/Runtime/FleetBootstrap.cs"
+      ],
+      "note": "Runtime HapaDocsViewerHud renders README/AGENTS/TESTING/FEATURE_PARITY as sanitized text with source-copy affordances."
+    },
+    {
+      "id": "generated_data_boundary",
+      "label": "Generated-data contract boundary",
+      "status": "pass",
+      "evidence": [
+        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/unity_generated_data_hub.json",
+        "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Data/Generated"
+      ],
+      "note": "Generated files: 80, schema files: 74."
+    },
+    {
+      "id": "testing_ladder",
+      "label": "Runtime/test ladder",
+      "status": "pass",
+      "evidence": [
+        "TESTING.md",
+        "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Tests",
+        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_first_party_unity_tests.json"
+      ],
+      "note": "First-party Hapa Unity test scripts: 1; proof ok: True."
+    },
+    {
+      "id": "telemetry_and_board",
+      "label": "Telemetry and board projection",
+      "status": "pass",
+      "evidence": [
+        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/operator_telemetry_dashboard_v1.json",
+        "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson"
+      ],
+      "note": "Operator telemetry dashboard and append-only board are available."
+    },
+    {
+      "id": "phone_controller",
+      "label": "Phone controller alpha surface",
+      "status": "partial",
+      "evidence": [
+        "$HAPA_COMPILER_WORKSPACE/hapa-phone-deck-bridge"
+      ],
+      "note": "Phone scripts: controls=True, motion=True, authority=True."
+    },
+    {
+      "id": "fleet_source_inventory",
+      "label": "Fleet source inventory substrate",
+      "status": "pass",
+      "evidence": [
+        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_fleet_scale_source_inventory.json"
+      ],
+      "note": "P5 source inventory exists and ranks next fleet candidates."
+    }
+  ],
+  "gapCards": [
+    {
+      "id": "phase5-gap-hapa-space-feature-parity-matrix",
+      "title": "Phase 5 gap: Hapa Space feature parity matrix",
+      "owner": "Overwatch",
+      "priority": "P1",
+      "surface": "feature_parity_matrix",
+      "description": "Add docs/FEATURE_PARITY.md mapping Black Horizon capabilities across Unity UI, phone/WebSocket bridge, generated data, board/API, CLI/scriptable checks, auth, and verification.",
+      "needed": false,
+      "surfaceStatus": "pass",
+      "filed": true,
+      "column": "review",
+      "acceptance": [
+        "Link this card back to the Phase 5 stack parity product audit.",
+        "Add evidence before moving to review.",
+        "Do not mutate credentials, paid services, vendor assets, or unrelated repos."
+      ]
+    },
+    {
+      "id": "phase5-gap-unity-docs-viewer-surface",
+      "title": "Phase 5 gap: Unity README/Docs viewer surface",
+      "owner": "Red",
+      "priority": "P1",
+      "surface": "ui_docs_viewer",
+      "description": "Add or prove a safe in-Unity Docs/README/Protocol/Help surface that renders project/operator docs without executing arbitrary content.",
+      "needed": false,
+      "surfaceStatus": "pass",
+      "filed": true,
+      "column": "review",
+      "acceptance": [
+        "Link this card back to the Phase 5 stack parity product audit.",
+        "Add evidence before moving to review.",
+        "Do not mutate credentials, paid services, vendor assets, or unrelated repos."
+      ]
+    },
+    {
+      "id": "phase5-gap-first-party-unity-test-folder",
+      "title": "Phase 5 gap: first-party Unity tests",
+      "owner": "Green",
+      "priority": "P1",
+      "surface": "testing_ladder",
+      "description": "Create first-party Hapa tests under Assets/HapaBlackHorizon/Tests or record an explicit runtime-smoke-only exception with acceptance evidence.",
+      "needed": false,
+      "surfaceStatus": "pass",
+      "filed": true,
+      "column": "review",
+      "acceptance": [
+        "Link this card back to the Phase 5 stack parity product audit.",
+        "Add evidence before moving to review.",
+        "Do not mutate credentials, paid services, vendor assets, or unrelated repos."
+      ]
+    },
+    {
+      "id": "phase5-gap-one-command-operator-launch",
+      "title": "Phase 5 gap: one-command operator launch",
+      "owner": "Green",
+      "priority": "P2",
+      "surface": "cli_surface",
+      "description": "Wrap Unity launch, board, phone bridge, generated-data checks, and smoke status into one operator-safe command or launcher.",
+      "needed": false,
+      "surfaceStatus": "pass",
+      "filed": true,
+      "column": "review",
+      "acceptance": [
+        "Link this card back to the Phase 5 stack parity product audit.",
+        "Add evidence before moving to review.",
+        "Do not mutate credentials, paid services, vendor assets, or unrelated repos."
+      ]
+    },
+    {
+      "id": "phase5-gap-direct-api-parity-map",
+      "title": "Phase 5 gap: direct API parity map",
+      "owner": "Blue",
+      "priority": "P2",
+      "surface": "api_surface",
+      "description": "Document which Black Horizon capabilities are direct Unity runtime, companion board API, phone bridge, or future Janus service endpoints.",
+      "needed": false,
+      "surfaceStatus": "pass",
+      "filed": true,
+      "column": "review",
+      "acceptance": [
+        "Link this card back to the Phase 5 stack parity product audit.",
+        "Add evidence before moving to review.",
+        "Do not mutate credentials, paid services, vendor assets, or unrelated repos."
+      ]
+    }
+  ],
+  "acceptance": {
+    "auditCoversUnityBoardPhoneGeneratedDocsLaunch": true,
+    "gapsFiledAsActionableCards": true,
+    "legacyStackParityBacklogLinked": true,
+    "legacyStackParityTaskResolved": true,
+    "blockingFailures": []
+  },
+  "safety": {
+    "repositoryMutationEnabled": false,
+    "serviceExecutionEnabled": false,
+    "credentialAccessEnabled": false,
+    "credentialFilesRead": 0,
+    "authorizationHeadersSent": 0,
+    "datasetWritesEnabled": false,
+    "prefabWritesEnabled": false,
+    "persistentSceneWritesEnabled": false,
+    "canonPromotionEnabled": false,
+    "generatedAssetPromotionEnabled": false,
+    "reviewDecisionsExecuted": 0
+  },
+  "sourceAnchors": [
+    {
+      "label": "Hapa node app standards",
+      "path": "$HAPA_DESKTOP_ROOT/Hapa_Worldbuilding_Wiki/Operations/Hapa Node App Standards.md",
+      "purpose": "standard checklist",
+      "exists": true,
+      "sha256": "cf7b4f6fbd5c014a4c83eef373fdfc4d26ec8f5fa6d79fc8fec36d8eb44a8c30"
+    },
+    {
+      "label": "Static documentation parity audit",
+      "path": "$HAPA_DESKTOP_ROOT/Hapa_Worldbuilding_Wiki/Operations/Hapa Node App Documentation and Parity Audit - 2026-05-26.md",
+      "purpose": "prior ecosystem audit",
+      "exists": true,
+      "sha256": "01e829a57ac767e33c55c79cb721233ea495be69929b5ad8e525fa08bfc22429"
+    },
+    {
+      "label": "Hapa Space README",
+      "path": "$HAPA_SPACE_ROOT/README.md",
+      "purpose": "project source truth",
+      "exists": true,
+      "sha256": "6fcb213bc3bc5422308781a45cae2ff653f369c07e4b01120fdf3d7b91a0a68c"
+    },
+    {
+      "label": "Hapa Space AGENTS",
+      "path": "$HAPA_SPACE_ROOT/AGENTS.md",
+      "purpose": "agent protocol",
+      "exists": true,
+      "sha256": "7209282a477bb72c8901820f1a9a69274b2d426d748d5b1206f4aeacdc6966cd"
+    },
+    {
+      "label": "Hapa Space manifest",
+      "path": "$HAPA_SPACE_ROOT/hapa.manifest.json",
+      "purpose": "machine-readable node identity",
+      "exists": true,
+      "sha256": "b37353a891a542ee680a43b3bebd09a6a388e3257070c69f6f7cb27964e06882"
+    },
+    {
+      "label": "Hapa Space TESTING",
+      "path": "$HAPA_SPACE_ROOT/TESTING.md",
+      "purpose": "test ladder",
+      "exists": true,
+      "sha256": "28a28fc9736fcb9f68a6b2a575764d5fecfed5d5a1220b8f25607196251653db"
+    },
+    {
+      "label": "Hapa Space first-party tests",
+      "path": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Tests",
+      "purpose": "Unity Test Framework tests",
+      "exists": true,
+      "sha256": null
+    },
+    {
+      "label": "Phase 5 first-party Unity tests proof",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_first_party_unity_tests.json",
+      "purpose": "generated proof",
+      "exists": true,
+      "sha256": null
+    },
+    {
+      "label": "Hapa Space one-command launch script",
+      "path": "$HAPA_SPACE_ROOT/scripts/operator_alpha_launch.py",
+      "purpose": "operator launch/check helper",
+      "exists": true,
+      "sha256": "0beeee3571d30b7d7c07e767e4eadc8d4f680aab57ebf0c20870bb27fc69aff0"
+    },
+    {
+      "label": "Phase 5 one-command operator launch proof",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_one_command_operator_launch.json",
+      "purpose": "generated proof",
+      "exists": true,
+      "sha256": null
+    },
+    {
+      "label": "Hapa Space direct API parity map",
+      "path": "$HAPA_SPACE_ROOT/docs/API_PARITY.md",
+      "purpose": "repo-local direct/companion/future API boundary",
+      "exists": true,
+      "sha256": "73f8f3f5f7a73284e56cb8a17f3459ddd63191252f64520868820b84f4c0611e"
+    },
+    {
+      "label": "Phase 5 direct API parity proof",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_direct_api_parity_map.json",
+      "purpose": "generated proof",
+      "exists": true,
+      "sha256": null
+    },
+    {
+      "label": "Hapa Space feature parity matrix",
+      "path": "$HAPA_SPACE_ROOT/docs/FEATURE_PARITY.md",
+      "purpose": "repo-local standards matrix",
+      "exists": true,
+      "sha256": "7ea66b9a2109b0834273f0d0c9d29c75e9ecc614a7e34173a2fd235bbbd4302b"
+    },
+    {
+      "label": "Hapa Docs Viewer HUD",
+      "path": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Scripts/Runtime/HapaDocsViewerHud.cs",
+      "purpose": "safe in-Unity docs surface",
+      "exists": true,
+      "sha256": "607748d5364b231d3f1caef4d1864a8dd44c8ac4390d452c07f5b5844ef8f0cf"
+    },
+    {
+      "label": "Hapa Docs Viewer proof",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_unity_docs_viewer_surface.json",
+      "purpose": "generated proof",
+      "exists": true,
+      "sha256": null
+    },
+    {
+      "label": "P5 source inventory",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_fleet_scale_source_inventory.json",
+      "purpose": "fleet-scale source substrate",
+      "exists": true,
+      "sha256": "a1c8764fbe2b7f2feeb44db68201b1094a8f041d8e00ee53762b6cf1b777e1f7"
+    },
+    {
+      "label": "Unity generated data hub",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/unity_generated_data_hub.json",
+      "purpose": "generated-data parity",
+      "exists": true,
+      "sha256": null
+    },
+    {
+      "label": "Operator telemetry dashboard",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/operator_telemetry_dashboard_v1.json",
+      "purpose": "board/runtime telemetry",
+      "exists": true,
+      "sha256": null
+    },
+    {
+      "label": "Overwatch event log",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson",
+      "purpose": "append-only board state",
+      "exists": true,
+      "sha256": "57e43c881a3ac1df267ad5fda0ee4b14756bd142d5234d1b5770da000ffde100"
+    }
+  ],
+  "auditHash": "77fc925228ad515f"
+}

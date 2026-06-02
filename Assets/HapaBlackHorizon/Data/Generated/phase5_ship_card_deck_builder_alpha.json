@@ -1,0 +1,1074 @@
+{
+  "schemaVersion": "hapa.black_horizon.phase5_ship_card_deck_builder_alpha.v0.1",
+  "generatedAt": "2026-05-31T20:18:57Z",
+  "deckBuilderId": "black-horizon-phase5-ship-card-deck-builder-alpha",
+  "truthStatus": "operator_alpha_deck_builder_contract",
+  "source": {
+    "producer": "hapa-fleet-compiler/generate_phase5_ship_card_deck_builder_alpha.py",
+    "sourceAnchors": [
+      {
+        "label": "Draft ship cards",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/ship_cards_draft.json",
+        "purpose": "All repository-derived Hapa Ship Cards.",
+        "exists": true,
+        "sha256": "59cb1267cdceab10f9b074a3b26755c7db3646c015fcee64214d17f0dc28f561"
+      },
+      {
+        "label": "Ship card schema",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/ship_card_definition.schema.json",
+        "purpose": "Card data contract.",
+        "exists": true,
+        "sha256": "d196fa09db584a87d28058a0a0824be2a83451f22aa8e92859b618929b6e984d"
+      },
+      {
+        "label": "Repo-to-ship rulebook",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4_repo_to_ship_rulebook_v1.json",
+        "purpose": "Stat and rule explanation.",
+        "exists": true,
+        "sha256": "4b990d4267c218a19f9e3532d6615a97038b6cb635d3a1e48c6672e1292534b0"
+      },
+      {
+        "label": "Build recipe candidates",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/build_recipe_candidates.json",
+        "purpose": "Card-to-build recipe candidates.",
+        "exists": true,
+        "sha256": "0100198de75ab8e7d1316a068a239ae2b0d9931053fb39860fcb684d77322997"
+      },
+      {
+        "label": "Build recipe validation",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/build_recipe_validation_report.json",
+        "purpose": "Approved preview recipe validation.",
+        "exists": true,
+        "sha256": "c2e2c8a48926c467ca12c8a3c339ce0ff0d6f9d2da65defb72f002f9a0b55914"
+      },
+      {
+        "label": "Module library",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/module_library.json",
+        "purpose": "Approved source prefab metadata.",
+        "exists": true,
+        "sha256": "17e6e5f938fb393d6e032c2ea9660135aa8e6a588b5a51ba1db1bfc2dd6bb991"
+      },
+      {
+        "label": "Kit prefab library promotion",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_asset_kit_prefab_library_promotion.json",
+        "purpose": "Wrapper prefab references and rollback proof.",
+        "exists": true,
+        "sha256": "a9aec3d276fdd66459ebc8086040054deddcc3ba7e333dc6df846af95f8d848f"
+      },
+      {
+        "label": "Generated ship prefab promotion",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_generated_ship_prefab_promotion_pipeline.json",
+        "purpose": "Promoted Telemetry AWACS proof.",
+        "exists": true,
+        "sha256": "beac79f65611aec362c43852d1db28e432e1e59d69f6a5b294b9c8382a6ba0c7"
+      },
+      {
+        "label": "Authority operation ledger",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_authority_operation_ledger.json",
+        "purpose": "Promotion request shape.",
+        "exists": true,
+        "sha256": "0b9be7496cbfc8b0605a1435e4f5dcfb136edca1515c3814b6110667938dea31"
+      },
+      {
+        "label": "Release rollback runbook",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_release_branch_rollback_runbook.json",
+        "purpose": "Rollback notes and target classes.",
+        "exists": true,
+        "sha256": "c86b6014a295b47fae6bd5ecfc4aec91891e3bc11f30fbc7c2bf1d8a5aa7b052"
+      },
+      {
+        "label": "Live telemetry control plane",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_live_telemetry_control_plane_alpha.json",
+        "purpose": "Shared Operator Alpha telemetry spine.",
+        "exists": true,
+        "sha256": "ad26a166b4e5420487a49c6647a4bf2d22ac3def276c621ca63f4d48ef69054a"
+      }
+    ],
+    "controlPlaneSummary": {
+      "laneCount": 4,
+      "nodeRowCount": 10,
+      "readOnlyObservationCount": 12,
+      "authorizedWriteOutcomeCount": 2,
+      "generatedProposalCount": 3,
+      "failureUnknownCount": 10,
+      "healthyServiceCount": 1,
+      "offlineServiceCount": 3,
+      "unknownServiceCount": 6,
+      "authRequiredCapabilityCount": 1,
+      "liveLoopbackServiceSurfaced": true,
+      "liveLoopbackStatusCode": 200,
+      "authorizedDatasetWritesObserved": 13,
+      "authorizedServiceCallsObserved": 20,
+      "authorizationHeadersObserved": 24,
+      "credentialFilesReadObserved": 3,
+      "rawCredentialValuesEmitted": 0,
+      "boardEndpointReady": true,
+      "unityGeneratedDataCopyReady": true,
+      "blockingFailureCount": 0
+    }
+  },
+  "summary": {
+    "deckCardCount": 10,
+    "featuredCardCount": 3,
+    "previewVariantCount": 3,
+    "validPreviewVariantCount": 3,
+    "formationCount": 3,
+    "interactionCount": 4,
+    "rarityCounts": {
+      "Epic": 4,
+      "Legendary": 2,
+      "Rare": 4
+    },
+    "wrapperPrefabReferenceCount": 17,
+    "promotedPrefabVariantCount": 1,
+    "promotionRequestWritesEnabled": false,
+    "blockingFailureCount": 0
+  },
+  "deck": {
+    "title": "Operator Alpha Hapa Ship Deck",
+    "cards": [
+      {
+        "cardId": "hapa-ship-card-hapa-dev-proto",
+        "nodeId": "hapa-dev-proto",
+        "title": "hapa-dev-proto",
+        "rarity": "Legendary",
+        "shipClass": "Command Carrier",
+        "case": {
+          "case": "auric-command-case",
+          "material": "brushed black-gold alloy",
+          "neon": "#F2C14E"
+        },
+        "runtimeState": "observed_warn",
+        "stats": {
+          "size": 8,
+          "mass": 8,
+          "energy": 10,
+          "armor": 10,
+          "sensors": 10,
+          "cargo": 10,
+          "thrust": 3,
+          "crewCapacity": 10,
+          "complexity": 10,
+          "alignment": 8
+        },
+        "repoSignals": {
+          "fileCount": 6928,
+          "dependencyCount": 54,
+          "sourceLikeFileCount": 163,
+          "testLikeFileCount": 80,
+          "roomCount": 6,
+          "dutyCount": 4
+        },
+        "rooms": [
+          "Bridge",
+          "Comms",
+          "Card Bay",
+          "Archive",
+          "Holo Table",
+          "Med Bay"
+        ],
+        "duties": [
+          "App build",
+          "Card route check",
+          "Chat flow test",
+          "SQLite projection check"
+        ],
+        "provenanceSummary": "Current git observation: 1185 status line(s), treat as a coordination/repair signal."
+      },
+      {
+        "cardId": "hapa-ship-card-hapa-telemetry-node",
+        "nodeId": "hapa-telemetry-node",
+        "title": "hapa-telemetry-node",
+        "rarity": "Rare",
+        "shipClass": "AWACS Telemetry Picket",
+        "case": {
+          "case": "cyan-signal-case",
+          "material": "gunmetal titanium with cyan glass",
+          "neon": "#37D7FF"
+        },
+        "runtimeState": "observed_ok",
+        "stats": {
+          "size": 4,
+          "mass": 4,
+          "energy": 5,
+          "armor": 7,
+          "sensors": 10,
+          "cargo": 8,
+          "thrust": 7,
+          "crewCapacity": 4,
+          "complexity": 4,
+          "alignment": 9
+        },
+        "repoSignals": {
+          "fileCount": 35,
+          "dependencyCount": 0,
+          "sourceLikeFileCount": 0,
+          "testLikeFileCount": 7,
+          "roomCount": 4,
+          "dutyCount": 4
+        },
+        "rooms": [
+          "Bridge",
+          "Sensor Deck",
+          "Navigation",
+          "Med Bay"
+        ],
+        "duties": [
+          "Health patrol",
+          "Node registry scan",
+          "Launcher check",
+          "Service ping"
+        ],
+        "provenanceSummary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits."
+      },
+      {
+        "cardId": "hapa-ship-card-hapa-anvil-node",
+        "nodeId": "hapa-anvil-node",
+        "title": "hapa-anvil-node",
+        "rarity": "Epic",
+        "shipClass": "Card Forge Shipyard",
+        "case": {
+          "case": "ember-forge-case",
+          "material": "smoked steel with ember inlays",
+          "neon": "#FF8A4C"
+        },
+        "runtimeState": "observed_ok",
+        "stats": {
+          "size": 6,
+          "mass": 6,
+          "energy": 8,
+          "armor": 8,
+          "sensors": 8,
+          "cargo": 8,
+          "thrust": 4,
+          "crewCapacity": 6,
+          "complexity": 6,
+          "alignment": 9
+        },
+        "repoSignals": {
+          "fileCount": 24,
+          "dependencyCount": 0,
+          "sourceLikeFileCount": 0,
+          "testLikeFileCount": 3,
+          "roomCount": 4,
+          "dutyCount": 4
+        },
+        "rooms": [
+          "Forge",
+          "Inspection Table",
+          "Cargo Bay",
+          "Holo Table"
+        ],
+        "duties": [
+          "Forge card",
+          "Evaluate artifact",
+          "Validate metadata",
+          "Mint ship card"
+        ],
+        "provenanceSummary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits."
+      },
+      {
+        "cardId": "hapa-ship-card-hapa-mlx-station",
+        "nodeId": "hapa-mlx-station",
+        "title": "hapa-mlx-station",
+        "rarity": "Epic",
+        "shipClass": "Media Foundry Carrier",
+        "case": {
+          "case": "ember-forge-case",
+          "material": "smoked steel with ember inlays",
+          "neon": "#FF8A4C"
+        },
+        "runtimeState": "observed_warn",
+        "stats": {
+          "size": 8,
+          "mass": 8,
+          "energy": 9,
+          "armor": 8,
+          "sensors": 9,
+          "cargo": 10,
+          "thrust": 4,
+          "crewCapacity": 7,
+          "complexity": 8,
+          "alignment": 7
+        },
+        "repoSignals": {
+          "fileCount": 4520,
+          "dependencyCount": 0,
+          "sourceLikeFileCount": 15,
+          "testLikeFileCount": 25,
+          "roomCount": 5,
+          "dutyCount": 4
+        },
+        "rooms": [
+          "Reactor",
+          "Launch Bay",
+          "Cargo Bay",
+          "Armory",
+          "Med Bay"
+        ],
+        "duties": [
+          "Queue image/video job",
+          "Asset download",
+          "Preset review",
+          "Queue health"
+        ],
+        "provenanceSummary": "Current git observation: 27 status line(s), treat as a coordination/repair signal."
+      },
+      {
+        "cardId": "hapa-ship-card-hapa-keys-node",
+        "nodeId": "hapa-keys-node",
+        "title": "hapa-keys-node",
+        "rarity": "Rare",
+        "shipClass": "Key Vault Shield Ship",
+        "case": {
+          "case": "cyan-signal-case",
+          "material": "gunmetal titanium with cyan glass",
+          "neon": "#37D7FF"
+        },
+        "runtimeState": "observed_ok",
+        "stats": {
+          "size": 4,
+          "mass": 4,
+          "energy": 5,
+          "armor": 10,
+          "sensors": 9,
+          "cargo": 5,
+          "thrust": 5,
+          "crewCapacity": 4,
+          "complexity": 4,
+          "alignment": 10
+        },
+        "repoSignals": {
+          "fileCount": 21,
+          "dependencyCount": 0,
+          "sourceLikeFileCount": 0,
+          "testLikeFileCount": 2,
+          "roomCount": 4,
+          "dutyCount": 4
+        },
+        "rooms": [
+          "Shield Core",
+          "Vault",
+          "Bridge",
+          "Proof Console"
+        ],
+        "duties": [
+          "Key audit",
+          "Provider status",
+          "Redacted secret inventory",
+          "Access review"
+        ],
+        "provenanceSummary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits."
+      },
+      {
+        "cardId": "hapa-ship-card-hapa-worldbuilding-wiki",
+        "nodeId": "hapa-worldbuilding-wiki",
+        "title": "Hapa Worldbuilding Wiki",
+        "rarity": "Legendary",
+        "shipClass": "Canon Archive Ark",
+        "case": {
+          "case": "auric-command-case",
+          "material": "brushed black-gold alloy",
+          "neon": "#F2C14E"
+        },
+        "runtimeState": "observed_warn",
+        "stats": {
+          "size": 10,
+          "mass": 9,
+          "energy": 6,
+          "armor": 10,
+          "sensors": 10,
+          "cargo": 10,
+          "thrust": 1,
+          "crewCapacity": 7,
+          "complexity": 6,
+          "alignment": 9
+        },
+        "repoSignals": {
+          "fileCount": 247575,
+          "dependencyCount": 0,
+          "sourceLikeFileCount": 0,
+          "testLikeFileCount": 972,
+          "roomCount": 4,
+          "dutyCount": 4
+        },
+        "rooms": [
+          "Archive",
+          "Lore Bridge",
+          "Holo Table",
+          "Cargo Bay"
+        ],
+        "duties": [
+          "Wiki link repair",
+          "Canon promotion",
+          "Card/source indexing",
+          "Source provenance sweep"
+        ],
+        "provenanceSummary": "Current git observation: 77 status line(s), treat as a coordination/repair signal."
+      },
+      {
+        "cardId": "hapa-ship-card-hapa-open-tasks-node",
+        "nodeId": "hapa-open-tasks-node",
+        "title": "hapa-open-tasks-node",
+        "rarity": "Rare",
+        "shipClass": "Logistics Dispatch Tender",
+        "case": {
+          "case": "cyan-signal-case",
+          "material": "gunmetal titanium with cyan glass",
+          "neon": "#37D7FF"
+        },
+        "runtimeState": "observed_ok",
+        "stats": {
+          "size": 5,
+          "mass": 4,
+          "energy": 6,
+          "armor": 6,
+          "sensors": 9,
+          "cargo": 9,
+          "thrust": 7,
+          "crewCapacity": 5,
+          "complexity": 6,
+          "alignment": 9
+        },
+        "repoSignals": {
+          "fileCount": 40,
+          "dependencyCount": 5,
+          "sourceLikeFileCount": 10,
+          "testLikeFileCount": 3,
+          "roomCount": 4,
+          "dutyCount": 4
+        },
+        "rooms": [
+          "Dispatch",
+          "Cargo Bay",
+          "Holo Table",
+          "Crew Desk"
+        ],
+        "duties": [
+          "Triage tasks",
+          "Assign crew duty",
+          "Update Kanban",
+          "Close loop"
+        ],
+        "provenanceSummary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits."
+      },
+      {
+        "cardId": "hapa-ship-card-hapa-chat-app",
+        "nodeId": "hapa-chat-app",
+        "title": "hapa-chat-app",
+        "rarity": "Rare",
+        "shipClass": "Comms Cruiser",
+        "case": {
+          "case": "cyan-signal-case",
+          "material": "gunmetal titanium with cyan glass",
+          "neon": "#37D7FF"
+        },
+        "runtimeState": "observed_ok",
+        "stats": {
+          "size": 5,
+          "mass": 4,
+          "energy": 6,
+          "armor": 7,
+          "sensors": 9,
+          "cargo": 7,
+          "thrust": 7,
+          "crewCapacity": 10,
+          "complexity": 7,
+          "alignment": 9
+        },
+        "repoSignals": {
+          "fileCount": 37,
+          "dependencyCount": 1,
+          "sourceLikeFileCount": 12,
+          "testLikeFileCount": 16,
+          "roomCount": 4,
+          "dutyCount": 4
+        },
+        "rooms": [
+          "Comms",
+          "Crew Quarters",
+          "Asset Bay",
+          "Replay Room"
+        ],
+        "duties": [
+          "Open workroom",
+          "Agent visit",
+          "Transcript review",
+          "Worker job dispatch"
+        ],
+        "provenanceSummary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits."
+      },
+      {
+        "cardId": "hapa-ship-card-hapa-janus-world-node",
+        "nodeId": "hapa-janus-world-node",
+        "title": "hapa-janus-world-node",
+        "rarity": "Epic",
+        "shipClass": "World Truth Kernel",
+        "case": {
+          "case": "ember-forge-case",
+          "material": "smoked steel with ember inlays",
+          "neon": "#FF8A4C"
+        },
+        "runtimeState": "observed_ok",
+        "stats": {
+          "size": 6,
+          "mass": 6,
+          "energy": 7,
+          "armor": 9,
+          "sensors": 10,
+          "cargo": 8,
+          "thrust": 4,
+          "crewCapacity": 6,
+          "complexity": 7,
+          "alignment": 10
+        },
+        "repoSignals": {
+          "fileCount": 24,
+          "dependencyCount": 0,
+          "sourceLikeFileCount": 0,
+          "testLikeFileCount": 2,
+          "roomCount": 4,
+          "dutyCount": 4
+        },
+        "rooms": [
+          "Event Core",
+          "Replay Room",
+          "Holo Table",
+          "Fork Lab"
+        ],
+        "duties": [
+          "Append event",
+          "Derive snapshot",
+          "Replay command",
+          "Compare state"
+        ],
+        "provenanceSummary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits."
+      },
+      {
+        "cardId": "hapa-ship-card-hapa-lance-node",
+        "nodeId": "hapa-lance-node",
+        "title": "hapa-lance-node",
+        "rarity": "Epic",
+        "shipClass": "Sensor Archive Lance",
+        "case": {
+          "case": "ember-forge-case",
+          "material": "smoked steel with ember inlays",
+          "neon": "#FF8A4C"
+        },
+        "runtimeState": "observed_ok",
+        "stats": {
+          "size": 9,
+          "mass": 8,
+          "energy": 6,
+          "armor": 10,
+          "sensors": 10,
+          "cargo": 10,
+          "thrust": 3,
+          "crewCapacity": 7,
+          "complexity": 6,
+          "alignment": 10
+        },
+        "repoSignals": {
+          "fileCount": 94,
+          "dependencyCount": 0,
+          "sourceLikeFileCount": 0,
+          "testLikeFileCount": 51,
+          "roomCount": 4,
+          "dutyCount": 4
+        },
+        "rooms": [
+          "Sensor Deck",
+          "Archive",
+          "Projection Bay",
+          "Index Lab"
+        ],
+        "duties": [
+          "Rebuild index",
+          "Append records",
+          "Search dataset",
+          "Validate embeddings"
+        ],
+        "provenanceSummary": "Current git observation: work tree is clean."
+      }
+    ],
+    "featuredHand": [
+      "hapa-ship-card-hapa-telemetry-node",
+      "hapa-ship-card-hapa-worldbuilding-wiki",
+      "hapa-ship-card-hapa-anvil-node"
+    ],
+    "formations": [
+      {
+        "id": "operator-hand-fan",
+        "label": "Operator Hand Fan",
+        "cardCount": 3,
+        "purpose": "Fast comparison of selected cards by rarity, ship class, and authority state."
+      },
+      {
+        "id": "forge-table-triad",
+        "label": "Forge Table Triad",
+        "cardCount": 3,
+        "purpose": "Place three cards onto table sockets and assemble ghost previews side by side."
+      },
+      {
+        "id": "orbit-builder-ring",
+        "label": "Orbit Builder Ring",
+        "cardCount": 10,
+        "purpose": "Float the full ship-card deck around the Black Horizon table for browsing."
+      }
+    ],
+    "interactions": [
+      {
+        "id": "select-card",
+        "input": "click/tap/phone-card-select",
+        "result": "Card detail focuses with stats, repo signals, source prefab references, and promotion state.",
+        "mutation": false
+      },
+      {
+        "id": "preview-build",
+        "input": "drag-card-to-build-socket",
+        "result": "Non-persistent ghost preview assembles from approved wrapper prefabs.",
+        "mutation": false
+      },
+      {
+        "id": "compare-triad",
+        "input": "stage-three-cards",
+        "result": "Three variants show side-by-side mass/energy/armor/sensors/crew tradeoffs.",
+        "mutation": false
+      },
+      {
+        "id": "request-promotion",
+        "input": "promotion-request",
+        "result": "Creates/links an authority ledger request with rollback expectations; deck builder itself writes nothing.",
+        "mutation": false
+      }
+    ]
+  },
+  "previewVariants": [
+    {
+      "variantId": "deck-preview-recipe_hapa_telemetry_picket_awacs_v001",
+      "recipeId": "recipe_hapa_telemetry_picket_awacs_v001",
+      "targetNodeId": "hapa-telemetry-node",
+      "kind": "ship",
+      "role": "telemetry",
+      "status": "valid",
+      "sourceCard": {
+        "cardId": "hapa-ship-card-hapa-telemetry-node",
+        "nodeId": "hapa-telemetry-node",
+        "title": "hapa-telemetry-node",
+        "rarity": "Rare",
+        "shipClass": "AWACS Telemetry Picket",
+        "case": {
+          "case": "cyan-signal-case",
+          "material": "gunmetal titanium with cyan glass",
+          "neon": "#37D7FF"
+        },
+        "runtimeState": "observed_ok",
+        "stats": {
+          "size": 4,
+          "mass": 4,
+          "energy": 5,
+          "armor": 7,
+          "sensors": 10,
+          "cargo": 8,
+          "thrust": 7,
+          "crewCapacity": 4,
+          "complexity": 4,
+          "alignment": 9
+        },
+        "repoSignals": {
+          "fileCount": 35,
+          "dependencyCount": 0,
+          "sourceLikeFileCount": 0,
+          "testLikeFileCount": 7,
+          "roomCount": 4,
+          "dutyCount": 4
+        },
+        "rooms": [
+          "Bridge",
+          "Sensor Deck",
+          "Navigation",
+          "Med Bay"
+        ],
+        "duties": [
+          "Health patrol",
+          "Node registry scan",
+          "Launcher check",
+          "Service ping"
+        ],
+        "provenanceSummary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits."
+      },
+      "visual": {
+        "formationSlot": 5,
+        "caseMaterial": "gunmetal titanium with cyan glass",
+        "neonAccent": "#37D7FF",
+        "stateGlow": "observed_ok",
+        "previewPose": "floating 3D card above table with ship ghost assembling from approved modules"
+      },
+      "build": {
+        "moduleBindingCount": 5,
+        "moduleInstanceCount": 5,
+        "moduleUnitCount": 6,
+        "trianglesLod0Estimate": 19500,
+        "recipeHash": "cebdf4f14ac1356b",
+        "sourcePrefabs": [
+          {
+            "moduleId": "ship.scout.oblivion-drone",
+            "label": "Oblivion Drone Scout Hull",
+            "category": "hull",
+            "sourcePrefabPath": "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.06-Station Ptolemy/Spaceship/P_Oblivion_Drone_01.prefab",
+            "wrapperPrefabPath": "Assets/HapaBlackHorizon/Prefabs/KitLibrary/hull/BH_KitModule_ship_scout_oblivion_drone.prefab",
+            "wrapperExists": true,
+            "sourceGuidReferencedByWrapper": true
+          },
+          {
+            "moduleId": "sensor.radar.big",
+            "label": "Big Radar Sensor",
+            "category": "sensor",
+            "sourcePrefabPath": "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Machines & Computers/P_Big_Radar_01.prefab",
+            "wrapperPrefabPath": "Assets/HapaBlackHorizon/Prefabs/KitLibrary/sensor/BH_KitModule_sensor_radar_big.prefab",
+            "wrapperExists": true,
+            "sourceGuidReferencedByWrapper": true
+          },
+          {
+            "moduleId": "engine.afterburner.small",
+            "label": "Small Afterburner",
+            "category": "engine",
+            "sourcePrefabPath": "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Fx/Particle_Afterburner_Small.prefab",
+            "wrapperPrefabPath": "Assets/HapaBlackHorizon/Prefabs/KitLibrary/engine/BH_KitModule_engine_afterburner_small.prefab",
+            "wrapperExists": true,
+            "sourceGuidReferencedByWrapper": true
+          },
+          {
+            "moduleId": "panel.console.group",
+            "label": "Console Group Panel",
+            "category": "panel",
+            "sourcePrefabPath": "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Machines & Computers/P_Console_Group_01.prefab",
+            "wrapperPrefabPath": "Assets/HapaBlackHorizon/Prefabs/KitLibrary/panel/BH_KitModule_panel_console_group.prefab",
+            "wrapperExists": true,
+            "sourceGuidReferencedByWrapper": true
+          },
+          {
+            "moduleId": "fx.holo.target",
+            "label": "Holographic Target Glyph",
+            "category": "fx",
+            "sourcePrefabPath": "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.09-Spaceship Infinity_R2/Fx/P_Holo_Target_01.prefab",
+            "wrapperPrefabPath": "Assets/HapaBlackHorizon/Prefabs/KitLibrary/fx/BH_KitModule_fx_holo_target.prefab",
+            "wrapperExists": true,
+            "sourceGuidReferencedByWrapper": true
+          }
+        ],
+        "promotedPrefab": "Assets/HapaBlackHorizon/Prefabs/Generated/BH_GeneratedShip_hapa_telemetry_node_AWACS.prefab"
+      },
+      "promotion": {
+        "state": "generated_prefab_promoted",
+        "authorityLedgerRequired": true,
+        "rollbackNotesRequired": true,
+        "generatedAssetBoundary": "review_or_promote_only_after operation ledger + rollback manifest",
+        "writesEnabledByDeckBuilder": false
+      }
+    },
+    {
+      "variantId": "deck-preview-recipe_horizon_archive_station_keystone_v001",
+      "recipeId": "recipe_horizon_archive_station_keystone_v001",
+      "targetNodeId": "hapa-worldbuilding-wiki",
+      "kind": "station",
+      "role": "archive",
+      "status": "valid",
+      "sourceCard": {
+        "cardId": "hapa-ship-card-hapa-worldbuilding-wiki",
+        "nodeId": "hapa-worldbuilding-wiki",
+        "title": "Hapa Worldbuilding Wiki",
+        "rarity": "Legendary",
+        "shipClass": "Canon Archive Ark",
+        "case": {
+          "case": "auric-command-case",
+          "material": "brushed black-gold alloy",
+          "neon": "#F2C14E"
+        },
+        "runtimeState": "observed_warn",
+        "stats": {
+          "size": 10,
+          "mass": 9,
+          "energy": 6,
+          "armor": 10,
+          "sensors": 10,
+          "cargo": 10,
+          "thrust": 1,
+          "crewCapacity": 7,
+          "complexity": 6,
+          "alignment": 9
+        },
+        "repoSignals": {
+          "fileCount": 247575,
+          "dependencyCount": 0,
+          "sourceLikeFileCount": 0,
+          "testLikeFileCount": 972,
+          "roomCount": 4,
+          "dutyCount": 4
+        },
+        "rooms": [
+          "Archive",
+          "Lore Bridge",
+          "Holo Table",
+          "Cargo Bay"
+        ],
+        "duties": [
+          "Wiki link repair",
+          "Canon promotion",
+          "Card/source indexing",
+          "Source provenance sweep"
+        ],
+        "provenanceSummary": "Current git observation: 77 status line(s), treat as a coordination/repair signal."
+      },
+      "visual": {
+        "formationSlot": 5,
+        "caseMaterial": "brushed black-gold alloy",
+        "neonAccent": "#F2C14E",
+        "stateGlow": "observed_warn",
+        "previewPose": "floating 3D card above table with ship ghost assembling from approved modules"
+      },
+      "build": {
+        "moduleBindingCount": 5,
+        "moduleInstanceCount": 6,
+        "moduleUnitCount": 13,
+        "trianglesLod0Estimate": 54500,
+        "recipeHash": "4a6b5217f27e0aed",
+        "sourcePrefabs": [
+          {
+            "moduleId": "station.core.ptolemy",
+            "label": "Ptolemy Station Core",
+            "category": "hull",
+            "sourcePrefabPath": "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.06-Station Ptolemy/Spaceship/P_Station UNC Ptolemy.prefab",
+            "wrapperPrefabPath": "Assets/HapaBlackHorizon/Prefabs/KitLibrary/hull/BH_KitModule_station_core_ptolemy.prefab",
+            "wrapperExists": true,
+            "sourceGuidReferencedByWrapper": true
+          },
+          {
+            "moduleId": "station.module.space-base",
+            "label": "Space Base Module",
+            "category": "district",
+            "sourcePrefabPath": "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.06-Station Ptolemy/Props/P_Space_Base_Module_01.prefab",
+            "wrapperPrefabPath": "Assets/HapaBlackHorizon/Prefabs/KitLibrary/district/BH_KitModule_station_module_space_base.prefab",
+            "wrapperExists": true,
+            "sourceGuidReferencedByWrapper": true
+          },
+          {
+            "moduleId": "artifact.crystal.keystone",
+            "label": "Alien Keystone Crystal",
+            "category": "artifact",
+            "sourcePrefabPath": "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Things/P_Crystal_01.prefab",
+            "wrapperPrefabPath": "Assets/HapaBlackHorizon/Prefabs/KitLibrary/artifact/BH_KitModule_artifact_crystal_keystone.prefab",
+            "wrapperExists": true,
+            "sourceGuidReferencedByWrapper": true
+          },
+          {
+            "moduleId": "panel.console.group",
+            "label": "Console Group Panel",
+            "category": "panel",
+            "sourcePrefabPath": "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Machines & Computers/P_Console_Group_01.prefab",
+            "wrapperPrefabPath": "Assets/HapaBlackHorizon/Prefabs/KitLibrary/panel/BH_KitModule_panel_console_group.prefab",
+            "wrapperExists": true,
+            "sourceGuidReferencedByWrapper": true
+          },
+          {
+            "moduleId": "fx.holo.target",
+            "label": "Holographic Target Glyph",
+            "category": "fx",
+            "sourcePrefabPath": "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.09-Spaceship Infinity_R2/Fx/P_Holo_Target_01.prefab",
+            "wrapperPrefabPath": "Assets/HapaBlackHorizon/Prefabs/KitLibrary/fx/BH_KitModule_fx_holo_target.prefab",
+            "wrapperExists": true,
+            "sourceGuidReferencedByWrapper": true
+          }
+        ],
+        "promotedPrefab": null
+      },
+      "promotion": {
+        "state": "ghost_preview_only",
+        "authorityLedgerRequired": true,
+        "rollbackNotesRequired": true,
+        "generatedAssetBoundary": "review_or_promote_only_after operation ledger + rollback manifest",
+        "writesEnabledByDeckBuilder": false
+      }
+    },
+    {
+      "variantId": "deck-preview-recipe_hapa_anvil_utility_forge_runner_v001",
+      "recipeId": "recipe_hapa_anvil_utility_forge_runner_v001",
+      "targetNodeId": "hapa-anvil-node",
+      "kind": "ship",
+      "role": "utility",
+      "status": "valid",
+      "sourceCard": {
+        "cardId": "hapa-ship-card-hapa-anvil-node",
+        "nodeId": "hapa-anvil-node",
+        "title": "hapa-anvil-node",
+        "rarity": "Epic",
+        "shipClass": "Card Forge Shipyard",
+        "case": {
+          "case": "ember-forge-case",
+          "material": "smoked steel with ember inlays",
+          "neon": "#FF8A4C"
+        },
+        "runtimeState": "observed_ok",
+        "stats": {
+          "size": 6,
+          "mass": 6,
+          "energy": 8,
+          "armor": 8,
+          "sensors": 8,
+          "cargo": 8,
+          "thrust": 4,
+          "crewCapacity": 6,
+          "complexity": 6,
+          "alignment": 9
+        },
+        "repoSignals": {
+          "fileCount": 24,
+          "dependencyCount": 0,
+          "sourceLikeFileCount": 0,
+          "testLikeFileCount": 3,
+          "roomCount": 4,
+          "dutyCount": 4
+        },
+        "rooms": [
+          "Forge",
+          "Inspection Table",
+          "Cargo Bay",
+          "Holo Table"
+        ],
+        "duties": [
+          "Forge card",
+          "Evaluate artifact",
+          "Validate metadata",
+          "Mint ship card"
+        ],
+        "provenanceSummary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits."
+      },
+      "visual": {
+        "formationSlot": 7,
+        "caseMaterial": "smoked steel with ember inlays",
+        "neonAccent": "#FF8A4C",
+        "stateGlow": "observed_ok",
+        "previewPose": "floating 3D card above table with ship ghost assembling from approved modules"
+      },
+      "build": {
+        "moduleBindingCount": 7,
+        "moduleInstanceCount": 7,
+        "moduleUnitCount": 13,
+        "trianglesLod0Estimate": 49000,
+        "recipeHash": "33f58a3bf69d47a0",
+        "sourcePrefabs": [
+          {
+            "moduleId": "ship.runner.akorn",
+            "label": "Akorn Runner Hull",
+            "category": "hull",
+            "sourcePrefabPath": "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.05-Spaceship Akorn/Spaceship/P_Spaceship_Akorn_Mark_1.prefab",
+            "wrapperPrefabPath": "Assets/HapaBlackHorizon/Prefabs/KitLibrary/hull/BH_KitModule_ship_runner_akorn.prefab",
+            "wrapperExists": true,
+            "sourceGuidReferencedByWrapper": true
+          },
+          {
+            "moduleId": "engine.afterburner.small",
+            "label": "Small Afterburner",
+            "category": "engine",
+            "sourcePrefabPath": "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Fx/Particle_Afterburner_Small.prefab",
+            "wrapperPrefabPath": "Assets/HapaBlackHorizon/Prefabs/KitLibrary/engine/BH_KitModule_engine_afterburner_small.prefab",
+            "wrapperExists": true,
+            "sourceGuidReferencedByWrapper": true
+          },
+          {
+            "moduleId": "weapon.big-canon",
+            "label": "Defense Cannon",
+            "category": "weapon",
+            "sourcePrefabPath": "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Machines & Computers/P_Big_Canon_01.prefab",
+            "wrapperPrefabPath": "Assets/HapaBlackHorizon/Prefabs/KitLibrary/weapon/BH_KitModule_weapon_big_canon.prefab",
+            "wrapperExists": true,
+            "sourceGuidReferencedByWrapper": true
+          },
+          {
+            "moduleId": "weapon.big-canon",
+            "label": "Defense Cannon",
+            "category": "weapon",
+            "sourcePrefabPath": "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Machines & Computers/P_Big_Canon_01.prefab",
+            "wrapperPrefabPath": "Assets/HapaBlackHorizon/Prefabs/KitLibrary/weapon/BH_KitModule_weapon_big_canon.prefab",
+            "wrapperExists": true,
+            "sourceGuidReferencedByWrapper": true
+          },
+          {
+            "moduleId": "interior.command-center",
+            "label": "Cruiser Command Center",
+            "category": "interior",
+            "sourcePrefabPath": "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.13-Spaceships Kit 1.0/Interiors/P_Command_Center_01.prefab",
+            "wrapperPrefabPath": "Assets/HapaBlackHorizon/Prefabs/KitLibrary/interior/BH_KitModule_interior_command_center.prefab",
+            "wrapperExists": true,
+            "sourceGuidReferencedByWrapper": true
+          },
+          {
+            "moduleId": "panel.console.group",
+            "label": "Console Group Panel",
+            "category": "panel",
+            "sourcePrefabPath": "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Machines & Computers/P_Console_Group_01.prefab",
+            "wrapperPrefabPath": "Assets/HapaBlackHorizon/Prefabs/KitLibrary/panel/BH_KitModule_panel_console_group.prefab",
+            "wrapperExists": true,
+            "sourceGuidReferencedByWrapper": true
+          },
+          {
+            "moduleId": "fx.holo.target",
+            "label": "Holographic Target Glyph",
+            "category": "fx",
+            "sourcePrefabPath": "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.09-Spaceship Infinity_R2/Fx/P_Holo_Target_01.prefab",
+            "wrapperPrefabPath": "Assets/HapaBlackHorizon/Prefabs/KitLibrary/fx/BH_KitModule_fx_holo_target.prefab",
+            "wrapperExists": true,
+            "sourceGuidReferencedByWrapper": true
+          }
+        ],
+        "promotedPrefab": null
+      },
+      "promotion": {
+        "state": "ghost_preview_only",
+        "authorityLedgerRequired": true,
+        "rollbackNotesRequired": true,
+        "generatedAssetBoundary": "review_or_promote_only_after operation ledger + rollback manifest",
+        "writesEnabledByDeckBuilder": false
+      }
+    }
+  ],
+  "promotionBoundary": {
+    "authorityLedgerRequired": true,
+    "rollbackManifestRequiredBeforeWrite": true,
+    "humanReviewGateRequired": true,
+    "deckBuilderWritesEnabled": false,
+    "generatedAssetPromotionEnabledByThisSlice": false,
+    "allowedNextStep": "Create a promotion request or dry-run envelope; do not write a new prefab from deck UI without an operation ledger and rollback manifest."
+  },
+  "acceptance": {
+    "atLeastThreeShipCardsSelectable": true,
+    "allPreviewVariantsDistinct": true,
+    "allPreviewVariantsValid": true,
+    "cardStatsVisible": true,
+    "repoSignalsVisible": true,
+    "prefabReferencesVisible": true,
+    "promotionStateVisible": true,
+    "authorityLedgerRollbackAndBoundariesVisible": true,
+    "blockingFailures": []
+  },
+  "safety": {
+    "performedByThisSlice": {
+      "credentialFilesRead": 0,
+      "authorizationHeadersSent": 0,
+      "liveServiceCallsMade": 0,
+      "datasetWritesMade": 0,
+      "prefabWritesMade": 0,
+      "persistentSceneWritesMade": 0,
+      "canonPromotionsMade": 0,
+      "generatedAssetPromotionsMade": 0,
+      "destructiveCleanup": false,
+      "paidExternalActions": false,
+      "rawCredentialValuesEmitted": 0
+    },
+    "observedPriorPromotionState": {
+      "telemetryAwacsPrefabPromoted": true,
+      "kitWrapperPrefabsPromoted": 17,
+      "controlPlaneRawCredentialValuesEmitted": 0
+    }
+  }
+}

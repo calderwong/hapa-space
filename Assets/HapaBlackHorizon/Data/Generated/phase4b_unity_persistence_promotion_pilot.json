@@ -1,0 +1,147 @@
+{
+  "schemaVersion": "hapa.black_horizon.unity_persistence_promotion_pilot.v0.1",
+  "promotionId": "black-horizon-phase4b-unity-persistence-promotion-pilot-v1",
+  "generatedAt": "2026-05-31T06:39:11Z",
+  "truthStatus": "unity_persistence_promotion_pilot",
+  "taskId": "phase4b-unity-persistence-promotion-pilot",
+  "target": {
+    "type": "prefab",
+    "name": "BH_AuthorityLedgerBeacon",
+    "unityPath": "Assets/HapaBlackHorizon/Prefabs/Generated/BH_AuthorityLedgerBeacon.prefab",
+    "absolutePath": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Prefabs/Generated/BH_AuthorityLedgerBeacon.prefab",
+    "metaPath": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Prefabs/Generated/BH_AuthorityLedgerBeacon.prefab.meta",
+    "targetCount": 1
+  },
+  "authority": {
+    "grantId": "human-authorization-grant-2026-05-31",
+    "grantPath": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
+    "authorityClass": "unity_prefab_write",
+    "mode": "promote",
+    "credentialProfile": null,
+    "redactionProof": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_secret_profile_redaction_harness.json"
+  },
+  "rollback": {
+    "schemaVersion": "hapa.black_horizon.unity_rollback_manifest.v0.1",
+    "manifestId": "phase4b-unity-persistence-promotion-pilot-rollback",
+    "createdAt": "2026-05-31T06:37:43Z",
+    "taskId": "phase4b-unity-persistence-promotion-pilot",
+    "target": {
+      "type": "prefab",
+      "unityPath": "Assets/HapaBlackHorizon/Prefabs/Generated/BH_AuthorityLedgerBeacon.prefab",
+      "absolutePath": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Prefabs/Generated/BH_AuthorityLedgerBeacon.prefab",
+      "metaPath": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Prefabs/Generated/BH_AuthorityLedgerBeacon.prefab.meta",
+      "directoryMetaPath": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Prefabs/Generated.meta"
+    },
+    "preWriteState": {
+      "targetExisted": false,
+      "targetMetaExisted": false,
+      "targetDirectoryExisted": false,
+      "targetDirectoryMetaExisted": false,
+      "targetHash": null,
+      "targetMetaHash": null,
+      "targetDirectoryMetaHash": null
+    },
+    "backupFiles": [],
+    "rollbackPlan": [
+      "If targetExisted is true, restore backup files from this rollback directory.",
+      "If targetExisted is false, remove the promoted prefab and its .meta file after confirming no dependent assets were created.",
+      "If targetDirectoryExisted is false and the directory is empty after removal, remove the Generated directory and Generated.meta.",
+      "Run generated-data hub, operator telemetry, and Unity compile/smoke checks after rollback."
+    ],
+    "safety": {
+      "createdBeforePrefabWrite": true,
+      "vendorAssetsModified": 0,
+      "sceneFilesModified": 0,
+      "prefabTargetsNamed": 1
+    }
+  },
+  "writeResult": {
+    "expectedPrefabHash": "023e83ad794a15e6ef1f1f923912b49d22461bfd4767b2509c56866d129cef9c",
+    "expectedPrefabMetaHash": "b8f88f53b700304ab0107dd3c5f3afea5d3ae98146b011127abb099dde16ee83",
+    "expectedDirectoryMetaHash": "5352fc03b3b4301fbc75a260ed8aa63bf267ee76d398d57341eff91c8e169d3c",
+    "wrote": [],
+    "targetExists": true,
+    "targetHash": "023e83ad794a15e6ef1f1f923912b49d22461bfd4767b2509c56866d129cef9c",
+    "targetMetaExists": true,
+    "targetMetaHash": "b8f88f53b700304ab0107dd3c5f3afea5d3ae98146b011127abb099dde16ee83",
+    "targetDirectoryMetaExists": true,
+    "targetDirectoryMetaHash": "5352fc03b3b4301fbc75a260ed8aa63bf267ee76d398d57341eff91c8e169d3c"
+  },
+  "unitySmoke": {
+    "attempted": true,
+    "batchReportPath": "/tmp/hapa_red_green_scene_wiring_report.json",
+    "batchReportExists": true,
+    "batchLogPath": "/tmp/phase4b_unity_persistence_promotion_pilot_unity.log",
+    "batchLogExists": true,
+    "exitCode": null,
+    "compileErrorsDetected": false,
+    "fullSmokeFailures": 1,
+    "summary": "Unity batch scene wiring smoke report parsed.",
+    "editModeFailures": [],
+    "playModeFailures": [
+      "Startup ship targets are tightly clustered and not every label is readable for a smoke demo."
+    ],
+    "knownNonBlockingFailures": [
+      "Startup ship targets are tightly clustered and not every label is readable for a smoke demo."
+    ],
+    "blockingSmokeFailures": [],
+    "spawnedShips": 10
+  },
+  "validation": {
+    "targetNamedExactlyOnePrefab": true,
+    "rollbackManifestCreatedBeforeWrite": true,
+    "prefabExists": true,
+    "prefabHashMatchesExpected": true,
+    "prefabMetaExists": true,
+    "directoryMetaExists": true,
+    "unitySmokeAttempted": true,
+    "unityCompileErrorsDetected": false,
+    "unityFullSmokeFailures": 1,
+    "unityKnownNonBlockingSmokeFailures": 1,
+    "unityBlockingSmokeFailures": 0,
+    "vendorAssetsModified": 0,
+    "sceneFilesModified": 0,
+    "datasetWritesMade": 0,
+    "credentialFilesRead": 0,
+    "liveServiceCallsMade": 0,
+    "canonPromotionsMade": 0,
+    "generatedAssetPromotionsMade": 0,
+    "failures": []
+  },
+  "sourceAnchors": [
+    {
+      "label": "Human authorization grant",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
+      "exists": true,
+      "purpose": "Authorizes scoped prefab/scene writes with audit/rollback constraints."
+    },
+    {
+      "label": "Authority operation ledger",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_authority_operation_ledger.json",
+      "exists": true,
+      "purpose": "Defines operation evidence and rollback fields."
+    },
+    {
+      "label": "Secret redaction harness",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_secret_profile_redaction_harness.json",
+      "exists": true,
+      "purpose": "Proves no secret material should leak into authority artifacts."
+    },
+    {
+      "label": "Phase 4B authority architecture pass",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4B_AUTHORITY_ARCHITECTURE_PASS_2026-05-31.md",
+      "exists": true,
+      "purpose": "Defines Unity persistence promotion architecture."
+    }
+  ],
+  "safety": {
+    "singlePrefabTarget": true,
+    "sceneFileWrites": 0,
+    "vendorAssetWrites": 0,
+    "credentialsUsed": 0,
+    "authorizationHeadersSent": 0,
+    "liveServiceCallsMade": 0,
+    "paidExternalActions": 0,
+    "destructiveCleanup": 0
+  }
+}

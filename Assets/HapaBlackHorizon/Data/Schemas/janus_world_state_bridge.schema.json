@@ -1,0 +1,265 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hapa.local/schemas/black-horizon/janus_world_state_bridge.schema.json",
+  "title": "Hapa Black Horizon Janus World State Bridge",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "bridgeId",
+    "truthStatus",
+    "safeMode",
+    "liveJanusMutationEnabled",
+    "credentialAccessEnabled",
+    "source",
+    "summary",
+    "janusCompatibility",
+    "commands",
+    "nodeSnapshots",
+    "derivedStateEcho",
+    "tempJanusExercise",
+    "liveJanusIngest",
+    "readPath"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.janus_world_state_bridge.v0.1"
+    },
+    "generatedAt": {
+      "type": "string"
+    },
+    "bridgeId": {
+      "type": "string"
+    },
+    "truthStatus": {
+      "const": "proposal_only_read_only_bridge"
+    },
+    "safeMode": {
+      "const": true
+    },
+    "liveJanusMutationEnabled": {
+      "const": false
+    },
+    "credentialAccessEnabled": {
+      "const": false
+    },
+    "source": {
+      "type": "object"
+    },
+    "summary": {
+      "type": "object",
+      "required": [
+        "fleetNodeCount",
+        "shipCardCount",
+        "commandCount",
+        "nodeSnapshotCount",
+        "knownUnknownSnapshotCount",
+        "janusHandledCommandTypes",
+        "directRepositoryMutationEnabled",
+        "directUnitySceneMutationEnabled",
+        "directServiceMutationEnabled"
+      ],
+      "properties": {
+        "fleetNodeCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "shipCardCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "commandCount": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "nodeSnapshotCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "knownUnknownSnapshotCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "janusHandledCommandTypes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "directRepositoryMutationEnabled": {
+          "const": false
+        },
+        "directUnitySceneMutationEnabled": {
+          "const": false
+        },
+        "directServiceMutationEnabled": {
+          "const": false
+        }
+      },
+      "additionalProperties": true
+    },
+    "janusCompatibility": {
+      "type": "object",
+      "required": [
+        "service",
+        "compatibleEndpoints",
+        "handledCommandTypes",
+        "snapshotEndpoint",
+        "unknownPolicy"
+      ],
+      "properties": {
+        "service": {
+          "const": "hapa-janus-world-node"
+        },
+        "compatibleEndpoints": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "handledCommandTypes": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "snapshotEndpoint": {
+          "const": "POST /v1/world/node-snapshots"
+        },
+        "unknownPolicy": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "commands": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/worldCommand"
+      }
+    },
+    "nodeSnapshots": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/nodeSnapshot"
+      }
+    },
+    "derivedStateEcho": {
+      "type": "object"
+    },
+    "tempJanusExercise": {
+      "type": "object"
+    },
+    "liveJanusIngest": {
+      "type": "object",
+      "required": [
+        "status",
+        "reason"
+      ],
+      "properties": {
+        "status": {
+          "const": "not_attempted"
+        },
+        "reason": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "readPath": {
+      "type": "object"
+    }
+  },
+  "$defs": {
+    "actor": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "worldCommand": {
+      "type": "object",
+      "required": [
+        "command_id",
+        "ts",
+        "actor",
+        "type",
+        "data"
+      ],
+      "properties": {
+        "command_id": {
+          "type": "string"
+        },
+        "ts": {
+          "type": "integer"
+        },
+        "actor": {
+          "$ref": "#/$defs/actor"
+        },
+        "type": {
+          "type": "string"
+        },
+        "data": {
+          "type": "object"
+        }
+      },
+      "additionalProperties": false
+    },
+    "nodeSnapshot": {
+      "type": "object",
+      "required": [
+        "node_id",
+        "base_url",
+        "capabilities",
+        "health",
+        "ok",
+        "error"
+      ],
+      "properties": {
+        "node_id": {
+          "type": "string"
+        },
+        "base_url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "capabilities": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "health": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "ok": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "error": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}

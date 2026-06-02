@@ -1,0 +1,325 @@
+{
+  "schemaVersion": "0.1.0",
+  "generatedAt": "2026-05-30T22:16:50Z",
+  "recipeSetId": "black-horizon-build-recipes-v2-0bdf655f59878f92",
+  "source": {
+    "producer": "hapa-fleet-compiler/generate_procedural_fleet_builder_v2.py",
+    "proceduralBuilderVersion": "hapa.black_horizon.procedural_fleet_builder.v0.2",
+    "moduleLibraryId": "black-horizon-kit-modules-v1",
+    "moduleLibraryHash": "cd307469897dd470",
+    "shipCardCount": 10
+  },
+  "recipes": [
+    {
+      "id": "recipe_hapa_telemetry_picket_awacs_v001",
+      "kind": "ship",
+      "role": "telemetry",
+      "targetNodeId": "hapa-telemetry-node",
+      "sourceCards": [
+        "hapa-ship-card-hapa-telemetry-node"
+      ],
+      "canonTags": [
+        "ship",
+        "hapa",
+        "fleet",
+        "telemetry"
+      ],
+      "palette": "cyan-gold-readonly",
+      "modules": [
+        {
+          "moduleId": "ship.scout.oblivion-drone",
+          "socket": "root",
+          "count": 1,
+          "scale": 1.0
+        },
+        {
+          "moduleId": "sensor.radar.big",
+          "parentModuleId": "ship.scout.oblivion-drone",
+          "socket": "dorsal",
+          "count": 1,
+          "scale": 0.72
+        },
+        {
+          "moduleId": "engine.afterburner.small",
+          "parentModuleId": "ship.scout.oblivion-drone",
+          "socket": "aft",
+          "count": 1,
+          "scale": 0.85
+        },
+        {
+          "moduleId": "panel.console.group",
+          "parentModuleId": "ship.scout.oblivion-drone",
+          "socket": "interior",
+          "count": 1,
+          "scale": 0.8
+        },
+        {
+          "moduleId": "fx.holo.target",
+          "parentModuleId": "sensor.radar.big",
+          "socket": "signal",
+          "count": 1,
+          "scale": 0.65
+        }
+      ],
+      "constraints": {
+        "maxTrianglesLod0": 32000,
+        "maxModules": 6,
+        "requiresSocketsValid": true,
+        "requiresCanonTags": [
+          "hapa",
+          "fleet"
+        ],
+        "allowedRoles": [
+          "telemetry",
+          "sensor",
+          "runner",
+          "scout"
+        ],
+        "requireKnownSourceCards": true
+      },
+      "provenance": {
+        "author": "Red",
+        "intent": "Reusable telemetry picket template for read-only node observation and artifact-truth scans.",
+        "reviewState": "candidate",
+        "sourcePrompt": "Procedural fleet builder v2 template: compact sensor ship."
+      }
+    },
+    {
+      "id": "recipe_horizon_archive_station_keystone_v001",
+      "kind": "station",
+      "role": "archive",
+      "targetNodeId": "hapa-worldbuilding-wiki",
+      "sourceCards": [
+        "hapa-ship-card-hapa-worldbuilding-wiki"
+      ],
+      "canonTags": [
+        "station",
+        "hapa",
+        "fleet",
+        "archive",
+        "artifact"
+      ],
+      "palette": "gold-violet-canon",
+      "modules": [
+        {
+          "moduleId": "station.core.ptolemy",
+          "socket": "root",
+          "count": 1,
+          "scale": 1.0
+        },
+        {
+          "moduleId": "station.module.space-base",
+          "parentModuleId": "station.core.ptolemy",
+          "socket": "ring-a",
+          "count": 2,
+          "scale": 0.9
+        },
+        {
+          "moduleId": "artifact.crystal.keystone",
+          "parentModuleId": "station.core.ptolemy",
+          "socket": "ring-b",
+          "count": 1,
+          "scale": 0.7
+        },
+        {
+          "moduleId": "panel.console.group",
+          "parentModuleId": "station.module.space-base",
+          "socket": "local-panel",
+          "count": 1,
+          "scale": 0.8
+        },
+        {
+          "moduleId": "fx.holo.target",
+          "parentModuleId": "artifact.crystal.keystone",
+          "socket": "halo",
+          "count": 1,
+          "scale": 0.7
+        }
+      ],
+      "constraints": {
+        "maxTrianglesLod0": 64000,
+        "maxModules": 7,
+        "requiresSocketsValid": true,
+        "requiresCanonTags": [
+          "hapa",
+          "fleet"
+        ],
+        "allowedRoles": [
+          "archive",
+          "station",
+          "garden",
+          "lore"
+        ],
+        "requireKnownSourceCards": true
+      },
+      "provenance": {
+        "author": "Red",
+        "intent": "Reusable archive station template for canon/wiki memory and artifact-facing rooms.",
+        "reviewState": "candidate",
+        "sourcePrompt": "Procedural fleet builder v2 template: contested archive station."
+      }
+    },
+    {
+      "id": "recipe_hapa_anvil_utility_forge_runner_v001",
+      "kind": "ship",
+      "role": "utility",
+      "targetNodeId": "hapa-anvil-node",
+      "sourceCards": [
+        "hapa-ship-card-hapa-anvil-node"
+      ],
+      "canonTags": [
+        "ship",
+        "hapa",
+        "fleet",
+        "forge",
+        "anvil",
+        "builder"
+      ],
+      "palette": "amber-cyan-forge",
+      "modules": [
+        {
+          "moduleId": "ship.runner.akorn",
+          "socket": "root",
+          "count": 1,
+          "scale": 1.0
+        },
+        {
+          "moduleId": "engine.afterburner.small",
+          "parentModuleId": "ship.runner.akorn",
+          "socket": "aft",
+          "count": 1,
+          "scale": 0.95
+        },
+        {
+          "moduleId": "weapon.big-canon",
+          "parentModuleId": "ship.runner.akorn",
+          "socket": "wing-left",
+          "symmetry": "left",
+          "count": 1,
+          "scale": 0.72
+        },
+        {
+          "moduleId": "weapon.big-canon",
+          "parentModuleId": "ship.runner.akorn",
+          "socket": "wing-right",
+          "symmetry": "right",
+          "count": 1,
+          "scale": 0.72
+        },
+        {
+          "moduleId": "interior.command-center",
+          "parentModuleId": "ship.runner.akorn",
+          "socket": "interior",
+          "count": 1,
+          "scale": 0.9
+        },
+        {
+          "moduleId": "panel.console.group",
+          "parentModuleId": "interior.command-center",
+          "socket": "console",
+          "count": 1,
+          "scale": 0.75
+        },
+        {
+          "moduleId": "fx.holo.target",
+          "parentModuleId": "interior.command-center",
+          "socket": "holo",
+          "count": 1,
+          "scale": 0.65
+        }
+      ],
+      "constraints": {
+        "maxTrianglesLod0": 64000,
+        "maxModules": 8,
+        "requiresSocketsValid": true,
+        "requiresCanonTags": [
+          "hapa",
+          "fleet"
+        ],
+        "allowedRoles": [
+          "utility",
+          "runner",
+          "forge",
+          "validator"
+        ],
+        "requireKnownSourceCards": true
+      },
+      "provenance": {
+        "author": "Red",
+        "intent": "Reusable Anvil utility/forge runner template that can preview validator-builder ship variations.",
+        "reviewState": "candidate",
+        "sourcePrompt": "Procedural fleet builder v2 template: builder ship with mirrored external tooling and command-center socket."
+      }
+    },
+    {
+      "id": "recipe_invalid_overbuilt_blackhole_weapon_v001",
+      "kind": "ship",
+      "role": "archive",
+      "targetNodeId": "hapa-worldbuilding-wiki",
+      "sourceCards": [
+        "hapa-ship-card-missing-blackhole-weapon"
+      ],
+      "canonTags": [
+        "ship",
+        "weapon",
+        "black-horizon"
+      ],
+      "palette": "red-invalid-control",
+      "modules": [
+        {
+          "moduleId": "ship.frigate.walkyrie",
+          "socket": "root",
+          "count": 1,
+          "scale": 1.0
+        },
+        {
+          "moduleId": "weapon.big-canon",
+          "parentModuleId": "ship.frigate.walkyrie",
+          "socket": "garden",
+          "count": 2,
+          "scale": 1.4
+        },
+        {
+          "moduleId": "artifact.blackhole-core",
+          "parentModuleId": "ship.frigate.walkyrie",
+          "socket": "dorsal",
+          "count": 1,
+          "scale": 1.0
+        },
+        {
+          "moduleId": "sensor.radar.big",
+          "parentModuleId": "weapon.big-canon",
+          "socket": "signal",
+          "count": 1,
+          "scale": 1.0
+        },
+        {
+          "moduleId": "interior.command-center",
+          "parentModuleId": "ship.frigate.walkyrie",
+          "socket": "interior",
+          "count": 1,
+          "scale": 1.0
+        }
+      ],
+      "constraints": {
+        "maxTrianglesLod0": 18000,
+        "maxModules": 4,
+        "requiresSocketsValid": true,
+        "requiresCanonTags": [
+          "hapa",
+          "fleet"
+        ],
+        "allowedRoles": [
+          "archive"
+        ],
+        "requireKnownSourceCards": true
+      },
+      "provenance": {
+        "author": "Red",
+        "intent": "Invalid control: proves unknown cards, unknown modules, bad sockets, and over-budget builds remain readable.",
+        "reviewState": "candidate",
+        "sourcePrompt": "Procedural fleet builder v2 invalid-control template."
+      }
+    }
+  ]
+}

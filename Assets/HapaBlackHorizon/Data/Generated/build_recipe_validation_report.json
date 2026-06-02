@@ -1,0 +1,215 @@
+{
+  "schemaVersion": "0.1.0",
+  "generatedAt": "2026-05-30T22:16:50Z",
+  "validatorVersion": "build-validator.v0",
+  "source": {
+    "recipeSetId": "black-horizon-build-recipes-v2-0bdf655f59878f92",
+    "recipeHash": "5817f072a31edef9",
+    "moduleLibraryId": "black-horizon-kit-modules-v1",
+    "moduleLibraryHash": "cd307469897dd470",
+    "knownShipCards": 10,
+    "unityProject": "$HAPA_SPACE_ROOT"
+  },
+  "summary": {
+    "recipes": 4,
+    "valid": 3,
+    "invalid": 1,
+    "errors": 6,
+    "warnings": 6,
+    "modulesAvailable": 12,
+    "modulesWithPlacementHints": 12,
+    "modulesWithScaleRanges": 12,
+    "modulesWithSymmetryHints": 12,
+    "modulesWithCostBands": 12,
+    "modulesWithNodeRoles": 12,
+    "modulesWithVariantDestinations": 12,
+    "moduleMetadataErrors": 0,
+    "moduleMetadataWarnings": 0
+  },
+  "moduleMetadata": {
+    "modulesWithPlacementHints": 12,
+    "modulesWithScaleRanges": 12,
+    "modulesWithSymmetryHints": 12,
+    "modulesWithCostBands": 12,
+    "modulesWithNodeRoles": 12,
+    "modulesWithVariantDestinations": 12,
+    "errors": [],
+    "warnings": []
+  },
+  "results": [
+    {
+      "id": "recipe_hapa_telemetry_picket_awacs_v001",
+      "kind": "ship",
+      "role": "telemetry",
+      "targetNodeId": "hapa-telemetry-node",
+      "status": "valid",
+      "moduleBindings": 5,
+      "moduleInstances": 5,
+      "moduleUnits": 6,
+      "trianglesLod0Estimate": 19500,
+      "usedModules": [
+        "ship.scout.oblivion-drone",
+        "sensor.radar.big",
+        "engine.afterburner.small",
+        "panel.console.group",
+        "fx.holo.target"
+      ],
+      "usedCategories": [
+        "engine",
+        "fx",
+        "hull",
+        "panel",
+        "sensor"
+      ],
+      "canonTagsResolved": [
+        "fleet",
+        "hapa",
+        "operator",
+        "ship",
+        "telemetry"
+      ],
+      "errors": [],
+      "warnings": [
+        "recipe_hapa_telemetry_picket_awacs_v001: recipe is a candidate and still requires human review before prefab writing."
+      ],
+      "recipeHash": "cebdf4f14ac1356b"
+    },
+    {
+      "id": "recipe_horizon_archive_station_keystone_v001",
+      "kind": "station",
+      "role": "archive",
+      "targetNodeId": "hapa-worldbuilding-wiki",
+      "status": "valid",
+      "moduleBindings": 5,
+      "moduleInstances": 6,
+      "moduleUnits": 13,
+      "trianglesLod0Estimate": 54500,
+      "usedModules": [
+        "station.core.ptolemy",
+        "station.module.space-base",
+        "artifact.crystal.keystone",
+        "panel.console.group",
+        "fx.holo.target"
+      ],
+      "usedCategories": [
+        "artifact",
+        "district",
+        "fx",
+        "hull",
+        "panel"
+      ],
+      "canonTagsResolved": [
+        "archive",
+        "artifact",
+        "black-horizon",
+        "fleet",
+        "garden",
+        "hapa",
+        "operator",
+        "station"
+      ],
+      "errors": [],
+      "warnings": [
+        "recipe_horizon_archive_station_keystone_v001: root hull 'station.core.ptolemy' does not explicitly tag role 'archive'.",
+        "recipe_horizon_archive_station_keystone_v001: recipe is a candidate and still requires human review before prefab writing."
+      ],
+      "recipeHash": "4a6b5217f27e0aed"
+    },
+    {
+      "id": "recipe_hapa_anvil_utility_forge_runner_v001",
+      "kind": "ship",
+      "role": "utility",
+      "targetNodeId": "hapa-anvil-node",
+      "status": "valid",
+      "moduleBindings": 7,
+      "moduleInstances": 7,
+      "moduleUnits": 13,
+      "trianglesLod0Estimate": 49000,
+      "usedModules": [
+        "ship.runner.akorn",
+        "engine.afterburner.small",
+        "weapon.big-canon",
+        "weapon.big-canon",
+        "interior.command-center",
+        "panel.console.group",
+        "fx.holo.target"
+      ],
+      "usedCategories": [
+        "engine",
+        "fx",
+        "hull",
+        "interior",
+        "panel",
+        "weapon"
+      ],
+      "canonTagsResolved": [
+        "anvil",
+        "builder",
+        "defense",
+        "fleet",
+        "forge",
+        "hapa",
+        "operator",
+        "room",
+        "ship"
+      ],
+      "errors": [],
+      "warnings": [
+        "recipe_hapa_anvil_utility_forge_runner_v001: recipe is a candidate and still requires human review before prefab writing."
+      ],
+      "recipeHash": "33f58a3bf69d47a0"
+    },
+    {
+      "id": "recipe_invalid_overbuilt_blackhole_weapon_v001",
+      "kind": "ship",
+      "role": "archive",
+      "targetNodeId": "hapa-worldbuilding-wiki",
+      "status": "invalid",
+      "moduleBindings": 5,
+      "moduleInstances": 6,
+      "moduleUnits": 12,
+      "trianglesLod0Estimate": 54000,
+      "usedModules": [
+        "ship.frigate.walkyrie",
+        "weapon.big-canon",
+        "sensor.radar.big",
+        "interior.command-center"
+      ],
+      "usedCategories": [
+        "hull",
+        "interior",
+        "sensor",
+        "weapon"
+      ],
+      "canonTagsResolved": [
+        "black-horizon",
+        "defense",
+        "fleet",
+        "hapa",
+        "operator",
+        "room",
+        "ship",
+        "telemetry",
+        "weapon"
+      ],
+      "errors": [
+        "recipe_invalid_overbuilt_blackhole_weapon_v001: 5 module bindings exceeds maxModules 4.",
+        "recipe_invalid_overbuilt_blackhole_weapon_v001: unknown source card(s): hapa-ship-card-missing-blackhole-weapon.",
+        "recipe_invalid_overbuilt_blackhole_weapon_v001: parent 'ship.frigate.walkyrie' socket 'garden' does not accept category 'weapon'.",
+        "recipe_invalid_overbuilt_blackhole_weapon_v001: unknown module 'artifact.blackhole-core'.",
+        "recipe_invalid_overbuilt_blackhole_weapon_v001: parent 'weapon.big-canon' socket 'signal' does not accept category 'sensor'.",
+        "recipe_invalid_overbuilt_blackhole_weapon_v001: estimated LOD0 triangles 54000 exceeds maxTrianglesLod0 18000."
+      ],
+      "warnings": [
+        "recipe_invalid_overbuilt_blackhole_weapon_v001: root hull 'ship.frigate.walkyrie' does not explicitly tag role 'archive'.",
+        "recipe_invalid_overbuilt_blackhole_weapon_v001: recipe is a candidate and still requires human review before prefab writing."
+      ],
+      "recipeHash": "23d66c88a9aed943"
+    }
+  ],
+  "safety": {
+    "prefabWritesEnabled": false,
+    "sceneMutationEnabled": false,
+    "rule": "Recipes are validation candidates only until a future preview/prefab writer consumes valid reports."
+  }
+}

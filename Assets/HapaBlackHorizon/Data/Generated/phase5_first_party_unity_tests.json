@@ -1,0 +1,155 @@
+{
+  "schemaVersion": "hapa.black_horizon.phase5_first_party_unity_tests.v0.1",
+  "generatedAt": "2026-06-01T16:05:53Z",
+  "proofId": "black-horizon-phase5-first-party-unity-tests",
+  "truthStatus": "verified_unity_editmode_tests",
+  "producer": "hapa-fleet-compiler/generate_phase5_first_party_unity_tests.py",
+  "taskId": "phase5-gap-first-party-unity-test-folder",
+  "summary": {
+    "testRootExists": true,
+    "firstPartyTestFileCount": 1,
+    "nunitTestMethodCount": 4,
+    "requiredTestMethodCount": 4,
+    "requiredTestMethodsPresent": true,
+    "editModeFolderReady": true,
+    "unityTestFrameworkInstalled": true,
+    "unityEditModeResultsPresent": true,
+    "unityEditModeResult": "Passed",
+    "unityEditModeTotal": 4,
+    "unityEditModePassed": 4,
+    "unityEditModeFailed": 0,
+    "unityEditModeSkipped": 0,
+    "stackAuditTestingSurfaceStatus": "pass",
+    "boardTaskColumn": "review",
+    "blockingFailureCount": 0
+  },
+  "tests": [
+    {
+      "name": "UnityGeneratedDataHubIndexesPhase5StandardsArtifacts",
+      "coveredContract": "Unity generated data hub indexes Phase 5 standards proofs and copy parity."
+    },
+    {
+      "name": "FeatureParityMatrixKeepsRequiredStandardsColumnsAndGapLinks",
+      "coveredContract": "Feature parity matrix keeps required Hapa standards columns and remaining gap links."
+    },
+    {
+      "name": "DocsViewerProofPreservesReadOnlySanitizedContract",
+      "coveredContract": "Unity docs viewer proof stays sanitized, source-copyable, and no-HTML-execution."
+    },
+    {
+      "name": "BuildRecipeValidationKeepsMutationChannelsDisabled",
+      "coveredContract": "Build recipe validation retains invalid control and no prefab/scene mutation."
+    }
+  ],
+  "testFiles": [
+    {
+      "path": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Tests/EditMode/Editor/HapaGeneratedDataContractTests.cs",
+      "sha256": "811b2c6f415b022cee6c949d1404dbbcea4d4d3b680827bc2e276b6d78d0a763"
+    }
+  ],
+  "unityEditModeCommand": "/Applications/Unity/Hub/Editor/6000.4.9f1/Unity.app/Contents/MacOS/Unity -batchmode -projectPath $HAPA_SPACE_ROOT -runTests -testPlatform EditMode -testResults /tmp/hapa_black_horizon_editmode_tests.xml -logFile /tmp/hapa_black_horizon_editmode_tests.log",
+  "unityEditModeResults": {
+    "present": true,
+    "result": "Passed",
+    "total": 4,
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0,
+    "duration": "0.0156973",
+    "testCases": [
+      {
+        "name": "BuildRecipeValidationKeepsMutationChannelsDisabled",
+        "fullname": "HapaBlackHorizon.Tests.EditMode.HapaGeneratedDataContractTests.BuildRecipeValidationKeepsMutationChannelsDisabled",
+        "result": "Passed",
+        "duration": "0.005568"
+      },
+      {
+        "name": "DocsViewerProofPreservesReadOnlySanitizedContract",
+        "fullname": "HapaBlackHorizon.Tests.EditMode.HapaGeneratedDataContractTests.DocsViewerProofPreservesReadOnlySanitizedContract",
+        "result": "Passed",
+        "duration": "0.000381"
+      },
+      {
+        "name": "FeatureParityMatrixKeepsRequiredStandardsColumnsAndGapLinks",
+        "fullname": "HapaBlackHorizon.Tests.EditMode.HapaGeneratedDataContractTests.FeatureParityMatrixKeepsRequiredStandardsColumnsAndGapLinks",
+        "result": "Passed",
+        "duration": "0.000227"
+      },
+      {
+        "name": "UnityGeneratedDataHubIndexesPhase5StandardsArtifacts",
+        "fullname": "HapaBlackHorizon.Tests.EditMode.HapaGeneratedDataContractTests.UnityGeneratedDataHubIndexesPhase5StandardsArtifacts",
+        "result": "Passed",
+        "duration": "0.000516"
+      }
+    ]
+  },
+  "acceptance": {
+    "linkedToPhase5StackParityAudit": true,
+    "firstPartyUnityTestsPresent": true,
+    "unityEditModeTestsPassed": true,
+    "hapaContractsCovered": true,
+    "blockingFailures": []
+  },
+  "safety": {
+    "credentialAccessUsed": false,
+    "liveServiceCallsMade": false,
+    "datasetWritesMade": false,
+    "unityPrefabWritesMade": false,
+    "unityPersistentSceneWritesMade": false,
+    "canonPromotionsMade": false,
+    "generatedAssetPromotionsMade": false,
+    "rawCredentialValuesEmitted": false
+  },
+  "sourceAnchors": [
+    {
+      "label": "First-party Hapa EditMode tests",
+      "path": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Tests/EditMode/Editor/HapaGeneratedDataContractTests.cs",
+      "purpose": "Unity test script",
+      "exists": true,
+      "sha256": "811b2c6f415b022cee6c949d1404dbbcea4d4d3b680827bc2e276b6d78d0a763"
+    },
+    {
+      "label": "Unity EditMode test results",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/phase5_first_party_unity_tests_editmode_results.xml",
+      "purpose": "copied Unity Test Runner XML",
+      "exists": true,
+      "sha256": "3ea26349abfd0bff434cc18ae493750fe35c7363bb26767aa9a5fde55fc65119"
+    },
+    {
+      "label": "Unity EditMode test log",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/phase5_first_party_unity_tests_editmode.log",
+      "purpose": "copied Unity Test Runner log",
+      "exists": true,
+      "sha256": "54730200d53cf34bbc9b215078c3ed7b3f6fce7afb7bea163ff609f24b3b91c7"
+    },
+    {
+      "label": "Hapa Space TESTING",
+      "path": "$HAPA_SPACE_ROOT/TESTING.md",
+      "purpose": "test ladder",
+      "exists": true,
+      "sha256": "28a28fc9736fcb9f68a6b2a575764d5fecfed5d5a1220b8f25607196251653db"
+    },
+    {
+      "label": "Hapa Space feature parity matrix",
+      "path": "$HAPA_SPACE_ROOT/docs/FEATURE_PARITY.md",
+      "purpose": "standards matrix",
+      "exists": true,
+      "sha256": "7ea66b9a2109b0834273f0d0c9d29c75e9ecc614a7e34173a2fd235bbbd4302b"
+    },
+    {
+      "label": "Unity package manifest",
+      "path": "$HAPA_SPACE_ROOT/Packages/manifest.json",
+      "purpose": "Unity Test Framework dependency",
+      "exists": true,
+      "sha256": "609cfc2feee0d2f530e790c5a0bbbbc1ae53223ee2121a46386bc3859f88ba6c"
+    },
+    {
+      "label": "Phase 5 stack parity product audit",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_stack_parity_product_audit.json",
+      "purpose": "linked gap audit",
+      "exists": true,
+      "sha256": null
+    }
+  ],
+  "proofHash": "413ccdcd4f626c11"
+}

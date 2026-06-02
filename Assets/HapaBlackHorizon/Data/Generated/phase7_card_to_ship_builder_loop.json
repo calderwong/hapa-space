@@ -1,0 +1,316 @@
+{
+  "schemaVersion": "hapa.black_horizon.phase7_card_to_ship_builder_loop.v0.1",
+  "truthStatus": "browser_card_to_ship_builder_smoke",
+  "generatedAt": "2026-06-02T00:24:31Z",
+  "taskId": "phase7-card-to-ship-builder-loop",
+  "summary": {
+    "readyForReview": true,
+    "blockingFailureCount": 0,
+    "blockingFailures": [],
+    "generatedFleetNodeCount": 10,
+    "shipCardCount": 10,
+    "kitModelCount": 9,
+    "browserBuildCaptureCount": 2,
+    "browserInvalidCaptureCount": 1,
+    "sourceCheckPassCount": 8,
+    "htmlCheckPassCount": 1,
+    "cssCheckPassCount": 1,
+    "validAssemblyNode": "hapa-telemetry-node",
+    "invalidCardSlug": "missing-phase7-card"
+  },
+  "builderLoop": {
+    "validCardSlug": "hapa-telemetry-node",
+    "validCardSocketStates": [
+      "ready",
+      "assembling TN",
+      "built TN"
+    ],
+    "invalidCardSlug": "missing-phase7-card",
+    "invalidCardSocketState": "invalid card",
+    "browserEntry": "http://127.0.0.1:5177/web-demo.html?mode=focus&node=hapa-telemetry-node",
+    "invalidSmokeEntry": "http://127.0.0.1:5177/web-demo.html?mode=focus&node=hapa-telemetry-node&builderInvalid=missing-phase7-card",
+    "publicDataSets": [
+      "builderPass",
+      "builderState",
+      "builderNode",
+      "builderInvalid",
+      "builderBuildCount",
+      "builderInvalidCount"
+    ]
+  },
+  "acceptance": {
+    "generatedFleetContractPresent": true,
+    "generatedFleetNodeCountIsTen": true,
+    "shipCardCountIsTen": true,
+    "kitModelCountReady": true,
+    "sourceBuilderTermsPresent": true,
+    "htmlBuildButtonPresent": true,
+    "cssBuildButtonStyled": true,
+    "browserSmokeAllAssertionsPass": true,
+    "browserValidAssemblyCaptured": true,
+    "browserCompleteCaptured": true,
+    "browserInvalidCaptured": true,
+    "browserBuildButtonUnique": true,
+    "browserScreenshotExists": true
+  },
+  "sourceChecks": [
+    {
+      "id": "builder_state_type",
+      "term": "type BuilderState",
+      "present": true
+    },
+    {
+      "id": "builder_fx",
+      "term": "buildAssemblyFx",
+      "present": true
+    },
+    {
+      "id": "ship_assembly",
+      "term": "startShipAssembly",
+      "present": true
+    },
+    {
+      "id": "invalid_rejection",
+      "term": "setBuilderInvalid",
+      "present": true
+    },
+    {
+      "id": "builder_dataset",
+      "term": "document.documentElement.dataset.builderPass",
+      "present": true
+    },
+    {
+      "id": "builder_build_count",
+      "term": "builderBuildCount",
+      "present": true
+    },
+    {
+      "id": "initial_invalid_smoke_param",
+      "term": "builderInvalid",
+      "present": true
+    },
+    {
+      "id": "route_hidden_does_not_drive_scene",
+      "term": "if (routeVisible) {",
+      "present": true
+    }
+  ],
+  "htmlChecks": [
+    {
+      "id": "build_ship_button",
+      "term": "buildCardBtn",
+      "present": true
+    }
+  ],
+  "cssChecks": [
+    {
+      "id": "dock_button_style",
+      "term": ".web-dock-status button",
+      "present": true
+    }
+  ],
+  "browserSmoke": {
+    "url": "http://127.0.0.1:5177/web-demo.html?mode=focus&node=hapa-telemetry-node&builderInvalid=missing-phase7-card&v=phase7-builder-invalid-smoke",
+    "screenshot": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/phase7_card_to_ship_builder_loop_assembling.png",
+    "initial": {
+      "dataset": {
+        "assetCount": "10",
+        "builderBuildCount": "0",
+        "builderInvalid": "none",
+        "builderInvalidCount": "0",
+        "builderNode": "none",
+        "builderPass": "phase7-card-to-ship-builder-loop-v1",
+        "builderState": "ready",
+        "readyAssets": "10",
+        "routeBeatCount": "9",
+        "routeBeatId": "preflight-board",
+        "routePass": "phase7-canonical-demo-flight-route-v1",
+        "routeReady": "true",
+        "routeVisible": "false",
+        "selectedNode": "hapa-telemetry-node",
+        "viewMode": "focus",
+        "visibleLabels": "10",
+        "visualPass": "phase7-web-visual-parity-polish-v1"
+      },
+      "selectedTitle": null,
+      "socket": "ready"
+    },
+    "buildButtonCount": 1,
+    "captures": [
+      {
+        "cardName": "hapa-telemetry-node",
+        "cardRole": "Rare / AWACS Telemetry Picket / Telemetry/Discovery",
+        "dataset": {
+          "assetCount": "10",
+          "builderBuildCount": "1",
+          "builderInvalid": "none",
+          "builderInvalidCount": "0",
+          "builderNode": "hapa-telemetry-node",
+          "builderPass": "phase7-card-to-ship-builder-loop-v1",
+          "builderState": "assembling",
+          "readyAssets": "10",
+          "routeBeatCount": "9",
+          "routeBeatId": "preflight-board",
+          "routePass": "phase7-canonical-demo-flight-route-v1",
+          "routeReady": "true",
+          "routeVisible": "false",
+          "selectedNode": "hapa-telemetry-node",
+          "viewMode": "focus",
+          "visibleLabels": "1",
+          "visualPass": "phase7-web-visual-parity-polish-v1"
+        },
+        "kind": "valid-assembly",
+        "selectedTitle": null,
+        "socket": "assembling TN"
+      },
+      {
+        "dataset": {
+          "assetCount": "10",
+          "builderBuildCount": "1",
+          "builderInvalid": "none",
+          "builderInvalidCount": "0",
+          "builderNode": "hapa-telemetry-node",
+          "builderPass": "phase7-card-to-ship-builder-loop-v1",
+          "builderState": "complete",
+          "readyAssets": "10",
+          "routeBeatCount": "9",
+          "routeBeatId": "preflight-board",
+          "routePass": "phase7-canonical-demo-flight-route-v1",
+          "routeReady": "true",
+          "routeVisible": "false",
+          "selectedNode": "hapa-telemetry-node",
+          "viewMode": "focus",
+          "visibleLabels": "1",
+          "visualPass": "phase7-web-visual-parity-polish-v1"
+        },
+        "kind": "valid-complete",
+        "socket": "built TN"
+      },
+      {
+        "dataset": {
+          "assetCount": "10",
+          "builderBuildCount": "0",
+          "builderInvalid": "missing-phase7-card",
+          "builderInvalidCount": "1",
+          "builderNode": "none",
+          "builderPass": "phase7-card-to-ship-builder-loop-v1",
+          "builderState": "invalid",
+          "readyAssets": "10",
+          "routeBeatCount": "9",
+          "routeBeatId": "preflight-board",
+          "routePass": "phase7-canonical-demo-flight-route-v1",
+          "routeReady": "true",
+          "routeVisible": "false",
+          "selectedNode": "hapa-telemetry-node",
+          "viewMode": "focus",
+          "visibleLabels": "10",
+          "visualPass": "phase7-web-visual-parity-polish-v1"
+        },
+        "kind": "invalid-card",
+        "selectedTitle": null,
+        "socket": "invalid card"
+      }
+    ],
+    "assertions": {
+      "initialUrlNodeHonored": true,
+      "initialUrlModeHonored": true,
+      "builderPass": true,
+      "selectedTelemetry": true,
+      "assembledTelemetry": true,
+      "buildCountIncremented": true,
+      "fleetLoaded": true,
+      "routeLoaded": true,
+      "socketAssembling": true,
+      "invalidRejected": true,
+      "socketInvalid": true
+    }
+  },
+  "sourceFiles": [
+    {
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-card-table-prototype/src/blackHorizonWebDemo.ts",
+      "role": "web builder runtime",
+      "exists": true,
+      "sizeBytes": 63965,
+      "sha256": "0ce8bca1d1be42c17780d81cafa038f2e80df518d7b3ddaea16ae68612bd5fe0"
+    },
+    {
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-card-table-prototype/web-demo.html",
+      "role": "web builder DOM",
+      "exists": true,
+      "sizeBytes": 4865,
+      "sha256": "7350f0d75f5aac1cd9ca6b5759e54c49e2e94d78208c42a69d55e9388d4b83cb"
+    },
+    {
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-card-table-prototype/src/web-demo.css",
+      "role": "web builder styling",
+      "exists": true,
+      "sizeBytes": 10332,
+      "sha256": "ee1938a77a30c34756d902c6daa4720648330ab7054818934aee9bc64aa6c1f2"
+    },
+    {
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-card-table-prototype/WEB_DEMO_NOTES.md",
+      "role": "web demo notes",
+      "exists": true,
+      "sizeBytes": 5697,
+      "sha256": "c4b2d93c72968b49d790e62b02b142809030072cad1587a7013fcca523bbd8c4"
+    },
+    {
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase7_web_companion_data_contract.json",
+      "role": "generated fleet/card contract",
+      "exists": true,
+      "sizeBytes": 44508,
+      "sha256": "c39448e8ff699dca3c29e363dafa7446c202a46907d84ba4834c31a71a1f4a9e"
+    },
+    {
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE7_WEB_GENERATED_DATA_CONTRACT_REPORT.md",
+      "role": "web generated-data proof",
+      "exists": true,
+      "sizeBytes": 1235,
+      "sha256": "780882bae2c5a2a296288b7e3d96fc610407327162b0ee38e0939d43703610f6"
+    },
+    {
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE7_WEB_VISUAL_PARITY_POLISH_REPORT.md",
+      "role": "asset-pack visual proof",
+      "exists": true,
+      "sizeBytes": 1286,
+      "sha256": "63514e915e7a39d748c711899198ab6e11846a377d0a0c04e6db281d67717661"
+    },
+    {
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE7_CANONICAL_DEMO_FLIGHT_ROUTE_REPORT.md",
+      "role": "canonical demo route proof",
+      "exists": true,
+      "sizeBytes": 7150,
+      "sha256": "0361248826381a7a9763b3dfb65a458917b5c8319c7dca20c201c9bb8cdaa32f"
+    },
+    {
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/phase7_card_to_ship_builder_loop_browser_smoke.json",
+      "role": "browser builder smoke",
+      "exists": true,
+      "sizeBytes": 3908,
+      "sha256": "7f2d0db8aa64205c056f43d810f2840b66358509497e7f8c28e6c79a0f2ebbed"
+    },
+    {
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/phase7_card_to_ship_builder_loop_assembling.png",
+      "role": "browser assembly screenshot",
+      "exists": true,
+      "sizeBytes": 192201,
+      "sha256": "1ebc445b71140bf34affbb5f1d542036dbdc01522eb1e68c57cd9c2ee21d3cf7"
+    }
+  ],
+  "safety": {
+    "credentialAccessed": false,
+    "liveServiceCalled": false,
+    "externalDatasetWritesMade": false,
+    "unityPrefabWritesMade": false,
+    "unityPersistentSceneWritesMade": false,
+    "canonPromoted": false,
+    "generatedAssetPromoted": false,
+    "physicalPhoneAcceptanceClaimed": false,
+    "localGeneratedDataCopies": [
+      "$HAPA_COMPILER_WORKSPACE/hapa-card-table-prototype/public/assets/generated/phase7_card_to_ship_builder_loop.json",
+      "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Data/Generated/phase7_card_to_ship_builder_loop.json",
+      "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Data/Schemas/phase7_card_to_ship_builder_loop.schema.json"
+    ],
+    "rollback": "Revert the Build Ship UI/runtime edits in web-demo.html, blackHorizonWebDemo.ts, and web-demo.css; remove or regenerate phase7_card_to_ship_builder_loop generated artifacts."
+  }
+}

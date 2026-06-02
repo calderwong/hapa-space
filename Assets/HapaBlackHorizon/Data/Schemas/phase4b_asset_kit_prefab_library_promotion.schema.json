@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.asset_kit_prefab_library_promotion.v0.1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "promotionId",
+    "generatedAt",
+    "truthStatus",
+    "summary",
+    "authority",
+    "moduleLibrary",
+    "unityExecution",
+    "validation",
+    "rollback",
+    "evidence"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.asset_kit_prefab_library_promotion.v0.1"
+    },
+    "promotionId": {
+      "type": "string"
+    },
+    "generatedAt": {
+      "type": "string"
+    },
+    "truthStatus": {
+      "const": "asset_kit_prefab_library_promotion_verified"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "authority": {
+      "type": "object"
+    },
+    "moduleLibrary": {
+      "type": "object"
+    },
+    "unityExecution": {
+      "type": "object"
+    },
+    "validation": {
+      "type": "object"
+    },
+    "rollback": {
+      "type": "object"
+    },
+    "evidence": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

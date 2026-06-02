@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.phase4_agent_crew_duty_replay_ui.v0.1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "contractId",
+    "truthStatus",
+    "summary",
+    "panels",
+    "safety",
+    "acceptanceProof"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.phase4_agent_crew_duty_replay_ui.v0.1"
+    },
+    "truthStatus": {
+      "const": "runtime_visual_ui_contract"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "panels": {
+      "type": "array",
+      "minItems": 2
+    },
+    "safety": {
+      "type": "object"
+    },
+    "acceptanceProof": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

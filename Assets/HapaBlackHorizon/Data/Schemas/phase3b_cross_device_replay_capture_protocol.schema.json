@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.phase3b.cross_device_replay_capture_protocol.v0.1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "protocolId",
+    "truthStatus",
+    "summary",
+    "captureProtocol",
+    "evidenceBundle",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.phase3b.cross_device_replay_capture_protocol.v0.1"
+    },
+    "protocolId": {
+      "const": "phase3b-cross-device-replay-capture-protocol"
+    },
+    "truthStatus": {
+      "const": "generated_capture_protocol"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "captureProtocol": {
+      "type": "array"
+    },
+    "evidenceBundle": {
+      "type": "object"
+    },
+    "safety": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

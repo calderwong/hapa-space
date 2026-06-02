@@ -1,0 +1,351 @@
+{
+  "schemaVersion": "hapa.black_horizon.phase7_canonical_demo_flight_route.v0.1",
+  "truthStatus": "browser_route_smoke",
+  "generatedAt": "2026-06-01T23:46:44Z",
+  "taskId": "phase7-canonical-demo-flight-route",
+  "summary": {
+    "readyForReview": true,
+    "blockingFailureCount": 0,
+    "blockingFailures": [],
+    "beatCount": 9,
+    "browserFirstBeatCount": 4,
+    "unityFirstBeatCount": 1,
+    "sharedBeatCount": 4,
+    "forbiddenClaimCount": 5,
+    "sourceCheckPassCount": 5,
+    "htmlCheckPassCount": 3,
+    "cssCheckPassCount": 3,
+    "browserRouteBeatId": "browser-overview-orbit"
+  },
+  "routes": {
+    "browserFirstEntry": "http://127.0.0.1:5177/web-demo.html?mode=overview&node=hapa-mlx-station&step=1&route=canonical",
+    "unityFirstEntry": "Assets/HapaBlackHorizon/Scenes/HapaBlackHorizonFleetMVP.unity",
+    "board": "http://127.0.0.1:5181/",
+    "phoneBridge": "http://127.0.0.1:5192/"
+  },
+  "beats": [
+    {
+      "id": "preflight-board",
+      "order": 1,
+      "title": "Preflight: Board And Truth Boundary",
+      "branch": "shared",
+      "mode": "overview",
+      "node": "hapa-dev-proto",
+      "browserUrl": "http://127.0.0.1:5177/web-demo.html?mode=overview&step=1&route=canonical",
+      "unitySurface": "Open Assets/HapaBlackHorizon/Scenes/HapaBlackHorizonFleetMVP.unity; verify board at http://127.0.0.1:5181/.",
+      "cameraBeat": "Wide orbit view, then board checkpoint.",
+      "operatorAction": "Open the board and name the live/review/blocked split before showing the fleet.",
+      "proofOverlay": "Board smoke, review count, blocked physical-phone gate, and route panel Beat 1.",
+      "noGo": "Do not claim review cards are accepted or that physical-phone proof is complete."
+    },
+    {
+      "id": "browser-overview-orbit",
+      "order": 2,
+      "title": "Browser Overview: Fleet, Orbit, Artifact",
+      "branch": "browser-first",
+      "mode": "overview",
+      "node": "hapa-mlx-station",
+      "browserUrl": "http://127.0.0.1:5177/web-demo.html?mode=overview&node=hapa-mlx-station&step=2&route=canonical",
+      "unitySurface": "Unity wide shot in Assets/HapaBlackHorizon/Scenes/HapaBlackHorizonFleetMVP.unity: two black holes, two stations, artifact, orbit lanes.",
+      "cameraBeat": "Hold a readable wide shot with route panel visible and fleet count at 10 nodes.",
+      "operatorAction": "Explain that repositories are represented as ships orbiting the contested artifact.",
+      "proofOverlay": "HUD fleet count, orbit/artifact readouts, generated route panel, and visual-pass dataset.",
+      "noGo": "Do not claim final game balance, final art, or permanent artifact ownership."
+    },
+    {
+      "id": "focus-repository-ship",
+      "order": 3,
+      "title": "Focus: Repository Ship Identity",
+      "branch": "browser-first",
+      "mode": "focus",
+      "node": "hapa-mlx-station",
+      "browserUrl": "http://127.0.0.1:5177/web-demo.html?mode=focus&node=hapa-mlx-station&step=3&route=canonical",
+      "unitySurface": "Use Focus/Recenter on the selected generated ship card.",
+      "cameraBeat": "Ship centered, one readable label, node inspector visible.",
+      "operatorAction": "Connect ship class, stats, crew, dirty count, and card identity to generated node data.",
+      "proofOverlay": "Selected node panel, card dock, route beat 3, and single-label focus.",
+      "noGo": "Do not hide focus readability problems if they regress."
+    },
+    {
+      "id": "interior-control-room",
+      "order": 4,
+      "title": "Interior: Walkable Node Room",
+      "branch": "browser-first",
+      "mode": "interior",
+      "node": "hapa-mlx-station",
+      "browserUrl": "http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-mlx-station&step=4&route=canonical",
+      "unitySurface": "Enter Interior mode in the same ship and show room/panel affordances.",
+      "cameraBeat": "Interior panel slides up; room grid and terminal lines are readable.",
+      "operatorAction": "Show that node capabilities become rooms, panels, sockets, and duties.",
+      "proofOverlay": "Node console, ship rooms, terminal state, and route beat 4.",
+      "noGo": "Do not claim final collision, level design, or production-ready walkability."
+    },
+    {
+      "id": "card-duty-action",
+      "order": 5,
+      "title": "Card Action: Duty Pulse",
+      "branch": "browser-first",
+      "mode": "focus",
+      "node": "hapa-telemetry-node",
+      "browserUrl": "http://127.0.0.1:5177/web-demo.html?mode=focus&node=hapa-telemetry-node&step=5&route=canonical",
+      "unitySurface": "Use the ship card or duty command path to show a bounded visual response.",
+      "cameraBeat": "Card dock visible; pulse highlights selected ship and socket state.",
+      "operatorAction": "Trigger a duty pulse and call it visual/read-only feedback, not an unbounded service action.",
+      "proofOverlay": "Deck socket state, duty pulse halo, selected node, and route beat 5.",
+      "noGo": "Do not imply repo mutation, credential use, or live service execution unless separate evidence proves it."
+    },
+    {
+      "id": "phone-controller-sim",
+      "order": 6,
+      "title": "Phone Controller: Simulator Proof",
+      "branch": "shared",
+      "mode": "focus",
+      "node": "hapa-telemetry-node",
+      "browserUrl": "http://127.0.0.1:5177/web-demo.html?mode=focus&node=hapa-telemetry-node&step=6&route=canonical",
+      "unitySurface": "Show phone bridge at http://127.0.0.1:5192/ and local command acknowledgement.",
+      "cameraBeat": "Keep selected ship visible while showing phone/bridge proof separately.",
+      "operatorAction": "Show pairing/control path if local bridge is available; keep physical acceptance blocked.",
+      "proofOverlay": "Phone bridge health, local command smoke, or fallback report; route beat 6.",
+      "noGo": "Do not claim physical-device acceptance without attached real phone artifacts."
+    },
+    {
+      "id": "unity-handoff",
+      "order": 7,
+      "title": "Unity Handoff: High-Fidelity Runtime",
+      "branch": "unity-first",
+      "mode": "overview",
+      "node": "hapa-dev-proto",
+      "browserUrl": "http://127.0.0.1:5177/web-demo.html?mode=overview&node=hapa-dev-proto&step=7&route=canonical",
+      "unitySurface": "Use Hapa > Black Horizon > Open MVP Demo Scene for Assets/HapaBlackHorizon/Scenes/HapaBlackHorizonFleetMVP.unity.",
+      "cameraBeat": "If Unity is live, show the authored scene; otherwise show launch guard proof.",
+      "operatorAction": "Frame the browser as the companion/fallback and Unity as the high-fidelity target runtime.",
+      "proofOverlay": "Unity scene path, launch guard report, generated-data hub, route beat 7.",
+      "noGo": "Do not pretend a blank Unity scene is the demo; use the launch guard or browser fallback."
+    },
+    {
+      "id": "review-authority-boundary",
+      "order": 8,
+      "title": "Review: Authority And Promotion Boundary",
+      "branch": "shared",
+      "mode": "overview",
+      "node": "hapa-anvil-node",
+      "browserUrl": "http://127.0.0.1:5177/web-demo.html?mode=overview&node=hapa-anvil-node&step=8&route=canonical",
+      "unitySurface": "Return to board at http://127.0.0.1:5181/ or generated-data hub authority reports.",
+      "cameraBeat": "Show route panel plus board/report evidence, not private terminals.",
+      "operatorAction": "Name the difference between verified runtime, generated proposal, authority-capable, and blocked proof.",
+      "proofOverlay": "Review Gate/board message, generated proof report, rollback/safety fields.",
+      "noGo": "Do not show credentials, raw auth headers, private terminals, destructive cleanup, or paid external actions."
+    },
+    {
+      "id": "close-repeatable-flight",
+      "order": 9,
+      "title": "Close: Repeatable Flight Claim",
+      "branch": "shared",
+      "mode": "overview",
+      "node": "hapa-dev-proto",
+      "browserUrl": "http://127.0.0.1:5177/web-demo.html?mode=overview&node=hapa-dev-proto&step=9&route=canonical",
+      "unitySurface": "End on fleet overview, report, wiki copy, and board smoke.",
+      "cameraBeat": "Wide shot with route panel visible; then point to this generated report.",
+      "operatorAction": "Summarize what is demoable now, what is proposal-only, and what remains blocked.",
+      "proofOverlay": "Route report, screenshots, board smoke, wiki/Second Brain mirrors.",
+      "noGo": "Do not claim public release, final game state, or complete physical-phone acceptance."
+    }
+  ],
+  "forbiddenClaims": [
+    "Full physical-phone acceptance without attached real-device artifacts.",
+    "Final game balance, final art, multiplayer, or production release.",
+    "Permanent canon/artifact ownership changes from a demo action.",
+    "Credential, live-service, repo, prefab, scene, dataset, or generated-asset mutation without a linked authority ledger and rollback note.",
+    "Review cards accepted automatically by agents."
+  ],
+  "acceptance": {
+    "exactUrlsPresent": true,
+    "sceneNamesPresent": true,
+    "cameraBeatsPresent": true,
+    "proofOverlaysPresent": true,
+    "browserAndUnityBranchesPresent": true,
+    "forbiddenClaimsExplicit": true,
+    "sourceRouteTermsPresent": true,
+    "htmlRouteTermsPresent": true,
+    "cssRouteTermsPresent": true,
+    "browserSmokePass": true,
+    "browserScreenshotExists": true
+  },
+  "sourceChecks": [
+    {
+      "id": "route_url",
+      "term": "phase7_canonical_demo_flight_route.json",
+      "present": true
+    },
+    {
+      "id": "route_loader",
+      "term": "loadDemoRoute",
+      "present": true
+    },
+    {
+      "id": "route_stepper",
+      "term": "stepRoute",
+      "present": true
+    },
+    {
+      "id": "route_dataset",
+      "term": "document.documentElement.dataset.routePass",
+      "present": true
+    },
+    {
+      "id": "route_public_state",
+      "term": "routeBeatCount",
+      "present": true
+    }
+  ],
+  "htmlChecks": [
+    {
+      "id": "route_panel",
+      "term": "routePanel",
+      "present": true
+    },
+    {
+      "id": "route_button",
+      "term": "routeBtn",
+      "present": true
+    },
+    {
+      "id": "route_controls",
+      "term": "routeNextBtn",
+      "present": true
+    }
+  ],
+  "cssChecks": [
+    {
+      "id": "route_panel_style",
+      "term": ".web-route-panel",
+      "present": true
+    },
+    {
+      "id": "route_visible_style",
+      "term": ".web-route-panel.visible",
+      "present": true
+    },
+    {
+      "id": "route_mobile_style",
+      "term": "max-height: 26vh",
+      "present": true
+    }
+  ],
+  "browserSmoke": {
+    "dataset": {
+      "assetCount": "10",
+      "readyAssets": "10",
+      "routeBeatCount": "9",
+      "routeBeatId": "browser-overview-orbit",
+      "routePass": "phase7-canonical-demo-flight-route-v1",
+      "routeReady": "true",
+      "routeVisible": "true",
+      "selectedNode": "hapa-mlx-station",
+      "viewMode": "overview",
+      "visibleLabels": "10",
+      "visualPass": "phase7-web-visual-parity-polish-v1"
+    },
+    "dom": {
+      "fleetText": "10 nodes",
+      "modeText": "overview",
+      "routeAction": "Explain that repositories are represented as ships orbiting the contested artifact.",
+      "routeForbidden": "No-go: Do not claim final game balance, final art, or permanent artifact ownership.",
+      "routeMeta": "Beat 2 / 9",
+      "routeProof": "HUD fleet count, orbit/artifact readouts, generated route panel, and visual-pass dataset.",
+      "routeRect": {
+        "bottom": 468.921875,
+        "height": 238.921875,
+        "left": 18,
+        "right": 448,
+        "top": 230,
+        "width": 430
+      },
+      "routeTitle": "Browser Overview: Fleet, Orbit, Artifact",
+      "selectedNodeTitle": "hapa-mlx-station"
+    },
+    "url": "http://127.0.0.1:5177/web-demo.html?mode=overview&node=hapa-mlx-station&step=2&route=canonical&v=phase7-route-smoke"
+  },
+  "sourceFiles": [
+    {
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-card-table-prototype/src/blackHorizonWebDemo.ts",
+      "role": "web route runtime",
+      "exists": true,
+      "sizeBytes": 56095,
+      "sha256": "3f5d98c803736eb2499051efcbb7bd10501460c6b9a5e10deec551d3a76ccbaf"
+    },
+    {
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-card-table-prototype/web-demo.html",
+      "role": "web route DOM",
+      "exists": true,
+      "sizeBytes": 4795,
+      "sha256": "3d3e6e30130967c174440dc2195067b95ccf44b99b8d09287257be3fcbf4b7de"
+    },
+    {
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-card-table-prototype/src/web-demo.css",
+      "role": "web route styling",
+      "exists": true,
+      "sizeBytes": 9902,
+      "sha256": "94996e352ac632701826edf3b50133b1f7e555183f577b6de7f2e49c2bba6405"
+    },
+    {
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-card-table-prototype/WEB_DEMO_NOTES.md",
+      "role": "web demo notes",
+      "exists": true,
+      "sizeBytes": 4509,
+      "sha256": "d86d6a9bae4a5f0c97b657b3b950d6ac3802e7dd299538931ed5cff5cecf0cae"
+    },
+    {
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE7_ARCHITECTURE_PASS_AND_BACKLOG_REFILL_2026-06-01.md",
+      "role": "phase architecture",
+      "exists": true,
+      "sizeBytes": 4392,
+      "sha256": "8369f7125f2814987f9fef8f4dc6cf4e372d48f2d6990ab5e841709259a6b35f"
+    },
+    {
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE7_WEB_GENERATED_DATA_CONTRACT_REPORT.md",
+      "role": "web generated-data contract proof",
+      "exists": true,
+      "sizeBytes": 1235,
+      "sha256": "780882bae2c5a2a296288b7e3d96fc610407327162b0ee38e0939d43703610f6"
+    },
+    {
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE7_WEB_VISUAL_PARITY_POLISH_REPORT.md",
+      "role": "visual parity proof",
+      "exists": true,
+      "sizeBytes": 1286,
+      "sha256": "63514e915e7a39d748c711899198ab6e11846a377d0a0c04e6db281d67717661"
+    },
+    {
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE7_UNITY_SCENE_LAUNCH_REPAIR_REPORT.md",
+      "role": "Unity launch guard proof",
+      "exists": true,
+      "sizeBytes": 1210,
+      "sha256": "fc1764fd5cd6f2f38ebc3505a3f608b780998314c96a93bb2faa4fb8db7e4d3e"
+    },
+    {
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/phase7_canonical_demo_flight_route_browser_smoke.json",
+      "role": "browser route smoke",
+      "exists": true,
+      "sizeBytes": 1227,
+      "sha256": "9aa4c349cee18299352dbd298fffafc67404bfff406558bf79f48063e84f61b9"
+    },
+    {
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/phase7_canonical_demo_flight_route_overlay.png",
+      "role": "browser route screenshot",
+      "exists": true,
+      "sizeBytes": 181923,
+      "sha256": "712bc4c58aa3eca6cacd8ab30d0da4a9da85882fad4442654733901963f8c309"
+    }
+  ],
+  "safety": {
+    "credentialAccessed": false,
+    "liveServiceCalled": false,
+    "datasetWritesMade": false,
+    "unityPrefabWritesMade": false,
+    "unityPersistentSceneWritesMade": false,
+    "canonPromoted": false,
+    "physicalPhoneAcceptanceClaimed": false,
+    "rollback": "Revert the route overlay edits in web-demo.html, blackHorizonWebDemo.ts, and web-demo.css; remove or regenerate phase7_canonical_demo_flight_route generated artifacts."
+  }
+}

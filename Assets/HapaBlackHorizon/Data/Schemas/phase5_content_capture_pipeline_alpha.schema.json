@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.phase5_content_capture_pipeline_alpha.v0.1",
+  "title": "Hapa Black Horizon Phase 5 Content Capture Pipeline Alpha",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "pipelineId",
+    "summary",
+    "captureOutputs",
+    "acceptance"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.phase5_content_capture_pipeline_alpha.v0.1"
+    },
+    "pipelineId": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "captureOutputs": {
+      "type": "object"
+    },
+    "acceptance": {
+      "type": "object"
+    }
+  }
+}

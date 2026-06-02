@@ -1,0 +1,222 @@
+{
+  "schemaVersion": "hapa.black_horizon.phase6_demo_scene_polish_pass.v0.1",
+  "generatedAt": "2026-06-01T11:10:09Z",
+  "taskId": "phase6-demo-scene-polish-pass",
+  "phase": "Phase 6",
+  "phaseName": "Release Candidate Flight",
+  "truthStatus": "verified_runtime_demo_polish",
+  "producer": "hapa-fleet-compiler/generate_phase6_demo_scene_polish_pass.py",
+  "sourceReports": {
+    "phase6Architecture": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE6_ARCHITECTURE_PASS_AND_BACKLOG_REFILL_2026-06-01.md",
+    "humanAuthorizationGrant": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
+    "beforeUnityProof": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase6_unity_play_mode_proof_refresh.json",
+    "unityBatchReport": "/tmp/hapa_red_green_scene_wiring_report.json",
+    "unityBatchLog": "/tmp/hapa_phase6_demo_polish_unity_batch.log",
+    "editModeResults": "/tmp/hapa_phase6_demo_polish_editmode_tests.xml",
+    "editModeLog": "/tmp/hapa_phase6_demo_polish_editmode_tests.log",
+    "dataHub": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/unity_generated_data_hub.json",
+    "overwatchEventLog": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson"
+  },
+  "summary": {
+    "boardEventCount": 1111,
+    "doneCount": 83,
+    "reviewCount": 48,
+    "readyCount": 0,
+    "inProgressCount": 0,
+    "backlogCount": 6,
+    "blockedCount": 3,
+    "taskStartedAt": "2026-06-01T11:00:34.671Z",
+    "freshUnityBatchReport": true,
+    "freshEditModeResults": true,
+    "editFailures": 0,
+    "playFailures": 0,
+    "editModeTestsPassed": 4,
+    "editModeTestsFailed": 0,
+    "spawnedShips": 10,
+    "walkableInteriors": 10,
+    "visibleShips": 10,
+    "visibleLabels": 10,
+    "shipsClearOfDemoUi": 10,
+    "closestViewportPair": 0.021,
+    "focusReadable": true,
+    "recenterReadable": true,
+    "focusedWorldLabels": 0,
+    "recenterWorldLabels": 0,
+    "interiorReadabilityLightsActive": true,
+    "demoPolishRuntimeLights": 4,
+    "demoPolishRouteMarkers": 3,
+    "demoPolishCameraWaypoints": 3,
+    "demoPolishStatusAnchors": 3,
+    "demoPolishRcRouteOnly": true,
+    "beforeAfterReadabilityStable": true,
+    "generatedDataArtifacts": 72,
+    "generatedDataUnityCopies": 0,
+    "generatedDataMissing": 0,
+    "generatedDataMismatches": 0,
+    "blockingFailureCount": 0
+  },
+  "polishChanges": [
+    {
+      "kind": "runtime_scene_script",
+      "path": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Scripts/Runtime/HapaDemoScenePolishController.cs",
+      "summary": "Adds a runtime-only RC polish rig with four readability lights, three route markers, three camera waypoints, and three status anchors under the generated staging root."
+    },
+    {
+      "kind": "runtime_bootstrap_wiring",
+      "path": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Scripts/Runtime/FleetBootstrap.cs",
+      "summary": "Auto-attaches and configures the polish controller during fleet build without requiring persistent scene or prefab writes."
+    },
+    {
+      "kind": "batch_verifier_contract",
+      "path": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Scripts/Editor/HapaBlackHorizonBatchVerifier.cs",
+      "summary": "Adds smoke fields that fail if the demo polish rig is absent or not limited to the RC route."
+    }
+  ],
+  "beforeAfter": {
+    "before": {
+      "source": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase6_unity_play_mode_proof_refresh.json",
+      "spawnedShips": 10,
+      "walkableInteriors": 10,
+      "focusReadable": true,
+      "recenterReadable": true,
+      "focusedWorldLabels": 0,
+      "recenterWorldLabels": 0,
+      "interiorReadabilityLightsActive": true
+    },
+    "after": {
+      "source": "/tmp/hapa_red_green_scene_wiring_report.json",
+      "spawnedShips": 10,
+      "walkableInteriors": 10,
+      "visibleShips": 10,
+      "visibleLabels": 10,
+      "shipsClearOfDemoUi": 10,
+      "focusReadable": true,
+      "recenterReadable": true,
+      "focusedWorldLabels": 0,
+      "recenterWorldLabels": 0,
+      "interiorReadabilityLightsActive": true,
+      "demoPolishRuntimeLights": 4,
+      "demoPolishRouteMarkers": 3,
+      "demoPolishCameraWaypoints": 3,
+      "demoPolishStatusAnchors": 3
+    }
+  },
+  "visualRisks": [
+    {
+      "id": "closest-viewport-pair",
+      "severity": "watch",
+      "status": "non_blocking",
+      "detail": "The startup fleet is fully visible and all labels are readable, but closestViewportPair remains tight at the current orbit snapshot. Keep the scene-polish route focused on lighting/waypoints unless later screenshots show overlap."
+    },
+    {
+      "id": "physical-phone-acceptance",
+      "severity": "blocked",
+      "status": "blocked_on_human_artifact",
+      "detail": "Local phone bridge proof still does not equal full physical-phone acceptance."
+    }
+  ],
+  "acceptance": {
+    "freshUnityBatchReport": true,
+    "freshEditModeResults": true,
+    "editPlayFailuresZero": true,
+    "editModeTestsPassed": true,
+    "demoPolishRigPresent": true,
+    "demoPolishApplied": true,
+    "demoPolishLightingReady": true,
+    "demoRouteMarkersReady": true,
+    "demoCameraWaypointsReady": true,
+    "demoStatusAnchorsReady": true,
+    "demoPolishRcRouteOnly": true,
+    "beforeAfterReadabilityStable": true,
+    "docsViewerStillSafe": true,
+    "generatedDataHubHealthy": true,
+    "physicalPhoneAcceptanceClaimed": false,
+    "blockingFailures": []
+  },
+  "safety": {
+    "sourceCodeFilesChanged": [
+      "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Scripts/Runtime/HapaDemoScenePolishController.cs",
+      "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Scripts/Runtime/FleetBootstrap.cs",
+      "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Scripts/Editor/HapaBlackHorizonBatchVerifier.cs"
+    ],
+    "credentialFilesRead": 0,
+    "authorizationHeadersSent": 0,
+    "liveExternalServiceCallsMade": 0,
+    "datasetWritesMade": 0,
+    "prefabWritesMade": 0,
+    "persistentSceneWritesMade": 0,
+    "canonPromotionsMade": 0,
+    "generatedAssetPromotionsMade": 0,
+    "reviewDecisionsExecuted": 0,
+    "destructiveCleanup": false,
+    "paidExternalActions": false,
+    "rawCredentialValuesEmitted": 0,
+    "rollbackNote": "Polish is runtime-generated under BH_BlackHorizon_Staging/BH_DemoScenePolishRig. No persistent scene or prefab asset was written by this slice; rollback is source revert/removal of the runtime controller and verifier fields."
+  },
+  "sourceAnchors": [
+    {
+      "label": "Demo polish controller",
+      "path": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Scripts/Runtime/HapaDemoScenePolishController.cs",
+      "purpose": "Runtime-only RC polish rig implementation.",
+      "exists": true,
+      "mtime": "2026-06-01T11:03:03Z",
+      "sha256": "f02c11302ae40da5f78d8187f951c91941d1dd2f95e67df1a72d82a78aea3b17"
+    },
+    {
+      "label": "Fleet bootstrap wiring",
+      "path": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Scripts/Runtime/FleetBootstrap.cs",
+      "purpose": "Auto-attachment and configuration point.",
+      "exists": true,
+      "mtime": "2026-06-01T11:03:29Z",
+      "sha256": "55b5d1976368f293a04e5974a48462148fc5f8b3be6ba2ae42d972b438007d9f"
+    },
+    {
+      "label": "Batch verifier",
+      "path": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Scripts/Editor/HapaBlackHorizonBatchVerifier.cs",
+      "purpose": "Smoke contract for demo polish fields.",
+      "exists": true,
+      "mtime": "2026-06-01T11:04:23Z",
+      "sha256": "ea869734bd5071423c91263a78f83de26c0490a41e9eebcd0445beb3d6865f99"
+    },
+    {
+      "label": "Unity batch report",
+      "path": "/tmp/hapa_red_green_scene_wiring_report.json",
+      "purpose": "Fresh Play Mode proof after the polish slice.",
+      "exists": true,
+      "mtime": "2026-06-01T11:04:48Z",
+      "sha256": "a42f0f1676fe0c917efa1e9afce698d585e9bc959cbd16ae54092aaba491b6f2"
+    },
+    {
+      "label": "Unity batch log",
+      "path": "/tmp/hapa_phase6_demo_polish_unity_batch.log",
+      "purpose": "Unity batch execution log for the polish slice.",
+      "exists": true,
+      "mtime": "2026-06-01T11:04:49Z",
+      "sha256": "0277f801f18983995ab8640530c8030f0fd8446d0ef50f0be833f3bfd101d2af"
+    },
+    {
+      "label": "EditMode tests",
+      "path": "/tmp/hapa_phase6_demo_polish_editmode_tests.xml",
+      "purpose": "First-party Unity EditMode test results after source changes.",
+      "exists": true,
+      "mtime": "2026-06-01T11:05:11Z",
+      "sha256": "4c857ad98e7915c4e2617338efc273fc677a089a9e55ff574b67bc5cbcad1eec"
+    },
+    {
+      "label": "Before proof",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase6_unity_play_mode_proof_refresh.json",
+      "purpose": "Previous P6 Unity proof used as before/stability baseline.",
+      "exists": true,
+      "mtime": "2026-06-01T10:38:33Z",
+      "sha256": "dbeae71f52395f70f1b3322d49b30f4e939f3a08a8253f660db6396b1853324c"
+    },
+    {
+      "label": "Data hub",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/unity_generated_data_hub.json",
+      "purpose": "Generated-data index and Unity copy integrity.",
+      "exists": true,
+      "mtime": "2026-06-01T11:10:09Z",
+      "sha256": "119bc8a47b88bd56dc81beb436cac8957bff6baa6dee6d05847e56d907c3472b"
+    }
+  ]
+}

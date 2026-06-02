@@ -1,0 +1,155 @@
+# Hapa Black Horizon Fleet MVP
+
+`hapa-space` is the Unity workspace for the Hapa Black Horizon MVP: a repo-to-ship simulation where Hapa nodes are represented as spacecraft, their runtime state appears as ship telemetry, and operator work is coordinated through the Overwatch board.
+
+## Source Truth
+
+- Unity project: `$HAPA_SPACE_ROOT`
+- Primary scene: `Assets/HapaBlackHorizon/Scenes/HapaBlackHorizonFleetMVP.unity`
+- Hapa node manifest: `hapa.manifest.json`
+- Unity package manifest: `Packages/manifest.json`
+- Generated runtime data: `Assets/HapaBlackHorizon/Data/Generated`
+- Generated schemas: `Assets/HapaBlackHorizon/Data/Schemas`
+- Feature parity matrix: `docs/FEATURE_PARITY.md`
+- Publication boundary: `docs/PUBLICATION_BOUNDARY.md`
+- Current Overwatch board: `http://127.0.0.1:5181/`
+- Phone deck bridge: `http://127.0.0.1:5192/`
+- External compiler/work notes: `$HAPA_COMPILER_WORKSPACE`
+
+Generated data is the contract between the local Hapa compiler/protocol work and the Unity runtime. Do not treat generated proposal data as canon, scene persistence, or live service truth unless a review/promotion artifact says so.
+
+Portable source references use `$HAPA_SPACE_ROOT`, `$HAPA_COMPILER_WORKSPACE`, `$HAPA_OVERWATCH_KANBAN_ROOT`, `$HAPA_DESKTOP_ROOT`, and `$HAPA_VAULT_ROOT` instead of private absolute paths. Restore heavy/vendor assets and raw generated exports from the companion asset location before running a full operator demo.
+
+## Stack
+
+- Unity: `6000.4.9f1`
+- Render pipeline: Universal Render Pipeline `17.4.0`
+- Input: Unity Input System `1.19.0`
+- Navigation package: AI Navigation `2.0.12`
+- Test framework: Unity Test Framework `1.6.0`
+- Unity automation package: `com.besty.unity-skills`
+- Purchased scene kit: `Assets/Creepy_Cat/3D Scifi Kit Vol 3`
+
+The purchased kit is intentionally ignored for public Git and should be restored from the operator's licensed local asset vault.
+
+## Launch
+
+Operator Alpha one-command readiness check:
+
+```bash
+python3 $HAPA_SPACE_ROOT/scripts/operator_alpha_launch.py
+```
+
+Operator Alpha one-command launch for local helper services plus Unity:
+
+```bash
+python3 $HAPA_SPACE_ROOT/scripts/operator_alpha_launch.py --start-services --open-unity
+```
+
+When UnitySkills is reachable, the launch helper also executes `Hapa > Black Horizon > Launch MVP Demo`, loads `Assets/HapaBlackHorizon/Scenes/HapaBlackHorizonFleetMVP.unity`, and enters Play Mode. If Unity opens to the default blank `Untitled` scene, run `Hapa > Black Horizon > Verify MVP Demo Launch Guard`, then `Hapa > Black Horizon > Launch MVP Demo` after compilation finishes.
+
+Open the project in Unity Hub, or from a shell:
+
+```bash
+/Applications/Unity/Hub/Editor/6000.4.9f1/Unity.app/Contents/MacOS/Unity -projectPath $HAPA_SPACE_ROOT
+```
+
+In the Unity editor:
+
+1. Use `Hapa > Black Horizon > Open MVP Demo` to open the MVP scene.
+2. Use `Hapa > Black Horizon > Launch MVP Demo` to open the scene and enter Play Mode.
+3. Use `Hapa > Black Horizon > Verify MVP Demo Launch Guard` if the editor opens a blank/default scene; it validates the scene asset and pins the MVP scene in build settings.
+
+The demo scene can also be opened directly at:
+
+```text
+Assets/HapaBlackHorizon/Scenes/HapaBlackHorizonFleetMVP.unity
+```
+
+## Smoke Checks
+
+The main Unity batch smoke path is:
+
+```bash
+/Applications/Unity/Hub/Editor/6000.4.9f1/Unity.app/Contents/MacOS/Unity \
+  -batchmode \
+  -projectPath $HAPA_SPACE_ROOT \
+  -executeMethod HapaBlackHorizon.EditorVerification.HapaBlackHorizonBatchVerifier.RunRedGreenSceneWiring \
+  -logFile /tmp/hapa_black_horizon_unity_batch.log
+```
+
+Expected report:
+
+```text
+/tmp/hapa_red_green_scene_wiring_report.json
+```
+
+In Play Mode, the editor menu `Hapa > Black Horizon > Run Full Smoke Report` writes:
+
+```text
+/tmp/hapa_black_horizon_full_smoke_report.json
+```
+
+Generated-data checks live in the companion compiler workspace:
+
+```bash
+cd $HAPA_COMPILER_WORKSPACE
+python3 hapa-fleet-compiler/generate_unity_generated_data_hub.py --check
+python3 hapa-fleet-compiler/generate_operator_telemetry_dashboard_v1.py --check
+python3 hapa-fleet-compiler/generate_phase5_hapa_space_feature_parity_matrix.py --check --sync-wiki
+python3 hapa-fleet-compiler/generate_phase5_unity_docs_viewer_surface.py --check --sync-wiki
+python3 hapa-fleet-compiler/generate_phase5_first_party_unity_tests.py --check --sync-wiki
+node hapa-overwatch-kanban/bin/overwatch-kanban.mjs smoke hapa-black-horizon-mvp
+```
+
+First-party Unity EditMode tests can be run with:
+
+```bash
+/Applications/Unity/Hub/Editor/6000.4.9f1/Unity.app/Contents/MacOS/Unity \
+  -batchmode \
+  -projectPath $HAPA_SPACE_ROOT \
+  -runTests \
+  -testPlatform EditMode \
+  -testResults /tmp/hapa_black_horizon_editmode_tests.xml \
+  -logFile /tmp/hapa_black_horizon_editmode_tests.log
+```
+
+## Runtime Surfaces
+
+- Fleet generation and node ship spawn: `Assets/HapaBlackHorizon/Scripts/Runtime`
+- Input, phone, and WebSocket command routing: `Assets/HapaBlackHorizon/Scripts/Input`
+- Demo card/socket behavior: `Assets/HapaBlackHorizon/Scripts/Demo`
+- Node card UI: `Assets/HapaBlackHorizon/Scripts/UI`
+- Operator launch/check helper: `scripts/operator_alpha_launch.py`
+- In-Unity docs viewer: `Assets/HapaBlackHorizon/Scripts/Runtime/HapaDocsViewerHud.cs` (`F1` expand, `F2` cycle docs, copy source path)
+- Editor launch and verification helpers: `Assets/HapaBlackHorizon/Scripts/Editor`
+- First-party EditMode tests: `Assets/HapaBlackHorizon/Tests/EditMode/Editor`
+- Generated data loaded by runtime helpers: `Assets/HapaBlackHorizon/Data/Generated`
+
+## Current MVP Loop
+
+1. Hapa repository/node data compiles into generated ship, card, runtime, room, crew, and authority sidecars.
+2. Unity loads those generated artifacts and renders the Black Horizon fleet scene.
+3. The operator selects a node ship, focuses it, enters the interior, opens panels, and plays safe duty cards.
+4. Phone and WebSocket commands route through `HapaInputRouter`.
+5. The Overwatch board records tasks, evidence, review gates, authority boundaries, and next work.
+
+## Safety And Authority
+
+The project owner has granted scoped authority for Black Horizon work, including credentials, live service calls, dataset writes, prefab/scene writes, canon promotion, and generated asset promotion. Even with that grant:
+
+- Keep secrets out of logs, docs, generated data, frontend state, screenshots, and board comments.
+- Prefer read-only checks before writes.
+- Record Overwatch evidence for authority-crossing actions.
+- Preserve rollback notes for dataset, prefab, scene, canon, or generated-asset promotions.
+- Avoid destructive cleanup or paid external actions unless separately requested.
+- Do not modify vendor kit assets in place unless a promotion task explicitly calls for it.
+
+## Useful Files
+
+- `hapa.manifest.json` identifies this project as the `hapa-space` Hapa node.
+- `AGENTS.md` gives agent-facing rules for future Codex/Unity work.
+- `TESTING.md` defines the local runtime/test ladder and current pass/fail evidence.
+- `docs/FEATURE_PARITY.md` maps API, CLI, Unity UI, data, auth, verification, and status surfaces.
+- `ProjectSettings/ProjectVersion.txt` records the Unity editor version.
+- `Packages/manifest.json` records installed Unity packages.

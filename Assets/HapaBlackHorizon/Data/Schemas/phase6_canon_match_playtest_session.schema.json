@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Hapa Black Horizon Phase 6 Canon Match Playtest Session",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "summary",
+    "matchSetup",
+    "rounds",
+    "endState",
+    "tuningNotes",
+    "acceptance",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.phase6_canon_match_playtest_session.v0.1"
+    },
+    "generatedAt": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "matchSetup": {
+      "type": "object"
+    },
+    "rounds": {
+      "type": "array",
+      "minItems": 3
+    },
+    "endState": {
+      "type": "object"
+    },
+    "tuningNotes": {
+      "type": "array"
+    },
+    "acceptance": {
+      "type": "object"
+    },
+    "safety": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

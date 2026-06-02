@@ -1,0 +1,2309 @@
+{
+  "schemaVersion": "0.2.0",
+  "runtimeStateId": "black-horizon-runtime-20260530T211122Z",
+  "generatedAt": "2026-05-30T21:11:22Z",
+  "source": {
+    "producer": "hapa-fleet-compiler/generate_runtime_state.py",
+    "truthRule": "Runtime state augments the static fleet manifest. Only live_observation signals may be displayed as current node state.",
+    "collectionMode": "automated_runtime_probe",
+    "notes": [
+      "Repo observations are read-only git checks.",
+      "Service health uses allowlisted loopback /health and unauthenticated capabilities probes only.",
+      "Authenticated capability routes are recorded as auth_required; tokens are not read or sent.",
+      "Duties in this document are safe visual/read-only checks and do not mutate repositories or services."
+    ]
+  },
+  "refreshPolicy": {
+    "id": "runtime-git-readonly-refresh-v1",
+    "mode": "bounded_manual_loop",
+    "cadenceSeconds": 900,
+    "staleAfterSeconds": 1800,
+    "mutationSafety": "read_only",
+    "generatedBy": "hapa-fleet-compiler/generate_runtime_state.py",
+    "sourceCommand": "python3 hapa-fleet-compiler/generate_runtime_state.py --loop --interval-seconds 900",
+    "notes": [
+      "Refresh uses read-only git observation commands only.",
+      "The loop writes generated runtime JSON for Unity to read; it does not mutate node repositories or services.",
+      "Service/process checks remain unknown until an explicit allowlisted read-only probe is added."
+    ]
+  },
+  "manifestRef": {
+    "manifestId": "black-horizon-core10-20260529",
+    "manifestHash": "db703c0bf2e7ca9c",
+    "manifestGeneratedAt": "2026-05-29T00:00:00Z",
+    "manifestPath": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/fleet_manifest.json"
+  },
+  "nodes": [
+    {
+      "id": "hapa-dev-proto",
+      "displayName": "hapa-dev-proto",
+      "staticRef": {
+        "manifestNodeId": "hapa-dev-proto",
+        "repoPath": "$HAPA_DESKTOP_ROOT/hapa-dev-proto",
+        "branchAtManifest": "master",
+        "commitAtManifest": "a120150d8af4",
+        "manifestStatus": "active",
+        "manifestRepoHealthState": "repair_required",
+        "manifestDirtyCount": 1185,
+        "manifestShipClass": "Command Carrier",
+        "manifestNodeType": "Command/App Hub",
+        "manifestRarity": "Legendary"
+      },
+      "liveState": {
+        "overall": "observed_warn",
+        "truthStatus": "live_observation",
+        "confidence": "high",
+        "lastObservedAt": "2026-05-30T21:11:22Z",
+        "summary": "Current git observation: 1185 status line(s), treat as a coordination/repair signal."
+      },
+      "refreshStatus": {
+        "policyId": "runtime-git-readonly-refresh-v1",
+        "observedAt": "2026-05-30T21:11:22Z",
+        "nextRefreshAfter": "2026-05-30T21:26:22Z",
+        "staleAt": "2026-05-30T21:41:22Z",
+        "staleAfterSeconds": 1800,
+        "freshness": "fresh",
+        "commandSafety": "read_only",
+        "lastRefreshCommand": "git branch --show-current; git rev-parse --short=12 HEAD; git status --short",
+        "summary": "Fresh read-only observation generated at 2026-05-30T21:11:22Z; stale after 1800 seconds unless refreshed."
+      },
+      "signals": [
+        {
+          "id": "manifest-repo-health",
+          "kind": "repo",
+          "truthStatus": "static_manifest",
+          "observedAt": "",
+          "source": "fleet_manifest.json",
+          "severity": 3,
+          "value": {
+            "state": "repair_required",
+            "dirtyCount": 1185
+          },
+          "summary": "Large dirty working tree; treat as a major repair/coordination signal.",
+          "staleAfterSeconds": 1,
+          "links": [
+            {
+              "label": "Repo path",
+              "href": "$HAPA_DESKTOP_ROOT/hapa-dev-proto"
+            }
+          ]
+        },
+        {
+          "id": "git-working-tree-current",
+          "kind": "repo",
+          "truthStatus": "live_observation",
+          "observedAt": "2026-05-30T21:11:22Z",
+          "source": "git -C $HAPA_DESKTOP_ROOT/hapa-dev-proto branch --show-current; rev-parse --short=12 HEAD; status --short | wc -l",
+          "severity": 3,
+          "value": {
+            "repoPath": "$HAPA_DESKTOP_ROOT/hapa-dev-proto",
+            "exists": true,
+            "isGitWorkTree": true,
+            "branch": "master",
+            "commit": "a120150d8af4",
+            "dirtyCount": 1185,
+            "statusHash": "44f7eaa2a6434072",
+            "statusSample": [
+              "M .gitignore",
+              " M README.md",
+              " D dist-renderer/assets/Card3DViewer-DeVyMbfq.js",
+              " D dist-renderer/assets/MonitoringLabel-4addcddf-Dnw37fYf.js",
+              " D dist-renderer/assets/backgroundRemoval-B1EDDUvp.js",
+              " D dist-renderer/assets/index-BSg3eZLL.js",
+              " D dist-renderer/assets/index-INYs6ONB.js",
+              " D dist-renderer/assets/index-mr1zBXrN.css"
+            ]
+          },
+          "summary": "Current git observation: 1185 status line(s), treat as a coordination/repair signal.",
+          "staleAfterSeconds": 900,
+          "links": [
+            {
+              "label": "Repo path",
+              "href": "$HAPA_DESKTOP_ROOT/hapa-dev-proto"
+            }
+          ]
+        },
+        {
+          "id": "service-endpoint-observation",
+          "kind": "service",
+          "truthStatus": "unknown",
+          "observedAt": "2026-05-30T21:11:22Z",
+          "source": "allowlisted loopback /health and capabilities probe",
+          "severity": 1,
+          "value": {
+            "overall": "unknown_no_candidate",
+            "baseUrl": null,
+            "candidateCount": 0,
+            "attempts": [],
+            "capabilityState": "not_attempted",
+            "probeSafety": {
+              "loopbackOnly": true,
+              "credentialAccess": false,
+              "authorizationHeaderSent": false,
+              "authenticatedRoutesRead": false,
+              "serviceStarted": false,
+              "timeoutSeconds": 0.8,
+              "sources": []
+            }
+          },
+          "summary": "No safe loopback service endpoint was discovered from allowlisted local sources.",
+          "staleAfterSeconds": 300,
+          "links": [
+            {
+              "label": "Repo path",
+              "href": "$HAPA_DESKTOP_ROOT/hapa-dev-proto"
+            }
+          ]
+        }
+      ],
+      "readOnlyDuties": [
+        {
+          "id": "repo-status-check",
+          "label": "Repo status check",
+          "status": "warning",
+          "truthStatus": "live_observation",
+          "commandSafety": "read_only",
+          "lastRunAt": "2026-05-30T21:11:22Z",
+          "source": "local git command",
+          "summary": "Current git observation: 1185 status line(s), treat as a coordination/repair signal.",
+          "outputSummary": "master / a120150d8af4 / 1185 status lines",
+          "signals": [
+            "git-working-tree-current"
+          ],
+          "output": {
+            "repoPath": "$HAPA_DESKTOP_ROOT/hapa-dev-proto",
+            "exists": true,
+            "isGitWorkTree": true,
+            "branch": "master",
+            "commit": "a120150d8af4",
+            "dirtyCount": 1185,
+            "statusHash": "44f7eaa2a6434072",
+            "statusSample": [
+              "M .gitignore",
+              " M README.md",
+              " D dist-renderer/assets/Card3DViewer-DeVyMbfq.js",
+              " D dist-renderer/assets/MonitoringLabel-4addcddf-Dnw37fYf.js",
+              " D dist-renderer/assets/backgroundRemoval-B1EDDUvp.js",
+              " D dist-renderer/assets/index-BSg3eZLL.js",
+              " D dist-renderer/assets/index-INYs6ONB.js",
+              " D dist-renderer/assets/index-mr1zBXrN.css"
+            ]
+          }
+        },
+        {
+          "id": "service-health",
+          "label": "Service health and capabilities",
+          "status": "unknown",
+          "truthStatus": "unknown",
+          "commandSafety": "read_only",
+          "lastRunAt": "2026-05-30T21:11:22Z",
+          "source": "allowlisted loopback GET /health and unauthenticated capabilities",
+          "summary": "No safe loopback service endpoint was discovered from allowlisted local sources.",
+          "outputSummary": "unknown_no_candidate; capabilities=not_attempted; credentialAccess=false",
+          "signals": [
+            "service-endpoint-observation"
+          ],
+          "output": {
+            "overall": "unknown_no_candidate",
+            "baseUrl": null,
+            "candidateCount": 0,
+            "attempts": [],
+            "capabilityState": "not_attempted",
+            "probeSafety": {
+              "loopbackOnly": true,
+              "credentialAccess": false,
+              "authorizationHeaderSent": false,
+              "authenticatedRoutesRead": false,
+              "serviceStarted": false,
+              "timeoutSeconds": 0.8,
+              "sources": []
+            }
+          }
+        }
+      ],
+      "deltas": [
+        {
+          "field": "branch",
+          "manifestValue": "master",
+          "runtimeValue": "master",
+          "truthStatus": "live_observation",
+          "summary": "Runtime value matches the manifest baseline."
+        },
+        {
+          "field": "commit",
+          "manifestValue": "a120150d8af4",
+          "runtimeValue": "a120150d8af4",
+          "truthStatus": "live_observation",
+          "summary": "Runtime value matches the manifest baseline."
+        },
+        {
+          "field": "dirtyCount",
+          "manifestValue": 1185,
+          "runtimeValue": 1185,
+          "truthStatus": "live_observation",
+          "summary": "Runtime value matches the manifest baseline."
+        }
+      ]
+    },
+    {
+      "id": "hapa-telemetry-node",
+      "displayName": "hapa-telemetry-node",
+      "staticRef": {
+        "manifestNodeId": "hapa-telemetry-node",
+        "repoPath": "$HAPA_DESKTOP_ROOT/hapa-telemetry-node",
+        "branchAtManifest": "main",
+        "commitAtManifest": "c1e91229dada",
+        "manifestStatus": "active",
+        "manifestRepoHealthState": "dirty_watch",
+        "manifestDirtyCount": 2,
+        "manifestShipClass": "AWACS Telemetry Picket",
+        "manifestNodeType": "Telemetry/Discovery",
+        "manifestRarity": "Rare"
+      },
+      "liveState": {
+        "overall": "observed_ok",
+        "truthStatus": "live_observation",
+        "confidence": "high",
+        "lastObservedAt": "2026-05-30T21:11:22Z",
+        "summary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits."
+      },
+      "refreshStatus": {
+        "policyId": "runtime-git-readonly-refresh-v1",
+        "observedAt": "2026-05-30T21:11:22Z",
+        "nextRefreshAfter": "2026-05-30T21:26:22Z",
+        "staleAt": "2026-05-30T21:41:22Z",
+        "staleAfterSeconds": 1800,
+        "freshness": "fresh",
+        "commandSafety": "read_only",
+        "lastRefreshCommand": "git branch --show-current; git rev-parse --short=12 HEAD; git status --short",
+        "summary": "Fresh read-only observation generated at 2026-05-30T21:11:22Z; stale after 1800 seconds unless refreshed."
+      },
+      "signals": [
+        {
+          "id": "manifest-repo-health",
+          "kind": "repo",
+          "truthStatus": "static_manifest",
+          "observedAt": "",
+          "source": "fleet_manifest.json",
+          "severity": 1,
+          "value": {
+            "state": "dirty_watch",
+            "dirtyCount": 2
+          },
+          "summary": "Small dirty working tree; safe to inspect, needs owner review before edits.",
+          "staleAfterSeconds": 1,
+          "links": [
+            {
+              "label": "Repo path",
+              "href": "$HAPA_DESKTOP_ROOT/hapa-telemetry-node"
+            }
+          ]
+        },
+        {
+          "id": "git-working-tree-current",
+          "kind": "repo",
+          "truthStatus": "live_observation",
+          "observedAt": "2026-05-30T21:11:22Z",
+          "source": "git -C $HAPA_DESKTOP_ROOT/hapa-telemetry-node branch --show-current; rev-parse --short=12 HEAD; status --short | wc -l",
+          "severity": 1,
+          "value": {
+            "repoPath": "$HAPA_DESKTOP_ROOT/hapa-telemetry-node",
+            "exists": true,
+            "isGitWorkTree": true,
+            "branch": "main",
+            "commit": "c1e91229dada",
+            "dirtyCount": 2,
+            "statusHash": "c5097b7c69ec127a",
+            "statusSample": [
+              "M .gitignore",
+              "?? SECURITY.md"
+            ]
+          },
+          "summary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits.",
+          "staleAfterSeconds": 900,
+          "links": [
+            {
+              "label": "Repo path",
+              "href": "$HAPA_DESKTOP_ROOT/hapa-telemetry-node"
+            }
+          ]
+        },
+        {
+          "id": "service-endpoint-observation",
+          "kind": "service",
+          "truthStatus": "live_observation",
+          "observedAt": "2026-05-30T21:11:22Z",
+          "source": "allowlisted loopback /health and capabilities probe",
+          "severity": 2,
+          "value": {
+            "overall": "offline_or_unreachable",
+            "baseUrl": "http://127.0.0.1:8730",
+            "candidateCount": 1,
+            "attempts": [
+              {
+                "baseUrl": "http://127.0.0.1:8730",
+                "source": "$HAPA_DESKTOP_ROOT/hapa-telemetry-node/README.md default local URL",
+                "health": {
+                  "endpoint": "/health",
+                  "url": "http://127.0.0.1:8730/health",
+                  "attempted": true,
+                  "state": "offline_or_unreachable",
+                  "statusCode": null,
+                  "ok": false,
+                  "summary": "Endpoint unreachable without starting services: URLError."
+                },
+                "capabilities": [],
+                "capabilityState": "not_attempted"
+              }
+            ],
+            "capabilityState": "not_attempted",
+            "probeSafety": {
+              "loopbackOnly": true,
+              "credentialAccess": false,
+              "authorizationHeaderSent": false,
+              "authenticatedRoutesRead": false,
+              "serviceStarted": false,
+              "timeoutSeconds": 0.8,
+              "sources": [
+                "$HAPA_DESKTOP_ROOT/hapa-telemetry-node/README.md default local URL"
+              ]
+            }
+          },
+          "summary": "Safe loopback endpoint http://127.0.0.1:8730 is offline or unreachable; no service was started.",
+          "staleAfterSeconds": 300,
+          "links": [
+            {
+              "label": "Repo path",
+              "href": "$HAPA_DESKTOP_ROOT/hapa-telemetry-node"
+            }
+          ]
+        },
+        {
+          "id": "unity-safe-duty-route",
+          "kind": "manual",
+          "truthStatus": "live_observation",
+          "observedAt": "2026-05-30T21:11:22Z",
+          "source": "/tmp/hapa_black_horizon_runtime_probe.json",
+          "severity": 0,
+          "value": {
+            "safeDutyAccepted": true,
+            "nodeTelemetrySurfaces": 10,
+            "nodeControlSockets": 43,
+            "failures": []
+          },
+          "summary": "Unity runtime probe accepted the safe visual telemetry route.",
+          "staleAfterSeconds": 3600,
+          "links": [
+            {
+              "label": "Phase 0 smoke report",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE0_SMOKE_REPORT.md"
+            }
+          ]
+        }
+      ],
+      "readOnlyDuties": [
+        {
+          "id": "repo-status-check",
+          "label": "Repo status check",
+          "status": "passed",
+          "truthStatus": "live_observation",
+          "commandSafety": "read_only",
+          "lastRunAt": "2026-05-30T21:11:22Z",
+          "source": "local git command",
+          "summary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits.",
+          "outputSummary": "main / c1e91229dada / 2 status lines",
+          "signals": [
+            "git-working-tree-current"
+          ],
+          "output": {
+            "repoPath": "$HAPA_DESKTOP_ROOT/hapa-telemetry-node",
+            "exists": true,
+            "isGitWorkTree": true,
+            "branch": "main",
+            "commit": "c1e91229dada",
+            "dirtyCount": 2,
+            "statusHash": "c5097b7c69ec127a",
+            "statusSample": [
+              "M .gitignore",
+              "?? SECURITY.md"
+            ]
+          }
+        },
+        {
+          "id": "service-health",
+          "label": "Service health and capabilities",
+          "status": "failed",
+          "truthStatus": "live_observation",
+          "commandSafety": "read_only",
+          "lastRunAt": "2026-05-30T21:11:22Z",
+          "source": "allowlisted loopback GET /health and unauthenticated capabilities",
+          "summary": "Safe loopback endpoint http://127.0.0.1:8730 is offline or unreachable; no service was started.",
+          "outputSummary": "offline_or_unreachable; capabilities=not_attempted; credentialAccess=false",
+          "signals": [
+            "service-endpoint-observation"
+          ],
+          "output": {
+            "overall": "offline_or_unreachable",
+            "baseUrl": "http://127.0.0.1:8730",
+            "candidateCount": 1,
+            "attempts": [
+              {
+                "baseUrl": "http://127.0.0.1:8730",
+                "source": "$HAPA_DESKTOP_ROOT/hapa-telemetry-node/README.md default local URL",
+                "health": {
+                  "endpoint": "/health",
+                  "url": "http://127.0.0.1:8730/health",
+                  "attempted": true,
+                  "state": "offline_or_unreachable",
+                  "statusCode": null,
+                  "ok": false,
+                  "summary": "Endpoint unreachable without starting services: URLError."
+                },
+                "capabilities": [],
+                "capabilityState": "not_attempted"
+              }
+            ],
+            "capabilityState": "not_attempted",
+            "probeSafety": {
+              "loopbackOnly": true,
+              "credentialAccess": false,
+              "authorizationHeaderSent": false,
+              "authenticatedRoutesRead": false,
+              "serviceStarted": false,
+              "timeoutSeconds": 0.8,
+              "sources": [
+                "$HAPA_DESKTOP_ROOT/hapa-telemetry-node/README.md default local URL"
+              ]
+            }
+          }
+        },
+        {
+          "id": "telemetry-patrol-visual-route-check",
+          "label": "Telemetry Patrol visual route",
+          "status": "passed",
+          "truthStatus": "live_observation",
+          "commandSafety": "read_only",
+          "lastRunAt": "2026-05-30T21:11:22Z",
+          "source": "/tmp/hapa_black_horizon_runtime_probe.json",
+          "summary": "Safe visual duty route accepted. This is not a service-health check.",
+          "outputSummary": "safeDutyAccepted true; no runtime probe failures",
+          "signals": [
+            "unity-safe-duty-route"
+          ],
+          "output": {
+            "safeDutyAccepted": true,
+            "nodeTelemetrySurfaces": 10,
+            "nodeControlSockets": 43,
+            "failures": []
+          }
+        }
+      ],
+      "deltas": [
+        {
+          "field": "branch",
+          "manifestValue": "main",
+          "runtimeValue": "main",
+          "truthStatus": "live_observation",
+          "summary": "Runtime value matches the manifest baseline."
+        },
+        {
+          "field": "commit",
+          "manifestValue": "c1e91229dada",
+          "runtimeValue": "c1e91229dada",
+          "truthStatus": "live_observation",
+          "summary": "Runtime value matches the manifest baseline."
+        },
+        {
+          "field": "dirtyCount",
+          "manifestValue": 2,
+          "runtimeValue": 2,
+          "truthStatus": "live_observation",
+          "summary": "Runtime value matches the manifest baseline."
+        }
+      ]
+    },
+    {
+      "id": "hapa-anvil-node",
+      "displayName": "hapa-anvil-node",
+      "staticRef": {
+        "manifestNodeId": "hapa-anvil-node",
+        "repoPath": "$HAPA_DESKTOP_ROOT/hapa-anvil-node",
+        "branchAtManifest": "main",
+        "commitAtManifest": "c5c02ce530e8",
+        "manifestStatus": "active",
+        "manifestRepoHealthState": "dirty_watch",
+        "manifestDirtyCount": 2,
+        "manifestShipClass": "Card Forge Shipyard",
+        "manifestNodeType": "Card/Forge/Validator",
+        "manifestRarity": "Epic"
+      },
+      "liveState": {
+        "overall": "observed_ok",
+        "truthStatus": "live_observation",
+        "confidence": "high",
+        "lastObservedAt": "2026-05-30T21:11:22Z",
+        "summary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits."
+      },
+      "refreshStatus": {
+        "policyId": "runtime-git-readonly-refresh-v1",
+        "observedAt": "2026-05-30T21:11:22Z",
+        "nextRefreshAfter": "2026-05-30T21:26:22Z",
+        "staleAt": "2026-05-30T21:41:22Z",
+        "staleAfterSeconds": 1800,
+        "freshness": "fresh",
+        "commandSafety": "read_only",
+        "lastRefreshCommand": "git branch --show-current; git rev-parse --short=12 HEAD; git status --short",
+        "summary": "Fresh read-only observation generated at 2026-05-30T21:11:22Z; stale after 1800 seconds unless refreshed."
+      },
+      "signals": [
+        {
+          "id": "manifest-repo-health",
+          "kind": "repo",
+          "truthStatus": "static_manifest",
+          "observedAt": "",
+          "source": "fleet_manifest.json",
+          "severity": 1,
+          "value": {
+            "state": "dirty_watch",
+            "dirtyCount": 2
+          },
+          "summary": "Small dirty working tree; safe to inspect, needs owner review before edits.",
+          "staleAfterSeconds": 1,
+          "links": [
+            {
+              "label": "Repo path",
+              "href": "$HAPA_DESKTOP_ROOT/hapa-anvil-node"
+            }
+          ]
+        },
+        {
+          "id": "git-working-tree-current",
+          "kind": "repo",
+          "truthStatus": "live_observation",
+          "observedAt": "2026-05-30T21:11:22Z",
+          "source": "git -C $HAPA_DESKTOP_ROOT/hapa-anvil-node branch --show-current; rev-parse --short=12 HEAD; status --short | wc -l",
+          "severity": 1,
+          "value": {
+            "repoPath": "$HAPA_DESKTOP_ROOT/hapa-anvil-node",
+            "exists": true,
+            "isGitWorkTree": true,
+            "branch": "main",
+            "commit": "c5c02ce530e8",
+            "dirtyCount": 2,
+            "statusHash": "c5097b7c69ec127a",
+            "statusSample": [
+              "M .gitignore",
+              "?? SECURITY.md"
+            ]
+          },
+          "summary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits.",
+          "staleAfterSeconds": 900,
+          "links": [
+            {
+              "label": "Repo path",
+              "href": "$HAPA_DESKTOP_ROOT/hapa-anvil-node"
+            }
+          ]
+        },
+        {
+          "id": "service-endpoint-observation",
+          "kind": "service",
+          "truthStatus": "unknown",
+          "observedAt": "2026-05-30T21:11:22Z",
+          "source": "allowlisted loopback /health and capabilities probe",
+          "severity": 1,
+          "value": {
+            "overall": "unknown_no_candidate",
+            "baseUrl": null,
+            "candidateCount": 0,
+            "attempts": [],
+            "capabilityState": "not_attempted",
+            "probeSafety": {
+              "loopbackOnly": true,
+              "credentialAccess": false,
+              "authorizationHeaderSent": false,
+              "authenticatedRoutesRead": false,
+              "serviceStarted": false,
+              "timeoutSeconds": 0.8,
+              "sources": []
+            }
+          },
+          "summary": "No safe loopback service endpoint was discovered from allowlisted local sources.",
+          "staleAfterSeconds": 300,
+          "links": [
+            {
+              "label": "Repo path",
+              "href": "$HAPA_DESKTOP_ROOT/hapa-anvil-node"
+            }
+          ]
+        }
+      ],
+      "readOnlyDuties": [
+        {
+          "id": "repo-status-check",
+          "label": "Repo status check",
+          "status": "passed",
+          "truthStatus": "live_observation",
+          "commandSafety": "read_only",
+          "lastRunAt": "2026-05-30T21:11:22Z",
+          "source": "local git command",
+          "summary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits.",
+          "outputSummary": "main / c5c02ce530e8 / 2 status lines",
+          "signals": [
+            "git-working-tree-current"
+          ],
+          "output": {
+            "repoPath": "$HAPA_DESKTOP_ROOT/hapa-anvil-node",
+            "exists": true,
+            "isGitWorkTree": true,
+            "branch": "main",
+            "commit": "c5c02ce530e8",
+            "dirtyCount": 2,
+            "statusHash": "c5097b7c69ec127a",
+            "statusSample": [
+              "M .gitignore",
+              "?? SECURITY.md"
+            ]
+          }
+        },
+        {
+          "id": "service-health",
+          "label": "Service health and capabilities",
+          "status": "unknown",
+          "truthStatus": "unknown",
+          "commandSafety": "read_only",
+          "lastRunAt": "2026-05-30T21:11:22Z",
+          "source": "allowlisted loopback GET /health and unauthenticated capabilities",
+          "summary": "No safe loopback service endpoint was discovered from allowlisted local sources.",
+          "outputSummary": "unknown_no_candidate; capabilities=not_attempted; credentialAccess=false",
+          "signals": [
+            "service-endpoint-observation"
+          ],
+          "output": {
+            "overall": "unknown_no_candidate",
+            "baseUrl": null,
+            "candidateCount": 0,
+            "attempts": [],
+            "capabilityState": "not_attempted",
+            "probeSafety": {
+              "loopbackOnly": true,
+              "credentialAccess": false,
+              "authorizationHeaderSent": false,
+              "authenticatedRoutesRead": false,
+              "serviceStarted": false,
+              "timeoutSeconds": 0.8,
+              "sources": []
+            }
+          }
+        }
+      ],
+      "deltas": [
+        {
+          "field": "branch",
+          "manifestValue": "main",
+          "runtimeValue": "main",
+          "truthStatus": "live_observation",
+          "summary": "Runtime value matches the manifest baseline."
+        },
+        {
+          "field": "commit",
+          "manifestValue": "c5c02ce530e8",
+          "runtimeValue": "c5c02ce530e8",
+          "truthStatus": "live_observation",
+          "summary": "Runtime value matches the manifest baseline."
+        },
+        {
+          "field": "dirtyCount",
+          "manifestValue": 2,
+          "runtimeValue": 2,
+          "truthStatus": "live_observation",
+          "summary": "Runtime value matches the manifest baseline."
+        }
+      ]
+    },
+    {
+      "id": "hapa-mlx-station",
+      "displayName": "hapa-mlx-station",
+      "staticRef": {
+        "manifestNodeId": "hapa-mlx-station",
+        "repoPath": "$HAPA_HOME/hapa-mlx-station",
+        "branchAtManifest": "main",
+        "commitAtManifest": "0d0bc85d1882",
+        "manifestStatus": "active",
+        "manifestRepoHealthState": "dirty_attention",
+        "manifestDirtyCount": 27,
+        "manifestShipClass": "Media Foundry Carrier",
+        "manifestNodeType": "Media Factory",
+        "manifestRarity": "Epic"
+      },
+      "liveState": {
+        "overall": "observed_warn",
+        "truthStatus": "live_observation",
+        "confidence": "high",
+        "lastObservedAt": "2026-05-30T21:11:22Z",
+        "summary": "Current git observation: 27 status line(s), treat as a coordination/repair signal."
+      },
+      "refreshStatus": {
+        "policyId": "runtime-git-readonly-refresh-v1",
+        "observedAt": "2026-05-30T21:11:22Z",
+        "nextRefreshAfter": "2026-05-30T21:26:22Z",
+        "staleAt": "2026-05-30T21:41:22Z",
+        "staleAfterSeconds": 1800,
+        "freshness": "fresh",
+        "commandSafety": "read_only",
+        "lastRefreshCommand": "git branch --show-current; git rev-parse --short=12 HEAD; git status --short",
+        "summary": "Fresh read-only observation generated at 2026-05-30T21:11:22Z; stale after 1800 seconds unless refreshed."
+      },
+      "signals": [
+        {
+          "id": "manifest-repo-health",
+          "kind": "repo",
+          "truthStatus": "static_manifest",
+          "observedAt": "",
+          "source": "fleet_manifest.json",
+          "severity": 2,
+          "value": {
+            "state": "dirty_attention",
+            "dirtyCount": 27
+          },
+          "summary": "Dirty working tree with notable uncommitted changes.",
+          "staleAfterSeconds": 1,
+          "links": [
+            {
+              "label": "Repo path",
+              "href": "$HAPA_HOME/hapa-mlx-station"
+            }
+          ]
+        },
+        {
+          "id": "git-working-tree-current",
+          "kind": "repo",
+          "truthStatus": "live_observation",
+          "observedAt": "2026-05-30T21:11:22Z",
+          "source": "git -C $HAPA_HOME/hapa-mlx-station branch --show-current; rev-parse --short=12 HEAD; status --short | wc -l",
+          "severity": 2,
+          "value": {
+            "repoPath": "$HAPA_HOME/hapa-mlx-station",
+            "exists": true,
+            "isGitWorkTree": true,
+            "branch": "main",
+            "commit": "0d0bc85d1882",
+            "dirtyCount": 27,
+            "statusHash": "8ccd669dace3a595",
+            "statusSample": [
+              "M .gitignore",
+              " M hapa_media_node/app.py",
+              " M hapa_media_node/cli.py",
+              " M hapa_media_node/config.py",
+              " M hapa_media_node/db.py",
+              " M hapa_media_node/hub_app.py",
+              " M hapa_media_node/hub_config.py",
+              " M hapa_media_node/web/index.html"
+            ]
+          },
+          "summary": "Current git observation: 27 status line(s), treat as a coordination/repair signal.",
+          "staleAfterSeconds": 900,
+          "links": [
+            {
+              "label": "Repo path",
+              "href": "$HAPA_HOME/hapa-mlx-station"
+            }
+          ]
+        },
+        {
+          "id": "service-endpoint-observation",
+          "kind": "service",
+          "truthStatus": "live_observation",
+          "observedAt": "2026-05-30T21:11:22Z",
+          "source": "allowlisted loopback /health and capabilities probe",
+          "severity": 0,
+          "value": {
+            "overall": "healthy",
+            "baseUrl": "http://127.0.0.1:8723",
+            "candidateCount": 2,
+            "attempts": [
+              {
+                "baseUrl": "http://127.0.0.1:8723",
+                "source": "$HAPA_DESKTOP_ROOT/hapa-telemetry-node/hapa_telemetry_node/discovery.py known port map",
+                "health": {
+                  "endpoint": "/health",
+                  "url": "http://127.0.0.1:8723/health",
+                  "attempted": true,
+                  "state": "ok",
+                  "statusCode": 200,
+                  "ok": true,
+                  "responseShape": "json",
+                  "responseSummary": {
+                    "ok": true,
+                    "service": "hapa-media-gen-node",
+                    "api_version": "v1",
+                    "keys": [
+                      "api_version",
+                      "ok",
+                      "service",
+                      "time"
+                    ]
+                  },
+                  "summary": "Public loopback endpoint returned JSON."
+                },
+                "capabilities": [
+                  {
+                    "endpoint": "/v1/capabilities",
+                    "url": "http://127.0.0.1:8723/v1/capabilities",
+                    "attempted": true,
+                    "state": "not_found",
+                    "statusCode": 404,
+                    "ok": false,
+                    "summary": "HTTP 404; no credentials were supplied."
+                  },
+                  {
+                    "endpoint": "/capabilities",
+                    "url": "http://127.0.0.1:8723/capabilities",
+                    "attempted": true,
+                    "state": "auth_required",
+                    "statusCode": 401,
+                    "ok": false,
+                    "summary": "HTTP 401; no credentials were supplied."
+                  }
+                ],
+                "capabilityState": "auth_required"
+              }
+            ],
+            "capabilityState": "auth_required",
+            "probeSafety": {
+              "loopbackOnly": true,
+              "credentialAccess": false,
+              "authorizationHeaderSent": false,
+              "authenticatedRoutesRead": false,
+              "serviceStarted": false,
+              "timeoutSeconds": 0.8,
+              "sources": [
+                "$HAPA_DESKTOP_ROOT/hapa-telemetry-node/hapa_telemetry_node/discovery.py known media hub port",
+                "$HAPA_DESKTOP_ROOT/hapa-telemetry-node/hapa_telemetry_node/discovery.py known port map"
+              ]
+            }
+          },
+          "summary": "Safe loopback endpoint http://127.0.0.1:8723 answered health; capabilities require auth and were not read.",
+          "staleAfterSeconds": 300,
+          "links": [
+            {
+              "label": "Repo path",
+              "href": "$HAPA_HOME/hapa-mlx-station"
+            }
+          ]
+        }
+      ],
+      "readOnlyDuties": [
+        {
+          "id": "repo-status-check",
+          "label": "Repo status check",
+          "status": "warning",
+          "truthStatus": "live_observation",
+          "commandSafety": "read_only",
+          "lastRunAt": "2026-05-30T21:11:22Z",
+          "source": "local git command",
+          "summary": "Current git observation: 27 status line(s), treat as a coordination/repair signal.",
+          "outputSummary": "main / 0d0bc85d1882 / 27 status lines",
+          "signals": [
+            "git-working-tree-current"
+          ],
+          "output": {
+            "repoPath": "$HAPA_HOME/hapa-mlx-station",
+            "exists": true,
+            "isGitWorkTree": true,
+            "branch": "main",
+            "commit": "0d0bc85d1882",
+            "dirtyCount": 27,
+            "statusHash": "8ccd669dace3a595",
+            "statusSample": [
+              "M .gitignore",
+              " M hapa_media_node/app.py",
+              " M hapa_media_node/cli.py",
+              " M hapa_media_node/config.py",
+              " M hapa_media_node/db.py",
+              " M hapa_media_node/hub_app.py",
+              " M hapa_media_node/hub_config.py",
+              " M hapa_media_node/web/index.html"
+            ]
+          }
+        },
+        {
+          "id": "service-health",
+          "label": "Service health and capabilities",
+          "status": "passed",
+          "truthStatus": "live_observation",
+          "commandSafety": "read_only",
+          "lastRunAt": "2026-05-30T21:11:22Z",
+          "source": "allowlisted loopback GET /health and unauthenticated capabilities",
+          "summary": "Safe loopback endpoint http://127.0.0.1:8723 answered health; capabilities require auth and were not read.",
+          "outputSummary": "healthy; capabilities=auth_required; credentialAccess=false",
+          "signals": [
+            "service-endpoint-observation"
+          ],
+          "output": {
+            "overall": "healthy",
+            "baseUrl": "http://127.0.0.1:8723",
+            "candidateCount": 2,
+            "attempts": [
+              {
+                "baseUrl": "http://127.0.0.1:8723",
+                "source": "$HAPA_DESKTOP_ROOT/hapa-telemetry-node/hapa_telemetry_node/discovery.py known port map",
+                "health": {
+                  "endpoint": "/health",
+                  "url": "http://127.0.0.1:8723/health",
+                  "attempted": true,
+                  "state": "ok",
+                  "statusCode": 200,
+                  "ok": true,
+                  "responseShape": "json",
+                  "responseSummary": {
+                    "ok": true,
+                    "service": "hapa-media-gen-node",
+                    "api_version": "v1",
+                    "keys": [
+                      "api_version",
+                      "ok",
+                      "service",
+                      "time"
+                    ]
+                  },
+                  "summary": "Public loopback endpoint returned JSON."
+                },
+                "capabilities": [
+                  {
+                    "endpoint": "/v1/capabilities",
+                    "url": "http://127.0.0.1:8723/v1/capabilities",
+                    "attempted": true,
+                    "state": "not_found",
+                    "statusCode": 404,
+                    "ok": false,
+                    "summary": "HTTP 404; no credentials were supplied."
+                  },
+                  {
+                    "endpoint": "/capabilities",
+                    "url": "http://127.0.0.1:8723/capabilities",
+                    "attempted": true,
+                    "state": "auth_required",
+                    "statusCode": 401,
+                    "ok": false,
+                    "summary": "HTTP 401; no credentials were supplied."
+                  }
+                ],
+                "capabilityState": "auth_required"
+              }
+            ],
+            "capabilityState": "auth_required",
+            "probeSafety": {
+              "loopbackOnly": true,
+              "credentialAccess": false,
+              "authorizationHeaderSent": false,
+              "authenticatedRoutesRead": false,
+              "serviceStarted": false,
+              "timeoutSeconds": 0.8,
+              "sources": [
+                "$HAPA_DESKTOP_ROOT/hapa-telemetry-node/hapa_telemetry_node/discovery.py known media hub port",
+                "$HAPA_DESKTOP_ROOT/hapa-telemetry-node/hapa_telemetry_node/discovery.py known port map"
+              ]
+            }
+          }
+        }
+      ],
+      "deltas": [
+        {
+          "field": "branch",
+          "manifestValue": "main",
+          "runtimeValue": "main",
+          "truthStatus": "live_observation",
+          "summary": "Runtime value matches the manifest baseline."
+        },
+        {
+          "field": "commit",
+          "manifestValue": "0d0bc85d1882",
+          "runtimeValue": "0d0bc85d1882",
+          "truthStatus": "live_observation",
+          "summary": "Runtime value matches the manifest baseline."
+        },
+        {
+          "field": "dirtyCount",
+          "manifestValue": 27,
+          "runtimeValue": 27,
+          "truthStatus": "live_observation",
+          "summary": "Runtime value matches the manifest baseline."
+        }
+      ]
+    },
+    {
+      "id": "hapa-keys-node",
+      "displayName": "hapa-keys-node",
+      "staticRef": {
+        "manifestNodeId": "hapa-keys-node",
+        "repoPath": "$HAPA_DESKTOP_ROOT/hapa-keys-node",
+        "branchAtManifest": "main",
+        "commitAtManifest": "edc27a722d06",
+        "manifestStatus": "active",
+        "manifestRepoHealthState": "dirty_watch",
+        "manifestDirtyCount": 2,
+        "manifestShipClass": "Key Vault Shield Ship",
+        "manifestNodeType": "Trust/Keys/Crypto",
+        "manifestRarity": "Rare"
+      },
+      "liveState": {
+        "overall": "observed_ok",
+        "truthStatus": "live_observation",
+        "confidence": "high",
+        "lastObservedAt": "2026-05-30T21:11:22Z",
+        "summary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits."
+      },
+      "refreshStatus": {
+        "policyId": "runtime-git-readonly-refresh-v1",
+        "observedAt": "2026-05-30T21:11:22Z",
+        "nextRefreshAfter": "2026-05-30T21:26:22Z",
+        "staleAt": "2026-05-30T21:41:22Z",
+        "staleAfterSeconds": 1800,
+        "freshness": "fresh",
+        "commandSafety": "read_only",
+        "lastRefreshCommand": "git branch --show-current; git rev-parse --short=12 HEAD; git status --short",
+        "summary": "Fresh read-only observation generated at 2026-05-30T21:11:22Z; stale after 1800 seconds unless refreshed."
+      },
+      "signals": [
+        {
+          "id": "manifest-repo-health",
+          "kind": "repo",
+          "truthStatus": "static_manifest",
+          "observedAt": "",
+          "source": "fleet_manifest.json",
+          "severity": 1,
+          "value": {
+            "state": "dirty_watch",
+            "dirtyCount": 2
+          },
+          "summary": "Small dirty working tree; safe to inspect, needs owner review before edits.",
+          "staleAfterSeconds": 1,
+          "links": [
+            {
+              "label": "Repo path",
+              "href": "$HAPA_DESKTOP_ROOT/hapa-keys-node"
+            }
+          ]
+        },
+        {
+          "id": "git-working-tree-current",
+          "kind": "repo",
+          "truthStatus": "live_observation",
+          "observedAt": "2026-05-30T21:11:22Z",
+          "source": "git -C $HAPA_DESKTOP_ROOT/hapa-keys-node branch --show-current; rev-parse --short=12 HEAD; status --short | wc -l",
+          "severity": 1,
+          "value": {
+            "repoPath": "$HAPA_DESKTOP_ROOT/hapa-keys-node",
+            "exists": true,
+            "isGitWorkTree": true,
+            "branch": "main",
+            "commit": "edc27a722d06",
+            "dirtyCount": 2,
+            "statusHash": "c5097b7c69ec127a",
+            "statusSample": [
+              "M .gitignore",
+              "?? SECURITY.md"
+            ]
+          },
+          "summary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits.",
+          "staleAfterSeconds": 900,
+          "links": [
+            {
+              "label": "Repo path",
+              "href": "$HAPA_DESKTOP_ROOT/hapa-keys-node"
+            }
+          ]
+        },
+        {
+          "id": "service-endpoint-observation",
+          "kind": "service",
+          "truthStatus": "unknown",
+          "observedAt": "2026-05-30T21:11:22Z",
+          "source": "allowlisted loopback /health and capabilities probe",
+          "severity": 1,
+          "value": {
+            "overall": "unknown_no_candidate",
+            "baseUrl": null,
+            "candidateCount": 0,
+            "attempts": [],
+            "capabilityState": "not_attempted",
+            "probeSafety": {
+              "loopbackOnly": true,
+              "credentialAccess": false,
+              "authorizationHeaderSent": false,
+              "authenticatedRoutesRead": false,
+              "serviceStarted": false,
+              "timeoutSeconds": 0.8,
+              "sources": []
+            }
+          },
+          "summary": "No safe loopback service endpoint was discovered from allowlisted local sources.",
+          "staleAfterSeconds": 300,
+          "links": [
+            {
+              "label": "Repo path",
+              "href": "$HAPA_DESKTOP_ROOT/hapa-keys-node"
+            }
+          ]
+        }
+      ],
+      "readOnlyDuties": [
+        {
+          "id": "repo-status-check",
+          "label": "Repo status check",
+          "status": "passed",
+          "truthStatus": "live_observation",
+          "commandSafety": "read_only",
+          "lastRunAt": "2026-05-30T21:11:22Z",
+          "source": "local git command",
+          "summary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits.",
+          "outputSummary": "main / edc27a722d06 / 2 status lines",
+          "signals": [
+            "git-working-tree-current"
+          ],
+          "output": {
+            "repoPath": "$HAPA_DESKTOP_ROOT/hapa-keys-node",
+            "exists": true,
+            "isGitWorkTree": true,
+            "branch": "main",
+            "commit": "edc27a722d06",
+            "dirtyCount": 2,
+            "statusHash": "c5097b7c69ec127a",
+            "statusSample": [
+              "M .gitignore",
+              "?? SECURITY.md"
+            ]
+          }
+        },
+        {
+          "id": "service-health",
+          "label": "Service health and capabilities",
+          "status": "unknown",
+          "truthStatus": "unknown",
+          "commandSafety": "read_only",
+          "lastRunAt": "2026-05-30T21:11:22Z",
+          "source": "allowlisted loopback GET /health and unauthenticated capabilities",
+          "summary": "No safe loopback service endpoint was discovered from allowlisted local sources.",
+          "outputSummary": "unknown_no_candidate; capabilities=not_attempted; credentialAccess=false",
+          "signals": [
+            "service-endpoint-observation"
+          ],
+          "output": {
+            "overall": "unknown_no_candidate",
+            "baseUrl": null,
+            "candidateCount": 0,
+            "attempts": [],
+            "capabilityState": "not_attempted",
+            "probeSafety": {
+              "loopbackOnly": true,
+              "credentialAccess": false,
+              "authorizationHeaderSent": false,
+              "authenticatedRoutesRead": false,
+              "serviceStarted": false,
+              "timeoutSeconds": 0.8,
+              "sources": []
+            }
+          }
+        }
+      ],
+      "deltas": [
+        {
+          "field": "branch",
+          "manifestValue": "main",
+          "runtimeValue": "main",
+          "truthStatus": "live_observation",
+          "summary": "Runtime value matches the manifest baseline."
+        },
+        {
+          "field": "commit",
+          "manifestValue": "edc27a722d06",
+          "runtimeValue": "edc27a722d06",
+          "truthStatus": "live_observation",
+          "summary": "Runtime value matches the manifest baseline."
+        },
+        {
+          "field": "dirtyCount",
+          "manifestValue": 2,
+          "runtimeValue": 2,
+          "truthStatus": "live_observation",
+          "summary": "Runtime value matches the manifest baseline."
+        }
+      ]
+    },
+    {
+      "id": "hapa-worldbuilding-wiki",
+      "displayName": "Hapa Worldbuilding Wiki",
+      "staticRef": {
+        "manifestNodeId": "hapa-worldbuilding-wiki",
+        "repoPath": "$HAPA_DESKTOP_ROOT/Hapa_Worldbuilding_Wiki",
+        "branchAtManifest": "main",
+        "commitAtManifest": "795f1878b11b",
+        "manifestStatus": "active",
+        "manifestRepoHealthState": "repair_required",
+        "manifestDirtyCount": 77,
+        "manifestShipClass": "Canon Archive Ark",
+        "manifestNodeType": "Archive/Wiki/Search",
+        "manifestRarity": "Legendary"
+      },
+      "liveState": {
+        "overall": "observed_warn",
+        "truthStatus": "live_observation",
+        "confidence": "high",
+        "lastObservedAt": "2026-05-30T21:11:22Z",
+        "summary": "Current git observation: 77 status line(s), treat as a coordination/repair signal."
+      },
+      "refreshStatus": {
+        "policyId": "runtime-git-readonly-refresh-v1",
+        "observedAt": "2026-05-30T21:11:22Z",
+        "nextRefreshAfter": "2026-05-30T21:26:22Z",
+        "staleAt": "2026-05-30T21:41:22Z",
+        "staleAfterSeconds": 1800,
+        "freshness": "fresh",
+        "commandSafety": "read_only",
+        "lastRefreshCommand": "git branch --show-current; git rev-parse --short=12 HEAD; git status --short",
+        "summary": "Fresh read-only observation generated at 2026-05-30T21:11:22Z; stale after 1800 seconds unless refreshed."
+      },
+      "signals": [
+        {
+          "id": "manifest-repo-health",
+          "kind": "repo",
+          "truthStatus": "static_manifest",
+          "observedAt": "",
+          "source": "fleet_manifest.json",
+          "severity": 3,
+          "value": {
+            "state": "repair_required",
+            "dirtyCount": 77
+          },
+          "summary": "Large dirty working tree; treat as a major repair/coordination signal.",
+          "staleAfterSeconds": 1,
+          "links": [
+            {
+              "label": "Repo path",
+              "href": "$HAPA_DESKTOP_ROOT/Hapa_Worldbuilding_Wiki"
+            }
+          ]
+        },
+        {
+          "id": "git-working-tree-current",
+          "kind": "repo",
+          "truthStatus": "live_observation",
+          "observedAt": "2026-05-30T21:11:22Z",
+          "source": "git -C $HAPA_DESKTOP_ROOT/Hapa_Worldbuilding_Wiki branch --show-current; rev-parse --short=12 HEAD; status --short | wc -l",
+          "severity": 3,
+          "value": {
+            "repoPath": "$HAPA_DESKTOP_ROOT/Hapa_Worldbuilding_Wiki",
+            "exists": true,
+            "isGitWorkTree": true,
+            "branch": "main",
+            "commit": "795f1878b11b",
+            "dirtyCount": 77,
+            "statusHash": "4e2af3102d239ca0",
+            "statusSample": [
+              "M .gitignore",
+              " M CAMPFIRE.md",
+              " M \"Nodes/Existing/Hapa Worldbuilding Wiki.md\"",
+              " M Nodes/Index.md",
+              " M README.md",
+              "?? Artifacts/",
+              "?? Assets/",
+              "?? \"Avatar Skill CMS/\""
+            ]
+          },
+          "summary": "Current git observation: 77 status line(s), treat as a coordination/repair signal.",
+          "staleAfterSeconds": 900,
+          "links": [
+            {
+              "label": "Repo path",
+              "href": "$HAPA_DESKTOP_ROOT/Hapa_Worldbuilding_Wiki"
+            }
+          ]
+        },
+        {
+          "id": "service-endpoint-observation",
+          "kind": "service",
+          "truthStatus": "unknown",
+          "observedAt": "2026-05-30T21:11:22Z",
+          "source": "allowlisted loopback /health and capabilities probe",
+          "severity": 1,
+          "value": {
+            "overall": "unknown_no_candidate",
+            "baseUrl": null,
+            "candidateCount": 0,
+            "attempts": [],
+            "capabilityState": "not_attempted",
+            "probeSafety": {
+              "loopbackOnly": true,
+              "credentialAccess": false,
+              "authorizationHeaderSent": false,
+              "authenticatedRoutesRead": false,
+              "serviceStarted": false,
+              "timeoutSeconds": 0.8,
+              "sources": []
+            }
+          },
+          "summary": "No safe loopback service endpoint was discovered from allowlisted local sources.",
+          "staleAfterSeconds": 300,
+          "links": [
+            {
+              "label": "Repo path",
+              "href": "$HAPA_DESKTOP_ROOT/Hapa_Worldbuilding_Wiki"
+            }
+          ]
+        }
+      ],
+      "readOnlyDuties": [
+        {
+          "id": "repo-status-check",
+          "label": "Repo status check",
+          "status": "warning",
+          "truthStatus": "live_observation",
+          "commandSafety": "read_only",
+          "lastRunAt": "2026-05-30T21:11:22Z",
+          "source": "local git command",
+          "summary": "Current git observation: 77 status line(s), treat as a coordination/repair signal.",
+          "outputSummary": "main / 795f1878b11b / 77 status lines",
+          "signals": [
+            "git-working-tree-current"
+          ],
+          "output": {
+            "repoPath": "$HAPA_DESKTOP_ROOT/Hapa_Worldbuilding_Wiki",
+            "exists": true,
+            "isGitWorkTree": true,
+            "branch": "main",
+            "commit": "795f1878b11b",
+            "dirtyCount": 77,
+            "statusHash": "4e2af3102d239ca0",
+            "statusSample": [
+              "M .gitignore",
+              " M CAMPFIRE.md",
+              " M \"Nodes/Existing/Hapa Worldbuilding Wiki.md\"",
+              " M Nodes/Index.md",
+              " M README.md",
+              "?? Artifacts/",
+              "?? Assets/",
+              "?? \"Avatar Skill CMS/\""
+            ]
+          }
+        },
+        {
+          "id": "service-health",
+          "label": "Service health and capabilities",
+          "status": "unknown",
+          "truthStatus": "unknown",
+          "commandSafety": "read_only",
+          "lastRunAt": "2026-05-30T21:11:22Z",
+          "source": "allowlisted loopback GET /health and unauthenticated capabilities",
+          "summary": "No safe loopback service endpoint was discovered from allowlisted local sources.",
+          "outputSummary": "unknown_no_candidate; capabilities=not_attempted; credentialAccess=false",
+          "signals": [
+            "service-endpoint-observation"
+          ],
+          "output": {
+            "overall": "unknown_no_candidate",
+            "baseUrl": null,
+            "candidateCount": 0,
+            "attempts": [],
+            "capabilityState": "not_attempted",
+            "probeSafety": {
+              "loopbackOnly": true,
+              "credentialAccess": false,
+              "authorizationHeaderSent": false,
+              "authenticatedRoutesRead": false,
+              "serviceStarted": false,
+              "timeoutSeconds": 0.8,
+              "sources": []
+            }
+          }
+        }
+      ],
+      "deltas": [
+        {
+          "field": "branch",
+          "manifestValue": "main",
+          "runtimeValue": "main",
+          "truthStatus": "live_observation",
+          "summary": "Runtime value matches the manifest baseline."
+        },
+        {
+          "field": "commit",
+          "manifestValue": "795f1878b11b",
+          "runtimeValue": "795f1878b11b",
+          "truthStatus": "live_observation",
+          "summary": "Runtime value matches the manifest baseline."
+        },
+        {
+          "field": "dirtyCount",
+          "manifestValue": 77,
+          "runtimeValue": 77,
+          "truthStatus": "live_observation",
+          "summary": "Runtime value matches the manifest baseline."
+        }
+      ]
+    },
+    {
+      "id": "hapa-open-tasks-node",
+      "displayName": "hapa-open-tasks-node",
+      "staticRef": {
+        "manifestNodeId": "hapa-open-tasks-node",
+        "repoPath": "$HAPA_DESKTOP_ROOT/hapa-open-tasks-node",
+        "branchAtManifest": "main",
+        "commitAtManifest": "abba2815026a",
+        "manifestStatus": "active",
+        "manifestRepoHealthState": "dirty_watch",
+        "manifestDirtyCount": 2,
+        "manifestShipClass": "Logistics Dispatch Tender",
+        "manifestNodeType": "Task/Logistics",
+        "manifestRarity": "Rare"
+      },
+      "liveState": {
+        "overall": "observed_ok",
+        "truthStatus": "live_observation",
+        "confidence": "high",
+        "lastObservedAt": "2026-05-30T21:11:22Z",
+        "summary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits."
+      },
+      "refreshStatus": {
+        "policyId": "runtime-git-readonly-refresh-v1",
+        "observedAt": "2026-05-30T21:11:22Z",
+        "nextRefreshAfter": "2026-05-30T21:26:22Z",
+        "staleAt": "2026-05-30T21:41:22Z",
+        "staleAfterSeconds": 1800,
+        "freshness": "fresh",
+        "commandSafety": "read_only",
+        "lastRefreshCommand": "git branch --show-current; git rev-parse --short=12 HEAD; git status --short",
+        "summary": "Fresh read-only observation generated at 2026-05-30T21:11:22Z; stale after 1800 seconds unless refreshed."
+      },
+      "signals": [
+        {
+          "id": "manifest-repo-health",
+          "kind": "repo",
+          "truthStatus": "static_manifest",
+          "observedAt": "",
+          "source": "fleet_manifest.json",
+          "severity": 1,
+          "value": {
+            "state": "dirty_watch",
+            "dirtyCount": 2
+          },
+          "summary": "Small dirty working tree; safe to inspect, needs owner review before edits.",
+          "staleAfterSeconds": 1,
+          "links": [
+            {
+              "label": "Repo path",
+              "href": "$HAPA_DESKTOP_ROOT/hapa-open-tasks-node"
+            }
+          ]
+        },
+        {
+          "id": "git-working-tree-current",
+          "kind": "repo",
+          "truthStatus": "live_observation",
+          "observedAt": "2026-05-30T21:11:22Z",
+          "source": "git -C $HAPA_DESKTOP_ROOT/hapa-open-tasks-node branch --show-current; rev-parse --short=12 HEAD; status --short | wc -l",
+          "severity": 1,
+          "value": {
+            "repoPath": "$HAPA_DESKTOP_ROOT/hapa-open-tasks-node",
+            "exists": true,
+            "isGitWorkTree": true,
+            "branch": "main",
+            "commit": "abba2815026a",
+            "dirtyCount": 2,
+            "statusHash": "c5097b7c69ec127a",
+            "statusSample": [
+              "M .gitignore",
+              "?? SECURITY.md"
+            ]
+          },
+          "summary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits.",
+          "staleAfterSeconds": 900,
+          "links": [
+            {
+              "label": "Repo path",
+              "href": "$HAPA_DESKTOP_ROOT/hapa-open-tasks-node"
+            }
+          ]
+        },
+        {
+          "id": "service-endpoint-observation",
+          "kind": "service",
+          "truthStatus": "live_observation",
+          "observedAt": "2026-05-30T21:11:22Z",
+          "source": "allowlisted loopback /health and capabilities probe",
+          "severity": 2,
+          "value": {
+            "overall": "offline_or_unreachable",
+            "baseUrl": "http://127.0.0.1:8735",
+            "candidateCount": 1,
+            "attempts": [
+              {
+                "baseUrl": "http://127.0.0.1:8735",
+                "source": "$HAPA_DESKTOP_ROOT/hapa-telemetry-node/hapa_telemetry_node/registry.py default node registry",
+                "health": {
+                  "endpoint": "/health",
+                  "url": "http://127.0.0.1:8735/health",
+                  "attempted": true,
+                  "state": "offline_or_unreachable",
+                  "statusCode": null,
+                  "ok": false,
+                  "summary": "Endpoint unreachable without starting services: URLError."
+                },
+                "capabilities": [],
+                "capabilityState": "not_attempted"
+              }
+            ],
+            "capabilityState": "not_attempted",
+            "probeSafety": {
+              "loopbackOnly": true,
+              "credentialAccess": false,
+              "authorizationHeaderSent": false,
+              "authenticatedRoutesRead": false,
+              "serviceStarted": false,
+              "timeoutSeconds": 0.8,
+              "sources": [
+                "$HAPA_DESKTOP_ROOT/hapa-telemetry-node/hapa_telemetry_node/registry.py default node registry"
+              ]
+            }
+          },
+          "summary": "Safe loopback endpoint http://127.0.0.1:8735 is offline or unreachable; no service was started.",
+          "staleAfterSeconds": 300,
+          "links": [
+            {
+              "label": "Repo path",
+              "href": "$HAPA_DESKTOP_ROOT/hapa-open-tasks-node"
+            }
+          ]
+        }
+      ],
+      "readOnlyDuties": [
+        {
+          "id": "repo-status-check",
+          "label": "Repo status check",
+          "status": "passed",
+          "truthStatus": "live_observation",
+          "commandSafety": "read_only",
+          "lastRunAt": "2026-05-30T21:11:22Z",
+          "source": "local git command",
+          "summary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits.",
+          "outputSummary": "main / abba2815026a / 2 status lines",
+          "signals": [
+            "git-working-tree-current"
+          ],
+          "output": {
+            "repoPath": "$HAPA_DESKTOP_ROOT/hapa-open-tasks-node",
+            "exists": true,
+            "isGitWorkTree": true,
+            "branch": "main",
+            "commit": "abba2815026a",
+            "dirtyCount": 2,
+            "statusHash": "c5097b7c69ec127a",
+            "statusSample": [
+              "M .gitignore",
+              "?? SECURITY.md"
+            ]
+          }
+        },
+        {
+          "id": "service-health",
+          "label": "Service health and capabilities",
+          "status": "failed",
+          "truthStatus": "live_observation",
+          "commandSafety": "read_only",
+          "lastRunAt": "2026-05-30T21:11:22Z",
+          "source": "allowlisted loopback GET /health and unauthenticated capabilities",
+          "summary": "Safe loopback endpoint http://127.0.0.1:8735 is offline or unreachable; no service was started.",
+          "outputSummary": "offline_or_unreachable; capabilities=not_attempted; credentialAccess=false",
+          "signals": [
+            "service-endpoint-observation"
+          ],
+          "output": {
+            "overall": "offline_or_unreachable",
+            "baseUrl": "http://127.0.0.1:8735",
+            "candidateCount": 1,
+            "attempts": [
+              {
+                "baseUrl": "http://127.0.0.1:8735",
+                "source": "$HAPA_DESKTOP_ROOT/hapa-telemetry-node/hapa_telemetry_node/registry.py default node registry",
+                "health": {
+                  "endpoint": "/health",
+                  "url": "http://127.0.0.1:8735/health",
+                  "attempted": true,
+                  "state": "offline_or_unreachable",
+                  "statusCode": null,
+                  "ok": false,
+                  "summary": "Endpoint unreachable without starting services: URLError."
+                },
+                "capabilities": [],
+                "capabilityState": "not_attempted"
+              }
+            ],
+            "capabilityState": "not_attempted",
+            "probeSafety": {
+              "loopbackOnly": true,
+              "credentialAccess": false,
+              "authorizationHeaderSent": false,
+              "authenticatedRoutesRead": false,
+              "serviceStarted": false,
+              "timeoutSeconds": 0.8,
+              "sources": [
+                "$HAPA_DESKTOP_ROOT/hapa-telemetry-node/hapa_telemetry_node/registry.py default node registry"
+              ]
+            }
+          }
+        }
+      ],
+      "deltas": [
+        {
+          "field": "branch",
+          "manifestValue": "main",
+          "runtimeValue": "main",
+          "truthStatus": "live_observation",
+          "summary": "Runtime value matches the manifest baseline."
+        },
+        {
+          "field": "commit",
+          "manifestValue": "abba2815026a",
+          "runtimeValue": "abba2815026a",
+          "truthStatus": "live_observation",
+          "summary": "Runtime value matches the manifest baseline."
+        },
+        {
+          "field": "dirtyCount",
+          "manifestValue": 2,
+          "runtimeValue": 2,
+          "truthStatus": "live_observation",
+          "summary": "Runtime value matches the manifest baseline."
+        }
+      ]
+    },
+    {
+      "id": "hapa-chat-app",
+      "displayName": "hapa-chat-app",
+      "staticRef": {
+        "manifestNodeId": "hapa-chat-app",
+        "repoPath": "$HAPA_DESKTOP_ROOT/hapa-chat-app",
+        "branchAtManifest": "main",
+        "commitAtManifest": "cf25c65a0adb",
+        "manifestStatus": "active_prototype",
+        "manifestRepoHealthState": "dirty_watch",
+        "manifestDirtyCount": 2,
+        "manifestShipClass": "Comms Cruiser",
+        "manifestNodeType": "Workroom/Chat",
+        "manifestRarity": "Rare"
+      },
+      "liveState": {
+        "overall": "observed_ok",
+        "truthStatus": "live_observation",
+        "confidence": "high",
+        "lastObservedAt": "2026-05-30T21:11:22Z",
+        "summary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits."
+      },
+      "refreshStatus": {
+        "policyId": "runtime-git-readonly-refresh-v1",
+        "observedAt": "2026-05-30T21:11:22Z",
+        "nextRefreshAfter": "2026-05-30T21:26:22Z",
+        "staleAt": "2026-05-30T21:41:22Z",
+        "staleAfterSeconds": 1800,
+        "freshness": "fresh",
+        "commandSafety": "read_only",
+        "lastRefreshCommand": "git branch --show-current; git rev-parse --short=12 HEAD; git status --short",
+        "summary": "Fresh read-only observation generated at 2026-05-30T21:11:22Z; stale after 1800 seconds unless refreshed."
+      },
+      "signals": [
+        {
+          "id": "manifest-repo-health",
+          "kind": "repo",
+          "truthStatus": "static_manifest",
+          "observedAt": "",
+          "source": "fleet_manifest.json",
+          "severity": 1,
+          "value": {
+            "state": "dirty_watch",
+            "dirtyCount": 2
+          },
+          "summary": "Small dirty working tree; safe to inspect, needs owner review before edits.",
+          "staleAfterSeconds": 1,
+          "links": [
+            {
+              "label": "Repo path",
+              "href": "$HAPA_DESKTOP_ROOT/hapa-chat-app"
+            }
+          ]
+        },
+        {
+          "id": "git-working-tree-current",
+          "kind": "repo",
+          "truthStatus": "live_observation",
+          "observedAt": "2026-05-30T21:11:22Z",
+          "source": "git -C $HAPA_DESKTOP_ROOT/hapa-chat-app branch --show-current; rev-parse --short=12 HEAD; status --short | wc -l",
+          "severity": 1,
+          "value": {
+            "repoPath": "$HAPA_DESKTOP_ROOT/hapa-chat-app",
+            "exists": true,
+            "isGitWorkTree": true,
+            "branch": "main",
+            "commit": "cf25c65a0adb",
+            "dirtyCount": 2,
+            "statusHash": "c5097b7c69ec127a",
+            "statusSample": [
+              "M .gitignore",
+              "?? SECURITY.md"
+            ]
+          },
+          "summary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits.",
+          "staleAfterSeconds": 900,
+          "links": [
+            {
+              "label": "Repo path",
+              "href": "$HAPA_DESKTOP_ROOT/hapa-chat-app"
+            }
+          ]
+        },
+        {
+          "id": "service-endpoint-observation",
+          "kind": "service",
+          "truthStatus": "unknown",
+          "observedAt": "2026-05-30T21:11:22Z",
+          "source": "allowlisted loopback /health and capabilities probe",
+          "severity": 1,
+          "value": {
+            "overall": "unknown_no_candidate",
+            "baseUrl": null,
+            "candidateCount": 0,
+            "attempts": [],
+            "capabilityState": "not_attempted",
+            "probeSafety": {
+              "loopbackOnly": true,
+              "credentialAccess": false,
+              "authorizationHeaderSent": false,
+              "authenticatedRoutesRead": false,
+              "serviceStarted": false,
+              "timeoutSeconds": 0.8,
+              "sources": []
+            }
+          },
+          "summary": "No safe loopback service endpoint was discovered from allowlisted local sources.",
+          "staleAfterSeconds": 300,
+          "links": [
+            {
+              "label": "Repo path",
+              "href": "$HAPA_DESKTOP_ROOT/hapa-chat-app"
+            }
+          ]
+        }
+      ],
+      "readOnlyDuties": [
+        {
+          "id": "repo-status-check",
+          "label": "Repo status check",
+          "status": "passed",
+          "truthStatus": "live_observation",
+          "commandSafety": "read_only",
+          "lastRunAt": "2026-05-30T21:11:22Z",
+          "source": "local git command",
+          "summary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits.",
+          "outputSummary": "main / cf25c65a0adb / 2 status lines",
+          "signals": [
+            "git-working-tree-current"
+          ],
+          "output": {
+            "repoPath": "$HAPA_DESKTOP_ROOT/hapa-chat-app",
+            "exists": true,
+            "isGitWorkTree": true,
+            "branch": "main",
+            "commit": "cf25c65a0adb",
+            "dirtyCount": 2,
+            "statusHash": "c5097b7c69ec127a",
+            "statusSample": [
+              "M .gitignore",
+              "?? SECURITY.md"
+            ]
+          }
+        },
+        {
+          "id": "service-health",
+          "label": "Service health and capabilities",
+          "status": "unknown",
+          "truthStatus": "unknown",
+          "commandSafety": "read_only",
+          "lastRunAt": "2026-05-30T21:11:22Z",
+          "source": "allowlisted loopback GET /health and unauthenticated capabilities",
+          "summary": "No safe loopback service endpoint was discovered from allowlisted local sources.",
+          "outputSummary": "unknown_no_candidate; capabilities=not_attempted; credentialAccess=false",
+          "signals": [
+            "service-endpoint-observation"
+          ],
+          "output": {
+            "overall": "unknown_no_candidate",
+            "baseUrl": null,
+            "candidateCount": 0,
+            "attempts": [],
+            "capabilityState": "not_attempted",
+            "probeSafety": {
+              "loopbackOnly": true,
+              "credentialAccess": false,
+              "authorizationHeaderSent": false,
+              "authenticatedRoutesRead": false,
+              "serviceStarted": false,
+              "timeoutSeconds": 0.8,
+              "sources": []
+            }
+          }
+        }
+      ],
+      "deltas": [
+        {
+          "field": "branch",
+          "manifestValue": "main",
+          "runtimeValue": "main",
+          "truthStatus": "live_observation",
+          "summary": "Runtime value matches the manifest baseline."
+        },
+        {
+          "field": "commit",
+          "manifestValue": "cf25c65a0adb",
+          "runtimeValue": "cf25c65a0adb",
+          "truthStatus": "live_observation",
+          "summary": "Runtime value matches the manifest baseline."
+        },
+        {
+          "field": "dirtyCount",
+          "manifestValue": 2,
+          "runtimeValue": 2,
+          "truthStatus": "live_observation",
+          "summary": "Runtime value matches the manifest baseline."
+        }
+      ]
+    },
+    {
+      "id": "hapa-janus-world-node",
+      "displayName": "hapa-janus-world-node",
+      "staticRef": {
+        "manifestNodeId": "hapa-janus-world-node",
+        "repoPath": "$HAPA_DESKTOP_ROOT/hapa-janus-world-node",
+        "branchAtManifest": "main",
+        "commitAtManifest": "5332a50cf863",
+        "manifestStatus": "active_prototype",
+        "manifestRepoHealthState": "dirty_watch",
+        "manifestDirtyCount": 2,
+        "manifestShipClass": "World Truth Kernel",
+        "manifestNodeType": "World/Event Kernel",
+        "manifestRarity": "Epic"
+      },
+      "liveState": {
+        "overall": "observed_ok",
+        "truthStatus": "live_observation",
+        "confidence": "high",
+        "lastObservedAt": "2026-05-30T21:11:22Z",
+        "summary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits."
+      },
+      "refreshStatus": {
+        "policyId": "runtime-git-readonly-refresh-v1",
+        "observedAt": "2026-05-30T21:11:22Z",
+        "nextRefreshAfter": "2026-05-30T21:26:22Z",
+        "staleAt": "2026-05-30T21:41:22Z",
+        "staleAfterSeconds": 1800,
+        "freshness": "fresh",
+        "commandSafety": "read_only",
+        "lastRefreshCommand": "git branch --show-current; git rev-parse --short=12 HEAD; git status --short",
+        "summary": "Fresh read-only observation generated at 2026-05-30T21:11:22Z; stale after 1800 seconds unless refreshed."
+      },
+      "signals": [
+        {
+          "id": "manifest-repo-health",
+          "kind": "repo",
+          "truthStatus": "static_manifest",
+          "observedAt": "",
+          "source": "fleet_manifest.json",
+          "severity": 1,
+          "value": {
+            "state": "dirty_watch",
+            "dirtyCount": 2
+          },
+          "summary": "Small dirty working tree; safe to inspect, needs owner review before edits.",
+          "staleAfterSeconds": 1,
+          "links": [
+            {
+              "label": "Repo path",
+              "href": "$HAPA_DESKTOP_ROOT/hapa-janus-world-node"
+            }
+          ]
+        },
+        {
+          "id": "git-working-tree-current",
+          "kind": "repo",
+          "truthStatus": "live_observation",
+          "observedAt": "2026-05-30T21:11:22Z",
+          "source": "git -C $HAPA_DESKTOP_ROOT/hapa-janus-world-node branch --show-current; rev-parse --short=12 HEAD; status --short | wc -l",
+          "severity": 1,
+          "value": {
+            "repoPath": "$HAPA_DESKTOP_ROOT/hapa-janus-world-node",
+            "exists": true,
+            "isGitWorkTree": true,
+            "branch": "main",
+            "commit": "5332a50cf863",
+            "dirtyCount": 2,
+            "statusHash": "c5097b7c69ec127a",
+            "statusSample": [
+              "M .gitignore",
+              "?? SECURITY.md"
+            ]
+          },
+          "summary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits.",
+          "staleAfterSeconds": 900,
+          "links": [
+            {
+              "label": "Repo path",
+              "href": "$HAPA_DESKTOP_ROOT/hapa-janus-world-node"
+            }
+          ]
+        },
+        {
+          "id": "service-endpoint-observation",
+          "kind": "service",
+          "truthStatus": "live_observation",
+          "observedAt": "2026-05-30T21:11:22Z",
+          "source": "allowlisted loopback /health and capabilities probe",
+          "severity": 2,
+          "value": {
+            "overall": "offline_or_unreachable",
+            "baseUrl": "http://127.0.0.1:8741",
+            "candidateCount": 1,
+            "attempts": [
+              {
+                "baseUrl": "http://127.0.0.1:8741",
+                "source": "$HAPA_DESKTOP_ROOT/hapa-janus-world-node/hapa_janus_world_node/config.py default host/port",
+                "health": {
+                  "endpoint": "/health",
+                  "url": "http://127.0.0.1:8741/health",
+                  "attempted": true,
+                  "state": "offline_or_unreachable",
+                  "statusCode": null,
+                  "ok": false,
+                  "summary": "Endpoint unreachable without starting services: URLError."
+                },
+                "capabilities": [],
+                "capabilityState": "not_attempted"
+              }
+            ],
+            "capabilityState": "not_attempted",
+            "probeSafety": {
+              "loopbackOnly": true,
+              "credentialAccess": false,
+              "authorizationHeaderSent": false,
+              "authenticatedRoutesRead": false,
+              "serviceStarted": false,
+              "timeoutSeconds": 0.8,
+              "sources": [
+                "$HAPA_DESKTOP_ROOT/hapa-janus-world-node/hapa_janus_world_node/config.py default host/port"
+              ]
+            }
+          },
+          "summary": "Safe loopback endpoint http://127.0.0.1:8741 is offline or unreachable; no service was started.",
+          "staleAfterSeconds": 300,
+          "links": [
+            {
+              "label": "Repo path",
+              "href": "$HAPA_DESKTOP_ROOT/hapa-janus-world-node"
+            }
+          ]
+        }
+      ],
+      "readOnlyDuties": [
+        {
+          "id": "repo-status-check",
+          "label": "Repo status check",
+          "status": "passed",
+          "truthStatus": "live_observation",
+          "commandSafety": "read_only",
+          "lastRunAt": "2026-05-30T21:11:22Z",
+          "source": "local git command",
+          "summary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits.",
+          "outputSummary": "main / 5332a50cf863 / 2 status lines",
+          "signals": [
+            "git-working-tree-current"
+          ],
+          "output": {
+            "repoPath": "$HAPA_DESKTOP_ROOT/hapa-janus-world-node",
+            "exists": true,
+            "isGitWorkTree": true,
+            "branch": "main",
+            "commit": "5332a50cf863",
+            "dirtyCount": 2,
+            "statusHash": "c5097b7c69ec127a",
+            "statusSample": [
+              "M .gitignore",
+              "?? SECURITY.md"
+            ]
+          }
+        },
+        {
+          "id": "service-health",
+          "label": "Service health and capabilities",
+          "status": "failed",
+          "truthStatus": "live_observation",
+          "commandSafety": "read_only",
+          "lastRunAt": "2026-05-30T21:11:22Z",
+          "source": "allowlisted loopback GET /health and unauthenticated capabilities",
+          "summary": "Safe loopback endpoint http://127.0.0.1:8741 is offline or unreachable; no service was started.",
+          "outputSummary": "offline_or_unreachable; capabilities=not_attempted; credentialAccess=false",
+          "signals": [
+            "service-endpoint-observation"
+          ],
+          "output": {
+            "overall": "offline_or_unreachable",
+            "baseUrl": "http://127.0.0.1:8741",
+            "candidateCount": 1,
+            "attempts": [
+              {
+                "baseUrl": "http://127.0.0.1:8741",
+                "source": "$HAPA_DESKTOP_ROOT/hapa-janus-world-node/hapa_janus_world_node/config.py default host/port",
+                "health": {
+                  "endpoint": "/health",
+                  "url": "http://127.0.0.1:8741/health",
+                  "attempted": true,
+                  "state": "offline_or_unreachable",
+                  "statusCode": null,
+                  "ok": false,
+                  "summary": "Endpoint unreachable without starting services: URLError."
+                },
+                "capabilities": [],
+                "capabilityState": "not_attempted"
+              }
+            ],
+            "capabilityState": "not_attempted",
+            "probeSafety": {
+              "loopbackOnly": true,
+              "credentialAccess": false,
+              "authorizationHeaderSent": false,
+              "authenticatedRoutesRead": false,
+              "serviceStarted": false,
+              "timeoutSeconds": 0.8,
+              "sources": [
+                "$HAPA_DESKTOP_ROOT/hapa-janus-world-node/hapa_janus_world_node/config.py default host/port"
+              ]
+            }
+          }
+        }
+      ],
+      "deltas": [
+        {
+          "field": "branch",
+          "manifestValue": "main",
+          "runtimeValue": "main",
+          "truthStatus": "live_observation",
+          "summary": "Runtime value matches the manifest baseline."
+        },
+        {
+          "field": "commit",
+          "manifestValue": "5332a50cf863",
+          "runtimeValue": "5332a50cf863",
+          "truthStatus": "live_observation",
+          "summary": "Runtime value matches the manifest baseline."
+        },
+        {
+          "field": "dirtyCount",
+          "manifestValue": 2,
+          "runtimeValue": 2,
+          "truthStatus": "live_observation",
+          "summary": "Runtime value matches the manifest baseline."
+        }
+      ]
+    },
+    {
+      "id": "hapa-lance-node",
+      "displayName": "hapa-lance-node",
+      "staticRef": {
+        "manifestNodeId": "hapa-lance-node",
+        "repoPath": "$HAPA_DESKTOP_ROOT/hapa-lance-node",
+        "branchAtManifest": "main",
+        "commitAtManifest": "7841be15e2ea",
+        "manifestStatus": "active",
+        "manifestRepoHealthState": "clean",
+        "manifestDirtyCount": 0,
+        "manifestShipClass": "Sensor Archive Lance",
+        "manifestNodeType": "Archive/Wiki/Search",
+        "manifestRarity": "Epic"
+      },
+      "liveState": {
+        "overall": "observed_ok",
+        "truthStatus": "live_observation",
+        "confidence": "high",
+        "lastObservedAt": "2026-05-30T21:11:22Z",
+        "summary": "Current git observation: work tree is clean."
+      },
+      "refreshStatus": {
+        "policyId": "runtime-git-readonly-refresh-v1",
+        "observedAt": "2026-05-30T21:11:22Z",
+        "nextRefreshAfter": "2026-05-30T21:26:22Z",
+        "staleAt": "2026-05-30T21:41:22Z",
+        "staleAfterSeconds": 1800,
+        "freshness": "fresh",
+        "commandSafety": "read_only",
+        "lastRefreshCommand": "git branch --show-current; git rev-parse --short=12 HEAD; git status --short",
+        "summary": "Fresh read-only observation generated at 2026-05-30T21:11:22Z; stale after 1800 seconds unless refreshed."
+      },
+      "signals": [
+        {
+          "id": "manifest-repo-health",
+          "kind": "repo",
+          "truthStatus": "static_manifest",
+          "observedAt": "",
+          "source": "fleet_manifest.json",
+          "severity": 0,
+          "value": {
+            "state": "clean",
+            "dirtyCount": 0
+          },
+          "summary": "Git work tree is clean.",
+          "staleAfterSeconds": 1,
+          "links": [
+            {
+              "label": "Repo path",
+              "href": "$HAPA_DESKTOP_ROOT/hapa-lance-node"
+            }
+          ]
+        },
+        {
+          "id": "git-working-tree-current",
+          "kind": "repo",
+          "truthStatus": "live_observation",
+          "observedAt": "2026-05-30T21:11:22Z",
+          "source": "git -C $HAPA_DESKTOP_ROOT/hapa-lance-node branch --show-current; rev-parse --short=12 HEAD; status --short | wc -l",
+          "severity": 0,
+          "value": {
+            "repoPath": "$HAPA_DESKTOP_ROOT/hapa-lance-node",
+            "exists": true,
+            "isGitWorkTree": true,
+            "branch": "main",
+            "commit": "7841be15e2ea",
+            "dirtyCount": 0,
+            "statusHash": "e3b0c44298fc1c14",
+            "statusSample": []
+          },
+          "summary": "Current git observation: work tree is clean.",
+          "staleAfterSeconds": 900,
+          "links": [
+            {
+              "label": "Repo path",
+              "href": "$HAPA_DESKTOP_ROOT/hapa-lance-node"
+            }
+          ]
+        },
+        {
+          "id": "service-endpoint-observation",
+          "kind": "service",
+          "truthStatus": "unknown",
+          "observedAt": "2026-05-30T21:11:22Z",
+          "source": "allowlisted loopback /health and capabilities probe",
+          "severity": 1,
+          "value": {
+            "overall": "unknown_no_candidate",
+            "baseUrl": null,
+            "candidateCount": 0,
+            "attempts": [],
+            "capabilityState": "not_attempted",
+            "probeSafety": {
+              "loopbackOnly": true,
+              "credentialAccess": false,
+              "authorizationHeaderSent": false,
+              "authenticatedRoutesRead": false,
+              "serviceStarted": false,
+              "timeoutSeconds": 0.8,
+              "sources": []
+            }
+          },
+          "summary": "No safe loopback service endpoint was discovered from allowlisted local sources.",
+          "staleAfterSeconds": 300,
+          "links": [
+            {
+              "label": "Repo path",
+              "href": "$HAPA_DESKTOP_ROOT/hapa-lance-node"
+            }
+          ]
+        }
+      ],
+      "readOnlyDuties": [
+        {
+          "id": "repo-status-check",
+          "label": "Repo status check",
+          "status": "passed",
+          "truthStatus": "live_observation",
+          "commandSafety": "read_only",
+          "lastRunAt": "2026-05-30T21:11:22Z",
+          "source": "local git command",
+          "summary": "Current git observation: work tree is clean.",
+          "outputSummary": "main / 7841be15e2ea / 0 status lines",
+          "signals": [
+            "git-working-tree-current"
+          ],
+          "output": {
+            "repoPath": "$HAPA_DESKTOP_ROOT/hapa-lance-node",
+            "exists": true,
+            "isGitWorkTree": true,
+            "branch": "main",
+            "commit": "7841be15e2ea",
+            "dirtyCount": 0,
+            "statusHash": "e3b0c44298fc1c14",
+            "statusSample": []
+          }
+        },
+        {
+          "id": "service-health",
+          "label": "Service health and capabilities",
+          "status": "unknown",
+          "truthStatus": "unknown",
+          "commandSafety": "read_only",
+          "lastRunAt": "2026-05-30T21:11:22Z",
+          "source": "allowlisted loopback GET /health and unauthenticated capabilities",
+          "summary": "No safe loopback service endpoint was discovered from allowlisted local sources.",
+          "outputSummary": "unknown_no_candidate; capabilities=not_attempted; credentialAccess=false",
+          "signals": [
+            "service-endpoint-observation"
+          ],
+          "output": {
+            "overall": "unknown_no_candidate",
+            "baseUrl": null,
+            "candidateCount": 0,
+            "attempts": [],
+            "capabilityState": "not_attempted",
+            "probeSafety": {
+              "loopbackOnly": true,
+              "credentialAccess": false,
+              "authorizationHeaderSent": false,
+              "authenticatedRoutesRead": false,
+              "serviceStarted": false,
+              "timeoutSeconds": 0.8,
+              "sources": []
+            }
+          }
+        }
+      ],
+      "deltas": [
+        {
+          "field": "branch",
+          "manifestValue": "main",
+          "runtimeValue": "main",
+          "truthStatus": "live_observation",
+          "summary": "Runtime value matches the manifest baseline."
+        },
+        {
+          "field": "commit",
+          "manifestValue": "7841be15e2ea",
+          "runtimeValue": "7841be15e2ea",
+          "truthStatus": "live_observation",
+          "summary": "Runtime value matches the manifest baseline."
+        },
+        {
+          "field": "dirtyCount",
+          "manifestValue": 0,
+          "runtimeValue": 0,
+          "truthStatus": "live_observation",
+          "summary": "Runtime value matches the manifest baseline."
+        }
+      ]
+    }
+  ],
+  "runtimeStateHash": "6885c8deab06253b"
+}

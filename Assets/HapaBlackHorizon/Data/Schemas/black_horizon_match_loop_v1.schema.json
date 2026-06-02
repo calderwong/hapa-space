@@ -1,0 +1,134 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hapa.local/schemas/black-horizon/black_horizon_match_loop_v1.schema.json",
+  "title": "Hapa Black Horizon Match Loop V1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "matchId",
+    "truthStatus",
+    "safety",
+    "source",
+    "summary",
+    "resourceLedger",
+    "stateSnapshots",
+    "availableCommands"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.match_loop.v0.1"
+    },
+    "generatedAt": {
+      "type": "string"
+    },
+    "matchId": {
+      "type": "string"
+    },
+    "truthStatus": {
+      "const": "proposal_protocol"
+    },
+    "safety": {
+      "type": "object",
+      "required": [
+        "canonFleetMutationEnabled",
+        "unitySceneMutationEnabled",
+        "repositoryMutationEnabled",
+        "serviceExecutionEnabled",
+        "credentialAccessEnabled",
+        "matchStateOnly"
+      ],
+      "properties": {
+        "canonFleetMutationEnabled": {
+          "const": false
+        },
+        "unitySceneMutationEnabled": {
+          "const": false
+        },
+        "repositoryMutationEnabled": {
+          "const": false
+        },
+        "serviceExecutionEnabled": {
+          "const": false
+        },
+        "credentialAccessEnabled": {
+          "const": false
+        },
+        "matchStateOnly": {
+          "const": true
+        }
+      },
+      "additionalProperties": false
+    },
+    "source": {
+      "type": "object"
+    },
+    "summary": {
+      "type": "object",
+      "required": [
+        "currentState",
+        "readableStateSummary",
+        "started",
+        "advanced",
+        "paused",
+        "ended",
+        "proposalActionCount",
+        "orbitProgressionVisible",
+        "resourceChangesVisible",
+        "canonFleetMutationEnabled"
+      ],
+      "properties": {
+        "currentState": {
+          "type": "string"
+        },
+        "readableStateSummary": {
+          "type": "string"
+        },
+        "started": {
+          "type": "boolean"
+        },
+        "advanced": {
+          "type": "boolean"
+        },
+        "paused": {
+          "type": "boolean"
+        },
+        "ended": {
+          "type": "boolean"
+        },
+        "proposalActionCount": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "orbitProgressionVisible": {
+          "const": true
+        },
+        "resourceChangesVisible": {
+          "const": true
+        },
+        "canonFleetMutationEnabled": {
+          "const": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "resourceLedger": {
+      "type": "object"
+    },
+    "stateSnapshots": {
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "type": "object"
+      }
+    },
+    "availableCommands": {
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "type": "object"
+      }
+    }
+  },
+  "additionalProperties": true
+}

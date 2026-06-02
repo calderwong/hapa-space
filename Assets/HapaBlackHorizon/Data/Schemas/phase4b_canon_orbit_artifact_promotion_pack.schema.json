@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.canon_orbit_artifact_promotion_pack.v0.1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "packId",
+    "taskId",
+    "generatedAt",
+    "truthStatus",
+    "summary",
+    "canonicalClaims",
+    "gameRules",
+    "sourceEvidence",
+    "rollback",
+    "validation",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.canon_orbit_artifact_promotion_pack.v0.1"
+    },
+    "packId": {
+      "const": "black-horizon-orbit-artifact-loop-v0.1"
+    },
+    "truthStatus": {
+      "const": "canon_game_rule_promoted_v0_1"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "canonicalClaims": {
+      "type": "array",
+      "minItems": 6
+    },
+    "gameRules": {
+      "type": "array",
+      "minItems": 6
+    },
+    "sourceEvidence": {
+      "type": "array"
+    },
+    "rollback": {
+      "type": "object"
+    },
+    "validation": {
+      "type": "object"
+    },
+    "safety": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

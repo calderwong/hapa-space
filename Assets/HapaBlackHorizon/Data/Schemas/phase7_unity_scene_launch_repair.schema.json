@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Hapa Black Horizon Phase 7 Unity Scene Launch Repair",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "summary",
+    "acceptance"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.phase7_unity_scene_launch_repair.v0.1"
+    },
+    "generatedAt": {
+      "type": "string"
+    },
+    "taskId": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "acceptance": {
+      "type": "object"
+    },
+    "blankSceneReproduction": {
+      "type": "object"
+    },
+    "buildSettings": {
+      "type": "object"
+    },
+    "checks": {
+      "type": "object"
+    },
+    "sourceFiles": {
+      "type": "array"
+    },
+    "safety": {
+      "type": "object"
+    }
+  }
+}

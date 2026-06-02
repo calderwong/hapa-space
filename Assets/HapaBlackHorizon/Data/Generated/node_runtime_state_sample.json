@@ -1,0 +1,308 @@
+{
+  "schemaVersion": "0.1.0",
+  "runtimeStateId": "black-horizon-runtime-seed-20260530T011955Z",
+  "generatedAt": "2026-05-30T01:19:55Z",
+  "source": {
+    "producer": "hapa-fleet-compiler live-state scaffold",
+    "truthRule": "Runtime state augments the static fleet manifest. Unity must display source and truthStatus for each signal and must not promote static manifest fields into live health.",
+    "collectionMode": "manual_sample",
+    "notes": [
+      "This sample is the Phase 1 seed contract, not a full live service sweep.",
+      "Signals marked live_observation came from read-only local git checks or the Unity runtime probe report.",
+      "Signals marked static_manifest were copied from fleet_manifest.json and should be presented as prior compiler state."
+    ]
+  },
+  "manifestRef": {
+    "manifestId": "black-horizon-core10-20260529",
+    "manifestHash": "3d679fc49af22c56",
+    "manifestGeneratedAt": "2026-05-29T00:00:00Z",
+    "manifestPath": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/fleet_manifest.json"
+  },
+  "nodes": [
+    {
+      "id": "hapa-dev-proto",
+      "displayName": "hapa-dev-proto",
+      "staticRef": {
+        "manifestNodeId": "hapa-dev-proto",
+        "repoPath": "$HAPA_DESKTOP_ROOT/hapa-dev-proto",
+        "branchAtManifest": "master",
+        "commitAtManifest": "a120150d8af4",
+        "manifestStatus": "active",
+        "manifestRepoHealthState": "repair_required",
+        "manifestDirtyCount": 1185,
+        "manifestShipClass": "Command Carrier",
+        "manifestNodeType": "Command/App Hub",
+        "manifestRarity": "Legendary"
+      },
+      "liveState": {
+        "overall": "observed_warn",
+        "truthStatus": "live_observation",
+        "confidence": "high",
+        "lastObservedAt": "2026-05-30T01:19:55Z",
+        "summary": "Read-only git check confirms the repo is present and still carries a large dirty working tree."
+      },
+      "signals": [
+        {
+          "id": "manifest-repo-health",
+          "kind": "repo",
+          "truthStatus": "static_manifest",
+          "observedAt": "2026-05-29T00:00:00Z",
+          "source": "fleet_manifest.json",
+          "severity": 3,
+          "value": {
+            "state": "repair_required",
+            "dirtyCount": 1185
+          },
+          "summary": "Static compiler signal: large dirty working tree at manifest generation time.",
+          "staleAfterSeconds": 1,
+          "links": [
+            {
+              "label": "Repo path",
+              "href": "$HAPA_DESKTOP_ROOT/hapa-dev-proto"
+            }
+          ]
+        },
+        {
+          "id": "git-working-tree-current",
+          "kind": "repo",
+          "truthStatus": "live_observation",
+          "observedAt": "2026-05-30T01:19:55Z",
+          "source": "git -C $HAPA_DESKTOP_ROOT/hapa-dev-proto branch --show-current; rev-parse --short=12 HEAD; status --short | wc -l",
+          "severity": 3,
+          "value": {
+            "branch": "master",
+            "commit": "a120150d8af4",
+            "dirtyCount": 1185
+          },
+          "summary": "Current git state matches the manifest baseline and remains a major coordination/repair signal.",
+          "staleAfterSeconds": 900,
+          "links": [
+            {
+              "label": "Compiler handoff",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/runtime_manifest_handoff.md"
+            }
+          ]
+        },
+        {
+          "id": "service-health-placeholder",
+          "kind": "service",
+          "truthStatus": "unknown",
+          "observedAt": "2026-05-30T01:19:55Z",
+          "source": "not-run",
+          "severity": 0,
+          "value": null,
+          "summary": "No service endpoint or process health check has been connected for this node yet.",
+          "staleAfterSeconds": 60,
+          "links": []
+        }
+      ],
+      "readOnlyDuties": [
+        {
+          "id": "repo-status-check",
+          "label": "Repo status check",
+          "status": "warning",
+          "truthStatus": "live_observation",
+          "commandSafety": "read_only",
+          "lastRunAt": "2026-05-30T01:19:55Z",
+          "source": "local git command",
+          "summary": "Repo is reachable; branch and commit match the manifest; dirty count is high.",
+          "outputSummary": "master / a120150d8af4 / 1185 status lines",
+          "signals": [
+            "git-working-tree-current"
+          ],
+          "output": {
+            "branch": "master",
+            "commit": "a120150d8af4",
+            "dirtyCount": 1185
+          }
+        },
+        {
+          "id": "dev-proto-service-health",
+          "label": "Dev proto service health",
+          "status": "not_run",
+          "truthStatus": "unknown",
+          "commandSafety": "read_only",
+          "lastRunAt": "2026-05-30T01:19:55Z",
+          "source": "planned",
+          "summary": "A real endpoint/process check should be added before the game claims the node is online.",
+          "outputSummary": "No service probe configured.",
+          "signals": [
+            "service-health-placeholder"
+          ],
+          "output": null
+        }
+      ],
+      "deltas": [
+        {
+          "field": "dirtyCount",
+          "manifestValue": 1185,
+          "runtimeValue": 1185,
+          "truthStatus": "live_observation",
+          "summary": "No dirty-count delta from the static manifest during this sample check."
+        }
+      ]
+    },
+    {
+      "id": "hapa-telemetry-node",
+      "displayName": "hapa-telemetry-node",
+      "staticRef": {
+        "manifestNodeId": "hapa-telemetry-node",
+        "repoPath": "$HAPA_DESKTOP_ROOT/hapa-telemetry-node",
+        "branchAtManifest": "main",
+        "commitAtManifest": "c1e91229dada",
+        "manifestStatus": "active",
+        "manifestRepoHealthState": "dirty_watch",
+        "manifestDirtyCount": 2,
+        "manifestShipClass": "AWACS Telemetry Picket",
+        "manifestNodeType": "Telemetry/Discovery",
+        "manifestRarity": "Rare"
+      },
+      "liveState": {
+        "overall": "observed_ok",
+        "truthStatus": "live_observation",
+        "confidence": "high",
+        "lastObservedAt": "2026-05-30T01:19:55Z",
+        "summary": "Read-only git check confirms the telemetry node is present and only lightly dirty; Unity probe also accepted the safe visual duty route."
+      },
+      "signals": [
+        {
+          "id": "manifest-repo-health",
+          "kind": "repo",
+          "truthStatus": "static_manifest",
+          "observedAt": "2026-05-29T00:00:00Z",
+          "source": "fleet_manifest.json",
+          "severity": 1,
+          "value": {
+            "state": "dirty_watch",
+            "dirtyCount": 2
+          },
+          "summary": "Static compiler signal: minor dirty watch state at manifest generation time.",
+          "staleAfterSeconds": 1,
+          "links": [
+            {
+              "label": "Repo path",
+              "href": "$HAPA_DESKTOP_ROOT/hapa-telemetry-node"
+            }
+          ]
+        },
+        {
+          "id": "git-working-tree-current",
+          "kind": "repo",
+          "truthStatus": "live_observation",
+          "observedAt": "2026-05-30T01:19:55Z",
+          "source": "git -C $HAPA_DESKTOP_ROOT/hapa-telemetry-node branch --show-current; rev-parse --short=12 HEAD; status --short | wc -l",
+          "severity": 1,
+          "value": {
+            "branch": "main",
+            "commit": "c1e91229dada",
+            "dirtyCount": 2
+          },
+          "summary": "Current git state matches the manifest baseline and remains a small dirty-watch signal.",
+          "staleAfterSeconds": 900,
+          "links": [
+            {
+              "label": "Compiler handoff",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/runtime_manifest_handoff.md"
+            }
+          ]
+        },
+        {
+          "id": "unity-safe-duty-route",
+          "kind": "manual",
+          "truthStatus": "live_observation",
+          "observedAt": "2026-05-30T01:16:40Z",
+          "source": "/tmp/hapa_black_horizon_runtime_probe.json",
+          "severity": 0,
+          "value": {
+            "safeDutyAccepted": true,
+            "nodeTelemetrySurfaces": 10,
+            "nodeControlSockets": 43
+          },
+          "summary": "Unity accepted the safe visual telemetry card path during the targeted runtime probe.",
+          "staleAfterSeconds": 3600,
+          "links": [
+            {
+              "label": "Phase 0 smoke report",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE0_SMOKE_REPORT.md"
+            }
+          ]
+        },
+        {
+          "id": "service-health-placeholder",
+          "kind": "service",
+          "truthStatus": "unknown",
+          "observedAt": "2026-05-30T01:19:55Z",
+          "source": "not-run",
+          "severity": 0,
+          "value": null,
+          "summary": "No telemetry service endpoint or process health check has been connected yet.",
+          "staleAfterSeconds": 60,
+          "links": []
+        }
+      ],
+      "readOnlyDuties": [
+        {
+          "id": "repo-status-check",
+          "label": "Repo status check",
+          "status": "passed",
+          "truthStatus": "live_observation",
+          "commandSafety": "read_only",
+          "lastRunAt": "2026-05-30T01:19:55Z",
+          "source": "local git command",
+          "summary": "Repo is reachable; branch and commit match the manifest; dirty count is low.",
+          "outputSummary": "main / c1e91229dada / 2 status lines",
+          "signals": [
+            "git-working-tree-current"
+          ],
+          "output": {
+            "branch": "main",
+            "commit": "c1e91229dada",
+            "dirtyCount": 2
+          }
+        },
+        {
+          "id": "telemetry-patrol-visual-route-check",
+          "label": "Telemetry Patrol visual route",
+          "status": "passed",
+          "truthStatus": "live_observation",
+          "commandSafety": "read_only",
+          "lastRunAt": "2026-05-30T01:16:40Z",
+          "source": "/tmp/hapa_black_horizon_runtime_probe.json",
+          "summary": "Safe visual duty route accepted. This is not a service-health check.",
+          "outputSummary": "safeDutyAccepted true; no runtime probe failures",
+          "signals": [
+            "unity-safe-duty-route"
+          ],
+          "output": {
+            "safeDutyAccepted": true,
+            "failures": []
+          }
+        },
+        {
+          "id": "telemetry-service-health",
+          "label": "Telemetry service health",
+          "status": "not_run",
+          "truthStatus": "unknown",
+          "commandSafety": "read_only",
+          "lastRunAt": "2026-05-30T01:19:55Z",
+          "source": "planned",
+          "summary": "A real read-only telemetry node endpoint or process check is not connected yet.",
+          "outputSummary": "No service probe configured.",
+          "signals": [
+            "service-health-placeholder"
+          ],
+          "output": null
+        }
+      ],
+      "deltas": [
+        {
+          "field": "dirtyCount",
+          "manifestValue": 2,
+          "runtimeValue": 2,
+          "truthStatus": "live_observation",
+          "summary": "No dirty-count delta from the static manifest during this sample check."
+        }
+      ]
+    }
+  ]
+}

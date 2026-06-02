@@ -1,0 +1,339 @@
+{
+  "schemaVersion": "hapa.black_horizon.phase5_content_capture_pipeline_alpha.v0.1",
+  "generatedAt": "2026-05-31T21:12:58Z",
+  "pipelineId": "black-horizon-phase5-content-capture-pipeline-alpha",
+  "truthStatus": "operator_alpha_content_capture_contract",
+  "producer": "hapa-fleet-compiler/generate_phase5_content_capture_pipeline_alpha.py",
+  "summary": {
+    "storyboardCardCount": 9,
+    "captureShotCount": 9,
+    "capturedArtifactCount": 1,
+    "manualChecklistShotCount": 8,
+    "truthLabelCount": {
+      "canon": 1,
+      "future": 1,
+      "generated": 1,
+      "runtime": 6
+    },
+    "privacyRuleCount": 7,
+    "blockingFailureCount": 0,
+    "boardEventCount": 1016,
+    "boardReviewCount": 33,
+    "boardBacklogCount": 6,
+    "boardInProgressCount": 0
+  },
+  "acceptance": {
+    "capturePlanIncludesUnityPhoneAndBoardViews": true,
+    "freshScreenshotOrExactHumanChecklistFiled": true,
+    "outputLabelsDistinguishRuntimeProposalFutureAuthority": true,
+    "privacySafeFramingRulesPresent": true,
+    "blockingFailures": []
+  },
+  "captureOutputs": {
+    "shortDemoVideo": {
+      "targetDurationSeconds": 75,
+      "aspectRatios": [
+        "16:9",
+        "9:16 crop-safe"
+      ],
+      "status": "checklist_ready",
+      "openingLine": "Hapa Black Horizon turns repos into ships, crews, cards, and operating proof.",
+      "closingLine": "This is Operator Alpha: playable proof, explicit authority, and rollback-aware capture."
+    },
+    "screenshotSet": {
+      "status": "partially_captured",
+      "assets": [
+        {
+          "id": "overwatch-board-agent-crew-ops",
+          "type": "screenshot",
+          "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/captures/phase5-content-capture-pipeline-alpha/overwatch-board-agent-crew-ops.png",
+          "exists": true,
+          "sha256": "cea08981d15bf611f8ddaa02c67ebe1055bb48a6555c1ca17b8aa6afc8771c49",
+          "bytes": 265841,
+          "surface": "board",
+          "truthLabel": "runtime",
+          "description": "Fresh board screenshot showing current P5 task state and Overwatch protocol context."
+        }
+      ]
+    },
+    "storyboardCards": [
+      {
+        "id": "storyboard-01",
+        "order": 1,
+        "title": "Fleet Overview And Clock",
+        "truthLabel": "runtime",
+        "truthLabelText": "Playable runtime proof",
+        "view": "Unity",
+        "captureInstruction": "Capture the visible proof cue without private terminals or credentials.",
+        "visibleProofCue": "The fleet, artifact, orbit arcs, epic clock, and generated-data HUD are visible without relying on a terminal.",
+        "fallback": "If Play Mode is unavailable, show the latest full-smoke proof and data hub counts, then mark live visual capture deferred."
+      },
+      {
+        "id": "storyboard-02",
+        "order": 2,
+        "title": "Focus A Repository Ship",
+        "truthLabel": "runtime",
+        "truthLabelText": "Playable runtime proof",
+        "view": "Unity",
+        "captureInstruction": "Capture the visible proof cue without private terminals or credentials.",
+        "visibleProofCue": "The selected ship is centered, active ship text clutter is suppressed, and node-card stats are readable.",
+        "fallback": "If labels overlap or camera drifts, cite the interior polish report and continue with the generated stat/rulebook surface."
+      },
+      {
+        "id": "storyboard-03",
+        "order": 3,
+        "title": "Enter Walkable Interior",
+        "truthLabel": "runtime",
+        "truthLabelText": "Playable runtime proof",
+        "view": "Unity",
+        "captureInstruction": "Capture the visible proof cue without private terminals or credentials.",
+        "visibleProofCue": "The player can read wayfinding and panel labels without giant telemetry text blocking the view.",
+        "fallback": "If live navigation is rough, show the generated interior contract/report and mark the moment as visual polish work."
+      },
+      {
+        "id": "storyboard-04",
+        "order": 4,
+        "title": "Use A Node Control Panel",
+        "truthLabel": "runtime",
+        "truthLabelText": "Playable runtime proof",
+        "view": "Unity",
+        "captureInstruction": "Capture the visible proof cue without private terminals or credentials.",
+        "visibleProofCue": "The panel shows selected-node state, duty proof, source or timestamp, and no mutation claim.",
+        "fallback": "Use node_runtime_state.json/operator telemetry if the live panel does not refresh."
+      },
+      {
+        "id": "storyboard-05",
+        "order": 5,
+        "title": "Phone As Card Deck And Controller",
+        "truthLabel": "runtime",
+        "truthLabelText": "Playable runtime proof",
+        "view": "Phone",
+        "captureInstruction": "Capture the visible proof cue without private terminals or credentials.",
+        "visibleProofCue": "Phone command is bounded, target-aware, and reflected by Unity or bridge acknowledgement without showing private phone surfaces.",
+        "fallback": "Use local simulator proof and preserve full physical-device proof as blocked until human artifacts are attached."
+      },
+      {
+        "id": "storyboard-06",
+        "order": 6,
+        "title": "Trigger Proposal Match Feedback",
+        "truthLabel": "generated",
+        "truthLabelText": "Generated proposal/reference",
+        "view": "Unity",
+        "captureInstruction": "Capture the visible proof cue without private terminals or credentials.",
+        "visibleProofCue": "At least one visible proposal choice changes or highlights resource/orbit feedback, and canon fleet/artifact mutation remains disabled.",
+        "fallback": "Show phase4_playable_match_loop_v3 generated data and report instead of claiming fresh live play if UI is unavailable."
+      },
+      {
+        "id": "storyboard-07",
+        "order": 7,
+        "title": "Open Overwatch Evidence",
+        "truthLabel": "runtime",
+        "truthLabelText": "Playable runtime proof",
+        "view": "Board",
+        "captureInstruction": "Capture the visible proof cue without private terminals or credentials.",
+        "visibleProofCue": "Viewer sees current board counts, P5 ready/review state, and evidence links for claims shown in Unity/phone.",
+        "fallback": "Show board smoke JSON and generated burn-down markdown if the browser board is unavailable."
+      },
+      {
+        "id": "storyboard-08",
+        "order": 8,
+        "title": "Show Authority Request Discipline",
+        "truthLabel": "future",
+        "truthLabelText": "Future authority or manual proof",
+        "view": "Board / Phone / Generated Data",
+        "captureInstruction": "Capture the visible proof cue without private terminals or credentials.",
+        "visibleProofCue": "The action is framed as controlled authority, with no raw credentials and no invisible write path.",
+        "fallback": "Use the release rollback runbook and authority ledger reports if no live operation is being demonstrated."
+      },
+      {
+        "id": "storyboard-09",
+        "order": 9,
+        "title": "Close On Operator Alpha RC0",
+        "truthLabel": "canon",
+        "truthLabelText": "Promoted canon/rule frame",
+        "view": "Unity / Board",
+        "captureInstruction": "Capture the visible proof cue without private terminals or credentials.",
+        "visibleProofCue": "The audience can repeat the thesis: Hapa repos become ships, work becomes duties, the phone is the deck, and Overwatch decides what becomes real.",
+        "fallback": "End on the burn-down markdown and name the next ready P5 cards."
+      }
+    ],
+    "captureShots": [
+      {
+        "id": "capture-board-agent-crew-ops",
+        "surface": "board",
+        "title": "Overwatch board with Agent Crew Ops and current task state",
+        "artifactPath": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/captures/phase5-content-capture-pipeline-alpha/overwatch-board-agent-crew-ops.png",
+        "truthLabel": "runtime",
+        "privacy": "local board only; no private terminal or credential capture",
+        "status": "captured"
+      },
+      {
+        "id": "capture-unity-fleet-overview",
+        "surface": "unity",
+        "title": "Operating Fleet Alpha in Black Horizon scene",
+        "artifactPath": null,
+        "truthLabel": "runtime",
+        "privacy": "Unity Game view only; crop editor/private desktop if needed",
+        "status": "manual_checklist"
+      },
+      {
+        "id": "capture-phone-second-screen",
+        "surface": "phone",
+        "title": "Phone deck orientation/card controls",
+        "artifactPath": null,
+        "truthLabel": "future",
+        "privacy": "Capture only the local Hapa phone UI and session-safe route notes",
+        "status": "manual_checklist"
+      },
+      {
+        "id": "capture-storyboard-01",
+        "surface": "Unity",
+        "title": "Fleet Overview And Clock",
+        "artifactPath": null,
+        "truthLabel": "runtime",
+        "privacy": "Capture visible proof cue only; keep terminals, credentials, and unrelated apps out of frame.",
+        "status": "manual_checklist"
+      },
+      {
+        "id": "capture-storyboard-02",
+        "surface": "Unity",
+        "title": "Focus A Repository Ship",
+        "artifactPath": null,
+        "truthLabel": "runtime",
+        "privacy": "Capture visible proof cue only; keep terminals, credentials, and unrelated apps out of frame.",
+        "status": "manual_checklist"
+      },
+      {
+        "id": "capture-storyboard-03",
+        "surface": "Unity",
+        "title": "Enter Walkable Interior",
+        "artifactPath": null,
+        "truthLabel": "runtime",
+        "privacy": "Capture visible proof cue only; keep terminals, credentials, and unrelated apps out of frame.",
+        "status": "manual_checklist"
+      },
+      {
+        "id": "capture-storyboard-04",
+        "surface": "Unity",
+        "title": "Use A Node Control Panel",
+        "artifactPath": null,
+        "truthLabel": "runtime",
+        "privacy": "Capture visible proof cue only; keep terminals, credentials, and unrelated apps out of frame.",
+        "status": "manual_checklist"
+      },
+      {
+        "id": "capture-storyboard-05",
+        "surface": "Phone",
+        "title": "Phone As Card Deck And Controller",
+        "artifactPath": null,
+        "truthLabel": "runtime",
+        "privacy": "Capture visible proof cue only; keep terminals, credentials, and unrelated apps out of frame.",
+        "status": "manual_checklist"
+      },
+      {
+        "id": "capture-storyboard-06",
+        "surface": "Unity",
+        "title": "Trigger Proposal Match Feedback",
+        "artifactPath": null,
+        "truthLabel": "generated",
+        "privacy": "Capture visible proof cue only; keep terminals, credentials, and unrelated apps out of frame.",
+        "status": "manual_checklist"
+      }
+    ]
+  },
+  "privacyAndClaimRules": [
+    "Capture Unity Game view, board UI, and phone UI only; avoid terminals, private desktop, credentials, raw tokens, inboxes, and unrelated files.",
+    "Use runtime labels for visible playable scene/control proof.",
+    "Use generated-proposal labels for cards, build variants, and unaccepted review artifacts.",
+    "Use canon labels only for promoted canon orbit/artifact rules.",
+    "Use future-authority labels for physical phone proof or live service behavior that still needs human artifact capture.",
+    "Do not imply Review Gate cards are accepted unless a human review decision exists.",
+    "Do not publish or upload externally from this pipeline without a separate human command."
+  ],
+  "boardSnapshot": {
+    "eventCount": 1016,
+    "taskCount": 123,
+    "columnCounts": {
+      "backlog": 6,
+      "blocked": 1,
+      "done": 83,
+      "review": 33
+    },
+    "phase5ReviewCards": [
+      "phase5-agent-crew-ops-console-alpha",
+      "phase5-content-capture-pipeline-alpha",
+      "phase5-live-telemetry-control-plane-alpha",
+      "phase5-playable-operator-alpha-demo-route",
+      "phase5-release-rollback-smoke-suite",
+      "phase5-review-to-release-candidate-burn-down",
+      "phase5-ship-card-deck-builder-alpha",
+      "phase5-unity-operator-alpha-scene-hardening"
+    ],
+    "phase5BacklogCards": [
+      "phase5-canon-game-loop-playtest-rules",
+      "phase5-fleet-scale-source-inventory",
+      "phase5-physical-phone-controller-alpha",
+      "phase5-stack-parity-product-audit"
+    ],
+    "phase5InProgressCards": []
+  },
+  "sourceAnchors": [
+    {
+      "label": "Operator Alpha route",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_operator_alpha_demo_route.json",
+      "purpose": "route and capture beats",
+      "exists": true,
+      "sha256": "294311cf4d18528984c45f469c399e52cc8e0dc2b8b69f9dc4c0255af924718d"
+    },
+    {
+      "label": "Unity scene hardening",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_unity_operator_alpha_scene_hardening.json",
+      "purpose": "scene/focus/interior proof",
+      "exists": true,
+      "sha256": "7233894fa6d58c0ef74857da2cc2f52ef821084dbe31a731878dd6215cc5e476"
+    },
+    {
+      "label": "Live telemetry control plane",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_live_telemetry_control_plane_alpha.json",
+      "purpose": "telemetry and authority lanes",
+      "exists": true,
+      "sha256": "ad26a166b4e5420487a49c6647a4bf2d22ac3def276c621ca63f4d48ef69054a"
+    },
+    {
+      "label": "Ship card deck builder",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_ship_card_deck_builder_alpha.json",
+      "purpose": "card/deck proof",
+      "exists": true,
+      "sha256": "19b82442d45a67b6486f522375a51f7851341d54cde4d6bc66c3baf80d15ed4b"
+    },
+    {
+      "label": "Agent crew ops console",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_agent_crew_ops_console_alpha.json",
+      "purpose": "crew/duty/replay proof",
+      "exists": true,
+      "sha256": "be23e4698bed29735ca97c09a2d1cdc860bbd4086bf05b689171b452d641b03d"
+    },
+    {
+      "label": "Release rollback smoke suite",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_release_rollback_smoke_suite.json",
+      "purpose": "rollback readiness proof",
+      "exists": true,
+      "sha256": "f091cec65ea5ba849948d018859b58b4fa36a72e482618de0cadbc381b4ceb4f"
+    },
+    {
+      "label": "Onboarding content pack",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/operator_onboarding_content_pack_v2.json",
+      "purpose": "story and facilitation source",
+      "exists": true,
+      "sha256": "b913ec66873a8c97fc1907459aca22e60afe4187b70af95db420c5c9e7e28cba"
+    },
+    {
+      "label": "Overwatch event log",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson",
+      "purpose": "append-only board evidence",
+      "exists": true,
+      "sha256": "cf17faaa2962f27fc4d345906a7bf8f71fb224e841008de26707a1d0ff7641bf"
+    }
+  ],
+  "reportHash": "ecd4b425cc402ed4"
+}

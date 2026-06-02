@@ -1,0 +1,564 @@
+{
+  "schemaVersion": "hapa.black_horizon.phase4_janus_anvil_lance_authority_request_pack.v0.1",
+  "packId": "phase4-janus-anvil-lance-authority-request-pack",
+  "generatedAt": "2026-05-31T11:41:49Z",
+  "truthStatus": "authority_request_pack_no_execution",
+  "taskId": "phase4-janus-anvil-lance-authority-request-pack",
+  "humanGrant": {
+    "grantId": "human-authorization-grant-2026-05-31",
+    "grantPath": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
+    "grantExists": true,
+    "scopeNote": "The grant permits scoped authority, but this pack only defines exact future confirmations and performs no privileged action."
+  },
+  "summary": {
+    "requestCount": 6,
+    "targetSystemCount": 3,
+    "systems": [
+      "anvil",
+      "janus",
+      "lance"
+    ],
+    "exactConfirmationPhraseCount": 6,
+    "uniqueConfirmationPhraseCount": 6,
+    "rollbackExpectationCount": 6,
+    "disabledByDefaultCount": 6,
+    "credentialedRequestCount": 5,
+    "liveCallRequestCount": 5,
+    "futureDatasetWriteRequestCount": 3,
+    "boardEvents": 939,
+    "boardReviewCards": 22,
+    "boardBacklogCards": 5,
+    "taskColumn": "review",
+    "credentialFilesRead": 0,
+    "authorizationHeadersSent": 0,
+    "liveServiceCallsMade": 0,
+    "datasetWritesMade": 0,
+    "canonPromotionsMade": 0,
+    "generatedAssetPromotionsMade": 0,
+    "rawCredentialValuesEmitted": 0,
+    "readyForReviewGate": true
+  },
+  "requestEnvelopes": [
+    {
+      "id": "janus-public-health-read-request",
+      "operationId": "authreq-4d4b460abc9f2c23",
+      "system": "janus",
+      "targetNode": "hapa-janus-world-node",
+      "targetRef": "Janus GET /health or equivalent public health endpoint",
+      "title": "Janus Public Health Read",
+      "authorityClass": "live_service_read",
+      "mode": "read_only",
+      "enabledByDefault": false,
+      "requiresReviewGate": true,
+      "exactHumanConfirmationPhrase": "AUTHORIZE BLACK HORIZON JANUS PUBLIC HEALTH READ ONLY",
+      "confirmationMatching": {
+        "type": "exact_string",
+        "caseSensitive": true,
+        "trimWhitespace": true
+      },
+      "requestPackPerformedThisRun": {
+        "credentialFilesRead": 0,
+        "authorizationHeadersSent": 0,
+        "liveServiceCallsMade": 0,
+        "datasetWritesMade": 0,
+        "canonPromotionsMade": 0,
+        "generatedAssetPromotionsMade": 0
+      },
+      "requestedAuthorityIfLaterConfirmed": {
+        "wouldReadCredentials": false,
+        "wouldMakeLiveCalls": true,
+        "wouldWriteDataset": false,
+        "wouldPromoteCanon": false,
+        "wouldPromoteGeneratedAssets": false
+      },
+      "preflightChecks": [
+        "Confirm target endpoint is loopback/local or explicitly approved.",
+        "Confirm request method is GET."
+      ],
+      "evidenceRequired": [
+        "Endpoint URL redacted if needed",
+        "HTTP status",
+        "timestamp",
+        "no Authorization header proof"
+      ],
+      "rollbackExpectation": {
+        "required": true,
+        "createdBeforeWriteIfWritePath": true,
+        "steps": [
+          "No rollback artifact is expected for a pure read; record endpoint, timestamp, and status only.",
+          "If the endpoint mutates state unexpectedly, stop and append an incident checkpoint before any follow-up."
+        ]
+      },
+      "redactionExpectation": {
+        "rawCredentialValuesEmitted": 0,
+        "authorizationHeaderValuesStored": false,
+        "storeProfileIdsOnly": true,
+        "storeResponseSamplesOnlyIfRedacted": true
+      },
+      "forbiddenClaims": [
+        "Do not claim the step ran from this request pack alone.",
+        "Do not store raw credentials, Authorization headers, private file paths, or raw private response bodies.",
+        "Do not promote canon or generated assets from Janus/Anvil/Lance evidence without a separate Review Gate card."
+      ],
+      "sourceRefs": [
+        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/janus_readonly_handshake.json",
+        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase3b_janus_anvil_lance_live_readiness_gates.json"
+      ]
+    },
+    {
+      "id": "janus-auth-state-read-request",
+      "operationId": "authreq-52820edaa0e2aeac",
+      "system": "janus",
+      "targetNode": "hapa-janus-world-node",
+      "targetRef": "Janus authenticated world-state read endpoints",
+      "title": "Janus Authenticated State Read",
+      "authorityClass": "credentialed_live_service_read",
+      "mode": "read_only",
+      "enabledByDefault": false,
+      "requiresReviewGate": true,
+      "exactHumanConfirmationPhrase": "AUTHORIZE BLACK HORIZON JANUS AUTH STATE READ ONLY",
+      "confirmationMatching": {
+        "type": "exact_string",
+        "caseSensitive": true,
+        "trimWhitespace": true
+      },
+      "requestPackPerformedThisRun": {
+        "credentialFilesRead": 0,
+        "authorizationHeadersSent": 0,
+        "liveServiceCallsMade": 0,
+        "datasetWritesMade": 0,
+        "canonPromotionsMade": 0,
+        "generatedAssetPromotionsMade": 0
+      },
+      "requestedAuthorityIfLaterConfirmed": {
+        "wouldReadCredentials": true,
+        "wouldMakeLiveCalls": true,
+        "wouldWriteDataset": false,
+        "wouldPromoteCanon": false,
+        "wouldPromoteGeneratedAssets": false
+      },
+      "preflightChecks": [
+        "Confirm credential profile id.",
+        "Confirm GET/read-only endpoint list.",
+        "Run redaction harness before storing evidence."
+      ],
+      "evidenceRequired": [
+        "credential profile id",
+        "read endpoint count",
+        "redacted response shape",
+        "raw secret emitted count 0"
+      ],
+      "rollbackExpectation": {
+        "required": true,
+        "createdBeforeWriteIfWritePath": true,
+        "steps": [
+          "No data rollback is expected for a read; preserve the credential profile id and response shape only.",
+          "If a read endpoint mutates state, halt and use Janus rollback guidance before continuing."
+        ]
+      },
+      "redactionExpectation": {
+        "rawCredentialValuesEmitted": 0,
+        "authorizationHeaderValuesStored": false,
+        "storeProfileIdsOnly": true,
+        "storeResponseSamplesOnlyIfRedacted": true
+      },
+      "forbiddenClaims": [
+        "Do not claim the step ran from this request pack alone.",
+        "Do not store raw credentials, Authorization headers, private file paths, or raw private response bodies.",
+        "Do not promote canon or generated assets from Janus/Anvil/Lance evidence without a separate Review Gate card."
+      ],
+      "sourceRefs": [
+        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/janus_readonly_handshake.json",
+        "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
+        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_secret_profile_redaction_harness.json"
+      ]
+    },
+    {
+      "id": "janus-worldstate-command-write-request",
+      "operationId": "authreq-1c31251214d16551",
+      "system": "janus",
+      "targetNode": "hapa-janus-world-node",
+      "targetRef": "Janus local world-state command, example type resource.minted",
+      "title": "Janus World-State Command Write",
+      "authorityClass": "dataset_write",
+      "mode": "live_write",
+      "enabledByDefault": false,
+      "requiresReviewGate": true,
+      "exactHumanConfirmationPhrase": "AUTHORIZE BLACK HORIZON JANUS WORLDSTATE WRITE WITH ROLLBACK",
+      "confirmationMatching": {
+        "type": "exact_string",
+        "caseSensitive": true,
+        "trimWhitespace": true
+      },
+      "requestPackPerformedThisRun": {
+        "credentialFilesRead": 0,
+        "authorizationHeadersSent": 0,
+        "liveServiceCallsMade": 0,
+        "datasetWritesMade": 0,
+        "canonPromotionsMade": 0,
+        "generatedAssetPromotionsMade": 0
+      },
+      "requestedAuthorityIfLaterConfirmed": {
+        "wouldReadCredentials": true,
+        "wouldMakeLiveCalls": false,
+        "wouldWriteDataset": true,
+        "wouldPromoteCanon": false,
+        "wouldPromoteGeneratedAssets": false
+      },
+      "preflightChecks": [
+        "Confirm target database or service state path.",
+        "Create rollback manifest before write.",
+        "Confirm command is scoped to Black Horizon proof data."
+      ],
+      "evidenceRequired": [
+        "rollback manifest",
+        "write result",
+        "readback proof",
+        "operation ledger record",
+        "redaction proof"
+      ],
+      "rollbackExpectation": {
+        "required": true,
+        "createdBeforeWriteIfWritePath": true,
+        "steps": [
+          "Create a rollback backup or compensating append-only command plan before write.",
+          "Write exactly one scoped command and read it back.",
+          "Record event id/hash, rollback manifest, credential profile id, and raw secret emitted count."
+        ]
+      },
+      "redactionExpectation": {
+        "rawCredentialValuesEmitted": 0,
+        "authorizationHeaderValuesStored": false,
+        "storeProfileIdsOnly": true,
+        "storeResponseSamplesOnlyIfRedacted": true
+      },
+      "forbiddenClaims": [
+        "Do not claim the step ran from this request pack alone.",
+        "Do not store raw credentials, Authorization headers, private file paths, or raw private response bodies.",
+        "Do not promote canon or generated assets from Janus/Anvil/Lance evidence without a separate Review Gate card."
+      ],
+      "sourceRefs": [
+        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_janus_worldstate_live_write_pilot.json",
+        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_authority_operation_ledger.json",
+        "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md"
+      ]
+    },
+    {
+      "id": "anvil-draft-evaluation-read-request",
+      "operationId": "authreq-359e34a051742f3d",
+      "system": "anvil",
+      "targetNode": "hapa-anvil-node",
+      "targetRef": "Anvil draft standard/card evaluation using generated export package",
+      "title": "Anvil Draft Card Evaluation",
+      "authorityClass": "credentialed_live_service_read",
+      "mode": "dry_run_read",
+      "enabledByDefault": false,
+      "requiresReviewGate": true,
+      "exactHumanConfirmationPhrase": "AUTHORIZE BLACK HORIZON ANVIL DRAFT EVALUATION READ ONLY",
+      "confirmationMatching": {
+        "type": "exact_string",
+        "caseSensitive": true,
+        "trimWhitespace": true
+      },
+      "requestPackPerformedThisRun": {
+        "credentialFilesRead": 0,
+        "authorizationHeadersSent": 0,
+        "liveServiceCallsMade": 0,
+        "datasetWritesMade": 0,
+        "canonPromotionsMade": 0,
+        "generatedAssetPromotionsMade": 0
+      },
+      "requestedAuthorityIfLaterConfirmed": {
+        "wouldReadCredentials": true,
+        "wouldMakeLiveCalls": true,
+        "wouldWriteDataset": false,
+        "wouldPromoteCanon": false,
+        "wouldPromoteGeneratedAssets": false
+      },
+      "preflightChecks": [
+        "Confirm generated export package hash.",
+        "Confirm evaluation route does not apply writes.",
+        "Confirm redaction harness pass."
+      ],
+      "evidenceRequired": [
+        "export manifest hash",
+        "evaluation status",
+        "gap count",
+        "raw secret emitted count 0"
+      ],
+      "rollbackExpectation": {
+        "required": true,
+        "createdBeforeWriteIfWritePath": true,
+        "steps": [
+          "No rollback artifact is expected for a read-only evaluation; store status, counts, and redacted result keys only.",
+          "If evaluation writes any card/standard rows, stop and restore Anvil from the preflight backup."
+        ]
+      },
+      "redactionExpectation": {
+        "rawCredentialValuesEmitted": 0,
+        "authorizationHeaderValuesStored": false,
+        "storeProfileIdsOnly": true,
+        "storeResponseSamplesOnlyIfRedacted": true
+      },
+      "forbiddenClaims": [
+        "Do not claim the step ran from this request pack alone.",
+        "Do not store raw credentials, Authorization headers, private file paths, or raw private response bodies.",
+        "Do not promote canon or generated assets from Janus/Anvil/Lance evidence without a separate Review Gate card."
+      ],
+      "sourceRefs": [
+        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/anvil_lance_card_export/manifest.json",
+        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_anvil_lance_live_dataset_promotion.json",
+        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_secret_profile_redaction_harness.json"
+      ]
+    },
+    {
+      "id": "anvil-draft-card-import-request",
+      "operationId": "authreq-416ac57b3dd0673a",
+      "system": "anvil",
+      "targetNode": "hapa-anvil-node",
+      "targetRef": "Anvil draft card package with 10 cards",
+      "title": "Anvil Draft Card Import",
+      "authorityClass": "dataset_write",
+      "mode": "live_write",
+      "enabledByDefault": false,
+      "requiresReviewGate": true,
+      "exactHumanConfirmationPhrase": "AUTHORIZE BLACK HORIZON ANVIL DRAFT CARD IMPORT WITH ROLLBACK",
+      "confirmationMatching": {
+        "type": "exact_string",
+        "caseSensitive": true,
+        "trimWhitespace": true
+      },
+      "requestPackPerformedThisRun": {
+        "credentialFilesRead": 0,
+        "authorizationHeadersSent": 0,
+        "liveServiceCallsMade": 0,
+        "datasetWritesMade": 0,
+        "canonPromotionsMade": 0,
+        "generatedAssetPromotionsMade": 0
+      },
+      "requestedAuthorityIfLaterConfirmed": {
+        "wouldReadCredentials": true,
+        "wouldMakeLiveCalls": true,
+        "wouldWriteDataset": true,
+        "wouldPromoteCanon": false,
+        "wouldPromoteGeneratedAssets": false
+      },
+      "preflightChecks": [
+        "Confirm target Anvil repo/database exists.",
+        "Confirm card id parity against export package.",
+        "Create rollback manifest before write."
+      ],
+      "evidenceRequired": [
+        "rollback manifest",
+        "standard id",
+        "written card ids",
+        "readback count",
+        "raw secret emitted count 0"
+      ],
+      "rollbackExpectation": {
+        "required": true,
+        "createdBeforeWriteIfWritePath": true,
+        "steps": [
+          "Backup the local Anvil dataset or database before import.",
+          "Import only the generated draft standard and draft Black Horizon cards.",
+          "Read back imported ids and preserve rollback manifest before moving to Review Gate."
+        ]
+      },
+      "redactionExpectation": {
+        "rawCredentialValuesEmitted": 0,
+        "authorizationHeaderValuesStored": false,
+        "storeProfileIdsOnly": true,
+        "storeResponseSamplesOnlyIfRedacted": true
+      },
+      "forbiddenClaims": [
+        "Do not claim the step ran from this request pack alone.",
+        "Do not store raw credentials, Authorization headers, private file paths, or raw private response bodies.",
+        "Do not promote canon or generated assets from Janus/Anvil/Lance evidence without a separate Review Gate card."
+      ],
+      "sourceRefs": [
+        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/anvil_lance_card_export/manifest.json",
+        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_anvil_lance_live_dataset_promotion.json",
+        "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md"
+      ]
+    },
+    {
+      "id": "lance-draft-dataset-import-request",
+      "operationId": "authreq-d9c927a5c4dcb006",
+      "system": "lance",
+      "targetNode": "hapa-lance-node",
+      "targetRef": "Lance draft dataset black-horizon-ship-cards-draft with 10 rows",
+      "title": "Lance Draft Dataset Import",
+      "authorityClass": "dataset_write",
+      "mode": "live_write",
+      "enabledByDefault": false,
+      "requiresReviewGate": true,
+      "exactHumanConfirmationPhrase": "AUTHORIZE BLACK HORIZON LANCE DRAFT DATASET IMPORT WITH ROLLBACK",
+      "confirmationMatching": {
+        "type": "exact_string",
+        "caseSensitive": true,
+        "trimWhitespace": true
+      },
+      "requestPackPerformedThisRun": {
+        "credentialFilesRead": 0,
+        "authorizationHeadersSent": 0,
+        "liveServiceCallsMade": 0,
+        "datasetWritesMade": 0,
+        "canonPromotionsMade": 0,
+        "generatedAssetPromotionsMade": 0
+      },
+      "requestedAuthorityIfLaterConfirmed": {
+        "wouldReadCredentials": true,
+        "wouldMakeLiveCalls": true,
+        "wouldWriteDataset": true,
+        "wouldPromoteCanon": false,
+        "wouldPromoteGeneratedAssets": false
+      },
+      "preflightChecks": [
+        "Confirm generated JSONL record count and schema.",
+        "Confirm draft dataset name.",
+        "Create rollback manifest or removal plan before write."
+      ],
+      "evidenceRequired": [
+        "rollback manifest",
+        "dataset name",
+        "row count",
+        "search match count",
+        "raw secret emitted count 0"
+      ],
+      "rollbackExpectation": {
+        "required": true,
+        "createdBeforeWriteIfWritePath": true,
+        "steps": [
+          "Backup existing Lance dataset directory if present before import.",
+          "Write only the draft `black-horizon-ship-cards-draft` dataset from generated JSONL.",
+          "Read back row count/search proof and preserve rollback manifest before Review Gate."
+        ]
+      },
+      "redactionExpectation": {
+        "rawCredentialValuesEmitted": 0,
+        "authorizationHeaderValuesStored": false,
+        "storeProfileIdsOnly": true,
+        "storeResponseSamplesOnlyIfRedacted": true
+      },
+      "forbiddenClaims": [
+        "Do not claim the step ran from this request pack alone.",
+        "Do not store raw credentials, Authorization headers, private file paths, or raw private response bodies.",
+        "Do not promote canon or generated assets from Janus/Anvil/Lance evidence without a separate Review Gate card."
+      ],
+      "sourceRefs": [
+        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/anvil_lance_card_export/manifest.json",
+        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_anvil_lance_live_dataset_promotion.json",
+        "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md"
+      ]
+    }
+  ],
+  "operatorUse": {
+    "howToUse": [
+      "Show the request pack before running any Janus/Anvil/Lance authority-crossing step.",
+      "Copy the exact phrase into Review Gate or a human-visible run note only when the human confirms that specific step.",
+      "Run the matching generator/pilot after confirmation, then append evidence and rollback links."
+    ],
+    "defaultAction": "preview_only",
+    "nextBestLiveStep": "janus-public-health-read-request"
+  },
+  "sourceAnchors": [
+    {
+      "label": "Human Authorization Grant",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
+      "exists": true,
+      "sha256": "569c076feb7634edfdde8e2b5bd51a8f4bdcec4382eab00a09f3cd104d59c325",
+      "use": "Defines allowed authority and constraints."
+    },
+    {
+      "label": "Authority Operation Ledger",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_authority_operation_ledger.json",
+      "exists": true,
+      "sha256": "0b9be7496cbfc8b0605a1435e4f5dcfb136edca1515c3814b6110667938dea31",
+      "use": "Defines required operation/evidence/rollback fields."
+    },
+    {
+      "label": "Secret Redaction Harness",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_secret_profile_redaction_harness.json",
+      "exists": true,
+      "sha256": "e8efcadb638ee948193019c839a6067823eb24014d1f6e83cd8cee39da850665",
+      "use": "Defines redaction checks and fixture proof."
+    },
+    {
+      "label": "Janus/Anvil/Lance Readiness Gates",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase3b_janus_anvil_lance_live_readiness_gates.json",
+      "exists": true,
+      "sha256": "e27c62a6c85bb74489197bbbef081b543ba25ff677f1aeeb775cef057403689d",
+      "use": "Source future-authority gates and system inventory."
+    },
+    {
+      "label": "Janus Read-Only Handshake",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/janus_readonly_handshake.json",
+      "exists": true,
+      "sha256": "d9eaf46405f6f14f45493e8e99603bc25b0248c202f023b11ab75b7145810285",
+      "use": "Source Janus read/write endpoint separation."
+    },
+    {
+      "label": "Janus Live Write Pilot",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_janus_worldstate_live_write_pilot.json",
+      "exists": true,
+      "sha256": "c1244ac8526867da3b1f69d9e5bca0796cb8ae57ca620e6bad9e4ac77670efd5",
+      "use": "Provides prior rollback/evidence example for write path."
+    },
+    {
+      "label": "Anvil/Lance Export Manifest",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/anvil_lance_card_export/manifest.json",
+      "exists": true,
+      "sha256": "8b09d796606b73eaae43f1220af89321b3293e2f129f0f26178c314317508e48",
+      "use": "Source draft card package identity and counts."
+    },
+    {
+      "label": "Anvil/Lance Live Dataset Promotion",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_anvil_lance_live_dataset_promotion.json",
+      "exists": true,
+      "sha256": "249f441f0bb96ac113c21f9c1db067cc09402cfb57f422a2943eb4ee01077a23",
+      "use": "Provides prior rollback/evidence example for dataset path."
+    },
+    {
+      "label": "Architecture Decision Records",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/black_horizon_adr_pack.json",
+      "exists": true,
+      "sha256": "d0cd131e1c73c1b30903d612e96ed850abdcefed35cf6d9a61a90e148f9e6b8b",
+      "use": "Source ownership and authority boundaries."
+    }
+  ],
+  "unityRuntimeContract": {
+    "displaySurface": "Authority request cards under the operator/datahub authority panel.",
+    "safeCommands": [
+      "PreviewAuthorityRequest",
+      "CopyConfirmationPhraseToReviewNote",
+      "OpenRollbackExpectation"
+    ],
+    "forbiddenCommands": [
+      "RunAuthorityRequest",
+      "ReadCredential",
+      "CallService",
+      "WriteDataset",
+      "PromoteCanon"
+    ],
+    "unityGeneratedDataPath": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Data/Generated/phase4_janus_anvil_lance_authority_request_pack.json"
+  },
+  "safety": {
+    "reviewAutoAcceptanceEnabled": false,
+    "repoMutationEnabled": false,
+    "serviceExecutionEnabled": false,
+    "credentialAccessEnabled": false,
+    "credentialFilesRead": 0,
+    "authorizationHeadersSent": 0,
+    "liveServiceCallsMade": 0,
+    "liveServiceWritesMade": 0,
+    "datasetWritesMade": 0,
+    "prefabWritesMade": 0,
+    "persistentSceneWritesMade": 0,
+    "canonPromotionsMade": 0,
+    "generatedAssetPromotionsMade": 0,
+    "rawCredentialValuesEmitted": 0,
+    "authorizationHeaderValuesStored": false,
+    "requestPackOnly": true,
+    "enabledByDefault": false
+  }
+}

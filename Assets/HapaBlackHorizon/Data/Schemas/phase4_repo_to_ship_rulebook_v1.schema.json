@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.phase4_repo_to_ship_rulebook.v0.1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "rulebookId",
+    "truthStatus",
+    "source",
+    "summary",
+    "deterministicRules",
+    "nodeRuleApplications",
+    "safety",
+    "acceptanceProof"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.phase4_repo_to_ship_rulebook.v0.1"
+    },
+    "truthStatus": {
+      "const": "deterministic_rulebook_review_ready"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "deterministicRules": {
+      "type": "array",
+      "minItems": 7
+    },
+    "nodeRuleApplications": {
+      "type": "array",
+      "minItems": 10
+    },
+    "safety": {
+      "type": "object"
+    },
+    "acceptanceProof": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

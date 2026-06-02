@@ -1,0 +1,244 @@
+{
+  "schemaVersion": "hapa.black_horizon.operator_onboarding_ten_minute_lore.v0.1",
+  "generatedAt": "2026-05-30T22:37:32Z",
+  "onboardingId": "operator-onboarding-ten-minute-lore-v1-29dccdec0d80d005",
+  "truthStatus": "review_ready_onboarding_proposal",
+  "summary": {
+    "segmentCount": 10,
+    "targetMinutes": 10,
+    "scriptWordCount": 781,
+    "glossaryCount": 8,
+    "sourceAnchorCount": 7,
+    "verifiedSourceAnchorCount": 7,
+    "explainsPlayableMvp": true,
+    "requiresPriorHapaLore": false,
+    "truthSeparationPresent": true,
+    "coherentStoryIncludesCardsShipsCrewPhoneGameLoop": true,
+    "usableForDemoNarration": true,
+    "usableForWikiOnboarding": true
+  },
+  "source": {
+    "producer": "hapa-fleet-compiler/generate_operator_onboarding_ten_minute_lore_v1.py",
+    "overwatchEventCount": 375,
+    "taskId": "phase2-operator-onboarding-ten-minute-lore",
+    "sourceAnchors": [
+      {
+        "id": "introduction-for-humans",
+        "label": "Introduction for Humans",
+        "path": "$HAPA_DESKTOP_ROOT/Hapa_Worldbuilding_Wiki/Canon/Introduction for Humans.md",
+        "use": "Zero-knowledge human introduction, Safety output, local-first stack, Cards, Consul, and Wontessori framing.",
+        "exists": true,
+        "sha256": "a33e0b3f20fa5cb23a53396df68a7d6ab9c0c6a3ae6e69784920dec7d3cb8bd3",
+        "truthStatus": "source_anchor_verified"
+      },
+      {
+        "id": "living-canon-map",
+        "label": "Living Canon Map",
+        "path": "$HAPA_DESKTOP_ROOT/Hapa_Worldbuilding_Wiki/Canon/Living Canon Map.md",
+        "use": "Truth-status lanes and the open question of a ten-minute understandable Hapa story.",
+        "exists": true,
+        "sha256": "793284499ab1128271bb4c43b471e78cea7706befb163766bfe2d38186f8518d",
+        "truthStatus": "source_anchor_verified"
+      },
+      {
+        "id": "world-bible",
+        "label": "World Bible",
+        "path": "$HAPA_DESKTOP_ROOT/Hapa_Worldbuilding_Wiki/Canon/World Bible.md",
+        "use": "Partnership OS, Safety, sovereign memory, Cards, Triadic Consul, Fourth Leaf, and Wizard's Game arcs.",
+        "exists": true,
+        "sha256": "2fe266584698f6286247f3951fbf384a9d5f9c536cd0c028aefe59aecd87270a",
+        "truthStatus": "source_anchor_verified"
+      },
+      {
+        "id": "repo-to-ship-world-loop",
+        "label": "Black Horizon Repo-To-Ship World Loop",
+        "path": "$HAPA_DESKTOP_ROOT/Hapa_Worldbuilding_Wiki/Operations/Flow Explainers/Black Horizon Repo-To-Ship World Loop.md",
+        "use": "Black Horizon route from repositories into ships, cards, rooms, duties, match state, and review gates.",
+        "exists": true,
+        "sha256": "4737624b84fccd03e34389d1b6a366d07011f2710a5c5076a09de6f81a78527e",
+        "truthStatus": "source_anchor_verified"
+      },
+      {
+        "id": "second-brain-operating-stack",
+        "label": "Second Brain Operating Stack",
+        "path": "$HAPA_DESKTOP_ROOT/Hapa_Worldbuilding_Wiki/Skills/Second Brain Operating Stack.md",
+        "use": "Future-agent retrieval handles for repo-to-ship world-object conversion and Overwatch orchestration.",
+        "exists": true,
+        "sha256": "447de5bee97bf03d9eefa411aebb3afdf6efcb07ce492e0abda0e5e5b6074e5a",
+        "truthStatus": "source_anchor_verified"
+      },
+      {
+        "id": "phase2-post-mortem",
+        "label": "Phase 2 post-mortem and priority refill",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE2_POST_MORTEM_AND_PRIORITY_REFILL_2026-05-30.md",
+        "use": "Current MVP state, shipped features, gaps, and refill priorities.",
+        "exists": true,
+        "sha256": "f19271fa2a4564d6258984ffeb08f7aa47c8ace134583704cf2b4501d452b68f",
+        "truthStatus": "source_anchor_verified"
+      },
+      {
+        "id": "current-next-tasks",
+        "label": "Hapa Black Horizon MVP next tasks",
+        "path": "$HAPA_COMPILER_WORKSPACE/HAPA_BLACK_HORIZON_MVP_NEXT_TASKS.md",
+        "use": "Current verified development state and review queue.",
+        "exists": true,
+        "sha256": "0166789c22c61f4990702b42b2fba0c2262609757c0f58a3784e4f293046c624",
+        "truthStatus": "source_anchor_verified"
+      }
+    ]
+  },
+  "operatorPromise": "Repos become ships, ships become cards, cards become proposals, proposals become review, and human review decides what crosses into actual authority.",
+  "segments": [
+    {
+      "minute": "0:00-1:00",
+      "title": "Open With The Plain Idea",
+      "visualCue": "Start on the full Black Horizon table: two black holes, two stations, the artifact, and the fleet.",
+      "runtimeFact": "The current demo spawns ten repository-derived ships in a Unity scene with orbit clock, stations, artifact, panels, and review-safe generated data.",
+      "storyFrame": "Black Horizon is a table where a software ecosystem becomes a fleet you can see, touch, and reason about.",
+      "narration": "Black Horizon is a prototype for understanding Hapa by playing with it. Instead of asking a person to read fifty repositories and a stack of lore notes, we turn the ecosystem into a space table. Every ship represents a Hapa node. Every card represents a piece of memory, work, capability, or story. The goal is simple: make a complicated local-first system visible enough that a human can make good decisions with AI agents without losing track of what is real."
+    },
+    {
+      "minute": "1:00-2:00",
+      "title": "Explain Hapa Without The Fog",
+      "visualCue": "Focus one ship, show its node card, then show the source/provenance labels.",
+      "runtimeFact": "Node cards already show repo-derived identity, stat profiles, runtime observations, and provenance labels.",
+      "storyFrame": "Hapa is the Partnership OS: tools, memory, agents, and people organized around Safety, Love, Truth, and Conviction.",
+      "narration": "For a new operator, Hapa means a local-first workspace where memory is owned by the person, not by a distant service. Its north star is Safety: the condition where you can remember, build, repair, and collaborate without the system quietly rewriting the past. The three operating values are Love, Truth, and Conviction. In product language, that means care for the operator, evidence for every claim, and clear boundaries before anything important changes."
+    },
+    {
+      "minute": "2:00-3:00",
+      "title": "Nodes Become Ships",
+      "visualCue": "Cycle through a few fleet ships and call out dev, telemetry, Janus, Anvil, Lance, and wiki roles.",
+      "runtimeFact": "The fleet compiler turns local repositories into ship definitions, stats, draft cards, rooms, panels, and crew/duty context.",
+      "storyFrame": "A repository is not just code. In this world, it is a craft with maintenance needs, rooms, abilities, and a crew.",
+      "narration": "A Hapa node is a repository or service surface with a job. Dev Proto is the flagship workbench. Telemetry watches health. Janus is the world-state kernel. Anvil and Lance prepare cards and retrieval. The wiki is the canon archive. Black Horizon gives each node a ship identity so people can understand dependencies at a glance. A heavy archive becomes an archive ship. A media node becomes a carrier. A proof harness becomes a tribunal. The metaphor is useful because it makes maintenance visible."
+    },
+    {
+      "minute": "3:00-4:00",
+      "title": "Cards Are The Interface",
+      "visualCue": "Show a Hapa Card, then show proposal cards, build cards, and the review console.",
+      "runtimeFact": "Draft ship cards, match proposal cards, build recipe cards, and Anvil/Lance export staging already exist as generated review data.",
+      "storyFrame": "Cards are memory, quest, artifact, and interface at the same time.",
+      "narration": "Cards are how the world becomes handleable. A card can point to a ship, a room, a duty, a source note, a generated asset, or a proposal. The important rule is that cards preserve provenance. A card should tell you where it came from, what it can do, and what it is not allowed to do yet. That is why the build cards here can assemble ghost previews and dry-run proposed changes, but they do not silently save prefabs or change repositories."
+    },
+    {
+      "minute": "4:00-5:00",
+      "title": "Rooms, Crew, And Duties",
+      "visualCue": "Enter a walkable ship interior and point at panels, sockets, room labels, and crew duty replay.",
+      "runtimeFact": "The demo has walkable interiors, room panels, wayfinding markers, crew slots, duty records, and visual-only replay records.",
+      "storyFrame": "A workflow can live inside a ship as a room with control panels, crew roles, and scheduled duties.",
+      "narration": "Inside a ship, rooms explain what the node actually does. A telemetry ship has sensor rooms. A dev station has coordination rooms. A wiki archive has memory rooms. Crew can include humans, avatars, agents, cron jobs, and placeholders, but the demo keeps their authority disabled unless a human explicitly grants it. This gives us a way to replay project history as activity in the world without pretending that a visualization is the same thing as permission."
+    },
+    {
+      "minute": "5:00-6:00",
+      "title": "The Orbit Is The Project Clock",
+      "visualCue": "Show the two black holes, station orbit arcs, epic clock ticks, and artifact claim markers.",
+      "runtimeFact": "The scene includes two black holes, two stations, a central artifact, orbit arcs, an epic clock, claim markers, and data-backed progress.",
+      "storyFrame": "Instead of treating progress only as calendar time, the project moves through orbit phases and review pressure.",
+      "narration": "The table has two black holes and two stations fighting over an artifact. That is the game version of project pressure: discovery, proof, build work, review, and promotion. The orbit clock is not a deadline. It is a projection of the board. Done work moves the clock. Review and backlog add mass. Blockers add drag. This lets the operator feel the state of the project as a physical system instead of a flat checklist."
+    },
+    {
+      "minute": "6:00-7:00",
+      "title": "The Phone Is The Second Screen",
+      "visualCue": "Show the phone deck, pairing QR/session code, orientation modes, and safe command route.",
+      "runtimeFact": "Phone deck UI, pairing QR/session code, orientation modes, motion simulator, and safe local/WebSocket command routing are implemented for review.",
+      "storyFrame": "The phone becomes a deck, controller, scanner, and personal cockpit.",
+      "narration": "The phone is meant to be the operator's personal bridge into the table. Horizontal can become strategy view. Vertical can become a deck of cards or an avatar view. Turning the phone can shift the control intent. Right now the prototype proves the safe route: commands carry provenance and reach the input router without gaining repo, service, credential, prefab, or scene authority. A physical phone playtest is still waiting on a real device pass."
+    },
+    {
+      "minute": "7:00-8:00",
+      "title": "Play Means Propose, Not Pretend",
+      "visualCue": "Play a match proposal card, show resource changes, then pause at review.",
+      "runtimeFact": "The match loop can start, play a proposal card, advance orbit/resource state, and pause for review with canon mutation disabled.",
+      "storyFrame": "Gameplay teaches how work should move through evidence, proposal, review, and promotion.",
+      "narration": "The game loop is deliberately conservative. You can play proposal cards, merge cards into ghost builds, run a match-only artifact scan, or ask the Consul tribunal for a 2-of-3 proposal pass. But play does not equal permission. A cool animation can create a proposal. It can create a review card. It can help a human understand the next step. It cannot secretly mutate the real project."
+    },
+    {
+      "minute": "8:00-9:00",
+      "title": "Keep Truth Status Visible",
+      "visualCue": "Show labels for verified runtime, generated proposal, mythopoetic frame, and future authority.",
+      "runtimeFact": "The board, generated JSON, reports, Review Gate, and source anchors label proof and keep review cards out of done until human acceptance.",
+      "storyFrame": "Hapa can be mythic without getting sloppy about what is real.",
+      "narration": "This is the most important safety habit: every layer needs a truth label. Verified runtime means we checked it in code, generated data, Unity, browser, or the board. Proposal state means it is designed but not accepted. Mythopoetic framing means it helps humans remember and care, but it is not a runtime claim. That separation lets Hapa stay imaginative without becoming confusing. The story gives the work energy. The proof keeps the work honest."
+    },
+    {
+      "minute": "9:00-10:00",
+      "title": "Close With The Operator Promise",
+      "visualCue": "Return to the fleet view, select one ship, show its card, then show the board/review queue.",
+      "runtimeFact": "The current board is review-heavy, with completed slices awaiting explicit human acceptance through the Review Gate.",
+      "storyFrame": "Black Horizon is where players become developers and developers stay grounded in the world they are building.",
+      "narration": "The promise of Black Horizon is that a person should be able to understand the Hapa ecosystem by operating it like a living fleet. You can inspect a node as a ship, use cards to understand its abilities, walk into rooms that explain its workflows, watch crew duties replay history, and use the board to decide what becomes real next. The MVP is not finished, but the loop is visible: repos become ships, ships become cards, cards become proposals, proposals become review, and human review is what decides what crosses into actual authority."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Hapa",
+      "plainMeaning": "A local-first operating ecosystem for people, memory, agents, cards, and safe collaboration."
+    },
+    {
+      "term": "Black Horizon",
+      "plainMeaning": "The prototype game space where Hapa repositories become ships in a readable fleet."
+    },
+    {
+      "term": "Node",
+      "plainMeaning": "A repository, service, or capability surface with a job inside the Hapa ecosystem."
+    },
+    {
+      "term": "Card",
+      "plainMeaning": "A portable unit of memory, work, artifact, quest, or interface with provenance."
+    },
+    {
+      "term": "Crew",
+      "plainMeaning": "Humans, avatars, agents, scheduled duties, or placeholders represented on a ship."
+    },
+    {
+      "term": "Proposal",
+      "plainMeaning": "A safe suggested next step that can be reviewed before anything real changes."
+    },
+    {
+      "term": "Review Gate",
+      "plainMeaning": "The human decision point that records accept, revise, promote, or defer with evidence."
+    },
+    {
+      "term": "Truth status",
+      "plainMeaning": "A label that says whether something is verified runtime fact, generated proposal, story framing, or future plan."
+    }
+  ],
+  "truthSeparation": {
+    "verifiedRuntimeFacts": [
+      "Ten repository-derived ships spawn in the Black Horizon Unity scene.",
+      "The scene contains two black holes, two stations, central artifact, orbit clock, labels, rooms, panels, and generated data surfaces.",
+      "Phone, browser, WebSocket, card, builder, match, Consul, and Review Gate work is currently bounded by generated/proposal/read-only safety rules.",
+      "Review-column cards require explicit human Review Gate decisions before moving to done."
+    ],
+    "generatedProposalState": [
+      "Ship cards, build recipes, match loop, Consul mechanics, and this onboarding script are generated review artifacts.",
+      "Generated proposal state can request work, review, or narration. It cannot mutate real systems by itself."
+    ],
+    "mythopoeticFraming": [
+      "Ships, black holes, artifact contest, crew, cards, and the Partnership OS are used as memorable story frames.",
+      "The framing is valid as pedagogy and worldbuilding, not as proof of runtime authority."
+    ],
+    "notGranted": [
+      "No repository mutation.",
+      "No service execution.",
+      "No credential access.",
+      "No Unity prefab write.",
+      "No persistent Unity scene mutation.",
+      "No canon promotion.",
+      "No generated asset promotion."
+    ]
+  },
+  "scriptText": "Black Horizon is a prototype for understanding Hapa by playing with it. Instead of asking a person to read fifty repositories and a stack of lore notes, we turn the ecosystem into a space table. Every ship represents a Hapa node. Every card represents a piece of memory, work, capability, or story. The goal is simple: make a complicated local-first system visible enough that a human can make good decisions with AI agents without losing track of what is real.\n\nFor a new operator, Hapa means a local-first workspace where memory is owned by the person, not by a distant service. Its north star is Safety: the condition where you can remember, build, repair, and collaborate without the system quietly rewriting the past. The three operating values are Love, Truth, and Conviction. In product language, that means care for the operator, evidence for every claim, and clear boundaries before anything important changes.\n\nA Hapa node is a repository or service surface with a job. Dev Proto is the flagship workbench. Telemetry watches health. Janus is the world-state kernel. Anvil and Lance prepare cards and retrieval. The wiki is the canon archive. Black Horizon gives each node a ship identity so people can understand dependencies at a glance. A heavy archive becomes an archive ship. A media node becomes a carrier. A proof harness becomes a tribunal. The metaphor is useful because it makes maintenance visible.\n\nCards are how the world becomes handleable. A card can point to a ship, a room, a duty, a source note, a generated asset, or a proposal. The important rule is that cards preserve provenance. A card should tell you where it came from, what it can do, and what it is not allowed to do yet. That is why the build cards here can assemble ghost previews and dry-run proposed changes, but they do not silently save prefabs or change repositories.\n\nInside a ship, rooms explain what the node actually does. A telemetry ship has sensor rooms. A dev station has coordination rooms. A wiki archive has memory rooms. Crew can include humans, avatars, agents, cron jobs, and placeholders, but the demo keeps their authority disabled unless a human explicitly grants it. This gives us a way to replay project history as activity in the world without pretending that a visualization is the same thing as permission.\n\nThe table has two black holes and two stations fighting over an artifact. That is the game version of project pressure: discovery, proof, build work, review, and promotion. The orbit clock is not a deadline. It is a projection of the board. Done work moves the clock. Review and backlog add mass. Blockers add drag. This lets the operator feel the state of the project as a physical system instead of a flat checklist.\n\nThe phone is meant to be the operator's personal bridge into the table. Horizontal can become strategy view. Vertical can become a deck of cards or an avatar view. Turning the phone can shift the control intent. Right now the prototype proves the safe route: commands carry provenance and reach the input router without gaining repo, service, credential, prefab, or scene authority. A physical phone playtest is still waiting on a real device pass.\n\nThe game loop is deliberately conservative. You can play proposal cards, merge cards into ghost builds, run a match-only artifact scan, or ask the Consul tribunal for a 2-of-3 proposal pass. But play does not equal permission. A cool animation can create a proposal. It can create a review card. It can help a human understand the next step. It cannot secretly mutate the real project.\n\nThis is the most important safety habit: every layer needs a truth label. Verified runtime means we checked it in code, generated data, Unity, browser, or the board. Proposal state means it is designed but not accepted. Mythopoetic framing means it helps humans remember and care, but it is not a runtime claim. That separation lets Hapa stay imaginative without becoming confusing. The story gives the work energy. The proof keeps the work honest.\n\nThe promise of Black Horizon is that a person should be able to understand the Hapa ecosystem by operating it like a living fleet. You can inspect a node as a ship, use cards to understand its abilities, walk into rooms that explain its workflows, watch crew duties replay history, and use the board to decide what becomes real next. The MVP is not finished, but the loop is visible: repos become ships, ships become cards, cards become proposals, proposals become review, and human review is what decides what crosses into actual authority.",
+  "safety": {
+    "authorityExpanded": false,
+    "repositoryMutationEnabled": false,
+    "serviceExecutionEnabled": false,
+    "credentialAccessEnabled": false,
+    "unityPrefabWriteEnabled": false,
+    "unityPersistentSceneMutationEnabled": false,
+    "canonPromotionEnabled": false,
+    "generatedAssetPromotionEnabled": false,
+    "reviewGateStillRequired": true
+  }
+}

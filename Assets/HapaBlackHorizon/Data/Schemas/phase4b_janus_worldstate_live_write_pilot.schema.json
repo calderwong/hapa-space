@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.janus_worldstate_live_write_pilot.v0.1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "pilotId",
+    "generatedAt",
+    "truthStatus",
+    "taskId",
+    "summary",
+    "target",
+    "authority",
+    "command",
+    "liveWriteResult",
+    "operationRecord",
+    "rollback",
+    "validation",
+    "sourceAnchors",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.janus_worldstate_live_write_pilot.v0.1"
+    },
+    "pilotId": {
+      "type": "string"
+    },
+    "generatedAt": {
+      "type": "string"
+    },
+    "truthStatus": {
+      "const": "live_janus_worldstate_write_readback"
+    },
+    "taskId": {
+      "const": "phase4b-janus-worldstate-live-write-pilot"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "target": {
+      "type": "object"
+    },
+    "authority": {
+      "type": "object"
+    },
+    "command": {
+      "type": "object"
+    },
+    "liveWriteResult": {
+      "type": "object"
+    },
+    "operationRecord": {
+      "type": "object"
+    },
+    "rollback": {
+      "type": "object"
+    },
+    "validation": {
+      "type": "object"
+    },
+    "sourceAnchors": {
+      "type": "array"
+    },
+    "safety": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

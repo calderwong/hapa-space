@@ -1,0 +1,1902 @@
+{
+  "schemaVersion": "0.2.0",
+  "generatedAt": "2026-05-30T04:05:00Z",
+  "libraryId": "black-horizon-kit-modules-v1",
+  "assetRoot": "Assets/Creepy_Cat/3D Scifi Kit Vol 3",
+  "source": {
+    "assetPack": "Creepy Cat 3D Scifi Kit Vol 3",
+    "truthStatus": "local_asset_inventory",
+    "note": "Metadata only; vendor assets stay in place and Hapa variants should be authored under Assets/HapaBlackHorizon/Prefabs. v1 adds deterministic placement, symmetry, scale, cost, and node-role metadata for recipe preview/procedural generation."
+  },
+  "modules": [
+    {
+      "id": "ship.scout.oblivion-drone",
+      "label": "Oblivion Drone Scout Hull",
+      "category": "hull",
+      "allowedKinds": [
+        "ship"
+      ],
+      "roleTags": [
+        "telemetry",
+        "sensor",
+        "runner",
+        "scout"
+      ],
+      "canonTags": [
+        "ship",
+        "hapa",
+        "fleet",
+        "telemetry"
+      ],
+      "prefabPath": "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.06-Station Ptolemy/Spaceship/P_Oblivion_Drone_01.prefab",
+      "socketsProvided": [
+        {
+          "id": "root",
+          "accepts": [
+            "engine",
+            "sensor",
+            "interior",
+            "fx"
+          ],
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "id": "aft",
+          "accepts": [
+            "engine",
+            "fx"
+          ],
+          "transform": {
+            "position": [
+              0,
+              0,
+              -4.2
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "id": "dorsal",
+          "accepts": [
+            "sensor",
+            "fx"
+          ],
+          "transform": {
+            "position": [
+              0,
+              1.15,
+              0.6
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "id": "interior",
+          "accepts": [
+            "interior",
+            "panel"
+          ],
+          "transform": {
+            "position": [
+              0,
+              0.25,
+              0.1
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        }
+      ],
+      "cost": {
+        "energy": 2,
+        "mass": 2,
+        "complexity": 2
+      },
+      "budget": {
+        "trianglesLod0Estimate": 8500,
+        "moduleUnits": 2
+      },
+      "placement": {
+        "forwardAxis": "z+",
+        "upAxis": "y+",
+        "previewTransform": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "previewFootprint": [
+          9,
+          2.4,
+          7
+        ],
+        "socketTransformHints": [
+          {
+            "socketId": "root",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "socketId": "aft",
+            "position": [
+              0,
+              0,
+              -4.2
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "socketId": "dorsal",
+            "position": [
+              0,
+              1.15,
+              0.6
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "socketId": "interior",
+            "position": [
+              0,
+              0.25,
+              0.1
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      "symmetry": {
+        "mode": "bilateral",
+        "axis": "x",
+        "mirrorSockets": []
+      },
+      "scaleRange": {
+        "min": 0.72,
+        "default": 1,
+        "max": 1.18
+      },
+      "costBand": "light",
+      "intendedNodeRoles": [
+        "telemetry",
+        "sensor",
+        "runner",
+        "scout"
+      ],
+      "variantDestination": "Assets/HapaBlackHorizon/Prefabs/Generated/hull"
+    },
+    {
+      "id": "ship.runner.akorn",
+      "label": "Akorn Runner Hull",
+      "category": "hull",
+      "allowedKinds": [
+        "ship"
+      ],
+      "roleTags": [
+        "runner",
+        "utility",
+        "transport"
+      ],
+      "canonTags": [
+        "ship",
+        "hapa",
+        "fleet"
+      ],
+      "prefabPath": "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.05-Spaceship Akorn/Spaceship/P_Spaceship_Akorn_Mark_1.prefab",
+      "socketsProvided": [
+        {
+          "id": "root",
+          "accepts": [
+            "engine",
+            "sensor",
+            "weapon",
+            "interior",
+            "fx"
+          ],
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "id": "aft",
+          "accepts": [
+            "engine",
+            "fx"
+          ],
+          "transform": {
+            "position": [
+              0,
+              0,
+              -6.2
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "id": "wing-left",
+          "accepts": [
+            "weapon",
+            "sensor",
+            "fx"
+          ],
+          "transform": {
+            "position": [
+              -4.6,
+              0.15,
+              -0.4
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "id": "wing-right",
+          "accepts": [
+            "weapon",
+            "sensor",
+            "fx"
+          ],
+          "transform": {
+            "position": [
+              4.6,
+              0.15,
+              -0.4
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "id": "interior",
+          "accepts": [
+            "interior",
+            "panel"
+          ],
+          "transform": {
+            "position": [
+              0,
+              0.35,
+              0.4
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        }
+      ],
+      "cost": {
+        "energy": 4,
+        "mass": 4,
+        "complexity": 3
+      },
+      "budget": {
+        "trianglesLod0Estimate": 14000,
+        "moduleUnits": 3
+      },
+      "placement": {
+        "forwardAxis": "z+",
+        "upAxis": "y+",
+        "previewTransform": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "previewFootprint": [
+          15,
+          3.2,
+          11
+        ],
+        "socketTransformHints": [
+          {
+            "socketId": "root",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "socketId": "aft",
+            "position": [
+              0,
+              0,
+              -6.2
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "socketId": "wing-left",
+            "position": [
+              -4.6,
+              0.15,
+              -0.4
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "socketId": "wing-right",
+            "position": [
+              4.6,
+              0.15,
+              -0.4
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "socketId": "interior",
+            "position": [
+              0,
+              0.35,
+              0.4
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      "symmetry": {
+        "mode": "mirrored-pair",
+        "axis": "x",
+        "mirrorSockets": [
+          [
+            "wing-left",
+            "wing-right"
+          ]
+        ]
+      },
+      "scaleRange": {
+        "min": 0.72,
+        "default": 1,
+        "max": 1.28
+      },
+      "costBand": "medium",
+      "intendedNodeRoles": [
+        "runner",
+        "transport",
+        "media",
+        "utility"
+      ],
+      "variantDestination": "Assets/HapaBlackHorizon/Prefabs/Generated/hull"
+    },
+    {
+      "id": "ship.frigate.walkyrie",
+      "label": "Walkyrie Frigate Hull",
+      "category": "hull",
+      "allowedKinds": [
+        "ship"
+      ],
+      "roleTags": [
+        "frigate",
+        "defense",
+        "patrol"
+      ],
+      "canonTags": [
+        "ship",
+        "hapa",
+        "fleet",
+        "defense"
+      ],
+      "prefabPath": "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.07-Spaceship Walkyrie/Spaceship/P_Spaceship_Walkyrie_Mark_1.prefab",
+      "socketsProvided": [
+        {
+          "id": "root",
+          "accepts": [
+            "engine",
+            "sensor",
+            "weapon",
+            "interior",
+            "fx"
+          ],
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "id": "aft",
+          "accepts": [
+            "engine",
+            "fx"
+          ],
+          "transform": {
+            "position": [
+              0,
+              0,
+              -7.8
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "id": "dorsal",
+          "accepts": [
+            "sensor",
+            "weapon",
+            "fx"
+          ],
+          "transform": {
+            "position": [
+              0,
+              1.8,
+              1.2
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "id": "interior",
+          "accepts": [
+            "interior",
+            "panel"
+          ],
+          "transform": {
+            "position": [
+              0,
+              0.5,
+              0.5
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        }
+      ],
+      "cost": {
+        "energy": 5,
+        "mass": 6,
+        "complexity": 4
+      },
+      "budget": {
+        "trianglesLod0Estimate": 18000,
+        "moduleUnits": 4
+      },
+      "placement": {
+        "forwardAxis": "z+",
+        "upAxis": "y+",
+        "previewTransform": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "previewFootprint": [
+          19,
+          4.2,
+          14
+        ],
+        "socketTransformHints": [
+          {
+            "socketId": "root",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "socketId": "aft",
+            "position": [
+              0,
+              0,
+              -7.8
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "socketId": "dorsal",
+            "position": [
+              0,
+              1.8,
+              1.2
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "socketId": "interior",
+            "position": [
+              0,
+              0.5,
+              0.5
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      "symmetry": {
+        "mode": "bilateral",
+        "axis": "x",
+        "mirrorSockets": []
+      },
+      "scaleRange": {
+        "min": 0.68,
+        "default": 1,
+        "max": 1.36
+      },
+      "costBand": "heavy",
+      "intendedNodeRoles": [
+        "defense",
+        "patrol",
+        "carrier",
+        "ordnance"
+      ],
+      "variantDestination": "Assets/HapaBlackHorizon/Prefabs/Generated/hull"
+    },
+    {
+      "id": "station.core.ptolemy",
+      "label": "Ptolemy Station Core",
+      "category": "hull",
+      "allowedKinds": [
+        "station",
+        "building"
+      ],
+      "roleTags": [
+        "station",
+        "command",
+        "garden"
+      ],
+      "canonTags": [
+        "station",
+        "hapa",
+        "fleet",
+        "garden"
+      ],
+      "prefabPath": "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.06-Station Ptolemy/Spaceship/P_Station UNC Ptolemy.prefab",
+      "socketsProvided": [
+        {
+          "id": "root",
+          "accepts": [
+            "district",
+            "sensor",
+            "artifact",
+            "interior",
+            "fx"
+          ],
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "id": "ring-a",
+          "accepts": [
+            "district",
+            "sensor"
+          ],
+          "transform": {
+            "position": [
+              -8.5,
+              0.2,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "id": "ring-b",
+          "accepts": [
+            "district",
+            "artifact"
+          ],
+          "transform": {
+            "position": [
+              8.5,
+              0.2,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "id": "interior",
+          "accepts": [
+            "interior",
+            "panel"
+          ],
+          "transform": {
+            "position": [
+              0,
+              -0.8,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        }
+      ],
+      "cost": {
+        "energy": 8,
+        "mass": 10,
+        "complexity": 6
+      },
+      "budget": {
+        "trianglesLod0Estimate": 28000,
+        "moduleUnits": 6
+      },
+      "placement": {
+        "forwardAxis": "z+",
+        "upAxis": "y+",
+        "previewTransform": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "previewFootprint": [
+          28,
+          9,
+          28
+        ],
+        "socketTransformHints": [
+          {
+            "socketId": "root",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "socketId": "ring-a",
+            "position": [
+              -8.5,
+              0.2,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "socketId": "ring-b",
+            "position": [
+              8.5,
+              0.2,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "socketId": "interior",
+            "position": [
+              0,
+              -0.8,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      "symmetry": {
+        "mode": "radial",
+        "axis": "y",
+        "radialCountHint": 2
+      },
+      "scaleRange": {
+        "min": 0.65,
+        "default": 1,
+        "max": 1.6
+      },
+      "costBand": "capital",
+      "intendedNodeRoles": [
+        "station",
+        "command",
+        "garden",
+        "archive"
+      ],
+      "variantDestination": "Assets/HapaBlackHorizon/Prefabs/Generated/hull"
+    },
+    {
+      "id": "station.module.space-base",
+      "label": "Space Base Module",
+      "category": "district",
+      "allowedKinds": [
+        "station",
+        "building"
+      ],
+      "roleTags": [
+        "station",
+        "room",
+        "habitat"
+      ],
+      "canonTags": [
+        "station",
+        "hapa",
+        "garden"
+      ],
+      "prefabPath": "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.06-Station Ptolemy/Props/P_Space_Base_Module_01.prefab",
+      "socketsProvided": [
+        {
+          "id": "local-panel",
+          "accepts": [
+            "panel",
+            "sensor"
+          ],
+          "transform": {
+            "position": [
+              0,
+              0.4,
+              -2.8
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "id": "roof",
+          "accepts": [
+            "sensor",
+            "fx"
+          ],
+          "transform": {
+            "position": [
+              0,
+              2.1,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        }
+      ],
+      "cost": {
+        "energy": 2,
+        "mass": 3,
+        "complexity": 2
+      },
+      "budget": {
+        "trianglesLod0Estimate": 9000,
+        "moduleUnits": 2
+      },
+      "placement": {
+        "forwardAxis": "z+",
+        "upAxis": "y+",
+        "previewTransform": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.9,
+            0.9,
+            0.9
+          ]
+        },
+        "previewFootprint": [
+          8,
+          4,
+          8
+        ],
+        "socketTransformHints": [
+          {
+            "socketId": "local-panel",
+            "position": [
+              0,
+              0.4,
+              -2.8
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "socketId": "roof",
+            "position": [
+              0,
+              2.1,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      "symmetry": {
+        "mode": "stackable",
+        "axis": "y"
+      },
+      "scaleRange": {
+        "min": 0.55,
+        "default": 0.9,
+        "max": 1.28
+      },
+      "costBand": "medium",
+      "intendedNodeRoles": [
+        "station",
+        "room",
+        "habitat",
+        "worker"
+      ],
+      "variantDestination": "Assets/HapaBlackHorizon/Prefabs/Generated/district"
+    },
+    {
+      "id": "sensor.radar.big",
+      "label": "Big Radar Sensor",
+      "category": "sensor",
+      "allowedKinds": [
+        "ship",
+        "station",
+        "building"
+      ],
+      "roleTags": [
+        "telemetry",
+        "sensor",
+        "discovery"
+      ],
+      "canonTags": [
+        "hapa",
+        "telemetry"
+      ],
+      "prefabPath": "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Machines & Computers/P_Big_Radar_01.prefab",
+      "socketsProvided": [
+        {
+          "id": "signal",
+          "accepts": [
+            "fx"
+          ],
+          "transform": {
+            "position": [
+              0,
+              2.4,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        }
+      ],
+      "cost": {
+        "energy": 3,
+        "mass": 2,
+        "complexity": 3
+      },
+      "budget": {
+        "trianglesLod0Estimate": 6000,
+        "moduleUnits": 1
+      },
+      "placement": {
+        "forwardAxis": "z+",
+        "upAxis": "y+",
+        "previewTransform": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.72,
+            0.72,
+            0.72
+          ]
+        },
+        "previewFootprint": [
+          3.4,
+          3.8,
+          3.4
+        ],
+        "socketTransformHints": [
+          {
+            "socketId": "signal",
+            "position": [
+              0,
+              2.4,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      "symmetry": {
+        "mode": "single",
+        "axis": "y"
+      },
+      "scaleRange": {
+        "min": 0.45,
+        "default": 0.72,
+        "max": 1.1
+      },
+      "costBand": "medium",
+      "intendedNodeRoles": [
+        "telemetry",
+        "sensor",
+        "discovery",
+        "awacs"
+      ],
+      "variantDestination": "Assets/HapaBlackHorizon/Prefabs/Generated/sensor"
+    },
+    {
+      "id": "panel.console.group",
+      "label": "Console Group Panel",
+      "category": "panel",
+      "allowedKinds": [
+        "ship",
+        "station",
+        "building"
+      ],
+      "roleTags": [
+        "control",
+        "ui",
+        "room"
+      ],
+      "canonTags": [
+        "hapa",
+        "operator"
+      ],
+      "prefabPath": "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Machines & Computers/P_Console_Group_01.prefab",
+      "socketsProvided": [],
+      "cost": {
+        "energy": 1,
+        "mass": 1,
+        "complexity": 2
+      },
+      "budget": {
+        "trianglesLod0Estimate": 3500,
+        "moduleUnits": 1
+      },
+      "placement": {
+        "forwardAxis": "z+",
+        "upAxis": "y+",
+        "previewTransform": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.8,
+            0.8,
+            0.8
+          ]
+        },
+        "previewFootprint": [
+          3.4,
+          1.4,
+          2
+        ],
+        "socketTransformHints": []
+      },
+      "symmetry": {
+        "mode": "single",
+        "axis": "y"
+      },
+      "scaleRange": {
+        "min": 0.45,
+        "default": 0.8,
+        "max": 1.1
+      },
+      "costBand": "low",
+      "intendedNodeRoles": [
+        "control",
+        "operator",
+        "room",
+        "workflow"
+      ],
+      "variantDestination": "Assets/HapaBlackHorizon/Prefabs/Generated/panel"
+    },
+    {
+      "id": "engine.afterburner.small",
+      "label": "Small Afterburner",
+      "category": "engine",
+      "allowedKinds": [
+        "ship"
+      ],
+      "roleTags": [
+        "runner",
+        "thrust",
+        "motion"
+      ],
+      "canonTags": [
+        "ship",
+        "fleet"
+      ],
+      "prefabPath": "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Fx/Particle_Afterburner_Small.prefab",
+      "socketsProvided": [],
+      "cost": {
+        "energy": 2,
+        "mass": 1,
+        "complexity": 1
+      },
+      "budget": {
+        "trianglesLod0Estimate": 500,
+        "moduleUnits": 1
+      },
+      "placement": {
+        "forwardAxis": "z+",
+        "upAxis": "y+",
+        "previewTransform": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.85,
+            0.85,
+            0.85
+          ]
+        },
+        "previewFootprint": [
+          1.4,
+          1.4,
+          2.4
+        ],
+        "socketTransformHints": []
+      },
+      "symmetry": {
+        "mode": "single-or-paired",
+        "axis": "x"
+      },
+      "scaleRange": {
+        "min": 0.45,
+        "default": 0.85,
+        "max": 1.35
+      },
+      "costBand": "low",
+      "intendedNodeRoles": [
+        "runner",
+        "ship",
+        "motion",
+        "patrol"
+      ],
+      "variantDestination": "Assets/HapaBlackHorizon/Prefabs/Generated/engine"
+    },
+    {
+      "id": "weapon.big-canon",
+      "label": "Defense Cannon",
+      "category": "weapon",
+      "allowedKinds": [
+        "ship",
+        "station",
+        "building"
+      ],
+      "roleTags": [
+        "defense",
+        "ordnance"
+      ],
+      "canonTags": [
+        "hapa",
+        "defense"
+      ],
+      "prefabPath": "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Machines & Computers/P_Big_Canon_01.prefab",
+      "socketsProvided": [],
+      "cost": {
+        "energy": 5,
+        "mass": 4,
+        "complexity": 3
+      },
+      "budget": {
+        "trianglesLod0Estimate": 9000,
+        "moduleUnits": 2
+      },
+      "placement": {
+        "forwardAxis": "z+",
+        "upAxis": "y+",
+        "previewTransform": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.9,
+            0.9,
+            0.9
+          ]
+        },
+        "previewFootprint": [
+          4.6,
+          2.2,
+          6.2
+        ],
+        "socketTransformHints": []
+      },
+      "symmetry": {
+        "mode": "single-or-paired",
+        "axis": "x"
+      },
+      "scaleRange": {
+        "min": 0.45,
+        "default": 0.9,
+        "max": 1.5
+      },
+      "costBand": "high",
+      "intendedNodeRoles": [
+        "defense",
+        "ordnance",
+        "guardian"
+      ],
+      "variantDestination": "Assets/HapaBlackHorizon/Prefabs/Generated/weapon"
+    },
+    {
+      "id": "artifact.crystal.keystone",
+      "label": "Alien Keystone Crystal",
+      "category": "artifact",
+      "allowedKinds": [
+        "station",
+        "building"
+      ],
+      "roleTags": [
+        "artifact",
+        "lore",
+        "black-horizon"
+      ],
+      "canonTags": [
+        "artifact",
+        "hapa",
+        "black-horizon"
+      ],
+      "prefabPath": "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Things/P_Crystal_01.prefab",
+      "socketsProvided": [
+        {
+          "id": "halo",
+          "accepts": [
+            "fx",
+            "sensor"
+          ],
+          "transform": {
+            "position": [
+              0,
+              2.6,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        }
+      ],
+      "cost": {
+        "energy": 6,
+        "mass": 2,
+        "complexity": 5
+      },
+      "budget": {
+        "trianglesLod0Estimate": 4000,
+        "moduleUnits": 1
+      },
+      "placement": {
+        "forwardAxis": "z+",
+        "upAxis": "y+",
+        "previewTransform": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        },
+        "previewFootprint": [
+          2.6,
+          4.4,
+          2.6
+        ],
+        "socketTransformHints": [
+          {
+            "socketId": "halo",
+            "position": [
+              0,
+              2.6,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      "symmetry": {
+        "mode": "single",
+        "axis": "y"
+      },
+      "scaleRange": {
+        "min": 0.35,
+        "default": 0.7,
+        "max": 1.05
+      },
+      "costBand": "exotic",
+      "intendedNodeRoles": [
+        "artifact",
+        "lore",
+        "archive",
+        "black-horizon"
+      ],
+      "variantDestination": "Assets/HapaBlackHorizon/Prefabs/Generated/artifact"
+    },
+    {
+      "id": "fx.holo.target",
+      "label": "Holographic Target Glyph",
+      "category": "fx",
+      "allowedKinds": [
+        "ship",
+        "station",
+        "building"
+      ],
+      "roleTags": [
+        "ui",
+        "hologram",
+        "feedback"
+      ],
+      "canonTags": [
+        "hapa",
+        "operator"
+      ],
+      "prefabPath": "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.09-Spaceship Infinity_R2/Fx/P_Holo_Target_01.prefab",
+      "socketsProvided": [],
+      "cost": {
+        "energy": 1,
+        "mass": 0,
+        "complexity": 1
+      },
+      "budget": {
+        "trianglesLod0Estimate": 1000,
+        "moduleUnits": 1
+      },
+      "placement": {
+        "forwardAxis": "z+",
+        "upAxis": "y+",
+        "previewTransform": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.65,
+            0.65,
+            0.65
+          ]
+        },
+        "previewFootprint": [
+          2,
+          0.2,
+          2
+        ],
+        "socketTransformHints": []
+      },
+      "symmetry": {
+        "mode": "billboard",
+        "axis": "y"
+      },
+      "scaleRange": {
+        "min": 0.3,
+        "default": 0.65,
+        "max": 1.2
+      },
+      "costBand": "low",
+      "intendedNodeRoles": [
+        "ui",
+        "hologram",
+        "feedback",
+        "operator"
+      ],
+      "variantDestination": "Assets/HapaBlackHorizon/Prefabs/Generated/fx"
+    },
+    {
+      "id": "interior.command-center",
+      "label": "Cruiser Command Center",
+      "category": "interior",
+      "allowedKinds": [
+        "ship",
+        "station",
+        "building"
+      ],
+      "roleTags": [
+        "bridge",
+        "crew",
+        "operator"
+      ],
+      "canonTags": [
+        "hapa",
+        "operator",
+        "room"
+      ],
+      "prefabPath": "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.13-Spaceships Kit 1.0/Interiors/P_Command_Center_01.prefab",
+      "socketsProvided": [
+        {
+          "id": "console",
+          "accepts": [
+            "panel"
+          ],
+          "transform": {
+            "position": [
+              0,
+              0.65,
+              -2.8
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "id": "holo",
+          "accepts": [
+            "fx",
+            "sensor"
+          ],
+          "transform": {
+            "position": [
+              0,
+              1.25,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        }
+      ],
+      "cost": {
+        "energy": 3,
+        "mass": 4,
+        "complexity": 5
+      },
+      "budget": {
+        "trianglesLod0Estimate": 12000,
+        "moduleUnits": 3
+      },
+      "placement": {
+        "forwardAxis": "z+",
+        "upAxis": "y+",
+        "previewTransform": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "previewFootprint": [
+          9,
+          3.2,
+          9
+        ],
+        "socketTransformHints": [
+          {
+            "socketId": "console",
+            "position": [
+              0,
+              0.65,
+              -2.8
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "socketId": "holo",
+            "position": [
+              0,
+              1.25,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      "symmetry": {
+        "mode": "room-grid",
+        "axis": "z"
+      },
+      "scaleRange": {
+        "min": 0.55,
+        "default": 1,
+        "max": 1.25
+      },
+      "costBand": "high",
+      "intendedNodeRoles": [
+        "bridge",
+        "crew",
+        "operator",
+        "workflow"
+      ],
+      "variantDestination": "Assets/HapaBlackHorizon/Prefabs/Generated/interior"
+    }
+  ]
+}

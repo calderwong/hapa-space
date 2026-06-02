@@ -1,0 +1,522 @@
+{
+  "schemaVersion": "0.2.0",
+  "generatedAt": "2026-05-30T17:45:25Z",
+  "manifestRef": {
+    "manifestId": "black-horizon-core10-20260529",
+    "manifestHash": "3d679fc49af22c56",
+    "manifestPath": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/fleet_manifest.json"
+  },
+  "nodeTypePresets": [
+    {
+      "presetId": "command-app-hub-rooms-v0",
+      "nodeType": "Command/App Hub",
+      "rooms": [
+        {
+          "roomName": "Bridge",
+          "dutyHint": "App build",
+          "panels": [
+            {
+              "id": "command-static-manifest",
+              "label": "Manifest Profile",
+              "group": "static_manifest",
+              "kind": "doc",
+              "truthStatus": "verified",
+              "commandSafety": "read_only",
+              "summary": "Repo-to-ship identity, class, stats, rarity, and station role from the generated fleet manifest.",
+              "provenance": "fleet_manifest.json / compile_fleet.py / read-only projection",
+              "backing": {
+                "type": "doc",
+                "source": "fleet_manifest.json",
+                "href": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Data/Generated/fleet_manifest.json"
+              }
+            },
+            {
+              "id": "command-live-runtime",
+              "label": "Runtime Refresh",
+              "group": "live_observation",
+              "kind": "endpoint",
+              "truthStatus": "live_observation",
+              "commandSafety": "read_only",
+              "summary": "Current read-only runtime state, freshness policy, and repo observation status.",
+              "provenance": "node_runtime_state.json schema 0.2.0 / generated local observation",
+              "backing": {
+                "type": "endpoint",
+                "source": "node_runtime_state.json",
+                "href": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Data/Generated/node_runtime_state.json"
+              }
+            },
+            {
+              "id": "command-duty-roster",
+              "label": "Duty Roster",
+              "group": "duties",
+              "kind": "endpoint",
+              "truthStatus": "verified",
+              "commandSafety": "read_only",
+              "summary": "Visual-only crew slots, duties, and replay events assigned to this command hub.",
+              "provenance": "crew_duty_replay.json / visual-only authority disabled",
+              "backing": {
+                "type": "endpoint",
+                "source": "crew_duty_replay.json",
+                "href": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Data/Generated/crew_duty_replay.json"
+              }
+            },
+            {
+              "id": "command-dependency-map",
+              "label": "Fleet Links",
+              "group": "dependencies",
+              "kind": "doc",
+              "truthStatus": "inferred",
+              "commandSafety": "read_only",
+              "summary": "Shows that current node dependencies are manifest-derived and explicit; no live repo graph mutation.",
+              "provenance": "fleet manifest dependency pass / no external service scan",
+              "backing": {
+                "type": "doc",
+                "source": "fleet_manifest.json",
+                "href": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Data/Generated/fleet_manifest.json"
+              }
+            },
+            {
+              "id": "command-safety-gates",
+              "label": "Safety Gates",
+              "group": "safety",
+              "kind": "endpoint",
+              "truthStatus": "verified",
+              "commandSafety": "read_only",
+              "summary": "Promotion confirmation, dry-run, and disabled mutation gates for any future asset-producing path.",
+              "provenance": "build promotion protocol + dry-run / exact human confirmation required",
+              "backing": {
+                "type": "endpoint",
+                "source": "build_recipe_promotion_protocol.json",
+                "href": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Data/Generated/build_recipe_promotion_protocol.json"
+              }
+            }
+          ]
+        },
+        {
+          "roomName": "Card Bay",
+          "dutyHint": "Card route check",
+          "panels": [
+            {
+              "id": "command-phone-deck",
+              "label": "Phone Deck",
+              "group": "navigation",
+              "kind": "url",
+              "truthStatus": "verified",
+              "commandSafety": "read_only",
+              "summary": "Companion phone card deck bridge with orientation and proposal selection surfaces.",
+              "provenance": "hapa-phone-deck-bridge / local safe command bridge",
+              "backing": {
+                "type": "url",
+                "source": "hapa-phone-deck-bridge",
+                "href": "http://127.0.0.1:5192"
+              }
+            },
+            {
+              "id": "command-match-proposals",
+              "label": "Match Proposals",
+              "group": "proposal",
+              "kind": "endpoint",
+              "truthStatus": "verified",
+              "commandSafety": "proposal_only",
+              "summary": "Generated match proposals can become append-only Overwatch tasks; canon mutation remains disabled.",
+              "provenance": "game_match_layer.json / proposal-only match state",
+              "backing": {
+                "type": "endpoint",
+                "source": "game_match_layer.json",
+                "href": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Data/Generated/game_match_layer.json"
+              }
+            },
+            {
+              "id": "command-overwatch-board",
+              "label": "Overwatch Board",
+              "group": "navigation",
+              "kind": "url",
+              "truthStatus": "verified",
+              "commandSafety": "read_only",
+              "summary": "Project Kanban and append-only comms surface for human/agent coordination.",
+              "provenance": "hapa-overwatch-kanban / append-only event log",
+              "backing": {
+                "type": "url",
+                "source": "hapa-overwatch-kanban",
+                "href": "http://127.0.0.1:5181"
+              }
+            },
+            {
+              "id": "command-build-review",
+              "label": "Build Review",
+              "group": "safety",
+              "kind": "endpoint",
+              "truthStatus": "verified",
+              "commandSafety": "read_only",
+              "summary": "Review-only build recipes, invalid-control details, and disabled promotion state.",
+              "provenance": "build_recipe_validation_report.json / non-persistent preview evidence",
+              "backing": {
+                "type": "endpoint",
+                "source": "build_recipe_validation_report.json",
+                "href": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Data/Generated/build_recipe_validation_report.json"
+              }
+            },
+            {
+              "id": "command-card-schema",
+              "label": "Ship Cards",
+              "group": "static_manifest",
+              "kind": "endpoint",
+              "truthStatus": "verified",
+              "commandSafety": "read_only",
+              "summary": "Deterministic ship card definitions generated from the node fleet manifest.",
+              "provenance": "ship_cards_draft.json / source-card provenance",
+              "backing": {
+                "type": "endpoint",
+                "source": "ship_cards_draft.json",
+                "href": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Data/Generated/ship_cards_draft.json"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "presetId": "telemetry-discovery-rooms-v0",
+      "nodeType": "Telemetry/Discovery",
+      "rooms": [
+        {
+          "roomName": "Sensor Deck",
+          "dutyHint": "Health patrol",
+          "panels": [
+            {
+              "id": "telemetry-static-manifest",
+              "label": "Manifest Profile",
+              "group": "static_manifest",
+              "kind": "doc",
+              "truthStatus": "verified",
+              "commandSafety": "read_only",
+              "summary": "Telemetry ship identity, sensor class, rarity, and stats from the generated fleet manifest.",
+              "provenance": "fleet_manifest.json / compile_fleet.py / read-only projection",
+              "backing": {
+                "type": "doc",
+                "source": "fleet_manifest.json",
+                "href": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Data/Generated/fleet_manifest.json"
+              }
+            },
+            {
+              "id": "telemetry-runtime-state",
+              "label": "Runtime State",
+              "group": "live_observation",
+              "kind": "endpoint",
+              "truthStatus": "live_observation",
+              "commandSafety": "read_only",
+              "summary": "Generated local runtime observations, refresh status, and repo health signals.",
+              "provenance": "node_runtime_state.json schema 0.2.0 / local read-only observation",
+              "backing": {
+                "type": "endpoint",
+                "source": "node_runtime_state.json",
+                "href": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Data/Generated/node_runtime_state.json"
+              }
+            },
+            {
+              "id": "telemetry-duty-result",
+              "label": "Repo Duty",
+              "group": "duties",
+              "kind": "command",
+              "truthStatus": "live_observation",
+              "commandSafety": "read_only",
+              "summary": "Selected node duty resolves to the generated repo-status-check result without mutating the repo.",
+              "provenance": "PlayNodeDutyCard / repo-status-check / command bridge safe path",
+              "backing": {
+                "type": "command",
+                "source": "HapaInputRouter",
+                "command": "PlayNodeDutyCard:repo-status-check"
+              }
+            },
+            {
+              "id": "telemetry-board-events",
+              "label": "Board Events",
+              "group": "dependencies",
+              "kind": "task_query",
+              "truthStatus": "live_observation",
+              "commandSafety": "read_only",
+              "summary": "Recent append-only Overwatch events filtered by node, actor, type, task, and review state.",
+              "provenance": "hapa-overwatch-kanban events.ndjson / read-only filter projection",
+              "backing": {
+                "type": "task_query",
+                "source": "hapa-overwatch-kanban",
+                "href": "http://127.0.0.1:5181/v1/projects/hapa-black-horizon-mvp/state",
+                "query": "node=hapa-telemetry-node"
+              }
+            },
+            {
+              "id": "telemetry-safety-boundary",
+              "label": "Safety Boundary",
+              "group": "safety",
+              "kind": "doc",
+              "truthStatus": "verified",
+              "commandSafety": "read_only",
+              "summary": "Telemetry duties are inspection-only; no credentials, services, repositories, prefabs, or scenes are mutated.",
+              "provenance": "Overwatch protocol safety boundary / command provenance",
+              "backing": {
+                "type": "doc",
+                "source": "OVERWATCH_KANBAN_PROTOCOL.md",
+                "href": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/docs/OVERWATCH_KANBAN_PROTOCOL.md"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "presetId": "card-forge-validator-rooms-v0",
+      "nodeType": "Card/Forge/Validator",
+      "rooms": [
+        {
+          "roomName": "Forge",
+          "dutyHint": "Forge card",
+          "panels": [
+            {
+              "id": "forge-card-definition",
+              "label": "Ship Card Definition",
+              "kind": "doc",
+              "truthStatus": "placeholder",
+              "commandSafety": "proposal_only",
+              "summary": "Schema target for deterministic Hapa ship cards.",
+              "backing": {
+                "type": "doc",
+                "source": "planned ship-card-definition-schema"
+              },
+              "group": "static_manifest",
+              "provenance": "room_panel_presets v0.2 / Card/Forge/Validator / Forge / safety=proposal_only"
+            },
+            {
+              "id": "forge-validate-metadata",
+              "label": "Validate Metadata",
+              "kind": "command",
+              "truthStatus": "inferred",
+              "commandSafety": "requires_confirmation",
+              "summary": "Future validation action; currently not executable from the game.",
+              "backing": {
+                "type": "command",
+                "source": "planned",
+                "command": "validate-card-metadata"
+              },
+              "group": "safety",
+              "provenance": "room_panel_presets v0.2 / Card/Forge/Validator / Forge / safety=requires_confirmation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "presetId": "media-factory-rooms-v0",
+      "nodeType": "Media Factory",
+      "rooms": [
+        {
+          "roomName": "Launch Bay",
+          "dutyHint": "Queue image/video job",
+          "panels": [
+            {
+              "id": "media-queue-status",
+              "label": "Queue Status",
+              "kind": "placeholder",
+              "truthStatus": "unknown",
+              "commandSafety": "read_only",
+              "summary": "Reserved for a read-only media queue probe.",
+              "backing": {
+                "type": "placeholder",
+                "source": "planned"
+              },
+              "group": "placeholder",
+              "provenance": "room_panel_presets v0.2 / Media Factory / Launch Bay / safety=read_only"
+            },
+            {
+              "id": "media-artifact-folder",
+              "label": "Artifact Folder",
+              "kind": "doc",
+              "truthStatus": "inferred",
+              "commandSafety": "read_only",
+              "summary": "Links media artifacts to ship cargo metaphor.",
+              "backing": {
+                "type": "doc",
+                "source": "fleet design pass"
+              },
+              "group": "static_manifest",
+              "provenance": "room_panel_presets v0.2 / Media Factory / Launch Bay / safety=read_only"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "presetId": "trust-keys-rooms-v0",
+      "nodeType": "Trust/Keys/Crypto",
+      "rooms": [
+        {
+          "roomName": "Vault",
+          "dutyHint": "Key audit",
+          "panels": [
+            {
+              "id": "keys-redacted-inventory",
+              "label": "Redacted Inventory",
+              "kind": "placeholder",
+              "truthStatus": "unknown",
+              "commandSafety": "forbidden",
+              "summary": "Secrets are never surfaced directly inside the game view.",
+              "backing": {
+                "type": "placeholder",
+                "source": "security guardrail"
+              },
+              "group": "safety",
+              "provenance": "room_panel_presets v0.2 / Trust/Keys/Crypto / Vault / safety=forbidden"
+            },
+            {
+              "id": "keys-provider-status",
+              "label": "Provider Status",
+              "kind": "endpoint",
+              "truthStatus": "unknown",
+              "commandSafety": "read_only",
+              "summary": "Reserved for future provider readiness checks.",
+              "backing": {
+                "type": "endpoint",
+                "source": "planned"
+              },
+              "group": "static_manifest",
+              "provenance": "room_panel_presets v0.2 / Trust/Keys/Crypto / Vault / safety=read_only"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "presetId": "archive-wiki-search-rooms-v0",
+      "nodeType": "Archive/Wiki/Search",
+      "rooms": [
+        {
+          "roomName": "Archive",
+          "dutyHint": "Source provenance sweep",
+          "panels": [
+            {
+              "id": "archive-canon-docs",
+              "label": "Canon Docs",
+              "kind": "doc",
+              "truthStatus": "verified",
+              "commandSafety": "read_only",
+              "summary": "Opens source/canon documentation routes.",
+              "backing": {
+                "type": "doc",
+                "source": "hapa worldbuilding wiki"
+              },
+              "group": "static_manifest",
+              "provenance": "room_panel_presets v0.2 / Archive/Wiki/Search / Archive / safety=read_only"
+            },
+            {
+              "id": "archive-search-query",
+              "label": "Search Query",
+              "kind": "task_query",
+              "truthStatus": "placeholder",
+              "commandSafety": "read_only",
+              "summary": "Future search/retrieval panel for canon and card sources.",
+              "backing": {
+                "type": "task_query",
+                "source": "planned",
+                "query": "canon source retrieval"
+              },
+              "group": "dependencies",
+              "provenance": "room_panel_presets v0.2 / Archive/Wiki/Search / Archive / safety=read_only"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "presetId": "task-logistics-rooms-v0",
+      "nodeType": "Task/Logistics",
+      "rooms": [
+        {
+          "roomName": "Dispatch",
+          "dutyHint": "Update Kanban",
+          "panels": [
+            {
+              "id": "tasks-overwatch-query",
+              "label": "Overwatch Tasks",
+              "kind": "task_query",
+              "truthStatus": "live_observation",
+              "commandSafety": "read_only",
+              "summary": "Reads current Overwatch project task state.",
+              "backing": {
+                "type": "task_query",
+                "source": "hapa-overwatch-kanban",
+                "href": "http://127.0.0.1:5181/v1/projects/hapa-black-horizon-mvp/state"
+              },
+              "group": "dependencies",
+              "provenance": "room_panel_presets v0.2 / Task/Logistics / Dispatch / safety=read_only"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "presetId": "workroom-chat-rooms-v0",
+      "nodeType": "Workroom/Chat",
+      "rooms": [
+        {
+          "roomName": "Comms",
+          "dutyHint": "Agent visit",
+          "panels": [
+            {
+              "id": "chat-transcript-review",
+              "label": "Transcript Review",
+              "kind": "placeholder",
+              "truthStatus": "unknown",
+              "commandSafety": "read_only",
+              "summary": "Reserved for read-only transcript/source review.",
+              "backing": {
+                "type": "placeholder",
+                "source": "planned"
+              },
+              "group": "placeholder",
+              "provenance": "room_panel_presets v0.2 / Workroom/Chat / Comms / safety=read_only"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "presetId": "world-event-kernel-rooms-v0",
+      "nodeType": "World/Event Kernel",
+      "rooms": [
+        {
+          "roomName": "Event Core",
+          "dutyHint": "Append event",
+          "panels": [
+            {
+              "id": "world-event-log",
+              "label": "Event Log",
+              "kind": "automation",
+              "truthStatus": "placeholder",
+              "commandSafety": "requires_confirmation",
+              "summary": "Future append-only world event bridge. Not enabled in MVP.",
+              "backing": {
+                "type": "automation",
+                "source": "planned"
+              },
+              "group": "safety",
+              "provenance": "room_panel_presets v0.2 / World/Event Kernel / Event Core / safety=requires_confirmation"
+            },
+            {
+              "id": "world-replay",
+              "label": "Replay",
+              "kind": "placeholder",
+              "truthStatus": "unknown",
+              "commandSafety": "read_only",
+              "summary": "Reserved for replaying event snapshots in-scene.",
+              "backing": {
+                "type": "placeholder",
+                "source": "planned"
+              },
+              "group": "placeholder",
+              "provenance": "room_panel_presets v0.2 / World/Event Kernel / Event Core / safety=read_only"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

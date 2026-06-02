@@ -1,0 +1,1869 @@
+{
+  "schemaVersion": "hapa.black_horizon.interior_art_pass.v0.1",
+  "generatedAt": "2026-05-30T21:54:04Z",
+  "artPassId": "interior-art-pass-v1-834a9af8845ecbad",
+  "truthStatus": "generated_runtime_art_direction",
+  "safety": {
+    "vendorAssetMutationEnabled": false,
+    "prefabWritesEnabled": false,
+    "persistentSceneMutationEnabled": false,
+    "repositoryMutationEnabled": false,
+    "serviceExecutionEnabled": false,
+    "credentialAccessEnabled": false,
+    "generatedRuntimeOnly": true
+  },
+  "source": {
+    "producer": "hapa-fleet-compiler/generate_interior_art_pass_v1.py",
+    "fleetManifestPath": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/fleet_manifest.json",
+    "fleetManifestHash": "5b662bbf4e34afe2a388942fc80b2a5227941de520b1eaf299803d362e541c23",
+    "runtimeStatePath": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json",
+    "runtimeStateHash": "857066ec41475373a36dda4c004b83230cb68972663455249901c63eac3c8378",
+    "roomPanelPresetsPath": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/room_panel_presets.json",
+    "roomPanelPresetsHash": "7c0db60c5716bbf5233f9f6e79292e92e1af874a5100589e55381d539fd16c7f",
+    "matchLoopPath": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/black_horizon_match_loop_v1.json",
+    "matchLoopHash": "cb735d4d3474379b7233bf25a7ab80a20215a56b71d72bec3c3fd76bd95b1080",
+    "matchLoopId": "black-horizon-match-loop-v1-02eeb1229a4e3630",
+    "overwatchEventCount": 351,
+    "truthStatus": "generated_runtime_art_direction"
+  },
+  "summary": {
+    "targetShipCount": 2,
+    "targetShips": [
+      "hapa-dev-proto",
+      "hapa-telemetry-node"
+    ],
+    "roomTreatmentCount": 10,
+    "panelAffordanceCount": 42,
+    "progressiveDisclosureLevels": 3,
+    "devAndTelemetryCovered": {
+      "hapa-dev-proto": true,
+      "hapa-telemetry-node": true
+    },
+    "vendorPrefabPromotionEnabled": false,
+    "unitySceneMutationEnabled": false,
+    "runtimeDataOnly": true,
+    "honestUiRequired": true
+  },
+  "styleTokens": {
+    "aesthetic": "Hapa/Astros operator UI",
+    "baseSurfaces": [
+      "#050A12",
+      "#071018",
+      "#0B1722",
+      "#1E2730"
+    ],
+    "purposeAccents": {
+      "cyan": "#17D9FF",
+      "fuchsia": "#F43AD6",
+      "gold": "#F6C85F",
+      "green": "#2AF598",
+      "red": "#FF5E7A",
+      "violet": "#9B5CFF"
+    },
+    "typography": {
+      "labels": "uppercase compact mono labels",
+      "body": "short operator-readable phrases",
+      "rule": "do not use in-app paragraphs to explain controls; reveal source/status on focus"
+    },
+    "geometry": {
+      "cornerRadiusPx": 6,
+      "panelFrames": "thin luminous inset borders",
+      "cards": "solid metallic slabs with glass windows and state rims",
+      "avoid": [
+        "decorative blobs",
+        "one-note palettes",
+        "floating cards inside cards"
+      ]
+    },
+    "progressiveDisclosure": [
+      "glance",
+      "focus",
+      "open"
+    ]
+  },
+  "targetShips": [
+    {
+      "nodeId": "hapa-dev-proto",
+      "displayName": "hapa-dev-proto",
+      "shipClass": "Command Carrier",
+      "nodeType": "Command/App Hub",
+      "rarity": "Legendary",
+      "runtimeOverall": "observed_warn",
+      "styleIntent": {
+        "readablePitch": "A command-carrier interior that feels powerful but under repair: gold/cyan authority, visible coordination pressure, and locked promotion machinery.",
+        "palette": {
+          "base": "#071018",
+          "metal": "#1E2730",
+          "panelGlass": "#0B1722",
+          "primary": "#17D9FF",
+          "secondary": "#F6C85F",
+          "tertiary": "#F43AD6",
+          "state": "#FFD166",
+          "danger": "#FF5E7A",
+          "truth": "#B4F7FF"
+        },
+        "rarityMaterial": "brushed black titanium with gold filigree rails and cyan reactor glass",
+        "shipSilhouette": "command_carrier",
+        "kitFamily": "station_carrier",
+        "statFocus": {
+          "mass": 8,
+          "energy": 10,
+          "armor": 10,
+          "crewCapacity": 10,
+          "dutyPressure": 6
+        }
+      },
+      "roomTreatments": [
+        {
+          "roomName": "Bridge",
+          "diegeticName": "Fleet Command Bridge",
+          "identityLabel": "COMMAND / REPAIR",
+          "zone": "command",
+          "dutyHint": "App build",
+          "purpose": "Route the whole proto-fleet, expose dirty-tree pressure, and keep build authority visibly gated.",
+          "materialTreatment": {
+            "floor": "dark ribbed alloy with low-gloss wear lanes",
+            "walls": "segmented gunmetal plates with color-coded conduit seams",
+            "panels": "transparent black glass mounted in recessed metal frames",
+            "ceiling": "thin strip lights with state-colored pulse channels"
+          },
+          "lighting": {
+            "ambient": "#071018",
+            "key": "#17D9FF",
+            "secondary": "#F6C85F",
+            "state": "#FFD166",
+            "pulse": "medium"
+          },
+          "panelAffordances": [
+            {
+              "id": "command-static-manifest",
+              "label": "Manifest Profile",
+              "group": "static_manifest",
+              "kind": "doc",
+              "truthStatus": "verified",
+              "commandSafety": "read_only",
+              "backingSource": "fleet_manifest.json",
+              "sourceHref": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Data/Generated/fleet_manifest.json",
+              "visual": {
+                "accentColor": "#17D9FF",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "small read-only lock glyph"
+              },
+              "interactionAffordance": "Tap expands source, truth status, and local file or URL backing.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "Manifest Profile"
+                },
+                {
+                  "level": "focus",
+                  "content": "Repo-to-ship identity, class, stats, rarity, and station role from the generated fleet manifest."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Show verified provenance and keep command authority read-only unless explicitly promoted."
+            },
+            {
+              "id": "command-live-runtime",
+              "label": "Runtime Refresh",
+              "group": "live_observation",
+              "kind": "endpoint",
+              "truthStatus": "live_observation",
+              "commandSafety": "read_only",
+              "backingSource": "node_runtime_state.json",
+              "sourceHref": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Data/Generated/node_runtime_state.json",
+              "visual": {
+                "accentColor": "#FFD166",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "small read-only lock glyph"
+              },
+              "interactionAffordance": "Tap expands current observation, source timestamp, and read-only duty result.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "Runtime Refresh"
+                },
+                {
+                  "level": "focus",
+                  "content": "Current read-only runtime state, freshness policy, and repo observation status."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Show timestamp/freshness and separate live observation from canon fact."
+            },
+            {
+              "id": "command-duty-roster",
+              "label": "Duty Roster",
+              "group": "duties",
+              "kind": "endpoint",
+              "truthStatus": "verified",
+              "commandSafety": "read_only",
+              "backingSource": "crew_duty_replay.json",
+              "sourceHref": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Data/Generated/crew_duty_replay.json",
+              "visual": {
+                "accentColor": "#F6C85F",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "small read-only lock glyph"
+              },
+              "interactionAffordance": "Tap expands current observation, source timestamp, and read-only duty result.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "Duty Roster"
+                },
+                {
+                  "level": "focus",
+                  "content": "Visual-only crew slots, duties, and replay events assigned to this command hub."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Show verified provenance and keep command authority read-only unless explicitly promoted."
+            },
+            {
+              "id": "command-dependency-map",
+              "label": "Fleet Links",
+              "group": "dependencies",
+              "kind": "doc",
+              "truthStatus": "inferred",
+              "commandSafety": "read_only",
+              "backingSource": "fleet_manifest.json",
+              "sourceHref": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Data/Generated/fleet_manifest.json",
+              "visual": {
+                "accentColor": "#F43AD6",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "small read-only lock glyph"
+              },
+              "interactionAffordance": "Tap expands source, truth status, and local file or URL backing.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "Fleet Links"
+                },
+                {
+                  "level": "focus",
+                  "content": "Shows that current node dependencies are manifest-derived and explicit; no live repo graph mutation."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Mark as inferred or draft; never present it as canon-promoted truth."
+            },
+            {
+              "id": "command-safety-gates",
+              "label": "Safety Gates",
+              "group": "safety",
+              "kind": "endpoint",
+              "truthStatus": "verified",
+              "commandSafety": "read_only",
+              "backingSource": "build_recipe_promotion_protocol.json",
+              "sourceHref": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Data/Generated/build_recipe_promotion_protocol.json",
+              "visual": {
+                "accentColor": "#FF5E7A",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "small read-only lock glyph"
+              },
+              "interactionAffordance": "Tap reveals exact authority boundary and required human confirmation state.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "Safety Gates"
+                },
+                {
+                  "level": "focus",
+                  "content": "Promotion confirmation, dry-run, and disabled mutation gates for any future asset-producing path."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Show verified provenance and keep command authority read-only unless explicitly promoted."
+            }
+          ],
+          "wayfinding": {
+            "markerText": "COMMAND / REPAIR",
+            "glyphHint": "diamond command chevron",
+            "snapSocketLanguage": "thin neon rim plus small status chip; avoid oversized instructional text",
+            "cameraCue": "center room identity first, then reveal source-backed panels as the player approaches"
+          },
+          "honestyNotes": [
+            "Every panel must display truth status and source when focused.",
+            "Proposal-only panels are visually distinct from read-only observation panels.",
+            "No vendor asset, prefab, or persistent scene mutation is implied by this contract."
+          ]
+        },
+        {
+          "roomName": "Comms",
+          "diegeticName": "Link Relay Alcove",
+          "identityLabel": "COMMS / LINKS",
+          "zone": "communications",
+          "dutyHint": "Card route check",
+          "purpose": "Show human/agent coordination, phone/WebSocket routes, and cross-ship dependency channels.",
+          "materialTreatment": {
+            "floor": "dark ribbed alloy with low-gloss wear lanes",
+            "walls": "segmented gunmetal plates with color-coded conduit seams",
+            "panels": "transparent black glass mounted in recessed metal frames",
+            "ceiling": "thin strip lights with state-colored pulse channels"
+          },
+          "lighting": {
+            "ambient": "#071018",
+            "key": "#17D9FF",
+            "secondary": "#F6C85F",
+            "state": "#FFD166",
+            "pulse": "medium"
+          },
+          "panelAffordances": [
+            {
+              "id": "comms-overwatch-board",
+              "label": "Overwatch Board",
+              "group": "navigation",
+              "kind": "url",
+              "truthStatus": "verified",
+              "commandSafety": "read_only",
+              "backingSource": "http://127.0.0.1:5181",
+              "sourceHref": "http://127.0.0.1:5181",
+              "visual": {
+                "accentColor": "#17D9FF",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "small read-only lock glyph"
+              },
+              "interactionAffordance": "Tap opens the safe local control route with provenance visible.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "Overwatch Board"
+                },
+                {
+                  "level": "focus",
+                  "content": "Overwatch Board is shown as a generated, read-only room affordance."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Show verified provenance and keep command authority read-only unless explicitly promoted."
+            },
+            {
+              "id": "comms-phone-pairing",
+              "label": "Phone Pairing",
+              "group": "navigation",
+              "kind": "url",
+              "truthStatus": "verified",
+              "commandSafety": "read_only",
+              "backingSource": "http://127.0.0.1:5192/pairing",
+              "sourceHref": "http://127.0.0.1:5192/pairing",
+              "visual": {
+                "accentColor": "#17D9FF",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "small read-only lock glyph"
+              },
+              "interactionAffordance": "Tap opens the safe local control route with provenance visible.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "Phone Pairing"
+                },
+                {
+                  "level": "focus",
+                  "content": "Phone Pairing is shown as a generated, read-only room affordance."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Show verified provenance and keep command authority read-only unless explicitly promoted."
+            },
+            {
+              "id": "comms-websocket-bridge",
+              "label": "WebSocket Bridge",
+              "group": "controls",
+              "kind": "endpoint",
+              "truthStatus": "verified",
+              "commandSafety": "read_only",
+              "backingSource": "HapaInputRouter safe command bridge",
+              "sourceHref": "",
+              "visual": {
+                "accentColor": "#17D9FF",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "small read-only lock glyph"
+              },
+              "interactionAffordance": "Tap opens the safe local control route with provenance visible.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "WebSocket Bridge"
+                },
+                {
+                  "level": "focus",
+                  "content": "WebSocket Bridge is shown as a generated, read-only room affordance."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Show verified provenance and keep command authority read-only unless explicitly promoted."
+            },
+            {
+              "id": "comms-fleet-links",
+              "label": "Fleet Links",
+              "group": "dependencies",
+              "kind": "doc",
+              "truthStatus": "inferred",
+              "commandSafety": "read_only",
+              "backingSource": "fleet_manifest.json",
+              "sourceHref": "",
+              "visual": {
+                "accentColor": "#F43AD6",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "small read-only lock glyph"
+              },
+              "interactionAffordance": "Tap expands source, truth status, and local file or URL backing.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "Fleet Links"
+                },
+                {
+                  "level": "focus",
+                  "content": "Fleet Links is shown as a generated, read-only room affordance."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Mark as inferred or draft; never present it as canon-promoted truth."
+            }
+          ],
+          "wayfinding": {
+            "markerText": "COMMS / LINKS",
+            "glyphHint": "linked-node antenna",
+            "snapSocketLanguage": "thin neon rim plus small status chip; avoid oversized instructional text",
+            "cameraCue": "center room identity first, then reveal source-backed panels as the player approaches"
+          },
+          "honestyNotes": [
+            "Every panel must display truth status and source when focused.",
+            "Proposal-only panels are visually distinct from read-only observation panels.",
+            "No vendor asset, prefab, or persistent scene mutation is implied by this contract."
+          ]
+        },
+        {
+          "roomName": "Card Bay",
+          "diegeticName": "Card Anvil Bay",
+          "identityLabel": "CARDS / PROPOSALS",
+          "zone": "card_forge",
+          "dutyHint": "Card route check",
+          "purpose": "Stage ship cards, match proposals, deck controls, and review-safe card actions.",
+          "materialTreatment": {
+            "floor": "dark ribbed alloy with low-gloss wear lanes",
+            "walls": "segmented gunmetal plates with color-coded conduit seams",
+            "panels": "transparent black glass mounted in recessed metal frames",
+            "ceiling": "thin strip lights with state-colored pulse channels"
+          },
+          "lighting": {
+            "ambient": "#071018",
+            "key": "#17D9FF",
+            "secondary": "#F6C85F",
+            "state": "#FFD166",
+            "pulse": "medium"
+          },
+          "panelAffordances": [
+            {
+              "id": "command-phone-deck",
+              "label": "Phone Deck",
+              "group": "navigation",
+              "kind": "url",
+              "truthStatus": "verified",
+              "commandSafety": "read_only",
+              "backingSource": "hapa-phone-deck-bridge",
+              "sourceHref": "http://127.0.0.1:5192",
+              "visual": {
+                "accentColor": "#17D9FF",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "small read-only lock glyph"
+              },
+              "interactionAffordance": "Tap opens the safe local control route with provenance visible.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "Phone Deck"
+                },
+                {
+                  "level": "focus",
+                  "content": "Companion phone card deck bridge with orientation and proposal selection surfaces."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Show verified provenance and keep command authority read-only unless explicitly promoted."
+            },
+            {
+              "id": "command-match-proposals",
+              "label": "Match Proposals",
+              "group": "proposal",
+              "kind": "endpoint",
+              "truthStatus": "verified",
+              "commandSafety": "proposal_only",
+              "backingSource": "game_match_layer.json",
+              "sourceHref": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Data/Generated/game_match_layer.json",
+              "visual": {
+                "accentColor": "#F43AD6",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "violet proposal-only corner notch"
+              },
+              "interactionAffordance": "Tap or socket-card to preview an append-only proposal; never mutate canon directly.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "Match Proposals"
+                },
+                {
+                  "level": "focus",
+                  "content": "Generated match proposals can become append-only Overwatch tasks; canon mutation remains disabled."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Label as proposal-only and require Overwatch or human review before promotion."
+            },
+            {
+              "id": "command-overwatch-board",
+              "label": "Overwatch Board",
+              "group": "navigation",
+              "kind": "url",
+              "truthStatus": "verified",
+              "commandSafety": "read_only",
+              "backingSource": "hapa-overwatch-kanban",
+              "sourceHref": "http://127.0.0.1:5181",
+              "visual": {
+                "accentColor": "#17D9FF",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "small read-only lock glyph"
+              },
+              "interactionAffordance": "Tap opens the safe local control route with provenance visible.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "Overwatch Board"
+                },
+                {
+                  "level": "focus",
+                  "content": "Project Kanban and append-only comms surface for human/agent coordination."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Show verified provenance and keep command authority read-only unless explicitly promoted."
+            },
+            {
+              "id": "command-build-review",
+              "label": "Build Review",
+              "group": "safety",
+              "kind": "endpoint",
+              "truthStatus": "verified",
+              "commandSafety": "read_only",
+              "backingSource": "build_recipe_validation_report.json",
+              "sourceHref": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Data/Generated/build_recipe_validation_report.json",
+              "visual": {
+                "accentColor": "#FF5E7A",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "small read-only lock glyph"
+              },
+              "interactionAffordance": "Tap reveals exact authority boundary and required human confirmation state.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "Build Review"
+                },
+                {
+                  "level": "focus",
+                  "content": "Review-only build recipes, invalid-control details, and disabled promotion state."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Show verified provenance and keep command authority read-only unless explicitly promoted."
+            },
+            {
+              "id": "command-card-schema",
+              "label": "Ship Cards",
+              "group": "static_manifest",
+              "kind": "endpoint",
+              "truthStatus": "verified",
+              "commandSafety": "read_only",
+              "backingSource": "ship_cards_draft.json",
+              "sourceHref": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Data/Generated/ship_cards_draft.json",
+              "visual": {
+                "accentColor": "#17D9FF",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "small read-only lock glyph"
+              },
+              "interactionAffordance": "Tap expands source, truth status, and local file or URL backing.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "Ship Cards"
+                },
+                {
+                  "level": "focus",
+                  "content": "Deterministic ship card definitions generated from the node fleet manifest."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Show verified provenance and keep command authority read-only unless explicitly promoted."
+            }
+          ],
+          "wayfinding": {
+            "markerText": "CARDS / PROPOSALS",
+            "glyphHint": "card socket anvil",
+            "snapSocketLanguage": "thin neon rim plus small status chip; avoid oversized instructional text",
+            "cameraCue": "center room identity first, then reveal source-backed panels as the player approaches"
+          },
+          "honestyNotes": [
+            "Every panel must display truth status and source when focused.",
+            "Proposal-only panels are visually distinct from read-only observation panels.",
+            "No vendor asset, prefab, or persistent scene mutation is implied by this contract."
+          ]
+        },
+        {
+          "roomName": "Archive",
+          "diegeticName": "Lore Memory Vault",
+          "identityLabel": "LORE / MEMORY",
+          "zone": "archive",
+          "dutyHint": "SQLite projection check",
+          "purpose": "Anchor wiki, Second Brain, Janus, and export provenance without canon promotion.",
+          "materialTreatment": {
+            "floor": "dark ribbed alloy with low-gloss wear lanes",
+            "walls": "segmented gunmetal plates with color-coded conduit seams",
+            "panels": "transparent black glass mounted in recessed metal frames",
+            "ceiling": "thin strip lights with state-colored pulse channels"
+          },
+          "lighting": {
+            "ambient": "#071018",
+            "key": "#17D9FF",
+            "secondary": "#F6C85F",
+            "state": "#FFD166",
+            "pulse": "medium"
+          },
+          "panelAffordances": [
+            {
+              "id": "archive-lore-wiki",
+              "label": "Lore Wiki",
+              "group": "lore",
+              "kind": "doc",
+              "truthStatus": "verified",
+              "commandSafety": "read_only",
+              "backingSource": "Hapa_Worldbuilding_Wiki",
+              "sourceHref": "",
+              "visual": {
+                "accentColor": "#B4F7FF",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "small read-only lock glyph"
+              },
+              "interactionAffordance": "Tap expands source, truth status, and local file or URL backing.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "Lore Wiki"
+                },
+                {
+                  "level": "focus",
+                  "content": "Lore Wiki is shown as a generated, read-only room affordance."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Show verified provenance and keep command authority read-only unless explicitly promoted."
+            },
+            {
+              "id": "archive-second-brain",
+              "label": "Second Brain",
+              "group": "memory",
+              "kind": "doc",
+              "truthStatus": "verified",
+              "commandSafety": "read_only",
+              "backingSource": "Second Brain retrieval handles",
+              "sourceHref": "",
+              "visual": {
+                "accentColor": "#B4F7FF",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "small read-only lock glyph"
+              },
+              "interactionAffordance": "Tap expands source, truth status, and local file or URL backing.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "Second Brain"
+                },
+                {
+                  "level": "focus",
+                  "content": "Second Brain is shown as a generated, read-only room affordance."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Show verified provenance and keep command authority read-only unless explicitly promoted."
+            },
+            {
+              "id": "archive-janus-world-state",
+              "label": "Janus World State",
+              "group": "world_state",
+              "kind": "endpoint",
+              "truthStatus": "unknown_safe",
+              "commandSafety": "read_only",
+              "backingSource": "janus_world_state_bridge.json",
+              "sourceHref": "",
+              "visual": {
+                "accentColor": "#F43AD6",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "small read-only lock glyph"
+              },
+              "interactionAffordance": "Tap expands source, truth status, and local file or URL backing.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "Janus World State"
+                },
+                {
+                  "level": "focus",
+                  "content": "Janus World State is shown as a generated, read-only room affordance."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Show timestamp/freshness and separate live observation from canon fact."
+            },
+            {
+              "id": "archive-protocol-registry",
+              "label": "Protocol Registry",
+              "group": "protocol",
+              "kind": "doc",
+              "truthStatus": "verified",
+              "commandSafety": "read_only",
+              "backingSource": "HAPA_PROTOCOL_STANDARDS.md",
+              "sourceHref": "",
+              "visual": {
+                "accentColor": "#17D9FF",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "small read-only lock glyph"
+              },
+              "interactionAffordance": "Tap expands source, truth status, and local file or URL backing.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "Protocol Registry"
+                },
+                {
+                  "level": "focus",
+                  "content": "Protocol Registry is shown as a generated, read-only room affordance."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Show verified provenance and keep command authority read-only unless explicitly promoted."
+            }
+          ],
+          "wayfinding": {
+            "markerText": "LORE / MEMORY",
+            "glyphHint": "stacked memory plates",
+            "snapSocketLanguage": "thin neon rim plus small status chip; avoid oversized instructional text",
+            "cameraCue": "center room identity first, then reveal source-backed panels as the player approaches"
+          },
+          "honestyNotes": [
+            "Every panel must display truth status and source when focused.",
+            "Proposal-only panels are visually distinct from read-only observation panels.",
+            "No vendor asset, prefab, or persistent scene mutation is implied by this contract."
+          ]
+        },
+        {
+          "roomName": "Holo Table",
+          "diegeticName": "Black Horizon Strategy Table",
+          "identityLabel": "ORBIT / MATCH",
+          "zone": "strategy",
+          "dutyHint": "App build",
+          "purpose": "Visualize the two-station artifact contest, match resources, and orbit-clock progression.",
+          "materialTreatment": {
+            "floor": "dark ribbed alloy with low-gloss wear lanes",
+            "walls": "segmented gunmetal plates with color-coded conduit seams",
+            "panels": "transparent black glass mounted in recessed metal frames",
+            "ceiling": "thin strip lights with state-colored pulse channels"
+          },
+          "lighting": {
+            "ambient": "#071018",
+            "key": "#17D9FF",
+            "secondary": "#F6C85F",
+            "state": "#FFD166",
+            "pulse": "medium"
+          },
+          "panelAffordances": [
+            {
+              "id": "holo-table-orbit-clock",
+              "label": "Orbit Clock",
+              "group": "match",
+              "kind": "endpoint",
+              "truthStatus": "verified",
+              "commandSafety": "read_only",
+              "backingSource": "orbit_epic_clock.json",
+              "sourceHref": "",
+              "visual": {
+                "accentColor": "#F6C85F",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "small read-only lock glyph"
+              },
+              "interactionAffordance": "Tap expands source, truth status, and local file or URL backing.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "Orbit Clock"
+                },
+                {
+                  "level": "focus",
+                  "content": "Orbit Clock is shown as a generated, read-only room affordance."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Show verified provenance and keep command authority read-only unless explicitly promoted."
+            },
+            {
+              "id": "holo-table-match-loop",
+              "label": "Match Loop",
+              "group": "match",
+              "kind": "endpoint",
+              "truthStatus": "proposal_protocol",
+              "commandSafety": "proposal_only",
+              "backingSource": "black_horizon_match_loop_v1.json",
+              "sourceHref": "",
+              "visual": {
+                "accentColor": "#F6C85F",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "violet proposal-only corner notch"
+              },
+              "interactionAffordance": "Tap or socket-card to preview an append-only proposal; never mutate canon directly.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "Match Loop"
+                },
+                {
+                  "level": "focus",
+                  "content": "Match Loop is shown as a generated, read-only room affordance."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Label as proposal-only and require Overwatch or human review before promotion."
+            },
+            {
+              "id": "holo-table-artifact-claims",
+              "label": "Artifact Claims",
+              "group": "match",
+              "kind": "endpoint",
+              "truthStatus": "proposal_protocol",
+              "commandSafety": "read_only",
+              "backingSource": "black_horizon_match_loop_v1.json",
+              "sourceHref": "",
+              "visual": {
+                "accentColor": "#F6C85F",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "small read-only lock glyph"
+              },
+              "interactionAffordance": "Tap expands source, truth status, and local file or URL backing.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "Artifact Claims"
+                },
+                {
+                  "level": "focus",
+                  "content": "Artifact Claims is shown as a generated, read-only room affordance."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Show verified provenance and keep command authority read-only unless explicitly promoted."
+            },
+            {
+              "id": "holo-table-resource-ledger",
+              "label": "Resource Ledger",
+              "group": "match",
+              "kind": "endpoint",
+              "truthStatus": "proposal_protocol",
+              "commandSafety": "read_only",
+              "backingSource": "black_horizon_match_loop_v1.json",
+              "sourceHref": "",
+              "visual": {
+                "accentColor": "#F6C85F",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "small read-only lock glyph"
+              },
+              "interactionAffordance": "Tap expands source, truth status, and local file or URL backing.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "Resource Ledger"
+                },
+                {
+                  "level": "focus",
+                  "content": "Resource Ledger is shown as a generated, read-only room affordance."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Show verified provenance and keep command authority read-only unless explicitly promoted."
+            }
+          ],
+          "wayfinding": {
+            "markerText": "ORBIT / MATCH",
+            "glyphHint": "orbit ring target",
+            "snapSocketLanguage": "thin neon rim plus small status chip; avoid oversized instructional text",
+            "cameraCue": "center room identity first, then reveal source-backed panels as the player approaches"
+          },
+          "honestyNotes": [
+            "Every panel must display truth status and source when focused.",
+            "Proposal-only panels are visually distinct from read-only observation panels.",
+            "No vendor asset, prefab, or persistent scene mutation is implied by this contract."
+          ]
+        },
+        {
+          "roomName": "Med Bay",
+          "diegeticName": "Crew Continuity Clinic",
+          "identityLabel": "REPAIR / CREW",
+          "zone": "repair",
+          "dutyHint": "Card route check",
+          "purpose": "Turn high duty pressure and large dirty state into readable repair triage and crew duties.",
+          "materialTreatment": {
+            "floor": "dark ribbed alloy with low-gloss wear lanes",
+            "walls": "segmented gunmetal plates with color-coded conduit seams",
+            "panels": "transparent black glass mounted in recessed metal frames",
+            "ceiling": "thin strip lights with state-colored pulse channels"
+          },
+          "lighting": {
+            "ambient": "#071018",
+            "key": "#17D9FF",
+            "secondary": "#F6C85F",
+            "state": "#FFD166",
+            "pulse": "medium"
+          },
+          "panelAffordances": [
+            {
+              "id": "med-bay-repo-repair",
+              "label": "Repo Repair",
+              "group": "duties",
+              "kind": "endpoint",
+              "truthStatus": "live_observation",
+              "commandSafety": "read_only",
+              "backingSource": "node_runtime_state.json",
+              "sourceHref": "",
+              "visual": {
+                "accentColor": "#F6C85F",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "small read-only lock glyph"
+              },
+              "interactionAffordance": "Tap expands current observation, source timestamp, and read-only duty result.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "Repo Repair"
+                },
+                {
+                  "level": "focus",
+                  "content": "Repo Repair is shown as a generated, read-only room affordance."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Show timestamp/freshness and separate live observation from canon fact."
+            },
+            {
+              "id": "med-bay-duty-pressure",
+              "label": "Duty Pressure",
+              "group": "duties",
+              "kind": "doc",
+              "truthStatus": "inferred",
+              "commandSafety": "read_only",
+              "backingSource": "ship_cards_draft.json",
+              "sourceHref": "",
+              "visual": {
+                "accentColor": "#F6C85F",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "small read-only lock glyph"
+              },
+              "interactionAffordance": "Tap expands current observation, source timestamp, and read-only duty result.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "Duty Pressure"
+                },
+                {
+                  "level": "focus",
+                  "content": "Duty Pressure is shown as a generated, read-only room affordance."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Mark as inferred or draft; never present it as canon-promoted truth."
+            },
+            {
+              "id": "med-bay-crew-roster",
+              "label": "Crew Roster",
+              "group": "duties",
+              "kind": "endpoint",
+              "truthStatus": "verified",
+              "commandSafety": "read_only",
+              "backingSource": "crew_duty_replay.json",
+              "sourceHref": "",
+              "visual": {
+                "accentColor": "#F6C85F",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "small read-only lock glyph"
+              },
+              "interactionAffordance": "Tap expands current observation, source timestamp, and read-only duty result.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "Crew Roster"
+                },
+                {
+                  "level": "focus",
+                  "content": "Crew Roster is shown as a generated, read-only room affordance."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Show verified provenance and keep command authority read-only unless explicitly promoted."
+            },
+            {
+              "id": "med-bay-mutation-lock",
+              "label": "Mutation Lock",
+              "group": "safety",
+              "kind": "endpoint",
+              "truthStatus": "verified",
+              "commandSafety": "read_only",
+              "backingSource": "build_recipe_promotion_protocol.json",
+              "sourceHref": "",
+              "visual": {
+                "accentColor": "#FF5E7A",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "small read-only lock glyph"
+              },
+              "interactionAffordance": "Tap reveals exact authority boundary and required human confirmation state.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "Mutation Lock"
+                },
+                {
+                  "level": "focus",
+                  "content": "Mutation Lock is shown as a generated, read-only room affordance."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Show verified provenance and keep command authority read-only unless explicitly promoted."
+            }
+          ],
+          "wayfinding": {
+            "markerText": "REPAIR / CREW",
+            "glyphHint": "crossed wrench status",
+            "snapSocketLanguage": "thin neon rim plus small status chip; avoid oversized instructional text",
+            "cameraCue": "center room identity first, then reveal source-backed panels as the player approaches"
+          },
+          "honestyNotes": [
+            "Every panel must display truth status and source when focused.",
+            "Proposal-only panels are visually distinct from read-only observation panels.",
+            "No vendor asset, prefab, or persistent scene mutation is implied by this contract."
+          ]
+        }
+      ],
+      "minimumRuntimeSignals": [
+        "nodeId",
+        "roomName",
+        "identityLabel",
+        "truthStatus",
+        "commandSafety",
+        "sourceHref",
+        "state color"
+      ]
+    },
+    {
+      "nodeId": "hapa-telemetry-node",
+      "displayName": "hapa-telemetry-node",
+      "shipClass": "AWACS Telemetry Picket",
+      "nodeType": "Telemetry/Discovery",
+      "rarity": "Rare",
+      "runtimeOverall": "observed_ok",
+      "styleIntent": {
+        "readablePitch": "A compact sensor-picket interior: cyan truth sweeps, clean status lanes, and readable observation boundaries.",
+        "palette": {
+          "base": "#071018",
+          "metal": "#1E2730",
+          "panelGlass": "#0B1722",
+          "primary": "#17D9FF",
+          "secondary": "#2AF598",
+          "tertiary": "#9B5CFF",
+          "state": "#2AF598",
+          "danger": "#FF5E7A",
+          "truth": "#B4F7FF"
+        },
+        "rarityMaterial": "cool gunmetal with cyan ceramic sensor channels",
+        "shipSilhouette": "radar_picket",
+        "kitFamily": "radar",
+        "statFocus": {
+          "mass": 4,
+          "energy": 5,
+          "armor": 7,
+          "crewCapacity": 4,
+          "dutyPressure": 2
+        }
+      },
+      "roomTreatments": [
+        {
+          "roomName": "Bridge",
+          "diegeticName": "Picket Command Nest",
+          "identityLabel": "PICKET / STATUS",
+          "zone": "command",
+          "dutyHint": "Health patrol",
+          "purpose": "Give the telemetry ship a small command point with manifest identity and safety state.",
+          "materialTreatment": {
+            "floor": "dark ribbed alloy with low-gloss wear lanes",
+            "walls": "segmented gunmetal plates with color-coded conduit seams",
+            "panels": "transparent black glass mounted in recessed metal frames",
+            "ceiling": "thin strip lights with state-colored pulse channels"
+          },
+          "lighting": {
+            "ambient": "#071018",
+            "key": "#17D9FF",
+            "secondary": "#2AF598",
+            "state": "#2AF598",
+            "pulse": "slow"
+          },
+          "panelAffordances": [
+            {
+              "id": "bridge-manifest-profile",
+              "label": "Manifest Profile",
+              "group": "static_manifest",
+              "kind": "doc",
+              "truthStatus": "verified",
+              "commandSafety": "read_only",
+              "backingSource": "fleet_manifest.json",
+              "sourceHref": "",
+              "visual": {
+                "accentColor": "#17D9FF",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "small read-only lock glyph"
+              },
+              "interactionAffordance": "Tap expands source, truth status, and local file or URL backing.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "Manifest Profile"
+                },
+                {
+                  "level": "focus",
+                  "content": "Manifest Profile is shown as a generated, read-only room affordance."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Show verified provenance and keep command authority read-only unless explicitly promoted."
+            },
+            {
+              "id": "bridge-runtime-status",
+              "label": "Runtime Status",
+              "group": "live_observation",
+              "kind": "endpoint",
+              "truthStatus": "live_observation",
+              "commandSafety": "read_only",
+              "backingSource": "node_runtime_state.json",
+              "sourceHref": "",
+              "visual": {
+                "accentColor": "#2AF598",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "small read-only lock glyph"
+              },
+              "interactionAffordance": "Tap expands current observation, source timestamp, and read-only duty result.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "Runtime Status"
+                },
+                {
+                  "level": "focus",
+                  "content": "Runtime Status is shown as a generated, read-only room affordance."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Show timestamp/freshness and separate live observation from canon fact."
+            },
+            {
+              "id": "bridge-safety-boundary",
+              "label": "Safety Boundary",
+              "group": "safety",
+              "kind": "endpoint",
+              "truthStatus": "verified",
+              "commandSafety": "read_only",
+              "backingSource": "build_recipe_promotion_protocol.json",
+              "sourceHref": "",
+              "visual": {
+                "accentColor": "#FF5E7A",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "small read-only lock glyph"
+              },
+              "interactionAffordance": "Tap reveals exact authority boundary and required human confirmation state.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "Safety Boundary"
+                },
+                {
+                  "level": "focus",
+                  "content": "Safety Boundary is shown as a generated, read-only room affordance."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Show verified provenance and keep command authority read-only unless explicitly promoted."
+            }
+          ],
+          "wayfinding": {
+            "markerText": "PICKET / STATUS",
+            "glyphHint": "diamond command chevron",
+            "snapSocketLanguage": "thin neon rim plus small status chip; avoid oversized instructional text",
+            "cameraCue": "center room identity first, then reveal source-backed panels as the player approaches"
+          },
+          "honestyNotes": [
+            "Every panel must display truth status and source when focused.",
+            "Proposal-only panels are visually distinct from read-only observation panels.",
+            "No vendor asset, prefab, or persistent scene mutation is implied by this contract."
+          ]
+        },
+        {
+          "roomName": "Sensor Deck",
+          "diegeticName": "Long-Range Truth Array",
+          "identityLabel": "SENSORS / TRUTH",
+          "zone": "sensors",
+          "dutyHint": "Health patrol",
+          "purpose": "Surface runtime observations, board-event filters, and read-only repo duty results.",
+          "materialTreatment": {
+            "floor": "dark ribbed alloy with low-gloss wear lanes",
+            "walls": "segmented gunmetal plates with color-coded conduit seams",
+            "panels": "transparent black glass mounted in recessed metal frames",
+            "ceiling": "thin strip lights with state-colored pulse channels"
+          },
+          "lighting": {
+            "ambient": "#071018",
+            "key": "#17D9FF",
+            "secondary": "#2AF598",
+            "state": "#2AF598",
+            "pulse": "slow"
+          },
+          "panelAffordances": [
+            {
+              "id": "telemetry-static-manifest",
+              "label": "Manifest Profile",
+              "group": "static_manifest",
+              "kind": "doc",
+              "truthStatus": "verified",
+              "commandSafety": "read_only",
+              "backingSource": "fleet_manifest.json",
+              "sourceHref": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Data/Generated/fleet_manifest.json",
+              "visual": {
+                "accentColor": "#17D9FF",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "small read-only lock glyph"
+              },
+              "interactionAffordance": "Tap expands source, truth status, and local file or URL backing.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "Manifest Profile"
+                },
+                {
+                  "level": "focus",
+                  "content": "Telemetry ship identity, sensor class, rarity, and stats from the generated fleet manifest."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Show verified provenance and keep command authority read-only unless explicitly promoted."
+            },
+            {
+              "id": "telemetry-runtime-state",
+              "label": "Runtime State",
+              "group": "live_observation",
+              "kind": "endpoint",
+              "truthStatus": "live_observation",
+              "commandSafety": "read_only",
+              "backingSource": "node_runtime_state.json",
+              "sourceHref": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Data/Generated/node_runtime_state.json",
+              "visual": {
+                "accentColor": "#2AF598",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "small read-only lock glyph"
+              },
+              "interactionAffordance": "Tap expands current observation, source timestamp, and read-only duty result.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "Runtime State"
+                },
+                {
+                  "level": "focus",
+                  "content": "Generated local runtime observations, refresh status, and repo health signals."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Show timestamp/freshness and separate live observation from canon fact."
+            },
+            {
+              "id": "telemetry-duty-result",
+              "label": "Repo Duty",
+              "group": "duties",
+              "kind": "command",
+              "truthStatus": "live_observation",
+              "commandSafety": "read_only",
+              "backingSource": "HapaInputRouter",
+              "sourceHref": "",
+              "visual": {
+                "accentColor": "#2AF598",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "small read-only lock glyph"
+              },
+              "interactionAffordance": "Tap expands current observation, source timestamp, and read-only duty result.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "Repo Duty"
+                },
+                {
+                  "level": "focus",
+                  "content": "Selected node duty resolves to the generated repo-status-check result without mutating the repo."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Show timestamp/freshness and separate live observation from canon fact."
+            },
+            {
+              "id": "telemetry-board-events",
+              "label": "Board Events",
+              "group": "dependencies",
+              "kind": "task_query",
+              "truthStatus": "live_observation",
+              "commandSafety": "read_only",
+              "backingSource": "hapa-overwatch-kanban",
+              "sourceHref": "http://127.0.0.1:5181/v1/projects/hapa-black-horizon-mvp/state",
+              "visual": {
+                "accentColor": "#9B5CFF",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "small read-only lock glyph"
+              },
+              "interactionAffordance": "Tap expands source, truth status, and local file or URL backing.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "Board Events"
+                },
+                {
+                  "level": "focus",
+                  "content": "Recent append-only Overwatch events filtered by node, actor, type, task, and review state."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Show timestamp/freshness and separate live observation from canon fact."
+            },
+            {
+              "id": "telemetry-safety-boundary",
+              "label": "Safety Boundary",
+              "group": "safety",
+              "kind": "doc",
+              "truthStatus": "verified",
+              "commandSafety": "read_only",
+              "backingSource": "OVERWATCH_KANBAN_PROTOCOL.md",
+              "sourceHref": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/docs/OVERWATCH_KANBAN_PROTOCOL.md",
+              "visual": {
+                "accentColor": "#FF5E7A",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "small read-only lock glyph"
+              },
+              "interactionAffordance": "Tap reveals exact authority boundary and required human confirmation state.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "Safety Boundary"
+                },
+                {
+                  "level": "focus",
+                  "content": "Telemetry duties are inspection-only; no credentials, services, repositories, prefabs, or scenes are mutated."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Show verified provenance and keep command authority read-only unless explicitly promoted."
+            }
+          ],
+          "wayfinding": {
+            "markerText": "SENSORS / TRUTH",
+            "glyphHint": "radar sweep",
+            "snapSocketLanguage": "thin neon rim plus small status chip; avoid oversized instructional text",
+            "cameraCue": "center room identity first, then reveal source-backed panels as the player approaches"
+          },
+          "honestyNotes": [
+            "Every panel must display truth status and source when focused.",
+            "Proposal-only panels are visually distinct from read-only observation panels.",
+            "No vendor asset, prefab, or persistent scene mutation is implied by this contract."
+          ]
+        },
+        {
+          "roomName": "Navigation",
+          "diegeticName": "Orbit Solution Bay",
+          "identityLabel": "NAV / 6DOF",
+          "zone": "navigation",
+          "dutyHint": "Launcher check",
+          "purpose": "Bind orbit progression, second-screen pose, and artifact-facing motion commands.",
+          "materialTreatment": {
+            "floor": "dark ribbed alloy with low-gloss wear lanes",
+            "walls": "segmented gunmetal plates with color-coded conduit seams",
+            "panels": "transparent black glass mounted in recessed metal frames",
+            "ceiling": "thin strip lights with state-colored pulse channels"
+          },
+          "lighting": {
+            "ambient": "#071018",
+            "key": "#17D9FF",
+            "secondary": "#2AF598",
+            "state": "#2AF598",
+            "pulse": "slow"
+          },
+          "panelAffordances": [
+            {
+              "id": "navigation-orbit-solution",
+              "label": "Orbit Solution",
+              "group": "match",
+              "kind": "endpoint",
+              "truthStatus": "verified",
+              "commandSafety": "read_only",
+              "backingSource": "orbit_epic_clock.json",
+              "sourceHref": "",
+              "visual": {
+                "accentColor": "#2AF598",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "small read-only lock glyph"
+              },
+              "interactionAffordance": "Tap expands source, truth status, and local file or URL backing.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "Orbit Solution"
+                },
+                {
+                  "level": "focus",
+                  "content": "Orbit Solution is shown as a generated, read-only room affordance."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Show verified provenance and keep command authority read-only unless explicitly promoted."
+            },
+            {
+              "id": "navigation-motion-6dof",
+              "label": "Motion 6DOF",
+              "group": "controls",
+              "kind": "endpoint",
+              "truthStatus": "verified",
+              "commandSafety": "read_only",
+              "backingSource": "phone motion bridge",
+              "sourceHref": "",
+              "visual": {
+                "accentColor": "#17D9FF",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "small read-only lock glyph"
+              },
+              "interactionAffordance": "Tap opens the safe local control route with provenance visible.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "Motion 6DOF"
+                },
+                {
+                  "level": "focus",
+                  "content": "Motion 6DOF is shown as a generated, read-only room affordance."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Show verified provenance and keep command authority read-only unless explicitly promoted."
+            },
+            {
+              "id": "navigation-artifact-vector",
+              "label": "Artifact Vector",
+              "group": "match",
+              "kind": "endpoint",
+              "truthStatus": "proposal_protocol",
+              "commandSafety": "read_only",
+              "backingSource": "black_horizon_match_loop_v1.json",
+              "sourceHref": "",
+              "visual": {
+                "accentColor": "#2AF598",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "small read-only lock glyph"
+              },
+              "interactionAffordance": "Tap expands source, truth status, and local file or URL backing.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "Artifact Vector"
+                },
+                {
+                  "level": "focus",
+                  "content": "Artifact Vector is shown as a generated, read-only room affordance."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Show verified provenance and keep command authority read-only unless explicitly promoted."
+            },
+            {
+              "id": "navigation-formation-lock",
+              "label": "Formation Lock",
+              "group": "controls",
+              "kind": "endpoint",
+              "truthStatus": "verified",
+              "commandSafety": "read_only",
+              "backingSource": "HapaInputRouter safe command bridge",
+              "sourceHref": "",
+              "visual": {
+                "accentColor": "#17D9FF",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "small read-only lock glyph"
+              },
+              "interactionAffordance": "Tap opens the safe local control route with provenance visible.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "Formation Lock"
+                },
+                {
+                  "level": "focus",
+                  "content": "Formation Lock is shown as a generated, read-only room affordance."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Show verified provenance and keep command authority read-only unless explicitly promoted."
+            }
+          ],
+          "wayfinding": {
+            "markerText": "NAV / 6DOF",
+            "glyphHint": "six-axis reticle",
+            "snapSocketLanguage": "thin neon rim plus small status chip; avoid oversized instructional text",
+            "cameraCue": "center room identity first, then reveal source-backed panels as the player approaches"
+          },
+          "honestyNotes": [
+            "Every panel must display truth status and source when focused.",
+            "Proposal-only panels are visually distinct from read-only observation panels.",
+            "No vendor asset, prefab, or persistent scene mutation is implied by this contract."
+          ]
+        },
+        {
+          "roomName": "Med Bay",
+          "diegeticName": "Signal Recovery Clinic",
+          "identityLabel": "HEALTH / BOUNDARY",
+          "zone": "recovery",
+          "dutyHint": "Service ping",
+          "purpose": "Separate healthy, offline, unknown, and auth-required observations from operator action.",
+          "materialTreatment": {
+            "floor": "dark ribbed alloy with low-gloss wear lanes",
+            "walls": "segmented gunmetal plates with color-coded conduit seams",
+            "panels": "transparent black glass mounted in recessed metal frames",
+            "ceiling": "thin strip lights with state-colored pulse channels"
+          },
+          "lighting": {
+            "ambient": "#071018",
+            "key": "#17D9FF",
+            "secondary": "#2AF598",
+            "state": "#2AF598",
+            "pulse": "slow"
+          },
+          "panelAffordances": [
+            {
+              "id": "med-bay-repo-repair",
+              "label": "Repo Repair",
+              "group": "duties",
+              "kind": "endpoint",
+              "truthStatus": "live_observation",
+              "commandSafety": "read_only",
+              "backingSource": "node_runtime_state.json",
+              "sourceHref": "",
+              "visual": {
+                "accentColor": "#2AF598",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "small read-only lock glyph"
+              },
+              "interactionAffordance": "Tap expands current observation, source timestamp, and read-only duty result.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "Repo Repair"
+                },
+                {
+                  "level": "focus",
+                  "content": "Repo Repair is shown as a generated, read-only room affordance."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Show timestamp/freshness and separate live observation from canon fact."
+            },
+            {
+              "id": "med-bay-duty-pressure",
+              "label": "Duty Pressure",
+              "group": "duties",
+              "kind": "doc",
+              "truthStatus": "inferred",
+              "commandSafety": "read_only",
+              "backingSource": "ship_cards_draft.json",
+              "sourceHref": "",
+              "visual": {
+                "accentColor": "#2AF598",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "small read-only lock glyph"
+              },
+              "interactionAffordance": "Tap expands current observation, source timestamp, and read-only duty result.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "Duty Pressure"
+                },
+                {
+                  "level": "focus",
+                  "content": "Duty Pressure is shown as a generated, read-only room affordance."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Mark as inferred or draft; never present it as canon-promoted truth."
+            },
+            {
+              "id": "med-bay-crew-roster",
+              "label": "Crew Roster",
+              "group": "duties",
+              "kind": "endpoint",
+              "truthStatus": "verified",
+              "commandSafety": "read_only",
+              "backingSource": "crew_duty_replay.json",
+              "sourceHref": "",
+              "visual": {
+                "accentColor": "#2AF598",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "small read-only lock glyph"
+              },
+              "interactionAffordance": "Tap expands current observation, source timestamp, and read-only duty result.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "Crew Roster"
+                },
+                {
+                  "level": "focus",
+                  "content": "Crew Roster is shown as a generated, read-only room affordance."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Show verified provenance and keep command authority read-only unless explicitly promoted."
+            },
+            {
+              "id": "med-bay-mutation-lock",
+              "label": "Mutation Lock",
+              "group": "safety",
+              "kind": "endpoint",
+              "truthStatus": "verified",
+              "commandSafety": "read_only",
+              "backingSource": "build_recipe_promotion_protocol.json",
+              "sourceHref": "",
+              "visual": {
+                "accentColor": "#FF5E7A",
+                "surface": "dark translucent glass over brushed gunmetal",
+                "frame": "1px luminous inset line with hard 6px corners",
+                "stateGlyph": "small read-only lock glyph"
+              },
+              "interactionAffordance": "Tap reveals exact authority boundary and required human confirmation state.",
+              "progressiveDisclosure": [
+                {
+                  "level": "glance",
+                  "content": "Mutation Lock"
+                },
+                {
+                  "level": "focus",
+                  "content": "Mutation Lock is shown as a generated, read-only room affordance."
+                },
+                {
+                  "level": "open",
+                  "content": "Show source path, truth status, command safety, timestamp, and review gate."
+                }
+              ],
+              "honestUIRule": "Show verified provenance and keep command authority read-only unless explicitly promoted."
+            }
+          ],
+          "wayfinding": {
+            "markerText": "HEALTH / BOUNDARY",
+            "glyphHint": "signal waveform",
+            "snapSocketLanguage": "thin neon rim plus small status chip; avoid oversized instructional text",
+            "cameraCue": "center room identity first, then reveal source-backed panels as the player approaches"
+          },
+          "honestyNotes": [
+            "Every panel must display truth status and source when focused.",
+            "Proposal-only panels are visually distinct from read-only observation panels.",
+            "No vendor asset, prefab, or persistent scene mutation is implied by this contract."
+          ]
+        }
+      ],
+      "minimumRuntimeSignals": [
+        "nodeId",
+        "roomName",
+        "identityLabel",
+        "truthStatus",
+        "commandSafety",
+        "sourceHref",
+        "state color"
+      ]
+    }
+  ],
+  "unityRuntimeContract": {
+    "generatedDataPath": "Assets/HapaBlackHorizon/Data/Generated/interior_art_pass_v1.json",
+    "schemaPath": "Assets/HapaBlackHorizon/Data/Schemas/interior_art_pass_v1.schema.json",
+    "loaderExpectation": "Unity may read this file to decorate runtime labels, panel affordances, light colors, and room identity without saving scenes or prefabs.",
+    "requiredSmokeExpectation": "Existing Unity full smoke should remain failures=[] after a future loader consumes this contract."
+  },
+  "acceptanceProof": {
+    "devAndTelemetryShipsHaveClearerRoomIdentity": true,
+    "panelAffordancesCarryTruthAndSafety": true,
+    "hapaAstrosProgressiveDisclosureIncluded": true,
+    "vendorAssetsPrefabsNotPromotedOrMutated": true,
+    "unitySmokeExpectationFailuresEmpty": true
+  }
+}

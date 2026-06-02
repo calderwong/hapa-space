@@ -1,0 +1,358 @@
+{
+  "schemaVersion": "hapa.black_horizon.phase5_hapa_space_feature_parity_matrix.v0.1",
+  "generatedAt": "2026-06-01T16:02:32Z",
+  "proofId": "black-horizon-phase5-hapa-space-feature-parity-matrix",
+  "truthStatus": "repo_local_standards_proof",
+  "producer": "hapa-fleet-compiler/generate_phase5_hapa_space_feature_parity_matrix.py",
+  "taskId": "phase5-gap-hapa-space-feature-parity-matrix",
+  "summary": {
+    "matrixDocumentExists": true,
+    "matrixRowCount": 23,
+    "requiredColumnCount": 8,
+    "requiredColumnsPresent": true,
+    "verifiedCount": 14,
+    "partialCount": 5,
+    "scaffoldCount": 1,
+    "blockedCount": 1,
+    "unknownCount": 1,
+    "deprecatedCount": 1,
+    "gapLinkCount": 5,
+    "stackAuditFeatureSurfaceStatus": "pass",
+    "boardTaskColumn": "review",
+    "blockingFailureCount": 0
+  },
+  "requiredColumns": [
+    "Capability",
+    "API",
+    "CLI",
+    "UI",
+    "Data source",
+    "Auth",
+    "Verification",
+    "Status"
+  ],
+  "statusCounts": {
+    "blocked": 1,
+    "deprecated": 1,
+    "partial": 5,
+    "scaffold": 1,
+    "unknown": 1,
+    "verified": 14
+  },
+  "gapLinks": [
+    {
+      "taskId": "phase5-gap-unity-docs-viewer-surface",
+      "present": true
+    },
+    {
+      "taskId": "phase5-gap-first-party-unity-test-folder",
+      "present": true
+    },
+    {
+      "taskId": "phase5-gap-one-command-operator-launch",
+      "present": true
+    },
+    {
+      "taskId": "phase5-gap-direct-api-parity-map",
+      "present": true
+    },
+    {
+      "taskId": "phase5-physical-phone-controller-alpha",
+      "present": true
+    }
+  ],
+  "matrixRows": [
+    {
+      "Capability": "Project identity and source truth",
+      "API": "hapa.manifest.json; board project state",
+      "CLI": "python3 -m json.tool hapa.manifest.json",
+      "UI": "README and operator scene labels",
+      "Data source": "README.md; AGENTS.md; TESTING.md; manifest",
+      "Auth": "No credentials",
+      "Verification": "Tier 0 docs and manifest check",
+      "Status": "verified"
+    },
+    {
+      "Capability": "Fleet overview and core ship spawn",
+      "API": "Generated fleet manifest consumed by Unity loaders",
+      "CLI": "generate_fleet_manifest.py; data hub check",
+      "UI": "Unity fleet scene with node ships",
+      "Data source": "fleet_manifest.json; ship_cards_draft.json",
+      "Auth": "No credentials",
+      "Verification": "Unity batch smoke and data hub check",
+      "Status": "verified"
+    },
+    {
+      "Capability": "Focus, recenter, and selected-node state",
+      "API": "HapaInputRouter command route",
+      "CLI": "Unity batch smoke; generated reports",
+      "UI": "Focus mode and selected ship HUD",
+      "Data source": "runtime scripts; scene wiring reports",
+      "Auth": "No credentials",
+      "Verification": "scene hardening report and Unity smoke",
+      "Status": "verified"
+    },
+    {
+      "Capability": "Walkable ship interiors",
+      "API": "Runtime interior loaders and generated room maps",
+      "CLI": "Unity batch smoke and generated room panel checks",
+      "UI": "Interior/cockpit panels in Unity",
+      "Data source": "room_panel_presets.json; interior pass sidecars",
+      "Auth": "No credentials",
+      "Verification": "scene hardening and interior reports",
+      "Status": "verified"
+    },
+    {
+      "Capability": "Node telemetry panels",
+      "API": "Generated runtime state and telemetry sidecars",
+      "CLI": "data hub check; telemetry dashboard check",
+      "UI": "operator HUD and room panels",
+      "Data source": "node_runtime_state.json; telemetry dashboard",
+      "Auth": "Read-only local state",
+      "Verification": "telemetry dashboard generator and board smoke",
+      "Status": "verified"
+    },
+    {
+      "Capability": "Overwatch board coordination",
+      "API": "board state, events, telemetry, review endpoints",
+      "CLI": "overwatch-kanban.mjs smoke; move/review commands",
+      "UI": "board at http://127.0.0.1:5181/",
+      "Data source": "append-only event log",
+      "Auth": "No secrets in events",
+      "Verification": "board smoke and Review Gate projection",
+      "Status": "verified"
+    },
+    {
+      "Capability": "Generated data hub",
+      "API": "Unity-facing generated JSON and schema copies",
+      "CLI": "generate_unity_generated_data_hub.py --check",
+      "UI": "data hub operator HUD",
+      "Data source": "unity_generated_data_hub.json; Unity data copies",
+      "Auth": "No credentials",
+      "Verification": "generated-data hub check",
+      "Status": "verified"
+    },
+    {
+      "Capability": "Phone deck and WebSocket controls",
+      "API": "phone bridge health, pairing, WebSocket commands",
+      "CLI": "npm run smoke:controls; npm run smoke:motion; npm run smoke:authority",
+      "UI": "phone deck at http://127.0.0.1:5192/; Unity acknowledgements",
+      "Data source": "phone bridge app; input scripts",
+      "Auth": "Session pairing only; no secrets in UI",
+      "Verification": "bridge smoke plus physical phone acceptance pack",
+      "Status": "partial"
+    },
+    {
+      "Capability": "Physical phone 6DOF controller",
+      "API": "phone motion and orientation bridge",
+      "CLI": "phone motion smoke",
+      "UI": "phone as second-screen controller",
+      "Data source": "phone bridge session state",
+      "Auth": "User device access",
+      "Verification": "requires attached physical-device evidence",
+      "Status": "blocked"
+    },
+    {
+      "Capability": "Live telemetry control plane",
+      "API": "board control-plane endpoint and generated sidecar",
+      "CLI": "control-plane generator check",
+      "UI": "board operator panel and Unity data hub",
+      "Data source": "phase5_live_telemetry_control_plane_alpha.json",
+      "Auth": "Scoped local loopback only",
+      "Verification": "generator and board smoke",
+      "Status": "verified"
+    },
+    {
+      "Capability": "Ship card deck builder",
+      "API": "generated deck and card definitions",
+      "CLI": "ship-card generator checks",
+      "UI": "Unity/operator card deck surfaces",
+      "Data source": "phase5_ship_card_deck_builder_alpha.json",
+      "Auth": "No credentials",
+      "Verification": "deck builder generator check",
+      "Status": "partial"
+    },
+    {
+      "Capability": "Agent crew ops console",
+      "API": "generated crew console sidecar and board route",
+      "CLI": "crew console generator check",
+      "UI": "board and Unity operator surfaces",
+      "Data source": "phase5_agent_crew_ops_console_alpha.json",
+      "Auth": "No credentials",
+      "Verification": "crew console generator and board smoke",
+      "Status": "partial"
+    },
+    {
+      "Capability": "Release and rollback smoke suite",
+      "API": "generated authority and rollback manifests",
+      "CLI": "rollback smoke suite generator check",
+      "UI": "release candidate board surfaces",
+      "Data source": "phase5_release_rollback_smoke_suite.json; rollback manifests",
+      "Auth": "Authority grant required for writes",
+      "Verification": "generated smoke suite and rollback notes",
+      "Status": "partial"
+    },
+    {
+      "Capability": "Content capture pipeline",
+      "API": "generated capture route and privacy rules",
+      "CLI": "capture pipeline generator check",
+      "UI": "content capture board surface",
+      "Data source": "phase5_content_capture_pipeline_alpha.json; screenshots",
+      "Auth": "No credentials; avoid private terminals",
+      "Verification": "capture report and board evidence",
+      "Status": "partial"
+    },
+    {
+      "Capability": "Fleet-scale source inventory",
+      "API": "Quest Keeper boards and node inventory",
+      "CLI": "source inventory generator check",
+      "UI": "future fleet expansion views",
+      "Data source": "phase5_fleet_scale_source_inventory.json",
+      "Auth": "No credentials",
+      "Verification": "source inventory report",
+      "Status": "verified"
+    },
+    {
+      "Capability": "Hapa Space feature parity matrix",
+      "API": "this document as repo-local standards surface",
+      "CLI": "feature parity matrix generator check",
+      "UI": "docs viewer now exposes matrix in Unity",
+      "Data source": "docs/FEATURE_PARITY.md; generated proof sidecar",
+      "Auth": "No credentials",
+      "Verification": "generate_phase5_hapa_space_feature_parity_matrix.py --check",
+      "Status": "verified"
+    },
+    {
+      "Capability": "Unity README and docs viewer",
+      "API": "safe read-only runtime HUD via HapaDocsViewerHud",
+      "CLI": "docs viewer proof and stack parity audit",
+      "UI": "F1/F2 docs HUD with source-copy affordance",
+      "Data source": "README, AGENTS, TESTING, feature matrix, generated proof",
+      "Auth": "No credentials",
+      "Verification": "generate_phase5_unity_docs_viewer_surface.py --check; gap card phase5-gap-unity-docs-viewer-surface",
+      "Status": "verified"
+    },
+    {
+      "Capability": "First-party Unity tests",
+      "API": "no direct runtime API",
+      "CLI": "Unity Test Runner EditMode command and first-party tests",
+      "UI": "not visible in UI; proof in docs/data hub",
+      "Data source": "Assets/HapaBlackHorizon/Tests; TESTING.md; Unity package manifest; generated proof",
+      "Auth": "No credentials",
+      "Verification": "generate_phase5_first_party_unity_tests.py --check; gap card phase5-gap-first-party-unity-test-folder",
+      "Status": "verified"
+    },
+    {
+      "Capability": "One-command operator launch",
+      "API": "local helper services and checks are coordinated by operator_alpha_launch.py",
+      "CLI": "python3 $HAPA_SPACE_ROOT/scripts/operator_alpha_launch.py; optional --start-services --open-unity",
+      "UI": "launch menus, local URLs, health checks, and Unity command plan",
+      "Data source": "README, AGENTS, TESTING, manifest, launch helper, generated proof",
+      "Auth": "No credentials",
+      "Verification": "generate_phase5_one_command_operator_launch.py --check; gap card phase5-gap-one-command-operator-launch",
+      "Status": "verified"
+    },
+    {
+      "Capability": "Direct API parity map",
+      "API": "direct Unity runtime, Overwatch board API, phone bridge API, generated-data contracts, and future Janus/Anvil/Lance boundaries are mapped",
+      "CLI": "generate_phase5_direct_api_parity_map.py --check; board and phone CLI checks",
+      "UI": "Unity runtime command surface is documented as the direct API lane",
+      "Data source": "docs/API_PARITY.md; phase5_direct_api_parity_map.json; input scripts, board server, phone bridge",
+      "Auth": "No credentials; future writes stay authority-gated",
+      "Verification": "generate_phase5_direct_api_parity_map.py --check; gap card phase5-gap-direct-api-parity-map",
+      "Status": "verified"
+    },
+    {
+      "Capability": "Canon orbit and artifact match loop",
+      "API": "generated match/orbit sidecars",
+      "CLI": "match loop and orbit generators",
+      "UI": "Unity orbit scene and match feedback",
+      "Data source": "orbit_epic_clock.json; match loop sidecars",
+      "Auth": "Canon promotion requires review",
+      "Verification": "canon and match reports",
+      "Status": "scaffold"
+    },
+    {
+      "Capability": "Deprecated prototype card-table browser demo",
+      "API": "file and Vite demos exist as earlier exploration",
+      "CLI": "local browser prototype commands",
+      "UI": "old browser scene, not current MVP authority",
+      "Data source": "hapa-card-table-prototype",
+      "Auth": "No credentials",
+      "Verification": "not part of current Operator Alpha path",
+      "Status": "deprecated"
+    },
+    {
+      "Capability": "Unknown external fleet production state",
+      "API": "external services may evolve outside this repo",
+      "CLI": "no current live production fleet command",
+      "UI": "not represented as verified Unity state",
+      "Data source": "future source inventories",
+      "Auth": "Credential scope would be explicit",
+      "Verification": "no current evidence",
+      "Status": "unknown"
+    }
+  ],
+  "acceptance": {
+    "linkedToStackParityAudit": true,
+    "repoLocalMatrixPresent": true,
+    "evidenceArtifactGenerated": true,
+    "secretsFound": 0,
+    "blockingFailures": []
+  },
+  "safety": {
+    "credentialAccessUsed": false,
+    "liveServiceCallsMade": false,
+    "datasetWritesMade": false,
+    "unityPrefabWritesMade": false,
+    "unityPersistentSceneWritesMade": false,
+    "canonPromotionsMade": false,
+    "generatedAssetPromotionsMade": false,
+    "rawCredentialValuesEmitted": false
+  },
+  "sourceAnchors": [
+    {
+      "label": "Hapa Space feature parity matrix",
+      "path": "$HAPA_SPACE_ROOT/docs/FEATURE_PARITY.md",
+      "purpose": "repo-local standards matrix",
+      "exists": true,
+      "sha256": "7ea66b9a2109b0834273f0d0c9d29c75e9ecc614a7e34173a2fd235bbbd4302b"
+    },
+    {
+      "label": "Phase 5 stack parity product audit",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_stack_parity_product_audit.json",
+      "purpose": "linked standards audit",
+      "exists": true,
+      "sha256": null
+    },
+    {
+      "label": "Hapa Space README",
+      "path": "$HAPA_SPACE_ROOT/README.md",
+      "purpose": "project source truth",
+      "exists": true,
+      "sha256": "6fcb213bc3bc5422308781a45cae2ff653f369c07e4b01120fdf3d7b91a0a68c"
+    },
+    {
+      "label": "Hapa Space AGENTS",
+      "path": "$HAPA_SPACE_ROOT/AGENTS.md",
+      "purpose": "agent protocol",
+      "exists": true,
+      "sha256": "7209282a477bb72c8901820f1a9a69274b2d426d748d5b1206f4aeacdc6966cd"
+    },
+    {
+      "label": "Hapa Space TESTING",
+      "path": "$HAPA_SPACE_ROOT/TESTING.md",
+      "purpose": "test ladder",
+      "exists": true,
+      "sha256": "28a28fc9736fcb9f68a6b2a575764d5fecfed5d5a1220b8f25607196251653db"
+    },
+    {
+      "label": "Overwatch event log",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson",
+      "purpose": "append-only board state",
+      "exists": true,
+      "sha256": "57e43c881a3ac1df267ad5fda0ee4b14756bd142d5234d1b5770da000ffde100"
+    }
+  ],
+  "proofHash": "4ebed8d1dc30ae36"
+}

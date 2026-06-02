@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Hapa Black Horizon Phase 6 Human Handoff Wiki Index",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "summary",
+    "sections",
+    "links",
+    "humanActionItems",
+    "autonomousHeartbeatItems",
+    "acceptance",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.phase6_human_handoff_wiki_index.v0.1"
+    },
+    "generatedAt": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "sections": {
+      "type": "array",
+      "minItems": 8
+    },
+    "links": {
+      "type": "object"
+    },
+    "humanActionItems": {
+      "type": "array"
+    },
+    "autonomousHeartbeatItems": {
+      "type": "array"
+    },
+    "acceptance": {
+      "type": "object"
+    },
+    "safety": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

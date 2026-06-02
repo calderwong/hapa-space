@@ -1,0 +1,374 @@
+{
+  "schemaVersion": "hapa.game_match_layer.v0.1",
+  "generatedAt": "2026-05-30T21:40:26.660Z",
+  "matchLayerId": "black-horizon-match-layer-23e692db47344953",
+  "truthStatus": "proposal_protocol",
+  "safeMode": true,
+  "canonMutationEnabled": false,
+  "matchMutationScope": "ephemeral_or_append_only_proposal",
+  "source": {
+    "producer": "hapa-fleet-compiler/generate_game_match_layer.py",
+    "manifestHash": "db703c0bf2e7ca9c",
+    "promotionProtocolId": "build-promotion-protocol-e70f229645f13e67",
+    "orbitClockEventCount": 345,
+    "overwatchEventCount": 345,
+    "truthStatus": "verified_event_projection"
+  },
+  "summary": {
+    "canonNodeCount": 10,
+    "resourceCount": 6,
+    "ruleCount": 4,
+    "proposalCount": 3,
+    "proposalTaskTemplates": 3,
+    "directUnityMutationEnabled": false,
+    "directRepositoryMutationEnabled": false,
+    "directServiceExecutionEnabled": false
+  },
+  "boundaries": [
+    {
+      "id": "canon_fleet",
+      "label": "Canon Fleet",
+      "scope": "Persistent Hapa repository, fleet manifest, Unity generated data, and build promotion protocol.",
+      "persistence": "read_only_generated_or_human_reviewed",
+      "allowedReads": [
+        "fleet_manifest.json",
+        "node_runtime_state.json",
+        "orbit_epic_clock.json",
+        "build_recipe_promotion_protocol.json",
+        "overwatch append-only event log"
+      ],
+      "allowedWrites": [
+        "append_overwatch_task_proposal"
+      ],
+      "forbiddenWrites": [
+        "unity_prefab_write",
+        "persistent_scene_mutation",
+        "repository_mutation",
+        "service_execution",
+        "credential_access",
+        "asset_import_overwrite"
+      ],
+      "promotionRule": "Canon writes require a separate dry-run path and human confirmation through build-promotion-protocol-e70f229645f13e67."
+    },
+    {
+      "id": "match_state",
+      "label": "Match State",
+      "scope": "Temporary game session proposals, artifact claim attempts, resource spends, card merges, and teaching beats.",
+      "persistence": "ephemeral_or_append_only_proposal",
+      "allowedReads": [
+        "canon_fleet",
+        "phone deck commands",
+        "safe visual replay state"
+      ],
+      "allowedWrites": [
+        "ephemeral_match_log",
+        "append_overwatch_task_proposal"
+      ],
+      "forbiddenWrites": [
+        "unity_prefab_write",
+        "persistent_scene_mutation",
+        "repository_mutation",
+        "service_execution",
+        "credential_access",
+        "asset_import_overwrite"
+      ],
+      "promotionRule": "Match outcomes can request work, but they cannot mutate Unity assets, repos, services, or canon state directly."
+    }
+  ],
+  "resources": [
+    {
+      "id": "compute",
+      "label": "Compute",
+      "derivedFrom": [
+        "node.stats.energy",
+        "node.stats.complexity",
+        "runtime duty capacity"
+      ],
+      "matchUse": "Powers build recipes, analysis actions, and high-output node duties.",
+      "displayHint": "blue-white reactor pips"
+    },
+    {
+      "id": "storage",
+      "label": "Storage",
+      "derivedFrom": [
+        "node.stats.cargo",
+        "archive/wiki rooms",
+        "repo artifact surfaces"
+      ],
+      "matchUse": "Holds lore, datasets, generated media, saved proposals, and artifact fragments.",
+      "displayHint": "gold archive cells"
+    },
+    {
+      "id": "time",
+      "label": "Time",
+      "derivedFrom": [
+        "orbit_epic_clock.progressFraction",
+        "task review mass",
+        "blocker drag"
+      ],
+      "matchUse": "Controls orbit windows, time-dilation costs, and when artifact claim phases resolve.",
+      "displayHint": "cyan orbit ticks"
+    },
+    {
+      "id": "love",
+      "label": "Love",
+      "derivedFrom": [
+        "human review",
+        "crew contribution",
+        "care/maintenance duties"
+      ],
+      "matchUse": "Stabilizes crew morale, repairs trust, and improves collaborative proposals.",
+      "displayHint": "soft magenta crew aura"
+    },
+    {
+      "id": "truth",
+      "label": "Truth",
+      "derivedFrom": [
+        "verified_event_projection",
+        "runtime read-only observations",
+        "source provenance"
+      ],
+      "matchUse": "Gates claims, detects false proposals, and improves artifact interpretation.",
+      "displayHint": "green verification lattice"
+    },
+    {
+      "id": "conviction",
+      "label": "Conviction",
+      "derivedFrom": [
+        "priority",
+        "roadmap intent",
+        "confirmation protocol",
+        "human canon decisions"
+      ],
+      "matchUse": "Commits a proposal into the Overwatch queue after review boundaries are explicit.",
+      "displayHint": "amber command sigil"
+    }
+  ],
+  "rules": [
+    {
+      "id": "artifact_claim_window",
+      "label": "Artifact Claim Window",
+      "kind": "artifact_claim",
+      "summary": "Stations and node ships can spend Truth, Time, and Conviction during orbit windows to propose an artifact interpretation or control claim.",
+      "requiredInputs": [
+        "claiming node ids",
+        "resource costs",
+        "orbit phase",
+        "truth evidence"
+      ],
+      "outputs": [
+        "match claim state",
+        "optional Overwatch proposal task"
+      ],
+      "safety": "Creates proposal records only; it cannot change canon ownership of the artifact."
+    },
+    {
+      "id": "card_merge_to_recipe",
+      "label": "Card Merge To Recipe",
+      "kind": "card_merge",
+      "summary": "Three or more Hapa cards can merge into a build-recipe proposal when source-card provenance, resource costs, and node-role fit are present.",
+      "requiredInputs": [
+        "source cards",
+        "approved module ids",
+        "resource costs",
+        "validator result"
+      ],
+      "outputs": [
+        "non-persistent ghost preview",
+        "proposal task template"
+      ],
+      "safety": "Build preview and review console stay non-mutating; saved variants require the promotion protocol."
+    },
+    {
+      "id": "orbit_clock_progression",
+      "label": "Orbit Clock Progression",
+      "kind": "orbit_clock",
+      "summary": "Done tasks advance orbit phase, review/backlog add project mass, and blockers add drag/time dilation.",
+      "requiredInputs": [
+        "append-only Overwatch event log"
+      ],
+      "outputs": [
+        "match timing window",
+        "visual clock state"
+      ],
+      "safety": "The clock is a deterministic projection, not a deadline or service-health claim."
+    },
+    {
+      "id": "match_to_canon_promotion",
+      "label": "Match To Canon Promotion",
+      "kind": "promotion",
+      "summary": "Match proposals can become tracked work. Any asset-producing path must reference build-promotion-protocol-e70f229645f13e67, exact human confirmation, and a dry-run command envelope.",
+      "requiredInputs": [
+        "proposal task",
+        "human/canon review",
+        "promotion protocol",
+        "dry-run output"
+      ],
+      "outputs": [
+        "append-only task",
+        "review evidence"
+      ],
+      "safety": "No direct Unity asset, scene, repo, service, or credential mutation is allowed from match state."
+    }
+  ],
+  "proposalQueue": [
+    {
+      "id": "proposal_artifact_truth_scan_001",
+      "kind": "artifact_claim",
+      "title": "Telemetry truth scan of the alien artifact",
+      "sourceNodeIds": [
+        "hapa-telemetry-node",
+        "hapa-janus-world-node"
+      ],
+      "sourceCards": [
+        "hapa-ship-card-hapa-telemetry-node",
+        "hapa-ship-card-hapa-janus-world-node"
+      ],
+      "resourceCosts": {
+        "compute": 2,
+        "storage": 1,
+        "time": 3,
+        "love": 1,
+        "truth": 5,
+        "conviction": 2
+      },
+      "artifactEffect": "Creates a match-only claim window around the artifact and proposes a read-only telemetry/canon interpretation task.",
+      "promotionPath": "Append Overwatch proposal task; canon artifact state remains unchanged until human review.",
+      "boardTaskTemplate": {
+        "type": "task_created",
+        "actor": "Overwatch",
+        "task_id": "match-proposal-artifact-truth-scan",
+        "payload": {
+          "taskId": "match-proposal-artifact-truth-scan",
+          "title": "Match proposal: artifact truth scan",
+          "description": "Turn the Telemetry + Janus artifact claim beat into a scoped task for a read-only artifact interpretation panel.",
+          "column": "backlog",
+          "owner": "Blue",
+          "priority": "P2",
+          "node": "hapa-janus-world-node",
+          "lane": "Phase 7 / Game Match Layer",
+          "tags": [
+            "match",
+            "artifact",
+            "truth",
+            "proposal"
+          ],
+          "acceptance": [
+            "Proposal is recorded as match-state or Overwatch task data only",
+            "No Unity prefab, scene, repository, service, credential, or asset-import mutation occurs",
+            "Any canon promotion references the build promotion protocol and future dry-run command envelope"
+          ],
+          "truthStatus": "proposal_protocol",
+          "recordOwner": "hapa-overwatch-kanban",
+          "source": "game-match-layer-proposal"
+        }
+      }
+    },
+    {
+      "id": "proposal_card_merge_recipe_review_001",
+      "kind": "card_merge",
+      "title": "Merge validated ship cards into a review-only build proposal",
+      "sourceNodeIds": [
+        "hapa-anvil-node",
+        "hapa-telemetry-node",
+        "hapa-worldbuilding-wiki"
+      ],
+      "sourceCards": [
+        "hapa-ship-card-hapa-telemetry-node",
+        "hapa-ship-card-hapa-worldbuilding-wiki"
+      ],
+      "resourceCosts": {
+        "compute": 4,
+        "storage": 2,
+        "time": 2,
+        "love": 1,
+        "truth": 4,
+        "conviction": 3
+      },
+      "artifactEffect": "Creates a match-only card merge animation that points at the existing ghost preview and builder review console.",
+      "promotionPath": "Requires build promotion protocol, exact confirmation phrase, and a future dry-run command before any asset is saved.",
+      "boardTaskTemplate": {
+        "type": "task_created",
+        "actor": "Overwatch",
+        "task_id": "match-proposal-card-merge-review",
+        "payload": {
+          "taskId": "match-proposal-card-merge-review",
+          "title": "Match proposal: card merge review path",
+          "description": "Prototype a match-state card merge that produces a review-only build proposal and never writes generated prefabs.",
+          "column": "backlog",
+          "owner": "Red",
+          "priority": "P2",
+          "node": "hapa-anvil-node",
+          "lane": "Phase 7 / Game Match Layer",
+          "tags": [
+            "match",
+            "cards",
+            "builder",
+            "proposal"
+          ],
+          "acceptance": [
+            "Proposal is recorded as match-state or Overwatch task data only",
+            "No Unity prefab, scene, repository, service, credential, or asset-import mutation occurs",
+            "Any canon promotion references the build promotion protocol and future dry-run command envelope"
+          ],
+          "truthStatus": "proposal_protocol",
+          "recordOwner": "hapa-overwatch-kanban",
+          "source": "game-match-layer-proposal"
+        }
+      }
+    },
+    {
+      "id": "proposal_orbit_resource_dashboard_001",
+      "kind": "resource_dashboard",
+      "title": "Orbit resource dashboard for second-screen strategy view",
+      "sourceNodeIds": [
+        "hapa-janus-world-node",
+        "hapa-telemetry-node"
+      ],
+      "sourceCards": [
+        "hapa-ship-card-hapa-janus-world-node",
+        "hapa-ship-card-hapa-telemetry-node"
+      ],
+      "resourceCosts": {
+        "compute": 1,
+        "storage": 1,
+        "time": 2,
+        "love": 2,
+        "truth": 3,
+        "conviction": 1
+      },
+      "artifactEffect": "Creates an overhead match-state dashboard for orbit phase, resource pressure, claims, and proposal queue.",
+      "promotionPath": "Append an Overwatch task for UI work; no phone pairing, Unity scene, or service mutation is performed by the match layer.",
+      "boardTaskTemplate": {
+        "type": "task_created",
+        "actor": "Overwatch",
+        "task_id": "match-proposal-orbit-resource-dashboard",
+        "payload": {
+          "taskId": "match-proposal-orbit-resource-dashboard",
+          "title": "Match proposal: orbit resource dashboard",
+          "description": "Design the phone/desktop overhead strategy dashboard for match resources and artifact claim windows.",
+          "column": "backlog",
+          "owner": "Green",
+          "priority": "P2",
+          "node": "hapa-janus-world-node",
+          "lane": "Phase 7 / Game Match Layer",
+          "tags": [
+            "match",
+            "phone",
+            "resources",
+            "proposal"
+          ],
+          "acceptance": [
+            "Proposal is recorded as match-state or Overwatch task data only",
+            "No Unity prefab, scene, repository, service, credential, or asset-import mutation occurs",
+            "Any canon promotion references the build promotion protocol and future dry-run command envelope"
+          ],
+          "truthStatus": "proposal_protocol",
+          "recordOwner": "hapa-overwatch-kanban",
+          "source": "game-match-layer-proposal"
+        }
+      }
+    }
+  ],
+  "mvpAction": "Use this as the first deterministic contract for match UI, artifact claims, card merges, and proposal-to-Kanban work without mutating canon."
+}

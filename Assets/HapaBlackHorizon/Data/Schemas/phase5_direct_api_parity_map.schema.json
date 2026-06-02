@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.phase5_direct_api_parity_map.v0.1",
+  "title": "Hapa Black Horizon Phase 5 Direct API Parity Map",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "proofId",
+    "summary",
+    "boardApi",
+    "phoneBridgeApi",
+    "directUnityRuntime",
+    "acceptance",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.phase5_direct_api_parity_map.v0.1"
+    },
+    "proofId": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "boardApi": {
+      "type": "object"
+    },
+    "phoneBridgeApi": {
+      "type": "object"
+    },
+    "directUnityRuntime": {
+      "type": "object"
+    },
+    "acceptance": {
+      "type": "object"
+    },
+    "safety": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

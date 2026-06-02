@@ -1,0 +1,310 @@
+{
+  "schemaVersion": "hapa.black_horizon.phase7_web_visual_parity_polish.v0.1",
+  "truthStatus": "browser_visual_smoke",
+  "generatedAt": "2026-06-01T23:26:13Z",
+  "taskId": "phase7-web-visual-parity-polish",
+  "summary": {
+    "readyForReview": true,
+    "blockingFailureCount": 0,
+    "blockingFailures": [],
+    "modelCount": 9,
+    "textureCount": 17,
+    "sourceCheckPassCount": 9,
+    "sourceCheckCount": 9,
+    "cssCheckPassCount": 3,
+    "cssCheckCount": 3,
+    "desktopNonDarkRatio": 0.513,
+    "mobileNonDarkRatio": 0.5182,
+    "readyAssets": [
+      "10",
+      "10"
+    ],
+    "visibleLabels": [
+      "1",
+      "1"
+    ]
+  },
+  "acceptance": {
+    "kitMeshesAvailable": true,
+    "kitTexturesAvailable": true,
+    "sourceVisualTermsPresent": true,
+    "responsiveCssTermsPresent": true,
+    "desktopAndMobileSmokePass": true,
+    "mobileInspectorClearsDock": true,
+    "pixelMetricsPass": true,
+    "screenshotsExist": true
+  },
+  "sourceChecks": [
+    {
+      "id": "visual_profiles",
+      "term": "shipVisualProfiles",
+      "present": true
+    },
+    {
+      "id": "kit_scale_normalization",
+      "term": "normalizeKitAsset",
+      "present": true
+    },
+    {
+      "id": "material_illumination",
+      "term": "stationIllum",
+      "present": true
+    },
+    {
+      "id": "screen_materials",
+      "term": "screenAlpha",
+      "present": true
+    },
+    {
+      "id": "rim_lighting",
+      "term": "rimLight",
+      "present": true
+    },
+    {
+      "id": "deck_fill_lighting",
+      "term": "lowDeckLight",
+      "present": true
+    },
+    {
+      "id": "smoke_dataset",
+      "term": "document.documentElement.dataset.visualPass",
+      "present": true
+    },
+    {
+      "id": "single_label_focus",
+      "term": "visibleLabels",
+      "present": true
+    },
+    {
+      "id": "capture_buffer",
+      "term": "preserveDrawingBuffer",
+      "present": true
+    }
+  ],
+  "cssChecks": [
+    {
+      "id": "mobile_inspector_clearance",
+      "term": "bottom: 176px",
+      "present": true
+    },
+    {
+      "id": "compact_mobile_dock",
+      "term": "grid-template-columns: 104px 1fr",
+      "present": true
+    },
+    {
+      "id": "mobile_terminal_stack",
+      "term": "grid-template-columns: 1fr",
+      "present": true
+    }
+  ],
+  "browserSmoke": {
+    "generatedAt": "2026-06-01T23:21:18.911Z",
+    "captures": [
+      {
+        "name": "phase7_web_visual_parity_desktop_focus",
+        "width": 1440,
+        "height": 980,
+        "url": "http://127.0.0.1:5177/web-demo.html?node=hapa-media-node&mode=focus&v=phase7-visual-polish-final",
+        "dataset": {
+          "assetCount": "10",
+          "readyAssets": "10",
+          "selectedNode": "hapa-mlx-station",
+          "viewMode": "focus",
+          "visibleLabels": "1",
+          "visualPass": "phase7-web-visual-parity-polish-v1"
+        },
+        "dom": {
+          "canvasRect": {
+            "bottom": 980,
+            "height": 980,
+            "left": 0,
+            "right": 1440,
+            "top": 0,
+            "width": 1440,
+            "x": 0,
+            "y": 0
+          },
+          "dockRect": {
+            "bottom": 962,
+            "height": 204,
+            "left": 18,
+            "right": 410,
+            "top": 758,
+            "width": 392,
+            "x": 18,
+            "y": 758
+          },
+          "fleetText": "10 nodes",
+          "modeText": "focus",
+          "rightPanelRect": {
+            "bottom": 463.671875,
+            "height": 445.671875,
+            "left": 1032,
+            "right": 1422,
+            "top": 18,
+            "width": 390,
+            "x": 1032,
+            "y": 18
+          },
+          "selectedNodeTitle": "hapa-mlx-station",
+          "title": "Hapa Black Horizon Web Demo"
+        },
+        "pngPath": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/phase7_web_visual_parity_desktop_focus.png"
+      },
+      {
+        "name": "phase7_web_visual_parity_mobile_focus",
+        "width": 390,
+        "height": 844,
+        "url": "http://127.0.0.1:5177/web-demo.html?node=hapa-media-node&mode=focus&v=phase7-visual-polish-final-mobile",
+        "dataset": {
+          "assetCount": "10",
+          "readyAssets": "10",
+          "selectedNode": "hapa-mlx-station",
+          "viewMode": "focus",
+          "visibleLabels": "1",
+          "visualPass": "phase7-web-visual-parity-polish-v1"
+        },
+        "dom": {
+          "canvasRect": {
+            "bottom": 844,
+            "height": 844,
+            "left": 0,
+            "right": 390,
+            "top": 0,
+            "width": 390,
+            "x": 0,
+            "y": 0
+          },
+          "dockRect": {
+            "bottom": 834,
+            "height": 158,
+            "left": 10,
+            "right": 340,
+            "top": 676,
+            "width": 330,
+            "x": 10,
+            "y": 676
+          },
+          "fleetText": "10 nodes",
+          "modeText": "focus",
+          "rightPanelRect": {
+            "bottom": 668,
+            "height": 320.71875,
+            "left": 50,
+            "right": 380,
+            "top": 347.28125,
+            "width": 330,
+            "x": 50,
+            "y": 347.28125
+          },
+          "selectedNodeTitle": "hapa-mlx-station",
+          "title": "Hapa Black Horizon Web Demo"
+        },
+        "pngPath": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/phase7_web_visual_parity_mobile_focus.png"
+      }
+    ]
+  },
+  "pixelMetrics": {
+    "captures": [
+      {
+        "path": "hapa-mvp-demo-notes/phase7_web_visual_parity_desktop_focus.png",
+        "size": [
+          1440,
+          980
+        ],
+        "nonDarkRatio": 0.513,
+        "brightRatio": 0.0824,
+        "accentRatio": 0.206,
+        "meanRgb": [
+          28.9,
+          50.0,
+          62.8
+        ]
+      },
+      {
+        "path": "hapa-mvp-demo-notes/phase7_web_visual_parity_mobile_focus.png",
+        "size": [
+          390,
+          844
+        ],
+        "nonDarkRatio": 0.5182,
+        "brightRatio": 0.0473,
+        "accentRatio": 0.1008,
+        "meanRgb": [
+          27.3,
+          41.1,
+          50.9
+        ]
+      }
+    ]
+  },
+  "sourceFiles": [
+    {
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-card-table-prototype/src/blackHorizonWebDemo.ts",
+      "role": "Three.js runtime visual pass",
+      "exists": true,
+      "sizeBytes": 51378,
+      "sha256": "67d30c874dd5c58619de971aa693dace095629cc04c670fe5f039dc4b8a677f2"
+    },
+    {
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-card-table-prototype/src/web-demo.css",
+      "role": "responsive web demo CSS",
+      "exists": true,
+      "sizeBytes": 8863,
+      "sha256": "7a87e78af749b1a6e16a91284583cbb2de37e484ac4690b86283109dd6ef4189"
+    },
+    {
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-card-table-prototype/WEB_DEMO_NOTES.md",
+      "role": "web demo notes",
+      "exists": true,
+      "sizeBytes": 3315,
+      "sha256": "60ade31cefc7e15f9c00ce85cd9bd3aa81c9141d06bf9cebfc72b947fd22149d"
+    },
+    {
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-card-table-prototype/public/assets/creepycat/manifest.json",
+      "role": "exported CreepyCat asset manifest",
+      "exists": true,
+      "sizeBytes": 6732,
+      "sha256": "8e2e8b8dbce7e4f2e7617d911a48dc4f39866fe93e9b642b9db5f21fbc640d39"
+    },
+    {
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/phase7_web_visual_parity_browser_smoke.json",
+      "role": "browser visual smoke",
+      "exists": true,
+      "sizeBytes": 3017,
+      "sha256": "ff1026436b2854ca17229d0d6ba0fa9a771d66af83dbaa8e5fd912a00a044e61"
+    },
+    {
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/phase7_web_visual_parity_pixel_metrics.json",
+      "role": "screenshot pixel metrics",
+      "exists": true,
+      "sizeBytes": 619,
+      "sha256": "981a5fa6592af587080192085388e0a937d61b244234ebee6c261d93a5ae492e"
+    },
+    {
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/phase7_web_visual_parity_desktop_focus.png",
+      "role": "desktop focus screenshot",
+      "exists": true,
+      "sizeBytes": 150572,
+      "sha256": "6465ff61b248662f38dc4ac25caef3efbe4a0a1ef5abc3186da9dcb9ffceec71"
+    },
+    {
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/phase7_web_visual_parity_mobile_focus.png",
+      "role": "mobile focus screenshot",
+      "exists": true,
+      "sizeBytes": 45418,
+      "sha256": "fa43a5f497d0874b127eec9acbfbe7517837bacb76ba2772496c157cefea898c"
+    }
+  ],
+  "safety": {
+    "credentialAccessed": false,
+    "liveServiceCalled": false,
+    "datasetWritesMade": false,
+    "unityPrefabWritesMade": false,
+    "unityPersistentSceneWritesMade": false,
+    "canonPromoted": false,
+    "physicalPhoneAcceptanceClaimed": false,
+    "rollback": "Revert the Phase 7 changes in blackHorizonWebDemo.ts and web-demo.css; generated proof artifacts can be regenerated from the prior build."
+  }
+}

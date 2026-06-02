@@ -1,0 +1,203 @@
+{
+  "schemaVersion": "hapa.black_horizon.live_node_service_call_pilot.v0.1",
+  "pilotId": "black-horizon-phase4b-live-node-service-call-pilot-v1",
+  "generatedAt": "2026-05-31T06:47:32Z",
+  "truthStatus": "live_node_service_call_pilot",
+  "taskId": "phase4b-live-node-service-call-pilot",
+  "target": {
+    "nodeId": "hapa-mlx-station",
+    "endpoint": "http://127.0.0.1:8723/health",
+    "method": "GET",
+    "loopbackOnly": true,
+    "timeoutSeconds": 1.25,
+    "fallback": "Use previous node_runtime_state service observation if the live call fails."
+  },
+  "authority": {
+    "grantId": "human-authorization-grant-2026-05-31",
+    "grantPath": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
+    "targetClass": "live_service_call",
+    "mode": "live_read",
+    "credentialProfile": "node-service-readonly",
+    "credentialEnvName": "HAPA_NODE_SERVICE_TOKEN",
+    "credentialEnvPresenceChecked": true,
+    "credentialSecretPresent": false,
+    "credentialSecretValueStored": false,
+    "credentialSecretValueLoaded": false,
+    "authorizationHeaderSent": false,
+    "redactionProofPath": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_secret_profile_redaction_harness.json",
+    "operationLedgerPath": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_authority_operation_ledger.json"
+  },
+  "runtimeEvidence": {
+    "nodeId": "hapa-mlx-station",
+    "displayName": "hapa-mlx-station",
+    "shipClass": "Media Foundry Carrier",
+    "endpoint": "http://127.0.0.1:8723/health",
+    "credentialProfile": "node-service-readonly",
+    "responseState": "ok",
+    "liveObservationAt": "2026-05-31T06:47:32Z",
+    "liveCall": {
+      "attempted": true,
+      "ok": true,
+      "state": "ok",
+      "method": "GET",
+      "url": "http://127.0.0.1:8723/health",
+      "statusCode": 200,
+      "elapsedMs": 6.97,
+      "timeoutSeconds": 1.25,
+      "response": {
+        "responseShape": "json",
+        "keys": [
+          "api_version",
+          "ok",
+          "service",
+          "time"
+        ],
+        "allowedFields": {
+          "ok": true,
+          "service": "hapa-media-gen-node",
+          "api_version": "v1",
+          "time": "2026-05-31T06:47:32.193254+00:00"
+        },
+        "redactedBodyHash": "ed80fa296006da752d5c5692615d3eeddf5460a0a2d8c6ba073ef8c86f1bd584",
+        "rawBodyStored": false
+      },
+      "summary": "Public loopback endpoint returned normalized response evidence."
+    },
+    "fallback": {
+      "used": false,
+      "source": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json",
+      "priorObservationSummary": "Safe loopback endpoint http://127.0.0.1:8723 answered health; capabilities require auth and were not read.",
+      "priorObservationValue": {
+        "overall": "healthy",
+        "baseUrl": "http://127.0.0.1:8723",
+        "candidateCount": 2,
+        "attempts": [
+          {
+            "baseUrl": "http://127.0.0.1:8723",
+            "source": "$HAPA_DESKTOP_ROOT/hapa-telemetry-node/hapa_telemetry_node/discovery.py known port map",
+            "health": {
+              "endpoint": "/health",
+              "url": "http://127.0.0.1:8723/health",
+              "attempted": true,
+              "state": "ok",
+              "statusCode": 200,
+              "ok": true,
+              "responseShape": "json",
+              "responseSummary": {
+                "ok": true,
+                "service": "hapa-media-gen-node",
+                "api_version": "v1",
+                "keys": [
+                  "api_version",
+                  "ok",
+                  "service",
+                  "time"
+                ]
+              },
+              "summary": "Public loopback endpoint returned JSON."
+            },
+            "capabilities": [
+              {
+                "endpoint": "/v1/capabilities",
+                "url": "http://127.0.0.1:8723/v1/capabilities",
+                "attempted": true,
+                "state": "not_found",
+                "statusCode": 404,
+                "ok": false,
+                "summary": "HTTP 404; no credentials were supplied."
+              },
+              {
+                "endpoint": "/capabilities",
+                "url": "http://127.0.0.1:8723/capabilities",
+                "attempted": true,
+                "state": "auth_required",
+                "statusCode": 401,
+                "ok": false,
+                "summary": "HTTP 401; no credentials were supplied."
+              }
+            ],
+            "capabilityState": "auth_required"
+          }
+        ],
+        "capabilityState": "auth_required",
+        "probeSafety": {
+          "loopbackOnly": true,
+          "credentialAccess": false,
+          "authorizationHeaderSent": false,
+          "authenticatedRoutesRead": false,
+          "serviceStarted": false,
+          "timeoutSeconds": 0.8,
+          "sources": [
+            "$HAPA_DESKTOP_ROOT/hapa-telemetry-node/hapa_telemetry_node/discovery.py known media hub port",
+            "$HAPA_DESKTOP_ROOT/hapa-telemetry-node/hapa_telemetry_node/discovery.py known port map"
+          ]
+        }
+      }
+    }
+  },
+  "validation": {
+    "targetNodeDocumented": true,
+    "endpointDocumented": true,
+    "credentialProfileDocumented": true,
+    "timeoutDocumented": true,
+    "fallbackDocumented": true,
+    "liveCallAttempted": true,
+    "responseNormalized": true,
+    "rawResponseBodyStored": false,
+    "rawCredentialValuesEmitted": 0,
+    "credentialSecretValuesLoaded": 0,
+    "authorizationHeadersSent": 0,
+    "liveServiceCallsMade": 1,
+    "datasetWritesMade": 0,
+    "prefabWritesMade": 0,
+    "persistentSceneWritesMade": 0,
+    "canonPromotionsMade": 0,
+    "generatedAssetPromotionsMade": 0,
+    "failures": []
+  },
+  "sourceAnchors": [
+    {
+      "label": "Human authorization grant",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
+      "exists": true,
+      "purpose": "Authorizes scoped live calls with secret/rollback/evidence constraints."
+    },
+    {
+      "label": "Authority operation ledger",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_authority_operation_ledger.json",
+      "exists": true,
+      "purpose": "Defines how privileged operations carry evidence and rollback notes."
+    },
+    {
+      "label": "Secret redaction harness",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_secret_profile_redaction_harness.json",
+      "exists": true,
+      "purpose": "Defines credential profile and no-secret-output proof."
+    },
+    {
+      "label": "Node runtime state",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json",
+      "exists": true,
+      "purpose": "Provides target node and fallback service observation."
+    },
+    {
+      "label": "Phase 4B authority architecture pass",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4B_AUTHORITY_ARCHITECTURE_PASS_2026-05-31.md",
+      "exists": true,
+      "purpose": "Defines live adapter architecture."
+    }
+  ],
+  "safety": {
+    "loopbackOnly": true,
+    "methodSafe": true,
+    "readOnlyEndpoint": true,
+    "credentialValueStored": 0,
+    "authorizationHeaderSent": 0,
+    "serviceStarted": 0,
+    "datasetWrites": 0,
+    "prefabWrites": 0,
+    "persistentSceneWrites": 0,
+    "canonPromotions": 0,
+    "generatedAssetPromotions": 0
+  }
+}

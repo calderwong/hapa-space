@@ -1,0 +1,99 @@
+# Hapa Space Agent Protocol
+
+This file is the first local protocol note for agents working inside `$HAPA_SPACE_ROOT`.
+
+## Project Identity
+
+- Node id: `hapa-space`
+- Role: Unity simulation and operator-viewer for the Hapa Black Horizon MVP.
+- Primary scene: `Assets/HapaBlackHorizon/Scenes/HapaBlackHorizonFleetMVP.unity`
+- Node manifest: `hapa.manifest.json`
+- Coordination board: `http://127.0.0.1:5181/`
+
+## Before Changing Anything
+
+1. Check the Overwatch board for the current task and evidence expectations.
+2. Read `README.md`, `hapa.manifest.json`, and the relevant generated data under `Assets/HapaBlackHorizon/Data/Generated`.
+3. Preserve unrelated user or Unity-generated changes.
+4. Prefer runtime/generated-data changes over prefab or persistent scene writes when a prototype can be proven that way.
+5. Read `docs/PUBLICATION_BOUNDARY.md` before staging assets, generated data, captures, or vendor kit material.
+
+## Unity Conventions
+
+- Keep Hapa runtime code under `Assets/HapaBlackHorizon/Scripts`.
+- Keep generated data under `Assets/HapaBlackHorizon/Data/Generated`.
+- Keep generated schemas under `Assets/HapaBlackHorizon/Data/Schemas`.
+- Keep purchased/vendor assets traceable under their original vendor paths unless a promotion task authorizes a copied Hapa-safe prefab library.
+- Keep raw vendor kit assets, captures, recordings, app bundles, and private/generated exports outside public Git unless a publication review explicitly promotes them.
+- Use the existing runtime bootstrap/loaders before adding new scene-only singletons.
+- Use editor helpers in `Assets/HapaBlackHorizon/Scripts/Editor` for launch and smoke verification.
+
+## Authority Rules
+
+The human authorization grant allows scoped credential access, live service calls, dataset writes, prefab/scene writes, canon promotion, and generated asset promotion for Black Horizon work. The grant is not a reason to be casual.
+
+Every authority-crossing action must:
+
+- Have an Overwatch task or checkpoint.
+- Avoid logging raw secrets, tokens, headers, `.env` contents, or private credentials.
+- Prefer a read-only probe before a write.
+- Record evidence and rollback notes.
+- Verify before marking the work review-ready.
+
+Do not run destructive cleanup, paid external actions, broad asset rewrites, or unrelated repo mutations unless the human explicitly asks for that action.
+
+## Launch And Smoke
+
+Operator Alpha one-command check:
+
+```bash
+python3 $HAPA_SPACE_ROOT/scripts/operator_alpha_launch.py
+```
+
+Operator Alpha one-command launch:
+
+```bash
+python3 $HAPA_SPACE_ROOT/scripts/operator_alpha_launch.py --start-services --open-unity
+```
+
+Open the project:
+
+```bash
+/Applications/Unity/Hub/Editor/6000.4.9f1/Unity.app/Contents/MacOS/Unity -projectPath $HAPA_SPACE_ROOT
+```
+
+Editor menu launch:
+
+```text
+Hapa > Black Horizon > Launch MVP Demo
+```
+
+Batch smoke:
+
+```bash
+/Applications/Unity/Hub/Editor/6000.4.9f1/Unity.app/Contents/MacOS/Unity \
+  -batchmode \
+  -projectPath $HAPA_SPACE_ROOT \
+  -executeMethod HapaBlackHorizon.EditorVerification.HapaBlackHorizonBatchVerifier.RunRedGreenSceneWiring \
+  -logFile /tmp/hapa_black_horizon_unity_batch.log
+```
+
+Expected report:
+
+```text
+/tmp/hapa_red_green_scene_wiring_report.json
+```
+
+Generated-data and board checks live in:
+
+```text
+$HAPA_COMPILER_WORKSPACE
+```
+
+Use:
+
+```bash
+python3 hapa-fleet-compiler/generate_unity_generated_data_hub.py --check
+python3 hapa-fleet-compiler/generate_operator_telemetry_dashboard_v1.py --check
+node hapa-overwatch-kanban/bin/overwatch-kanban.mjs smoke hapa-black-horizon-mvp
+```

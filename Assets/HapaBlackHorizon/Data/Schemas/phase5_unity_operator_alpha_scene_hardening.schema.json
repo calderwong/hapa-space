@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.phase5.unity_operator_alpha_scene_hardening.v0.1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "contractId",
+    "truthStatus",
+    "summary",
+    "unityBaseline",
+    "sceneHierarchy",
+    "cameraStates",
+    "focusContract",
+    "interiorContract",
+    "prefabAndRollbackEvidence",
+    "smokeSnapshot",
+    "failures",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.phase5.unity_operator_alpha_scene_hardening.v0.1"
+    },
+    "generatedAt": {
+      "type": "string"
+    },
+    "contractId": {
+      "type": "string"
+    },
+    "truthStatus": {
+      "const": "verified_runtime_scene_hardening_contract"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "unityBaseline": {
+      "type": "object"
+    },
+    "sceneHierarchy": {
+      "type": "object"
+    },
+    "cameraStates": {
+      "type": "array"
+    },
+    "focusContract": {
+      "type": "array"
+    },
+    "interiorContract": {
+      "type": "array"
+    },
+    "verifierRegressionContract": {
+      "type": "array"
+    },
+    "prefabAndRollbackEvidence": {
+      "type": "array"
+    },
+    "smokeSnapshot": {
+      "type": "object"
+    },
+    "failures": {
+      "type": "object"
+    },
+    "safety": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.unity_persistence_promotion_pilot.v0.1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "promotionId",
+    "generatedAt",
+    "truthStatus",
+    "taskId",
+    "target",
+    "authority",
+    "rollback",
+    "writeResult",
+    "unitySmoke",
+    "validation",
+    "sourceAnchors",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.unity_persistence_promotion_pilot.v0.1"
+    },
+    "promotionId": {
+      "type": "string"
+    },
+    "generatedAt": {
+      "type": "string"
+    },
+    "truthStatus": {
+      "const": "unity_persistence_promotion_pilot"
+    },
+    "taskId": {
+      "const": "phase4b-unity-persistence-promotion-pilot"
+    },
+    "target": {
+      "type": "object"
+    },
+    "authority": {
+      "type": "object"
+    },
+    "rollback": {
+      "type": "object"
+    },
+    "writeResult": {
+      "type": "object"
+    },
+    "unitySmoke": {
+      "type": "object"
+    },
+    "validation": {
+      "type": "object"
+    },
+    "sourceAnchors": {
+      "type": "array"
+    },
+    "safety": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,319 @@
+{
+  "schemaVersion": "hapa.black_horizon.canon_orbit_artifact_promotion_pack.v0.1",
+  "packId": "black-horizon-orbit-artifact-loop-v0.1",
+  "taskId": "phase4b-canon-orbit-artifact-promotion-pack",
+  "generatedAt": "2026-05-31T10:11:52Z",
+  "truthStatus": "canon_game_rule_promoted_v0_1",
+  "summary": {
+    "canonVersion": "black-horizon-orbit-artifact-loop-v0.1",
+    "claimCount": 6,
+    "sourceCount": 15,
+    "missingSourceCount": 0,
+    "activeFleetNodes": 10,
+    "draftShipCards": 10,
+    "proposalCards": 3,
+    "artifactId": "black-horizon-alien-artifact",
+    "artifactCanonOwner": null,
+    "artifactClaimPressure": 6,
+    "boardEventsAtPromotion": 925,
+    "canonPromotionsMade": 1,
+    "rawCredentialValuesEmitted": 0
+  },
+  "promotion": {
+    "type": "canon_orbit_artifact_game_rule",
+    "version": "black-horizon-orbit-artifact-loop-v0.1",
+    "status": "promoted",
+    "scope": "Canonize the Black Horizon orbit/artifact/fleet loop as a v0.1 game-rule and world framing layer.",
+    "doesNotPromote": [
+      "final artifact owner",
+      "win/loss authority",
+      "repository mutation",
+      "live service mutation",
+      "Unity prefab or persistent scene changes",
+      "dataset writes",
+      "generated asset publication"
+    ]
+  },
+  "canonicalClaims": [
+    {
+      "id": "black_horizon_setting",
+      "status": "canon_game_rule_v0_1",
+      "claim": "Black Horizon is the Hapa game/world layer where Operating Fleet Alpha becomes an explorable fleet around a high-gravity decision space.",
+      "evidence": [
+        "HAPA_BLACK_HORIZON_MVP_NEXT_STEPS.md",
+        "$HAPA_DESKTOP_ROOT/Hapa_Worldbuilding_Wiki/Operations/Flow Explainers/Black Horizon Repo-To-Ship World Loop.md"
+      ]
+    },
+    {
+      "id": "twin_black_hole_orbit_table",
+      "status": "canon_game_rule_v0_1",
+      "claim": "The first canonical table shape uses two black holes, two station prototypes, orbit lanes, and a central alien artifact as the readable board.",
+      "evidence": [
+        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/black_horizon_match_loop_v1.json",
+        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/orbit_epic_clock.json"
+      ],
+      "currentValues": {
+        "stations": 2,
+        "artifactId": "black-horizon-alien-artifact",
+        "phaseDegrees": 64.29,
+        "timeDilationMultiplier": 1.603
+      }
+    },
+    {
+      "id": "artifact_ownership_unresolved",
+      "status": "canon_boundary_v0_1",
+      "claim": "The alien artifact is canonically contested and unresolved in this version; match play may create pressure and interpretation windows, but does not assign final ownership.",
+      "evidence": [
+        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/black_horizon_match_loop_v1.json",
+        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/black_horizon_match_loop_v2_playability.json",
+        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4_playable_match_loop_v3.json"
+      ],
+      "currentValues": {
+        "artifactClaimPressure": 6,
+        "canonOwner": null,
+        "ownershipMutationEnabled": false
+      }
+    },
+    {
+      "id": "orbit_as_epic_clock",
+      "status": "canon_game_rule_v0_1",
+      "claim": "One orbit is the canonical epic clock metaphor: task progress moves phase, review pressure adds time dilation, and completed work stabilizes the fleet.",
+      "evidence": [
+        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/orbit_epic_clock.json",
+        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase3b_orbit_epic_progress_binding_v2.json"
+      ],
+      "currentValues": {
+        "orbitClockPhase": 64.29,
+        "bindingPhase": 43.9,
+        "bindingEvents": 516,
+        "bindingTasks": 82
+      }
+    },
+    {
+      "id": "stations_as_truth_and_forge",
+      "status": "canon_game_rule_v0_1",
+      "claim": "The two prototype stations are canonically named as the Inner Station / Truth Garden and Outer Station / Forge Ring for the v0.1 game loop.",
+      "evidence": [
+        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/black_horizon_match_loop_v1.json"
+      ],
+      "currentValues": {
+        "stations": [
+          {
+            "id": "stationA",
+            "label": "Inner Station / Truth Garden",
+            "role": "artifact interpretation",
+            "claim": 4
+          },
+          {
+            "id": "stationB",
+            "label": "Outer Station / Forge Ring",
+            "role": "resource pressure",
+            "claim": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "proposal_cards_drive_safe_match_pressure",
+      "status": "canon_game_rule_v0_1",
+      "claim": "Cards may create match-state pressure, resource deltas, and Overwatch task proposals; they do not silently mutate repositories, services, prefabs, scenes, datasets, or final canon outcomes.",
+      "evidence": [
+        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/game_match_layer.json",
+        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/black_horizon_match_loop_v2_playability.json",
+        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4_playable_match_loop_v3.json"
+      ],
+      "currentValues": {
+        "proposalCount": 3,
+        "v2ChoiceCount": 3,
+        "v3ChoiceCount": 3
+      }
+    }
+  ],
+  "gameRules": [
+    {
+      "id": "one_orbit_one_epic",
+      "rule": "One Black Horizon orbit is one epic-scale progress loop.",
+      "authority": "canon_game_rule_v0_1"
+    },
+    {
+      "id": "review_pressure_time_dilation",
+      "rule": "Review and backlog pressure increase time dilation until evidence is accepted or deferred.",
+      "authority": "canon_game_rule_v0_1"
+    },
+    {
+      "id": "artifact_pressure_not_ownership",
+      "rule": "Artifact claim pressure is readable game state; ownership remains unresolved unless a future explicit canon decision assigns it.",
+      "authority": "canon_boundary_v0_1"
+    },
+    {
+      "id": "cards_create_proposals",
+      "rule": "Hapa Cards create resources, pressure, and Overwatch proposals; privileged writes require authority envelopes and rollback evidence.",
+      "authority": "canon_game_rule_v0_1"
+    },
+    {
+      "id": "stations_hold_roles",
+      "rule": "Truth Garden interprets artifact signals; Forge Ring converts resources and cards into reviewed build pressure.",
+      "authority": "canon_game_rule_v0_1"
+    },
+    {
+      "id": "fleet_tracks_repositories",
+      "rule": "Node ships remain tied to repository evidence, room/panel contracts, and generated ship cards.",
+      "authority": "canon_game_rule_v0_1"
+    }
+  ],
+  "sourceEvidence": [
+    {
+      "label": "Human authorization grant",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
+      "exists": true,
+      "purpose": "Authority for scoped canon promotion.",
+      "sha256": "569c076feb7634edfdde8e2b5bd51a8f4bdcec4382eab00a09f3cd104d59c325"
+    },
+    {
+      "label": "Authority ledger",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_authority_operation_ledger.json",
+      "exists": true,
+      "purpose": "Authority evidence model.",
+      "sha256": "0b9be7496cbfc8b0605a1435e4f5dcfb136edca1515c3814b6110667938dea31"
+    },
+    {
+      "label": "Redaction harness",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_secret_profile_redaction_harness.json",
+      "exists": true,
+      "purpose": "Secret-handling guardrail.",
+      "sha256": "e8efcadb638ee948193019c839a6067823eb24014d1f6e83cd8cee39da850665"
+    },
+    {
+      "label": "Phase 4B architecture pass",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4B_AUTHORITY_ARCHITECTURE_PASS_2026-05-31.md",
+      "exists": true,
+      "purpose": "Promotion scope and backlog source.",
+      "sha256": "6f2170795e780050586f7fa6646ed7d2d081df0fc9e67d9f3cb35d12bd77e54f"
+    },
+    {
+      "label": "Orbit epic clock",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/orbit_epic_clock.json",
+      "exists": true,
+      "purpose": "Original orbit/epic clock source.",
+      "sha256": "22189a3540d33fd1bc986663b89cced4a4bf9da1baee8b5d235e76232116472d"
+    },
+    {
+      "label": "Orbit progress binding",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase3b_orbit_epic_progress_binding_v2.json",
+      "exists": true,
+      "purpose": "Board-state orbital projection source.",
+      "sha256": "197e7c8bec97b5999a6ea8cce1d8e07ed90cedfdf36d7cc04a3704c18e9596f5"
+    },
+    {
+      "label": "Black Horizon match loop v1",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/black_horizon_match_loop_v1.json",
+      "exists": true,
+      "purpose": "Artifact claim and station state source.",
+      "sha256": "cb735d4d3474379b7233bf25a7ab80a20215a56b71d72bec3c3fd76bd95b1080"
+    },
+    {
+      "label": "Match loop v2 playability",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/black_horizon_match_loop_v2_playability.json",
+      "exists": true,
+      "purpose": "Repeatable loop and safety source.",
+      "sha256": "f54ec7a85d77fba2397b5320413cce95f2ab8fcd7249c178ec427a6525b41162"
+    },
+    {
+      "label": "Playable match loop v3",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4_playable_match_loop_v3.json",
+      "exists": true,
+      "purpose": "Unity playability source.",
+      "sha256": "e84a260ff936942fcc60c3937684165d1a357203ca8c5c368cab3578bf9a4a0b"
+    },
+    {
+      "label": "Game match layer",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/game_match_layer.json",
+      "exists": true,
+      "purpose": "Proposal card and resource rule source.",
+      "sha256": "3e065709cf607fb7e907da47c6261dc17cd8c08b8fcad960009f4fb82dcd3be5"
+    },
+    {
+      "label": "Repo-to-ship rulebook",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4_repo_to_ship_rulebook_v1.json",
+      "exists": true,
+      "purpose": "Fleet interpretation source.",
+      "sha256": "4b990d4267c218a19f9e3532d6615a97038b6cb635d3a1e48c6672e1292534b0"
+    },
+    {
+      "label": "Fleet manifest",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/fleet_manifest.json",
+      "exists": true,
+      "purpose": "Active fleet source.",
+      "sha256": "5b662bbf4e34afe2a388942fc80b2a5227941de520b1eaf299803d362e541c23"
+    },
+    {
+      "label": "Draft ship cards",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/ship_cards_draft.json",
+      "exists": true,
+      "purpose": "Card source.",
+      "sha256": "59cb1267cdceab10f9b074a3b26755c7db3646c015fcee64214d17f0dc28f561"
+    },
+    {
+      "label": "Repo-to-ship world loop",
+      "path": "$HAPA_DESKTOP_ROOT/Hapa_Worldbuilding_Wiki/Operations/Flow Explainers/Black Horizon Repo-To-Ship World Loop.md",
+      "exists": true,
+      "purpose": "Wiki/Second Brain protocol source.",
+      "sha256": "4737624b84fccd03e34389d1b6a366d07011f2710a5c5076a09de6f81a78527e"
+    },
+    {
+      "label": "Living Canon Map",
+      "path": "$HAPA_DESKTOP_ROOT/Hapa_Worldbuilding_Wiki/Canon/Living Canon Map.md",
+      "exists": true,
+      "purpose": "Canon truth-lane source.",
+      "sha256": "793284499ab1128271bb4c43b471e78cea7706befb163766bfe2d38186f8518d"
+    }
+  ],
+  "rollback": {
+    "manifestPath": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-canon-orbit-artifact-promotion-pack/rollback_manifest.json",
+    "manifestExists": true,
+    "createdBeforeCanonWrite": true,
+    "backupCount": 1
+  },
+  "outputs": {
+    "json": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_canon_orbit_artifact_promotion_pack.json",
+    "schema": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_canon_orbit_artifact_promotion_pack.schema.json",
+    "report": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4B_CANON_ORBIT_ARTIFACT_PROMOTION_PACK_REPORT.md",
+    "canonPage": "$HAPA_DESKTOP_ROOT/Hapa_Worldbuilding_Wiki/Canon/Black Horizon Orbit Artifact Loop.md",
+    "gameRulesPage": "$HAPA_DESKTOP_ROOT/Hapa_Worldbuilding_Wiki/Operations/Black Horizon Orbit Artifact Game Rules.md",
+    "wikiCopy": "$HAPA_DESKTOP_ROOT/Hapa_Worldbuilding_Wiki/Operations/Black Horizon Phase 4B Canon Orbit Artifact Promotion Pack.md",
+    "unityGeneratedCopy": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Data/Generated/phase4b_canon_orbit_artifact_promotion_pack.json",
+    "unitySchemaCopy": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Data/Schemas/phase4b_canon_orbit_artifact_promotion_pack.schema.json"
+  },
+  "validation": {
+    "missingSources": [],
+    "missingSourceCount": 0,
+    "canonicalClaimCount": 6,
+    "gameRuleCount": 6,
+    "rollbackManifestCreatedBeforeWrite": true,
+    "canonPageExists": true,
+    "gameRulesPageExists": true,
+    "wikiCopyExists": true,
+    "canonIndexUpdated": true,
+    "secretPatternHitCount": 0
+  },
+  "safety": {
+    "authorityGrantId": "human-authorization-grant-2026-05-31",
+    "canonPromotionAuthorized": true,
+    "canonPromotionsMade": 1,
+    "canonDocumentsWritten": 1,
+    "wikiDocumentsWritten": 3,
+    "canonIndexWrites": 1,
+    "serviceCallsMade": 0,
+    "datasetWritesMade": 0,
+    "prefabWritesMade": 0,
+    "persistentSceneWritesMade": 0,
+    "generatedAssetPromotionsMade": 0,
+    "credentialFilesRead": 0,
+    "authorizationHeadersSent": 0,
+    "rawCredentialValuesEmitted": 0,
+    "paidExternalActions": 0,
+    "destructiveCleanupActions": 0,
+    "artifactCanonOwnerAssigned": false,
+    "canonFleetMutationMade": false
+  }
+}

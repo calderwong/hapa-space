@@ -1,0 +1,37 @@
+{
+  "$id": "hapa.black_horizon.phase4_runtime_service_readonly_handshake_pack.v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "properties": {
+    "handshakes": {
+      "type": "array"
+    },
+    "schemaVersion": {
+      "const": "hapa.black_horizon.phase4_runtime_service_readonly_handshake_pack.v0.1"
+    },
+    "validation": {
+      "properties": {
+        "failures": {
+          "maxItems": 0,
+          "type": "array"
+        },
+        "passed": {
+          "const": true
+        }
+      },
+      "required": [
+        "passed",
+        "failures"
+      ],
+      "type": "object"
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "source",
+    "probePolicy",
+    "summary",
+    "handshakes",
+    "validation"
+  ],
+  "type": "object"
+}

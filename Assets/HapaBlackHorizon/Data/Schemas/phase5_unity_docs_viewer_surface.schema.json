@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.phase5_unity_docs_viewer_surface.v0.1",
+  "title": "Hapa Black Horizon Phase 5 Unity Docs Viewer Surface",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "proofId",
+    "summary",
+    "documents",
+    "acceptance",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.phase5_unity_docs_viewer_surface.v0.1"
+    },
+    "proofId": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "documents": {
+      "type": "array"
+    },
+    "acceptance": {
+      "type": "object"
+    },
+    "safety": {
+      "type": "object"
+    }
+  }
+}

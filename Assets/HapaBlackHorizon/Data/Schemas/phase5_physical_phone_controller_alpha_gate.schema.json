@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.phase5_physical_phone_controller_alpha_gate.v0.1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "gateId",
+    "taskId",
+    "truthStatus",
+    "summary",
+    "freshLocalProof",
+    "missingPhysicalArtifacts",
+    "acceptance",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.phase5_physical_phone_controller_alpha_gate.v0.1"
+    },
+    "generatedAt": {
+      "type": "string"
+    },
+    "gateId": {
+      "type": "string"
+    },
+    "taskId": {
+      "const": "phase5-physical-phone-controller-alpha"
+    },
+    "truthStatus": {
+      "const": "physical_device_evidence_gate"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "freshLocalProof": {
+      "type": "object"
+    },
+    "missingPhysicalArtifacts": {
+      "type": "array"
+    },
+    "acceptance": {
+      "type": "object"
+    },
+    "safety": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

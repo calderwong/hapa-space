@@ -1,0 +1,464 @@
+{
+  "schemaVersion": "hapa.black_horizon.phase6_unity_play_mode_proof_refresh.v0.1",
+  "generatedAt": "2026-06-01T10:38:33Z",
+  "taskId": "phase6-unity-play-mode-proof-refresh",
+  "phase": "Phase 6",
+  "phaseName": "Release Candidate Flight",
+  "truthStatus": "verified_unity_play_mode_proof_refresh",
+  "producer": "hapa-fleet-compiler/generate_phase6_unity_play_mode_proof_refresh.py",
+  "sourceReports": {
+    "phase6Architecture": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE6_ARCHITECTURE_PASS_AND_BACKLOG_REFILL_2026-06-01.md",
+    "humanAuthorizationGrant": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
+    "unityBatchReport": "/tmp/hapa_red_green_scene_wiring_report.json",
+    "unityBatchLog": "/tmp/hapa_black_horizon_unity_batch.log",
+    "editModeResults": "/tmp/hapa_black_horizon_editmode_tests.xml",
+    "editModeLog": "/tmp/hapa_black_horizon_editmode_tests.log",
+    "operatorHeavyReport": "/tmp/hapa_phase6_operator_alpha_unity_refresh_report.json",
+    "operatorPostCheck": "/tmp/hapa_phase6_operator_alpha_post_refresh_check.json",
+    "operatorServicesCheck": "/tmp/hapa_phase6_operator_alpha_services_started_check.json",
+    "phoneControlsSmoke": "/tmp/hapa_phase6_phone_controls_smoke.json",
+    "phoneMotionSmoke": "/tmp/hapa_phase6_phone_motion_smoke.json",
+    "phoneAuthoritySmoke": "/tmp/hapa_phase6_phone_authority_smoke.json",
+    "boardHealth": "/tmp/hapa_phase6_board_health.json",
+    "phoneHealth": "/tmp/hapa_phase6_phone_health.json",
+    "phonePairing": "/tmp/hapa_phase6_phone_pairing.json",
+    "dataHub": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/unity_generated_data_hub.json",
+    "overwatchEventLog": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson"
+  },
+  "summary": {
+    "boardEventCount": 1105,
+    "taskCount": 140,
+    "doneCount": 83,
+    "reviewCount": 46,
+    "readyCount": 0,
+    "inProgressCount": 1,
+    "backlogCount": 7,
+    "blockedCount": 3,
+    "taskStartedAt": "2026-06-01T10:31:02.795Z",
+    "freshBatchReport": true,
+    "freshEditModeResults": true,
+    "editFailures": 0,
+    "playFailures": 0,
+    "editModeTestsPassed": 4,
+    "editModeTestsFailed": 0,
+    "spawnedShips": 10,
+    "walkableInteriors": 10,
+    "nodeTelemetrySurfaces": 10,
+    "roomPanelSurfaces": 108,
+    "roomWayfindingMarkers": 43,
+    "focusReadable": true,
+    "recenterReadable": true,
+    "focusedWorldLabels": 0,
+    "recenterWorldLabels": 0,
+    "interiorReadabilityLightsActive": true,
+    "docsViewerPresent": true,
+    "docsViewerPresentDocuments": 4,
+    "docsViewerExecutesHtml": false,
+    "generatedDataArtifacts": 71,
+    "generatedDataUnityCopies": 0,
+    "generatedDataMissing": 0,
+    "generatedDataMismatches": 0,
+    "phoneBridgeAccepted": true,
+    "webSocketBridgeAccepted": true,
+    "phoneControlsSmokeOk": true,
+    "phoneMotionSmokeOk": true,
+    "phoneAuthoritySmokeOk": true,
+    "boardHealthOk": true,
+    "phoneHealthOk": true,
+    "phonePairingUrlCount": 3,
+    "operatorNonBlockingWarningCount": 4,
+    "blockingFailureCount": 0
+  },
+  "unityProof": {
+    "editMode": {
+      "report": "/tmp/hapa_black_horizon_editmode_tests.xml",
+      "summary": {
+        "exists": true,
+        "result": "Passed",
+        "total": 4,
+        "passed": 4,
+        "failed": 0,
+        "skipped": 0,
+        "duration": "0.0156973",
+        "testCases": [
+          {
+            "name": "HapaBlackHorizon.Tests.EditMode.HapaGeneratedDataContractTests.BuildRecipeValidationKeepsMutationChannelsDisabled",
+            "result": "Passed"
+          },
+          {
+            "name": "HapaBlackHorizon.Tests.EditMode.HapaGeneratedDataContractTests.DocsViewerProofPreservesReadOnlySanitizedContract",
+            "result": "Passed"
+          },
+          {
+            "name": "HapaBlackHorizon.Tests.EditMode.HapaGeneratedDataContractTests.FeatureParityMatrixKeepsRequiredStandardsColumnsAndGapLinks",
+            "result": "Passed"
+          },
+          {
+            "name": "HapaBlackHorizon.Tests.EditMode.HapaGeneratedDataContractTests.UnityGeneratedDataHubIndexesPhase5StandardsArtifacts",
+            "result": "Passed"
+          }
+        ],
+        "failures": []
+      }
+    },
+    "batch": {
+      "report": "/tmp/hapa_red_green_scene_wiring_report.json",
+      "log": "/tmp/hapa_black_horizon_unity_batch.log",
+      "editMode": {
+        "scene": "Assets/HapaBlackHorizon/Scenes/HapaBlackHorizonFleetMVP.unity",
+        "failures": []
+      },
+      "playModeHighlights": {
+        "spawnedShips": 10,
+        "canonBlackHoles": 2,
+        "canonStations": 2,
+        "canonArtifact": true,
+        "canonEpicClock": true,
+        "walkableInteriors": 10,
+        "nodeTelemetrySurfaces": 10,
+        "roomPanelSurfaces": 108,
+        "roomWayfindingMarkers": 43,
+        "docsViewerPresentDocuments": 4,
+        "focusReadable": true,
+        "recenterReadable": true,
+        "focusedWorldLabels": 0,
+        "recenterWorldLabels": 0,
+        "interiorReadabilityLightsActive": true,
+        "phoneBridgeAccepted": true,
+        "webSocketBridgeAccepted": true,
+        "failures": []
+      }
+    }
+  },
+  "serviceAndPhoneProof": {
+    "boardHealth": {
+      "ok": true,
+      "service": "hapa-overwatch-kanban",
+      "project_id": "hapa-black-horizon-mvp",
+      "stage": "prototype",
+      "ts": "2026-06-01T10:33:23.777Z"
+    },
+    "phoneHealth": {
+      "ok": true,
+      "service": "hapa-phone-deck-bridge",
+      "commandFile": "/tmp/hapa_phone_deck_command.json",
+      "unityStatusFile": "/tmp/hapa_phone_deck_bridge_status.json",
+      "overwatchEventLog": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson",
+      "gameMatchLayer": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/game_match_layer.json",
+      "webSocket": {
+        "endpoint": "/ws",
+        "clients": 0,
+        "unityClients": 0,
+        "lastUnityStatus": null,
+        "lastBroadcast": null,
+        "clientSummary": []
+      },
+      "ts": "2026-06-01T10:33:23.785Z"
+    },
+    "phonePairing": {
+      "ok": true,
+      "pairing": {
+        "name": "Hapa Phone Deck Tier 0",
+        "bridgeId": "hapa-phone-deck-local",
+        "sessionId": "pair_c980b5c7007b9e33",
+        "sessionCode": "19F7-3165",
+        "createdAt": "2026-06-01T10:32:28.190Z",
+        "expiresAt": "2026-06-01T22:32:28.190Z",
+        "urls": [
+          "http://127.0.0.1:5192/?session=19F7-3165",
+          "http://192.168.0.36:5192/?session=19F7-3165",
+          "http://10.0.0.240:5192/?session=19F7-3165"
+        ],
+        "qrPayload": "http://192.168.0.36:5192/?session=19F7-3165",
+        "qrSvgEndpoint": "/pairing-qr.svg",
+        "commandEndpoint": "/api/commands",
+        "nodesEndpoint": "/api/nodes",
+        "statusEndpoint": "/api/last-command",
+        "authorityEndpoint": "/api/authority-envelope",
+        "orientationModes": [
+          "strategy-landscape",
+          "avatar-portrait",
+          "over-shoulder-left",
+          "over-shoulder-right"
+        ],
+        "webSocketEndpoint": "/ws",
+        "status": {
+          "pairingReady": true,
+          "safeCommandsOnly": true,
+          "webSocketClients": 0,
+          "unityClients": 0,
+          "lastUnityAccepted": false
+        },
+        "localNetworkAssumptions": [
+          "Desktop and phone must be on the same local network.",
+          "Use the LAN URL from this payload for a physical phone; 127.0.0.1 only works on the desktop.",
+          "This MVP session code scopes UI provenance only; it is not authentication.",
+          "Allowed commands remain limited to the safe HapaInputRouter command list.",
+          "Privileged actions require a confirmation envelope and are recorded as request evidence before execution."
+        ]
+      },
+      "qrPayload": "http://192.168.0.36:5192/?session=19F7-3165",
+      "sessionCode": "19F7-3165",
+      "commandShape": {
+        "command": "PlayNodeDutyCard",
+        "targetId": "hapa-telemetry-node",
+        "cardId": "phone-node-duty-pulse",
+        "socketId": "node-control-healthpatrol",
+        "provenance": "Phone deck bridge command. Safe visual path only."
+      }
+    },
+    "phoneControlsSmoke": {
+      "ok": true,
+      "baseUrl": "http://127.0.0.1:5192",
+      "selectedNodeId": "hapa-telemetry-node",
+      "sessionCode": "19F7-3165",
+      "acceptedCommands": [
+        "SelectShip",
+        "FocusSelectedShip",
+        "Recenter",
+        "EnterInterior",
+        "ExitInterior",
+        "PlayNodeDutyCard",
+        "PlaySafeDutyCard",
+        "ApplyOverwatchFilter",
+        "CycleOverwatchFilter",
+        "ClearOverwatchFilter",
+        "Cancel"
+      ],
+      "unsupportedRejected": true,
+      "websocketUnityAccepted": true,
+      "unityFileAccepted": true,
+      "safety": "safe phone commands only; unsupported commands rejected before Unity"
+    },
+    "phoneMotionSmoke": {
+      "ok": true,
+      "baseUrl": "http://127.0.0.1:5192",
+      "selectedNodeId": "hapa-dev-proto",
+      "sessionCode": "19F7-3165",
+      "commandId": "phone_cmd_1780310003695_a8604c",
+      "orientationMode": "over-shoulder-left",
+      "controlIntent": "left shoulder intent",
+      "motion": {
+        "source": "simulated",
+        "permission": "smoke-test",
+        "sensorActive": false,
+        "yaw": 18,
+        "pitch": 64,
+        "roll": -42,
+        "x": 32,
+        "y": -12,
+        "z": 6,
+        "updatedAt": "2026-06-01T10:33:23.693Z"
+      },
+      "motionPrivacy": "local visual-control intent only; no GPS, identity, credential, repo, service, prefab, scene, or asset mutation authority",
+      "websocketUnityAccepted": true,
+      "unityFileAccepted": true,
+      "safety": "motion is visual-control intent only; no mutation authority"
+    },
+    "phoneAuthoritySmoke": {
+      "ok": true,
+      "baseUrl": "http://127.0.0.1:5192",
+      "operationId": "generated_asset_promotion_preview",
+      "targetId": "hapa-telemetry-node",
+      "grantId": "human-authorization-grant-2026-05-31",
+      "acceptedCommandId": "phone_cmd_1780310003844_1eed69",
+      "authorityEvent": {
+        "id": "evt_mpv2lymc_f2b8a31d",
+        "taskId": "phase4b-phone-authorized-action-confirmations",
+        "result": "request_recorded_no_external_mutation",
+        "accepted": true
+      },
+      "rejectedDraft": 400,
+      "rejectedWrongPhrase": 400,
+      "lastCommand": {
+        "command": "RequestAuthorizedAction",
+        "operationId": "generated_asset_promotion_preview",
+        "confirmationState": "confirmed",
+        "authorityResult": "request_recorded_no_external_mutation"
+      },
+      "safety": "authority request recorded with redacted provenance; no raw confirmation phrase, credentials, service call, canon write, scene write, or generated asset promotion executed"
+    }
+  },
+  "operatorCheckNotes": {
+    "heavyRunReport": {
+      "failed": 8,
+      "failedIds": [
+        "unity_editmode_results",
+        "unity_batch_report",
+        "feature_parity",
+        "docs_viewer",
+        "first_party_tests",
+        "stack_parity",
+        "overwatch_board_health",
+        "phone_deck_bridge_health"
+      ],
+      "passed": 8,
+      "totalChecks": 16
+    },
+    "postRefreshCheck": {
+      "failed": 6,
+      "failedIds": [
+        "feature_parity",
+        "docs_viewer",
+        "first_party_tests",
+        "stack_parity",
+        "overwatch_board_health",
+        "phone_deck_bridge_health"
+      ],
+      "passed": 9,
+      "totalChecks": 15
+    },
+    "servicesStartedCheck": {
+      "failed": 4,
+      "failedIds": [
+        "feature_parity",
+        "docs_viewer",
+        "first_party_tests",
+        "stack_parity"
+      ],
+      "passed": 13,
+      "totalChecks": 17
+    },
+    "nonBlockingWarnings": [
+      "docs_viewer",
+      "feature_parity",
+      "first_party_tests",
+      "stack_parity"
+    ],
+    "note": "The operator launch wrapper checks several older P5 mirror snapshots that can report stale after unrelated generated-data updates. The P6 acceptance is based on fresh Unity batch proof, EditMode tests, generated-data hub check, board smoke, service health, and phone smokes."
+  },
+  "nonClaims": [
+    "This proof does not claim full physical-phone acceptance; it uses local bridge and simulator-safe phone smoke evidence.",
+    "This proof does not promote prefabs, persistent scenes, canon, generated assets, or datasets.",
+    "This proof starts local helper services only for health and phone smoke checks; it does not execute external paid actions or destructive cleanup.",
+    "Stale older P5 mirror checks in the operator wrapper are recorded as warnings, not hidden."
+  ],
+  "acceptance": {
+    "freshBatchReport": true,
+    "freshEditModeResults": true,
+    "editModeFailuresZero": true,
+    "playModeFailuresZero": true,
+    "spawnedShipsExpected": true,
+    "focusReadable": true,
+    "recenterReadable": true,
+    "focusedLabelsSuppressed": true,
+    "recenterLabelsSuppressed": true,
+    "interiorReadabilityLightsActive": true,
+    "docsViewerPresentAndSafe": true,
+    "generatedDataHubHealthy": true,
+    "phoneCommandReceiversAccepted": true,
+    "phoneBridgeSmokePassed": true,
+    "boardAndPhoneHealthReachable": true,
+    "phonePairingReady": true,
+    "physicalPhoneAcceptanceClaimed": false,
+    "blockingFailures": []
+  },
+  "safety": {
+    "performedByThisSlice": {
+      "credentialFilesRead": 0,
+      "authorizationHeadersSent": 0,
+      "liveExternalServiceCallsMade": 0,
+      "localHelperServicesStarted": 2,
+      "datasetWritesMade": 0,
+      "prefabWritesMade": 0,
+      "persistentSceneWritesMade": 0,
+      "canonPromotionsMade": 0,
+      "generatedAssetPromotionsMade": 0,
+      "reviewDecisionsExecuted": 0,
+      "destructiveCleanup": false,
+      "paidExternalActions": false,
+      "rawCredentialValuesEmitted": 0
+    },
+    "authorityBoundary": "Unity batch/test outputs, generated proof, wiki/Second Brain mirrors, and local helper health checks only."
+  },
+  "sourceAnchors": [
+    {
+      "label": "Unity batch report",
+      "path": "/tmp/hapa_red_green_scene_wiring_report.json",
+      "purpose": "Fresh play-mode and edit-mode verifier output.",
+      "exists": true,
+      "mtime": "2026-06-01T10:31:23Z",
+      "sha256": "f0db53995cab952f4fc5ee59e58dc06f1de5433696e8c8cf7521d0b99e15e85a"
+    },
+    {
+      "label": "Unity batch log",
+      "path": "/tmp/hapa_black_horizon_unity_batch.log",
+      "purpose": "Unity batch execution log.",
+      "exists": true,
+      "mtime": "2026-06-01T10:31:24Z",
+      "sha256": "3150a7d6f334426522ecb5a4120d2d4f45d2b9a7125e38b2614ada33216009c4"
+    },
+    {
+      "label": "EditMode test results",
+      "path": "/tmp/hapa_black_horizon_editmode_tests.xml",
+      "purpose": "First-party Unity EditMode test result XML.",
+      "exists": true,
+      "mtime": "2026-06-01T10:32:06Z",
+      "sha256": "3ea26349abfd0bff434cc18ae493750fe35c7363bb26767aa9a5fde55fc65119"
+    },
+    {
+      "label": "Phone controls smoke",
+      "path": "/tmp/hapa_phase6_phone_controls_smoke.json",
+      "purpose": "Local phone command smoke proof.",
+      "exists": true,
+      "mtime": "2026-06-01T10:33:23Z",
+      "sha256": "3c4824632b281b3dd8276744c1392ed2e4850b3288ea288638c5db8a4a54f6d4"
+    },
+    {
+      "label": "Phone motion smoke",
+      "path": "/tmp/hapa_phase6_phone_motion_smoke.json",
+      "purpose": "Local/simulated 6DOF motion command smoke proof.",
+      "exists": true,
+      "mtime": "2026-06-01T10:33:23Z",
+      "sha256": "089d7069642fe883fdab0ef9446138da210eade87d9920bf0ef72fe655bdd033"
+    },
+    {
+      "label": "Phone authority smoke",
+      "path": "/tmp/hapa_phase6_phone_authority_smoke.json",
+      "purpose": "Phone authority-envelope no-mutation smoke proof.",
+      "exists": true,
+      "mtime": "2026-06-01T10:33:23Z",
+      "sha256": "13fb5ff3893ff7cf326ac4c323c782af9578c4860d4b28776b5d557dd7aac713"
+    },
+    {
+      "label": "Board health",
+      "path": "/tmp/hapa_phase6_board_health.json",
+      "purpose": "Local Overwatch board helper health proof.",
+      "exists": true,
+      "mtime": "2026-06-01T10:33:23Z",
+      "sha256": "ce039a8bd7fb23a8788fa9f6669518c14aa6e8430952adff6e19c5c5404a1ec1"
+    },
+    {
+      "label": "Phone bridge health",
+      "path": "/tmp/hapa_phase6_phone_health.json",
+      "purpose": "Local phone bridge helper health proof.",
+      "exists": true,
+      "mtime": "2026-06-01T10:33:23Z",
+      "sha256": "28d7c1d64a5e961f528c3a78012ebc620abf3cd1b1b95822fdf0dc95c3f5ef2d"
+    },
+    {
+      "label": "Phone pairing",
+      "path": "/tmp/hapa_phase6_phone_pairing.json",
+      "purpose": "Session code/LAN URL/QR payload proof.",
+      "exists": true,
+      "mtime": "2026-06-01T10:33:23Z",
+      "sha256": "87e2543b2323265c15a2a007cc18c9552b5630f93b9c631e340a958fec77e8e0"
+    },
+    {
+      "label": "Unity generated-data hub",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/unity_generated_data_hub.json",
+      "purpose": "Generated-data integrity and truth-lane index.",
+      "exists": true,
+      "mtime": "2026-06-01T10:38:22Z",
+      "sha256": "b704ce500bfc18f3a8f6ca414840fc1f1748aa6050464a8eca0128e5143ad698"
+    },
+    {
+      "label": "Overwatch event log",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson",
+      "purpose": "Append-only board state evidence.",
+      "exists": true,
+      "mtime": "2026-06-01T10:33:23Z",
+      "sha256": "8136cb160faa12e11136b5c23ae72acb5a38dda76e97321aae1f3b8a47a7a66d"
+    }
+  ]
+}

@@ -1,0 +1,494 @@
+{
+  "schemaVersion": "hapa.black_horizon.operator_onboarding_content_pack.v0.2",
+  "generatedAt": "2026-05-31T03:58:12Z",
+  "packId": "operator-onboarding-content-pack-v2-f8e578cdc7899959",
+  "truthStatus": "review_ready_onboarding_content_pack",
+  "source": {
+    "producer": "hapa-fleet-compiler/generate_operator_onboarding_content_pack_v2.py",
+    "baseOnboardingId": "operator-onboarding-ten-minute-lore-v1-29dccdec0d80d005",
+    "baseScriptWordCount": 781,
+    "sourceAnchors": [
+      {
+        "id": "ten_minute_lore_v1",
+        "label": "Ten-minute operator onboarding v1",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/operator_onboarding_ten_minute_lore_v1.json",
+        "use": "Base narration, glossary, truth separation, and verified source anchors.",
+        "exists": true,
+        "sha256": "a35c6a6b3d79f3cfa0f43b1606d672a1032d8fd96f60cd44b3fd2a5c247c9d20",
+        "truthStatus": "source_anchor_verified"
+      },
+      {
+        "id": "generated_onboarding_markdown",
+        "label": "Generated onboarding markdown",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/operator_onboarding_ten_minute_lore_v1.md",
+        "use": "Human-readable script source for the new content pack.",
+        "exists": true,
+        "sha256": "ca834b5e092c92e3d2babc6b025017569bf913574a0cdfe4d6ae5d367acc9f85",
+        "truthStatus": "source_anchor_verified"
+      },
+      {
+        "id": "next_tasks",
+        "label": "Current MVP next tasks",
+        "path": "$HAPA_COMPILER_WORKSPACE/HAPA_BLACK_HORIZON_MVP_NEXT_TASKS.md",
+        "use": "Latest review/backlog status, demo proof list, and next work order.",
+        "exists": true,
+        "sha256": "08bff8bde8d6a8762bb6c8cb1c1b97367bc62490992d3f2e1679968bb43d4476",
+        "truthStatus": "source_anchor_verified"
+      },
+      {
+        "id": "release_manifest",
+        "label": "MVP release-candidate manifest",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/black_horizon_mvp_release_candidate_manifest.json",
+        "use": "Truth lanes and release claims for operator-facing language.",
+        "exists": true,
+        "sha256": "9f198de76404a840b1aef4c4d21ac58ab8e33cccf614228a5a9f74f62417f284",
+        "truthStatus": "source_anchor_verified"
+      },
+      {
+        "id": "phone_control_fix",
+        "label": "Phone control wiring fix",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHONE_CONTROL_WIRING_FIX_REPORT.md",
+        "use": "Physical phone feedback, target-aware focus, and Interior/Exit control proof.",
+        "exists": true,
+        "sha256": "f51345891ae9eece67da9796410c50ad1050e8daac95cc1ab979d6892e6f4f4c",
+        "truthStatus": "source_anchor_verified"
+      },
+      {
+        "id": "focus_interior_fix",
+        "label": "Focus/interior readability fix",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/DEMO_FOCUS_INTERIOR_READABILITY_FIX_REPORT.md",
+        "use": "Focus and interior readability constraints for demo guidance.",
+        "exists": true,
+        "sha256": "65b7bf2409a7c1811c33a0fd1dbaa3b18979f53322763b025115fc051d67030e",
+        "truthStatus": "source_anchor_verified"
+      },
+      {
+        "id": "asset_protocol",
+        "label": "Asset kit promotion protocol",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/ASSET_KIT_PROMOTION_PROTOCOL_REPORT.md",
+        "use": "Clear future-authority language for purchased kit and generated asset promotion.",
+        "exists": true,
+        "sha256": "94889c8ba89a741ae4161c6a327ac317166cca9672ac01ea7720892540d34ed6",
+        "truthStatus": "source_anchor_verified"
+      },
+      {
+        "id": "review_pack",
+        "label": "Phase 3 review acceptance session pack",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE3_REVIEW_ACCEPTANCE_SESSION_PACK.md",
+        "use": "Review flow and suggested acceptance posture.",
+        "exists": true,
+        "sha256": "5e52b3b07c1860402c2eb908406e001a307e5731c9c470701ce2eed1457e9cb2",
+        "truthStatus": "source_anchor_verified"
+      }
+    ]
+  },
+  "summary": {
+    "modeCount": 3,
+    "storyboardCardCount": 12,
+    "capturePromptCount": 10,
+    "reviewPromptCount": 8,
+    "facilitatorChecklistCount": 10,
+    "routeStepCount": 7,
+    "sourceAnchorCount": 8,
+    "verifiedSourceAnchorCount": 8,
+    "truthLaneCount": 4,
+    "phoneControlProofIncluded": true,
+    "assetAuthorityProofIncluded": true,
+    "reviewGateProofIncluded": true,
+    "readyForHumanDemoUse": true
+  },
+  "operatorModes": [
+    {
+      "id": "two-minute-orientation",
+      "duration": "2 minutes",
+      "goal": "Explain Hapa and Black Horizon without prior lore.",
+      "cards": [
+        "onboarding-card-01-fleet-table",
+        "onboarding-card-02-select-ship",
+        "onboarding-card-12-operator-promise"
+      ]
+    },
+    {
+      "id": "ten-minute-guided-demo",
+      "duration": "10 minutes",
+      "goal": "Walk the full repo-to-ship-to-card-to-review loop.",
+      "cards": [
+        "onboarding-card-01-fleet-table",
+        "onboarding-card-02-select-ship",
+        "onboarding-card-03-stats-card",
+        "onboarding-card-04-walk-inside",
+        "onboarding-card-05-duty-replay",
+        "onboarding-card-06-phone-pair",
+        "onboarding-card-07-phone-interior",
+        "onboarding-card-08-proposal-card",
+        "onboarding-card-09-ghost-build",
+        "onboarding-card-10-asset-authority",
+        "onboarding-card-11-review-gate",
+        "onboarding-card-12-operator-promise"
+      ]
+    },
+    {
+      "id": "thirty-minute-review-session",
+      "duration": "30 minutes",
+      "goal": "Use the demo to collect acceptance/revise/defer feedback from a human reviewer.",
+      "cards": [
+        "onboarding-card-01-fleet-table",
+        "onboarding-card-02-select-ship",
+        "onboarding-card-03-stats-card",
+        "onboarding-card-04-walk-inside",
+        "onboarding-card-05-duty-replay",
+        "onboarding-card-06-phone-pair",
+        "onboarding-card-07-phone-interior",
+        "onboarding-card-10-asset-authority",
+        "onboarding-card-11-review-gate"
+      ]
+    }
+  ],
+  "truthLanes": {
+    "runtime_verified": "Checked in Unity, browser, generated data, board smoke, or a report.",
+    "proposal_only": "Useful design/demo state, but not accepted as canon or live authority.",
+    "lore_frame": "Human memory and worldbuilding layer, not runtime proof.",
+    "future_authority": "Requires explicit human review before any real mutation or promotion."
+  },
+  "storyboardCards": [
+    {
+      "id": "onboarding-card-01-fleet-table",
+      "order": 1,
+      "title": "Open The Fleet Table",
+      "truthLane": "runtime_verified",
+      "truthMeaning": "Checked in Unity, browser, generated data, board smoke, or a report.",
+      "demoAction": "Show the two black holes, stations, artifact, orbit lanes, and ten ships.",
+      "acceptanceCheck": "The viewer understands this is a live prototype scene, not a slide.",
+      "phoneUseful": false,
+      "capturePriority": "high"
+    },
+    {
+      "id": "onboarding-card-02-select-ship",
+      "order": 2,
+      "title": "Select A Node Ship",
+      "truthLane": "runtime_verified",
+      "truthMeaning": "Checked in Unity, browser, generated data, board smoke, or a report.",
+      "demoAction": "Focus Dev Proto or Telemetry and show the card/provenance stack.",
+      "acceptanceCheck": "The viewer can say what a Hapa node is.",
+      "phoneUseful": false,
+      "capturePriority": "high"
+    },
+    {
+      "id": "onboarding-card-03-stats-card",
+      "order": 3,
+      "title": "Read The Ship Card",
+      "truthLane": "runtime_verified",
+      "truthMeaning": "Checked in Unity, browser, generated data, board smoke, or a report.",
+      "demoAction": "Point at stat profile, rarity, role, and repo-derived identity.",
+      "acceptanceCheck": "The viewer sees that repository signals become game-facing stats.",
+      "phoneUseful": false,
+      "capturePriority": "high"
+    },
+    {
+      "id": "onboarding-card-04-walk-inside",
+      "order": 4,
+      "title": "Walk Inside The Node",
+      "truthLane": "runtime_verified",
+      "truthMeaning": "Checked in Unity, browser, generated data, board smoke, or a report.",
+      "demoAction": "Enter an interior and pause at room labels, panels, sockets, and boundaries.",
+      "acceptanceCheck": "The viewer understands workflow-as-room.",
+      "phoneUseful": false,
+      "capturePriority": "high"
+    },
+    {
+      "id": "onboarding-card-05-duty-replay",
+      "order": 5,
+      "title": "Play A Safe Duty",
+      "truthLane": "runtime_verified",
+      "truthMeaning": "Checked in Unity, browser, generated data, board smoke, or a report.",
+      "demoAction": "Use a read-only node duty or Telemetry Patrol card.",
+      "acceptanceCheck": "The viewer understands duties as visual proof, not execution authority.",
+      "phoneUseful": false,
+      "capturePriority": "high"
+    },
+    {
+      "id": "onboarding-card-06-phone-pair",
+      "order": 6,
+      "title": "Pair The Phone",
+      "truthLane": "runtime_verified",
+      "truthMeaning": "Checked in Unity, browser, generated data, board smoke, or a report.",
+      "demoAction": "Show QR/LAN session, phone deck, and safe command status.",
+      "acceptanceCheck": "The viewer sees the phone as second screen and controller.",
+      "phoneUseful": true,
+      "capturePriority": "high"
+    },
+    {
+      "id": "onboarding-card-07-phone-interior",
+      "order": 7,
+      "title": "Use Phone Interior Controls",
+      "truthLane": "runtime_verified",
+      "truthMeaning": "Checked in Unity, browser, generated data, board smoke, or a report.",
+      "demoAction": "Tap Focus, Interior, Exit, and a safe card command.",
+      "acceptanceCheck": "The viewer sees target-aware phone commands working.",
+      "phoneUseful": true,
+      "capturePriority": "high"
+    },
+    {
+      "id": "onboarding-card-08-proposal-card",
+      "order": 8,
+      "title": "Play A Proposal Card",
+      "truthLane": "proposal_only",
+      "truthMeaning": "Useful design/demo state, but not accepted as canon or live authority.",
+      "demoAction": "Use the match proposal loop and pause before review.",
+      "acceptanceCheck": "The viewer understands play creates proposals, not permission.",
+      "phoneUseful": false,
+      "capturePriority": "high"
+    },
+    {
+      "id": "onboarding-card-09-ghost-build",
+      "order": 9,
+      "title": "Show A Ghost Build",
+      "truthLane": "proposal_only",
+      "truthMeaning": "Useful design/demo state, but not accepted as canon or live authority.",
+      "demoAction": "Show generated build candidates and disabled promotion gates.",
+      "acceptanceCheck": "The viewer understands generated assets remain gated.",
+      "phoneUseful": false,
+      "capturePriority": "medium"
+    },
+    {
+      "id": "onboarding-card-10-asset-authority",
+      "order": 10,
+      "title": "Explain Asset Authority",
+      "truthLane": "future_authority",
+      "truthMeaning": "Requires explicit human review before any real mutation or promotion.",
+      "demoAction": "Show the asset-kit promotion lanes and rollback gates.",
+      "acceptanceCheck": "The viewer understands purchased kit assets are protected.",
+      "phoneUseful": false,
+      "capturePriority": "medium"
+    },
+    {
+      "id": "onboarding-card-11-review-gate",
+      "order": 11,
+      "title": "Open Review Gate",
+      "truthLane": "runtime_verified",
+      "truthMeaning": "Checked in Unity, browser, generated data, board smoke, or a report.",
+      "demoAction": "Show accept, revise, promote, defer with evidence links.",
+      "acceptanceCheck": "The viewer understands human review decides what becomes real.",
+      "phoneUseful": false,
+      "capturePriority": "medium"
+    },
+    {
+      "id": "onboarding-card-12-operator-promise",
+      "order": 12,
+      "title": "Close On The Promise",
+      "truthLane": "lore_frame",
+      "truthMeaning": "Human memory and worldbuilding layer, not runtime proof.",
+      "demoAction": "Return to the fleet and restate repos to ships to cards to review.",
+      "acceptanceCheck": "The viewer remembers the product loop in one sentence.",
+      "phoneUseful": false,
+      "capturePriority": "medium"
+    }
+  ],
+  "capturePrompts": [
+    {
+      "id": "capture-01-wide-table",
+      "order": 1,
+      "title": "Wide table sweep",
+      "instruction": "Start with the whole Black Horizon table and keep the next interactive area visible.",
+      "output": "short clip or still with evidence note"
+    },
+    {
+      "id": "capture-02-ship-focus",
+      "order": 2,
+      "title": "Ship focus before/after",
+      "instruction": "Select a ship, show readable labels, and avoid pushing giant telemetry text into the camera.",
+      "output": "short clip or still with evidence note"
+    },
+    {
+      "id": "capture-03-interior-entry",
+      "order": 3,
+      "title": "Interior entry",
+      "instruction": "Enter a ship and hold long enough for room labels, panels, and deck gravity to read.",
+      "output": "short clip or still with evidence note"
+    },
+    {
+      "id": "capture-04-node-card",
+      "order": 4,
+      "title": "Node card close-up",
+      "instruction": "Show repo identity, stats, provenance, and current truth lane.",
+      "output": "short clip or still with evidence note"
+    },
+    {
+      "id": "capture-05-phone-pairing",
+      "order": 5,
+      "title": "Phone pairing proof",
+      "instruction": "Show QR/session on desktop, then phone deck load or simulator if recording alone.",
+      "output": "short clip or still with evidence note"
+    },
+    {
+      "id": "capture-06-phone-controls",
+      "order": 6,
+      "title": "Phone control proof",
+      "instruction": "Tap Focus, Interior, Exit, and one safe duty/card command.",
+      "output": "short clip or still with evidence note"
+    },
+    {
+      "id": "capture-07-proposal-loop",
+      "order": 7,
+      "title": "Proposal loop",
+      "instruction": "Play a match proposal card and show the pause/review state.",
+      "output": "short clip or still with evidence note"
+    },
+    {
+      "id": "capture-08-ghost-preview",
+      "order": 8,
+      "title": "Ghost preview",
+      "instruction": "Show build candidates as non-persistent previews with disabled promotion copy visible.",
+      "output": "short clip or still with evidence note"
+    },
+    {
+      "id": "capture-09-review-gate",
+      "order": 9,
+      "title": "Review gate",
+      "instruction": "Show evidence-linked accept/revise/promote/defer choices without executing acceptance.",
+      "output": "short clip or still with evidence note"
+    },
+    {
+      "id": "capture-10-closing-fleet",
+      "order": 10,
+      "title": "Closing fleet promise",
+      "instruction": "End on the fleet view with one node selected and the board/review queue visible.",
+      "output": "short clip or still with evidence note"
+    }
+  ],
+  "reviewPrompts": [
+    "Can a first-time viewer explain what Hapa is after the first two minutes?",
+    "Can a first-time viewer distinguish runtime proof from story framing?",
+    "Does the phone deck feel like a useful second-screen path instead of a gimmick?",
+    "Do interior panels make node workflows easier to understand?",
+    "Are generated build previews clearly labeled as proposals?",
+    "Is the asset-kit/prefab authority boundary obvious?",
+    "Does the Review Gate feel like a product feature rather than bureaucracy?",
+    "What single scene should be made more legible before recording content?"
+  ],
+  "facilitatorChecklist": [
+    "Start Unity Play Mode and confirm the Black Horizon scene is active.",
+    "Keep the phone bridge at http://127.0.0.1:5192 available for QR/LAN checks.",
+    "Use Focus only after selecting a ship; verify labels stay readable.",
+    "Use Interior and Exit from both desktop/keyboard and phone where possible.",
+    "Narrate truth lane before every proposal or future-authority surface.",
+    "When showing a generated build, say preview, dry-run, and no prefab write.",
+    "When showing match play, say proposal-only and pause-for-review.",
+    "When showing review, do not accept cards unless a human explicitly decides.",
+    "Capture one board smoke or report link for the demo evidence trail.",
+    "End with the operator promise and next human review request."
+  ],
+  "routeScript": {
+    "id": "black-horizon-operator-onboarding-route-v2",
+    "name": "Black Horizon Operator Onboarding Content Route",
+    "summary": "Turn the Black Horizon MVP into a reusable human demo path with cards, proof links, and safe review language.",
+    "steps": [
+      {
+        "order": 1,
+        "source": "hapa-fleet-compiler",
+        "target": "Unity scene",
+        "layer": "DATA",
+        "label": "Fleet JSON becomes ships, cards, interiors, and data surfaces.",
+        "explanation": [
+          "Beat 1 teaches the operator where evidence moves before it becomes a visual or decision.",
+          "The pack keeps this route readable so future agents can reuse the same proof path without inventing new authority."
+        ]
+      },
+      {
+        "order": 2,
+        "source": "Unity scene",
+        "target": "operator",
+        "layer": "UI",
+        "label": "The operator inspects the fleet, focuses ships, and enters rooms.",
+        "explanation": [
+          "Beat 2 teaches the operator where evidence moves before it becomes a visual or decision.",
+          "The pack keeps this route readable so future agents can reuse the same proof path without inventing new authority."
+        ]
+      },
+      {
+        "order": 3,
+        "source": "phone deck",
+        "target": "HapaInputRouter",
+        "layer": "API",
+        "label": "The second screen sends safe target-aware commands into Unity.",
+        "explanation": [
+          "Beat 3 teaches the operator where evidence moves before it becomes a visual or decision.",
+          "The pack keeps this route readable so future agents can reuse the same proof path without inventing new authority."
+        ]
+      },
+      {
+        "order": 4,
+        "source": "match proposal",
+        "target": "Overwatch board",
+        "layer": "DATA",
+        "label": "Game actions create or preview reviewable work instead of direct mutation.",
+        "explanation": [
+          "Beat 4 teaches the operator where evidence moves before it becomes a visual or decision.",
+          "The pack keeps this route readable so future agents can reuse the same proof path without inventing new authority."
+        ]
+      },
+      {
+        "order": 5,
+        "source": "builder preview",
+        "target": "asset promotion protocol",
+        "layer": "DATA",
+        "label": "Generated variants remain future-authority candidates with rollback gates.",
+        "explanation": [
+          "Beat 5 teaches the operator where evidence moves before it becomes a visual or decision.",
+          "The pack keeps this route readable so future agents can reuse the same proof path without inventing new authority."
+        ]
+      },
+      {
+        "order": 6,
+        "source": "Review Gate",
+        "target": "Overwatch event log",
+        "layer": "DATA",
+        "label": "Human decisions append evidence-linked accept, revise, promote, or defer events.",
+        "explanation": [
+          "Beat 6 teaches the operator where evidence moves before it becomes a visual or decision.",
+          "The pack keeps this route readable so future agents can reuse the same proof path without inventing new authority."
+        ]
+      },
+      {
+        "order": 7,
+        "source": "wiki/content pack",
+        "target": "future operators",
+        "layer": "DATA",
+        "label": "The onboarding pack preserves the story and proof path for the next human or agent.",
+        "explanation": [
+          "Beat 7 teaches the operator where evidence moves before it becomes a visual or decision.",
+          "The pack keeps this route readable so future agents can reuse the same proof path without inventing new authority."
+        ]
+      }
+    ],
+    "card": {
+      "verb": "ORIENT",
+      "type": "Operator Onboarding",
+      "rank": "Rare",
+      "grade": "A",
+      "description": "Turns the Black Horizon MVP into a guided demo path with cards, capture prompts, and truth labels.",
+      "effect": "A human can run the demo, explain the repo-to-ship loop, and know which surfaces are runtime proof, proposal, lore, or future authority.",
+      "risk": "If truth labels are skipped, viewers may confuse a cinematic proposal with real mutation authority.",
+      "stats": {
+        "impact": 8,
+        "reliability": 8,
+        "complexity": 5,
+        "cost": 2,
+        "speed": 7,
+        "teaching": 10
+      }
+    },
+    "recordRule": "Generated pack lives in hapa-fleet-compiler, wiki copy lives in Hapa_Worldbuilding_Wiki/Operations, and review progress is tracked by Overwatch events."
+  },
+  "safety": {
+    "authorityExpanded": false,
+    "repositoryMutationEnabled": false,
+    "serviceExecutionEnabled": false,
+    "credentialAccessEnabled": false,
+    "unityPrefabWriteEnabled": false,
+    "unityPersistentSceneMutationEnabled": false,
+    "canonPromotionEnabled": false,
+    "generatedAssetPromotionEnabled": false,
+    "reviewGateStillRequired": true
+  }
+}

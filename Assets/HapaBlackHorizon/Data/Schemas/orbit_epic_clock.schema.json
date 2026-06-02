@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hapa.local/schemas/orbit_epic_clock.schema.json",
+  "title": "Hapa Orbit Epic Clock",
+  "type": "object",
+  "required": ["schemaVersion", "generatedAt", "source", "epic", "taskCounts", "signals"],
+  "properties": {
+    "schemaVersion": { "type": "string" },
+    "generatedAt": { "type": "string" },
+    "source": {
+      "type": "object",
+      "required": ["producer", "eventLogPath", "truthStatus", "rule"],
+      "properties": {
+        "producer": { "type": "string" },
+        "eventLogPath": { "type": "string" },
+        "truthStatus": { "type": "string" },
+        "rule": { "type": "string" }
+      },
+      "additionalProperties": true
+    },
+    "epic": {
+      "type": "object",
+      "required": ["id", "label", "orbitIndex", "progressFraction", "phaseDegrees", "timeDilationMultiplier"],
+      "properties": {
+        "id": { "type": "string" },
+        "label": { "type": "string" },
+        "orbitIndex": { "type": "integer" },
+        "progressFraction": { "type": "number", "minimum": 0, "maximum": 1 },
+        "phaseDegrees": { "type": "number" },
+        "timeDilationMultiplier": { "type": "number", "minimum": 1 },
+        "summary": { "type": "string" }
+      },
+      "additionalProperties": true
+    },
+    "taskCounts": {
+      "type": "object",
+      "required": ["total", "done", "review", "backlog", "ready", "inProgress", "blocked"],
+      "properties": {
+        "total": { "type": "integer", "minimum": 0 },
+        "done": { "type": "integer", "minimum": 0 },
+        "review": { "type": "integer", "minimum": 0 },
+        "backlog": { "type": "integer", "minimum": 0 },
+        "ready": { "type": "integer", "minimum": 0 },
+        "inProgress": { "type": "integer", "minimum": 0 },
+        "blocked": { "type": "integer", "minimum": 0 }
+      },
+      "additionalProperties": true
+    },
+    "signals": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "label", "value", "summary", "truthStatus"],
+        "properties": {
+          "id": { "type": "string" },
+          "label": { "type": "string" },
+          "value": { "type": "number" },
+          "summary": { "type": "string" },
+          "truthStatus": { "type": "string" }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}

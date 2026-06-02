@@ -1,0 +1,749 @@
+{
+  "schemaVersion": "hapa.black_horizon.phase6_risk_register_and_rollback_pack.v0.1",
+  "generatedAt": "2026-06-01T13:41:55Z",
+  "taskId": "phase6-risk-register-and-rollback-pack",
+  "phase": "Phase 6",
+  "phaseName": "Release Candidate Flight",
+  "truthStatus": "risk_register_and_rollback_pack",
+  "producer": "hapa-fleet-compiler/generate_phase6_risk_register_and_rollback_pack.py",
+  "sourceReports": {
+    "phase6Architecture": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE6_ARCHITECTURE_PASS_AND_BACKLOG_REFILL_2026-06-01.md",
+    "releaseCandidateCutline": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase6_release_candidate_cutline.json",
+    "humanDemoScript": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase6_human_demo_flight_script.json",
+    "reviewBurnDownEvidencePack": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase6_review_burn_down_evidence_pack.json",
+    "unityProofRefresh": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase6_unity_play_mode_proof_refresh.json",
+    "demoScenePolish": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase6_demo_scene_polish_pass.json",
+    "operatorDemoRecordingPack": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase6_operator_demo_recording_pack.json",
+    "generatedDataReleaseManifest": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase6_generated_data_release_manifest.json",
+    "dataHub": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/unity_generated_data_hub.json",
+    "operatorTelemetry": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/operator_telemetry_dashboard_v1.json",
+    "overwatchEventLog": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson"
+  },
+  "summary": {
+    "riskCount": 14,
+    "groupCount": 8,
+    "rollbackRouteCount": 8,
+    "highRiskCount": 9,
+    "mediumRiskCount": 4,
+    "lowRiskCount": 1,
+    "authorityRiskCount": 6,
+    "blockedRiskCount": 1,
+    "mitigatedOrControlledRiskCount": 7,
+    "boardEventCount": 1132,
+    "taskCount": 140,
+    "doneCount": 83,
+    "reviewCount": 53,
+    "readyCount": 0,
+    "inProgressCount": 0,
+    "backlogCount": 1,
+    "blockedCount": 3,
+    "hubArtifactCount": 77,
+    "hubUnityCopiedArtifactCount": 75,
+    "releaseManifestIncludedArtifactCount": 77,
+    "operatorTelemetryBoardEvents": 1132,
+    "missingEvidenceCount": 0,
+    "physicalPhoneAcceptanceClaimed": false,
+    "privilegedActionsPerformedByThisSlice": false,
+    "blockingFailureCount": 0
+  },
+  "boardSnapshot": {
+    "columns": {
+      "backlog": 1,
+      "blocked": 3,
+      "done": 83,
+      "review": 53
+    },
+    "phase6OpenBacklog": [],
+    "phase6InProgress": [],
+    "phase6Blocked": [
+      "phase6-physical-phone-artifact-capture-session"
+    ]
+  },
+  "riskGroups": [
+    {
+      "id": "unity-runtime",
+      "label": "Unity Runtime",
+      "purpose": "Keep Focus, interior, generated-data loading, and proof scenes readable and reproducible.",
+      "requiredArea": "Unity",
+      "riskCount": 1
+    },
+    {
+      "id": "phone-physical",
+      "label": "Phone And Second Screen",
+      "purpose": "Preserve the hard line between local/simulated bridge proof and attached real-device proof.",
+      "requiredArea": "phone",
+      "riskCount": 1
+    },
+    {
+      "id": "board-review",
+      "label": "Board And Review Gate",
+      "purpose": "Keep append-only coordination, review pressure, and task state honest.",
+      "requiredArea": "board",
+      "riskCount": 3
+    },
+    {
+      "id": "generated-data",
+      "label": "Generated Data",
+      "purpose": "Prevent hub, manifest, telemetry, and Unity copy drift from undermining the RC archive.",
+      "requiredArea": "generated data",
+      "riskCount": 1
+    },
+    {
+      "id": "live-services",
+      "label": "Live Services",
+      "purpose": "Use read-only probes and authority grants without hiding offline/auth-required/unknown states.",
+      "requiredArea": "live services",
+      "riskCount": 2
+    },
+    {
+      "id": "authority-writes",
+      "label": "Authority-Crossing Writes",
+      "purpose": "Make scoped credential, dataset, prefab, scene, canon, and generated-asset writes reversible and evidenced.",
+      "requiredArea": "authority",
+      "riskCount": 4
+    },
+    {
+      "id": "capture-content",
+      "label": "Capture And Content",
+      "purpose": "Keep public-facing demo capture safe, readable, and truth-labeled.",
+      "requiredArea": "capture",
+      "riskCount": 1
+    },
+    {
+      "id": "human-handoff",
+      "label": "Human Handoff",
+      "purpose": "Reduce launch confusion by pointing humans to a small, stable RC route instead of the whole archive.",
+      "requiredArea": "handoff",
+      "riskCount": 1
+    }
+  ],
+  "risks": [
+    {
+      "id": "p6-risk-phone-physical-acceptance-gap",
+      "group": "phone-physical",
+      "severity": "high",
+      "likelihood": "high",
+      "currentStatus": "blocked_external_artifact",
+      "truthLane": "blocked",
+      "trigger": "A demo or release note implies the phone controller has full physical-device acceptance without attached real-device screenshots or recordings.",
+      "mitigation": "Keep physical-device acceptance explicitly blocked in the RC cutline, demo script, recording pack, and board.",
+      "fallback": "Use local bridge, QR, controls, and simulated motion proof as partial second-screen evidence only.",
+      "rollbackRoute": "phone-blocker-preserve",
+      "owner": "Green",
+      "p6TaskLink": "phase6-physical-phone-artifact-capture-session",
+      "authorityCrossing": false,
+      "evidence": [
+        "rc_cutline",
+        "operator_recording_pack",
+        "review_burn_down"
+      ],
+      "highRiskRecoveryComplete": true,
+      "groupLabel": "Phone And Second Screen"
+    },
+    {
+      "id": "p6-risk-focus-interior-regression",
+      "group": "unity-runtime",
+      "severity": "high",
+      "likelihood": "medium",
+      "currentStatus": "mitigated_runtime_proof",
+      "truthLane": "verified_runtime",
+      "trigger": "Focus or interior views return to oversized labels, low light, confusing camera placement, or blocked ship readability.",
+      "mitigation": "Use the Phase 6 play-mode proof refresh and demo scene polish verifier as the current readability gate.",
+      "fallback": "Show the report-backed proof shot and call any live regression visual polish debt rather than hiding it.",
+      "rollbackRoute": "generated-data-rerun",
+      "owner": "Overwatch",
+      "p6TaskLink": "phase6-unity-play-mode-proof-refresh",
+      "authorityCrossing": false,
+      "evidence": [
+        "unity_proof_refresh",
+        "demo_scene_polish"
+      ],
+      "highRiskRecoveryComplete": true,
+      "groupLabel": "Unity Runtime"
+    },
+    {
+      "id": "p6-risk-review-pressure-overclaim",
+      "group": "board-review",
+      "severity": "high",
+      "likelihood": "medium",
+      "currentStatus": "mitigated_review_gate",
+      "truthLane": "generated_proposal",
+      "trigger": "Review-column cards are described as done or accepted without a human Review Gate decision.",
+      "mitigation": "Use review burn-down groups and the Review Gate boundary; keep automated cards in review until explicit acceptance or directed policy changes.",
+      "fallback": "Present review cards as evidence-ready candidates, not completed product claims.",
+      "rollbackRoute": "board-correction",
+      "owner": "Overwatch",
+      "p6TaskLink": "phase6-review-burn-down-evidence-pack",
+      "authorityCrossing": false,
+      "evidence": [
+        "review_burn_down",
+        "operator_telemetry"
+      ],
+      "highRiskRecoveryComplete": true,
+      "groupLabel": "Board And Review Gate"
+    },
+    {
+      "id": "p6-risk-generated-data-refresh-cycle",
+      "group": "generated-data",
+      "severity": "high",
+      "likelihood": "medium",
+      "currentStatus": "mitigated_check_sequence",
+      "truthLane": "generated_proposal",
+      "trigger": "The data hub, release manifest, recording pack, telemetry, or risk pack include stale counts or self-referential hash drift.",
+      "mitigation": "Omit unstable self-reference hashes where documented, regenerate in dependency order, and run every --check after board events settle.",
+      "fallback": "Rerun generated data and hub manifests without manual editing until checks converge.",
+      "rollbackRoute": "generated-data-rerun",
+      "owner": "Overwatch",
+      "p6TaskLink": "phase6-risk-register-and-rollback-pack",
+      "authorityCrossing": false,
+      "evidence": [
+        "release_manifest",
+        "data_hub",
+        "operator_telemetry"
+      ],
+      "highRiskRecoveryComplete": true,
+      "groupLabel": "Generated Data"
+    },
+    {
+      "id": "p6-risk-secret-leak",
+      "group": "live-services",
+      "severity": "high",
+      "likelihood": "low",
+      "currentStatus": "controlled_by_redaction_harness",
+      "truthLane": "authority_capable",
+      "trigger": "A live-service read/write, capture shot, report, or frontend state emits raw tokens, authorization headers, cookies, private-key material, or credential file contents.",
+      "mitigation": "Use credential profile references, redaction harness checks, and no raw-response storage before publishing evidence.",
+      "fallback": "Discard or regenerate affected artifacts and keep the proof claim blocked until secret-free evidence exists.",
+      "rollbackRoute": "secret-redaction-republish",
+      "owner": "Overwatch",
+      "p6TaskLink": "phase4b-secret-profile-redaction-harness",
+      "authorityCrossing": true,
+      "evidence": [
+        "phase4b_redaction",
+        "phase4b_ledger",
+        "human_authorization_grant"
+      ],
+      "highRiskRecoveryComplete": true,
+      "groupLabel": "Live Services"
+    },
+    {
+      "id": "p6-risk-live-service-state-drift",
+      "group": "live-services",
+      "severity": "medium",
+      "likelihood": "medium",
+      "currentStatus": "known_unknown_preserved",
+      "truthLane": "verified_runtime",
+      "trigger": "Node service state changes between recording, readback, and demo, causing claims to hide offline/auth-required/unknown states.",
+      "mitigation": "Present service probes as timestamped observations and leave unknown/offline/auth-required states visible.",
+      "fallback": "Use read-only local health proof and the latest generated runtime state instead of starting services or forcing credentials.",
+      "rollbackRoute": "generated-data-rerun",
+      "owner": "Blue",
+      "p6TaskLink": "phase4-runtime-service-readonly-handshake-pack",
+      "authorityCrossing": true,
+      "evidence": [
+        "phase4b_janus",
+        "operator_telemetry"
+      ],
+      "highRiskRecoveryComplete": true,
+      "groupLabel": "Live Services"
+    },
+    {
+      "id": "p6-risk-prefab-scene-persistence-regression",
+      "group": "authority-writes",
+      "severity": "high",
+      "likelihood": "medium",
+      "currentStatus": "requires_rollback_manifest",
+      "truthLane": "authority_capable",
+      "trigger": "A prefab or persistent scene write breaks the playable Operator Alpha scene, duplicates generated wrappers, or bypasses rollback evidence.",
+      "mitigation": "Require rollback-before-write evidence, Unity compile/test proof, and generated asset lineage for every persistent Unity promotion.",
+      "fallback": "Keep the RC demo on runtime/generated-data artifacts and defer Unity persistence until recovery proof is clean.",
+      "rollbackRoute": "unity-prefab-scene-rollback",
+      "owner": "Red",
+      "p6TaskLink": "phase4b-unity-persistence-promotion-pilot",
+      "authorityCrossing": true,
+      "evidence": [
+        "phase4b_unity_persistence",
+        "phase4b_prefab",
+        "phase4b_asset_kit",
+        "phase4b_release_rollback"
+      ],
+      "highRiskRecoveryComplete": true,
+      "groupLabel": "Authority-Crossing Writes"
+    },
+    {
+      "id": "p6-risk-dataset-promotion-inconsistency",
+      "group": "authority-writes",
+      "severity": "high",
+      "likelihood": "medium",
+      "currentStatus": "requires_backup_readback",
+      "truthLane": "authority_capable",
+      "trigger": "Janus, Anvil, or Lance writes diverge from generated card/worldstate sources or are promoted without backup/readback proof.",
+      "mitigation": "Write only scoped records with backup manifests, readback evidence, and source hash links.",
+      "fallback": "Restore the previous local backup and keep the generated proposal source as the canonical review artifact.",
+      "rollbackRoute": "dataset-restore",
+      "owner": "Blue",
+      "p6TaskLink": "phase4b-anvil-lance-live-dataset-promotion",
+      "authorityCrossing": true,
+      "evidence": [
+        "phase4b_janus",
+        "phase4b_anvil_lance",
+        "phase4b_release_rollback"
+      ],
+      "highRiskRecoveryComplete": true,
+      "groupLabel": "Authority-Crossing Writes"
+    },
+    {
+      "id": "p6-risk-canon-overclaim",
+      "group": "authority-writes",
+      "severity": "high",
+      "likelihood": "medium",
+      "currentStatus": "controlled_by_cutline",
+      "truthLane": "authority_capable",
+      "trigger": "Proposal-only match or card tuning is described as final canon, final game balance, or final artifact ownership.",
+      "mitigation": "Use the RC cutline and canon promotion pack to separate canon claims from proposal-only playtest data.",
+      "fallback": "Append a canon supersede note and route tuning outcomes into scoped backlog cards.",
+      "rollbackRoute": "canon-supersede-note",
+      "owner": "Green",
+      "p6TaskLink": "phase6-canon-match-playtest-session",
+      "authorityCrossing": true,
+      "evidence": [
+        "rc_cutline",
+        "phase4b_canon"
+      ],
+      "highRiskRecoveryComplete": true,
+      "groupLabel": "Authority-Crossing Writes"
+    },
+    {
+      "id": "p6-risk-generated-asset-vendor-boundary",
+      "group": "authority-writes",
+      "severity": "medium",
+      "likelihood": "medium",
+      "currentStatus": "controlled_by_wrapper_protocol",
+      "truthLane": "authority_capable",
+      "trigger": "Purchased kit assets or generated wrappers are modified/promoted without preserving source GUIDs, license boundaries, or rollback proof.",
+      "mitigation": "Use wrapper prefabs and generated metadata; do not mutate vendor assets directly.",
+      "fallback": "Revert wrapper outputs from the rollback manifest and leave vendor assets untouched.",
+      "rollbackRoute": "unity-prefab-scene-rollback",
+      "owner": "Red",
+      "p6TaskLink": "phase4b-asset-kit-prefab-library-promotion",
+      "authorityCrossing": true,
+      "evidence": [
+        "phase4b_asset_kit",
+        "phase4b_prefab"
+      ],
+      "highRiskRecoveryComplete": true,
+      "groupLabel": "Authority-Crossing Writes"
+    },
+    {
+      "id": "p6-risk-capture-private-or-misleading-screen",
+      "group": "capture-content",
+      "severity": "high",
+      "likelihood": "medium",
+      "currentStatus": "controlled_by_recording_pack",
+      "truthLane": "generated_proposal",
+      "trigger": "A demo clip shows private terminal/browser surfaces, secret-bearing logs, or frames that imply unsupported authority/phone/canon claims.",
+      "mitigation": "Follow the recording pack safe-screen rules and show one claim per shot with visible truth-lane overlays.",
+      "fallback": "Discard unpublished footage and use generated report shots or captions for the affected segment.",
+      "rollbackRoute": "capture-discard-regenerate",
+      "owner": "Overwatch",
+      "p6TaskLink": "phase6-operator-demo-recording-pack",
+      "authorityCrossing": false,
+      "evidence": [
+        "operator_recording_pack",
+        "phase4b_redaction"
+      ],
+      "highRiskRecoveryComplete": true,
+      "groupLabel": "Capture And Content"
+    },
+    {
+      "id": "p6-risk-human-launch-confusion",
+      "group": "human-handoff",
+      "severity": "medium",
+      "likelihood": "high",
+      "currentStatus": "needs_handoff_index",
+      "truthLane": "generated_proposal",
+      "trigger": "A human reviewer lands in the full proof archive and cannot find the launch path, RC cutline, phone boundary, or next action.",
+      "mitigation": "Create a compact human handoff wiki index that links only the RC route, evidence packs, blockers, and human action items.",
+      "fallback": "Use the human demo flight script as the temporary launch route and keep the rest of the archive as reference links.",
+      "rollbackRoute": "generated-data-rerun",
+      "owner": "Overwatch",
+      "p6TaskLink": "phase6-human-handoff-wiki-index",
+      "authorityCrossing": false,
+      "evidence": [
+        "human_demo_script",
+        "release_manifest"
+      ],
+      "highRiskRecoveryComplete": true,
+      "groupLabel": "Human Handoff"
+    },
+    {
+      "id": "p6-risk-stale-heartbeat-automation",
+      "group": "board-review",
+      "severity": "medium",
+      "likelihood": "medium",
+      "currentStatus": "active_until_p6_open_queue_empty",
+      "truthLane": "verified_event",
+      "trigger": "The recurring heartbeat continues pulling work after P6 is complete, or stale instructions pull physical-phone tasks without real-device artifacts.",
+      "mitigation": "Each heartbeat must read board state, skip review/done cards, and preserve the physical-phone artifact blocker.",
+      "fallback": "Append a completion checkpoint and delete or pause the automation when no non-blocked P6 backlog remains.",
+      "rollbackRoute": "board-correction",
+      "owner": "Overwatch",
+      "p6TaskLink": "phase6-risk-register-and-rollback-pack",
+      "authorityCrossing": false,
+      "evidence": [
+        "phase6_architecture",
+        "operator_telemetry"
+      ],
+      "highRiskRecoveryComplete": true,
+      "groupLabel": "Board And Review Gate"
+    },
+    {
+      "id": "p6-risk-source-roadmap-legacy-confusion",
+      "group": "board-review",
+      "severity": "low",
+      "likelihood": "medium",
+      "currentStatus": "human_owned_backlog_preserved",
+      "truthLane": "generated_proposal",
+      "trigger": "The Human-owned source-roadmap extract card is auto-closed or treated as agent-owned P6 work despite prior closeout guidance.",
+      "mitigation": "Keep the legacy card in backlog unless a human explicitly accepts, defers, supersedes, or asks for movement.",
+      "fallback": "Use the Phase 6 source-roadmap closeout as reference and create successor cards only through explicit board work.",
+      "rollbackRoute": "board-correction",
+      "owner": "Human",
+      "p6TaskLink": "hapa-black-horizon-mvp-source-roadmap-extract",
+      "authorityCrossing": false,
+      "evidence": [
+        "phase6_architecture",
+        "release_manifest"
+      ],
+      "highRiskRecoveryComplete": true,
+      "groupLabel": "Board And Review Gate"
+    }
+  ],
+  "rollbackRoutes": [
+    {
+      "id": "generated-data-rerun",
+      "label": "Generated Data Rerun",
+      "targets": [
+        "generated-data",
+        "unity-runtime"
+      ],
+      "steps": [
+        "Rerun the affected generator.",
+        "Regenerate unity_generated_data_hub.",
+        "Regenerate operator telemetry and the release manifest if hub counts changed.",
+        "Run generator --check plus board smoke before moving any card."
+      ]
+    },
+    {
+      "id": "unity-prefab-scene-rollback",
+      "label": "Unity Prefab/Scene Rollback",
+      "targets": [
+        "unity-runtime",
+        "authority-writes"
+      ],
+      "steps": [
+        "Use the latest rollback manifest before any persistent Unity write.",
+        "Restore or remove the promoted generated prefab/scene object named in the manifest.",
+        "Run Unity compile/EditMode or batch verifier evidence before claiming recovery."
+      ]
+    },
+    {
+      "id": "dataset-restore",
+      "label": "Dataset Restore",
+      "targets": [
+        "live-services",
+        "authority-writes"
+      ],
+      "steps": [
+        "Use the local backup emitted before the dataset write.",
+        "Re-run readback with secrets redacted.",
+        "Append an Overwatch checkpoint with backup path, target id, and result."
+      ]
+    },
+    {
+      "id": "canon-supersede-note",
+      "label": "Canon Supersede Note",
+      "targets": [
+        "authority-writes",
+        "human-handoff"
+      ],
+      "steps": [
+        "Do not delete prior canon text.",
+        "Append a superseding note with evidence and version id.",
+        "Mirror the correction to wiki and Second Brain."
+      ]
+    },
+    {
+      "id": "board-correction",
+      "label": "Append-Only Board Correction",
+      "targets": [
+        "board-review"
+      ],
+      "steps": [
+        "Never rewrite events.ndjson.",
+        "Append a correction checkpoint or review-decision note with evidence.",
+        "Run board smoke and update docs with the corrected counts."
+      ]
+    },
+    {
+      "id": "capture-discard-regenerate",
+      "label": "Capture Discard And Regenerate",
+      "targets": [
+        "capture-content",
+        "phone-physical"
+      ],
+      "steps": [
+        "Discard unpublished clips that expose secrets, private tabs, or misleading claims.",
+        "Regenerate the shot list or captions with safe-screen rules.",
+        "Use report/fallback shots when live footage is not safe or readable."
+      ]
+    },
+    {
+      "id": "phone-blocker-preserve",
+      "label": "Phone Blocker Preserve",
+      "targets": [
+        "phone-physical"
+      ],
+      "steps": [
+        "Keep full physical-phone acceptance blocked when real-device artifacts are absent.",
+        "Preserve simulator/local bridge evidence as partial proof only.",
+        "Ask for attached phone screenshot or recording before accepting physical-device criteria."
+      ]
+    },
+    {
+      "id": "secret-redaction-republish",
+      "label": "Secret Redaction And Republish",
+      "targets": [
+        "live-services",
+        "authority-writes",
+        "capture-content"
+      ],
+      "steps": [
+        "Remove or regenerate any artifact that emitted raw secret values.",
+        "Run the redaction harness on synthetic and affected evidence.",
+        "Republish only after the evidence shows zero raw credential values."
+      ]
+    }
+  ],
+  "evidence": {
+    "phase6_architecture": {
+      "id": "phase6_architecture",
+      "label": "Phase 6 Architecture Pass",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE6_ARCHITECTURE_PASS_AND_BACKLOG_REFILL_2026-06-01.md",
+      "exists": true,
+      "sha256": "2f87fb28beff6f625008548b0db3333a199ea94f7893fbcd9e145cdf5bfc08b7",
+      "hashStrategy": "sha256",
+      "truthLane": "planning_refill"
+    },
+    "rc_cutline": {
+      "id": "rc_cutline",
+      "label": "Phase 6 Release Candidate Cutline",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase6_release_candidate_cutline.json",
+      "exists": true,
+      "sha256": "87037ad109dfabfeddf9362f7d7397e8f25308e46307d26555c3e3ff393a8705",
+      "hashStrategy": "sha256",
+      "truthLane": "generated_release_cutline"
+    },
+    "human_demo_script": {
+      "id": "human_demo_script",
+      "label": "Phase 6 Human Demo Flight Script",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase6_human_demo_flight_script.json",
+      "exists": true,
+      "sha256": "95e5feb75eb809fbe827b68104fa74ee88982d055221c042a8c9a236f376f51e",
+      "hashStrategy": "sha256",
+      "truthLane": "generated_proposal"
+    },
+    "review_burn_down": {
+      "id": "review_burn_down",
+      "label": "Phase 6 Review Burn-Down Evidence Pack",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase6_review_burn_down_evidence_pack.json",
+      "exists": true,
+      "sha256": "d14dd1dac7aa6bd1479d66b28f3388d1413721c499efb9a006b18a0b4ec1234c",
+      "hashStrategy": "sha256",
+      "truthLane": "generated_proposal"
+    },
+    "unity_proof_refresh": {
+      "id": "unity_proof_refresh",
+      "label": "Phase 6 Unity Play Mode Proof Refresh",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase6_unity_play_mode_proof_refresh.json",
+      "exists": true,
+      "sha256": "dbeae71f52395f70f1b3322d49b30f4e939f3a08a8253f660db6396b1853324c",
+      "hashStrategy": "sha256",
+      "truthLane": "runtime_verified"
+    },
+    "demo_scene_polish": {
+      "id": "demo_scene_polish",
+      "label": "Phase 6 Demo Scene Polish Pass",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase6_demo_scene_polish_pass.json",
+      "exists": true,
+      "sha256": "f7f5eba46479a8348e5ab9e0401e563aee755ac468494b185c472551e95f44ae",
+      "hashStrategy": "sha256",
+      "truthLane": "runtime_verified"
+    },
+    "operator_recording_pack": {
+      "id": "operator_recording_pack",
+      "label": "Phase 6 Operator Demo Recording Pack",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase6_operator_demo_recording_pack.json",
+      "exists": true,
+      "sha256": "a3c7bd65c84e9cb00af478d600164fb1faf3f17a6ee9fccece7453378cb548bc",
+      "hashStrategy": "sha256",
+      "truthLane": "generated_proposal"
+    },
+    "release_manifest": {
+      "id": "release_manifest",
+      "label": "Phase 6 Generated Data Release Manifest",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase6_generated_data_release_manifest.json",
+      "exists": true,
+      "sha256": null,
+      "hashStrategy": "omitted_to_avoid_summary_refresh_cycle",
+      "truthLane": "generated_proposal"
+    },
+    "data_hub": {
+      "id": "data_hub",
+      "label": "Unity Generated Data Hub",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/unity_generated_data_hub.json",
+      "exists": true,
+      "sha256": null,
+      "hashStrategy": "omitted_to_avoid_summary_refresh_cycle",
+      "truthLane": "runtime_verified"
+    },
+    "operator_telemetry": {
+      "id": "operator_telemetry",
+      "label": "Operator Telemetry Dashboard",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/operator_telemetry_dashboard_v1.json",
+      "exists": true,
+      "sha256": null,
+      "hashStrategy": "omitted_to_avoid_summary_refresh_cycle",
+      "truthLane": "runtime_verified"
+    },
+    "phase5_rollback": {
+      "id": "phase5_rollback",
+      "label": "Phase 5 Release Rollback Smoke Suite",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_release_rollback_smoke_suite.json",
+      "exists": true,
+      "sha256": "f091cec65ea5ba849948d018859b58b4fa36a72e482618de0cadbc381b4ceb4f",
+      "hashStrategy": "sha256",
+      "truthLane": "generated_proposal"
+    },
+    "phase4b_release_rollback": {
+      "id": "phase4b_release_rollback",
+      "label": "Phase 4B Release Branch Rollback Runbook",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_release_branch_rollback_runbook.json",
+      "exists": true,
+      "sha256": "c86b6014a295b47fae6bd5ecfc4aec91891e3bc11f30fbc7c2bf1d8a5aa7b052",
+      "hashStrategy": "sha256",
+      "truthLane": "authority_capable"
+    },
+    "phase4b_ledger": {
+      "id": "phase4b_ledger",
+      "label": "Phase 4B Authority Operation Ledger",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_authority_operation_ledger.json",
+      "exists": true,
+      "sha256": "0b9be7496cbfc8b0605a1435e4f5dcfb136edca1515c3814b6110667938dea31",
+      "hashStrategy": "sha256",
+      "truthLane": "authority_capable"
+    },
+    "phase4b_redaction": {
+      "id": "phase4b_redaction",
+      "label": "Phase 4B Secret Profile Redaction Harness",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_secret_profile_redaction_harness.json",
+      "exists": true,
+      "sha256": "e8efcadb638ee948193019c839a6067823eb24014d1f6e83cd8cee39da850665",
+      "hashStrategy": "sha256",
+      "truthLane": "authority_capable"
+    },
+    "phase4b_unity_persistence": {
+      "id": "phase4b_unity_persistence",
+      "label": "Phase 4B Unity Persistence Promotion Pilot",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_unity_persistence_promotion_pilot.json",
+      "exists": true,
+      "sha256": "53ffa1c334f02d688580ce56b443f37ea10e4b2efac0798f62474b9262945587",
+      "hashStrategy": "sha256",
+      "truthLane": "authority_capable"
+    },
+    "phase4b_janus": {
+      "id": "phase4b_janus",
+      "label": "Phase 4B Janus Worldstate Live Write Pilot",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_janus_worldstate_live_write_pilot.json",
+      "exists": true,
+      "sha256": "c1244ac8526867da3b1f69d9e5bca0796cb8ae57ca620e6bad9e4ac77670efd5",
+      "hashStrategy": "sha256",
+      "truthLane": "authority_capable"
+    },
+    "phase4b_anvil_lance": {
+      "id": "phase4b_anvil_lance",
+      "label": "Phase 4B Anvil/Lance Live Dataset Promotion",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_anvil_lance_live_dataset_promotion.json",
+      "exists": true,
+      "sha256": "249f441f0bb96ac113c21f9c1db067cc09402cfb57f422a2943eb4ee01077a23",
+      "hashStrategy": "sha256",
+      "truthLane": "authority_capable"
+    },
+    "phase4b_prefab": {
+      "id": "phase4b_prefab",
+      "label": "Phase 4B Generated Ship Prefab Promotion Pipeline",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_generated_ship_prefab_promotion_pipeline.json",
+      "exists": true,
+      "sha256": "beac79f65611aec362c43852d1db28e432e1e59d69f6a5b294b9c8382a6ba0c7",
+      "hashStrategy": "sha256",
+      "truthLane": "authority_capable"
+    },
+    "phase4b_canon": {
+      "id": "phase4b_canon",
+      "label": "Phase 4B Canon Orbit Artifact Promotion Pack",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_canon_orbit_artifact_promotion_pack.json",
+      "exists": true,
+      "sha256": "75a84b73f9e5103098e7b1b09ddeff9d46372bc4902bc0d5c4510535c13dcb81",
+      "hashStrategy": "sha256",
+      "truthLane": "authority_capable"
+    },
+    "phase4b_asset_kit": {
+      "id": "phase4b_asset_kit",
+      "label": "Phase 4B Asset Kit Prefab Library Promotion",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_asset_kit_prefab_library_promotion.json",
+      "exists": true,
+      "sha256": "a9aec3d276fdd66459ebc8086040054deddcc3ba7e333dc6df846af95f8d848f",
+      "hashStrategy": "sha256",
+      "truthLane": "authority_capable"
+    },
+    "human_authorization_grant": {
+      "id": "human_authorization_grant",
+      "label": "Human Authorization Grant",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
+      "exists": true,
+      "sha256": "569c076feb7634edfdde8e2b5bd51a8f4bdcec4382eab00a09f3cd104d59c325",
+      "hashStrategy": "sha256",
+      "truthLane": "authority_capable"
+    }
+  },
+  "acceptance": {
+    "risksGroupedByRequiredAreas": true,
+    "everyHighRiskHasMitigationFallbackRollback": true,
+    "authorityActionsHaveRollbackNotes": true,
+    "allRiskGroupsKnown": true,
+    "allRollbackRoutesKnown": true,
+    "evidenceExists": true,
+    "mirroredToWikiSecondBrain": true,
+    "physicalPhoneAcceptanceClaimed": false,
+    "privilegedActionsPerformedByThisSlice": false,
+    "blockingFailures": []
+  },
+  "safety": {
+    "performedByThisSlice": {
+      "credentialFilesRead": 0,
+      "authorizationHeadersSent": 0,
+      "liveServiceCallsMade": 0,
+      "datasetWritesMade": 0,
+      "prefabWritesMade": 0,
+      "persistentSceneWritesMade": 0,
+      "canonPromotionsMade": 0,
+      "generatedAssetPromotionsMade": 0,
+      "reviewDecisionsExecuted": 0,
+      "physicalPhoneAcceptanceClaimed": false,
+      "destructiveCleanup": false,
+      "paidExternalActions": false,
+      "rawCredentialValuesEmitted": 0
+    },
+    "authorityBoundary": "This risk pack is generated documentation and Unity generated-data mirroring only. It performs no privileged operation, live call, dataset write, prefab write, persistent scene write, canon promotion, generated-asset promotion, or review decision."
+  }
+}

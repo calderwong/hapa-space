@@ -1,0 +1,434 @@
+{
+  "schemaVersion": "0.1.0",
+  "compilerVersion": "red-temporary-sample-0.1.0",
+  "generatedAt": "2026-05-29T00:00:00Z",
+  "source": {
+    "nodeMapPath": "$HAPA_DESKTOP_ROOT/hapa/docs/NODE_MAP.md",
+    "manifestOwner": "Red temporary Unity fallback",
+    "note": "Temporary sample manifest created by Red because Blue's final fleet_manifest.json was not present. Replace with Assets/HapaBlackHorizon/Data/Generated/fleet_manifest.json when Blue lands."
+  },
+  "nodes": [
+    {
+      "id": "hapa-space",
+      "displayName": "hapa-space",
+      "repoPath": "$HAPA_SPACE_ROOT",
+      "branch": "main",
+      "commit": "8e2abfe",
+      "nodeType": "Unity fleet viewer",
+      "shipClass": "Coordinator Relay",
+      "rarity": "Epic",
+      "status": "active",
+      "stats": {
+        "size": 7,
+        "mass": 6,
+        "energy": 8,
+        "armor": 6,
+        "sensors": 8,
+        "cargo": 4,
+        "thrust": 6,
+        "crewCapacity": 6,
+        "complexity": 7,
+        "alignment": 8
+      },
+      "rooms": ["Bridge", "Fleet Console", "Orbit Control", "Scene Forge"],
+      "duties": ["Manifest Load", "Fleet Spawn", "Selection HUD"],
+      "orbit": {
+        "lane": 1,
+        "radius": 34,
+        "periodSeconds": 135,
+        "phase": 0.02
+      },
+      "visual": {
+        "palette": "cyan",
+        "prefabHint": "generated_coordinator_relay",
+        "kitFamily": "generated_placeholder"
+      },
+      "provenance": {
+        "nodeMapRole": "temporary Red sample for the Unity Black Horizon MVP",
+        "metricsSnapshotId": "red-temp-hapa-space-20260529"
+      }
+    },
+    {
+      "id": "hapa-telemetry-node",
+      "displayName": "hapa-telemetry-node",
+      "repoPath": "$HAPA_DESKTOP_ROOT/hapa-telemetry-node",
+      "branch": "main",
+      "commit": "c1e9122",
+      "nodeType": "Telemetry/discovery",
+      "shipClass": "Sensor Picket",
+      "rarity": "Rare",
+      "status": "active",
+      "stats": {
+        "size": 4,
+        "mass": 3,
+        "energy": 5,
+        "armor": 5,
+        "sensors": 10,
+        "cargo": 3,
+        "thrust": 8,
+        "crewCapacity": 3,
+        "complexity": 5,
+        "alignment": 8
+      },
+      "rooms": ["Bridge", "Sensor Deck", "Service Registry", "Launcher Check"],
+      "duties": ["Health Patrol", "Service Ping", "Launcher Check"],
+      "orbit": {
+        "lane": 2,
+        "radius": 42,
+        "periodSeconds": 178,
+        "phase": 0.15
+      },
+      "visual": {
+        "palette": "cyan",
+        "prefabHint": "generated_sensor_picket",
+        "kitFamily": "generated_placeholder"
+      },
+      "provenance": {
+        "nodeMapRole": "Health, metrics, launcher system, node registry, and service discovery.",
+        "metricsSnapshotId": "red-temp-hapa-telemetry-node-20260529"
+      }
+    },
+    {
+      "id": "hapa-dev-proto",
+      "displayName": "hapa-dev-proto",
+      "repoPath": "$HAPA_DESKTOP_ROOT/hapa-dev-proto",
+      "branch": "master",
+      "commit": "a120150",
+      "nodeType": "Main Hapa AG app",
+      "shipClass": "Forge Cruiser",
+      "rarity": "Epic",
+      "status": "active",
+      "stats": {
+        "size": 8,
+        "mass": 7,
+        "energy": 9,
+        "armor": 7,
+        "sensors": 6,
+        "cargo": 7,
+        "thrust": 5,
+        "crewCapacity": 8,
+        "complexity": 9,
+        "alignment": 8
+      },
+      "rooms": ["Operator UI", "Card Library", "Workspace", "SQLite Projection Bay"],
+      "duties": ["Card Forge", "Operator Loop", "Workspace Sync"],
+      "orbit": {
+        "lane": 2,
+        "radius": 46,
+        "periodSeconds": 205,
+        "phase": 0.31
+      },
+      "visual": {
+        "palette": "orange",
+        "prefabHint": "generated_forge_cruiser",
+        "kitFamily": "generated_placeholder"
+      },
+      "provenance": {
+        "nodeMapRole": "Operator UI, card library, chat/workspace flows, SQLite projections, Hypercore/P2P experiments.",
+        "metricsSnapshotId": "red-temp-hapa-dev-proto-20260529"
+      }
+    },
+    {
+      "id": "hapa-chat-app",
+      "displayName": "hapa-chat-app",
+      "repoPath": "$HAPA_DESKTOP_ROOT/hapa-chat-app",
+      "branch": "main",
+      "commit": "cf25c65",
+      "nodeType": "Chat/workroom",
+      "shipClass": "Coordinator Relay",
+      "rarity": "Rare",
+      "status": "prototype",
+      "stats": {
+        "size": 5,
+        "mass": 4,
+        "energy": 6,
+        "armor": 4,
+        "sensors": 7,
+        "cargo": 5,
+        "thrust": 7,
+        "crewCapacity": 7,
+        "complexity": 6,
+        "alignment": 7
+      },
+      "rooms": ["Rooms", "Participant Deck", "Asset Bay", "Worker Jobs"],
+      "duties": ["Room Sync", "Agent Visit", "Conversation Inspection"],
+      "orbit": {
+        "lane": 3,
+        "radius": 54,
+        "periodSeconds": 220,
+        "phase": 0.43
+      },
+      "visual": {
+        "palette": "green",
+        "prefabHint": "generated_coordinator_relay",
+        "kitFamily": "generated_placeholder"
+      },
+      "provenance": {
+        "nodeMapRole": "Rooms, participants, assets, agent visits, worker jobs, and conversation inspection.",
+        "metricsSnapshotId": "red-temp-hapa-chat-app-20260529"
+      }
+    },
+    {
+      "id": "hapa-worldbuilding-wiki",
+      "displayName": "Hapa Worldbuilding Wiki",
+      "repoPath": "$HAPA_DESKTOP_ROOT/Hapa_Worldbuilding_Wiki",
+      "branch": "main",
+      "commit": "795f187",
+      "nodeType": "Canon/wiki vault",
+      "shipClass": "Archive Ark",
+      "rarity": "Legendary",
+      "status": "active",
+      "stats": {
+        "size": 9,
+        "mass": 9,
+        "energy": 7,
+        "armor": 9,
+        "sensors": 8,
+        "cargo": 10,
+        "thrust": 3,
+        "crewCapacity": 9,
+        "complexity": 8,
+        "alignment": 10
+      },
+      "rooms": ["Canon Vault", "Systems Archive", "Card Library", "Names Index"],
+      "duties": ["Canon Stewardship", "Source Trace", "Lineage Record"],
+      "orbit": {
+        "lane": 3,
+        "radius": 60,
+        "periodSeconds": 260,
+        "phase": 0.56
+      },
+      "visual": {
+        "palette": "gold",
+        "prefabHint": "generated_archive_ark",
+        "kitFamily": "generated_placeholder"
+      },
+      "provenance": {
+        "nodeMapRole": "Markdown graph for canon, systems, cards, names, raw sources, and development synthesis.",
+        "metricsSnapshotId": "red-temp-hapa-worldbuilding-wiki-20260529"
+      }
+    },
+    {
+      "id": "hapa-keys-node",
+      "displayName": "hapa-keys-node",
+      "repoPath": "$HAPA_DESKTOP_ROOT/hapa-keys-node",
+      "branch": "main",
+      "commit": "edc27a7",
+      "nodeType": "Key vault",
+      "shipClass": "Key Frigate",
+      "rarity": "Epic",
+      "status": "active",
+      "stats": {
+        "size": 4,
+        "mass": 4,
+        "energy": 6,
+        "armor": 8,
+        "sensors": 7,
+        "cargo": 2,
+        "thrust": 8,
+        "crewCapacity": 3,
+        "complexity": 7,
+        "alignment": 9
+      },
+      "rooms": ["Bridge", "Key Vault", "Provider Lockers", "Audit Nook"],
+      "duties": ["Secret Hygiene", "Provider Check", "Loopback Guard"],
+      "orbit": {
+        "lane": 4,
+        "radius": 68,
+        "periodSeconds": 235,
+        "phase": 0.69
+      },
+      "visual": {
+        "palette": "violet",
+        "prefabHint": "generated_key_frigate",
+        "kitFamily": "generated_placeholder"
+      },
+      "provenance": {
+        "nodeMapRole": "Local secrets and provider/node keys in one loopback-first service.",
+        "metricsSnapshotId": "red-temp-hapa-keys-node-20260529"
+      }
+    },
+    {
+      "id": "hapa-avatar-node",
+      "displayName": "hapa-avatar-node",
+      "repoPath": "$HAPA_DESKTOP_ROOT/hapa-avatar-node",
+      "branch": "main",
+      "commit": "43865f1",
+      "nodeType": "Avatar/phamiliar generator",
+      "shipClass": "Media Foundry",
+      "rarity": "Rare",
+      "status": "prototype",
+      "stats": {
+        "size": 6,
+        "mass": 5,
+        "energy": 8,
+        "armor": 4,
+        "sensors": 6,
+        "cargo": 7,
+        "thrust": 6,
+        "crewCapacity": 5,
+        "complexity": 8,
+        "alignment": 7
+      },
+      "rooms": ["Character Forge", "Pose Stage", "Metadata Lab", "Export Bridge"],
+      "duties": ["Variant Review", "Trellis Prep", "Avatar Lineage"],
+      "orbit": {
+        "lane": 4,
+        "radius": 74,
+        "periodSeconds": 278,
+        "phase": 0.78
+      },
+      "visual": {
+        "palette": "fuchsia",
+        "prefabHint": "generated_media_foundry",
+        "kitFamily": "generated_placeholder"
+      },
+      "provenance": {
+        "nodeMapRole": "Character/avatar variants, poses, metadata, and forge/export bridge.",
+        "metricsSnapshotId": "red-temp-hapa-avatar-node-20260529"
+      }
+    },
+    {
+      "id": "hapa-agent-registry-node",
+      "displayName": "hapa-agent-registry-node",
+      "repoPath": "$HAPA_DESKTOP_ROOT/hapa-agent-registry-node",
+      "branch": "main",
+      "commit": "2a57ffb",
+      "nodeType": "Agent registry",
+      "shipClass": "Coordinator Relay",
+      "rarity": "Rare",
+      "status": "active",
+      "stats": {
+        "size": 5,
+        "mass": 4,
+        "energy": 7,
+        "armor": 5,
+        "sensors": 8,
+        "cargo": 5,
+        "thrust": 7,
+        "crewCapacity": 8,
+        "complexity": 7,
+        "alignment": 8
+      },
+      "rooms": ["Identity Hall", "Onboarding Deck", "Avatar Jobs", "Profile Registry"],
+      "duties": ["Agent Check-in", "Profile Audit", "Crew Routing"],
+      "orbit": {
+        "lane": 5,
+        "radius": 82,
+        "periodSeconds": 310,
+        "phase": 0.86
+      },
+      "visual": {
+        "palette": "green",
+        "prefabHint": "generated_coordinator_relay",
+        "kitFamily": "generated_placeholder"
+      },
+      "provenance": {
+        "nodeMapRole": "Agent profiles, avatar jobs, identity, onboarding metadata.",
+        "metricsSnapshotId": "red-temp-hapa-agent-registry-node-20260529"
+      }
+    },
+    {
+      "id": "hapa-open-tasks-node",
+      "displayName": "hapa-open-tasks-node",
+      "repoPath": "$HAPA_DESKTOP_ROOT/hapa-open-tasks-node",
+      "branch": "main",
+      "commit": "abba281",
+      "nodeType": "Task/Kanban node",
+      "shipClass": "Utility Skiff",
+      "rarity": "Uncommon",
+      "status": "active",
+      "stats": {
+        "size": 5,
+        "mass": 5,
+        "energy": 5,
+        "armor": 5,
+        "sensors": 6,
+        "cargo": 8,
+        "thrust": 5,
+        "crewCapacity": 5,
+        "complexity": 5,
+        "alignment": 7
+      },
+      "rooms": ["Kanban Hold", "Task Intake", "Agent Dispatch", "Review Queue"],
+      "duties": ["Task Sweep", "Board Sync", "Priority Check"],
+      "orbit": {
+        "lane": 5,
+        "radius": 88,
+        "periodSeconds": 330,
+        "phase": 0.93
+      },
+      "visual": {
+        "palette": "cyan",
+        "prefabHint": "generated_utility_skiff",
+        "kitFamily": "generated_placeholder"
+      },
+      "provenance": {
+        "nodeMapRole": "Cross-agent and human operational task tracking.",
+        "metricsSnapshotId": "red-temp-hapa-open-tasks-node-20260529"
+      }
+    },
+    {
+      "id": "hapa-janus-world-node",
+      "displayName": "hapa-janus-world-node",
+      "repoPath": "$HAPA_DESKTOP_ROOT/hapa-janus-world-node",
+      "branch": "main",
+      "commit": "5332a50",
+      "nodeType": "World truth kernel",
+      "shipClass": "Archive Ark",
+      "rarity": "Epic",
+      "status": "prototype",
+      "stats": {
+        "size": 7,
+        "mass": 8,
+        "energy": 7,
+        "armor": 8,
+        "sensors": 7,
+        "cargo": 9,
+        "thrust": 4,
+        "crewCapacity": 6,
+        "complexity": 9,
+        "alignment": 9
+      },
+      "rooms": ["Append Log", "Snapshot Engine", "Command Intake", "World State Vault"],
+      "duties": ["Event Append", "Snapshot Derive", "Truth Kernel Check"],
+      "orbit": {
+        "lane": 6,
+        "radius": 96,
+        "periodSeconds": 380,
+        "phase": 0.07
+      },
+      "visual": {
+        "palette": "gold",
+        "prefabHint": "generated_archive_ark",
+        "kitFamily": "generated_placeholder"
+      },
+      "provenance": {
+        "nodeMapRole": "Append-only world events, derived state snapshots, command ingestion.",
+        "metricsSnapshotId": "red-temp-hapa-janus-world-node-20260529"
+      }
+    }
+  ],
+  "dependencies": [
+    {
+      "from": "hapa-space",
+      "to": "hapa-telemetry-node",
+      "type": "loads"
+    },
+    {
+      "from": "hapa-dev-proto",
+      "to": "hapa-open-tasks-node",
+      "type": "routes-work"
+    },
+    {
+      "from": "hapa-agent-registry-node",
+      "to": "hapa-avatar-node",
+      "type": "assigns-identity"
+    },
+    {
+      "from": "hapa-janus-world-node",
+      "to": "hapa-worldbuilding-wiki",
+      "type": "records-truth"
+    }
+  ]
+}

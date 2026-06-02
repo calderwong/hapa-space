@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "hapa.orbit_epic_clock.v0.1",
+  "generatedAt": "2026-05-30T21:42:47.376383+00:00",
+  "source": {
+    "producer": "hapa-fleet-compiler/generate_orbit_epic_clock.py",
+    "eventLogPath": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson",
+    "truthStatus": "verified_event_projection",
+    "rule": "One MVP epic equals one orbit. Done tasks advance phase; review/backlog add mass; blockers add drag/time dilation.",
+    "eventCount": 345
+  },
+  "epic": {
+    "id": "black-horizon-mvp-orbit-01",
+    "label": "Operating Fleet Alpha Orbit",
+    "orbitIndex": 1,
+    "progressFraction": 0.1786,
+    "phaseDegrees": 64.29,
+    "timeDilationMultiplier": 1.603,
+    "summary": "10 of 56 tasks done; 40 in review; 0 blocked."
+  },
+  "taskCounts": {
+    "total": 56,
+    "done": 10,
+    "review": 40,
+    "backlog": 5,
+    "ready": 0,
+    "inProgress": 1,
+    "blocked": 0
+  },
+  "signals": [
+    {
+      "id": "done-progress",
+      "label": "Done progress",
+      "value": 17.86,
+      "summary": "Percentage of current Overwatch tasks in done.",
+      "truthStatus": "verified_event_projection"
+    },
+    {
+      "id": "review-mass",
+      "label": "Review mass",
+      "value": 40,
+      "summary": "Review tasks are represented as orbit mass waiting for human/Overwatch acceptance.",
+      "truthStatus": "verified_event_projection"
+    },
+    {
+      "id": "blocker-drag",
+      "label": "Blocker drag",
+      "value": 0,
+      "summary": "Blocked tasks increase time dilation and should visually slow project time.",
+      "truthStatus": "verified_event_projection"
+    }
+  ]
+}

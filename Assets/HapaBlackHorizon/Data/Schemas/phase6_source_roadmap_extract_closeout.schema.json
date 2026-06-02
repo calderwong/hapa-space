@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Hapa Black Horizon Phase 6 Source Roadmap Extract Closeout",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "summary",
+    "closeoutRecommendation",
+    "sourceInventoryDigest",
+    "proposedSuccessorCards",
+    "acceptance",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.phase6_source_roadmap_extract_closeout.v0.1"
+    },
+    "generatedAt": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "closeoutRecommendation": {
+      "type": "object"
+    },
+    "sourceInventoryDigest": {
+      "type": "object"
+    },
+    "proposedSuccessorCards": {
+      "type": "array"
+    },
+    "acceptance": {
+      "type": "object"
+    },
+    "safety": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

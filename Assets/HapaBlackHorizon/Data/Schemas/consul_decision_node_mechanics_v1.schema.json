@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.consul_decision_node_mechanics.v0.1",
+  "title": "Hapa Black Horizon Consul Decision Node Mechanics",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "mechanicsId",
+    "truthStatus",
+    "summary",
+    "source",
+    "consulPrimitive",
+    "triadSeats",
+    "memoryVisibilityLayers",
+    "decisionRules",
+    "authorityModel",
+    "trialScenarios",
+    "consulCards",
+    "unityRuntimeBinding",
+    "boardIntegration",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.consul_decision_node_mechanics.v0.1"
+    },
+    "generatedAt": {
+      "type": "string"
+    },
+    "mechanicsId": {
+      "type": "string"
+    },
+    "truthStatus": {
+      "const": "proposal_protocol"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "source": {
+      "type": "object"
+    },
+    "consulPrimitive": {
+      "type": "object"
+    },
+    "triadSeats": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "memoryVisibilityLayers": {
+      "type": "array",
+      "minItems": 7,
+      "maxItems": 7
+    },
+    "decisionRules": {
+      "type": "array",
+      "minItems": 4
+    },
+    "authorityModel": {
+      "type": "array",
+      "minItems": 6
+    },
+    "trialScenarios": {
+      "type": "array",
+      "minItems": 4
+    },
+    "consulCards": {
+      "type": "array",
+      "minItems": 4
+    },
+    "unityRuntimeBinding": {
+      "type": "object"
+    },
+    "boardIntegration": {
+      "type": "object"
+    },
+    "safety": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

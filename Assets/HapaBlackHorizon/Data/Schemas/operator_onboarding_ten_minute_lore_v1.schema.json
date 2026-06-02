@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.operator_onboarding_ten_minute_lore.v0.1",
+  "title": "Hapa Black Horizon Operator Onboarding Ten-Minute Lore",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "onboardingId",
+    "truthStatus",
+    "summary",
+    "source",
+    "operatorPromise",
+    "segments",
+    "glossary",
+    "truthSeparation",
+    "scriptText",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.operator_onboarding_ten_minute_lore.v0.1"
+    },
+    "generatedAt": {
+      "type": "string"
+    },
+    "onboardingId": {
+      "type": "string"
+    },
+    "truthStatus": {
+      "const": "review_ready_onboarding_proposal"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "source": {
+      "type": "object"
+    },
+    "operatorPromise": {
+      "type": "string"
+    },
+    "segments": {
+      "type": "array",
+      "minItems": 10,
+      "maxItems": 10
+    },
+    "glossary": {
+      "type": "array",
+      "minItems": 8
+    },
+    "truthSeparation": {
+      "type": "object"
+    },
+    "scriptText": {
+      "type": "string"
+    },
+    "safety": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

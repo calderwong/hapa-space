@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.match_loop_playability.v0.2",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "matchId",
+    "truthStatus",
+    "safety",
+    "summary",
+    "playerLoop",
+    "choices",
+    "commands"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.match_loop_playability.v0.2"
+    },
+    "matchId": {
+      "type": "string"
+    },
+    "truthStatus": {
+      "const": "proposal_playability_contract"
+    },
+    "safety": {
+      "type": "object"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "playerLoop": {
+      "type": "array"
+    },
+    "choices": {
+      "type": "array"
+    },
+    "commands": {
+      "type": "array"
+    }
+  },
+  "additionalProperties": true
+}

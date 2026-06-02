@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Hapa Black Horizon Phase 7 Card To Ship Builder Loop",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "summary",
+    "builderLoop",
+    "acceptance"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.phase7_card_to_ship_builder_loop.v0.1"
+    },
+    "generatedAt": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "builderLoop": {
+      "type": "object"
+    },
+    "acceptance": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

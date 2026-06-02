@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "properties": {
+    "acceptance": {
+      "type": "object"
+    },
+    "commands": {
+      "type": "object"
+    },
+    "proofId": {
+      "type": "string"
+    },
+    "safety": {
+      "type": "object"
+    },
+    "schemaVersion": {
+      "const": "hapa.black_horizon.phase5_one_command_operator_launch.v0.1"
+    },
+    "summary": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "proofId",
+    "summary",
+    "commands",
+    "acceptance",
+    "safety"
+  ],
+  "title": "Phase 5 One-Command Operator Launch",
+  "type": "object"
+}

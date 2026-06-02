@@ -1,0 +1,3876 @@
+{
+  "schemaVersion": "hapa.black_horizon.phase5_agent_crew_ops_console_alpha.v0.1",
+  "generatedAt": "2026-05-31T21:12:47Z",
+  "consoleId": "black-horizon-phase5-agent-crew-ops-console-alpha",
+  "truthStatus": "operator_alpha_agent_crew_ops_console_contract",
+  "source": {
+    "producer": "hapa-fleet-compiler/generate_phase5_agent_crew_ops_console_alpha.py",
+    "sourceAnchors": [
+      {
+        "label": "Fleet manifest",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/fleet_manifest.json",
+        "purpose": "Core 10 node fleet.",
+        "exists": true,
+        "sha256": "5b662bbf4e34afe2a388942fc80b2a5227941de520b1eaf299803d362e541c23"
+      },
+      {
+        "label": "Draft ship cards",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/ship_cards_draft.json",
+        "purpose": "Repo-derived ship cards.",
+        "exists": true,
+        "sha256": "59cb1267cdceab10f9b074a3b26755c7db3646c015fcee64214d17f0dc28f561"
+      },
+      {
+        "label": "Ship card deck builder",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_ship_card_deck_builder_alpha.json",
+        "purpose": "Card/deck and formation surface.",
+        "exists": true,
+        "sha256": "19b82442d45a67b6486f522375a51f7851341d54cde4d6bc66c3baf80d15ed4b"
+      },
+      {
+        "label": "Crew duty replay",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json",
+        "purpose": "Crew identities, duties, and replay events.",
+        "exists": true,
+        "sha256": "c1a1256b9cb237e485fb456177b2209b9bae4095b699a69d16af540450c1ef85"
+      },
+      {
+        "label": "Crew duty scheduler",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase3b_crew_duty_scheduler_v1.json",
+        "purpose": "Duty cards and visible cadence text.",
+        "exists": true,
+        "sha256": "8d098a405f7b187a438b4caeb7ff4cd3d14fec0a471a4be2e28f1390b2c18120"
+      },
+      {
+        "label": "Agent crew duty replay UI",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4_agent_crew_duty_replay_ui.json",
+        "purpose": "Unity replay panel contract.",
+        "exists": true,
+        "sha256": "dc1fe79f8e043a2489b7642d3c473f68a5ec9cea38903418cc2fef4aa50636f5"
+      },
+      {
+        "label": "Live telemetry control plane",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_live_telemetry_control_plane_alpha.json",
+        "purpose": "Node telemetry/control rows.",
+        "exists": true,
+        "sha256": "ad26a166b4e5420487a49c6647a4bf2d22ac3def276c621ca63f4d48ef69054a"
+      },
+      {
+        "label": "Node runtime state",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json",
+        "purpose": "Runtime freshness and health context.",
+        "exists": true,
+        "sha256": "857066ec41475373a36dda4c004b83230cb68972663455249901c63eac3c8378"
+      },
+      {
+        "label": "Operator Alpha route",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_operator_alpha_demo_route.json",
+        "purpose": "Demo route context.",
+        "exists": true,
+        "sha256": "294311cf4d18528984c45f469c399e52cc8e0dc2b8b69f9dc4c0255af924718d"
+      },
+      {
+        "label": "Authority ledger",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_authority_operation_ledger.json",
+        "purpose": "Future authority operation record.",
+        "exists": true,
+        "sha256": "0b9be7496cbfc8b0605a1435e4f5dcfb136edca1515c3814b6110667938dea31"
+      },
+      {
+        "label": "Rollback runbook",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_release_branch_rollback_runbook.json",
+        "purpose": "Rollback discipline for future writes.",
+        "exists": true,
+        "sha256": "c86b6014a295b47fae6bd5ecfc4aec91891e3bc11f30fbc7c2bf1d8a5aa7b052"
+      },
+      {
+        "label": "Overwatch event log",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson",
+        "purpose": "Append-only board state.",
+        "exists": true,
+        "sha256": "cf17faaa2962f27fc4d345906a7bf8f71fb224e841008de26707a1d0ff7641bf"
+      }
+    ],
+    "boardSnapshot": {
+      "eventCount": 1016,
+      "taskCount": 123,
+      "columnCounts": {
+        "backlog": 6,
+        "blocked": 1,
+        "done": 83,
+        "review": 33
+      },
+      "phase5ReviewCards": [
+        "phase5-agent-crew-ops-console-alpha",
+        "phase5-content-capture-pipeline-alpha",
+        "phase5-live-telemetry-control-plane-alpha",
+        "phase5-playable-operator-alpha-demo-route",
+        "phase5-release-rollback-smoke-suite",
+        "phase5-review-to-release-candidate-burn-down",
+        "phase5-ship-card-deck-builder-alpha",
+        "phase5-unity-operator-alpha-scene-hardening"
+      ],
+      "phase5BacklogCards": [
+        "phase5-canon-game-loop-playtest-rules",
+        "phase5-fleet-scale-source-inventory",
+        "phase5-physical-phone-controller-alpha",
+        "phase5-stack-parity-product-audit"
+      ],
+      "phase5InProgressCards": []
+    },
+    "fleetSummary": {
+      "nodes": 10,
+      "dependencies": 14
+    },
+    "routeSummary": {
+      "routeBeatCount": 9,
+      "requiredBeatCount": 9,
+      "requiredBeatCoverageCount": 9,
+      "checklistItemCount": 9,
+      "sourceAnchorCount": 9,
+      "verifiedSourceAnchorCount": 9,
+      "boardEvents": 986,
+      "boardTasks": 123,
+      "boardReady": 2,
+      "boardReview": 27,
+      "phase5ReadyCards": 2,
+      "phase5ReviewCards": 2,
+      "readyForOperatorAlphaDryRun": true,
+      "fullPhysicalPhoneAcceptanceClaimed": false,
+      "forbiddenClaimCount": 0
+    }
+  },
+  "summary": {
+    "consoleCardCount": 10,
+    "linkedShipCardCount": 10,
+    "crewSlotCount": 40,
+    "agentSeatCount": 10,
+    "avatarSeatCount": 10,
+    "humanSeatCount": 10,
+    "serviceDutySeatCount": 10,
+    "dutyQueueCardCount": 65,
+    "visibleReplayItemCount": 26,
+    "commandPaletteCount": 6,
+    "nodeTelemetryLinkedCount": 10,
+    "phase5BoardBacklogCount": 4,
+    "phase5BoardInProgressCount": 0,
+    "blockingFailureCount": 0
+  },
+  "console": {
+    "title": "Operator Alpha Agent Crew Ops Console",
+    "purpose": "Center a Hapa ship, show its card, crew, duties, replay, telemetry, and safe next actions in one operator surface.",
+    "cards": [
+      {
+        "nodeId": "hapa-dev-proto",
+        "displayName": "hapa-dev-proto",
+        "shipClass": "Command Carrier",
+        "consoleTitle": "hapa-dev-proto Crew Ops",
+        "shipCard": {
+          "cardId": "hapa-ship-card-hapa-dev-proto",
+          "title": "hapa-dev-proto",
+          "rarity": "Legendary",
+          "case": {
+            "case": "auric-command-case",
+            "material": "brushed black-gold alloy",
+            "neon": "#F2C14E"
+          },
+          "runtimeState": "observed_warn",
+          "stats": {
+            "size": 8,
+            "mass": 8,
+            "energy": 10,
+            "armor": 10,
+            "sensors": 10,
+            "cargo": 10,
+            "thrust": 3,
+            "crewCapacity": 10,
+            "complexity": 10,
+            "alignment": 8
+          },
+          "repoSignals": {
+            "fileCount": 6928,
+            "dependencyCount": 54,
+            "sourceLikeFileCount": 163,
+            "testLikeFileCount": 80,
+            "roomCount": 6,
+            "dutyCount": 4
+          }
+        },
+        "telemetry": {
+          "serviceState": "unknown_no_candidate",
+          "capabilityState": "not_attempted",
+          "freshness": "fresh",
+          "controlState": "unknown",
+          "operatorAction": "Leave visible as unknown until a safe source or endpoint candidate exists."
+        },
+        "crewStations": [
+          {
+            "crewId": "hapa-dev-proto-crew-01",
+            "label": "hapa-dev-proto Human Steward",
+            "role": "Captain Avatar",
+            "identityKind": "human_steward",
+            "station": "Bridge",
+            "primaryDuty": "App build",
+            "avatarKind": "visual_avatar_proxy",
+            "authorityStatus": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "knowledgeScope": [
+              "fleet_manifest",
+              "node_runtime_state",
+              "overwatch_event_log",
+              "crew_identity_provenance"
+            ]
+          },
+          {
+            "crewId": "hapa-dev-proto-crew-02",
+            "label": "hapa-dev-proto Hapa Avatar",
+            "role": "Systems Avatar",
+            "identityKind": "hapa_avatar",
+            "station": "Comms",
+            "primaryDuty": "Card route check",
+            "avatarKind": "hapa_avatar_placeholder",
+            "authorityStatus": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "knowledgeScope": [
+              "fleet_manifest",
+              "node_runtime_state",
+              "overwatch_event_log",
+              "crew_identity_provenance"
+            ]
+          },
+          {
+            "crewId": "hapa-dev-proto-crew-03",
+            "label": "hapa-dev-proto Green Codex Agent",
+            "role": "Operations Avatar",
+            "identityKind": "codex_agent",
+            "station": "Card Bay",
+            "primaryDuty": "Chat flow test",
+            "avatarKind": "visual_avatar_proxy",
+            "authorityStatus": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "knowledgeScope": [
+              "fleet_manifest",
+              "node_runtime_state",
+              "overwatch_event_log",
+              "crew_identity_provenance"
+            ]
+          },
+          {
+            "crewId": "hapa-dev-proto-crew-04",
+            "label": "hapa-dev-proto Service Duty Watch",
+            "role": "Archive Avatar",
+            "identityKind": "service_duty",
+            "station": "Archive",
+            "primaryDuty": "SQLite projection check",
+            "avatarKind": "visual_avatar_proxy",
+            "authorityStatus": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "knowledgeScope": [
+              "fleet_manifest",
+              "node_runtime_state",
+              "overwatch_event_log",
+              "crew_identity_provenance"
+            ]
+          }
+        ],
+        "crewIdentityKinds": {
+          "codex_agent": 1,
+          "hapa_avatar": 1,
+          "human_steward": 1,
+          "service_duty": 1
+        },
+        "dutyQueue": [
+          {
+            "dutyCardId": "hapa-dev-proto-manifest-app-build-schedule-card",
+            "label": "App build",
+            "room": "Bridge",
+            "assignedCrewId": "hapa-dev-proto-crew-01",
+            "assignedCrewLabel": "hapa-dev-proto Human Steward",
+            "assignedIdentityKind": "human_steward",
+            "cadenceKind": "manual_card_or_crew_order",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "static_manifest",
+            "targetSocketIds": [
+              "hapa-dev-proto-bridge-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-dev-proto-manifest-card-route-check-schedule-card",
+            "label": "Card route check",
+            "room": "Comms",
+            "assignedCrewId": "hapa-dev-proto-crew-02",
+            "assignedCrewLabel": "hapa-dev-proto Hapa Avatar",
+            "assignedIdentityKind": "hapa_avatar",
+            "cadenceKind": "manual_card_or_crew_order",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "static_manifest",
+            "targetSocketIds": [
+              "hapa-dev-proto-comms-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-dev-proto-manifest-chat-flow-test-schedule-card",
+            "label": "Chat flow test",
+            "room": "Card Bay",
+            "assignedCrewId": "hapa-dev-proto-crew-03",
+            "assignedCrewLabel": "hapa-dev-proto Green Codex Agent",
+            "assignedIdentityKind": "codex_agent",
+            "cadenceKind": "manual_card_or_crew_order",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "static_manifest",
+            "targetSocketIds": [
+              "hapa-dev-proto-card-bay-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-dev-proto-manifest-sqlite-projection-check-schedule-card",
+            "label": "SQLite projection check",
+            "room": "Archive",
+            "assignedCrewId": "hapa-dev-proto-crew-04",
+            "assignedCrewLabel": "hapa-dev-proto Service Duty Watch",
+            "assignedIdentityKind": "service_duty",
+            "cadenceKind": "service_watch_visual_only",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "static_manifest",
+            "targetSocketIds": [
+              "hapa-dev-proto-archive-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-dev-proto-repo-status-check-schedule-card",
+            "label": "Repo status check",
+            "room": "Operations",
+            "assignedCrewId": "hapa-dev-proto-crew-01",
+            "assignedCrewLabel": "hapa-dev-proto Human Steward",
+            "assignedIdentityKind": "human_steward",
+            "cadenceKind": "read_only_refresh_window",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "live_observation",
+            "targetSocketIds": [
+              "hapa-dev-proto-holo-table-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-dev-proto-service-health-schedule-card",
+            "label": "Service health",
+            "room": "Operations",
+            "assignedCrewId": "hapa-dev-proto-crew-02",
+            "assignedCrewLabel": "hapa-dev-proto Hapa Avatar",
+            "assignedIdentityKind": "hapa_avatar",
+            "cadenceKind": "read_only_refresh_window",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "unknown",
+            "targetSocketIds": [
+              "hapa-dev-proto-med-bay-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          }
+        ],
+        "recentReplay": [
+          {
+            "id": "board-evt_1780163303844_2572e322",
+            "observedAt": "2026-05-30T17:48:23.843Z",
+            "actor": "Blue",
+            "actorIdentityKind": "codex_agent",
+            "truthStatus": "verified_event",
+            "taskId": "operational-room-panels-phase1",
+            "sourceEventId": "evt_1780163303844_2572e322",
+            "summary": "Upgraded room panel manifest to schema 0.2.0 with explicit operational groups and provenance labels. Dev/App Hub and Telemetry ships now separate static manifes",
+            "replayAction": "show_as_ship_activity",
+            "replaySafety": "visual_only"
+          },
+          {
+            "id": "board-evt_1780163303845_bd2ca437",
+            "observedAt": "2026-05-30T17:48:23.845Z",
+            "actor": "Overwatch",
+            "actorIdentityKind": "codex_agent",
+            "truthStatus": "verified_event",
+            "taskId": "operational-room-panels-phase1",
+            "sourceEventId": "evt_1780163303845_bd2ca437",
+            "summary": "telemetry",
+            "replayAction": "show_as_ship_activity",
+            "replaySafety": "visual_only"
+          },
+          {
+            "id": "board-evt_1780163303845_db71560c",
+            "observedAt": "2026-05-30T17:48:23.845Z",
+            "actor": "Overwatch",
+            "actorIdentityKind": "codex_agent",
+            "truthStatus": "verified_event",
+            "taskId": "operational-room-panels-phase1",
+            "sourceEventId": "evt_1780163303845_db71560c",
+            "summary": "Operational room panels phase 1 verified",
+            "replayAction": "show_as_ship_activity",
+            "replaySafety": "visual_only"
+          }
+        ],
+        "workflowPanes": [
+          {
+            "id": "crew",
+            "label": "Crew",
+            "count": 4,
+            "truthLane": "generated_runtime_context"
+          },
+          {
+            "id": "duty_queue",
+            "label": "Duty Queue",
+            "count": 6,
+            "truthLane": "generated_proposal"
+          },
+          {
+            "id": "recent_replay",
+            "label": "Recent Replay",
+            "count": 3,
+            "truthLane": "verified_event"
+          },
+          {
+            "id": "ship_card",
+            "label": "Ship Card",
+            "count": 1,
+            "truthLane": "generated_card"
+          },
+          {
+            "id": "authority",
+            "label": "Authority",
+            "count": 1,
+            "truthLane": "authority_gated"
+          }
+        ],
+        "operatorActions": [
+          {
+            "id": "focus_ship",
+            "label": "Focus Ship",
+            "command": "FocusSelectedShip",
+            "targetId": "hapa-dev-proto",
+            "result": "Center the selected ship/card context in the operator view.",
+            "executionAuthorityRequired": false,
+            "mutatesPersistentState": false
+          },
+          {
+            "id": "enter_ops_room",
+            "label": "Enter Ops Room",
+            "command": "Interior",
+            "targetId": "hapa-dev-proto",
+            "result": "Open the ship interior crew/duty panel context.",
+            "executionAuthorityRequired": false,
+            "mutatesPersistentState": false
+          },
+          {
+            "id": "play_visual_replay",
+            "label": "Play Visual Replay",
+            "command": "PreviewCrewDutyReplay",
+            "targetId": "hapa-dev-proto",
+            "result": "Animate a visual-only replay of recent crew activity.",
+            "executionAuthorityRequired": false,
+            "mutatesPersistentState": false
+          },
+          {
+            "id": "stage_ship_card",
+            "label": "Stage Ship Card",
+            "command": "StageShipCard",
+            "targetId": "hapa-ship-card-hapa-dev-proto",
+            "result": "Place the node ship card in the deck/formation preview.",
+            "executionAuthorityRequired": false,
+            "mutatesPersistentState": false
+          },
+          {
+            "id": "draft_authority_request",
+            "label": "Draft Authority Request",
+            "command": "RequestAuthorizedActionDraft",
+            "targetId": "hapa-dev-proto",
+            "result": "Prepare a review-gated operation request; this console does not execute it.",
+            "executionAuthorityRequired": true,
+            "mutatesPersistentState": false
+          }
+        ],
+        "authority": {
+          "consoleExecutesJobs": false,
+          "consoleCallsServices": false,
+          "consoleWritesDatasets": false,
+          "consoleWritesPrefabs": false,
+          "consoleWritesScenes": false,
+          "consolePromotesCanon": false,
+          "consolePromotesGeneratedAssets": false,
+          "authorityRequestDraftOnly": true
+        }
+      },
+      {
+        "nodeId": "hapa-telemetry-node",
+        "displayName": "hapa-telemetry-node",
+        "shipClass": "AWACS Telemetry Picket",
+        "consoleTitle": "hapa-telemetry-node Crew Ops",
+        "shipCard": {
+          "cardId": "hapa-ship-card-hapa-telemetry-node",
+          "title": "hapa-telemetry-node",
+          "rarity": "Rare",
+          "case": {
+            "case": "cyan-signal-case",
+            "material": "gunmetal titanium with cyan glass",
+            "neon": "#37D7FF"
+          },
+          "runtimeState": "observed_ok",
+          "stats": {
+            "size": 4,
+            "mass": 4,
+            "energy": 5,
+            "armor": 7,
+            "sensors": 10,
+            "cargo": 8,
+            "thrust": 7,
+            "crewCapacity": 4,
+            "complexity": 4,
+            "alignment": 9
+          },
+          "repoSignals": {
+            "fileCount": 35,
+            "dependencyCount": 0,
+            "sourceLikeFileCount": 0,
+            "testLikeFileCount": 7,
+            "roomCount": 4,
+            "dutyCount": 4
+          }
+        },
+        "telemetry": {
+          "serviceState": "offline_or_unreachable",
+          "capabilityState": "not_attempted",
+          "freshness": "fresh",
+          "controlState": "attention",
+          "operatorAction": "Leave visible as an offline service state; do not start services from the dashboard."
+        },
+        "crewStations": [
+          {
+            "crewId": "hapa-telemetry-node-crew-01",
+            "label": "hapa-telemetry-node Human Steward",
+            "role": "Captain Avatar",
+            "identityKind": "human_steward",
+            "station": "Bridge",
+            "primaryDuty": "Health patrol",
+            "avatarKind": "visual_avatar_proxy",
+            "authorityStatus": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "knowledgeScope": [
+              "fleet_manifest",
+              "node_runtime_state",
+              "overwatch_event_log",
+              "crew_identity_provenance"
+            ]
+          },
+          {
+            "crewId": "hapa-telemetry-node-crew-02",
+            "label": "hapa-telemetry-node Hapa Avatar",
+            "role": "Systems Avatar",
+            "identityKind": "hapa_avatar",
+            "station": "Sensor Deck",
+            "primaryDuty": "Node registry scan",
+            "avatarKind": "hapa_avatar_placeholder",
+            "authorityStatus": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "knowledgeScope": [
+              "fleet_manifest",
+              "node_runtime_state",
+              "overwatch_event_log",
+              "crew_identity_provenance"
+            ]
+          },
+          {
+            "crewId": "hapa-telemetry-node-crew-03",
+            "label": "hapa-telemetry-node Green Codex Agent",
+            "role": "Operations Avatar",
+            "identityKind": "codex_agent",
+            "station": "Navigation",
+            "primaryDuty": "Launcher check",
+            "avatarKind": "visual_avatar_proxy",
+            "authorityStatus": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "knowledgeScope": [
+              "fleet_manifest",
+              "node_runtime_state",
+              "overwatch_event_log",
+              "crew_identity_provenance"
+            ]
+          },
+          {
+            "crewId": "hapa-telemetry-node-crew-04",
+            "label": "hapa-telemetry-node Service Duty Watch",
+            "role": "Archive Avatar",
+            "identityKind": "service_duty",
+            "station": "Med Bay",
+            "primaryDuty": "Service ping",
+            "avatarKind": "visual_avatar_proxy",
+            "authorityStatus": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "knowledgeScope": [
+              "fleet_manifest",
+              "node_runtime_state",
+              "overwatch_event_log",
+              "crew_identity_provenance"
+            ]
+          }
+        ],
+        "crewIdentityKinds": {
+          "codex_agent": 1,
+          "hapa_avatar": 1,
+          "human_steward": 1,
+          "service_duty": 1
+        },
+        "dutyQueue": [
+          {
+            "dutyCardId": "hapa-telemetry-node-manifest-health-patrol-schedule-card",
+            "label": "Health patrol",
+            "room": "Bridge",
+            "assignedCrewId": "hapa-telemetry-node-crew-01",
+            "assignedCrewLabel": "hapa-telemetry-node Human Steward",
+            "assignedIdentityKind": "human_steward",
+            "cadenceKind": "manual_card_or_crew_order",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "static_manifest",
+            "targetSocketIds": [
+              "hapa-telemetry-node-bridge-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-telemetry-node-manifest-node-registry-scan-schedule-card",
+            "label": "Node registry scan",
+            "room": "Sensor Deck",
+            "assignedCrewId": "hapa-telemetry-node-crew-02",
+            "assignedCrewLabel": "hapa-telemetry-node Hapa Avatar",
+            "assignedIdentityKind": "hapa_avatar",
+            "cadenceKind": "manual_card_or_crew_order",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "static_manifest",
+            "targetSocketIds": [
+              "hapa-telemetry-node-sensor-deck-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-telemetry-node-manifest-launcher-check-schedule-card",
+            "label": "Launcher check",
+            "room": "Navigation",
+            "assignedCrewId": "hapa-telemetry-node-crew-03",
+            "assignedCrewLabel": "hapa-telemetry-node Green Codex Agent",
+            "assignedIdentityKind": "codex_agent",
+            "cadenceKind": "manual_card_or_crew_order",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "static_manifest",
+            "targetSocketIds": [
+              "hapa-telemetry-node-navigation-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-telemetry-node-manifest-service-ping-schedule-card",
+            "label": "Service ping",
+            "room": "Med Bay",
+            "assignedCrewId": "hapa-telemetry-node-crew-04",
+            "assignedCrewLabel": "hapa-telemetry-node Service Duty Watch",
+            "assignedIdentityKind": "service_duty",
+            "cadenceKind": "service_watch_visual_only",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "static_manifest",
+            "targetSocketIds": [
+              "hapa-telemetry-node-med-bay-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-telemetry-node-repo-status-check-schedule-card",
+            "label": "Repo status check",
+            "room": "Operations",
+            "assignedCrewId": "hapa-telemetry-node-crew-01",
+            "assignedCrewLabel": "hapa-telemetry-node Human Steward",
+            "assignedIdentityKind": "human_steward",
+            "cadenceKind": "read_only_refresh_window",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "live_observation",
+            "targetSocketIds": [
+              "hapa-telemetry-node-bridge-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-telemetry-node-service-health-schedule-card",
+            "label": "Service health",
+            "room": "Operations",
+            "assignedCrewId": "hapa-telemetry-node-crew-02",
+            "assignedCrewLabel": "hapa-telemetry-node Hapa Avatar",
+            "assignedIdentityKind": "hapa_avatar",
+            "cadenceKind": "read_only_refresh_window",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "unknown",
+            "targetSocketIds": [
+              "hapa-telemetry-node-sensor-deck-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          }
+        ],
+        "recentReplay": [
+          {
+            "id": "board-evt_1780160103190_4a062995",
+            "observedAt": "2026-05-30T16:55:03.190Z",
+            "actor": "Overwatch",
+            "actorIdentityKind": "codex_agent",
+            "truthStatus": "live_observation",
+            "taskId": "first-real-readonly-node-duty",
+            "sourceEventId": "evt_1780160103190_4a062995",
+            "summary": "telemetry",
+            "replayAction": "show_as_ship_activity",
+            "replaySafety": "visual_only"
+          },
+          {
+            "id": "board-evt_1780160103190_8cb63c9d",
+            "observedAt": "2026-05-30T16:55:03.190Z",
+            "actor": "Overwatch",
+            "actorIdentityKind": "codex_agent",
+            "truthStatus": "verified_event",
+            "taskId": "first-real-readonly-node-duty",
+            "sourceEventId": "evt_1780160103190_8cb63c9d",
+            "summary": "First real read-only node duty verified",
+            "replayAction": "show_as_ship_activity",
+            "replaySafety": "visual_only"
+          },
+          {
+            "id": "board-evt_1780160103191_e49b1a50",
+            "observedAt": "2026-05-30T16:55:03.191Z",
+            "actor": "Overwatch",
+            "actorIdentityKind": "codex_agent",
+            "truthStatus": "verified_event",
+            "taskId": "first-real-readonly-node-duty",
+            "sourceEventId": "evt_1780160103191_e49b1a50",
+            "summary": "Acceptance met: selected node duty resolves to a generated read-only runtime duty result, displays in-scene, and smoke verifies the path.",
+            "replayAction": "show_as_ship_activity",
+            "replaySafety": "visual_only"
+          }
+        ],
+        "workflowPanes": [
+          {
+            "id": "crew",
+            "label": "Crew",
+            "count": 4,
+            "truthLane": "generated_runtime_context"
+          },
+          {
+            "id": "duty_queue",
+            "label": "Duty Queue",
+            "count": 8,
+            "truthLane": "generated_proposal"
+          },
+          {
+            "id": "recent_replay",
+            "label": "Recent Replay",
+            "count": 3,
+            "truthLane": "verified_event"
+          },
+          {
+            "id": "ship_card",
+            "label": "Ship Card",
+            "count": 1,
+            "truthLane": "generated_card"
+          },
+          {
+            "id": "authority",
+            "label": "Authority",
+            "count": 1,
+            "truthLane": "authority_gated"
+          }
+        ],
+        "operatorActions": [
+          {
+            "id": "focus_ship",
+            "label": "Focus Ship",
+            "command": "FocusSelectedShip",
+            "targetId": "hapa-telemetry-node",
+            "result": "Center the selected ship/card context in the operator view.",
+            "executionAuthorityRequired": false,
+            "mutatesPersistentState": false
+          },
+          {
+            "id": "enter_ops_room",
+            "label": "Enter Ops Room",
+            "command": "Interior",
+            "targetId": "hapa-telemetry-node",
+            "result": "Open the ship interior crew/duty panel context.",
+            "executionAuthorityRequired": false,
+            "mutatesPersistentState": false
+          },
+          {
+            "id": "play_visual_replay",
+            "label": "Play Visual Replay",
+            "command": "PreviewCrewDutyReplay",
+            "targetId": "hapa-telemetry-node",
+            "result": "Animate a visual-only replay of recent crew activity.",
+            "executionAuthorityRequired": false,
+            "mutatesPersistentState": false
+          },
+          {
+            "id": "stage_ship_card",
+            "label": "Stage Ship Card",
+            "command": "StageShipCard",
+            "targetId": "hapa-ship-card-hapa-telemetry-node",
+            "result": "Place the node ship card in the deck/formation preview.",
+            "executionAuthorityRequired": false,
+            "mutatesPersistentState": false
+          },
+          {
+            "id": "draft_authority_request",
+            "label": "Draft Authority Request",
+            "command": "RequestAuthorizedActionDraft",
+            "targetId": "hapa-telemetry-node",
+            "result": "Prepare a review-gated operation request; this console does not execute it.",
+            "executionAuthorityRequired": true,
+            "mutatesPersistentState": false
+          }
+        ],
+        "authority": {
+          "consoleExecutesJobs": false,
+          "consoleCallsServices": false,
+          "consoleWritesDatasets": false,
+          "consoleWritesPrefabs": false,
+          "consoleWritesScenes": false,
+          "consolePromotesCanon": false,
+          "consolePromotesGeneratedAssets": false,
+          "authorityRequestDraftOnly": true
+        }
+      },
+      {
+        "nodeId": "hapa-anvil-node",
+        "displayName": "hapa-anvil-node",
+        "shipClass": "Card Forge Shipyard",
+        "consoleTitle": "hapa-anvil-node Crew Ops",
+        "shipCard": {
+          "cardId": "hapa-ship-card-hapa-anvil-node",
+          "title": "hapa-anvil-node",
+          "rarity": "Epic",
+          "case": {
+            "case": "ember-forge-case",
+            "material": "smoked steel with ember inlays",
+            "neon": "#FF8A4C"
+          },
+          "runtimeState": "observed_ok",
+          "stats": {
+            "size": 6,
+            "mass": 6,
+            "energy": 8,
+            "armor": 8,
+            "sensors": 8,
+            "cargo": 8,
+            "thrust": 4,
+            "crewCapacity": 6,
+            "complexity": 6,
+            "alignment": 9
+          },
+          "repoSignals": {
+            "fileCount": 24,
+            "dependencyCount": 0,
+            "sourceLikeFileCount": 0,
+            "testLikeFileCount": 3,
+            "roomCount": 4,
+            "dutyCount": 4
+          }
+        },
+        "telemetry": {
+          "serviceState": "unknown_no_candidate",
+          "capabilityState": "not_attempted",
+          "freshness": "fresh",
+          "controlState": "unknown",
+          "operatorAction": "Leave visible as unknown until a safe source or endpoint candidate exists."
+        },
+        "crewStations": [
+          {
+            "crewId": "hapa-anvil-node-crew-01",
+            "label": "hapa-anvil-node Human Steward",
+            "role": "Captain Avatar",
+            "identityKind": "human_steward",
+            "station": "Forge",
+            "primaryDuty": "Forge card",
+            "avatarKind": "visual_avatar_proxy",
+            "authorityStatus": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "knowledgeScope": [
+              "fleet_manifest",
+              "node_runtime_state",
+              "overwatch_event_log",
+              "crew_identity_provenance"
+            ]
+          },
+          {
+            "crewId": "hapa-anvil-node-crew-02",
+            "label": "hapa-anvil-node Hapa Avatar",
+            "role": "Systems Avatar",
+            "identityKind": "hapa_avatar",
+            "station": "Inspection Table",
+            "primaryDuty": "Evaluate artifact",
+            "avatarKind": "hapa_avatar_placeholder",
+            "authorityStatus": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "knowledgeScope": [
+              "fleet_manifest",
+              "node_runtime_state",
+              "overwatch_event_log",
+              "crew_identity_provenance"
+            ]
+          },
+          {
+            "crewId": "hapa-anvil-node-crew-03",
+            "label": "hapa-anvil-node Blue Codex Agent",
+            "role": "Operations Avatar",
+            "identityKind": "codex_agent",
+            "station": "Cargo Bay",
+            "primaryDuty": "Validate metadata",
+            "avatarKind": "visual_avatar_proxy",
+            "authorityStatus": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "knowledgeScope": [
+              "fleet_manifest",
+              "node_runtime_state",
+              "overwatch_event_log",
+              "crew_identity_provenance"
+            ]
+          },
+          {
+            "crewId": "hapa-anvil-node-crew-04",
+            "label": "hapa-anvil-node Service Duty Watch",
+            "role": "Archive Avatar",
+            "identityKind": "service_duty",
+            "station": "Holo Table",
+            "primaryDuty": "Mint ship card",
+            "avatarKind": "visual_avatar_proxy",
+            "authorityStatus": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "knowledgeScope": [
+              "fleet_manifest",
+              "node_runtime_state",
+              "overwatch_event_log",
+              "crew_identity_provenance"
+            ]
+          }
+        ],
+        "crewIdentityKinds": {
+          "codex_agent": 1,
+          "hapa_avatar": 1,
+          "human_steward": 1,
+          "service_duty": 1
+        },
+        "dutyQueue": [
+          {
+            "dutyCardId": "hapa-anvil-node-manifest-forge-card-schedule-card",
+            "label": "Forge card",
+            "room": "Forge",
+            "assignedCrewId": "hapa-anvil-node-crew-01",
+            "assignedCrewLabel": "hapa-anvil-node Human Steward",
+            "assignedIdentityKind": "human_steward",
+            "cadenceKind": "manual_card_or_crew_order",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "static_manifest",
+            "targetSocketIds": [
+              "hapa-anvil-node-forge-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-anvil-node-manifest-evaluate-artifact-schedule-card",
+            "label": "Evaluate artifact",
+            "room": "Inspection Table",
+            "assignedCrewId": "hapa-anvil-node-crew-02",
+            "assignedCrewLabel": "hapa-anvil-node Hapa Avatar",
+            "assignedIdentityKind": "hapa_avatar",
+            "cadenceKind": "manual_card_or_crew_order",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "static_manifest",
+            "targetSocketIds": [
+              "hapa-anvil-node-inspection-table-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-anvil-node-manifest-validate-metadata-schedule-card",
+            "label": "Validate metadata",
+            "room": "Cargo Bay",
+            "assignedCrewId": "hapa-anvil-node-crew-03",
+            "assignedCrewLabel": "hapa-anvil-node Blue Codex Agent",
+            "assignedIdentityKind": "codex_agent",
+            "cadenceKind": "manual_card_or_crew_order",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "static_manifest",
+            "targetSocketIds": [
+              "hapa-anvil-node-cargo-bay-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-anvil-node-manifest-mint-ship-card-schedule-card",
+            "label": "Mint ship card",
+            "room": "Holo Table",
+            "assignedCrewId": "hapa-anvil-node-crew-04",
+            "assignedCrewLabel": "hapa-anvil-node Service Duty Watch",
+            "assignedIdentityKind": "service_duty",
+            "cadenceKind": "service_watch_visual_only",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "static_manifest",
+            "targetSocketIds": [
+              "hapa-anvil-node-holo-table-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-anvil-node-repo-status-check-schedule-card",
+            "label": "Repo status check",
+            "room": "Operations",
+            "assignedCrewId": "hapa-anvil-node-crew-01",
+            "assignedCrewLabel": "hapa-anvil-node Human Steward",
+            "assignedIdentityKind": "human_steward",
+            "cadenceKind": "read_only_refresh_window",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "live_observation",
+            "targetSocketIds": [
+              "hapa-anvil-node-forge-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-anvil-node-service-health-schedule-card",
+            "label": "Service health",
+            "room": "Operations",
+            "assignedCrewId": "hapa-anvil-node-crew-02",
+            "assignedCrewLabel": "hapa-anvil-node Hapa Avatar",
+            "assignedIdentityKind": "hapa_avatar",
+            "cadenceKind": "read_only_refresh_window",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "unknown",
+            "targetSocketIds": [
+              "hapa-anvil-node-inspection-table-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          }
+        ],
+        "recentReplay": [
+          {
+            "id": "board-evt_1780171197940_464672e7",
+            "observedAt": "2026-05-30T19:59:57.940Z",
+            "actor": "Blue",
+            "actorIdentityKind": "codex_agent",
+            "truthStatus": "verified_event",
+            "taskId": "phase2-hapa-card-anvil-lance-export",
+            "sourceEventId": "evt_1780171197940_464672e7",
+            "summary": "Export ship cards to Anvil/Lance pipeline",
+            "replayAction": "show_as_ship_activity",
+            "replaySafety": "visual_only"
+          },
+          {
+            "id": "runtime-hapa-anvil-node-repo-status-check",
+            "observedAt": "2026-05-30T16:47:25Z",
+            "actor": "Node Runtime",
+            "actorIdentityKind": "service_duty",
+            "truthStatus": "live_observation",
+            "taskId": "",
+            "sourceEventId": "",
+            "summary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits.",
+            "replayAction": "show_as_crew_station_log",
+            "replaySafety": "visual_only"
+          },
+          {
+            "id": "runtime-hapa-anvil-node-service-health",
+            "observedAt": "2026-05-30T16:47:25Z",
+            "actor": "Node Runtime",
+            "actorIdentityKind": "service_duty",
+            "truthStatus": "unknown",
+            "taskId": "",
+            "sourceEventId": "",
+            "summary": "A real read-only service endpoint or process check is not connected yet.",
+            "replayAction": "show_as_crew_station_log",
+            "replaySafety": "visual_only"
+          }
+        ],
+        "workflowPanes": [
+          {
+            "id": "crew",
+            "label": "Crew",
+            "count": 4,
+            "truthLane": "generated_runtime_context"
+          },
+          {
+            "id": "duty_queue",
+            "label": "Duty Queue",
+            "count": 7,
+            "truthLane": "generated_proposal"
+          },
+          {
+            "id": "recent_replay",
+            "label": "Recent Replay",
+            "count": 3,
+            "truthLane": "verified_event"
+          },
+          {
+            "id": "ship_card",
+            "label": "Ship Card",
+            "count": 1,
+            "truthLane": "generated_card"
+          },
+          {
+            "id": "authority",
+            "label": "Authority",
+            "count": 1,
+            "truthLane": "authority_gated"
+          }
+        ],
+        "operatorActions": [
+          {
+            "id": "focus_ship",
+            "label": "Focus Ship",
+            "command": "FocusSelectedShip",
+            "targetId": "hapa-anvil-node",
+            "result": "Center the selected ship/card context in the operator view.",
+            "executionAuthorityRequired": false,
+            "mutatesPersistentState": false
+          },
+          {
+            "id": "enter_ops_room",
+            "label": "Enter Ops Room",
+            "command": "Interior",
+            "targetId": "hapa-anvil-node",
+            "result": "Open the ship interior crew/duty panel context.",
+            "executionAuthorityRequired": false,
+            "mutatesPersistentState": false
+          },
+          {
+            "id": "play_visual_replay",
+            "label": "Play Visual Replay",
+            "command": "PreviewCrewDutyReplay",
+            "targetId": "hapa-anvil-node",
+            "result": "Animate a visual-only replay of recent crew activity.",
+            "executionAuthorityRequired": false,
+            "mutatesPersistentState": false
+          },
+          {
+            "id": "stage_ship_card",
+            "label": "Stage Ship Card",
+            "command": "StageShipCard",
+            "targetId": "hapa-ship-card-hapa-anvil-node",
+            "result": "Place the node ship card in the deck/formation preview.",
+            "executionAuthorityRequired": false,
+            "mutatesPersistentState": false
+          },
+          {
+            "id": "draft_authority_request",
+            "label": "Draft Authority Request",
+            "command": "RequestAuthorizedActionDraft",
+            "targetId": "hapa-anvil-node",
+            "result": "Prepare a review-gated operation request; this console does not execute it.",
+            "executionAuthorityRequired": true,
+            "mutatesPersistentState": false
+          }
+        ],
+        "authority": {
+          "consoleExecutesJobs": false,
+          "consoleCallsServices": false,
+          "consoleWritesDatasets": false,
+          "consoleWritesPrefabs": false,
+          "consoleWritesScenes": false,
+          "consolePromotesCanon": false,
+          "consolePromotesGeneratedAssets": false,
+          "authorityRequestDraftOnly": true
+        }
+      },
+      {
+        "nodeId": "hapa-mlx-station",
+        "displayName": "hapa-mlx-station",
+        "shipClass": "Media Foundry Carrier",
+        "consoleTitle": "hapa-mlx-station Crew Ops",
+        "shipCard": {
+          "cardId": "hapa-ship-card-hapa-mlx-station",
+          "title": "hapa-mlx-station",
+          "rarity": "Epic",
+          "case": {
+            "case": "ember-forge-case",
+            "material": "smoked steel with ember inlays",
+            "neon": "#FF8A4C"
+          },
+          "runtimeState": "observed_warn",
+          "stats": {
+            "size": 8,
+            "mass": 8,
+            "energy": 9,
+            "armor": 8,
+            "sensors": 9,
+            "cargo": 10,
+            "thrust": 4,
+            "crewCapacity": 7,
+            "complexity": 8,
+            "alignment": 7
+          },
+          "repoSignals": {
+            "fileCount": 4520,
+            "dependencyCount": 0,
+            "sourceLikeFileCount": 15,
+            "testLikeFileCount": 25,
+            "roomCount": 5,
+            "dutyCount": 4
+          }
+        },
+        "telemetry": {
+          "serviceState": "healthy",
+          "capabilityState": "auth_required",
+          "freshness": "fresh",
+          "controlState": "observing",
+          "operatorAction": "Show as live/read-only proof."
+        },
+        "crewStations": [
+          {
+            "crewId": "hapa-mlx-station-crew-01",
+            "label": "hapa-mlx-station Human Steward",
+            "role": "Captain Avatar",
+            "identityKind": "human_steward",
+            "station": "Reactor",
+            "primaryDuty": "Queue image/video job",
+            "avatarKind": "visual_avatar_proxy",
+            "authorityStatus": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "knowledgeScope": [
+              "fleet_manifest",
+              "node_runtime_state",
+              "overwatch_event_log",
+              "crew_identity_provenance"
+            ]
+          },
+          {
+            "crewId": "hapa-mlx-station-crew-02",
+            "label": "hapa-mlx-station Hapa Avatar",
+            "role": "Systems Avatar",
+            "identityKind": "hapa_avatar",
+            "station": "Launch Bay",
+            "primaryDuty": "Asset download",
+            "avatarKind": "hapa_avatar_placeholder",
+            "authorityStatus": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "knowledgeScope": [
+              "fleet_manifest",
+              "node_runtime_state",
+              "overwatch_event_log",
+              "crew_identity_provenance"
+            ]
+          },
+          {
+            "crewId": "hapa-mlx-station-crew-03",
+            "label": "hapa-mlx-station Red Codex Agent",
+            "role": "Operations Avatar",
+            "identityKind": "codex_agent",
+            "station": "Cargo Bay",
+            "primaryDuty": "Preset review",
+            "avatarKind": "visual_avatar_proxy",
+            "authorityStatus": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "knowledgeScope": [
+              "fleet_manifest",
+              "node_runtime_state",
+              "overwatch_event_log",
+              "crew_identity_provenance"
+            ]
+          },
+          {
+            "crewId": "hapa-mlx-station-crew-04",
+            "label": "hapa-mlx-station Service Duty Watch",
+            "role": "Archive Avatar",
+            "identityKind": "service_duty",
+            "station": "Armory",
+            "primaryDuty": "Queue health",
+            "avatarKind": "visual_avatar_proxy",
+            "authorityStatus": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "knowledgeScope": [
+              "fleet_manifest",
+              "node_runtime_state",
+              "overwatch_event_log",
+              "crew_identity_provenance"
+            ]
+          }
+        ],
+        "crewIdentityKinds": {
+          "codex_agent": 1,
+          "hapa_avatar": 1,
+          "human_steward": 1,
+          "service_duty": 1
+        },
+        "dutyQueue": [
+          {
+            "dutyCardId": "hapa-mlx-station-manifest-queue-image-video-job-schedule-card",
+            "label": "Queue image/video job",
+            "room": "Reactor",
+            "assignedCrewId": "hapa-mlx-station-crew-01",
+            "assignedCrewLabel": "hapa-mlx-station Human Steward",
+            "assignedIdentityKind": "human_steward",
+            "cadenceKind": "manual_card_or_crew_order",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "static_manifest",
+            "targetSocketIds": [
+              "hapa-mlx-station-reactor-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-mlx-station-manifest-asset-download-schedule-card",
+            "label": "Asset download",
+            "room": "Launch Bay",
+            "assignedCrewId": "hapa-mlx-station-crew-02",
+            "assignedCrewLabel": "hapa-mlx-station Hapa Avatar",
+            "assignedIdentityKind": "hapa_avatar",
+            "cadenceKind": "manual_card_or_crew_order",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "static_manifest",
+            "targetSocketIds": [
+              "hapa-mlx-station-launch-bay-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-mlx-station-manifest-preset-review-schedule-card",
+            "label": "Preset review",
+            "room": "Cargo Bay",
+            "assignedCrewId": "hapa-mlx-station-crew-03",
+            "assignedCrewLabel": "hapa-mlx-station Red Codex Agent",
+            "assignedIdentityKind": "codex_agent",
+            "cadenceKind": "manual_card_or_crew_order",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "static_manifest",
+            "targetSocketIds": [
+              "hapa-mlx-station-cargo-bay-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-mlx-station-manifest-queue-health-schedule-card",
+            "label": "Queue health",
+            "room": "Armory",
+            "assignedCrewId": "hapa-mlx-station-crew-04",
+            "assignedCrewLabel": "hapa-mlx-station Service Duty Watch",
+            "assignedIdentityKind": "service_duty",
+            "cadenceKind": "service_watch_visual_only",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "static_manifest",
+            "targetSocketIds": [
+              "hapa-mlx-station-armory-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-mlx-station-repo-status-check-schedule-card",
+            "label": "Repo status check",
+            "room": "Operations",
+            "assignedCrewId": "hapa-mlx-station-crew-01",
+            "assignedCrewLabel": "hapa-mlx-station Human Steward",
+            "assignedIdentityKind": "human_steward",
+            "cadenceKind": "read_only_refresh_window",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "live_observation",
+            "targetSocketIds": [
+              "hapa-mlx-station-med-bay-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-mlx-station-service-health-schedule-card",
+            "label": "Service health",
+            "room": "Operations",
+            "assignedCrewId": "hapa-mlx-station-crew-02",
+            "assignedCrewLabel": "hapa-mlx-station Hapa Avatar",
+            "assignedIdentityKind": "hapa_avatar",
+            "cadenceKind": "read_only_refresh_window",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "unknown",
+            "targetSocketIds": [
+              "hapa-mlx-station-reactor-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          }
+        ],
+        "recentReplay": [
+          {
+            "id": "runtime-hapa-mlx-station-repo-status-check",
+            "observedAt": "2026-05-30T16:47:25Z",
+            "actor": "Node Runtime",
+            "actorIdentityKind": "service_duty",
+            "truthStatus": "live_observation",
+            "taskId": "",
+            "sourceEventId": "",
+            "summary": "Current git observation: 27 status line(s), treat as a coordination/repair signal.",
+            "replayAction": "show_as_crew_station_log",
+            "replaySafety": "visual_only"
+          },
+          {
+            "id": "runtime-hapa-mlx-station-service-health",
+            "observedAt": "2026-05-30T16:47:25Z",
+            "actor": "Node Runtime",
+            "actorIdentityKind": "service_duty",
+            "truthStatus": "unknown",
+            "taskId": "",
+            "sourceEventId": "",
+            "summary": "A real read-only service endpoint or process check is not connected yet.",
+            "replayAction": "show_as_crew_station_log",
+            "replaySafety": "visual_only"
+          }
+        ],
+        "workflowPanes": [
+          {
+            "id": "crew",
+            "label": "Crew",
+            "count": 4,
+            "truthLane": "generated_runtime_context"
+          },
+          {
+            "id": "duty_queue",
+            "label": "Duty Queue",
+            "count": 6,
+            "truthLane": "generated_proposal"
+          },
+          {
+            "id": "recent_replay",
+            "label": "Recent Replay",
+            "count": 2,
+            "truthLane": "verified_event"
+          },
+          {
+            "id": "ship_card",
+            "label": "Ship Card",
+            "count": 1,
+            "truthLane": "generated_card"
+          },
+          {
+            "id": "authority",
+            "label": "Authority",
+            "count": 1,
+            "truthLane": "authority_gated"
+          }
+        ],
+        "operatorActions": [
+          {
+            "id": "focus_ship",
+            "label": "Focus Ship",
+            "command": "FocusSelectedShip",
+            "targetId": "hapa-mlx-station",
+            "result": "Center the selected ship/card context in the operator view.",
+            "executionAuthorityRequired": false,
+            "mutatesPersistentState": false
+          },
+          {
+            "id": "enter_ops_room",
+            "label": "Enter Ops Room",
+            "command": "Interior",
+            "targetId": "hapa-mlx-station",
+            "result": "Open the ship interior crew/duty panel context.",
+            "executionAuthorityRequired": false,
+            "mutatesPersistentState": false
+          },
+          {
+            "id": "play_visual_replay",
+            "label": "Play Visual Replay",
+            "command": "PreviewCrewDutyReplay",
+            "targetId": "hapa-mlx-station",
+            "result": "Animate a visual-only replay of recent crew activity.",
+            "executionAuthorityRequired": false,
+            "mutatesPersistentState": false
+          },
+          {
+            "id": "stage_ship_card",
+            "label": "Stage Ship Card",
+            "command": "StageShipCard",
+            "targetId": "hapa-ship-card-hapa-mlx-station",
+            "result": "Place the node ship card in the deck/formation preview.",
+            "executionAuthorityRequired": false,
+            "mutatesPersistentState": false
+          },
+          {
+            "id": "draft_authority_request",
+            "label": "Draft Authority Request",
+            "command": "RequestAuthorizedActionDraft",
+            "targetId": "hapa-mlx-station",
+            "result": "Prepare a review-gated operation request; this console does not execute it.",
+            "executionAuthorityRequired": true,
+            "mutatesPersistentState": false
+          }
+        ],
+        "authority": {
+          "consoleExecutesJobs": false,
+          "consoleCallsServices": false,
+          "consoleWritesDatasets": false,
+          "consoleWritesPrefabs": false,
+          "consoleWritesScenes": false,
+          "consolePromotesCanon": false,
+          "consolePromotesGeneratedAssets": false,
+          "authorityRequestDraftOnly": true
+        }
+      },
+      {
+        "nodeId": "hapa-keys-node",
+        "displayName": "hapa-keys-node",
+        "shipClass": "Key Vault Shield Ship",
+        "consoleTitle": "hapa-keys-node Crew Ops",
+        "shipCard": {
+          "cardId": "hapa-ship-card-hapa-keys-node",
+          "title": "hapa-keys-node",
+          "rarity": "Rare",
+          "case": {
+            "case": "cyan-signal-case",
+            "material": "gunmetal titanium with cyan glass",
+            "neon": "#37D7FF"
+          },
+          "runtimeState": "observed_ok",
+          "stats": {
+            "size": 4,
+            "mass": 4,
+            "energy": 5,
+            "armor": 10,
+            "sensors": 9,
+            "cargo": 5,
+            "thrust": 5,
+            "crewCapacity": 4,
+            "complexity": 4,
+            "alignment": 10
+          },
+          "repoSignals": {
+            "fileCount": 21,
+            "dependencyCount": 0,
+            "sourceLikeFileCount": 0,
+            "testLikeFileCount": 2,
+            "roomCount": 4,
+            "dutyCount": 4
+          }
+        },
+        "telemetry": {
+          "serviceState": "unknown_no_candidate",
+          "capabilityState": "not_attempted",
+          "freshness": "fresh",
+          "controlState": "unknown",
+          "operatorAction": "Leave visible as unknown until a safe source or endpoint candidate exists."
+        },
+        "crewStations": [
+          {
+            "crewId": "hapa-keys-node-crew-01",
+            "label": "hapa-keys-node Human Steward",
+            "role": "Captain Avatar",
+            "identityKind": "human_steward",
+            "station": "Shield Core",
+            "primaryDuty": "Key audit",
+            "avatarKind": "visual_avatar_proxy",
+            "authorityStatus": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "knowledgeScope": [
+              "fleet_manifest",
+              "node_runtime_state",
+              "overwatch_event_log",
+              "crew_identity_provenance"
+            ]
+          },
+          {
+            "crewId": "hapa-keys-node-crew-02",
+            "label": "hapa-keys-node Hapa Avatar",
+            "role": "Systems Avatar",
+            "identityKind": "hapa_avatar",
+            "station": "Vault",
+            "primaryDuty": "Provider status",
+            "avatarKind": "hapa_avatar_placeholder",
+            "authorityStatus": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "knowledgeScope": [
+              "fleet_manifest",
+              "node_runtime_state",
+              "overwatch_event_log",
+              "crew_identity_provenance"
+            ]
+          },
+          {
+            "crewId": "hapa-keys-node-crew-03",
+            "label": "hapa-keys-node Overwatch Codex Agent",
+            "role": "Operations Avatar",
+            "identityKind": "codex_agent",
+            "station": "Bridge",
+            "primaryDuty": "Redacted secret inventory",
+            "avatarKind": "visual_avatar_proxy",
+            "authorityStatus": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "knowledgeScope": [
+              "fleet_manifest",
+              "node_runtime_state",
+              "overwatch_event_log",
+              "crew_identity_provenance"
+            ]
+          },
+          {
+            "crewId": "hapa-keys-node-crew-04",
+            "label": "hapa-keys-node Service Duty Watch",
+            "role": "Archive Avatar",
+            "identityKind": "service_duty",
+            "station": "Proof Console",
+            "primaryDuty": "Access review",
+            "avatarKind": "visual_avatar_proxy",
+            "authorityStatus": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "knowledgeScope": [
+              "fleet_manifest",
+              "node_runtime_state",
+              "overwatch_event_log",
+              "crew_identity_provenance"
+            ]
+          }
+        ],
+        "crewIdentityKinds": {
+          "codex_agent": 1,
+          "hapa_avatar": 1,
+          "human_steward": 1,
+          "service_duty": 1
+        },
+        "dutyQueue": [
+          {
+            "dutyCardId": "hapa-keys-node-manifest-key-audit-schedule-card",
+            "label": "Key audit",
+            "room": "Shield Core",
+            "assignedCrewId": "hapa-keys-node-crew-01",
+            "assignedCrewLabel": "hapa-keys-node Human Steward",
+            "assignedIdentityKind": "human_steward",
+            "cadenceKind": "manual_card_or_crew_order",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "static_manifest",
+            "targetSocketIds": [
+              "hapa-keys-node-shield-core-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-keys-node-manifest-provider-status-schedule-card",
+            "label": "Provider status",
+            "room": "Vault",
+            "assignedCrewId": "hapa-keys-node-crew-02",
+            "assignedCrewLabel": "hapa-keys-node Hapa Avatar",
+            "assignedIdentityKind": "hapa_avatar",
+            "cadenceKind": "manual_card_or_crew_order",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "static_manifest",
+            "targetSocketIds": [
+              "hapa-keys-node-vault-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-keys-node-manifest-redacted-secret-inventory-schedule-card",
+            "label": "Redacted secret inventory",
+            "room": "Bridge",
+            "assignedCrewId": "hapa-keys-node-crew-03",
+            "assignedCrewLabel": "hapa-keys-node Overwatch Codex Agent",
+            "assignedIdentityKind": "codex_agent",
+            "cadenceKind": "manual_card_or_crew_order",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "static_manifest",
+            "targetSocketIds": [
+              "hapa-keys-node-bridge-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-keys-node-manifest-access-review-schedule-card",
+            "label": "Access review",
+            "room": "Proof Console",
+            "assignedCrewId": "hapa-keys-node-crew-04",
+            "assignedCrewLabel": "hapa-keys-node Service Duty Watch",
+            "assignedIdentityKind": "service_duty",
+            "cadenceKind": "service_watch_visual_only",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "static_manifest",
+            "targetSocketIds": [
+              "hapa-keys-node-proof-console-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-keys-node-repo-status-check-schedule-card",
+            "label": "Repo status check",
+            "room": "Operations",
+            "assignedCrewId": "hapa-keys-node-crew-01",
+            "assignedCrewLabel": "hapa-keys-node Human Steward",
+            "assignedIdentityKind": "human_steward",
+            "cadenceKind": "read_only_refresh_window",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "live_observation",
+            "targetSocketIds": [
+              "hapa-keys-node-shield-core-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-keys-node-service-health-schedule-card",
+            "label": "Service health",
+            "room": "Operations",
+            "assignedCrewId": "hapa-keys-node-crew-02",
+            "assignedCrewLabel": "hapa-keys-node Hapa Avatar",
+            "assignedIdentityKind": "hapa_avatar",
+            "cadenceKind": "read_only_refresh_window",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "unknown",
+            "targetSocketIds": [
+              "hapa-keys-node-vault-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          }
+        ],
+        "recentReplay": [
+          {
+            "id": "runtime-hapa-keys-node-repo-status-check",
+            "observedAt": "2026-05-30T16:47:25Z",
+            "actor": "Node Runtime",
+            "actorIdentityKind": "service_duty",
+            "truthStatus": "live_observation",
+            "taskId": "",
+            "sourceEventId": "",
+            "summary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits.",
+            "replayAction": "show_as_crew_station_log",
+            "replaySafety": "visual_only"
+          },
+          {
+            "id": "runtime-hapa-keys-node-service-health",
+            "observedAt": "2026-05-30T16:47:25Z",
+            "actor": "Node Runtime",
+            "actorIdentityKind": "service_duty",
+            "truthStatus": "unknown",
+            "taskId": "",
+            "sourceEventId": "",
+            "summary": "A real read-only service endpoint or process check is not connected yet.",
+            "replayAction": "show_as_crew_station_log",
+            "replaySafety": "visual_only"
+          }
+        ],
+        "workflowPanes": [
+          {
+            "id": "crew",
+            "label": "Crew",
+            "count": 4,
+            "truthLane": "generated_runtime_context"
+          },
+          {
+            "id": "duty_queue",
+            "label": "Duty Queue",
+            "count": 6,
+            "truthLane": "generated_proposal"
+          },
+          {
+            "id": "recent_replay",
+            "label": "Recent Replay",
+            "count": 2,
+            "truthLane": "verified_event"
+          },
+          {
+            "id": "ship_card",
+            "label": "Ship Card",
+            "count": 1,
+            "truthLane": "generated_card"
+          },
+          {
+            "id": "authority",
+            "label": "Authority",
+            "count": 1,
+            "truthLane": "authority_gated"
+          }
+        ],
+        "operatorActions": [
+          {
+            "id": "focus_ship",
+            "label": "Focus Ship",
+            "command": "FocusSelectedShip",
+            "targetId": "hapa-keys-node",
+            "result": "Center the selected ship/card context in the operator view.",
+            "executionAuthorityRequired": false,
+            "mutatesPersistentState": false
+          },
+          {
+            "id": "enter_ops_room",
+            "label": "Enter Ops Room",
+            "command": "Interior",
+            "targetId": "hapa-keys-node",
+            "result": "Open the ship interior crew/duty panel context.",
+            "executionAuthorityRequired": false,
+            "mutatesPersistentState": false
+          },
+          {
+            "id": "play_visual_replay",
+            "label": "Play Visual Replay",
+            "command": "PreviewCrewDutyReplay",
+            "targetId": "hapa-keys-node",
+            "result": "Animate a visual-only replay of recent crew activity.",
+            "executionAuthorityRequired": false,
+            "mutatesPersistentState": false
+          },
+          {
+            "id": "stage_ship_card",
+            "label": "Stage Ship Card",
+            "command": "StageShipCard",
+            "targetId": "hapa-ship-card-hapa-keys-node",
+            "result": "Place the node ship card in the deck/formation preview.",
+            "executionAuthorityRequired": false,
+            "mutatesPersistentState": false
+          },
+          {
+            "id": "draft_authority_request",
+            "label": "Draft Authority Request",
+            "command": "RequestAuthorizedActionDraft",
+            "targetId": "hapa-keys-node",
+            "result": "Prepare a review-gated operation request; this console does not execute it.",
+            "executionAuthorityRequired": true,
+            "mutatesPersistentState": false
+          }
+        ],
+        "authority": {
+          "consoleExecutesJobs": false,
+          "consoleCallsServices": false,
+          "consoleWritesDatasets": false,
+          "consoleWritesPrefabs": false,
+          "consoleWritesScenes": false,
+          "consolePromotesCanon": false,
+          "consolePromotesGeneratedAssets": false,
+          "authorityRequestDraftOnly": true
+        }
+      },
+      {
+        "nodeId": "hapa-worldbuilding-wiki",
+        "displayName": "Hapa Worldbuilding Wiki",
+        "shipClass": "Canon Archive Ark",
+        "consoleTitle": "Hapa Worldbuilding Wiki Crew Ops",
+        "shipCard": {
+          "cardId": "hapa-ship-card-hapa-worldbuilding-wiki",
+          "title": "Hapa Worldbuilding Wiki",
+          "rarity": "Legendary",
+          "case": {
+            "case": "auric-command-case",
+            "material": "brushed black-gold alloy",
+            "neon": "#F2C14E"
+          },
+          "runtimeState": "observed_warn",
+          "stats": {
+            "size": 10,
+            "mass": 9,
+            "energy": 6,
+            "armor": 10,
+            "sensors": 10,
+            "cargo": 10,
+            "thrust": 1,
+            "crewCapacity": 7,
+            "complexity": 6,
+            "alignment": 9
+          },
+          "repoSignals": {
+            "fileCount": 247575,
+            "dependencyCount": 0,
+            "sourceLikeFileCount": 0,
+            "testLikeFileCount": 972,
+            "roomCount": 4,
+            "dutyCount": 4
+          }
+        },
+        "telemetry": {
+          "serviceState": "unknown_no_candidate",
+          "capabilityState": "not_attempted",
+          "freshness": "fresh",
+          "controlState": "unknown",
+          "operatorAction": "Leave visible as unknown until a safe source or endpoint candidate exists."
+        },
+        "crewStations": [
+          {
+            "crewId": "hapa-worldbuilding-wiki-crew-01",
+            "label": "Hapa Worldbuilding Wiki Human Steward",
+            "role": "Captain Avatar",
+            "identityKind": "human_steward",
+            "station": "Archive",
+            "primaryDuty": "Wiki link repair",
+            "avatarKind": "visual_avatar_proxy",
+            "authorityStatus": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "knowledgeScope": [
+              "fleet_manifest",
+              "node_runtime_state",
+              "overwatch_event_log",
+              "crew_identity_provenance"
+            ]
+          },
+          {
+            "crewId": "hapa-worldbuilding-wiki-crew-02",
+            "label": "Hapa Worldbuilding Wiki Hapa Avatar",
+            "role": "Systems Avatar",
+            "identityKind": "hapa_avatar",
+            "station": "Lore Bridge",
+            "primaryDuty": "Canon promotion",
+            "avatarKind": "hapa_avatar_placeholder",
+            "authorityStatus": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "knowledgeScope": [
+              "fleet_manifest",
+              "node_runtime_state",
+              "overwatch_event_log",
+              "crew_identity_provenance"
+            ]
+          },
+          {
+            "crewId": "hapa-worldbuilding-wiki-crew-03",
+            "label": "Hapa Worldbuilding Wiki Blue Codex Agent",
+            "role": "Operations Avatar",
+            "identityKind": "codex_agent",
+            "station": "Holo Table",
+            "primaryDuty": "Card/source indexing",
+            "avatarKind": "visual_avatar_proxy",
+            "authorityStatus": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "knowledgeScope": [
+              "fleet_manifest",
+              "node_runtime_state",
+              "overwatch_event_log",
+              "crew_identity_provenance"
+            ]
+          },
+          {
+            "crewId": "hapa-worldbuilding-wiki-crew-04",
+            "label": "Hapa Worldbuilding Wiki Service Duty Watch",
+            "role": "Archive Avatar",
+            "identityKind": "service_duty",
+            "station": "Cargo Bay",
+            "primaryDuty": "Source provenance sweep",
+            "avatarKind": "visual_avatar_proxy",
+            "authorityStatus": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "knowledgeScope": [
+              "fleet_manifest",
+              "node_runtime_state",
+              "overwatch_event_log",
+              "crew_identity_provenance"
+            ]
+          }
+        ],
+        "crewIdentityKinds": {
+          "codex_agent": 1,
+          "hapa_avatar": 1,
+          "human_steward": 1,
+          "service_duty": 1
+        },
+        "dutyQueue": [
+          {
+            "dutyCardId": "hapa-worldbuilding-wiki-manifest-wiki-link-repair-schedule-card",
+            "label": "Wiki link repair",
+            "room": "Archive",
+            "assignedCrewId": "hapa-worldbuilding-wiki-crew-01",
+            "assignedCrewLabel": "Hapa Worldbuilding Wiki Human Steward",
+            "assignedIdentityKind": "human_steward",
+            "cadenceKind": "manual_card_or_crew_order",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "static_manifest",
+            "targetSocketIds": [
+              "hapa-worldbuilding-wiki-archive-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-worldbuilding-wiki-manifest-canon-promotion-schedule-card",
+            "label": "Canon promotion",
+            "room": "Lore Bridge",
+            "assignedCrewId": "hapa-worldbuilding-wiki-crew-02",
+            "assignedCrewLabel": "Hapa Worldbuilding Wiki Hapa Avatar",
+            "assignedIdentityKind": "hapa_avatar",
+            "cadenceKind": "manual_card_or_crew_order",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "static_manifest",
+            "targetSocketIds": [
+              "hapa-worldbuilding-wiki-lore-bridge-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-worldbuilding-wiki-manifest-card-source-indexing-schedule-card",
+            "label": "Card/source indexing",
+            "room": "Holo Table",
+            "assignedCrewId": "hapa-worldbuilding-wiki-crew-03",
+            "assignedCrewLabel": "Hapa Worldbuilding Wiki Blue Codex Agent",
+            "assignedIdentityKind": "codex_agent",
+            "cadenceKind": "manual_card_or_crew_order",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "static_manifest",
+            "targetSocketIds": [
+              "hapa-worldbuilding-wiki-holo-table-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-worldbuilding-wiki-manifest-source-provenance-sweep-schedule-card",
+            "label": "Source provenance sweep",
+            "room": "Cargo Bay",
+            "assignedCrewId": "hapa-worldbuilding-wiki-crew-04",
+            "assignedCrewLabel": "Hapa Worldbuilding Wiki Service Duty Watch",
+            "assignedIdentityKind": "service_duty",
+            "cadenceKind": "service_watch_visual_only",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "static_manifest",
+            "targetSocketIds": [
+              "hapa-worldbuilding-wiki-cargo-bay-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-worldbuilding-wiki-repo-status-check-schedule-card",
+            "label": "Repo status check",
+            "room": "Operations",
+            "assignedCrewId": "hapa-worldbuilding-wiki-crew-01",
+            "assignedCrewLabel": "Hapa Worldbuilding Wiki Human Steward",
+            "assignedIdentityKind": "human_steward",
+            "cadenceKind": "read_only_refresh_window",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "live_observation",
+            "targetSocketIds": [
+              "hapa-worldbuilding-wiki-archive-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-worldbuilding-wiki-service-health-schedule-card",
+            "label": "Service health",
+            "room": "Operations",
+            "assignedCrewId": "hapa-worldbuilding-wiki-crew-02",
+            "assignedCrewLabel": "Hapa Worldbuilding Wiki Hapa Avatar",
+            "assignedIdentityKind": "hapa_avatar",
+            "cadenceKind": "read_only_refresh_window",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "unknown",
+            "targetSocketIds": [
+              "hapa-worldbuilding-wiki-lore-bridge-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          }
+        ],
+        "recentReplay": [
+          {
+            "id": "board-evt_1780171197939_2eed0b68",
+            "observedAt": "2026-05-30T19:59:57.939Z",
+            "actor": "Overwatch",
+            "actorIdentityKind": "codex_agent",
+            "truthStatus": "verified_event",
+            "taskId": "phase2-lore-wiki-second-brain-sync",
+            "sourceEventId": "evt_1780171197939_2eed0b68",
+            "summary": "Black Horizon lore/wiki/Second Brain sync",
+            "replayAction": "show_as_ship_activity",
+            "replaySafety": "visual_only"
+          },
+          {
+            "id": "board-evt_1780171197942_1c89ce2b",
+            "observedAt": "2026-05-30T19:59:57.942Z",
+            "actor": "Overwatch",
+            "actorIdentityKind": "codex_agent",
+            "truthStatus": "verified_event",
+            "taskId": "phase2-operator-onboarding-ten-minute-lore",
+            "sourceEventId": "evt_1780171197942_1c89ce2b",
+            "summary": "Ten-minute operator lore onboarding",
+            "replayAction": "show_as_ship_activity",
+            "replaySafety": "visual_only"
+          },
+          {
+            "id": "runtime-hapa-worldbuilding-wiki-repo-status-check",
+            "observedAt": "2026-05-30T16:47:25Z",
+            "actor": "Node Runtime",
+            "actorIdentityKind": "service_duty",
+            "truthStatus": "live_observation",
+            "taskId": "",
+            "sourceEventId": "",
+            "summary": "Current git observation: 77 status line(s), treat as a coordination/repair signal.",
+            "replayAction": "show_as_crew_station_log",
+            "replaySafety": "visual_only"
+          }
+        ],
+        "workflowPanes": [
+          {
+            "id": "crew",
+            "label": "Crew",
+            "count": 4,
+            "truthLane": "generated_runtime_context"
+          },
+          {
+            "id": "duty_queue",
+            "label": "Duty Queue",
+            "count": 6,
+            "truthLane": "generated_proposal"
+          },
+          {
+            "id": "recent_replay",
+            "label": "Recent Replay",
+            "count": 3,
+            "truthLane": "verified_event"
+          },
+          {
+            "id": "ship_card",
+            "label": "Ship Card",
+            "count": 1,
+            "truthLane": "generated_card"
+          },
+          {
+            "id": "authority",
+            "label": "Authority",
+            "count": 1,
+            "truthLane": "authority_gated"
+          }
+        ],
+        "operatorActions": [
+          {
+            "id": "focus_ship",
+            "label": "Focus Ship",
+            "command": "FocusSelectedShip",
+            "targetId": "hapa-worldbuilding-wiki",
+            "result": "Center the selected ship/card context in the operator view.",
+            "executionAuthorityRequired": false,
+            "mutatesPersistentState": false
+          },
+          {
+            "id": "enter_ops_room",
+            "label": "Enter Ops Room",
+            "command": "Interior",
+            "targetId": "hapa-worldbuilding-wiki",
+            "result": "Open the ship interior crew/duty panel context.",
+            "executionAuthorityRequired": false,
+            "mutatesPersistentState": false
+          },
+          {
+            "id": "play_visual_replay",
+            "label": "Play Visual Replay",
+            "command": "PreviewCrewDutyReplay",
+            "targetId": "hapa-worldbuilding-wiki",
+            "result": "Animate a visual-only replay of recent crew activity.",
+            "executionAuthorityRequired": false,
+            "mutatesPersistentState": false
+          },
+          {
+            "id": "stage_ship_card",
+            "label": "Stage Ship Card",
+            "command": "StageShipCard",
+            "targetId": "hapa-ship-card-hapa-worldbuilding-wiki",
+            "result": "Place the node ship card in the deck/formation preview.",
+            "executionAuthorityRequired": false,
+            "mutatesPersistentState": false
+          },
+          {
+            "id": "draft_authority_request",
+            "label": "Draft Authority Request",
+            "command": "RequestAuthorizedActionDraft",
+            "targetId": "hapa-worldbuilding-wiki",
+            "result": "Prepare a review-gated operation request; this console does not execute it.",
+            "executionAuthorityRequired": true,
+            "mutatesPersistentState": false
+          }
+        ],
+        "authority": {
+          "consoleExecutesJobs": false,
+          "consoleCallsServices": false,
+          "consoleWritesDatasets": false,
+          "consoleWritesPrefabs": false,
+          "consoleWritesScenes": false,
+          "consolePromotesCanon": false,
+          "consolePromotesGeneratedAssets": false,
+          "authorityRequestDraftOnly": true
+        }
+      },
+      {
+        "nodeId": "hapa-open-tasks-node",
+        "displayName": "hapa-open-tasks-node",
+        "shipClass": "Logistics Dispatch Tender",
+        "consoleTitle": "hapa-open-tasks-node Crew Ops",
+        "shipCard": {
+          "cardId": "hapa-ship-card-hapa-open-tasks-node",
+          "title": "hapa-open-tasks-node",
+          "rarity": "Rare",
+          "case": {
+            "case": "cyan-signal-case",
+            "material": "gunmetal titanium with cyan glass",
+            "neon": "#37D7FF"
+          },
+          "runtimeState": "observed_ok",
+          "stats": {
+            "size": 5,
+            "mass": 4,
+            "energy": 6,
+            "armor": 6,
+            "sensors": 9,
+            "cargo": 9,
+            "thrust": 7,
+            "crewCapacity": 5,
+            "complexity": 6,
+            "alignment": 9
+          },
+          "repoSignals": {
+            "fileCount": 40,
+            "dependencyCount": 5,
+            "sourceLikeFileCount": 10,
+            "testLikeFileCount": 3,
+            "roomCount": 4,
+            "dutyCount": 4
+          }
+        },
+        "telemetry": {
+          "serviceState": "offline_or_unreachable",
+          "capabilityState": "not_attempted",
+          "freshness": "fresh",
+          "controlState": "attention",
+          "operatorAction": "Leave visible as an offline service state; do not start services from the dashboard."
+        },
+        "crewStations": [
+          {
+            "crewId": "hapa-open-tasks-node-crew-01",
+            "label": "hapa-open-tasks-node Human Steward",
+            "role": "Captain Avatar",
+            "identityKind": "human_steward",
+            "station": "Dispatch",
+            "primaryDuty": "Triage tasks",
+            "avatarKind": "visual_avatar_proxy",
+            "authorityStatus": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "knowledgeScope": [
+              "fleet_manifest",
+              "node_runtime_state",
+              "overwatch_event_log",
+              "crew_identity_provenance"
+            ]
+          },
+          {
+            "crewId": "hapa-open-tasks-node-crew-02",
+            "label": "hapa-open-tasks-node Hapa Avatar",
+            "role": "Systems Avatar",
+            "identityKind": "hapa_avatar",
+            "station": "Cargo Bay",
+            "primaryDuty": "Assign crew duty",
+            "avatarKind": "hapa_avatar_placeholder",
+            "authorityStatus": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "knowledgeScope": [
+              "fleet_manifest",
+              "node_runtime_state",
+              "overwatch_event_log",
+              "crew_identity_provenance"
+            ]
+          },
+          {
+            "crewId": "hapa-open-tasks-node-crew-03",
+            "label": "hapa-open-tasks-node Green Codex Agent",
+            "role": "Operations Avatar",
+            "identityKind": "codex_agent",
+            "station": "Holo Table",
+            "primaryDuty": "Update Kanban",
+            "avatarKind": "visual_avatar_proxy",
+            "authorityStatus": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "knowledgeScope": [
+              "fleet_manifest",
+              "node_runtime_state",
+              "overwatch_event_log",
+              "crew_identity_provenance"
+            ]
+          },
+          {
+            "crewId": "hapa-open-tasks-node-crew-04",
+            "label": "hapa-open-tasks-node Service Duty Watch",
+            "role": "Archive Avatar",
+            "identityKind": "service_duty",
+            "station": "Crew Desk",
+            "primaryDuty": "Close loop",
+            "avatarKind": "visual_avatar_proxy",
+            "authorityStatus": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "knowledgeScope": [
+              "fleet_manifest",
+              "node_runtime_state",
+              "overwatch_event_log",
+              "crew_identity_provenance"
+            ]
+          }
+        ],
+        "crewIdentityKinds": {
+          "codex_agent": 1,
+          "hapa_avatar": 1,
+          "human_steward": 1,
+          "service_duty": 1
+        },
+        "dutyQueue": [
+          {
+            "dutyCardId": "hapa-open-tasks-node-manifest-triage-tasks-schedule-card",
+            "label": "Triage tasks",
+            "room": "Dispatch",
+            "assignedCrewId": "hapa-open-tasks-node-crew-01",
+            "assignedCrewLabel": "hapa-open-tasks-node Human Steward",
+            "assignedIdentityKind": "human_steward",
+            "cadenceKind": "manual_card_or_crew_order",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "static_manifest",
+            "targetSocketIds": [
+              "hapa-open-tasks-node-dispatch-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-open-tasks-node-manifest-assign-crew-duty-schedule-card",
+            "label": "Assign crew duty",
+            "room": "Cargo Bay",
+            "assignedCrewId": "hapa-open-tasks-node-crew-02",
+            "assignedCrewLabel": "hapa-open-tasks-node Hapa Avatar",
+            "assignedIdentityKind": "hapa_avatar",
+            "cadenceKind": "manual_card_or_crew_order",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "static_manifest",
+            "targetSocketIds": [
+              "hapa-open-tasks-node-cargo-bay-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-open-tasks-node-manifest-update-kanban-schedule-card",
+            "label": "Update Kanban",
+            "room": "Holo Table",
+            "assignedCrewId": "hapa-open-tasks-node-crew-03",
+            "assignedCrewLabel": "hapa-open-tasks-node Green Codex Agent",
+            "assignedIdentityKind": "codex_agent",
+            "cadenceKind": "manual_card_or_crew_order",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "static_manifest",
+            "targetSocketIds": [
+              "hapa-open-tasks-node-holo-table-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-open-tasks-node-manifest-close-loop-schedule-card",
+            "label": "Close loop",
+            "room": "Crew Desk",
+            "assignedCrewId": "hapa-open-tasks-node-crew-04",
+            "assignedCrewLabel": "hapa-open-tasks-node Service Duty Watch",
+            "assignedIdentityKind": "service_duty",
+            "cadenceKind": "service_watch_visual_only",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "static_manifest",
+            "targetSocketIds": [
+              "hapa-open-tasks-node-crew-desk-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-open-tasks-node-repo-status-check-schedule-card",
+            "label": "Repo status check",
+            "room": "Operations",
+            "assignedCrewId": "hapa-open-tasks-node-crew-01",
+            "assignedCrewLabel": "hapa-open-tasks-node Human Steward",
+            "assignedIdentityKind": "human_steward",
+            "cadenceKind": "read_only_refresh_window",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "live_observation",
+            "targetSocketIds": [
+              "hapa-open-tasks-node-dispatch-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-open-tasks-node-service-health-schedule-card",
+            "label": "Service health",
+            "room": "Operations",
+            "assignedCrewId": "hapa-open-tasks-node-crew-02",
+            "assignedCrewLabel": "hapa-open-tasks-node Hapa Avatar",
+            "assignedIdentityKind": "hapa_avatar",
+            "cadenceKind": "read_only_refresh_window",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "unknown",
+            "targetSocketIds": [
+              "hapa-open-tasks-node-cargo-bay-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          }
+        ],
+        "recentReplay": [
+          {
+            "id": "board-evt_1780110712206_9b83c564",
+            "observedAt": "2026-05-30T03:11:52.206Z",
+            "actor": "Green",
+            "actorIdentityKind": "codex_agent",
+            "truthStatus": "verified_event",
+            "taskId": "first-real-room-panel",
+            "sourceEventId": "evt_1780110712206_9b83c564",
+            "summary": "Rendered manifest-backed HapaRoomPanelSurface mini-panels inside ship rooms. The Telemetry ship now has a read-only Runtime State panel backed by local node_run",
+            "replayAction": "show_as_ship_activity",
+            "replaySafety": "visual_only"
+          },
+          {
+            "id": "board-evt_1780110712206_deaf2c51",
+            "observedAt": "2026-05-30T03:11:52.206Z",
+            "actor": "Overwatch",
+            "actorIdentityKind": "codex_agent",
+            "truthStatus": "verified_event",
+            "taskId": "first-real-room-panel",
+            "sourceEventId": "evt_1780110712206_deaf2c51",
+            "summary": "telemetry",
+            "replayAction": "show_as_ship_activity",
+            "replaySafety": "visual_only"
+          },
+          {
+            "id": "board-evt_1780110712207_522bf8fc",
+            "observedAt": "2026-05-30T03:11:52.207Z",
+            "actor": "Overwatch",
+            "actorIdentityKind": "codex_agent",
+            "truthStatus": "verified_event",
+            "taskId": "first-real-room-panel",
+            "sourceEventId": "evt_1780110712207_522bf8fc",
+            "summary": "First real room panel verified",
+            "replayAction": "show_as_ship_activity",
+            "replaySafety": "visual_only"
+          }
+        ],
+        "workflowPanes": [
+          {
+            "id": "crew",
+            "label": "Crew",
+            "count": 4,
+            "truthLane": "generated_runtime_context"
+          },
+          {
+            "id": "duty_queue",
+            "label": "Duty Queue",
+            "count": 7,
+            "truthLane": "generated_proposal"
+          },
+          {
+            "id": "recent_replay",
+            "label": "Recent Replay",
+            "count": 3,
+            "truthLane": "verified_event"
+          },
+          {
+            "id": "ship_card",
+            "label": "Ship Card",
+            "count": 1,
+            "truthLane": "generated_card"
+          },
+          {
+            "id": "authority",
+            "label": "Authority",
+            "count": 1,
+            "truthLane": "authority_gated"
+          }
+        ],
+        "operatorActions": [
+          {
+            "id": "focus_ship",
+            "label": "Focus Ship",
+            "command": "FocusSelectedShip",
+            "targetId": "hapa-open-tasks-node",
+            "result": "Center the selected ship/card context in the operator view.",
+            "executionAuthorityRequired": false,
+            "mutatesPersistentState": false
+          },
+          {
+            "id": "enter_ops_room",
+            "label": "Enter Ops Room",
+            "command": "Interior",
+            "targetId": "hapa-open-tasks-node",
+            "result": "Open the ship interior crew/duty panel context.",
+            "executionAuthorityRequired": false,
+            "mutatesPersistentState": false
+          },
+          {
+            "id": "play_visual_replay",
+            "label": "Play Visual Replay",
+            "command": "PreviewCrewDutyReplay",
+            "targetId": "hapa-open-tasks-node",
+            "result": "Animate a visual-only replay of recent crew activity.",
+            "executionAuthorityRequired": false,
+            "mutatesPersistentState": false
+          },
+          {
+            "id": "stage_ship_card",
+            "label": "Stage Ship Card",
+            "command": "StageShipCard",
+            "targetId": "hapa-ship-card-hapa-open-tasks-node",
+            "result": "Place the node ship card in the deck/formation preview.",
+            "executionAuthorityRequired": false,
+            "mutatesPersistentState": false
+          },
+          {
+            "id": "draft_authority_request",
+            "label": "Draft Authority Request",
+            "command": "RequestAuthorizedActionDraft",
+            "targetId": "hapa-open-tasks-node",
+            "result": "Prepare a review-gated operation request; this console does not execute it.",
+            "executionAuthorityRequired": true,
+            "mutatesPersistentState": false
+          }
+        ],
+        "authority": {
+          "consoleExecutesJobs": false,
+          "consoleCallsServices": false,
+          "consoleWritesDatasets": false,
+          "consoleWritesPrefabs": false,
+          "consoleWritesScenes": false,
+          "consolePromotesCanon": false,
+          "consolePromotesGeneratedAssets": false,
+          "authorityRequestDraftOnly": true
+        }
+      },
+      {
+        "nodeId": "hapa-chat-app",
+        "displayName": "hapa-chat-app",
+        "shipClass": "Comms Cruiser",
+        "consoleTitle": "hapa-chat-app Crew Ops",
+        "shipCard": {
+          "cardId": "hapa-ship-card-hapa-chat-app",
+          "title": "hapa-chat-app",
+          "rarity": "Rare",
+          "case": {
+            "case": "cyan-signal-case",
+            "material": "gunmetal titanium with cyan glass",
+            "neon": "#37D7FF"
+          },
+          "runtimeState": "observed_ok",
+          "stats": {
+            "size": 5,
+            "mass": 4,
+            "energy": 6,
+            "armor": 7,
+            "sensors": 9,
+            "cargo": 7,
+            "thrust": 7,
+            "crewCapacity": 10,
+            "complexity": 7,
+            "alignment": 9
+          },
+          "repoSignals": {
+            "fileCount": 37,
+            "dependencyCount": 1,
+            "sourceLikeFileCount": 12,
+            "testLikeFileCount": 16,
+            "roomCount": 4,
+            "dutyCount": 4
+          }
+        },
+        "telemetry": {
+          "serviceState": "unknown_no_candidate",
+          "capabilityState": "not_attempted",
+          "freshness": "fresh",
+          "controlState": "unknown",
+          "operatorAction": "Leave visible as unknown until a safe source or endpoint candidate exists."
+        },
+        "crewStations": [
+          {
+            "crewId": "hapa-chat-app-crew-01",
+            "label": "hapa-chat-app Human Steward",
+            "role": "Captain Avatar",
+            "identityKind": "human_steward",
+            "station": "Comms",
+            "primaryDuty": "Open workroom",
+            "avatarKind": "visual_avatar_proxy",
+            "authorityStatus": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "knowledgeScope": [
+              "fleet_manifest",
+              "node_runtime_state",
+              "overwatch_event_log",
+              "crew_identity_provenance"
+            ]
+          },
+          {
+            "crewId": "hapa-chat-app-crew-02",
+            "label": "hapa-chat-app Hapa Avatar",
+            "role": "Systems Avatar",
+            "identityKind": "hapa_avatar",
+            "station": "Crew Quarters",
+            "primaryDuty": "Agent visit",
+            "avatarKind": "hapa_avatar_placeholder",
+            "authorityStatus": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "knowledgeScope": [
+              "fleet_manifest",
+              "node_runtime_state",
+              "overwatch_event_log",
+              "crew_identity_provenance"
+            ]
+          },
+          {
+            "crewId": "hapa-chat-app-crew-03",
+            "label": "hapa-chat-app Green Codex Agent",
+            "role": "Operations Avatar",
+            "identityKind": "codex_agent",
+            "station": "Asset Bay",
+            "primaryDuty": "Transcript review",
+            "avatarKind": "visual_avatar_proxy",
+            "authorityStatus": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "knowledgeScope": [
+              "fleet_manifest",
+              "node_runtime_state",
+              "overwatch_event_log",
+              "crew_identity_provenance"
+            ]
+          },
+          {
+            "crewId": "hapa-chat-app-crew-04",
+            "label": "hapa-chat-app Service Duty Watch",
+            "role": "Archive Avatar",
+            "identityKind": "service_duty",
+            "station": "Replay Room",
+            "primaryDuty": "Worker job dispatch",
+            "avatarKind": "visual_avatar_proxy",
+            "authorityStatus": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "knowledgeScope": [
+              "fleet_manifest",
+              "node_runtime_state",
+              "overwatch_event_log",
+              "crew_identity_provenance"
+            ]
+          }
+        ],
+        "crewIdentityKinds": {
+          "codex_agent": 1,
+          "hapa_avatar": 1,
+          "human_steward": 1,
+          "service_duty": 1
+        },
+        "dutyQueue": [
+          {
+            "dutyCardId": "hapa-chat-app-manifest-open-workroom-schedule-card",
+            "label": "Open workroom",
+            "room": "Comms",
+            "assignedCrewId": "hapa-chat-app-crew-01",
+            "assignedCrewLabel": "hapa-chat-app Human Steward",
+            "assignedIdentityKind": "human_steward",
+            "cadenceKind": "manual_card_or_crew_order",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "static_manifest",
+            "targetSocketIds": [
+              "hapa-chat-app-comms-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-chat-app-manifest-agent-visit-schedule-card",
+            "label": "Agent visit",
+            "room": "Crew Quarters",
+            "assignedCrewId": "hapa-chat-app-crew-02",
+            "assignedCrewLabel": "hapa-chat-app Hapa Avatar",
+            "assignedIdentityKind": "hapa_avatar",
+            "cadenceKind": "manual_card_or_crew_order",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "static_manifest",
+            "targetSocketIds": [
+              "hapa-chat-app-crew-quarters-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-chat-app-manifest-transcript-review-schedule-card",
+            "label": "Transcript review",
+            "room": "Asset Bay",
+            "assignedCrewId": "hapa-chat-app-crew-03",
+            "assignedCrewLabel": "hapa-chat-app Green Codex Agent",
+            "assignedIdentityKind": "codex_agent",
+            "cadenceKind": "manual_card_or_crew_order",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "static_manifest",
+            "targetSocketIds": [
+              "hapa-chat-app-asset-bay-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-chat-app-manifest-worker-job-dispatch-schedule-card",
+            "label": "Worker job dispatch",
+            "room": "Replay Room",
+            "assignedCrewId": "hapa-chat-app-crew-04",
+            "assignedCrewLabel": "hapa-chat-app Service Duty Watch",
+            "assignedIdentityKind": "service_duty",
+            "cadenceKind": "service_watch_visual_only",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "static_manifest",
+            "targetSocketIds": [
+              "hapa-chat-app-replay-room-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-chat-app-repo-status-check-schedule-card",
+            "label": "Repo status check",
+            "room": "Operations",
+            "assignedCrewId": "hapa-chat-app-crew-01",
+            "assignedCrewLabel": "hapa-chat-app Human Steward",
+            "assignedIdentityKind": "human_steward",
+            "cadenceKind": "read_only_refresh_window",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "live_observation",
+            "targetSocketIds": [
+              "hapa-chat-app-comms-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-chat-app-service-health-schedule-card",
+            "label": "Service health",
+            "room": "Operations",
+            "assignedCrewId": "hapa-chat-app-crew-02",
+            "assignedCrewLabel": "hapa-chat-app Hapa Avatar",
+            "assignedIdentityKind": "hapa_avatar",
+            "cadenceKind": "read_only_refresh_window",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "unknown",
+            "targetSocketIds": [
+              "hapa-chat-app-crew-quarters-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          }
+        ],
+        "recentReplay": [
+          {
+            "id": "runtime-hapa-chat-app-repo-status-check",
+            "observedAt": "2026-05-30T16:47:25Z",
+            "actor": "Node Runtime",
+            "actorIdentityKind": "service_duty",
+            "truthStatus": "live_observation",
+            "taskId": "",
+            "sourceEventId": "",
+            "summary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits.",
+            "replayAction": "show_as_crew_station_log",
+            "replaySafety": "visual_only"
+          },
+          {
+            "id": "runtime-hapa-chat-app-service-health",
+            "observedAt": "2026-05-30T16:47:25Z",
+            "actor": "Node Runtime",
+            "actorIdentityKind": "service_duty",
+            "truthStatus": "unknown",
+            "taskId": "",
+            "sourceEventId": "",
+            "summary": "A real read-only service endpoint or process check is not connected yet.",
+            "replayAction": "show_as_crew_station_log",
+            "replaySafety": "visual_only"
+          }
+        ],
+        "workflowPanes": [
+          {
+            "id": "crew",
+            "label": "Crew",
+            "count": 4,
+            "truthLane": "generated_runtime_context"
+          },
+          {
+            "id": "duty_queue",
+            "label": "Duty Queue",
+            "count": 6,
+            "truthLane": "generated_proposal"
+          },
+          {
+            "id": "recent_replay",
+            "label": "Recent Replay",
+            "count": 2,
+            "truthLane": "verified_event"
+          },
+          {
+            "id": "ship_card",
+            "label": "Ship Card",
+            "count": 1,
+            "truthLane": "generated_card"
+          },
+          {
+            "id": "authority",
+            "label": "Authority",
+            "count": 1,
+            "truthLane": "authority_gated"
+          }
+        ],
+        "operatorActions": [
+          {
+            "id": "focus_ship",
+            "label": "Focus Ship",
+            "command": "FocusSelectedShip",
+            "targetId": "hapa-chat-app",
+            "result": "Center the selected ship/card context in the operator view.",
+            "executionAuthorityRequired": false,
+            "mutatesPersistentState": false
+          },
+          {
+            "id": "enter_ops_room",
+            "label": "Enter Ops Room",
+            "command": "Interior",
+            "targetId": "hapa-chat-app",
+            "result": "Open the ship interior crew/duty panel context.",
+            "executionAuthorityRequired": false,
+            "mutatesPersistentState": false
+          },
+          {
+            "id": "play_visual_replay",
+            "label": "Play Visual Replay",
+            "command": "PreviewCrewDutyReplay",
+            "targetId": "hapa-chat-app",
+            "result": "Animate a visual-only replay of recent crew activity.",
+            "executionAuthorityRequired": false,
+            "mutatesPersistentState": false
+          },
+          {
+            "id": "stage_ship_card",
+            "label": "Stage Ship Card",
+            "command": "StageShipCard",
+            "targetId": "hapa-ship-card-hapa-chat-app",
+            "result": "Place the node ship card in the deck/formation preview.",
+            "executionAuthorityRequired": false,
+            "mutatesPersistentState": false
+          },
+          {
+            "id": "draft_authority_request",
+            "label": "Draft Authority Request",
+            "command": "RequestAuthorizedActionDraft",
+            "targetId": "hapa-chat-app",
+            "result": "Prepare a review-gated operation request; this console does not execute it.",
+            "executionAuthorityRequired": true,
+            "mutatesPersistentState": false
+          }
+        ],
+        "authority": {
+          "consoleExecutesJobs": false,
+          "consoleCallsServices": false,
+          "consoleWritesDatasets": false,
+          "consoleWritesPrefabs": false,
+          "consoleWritesScenes": false,
+          "consolePromotesCanon": false,
+          "consolePromotesGeneratedAssets": false,
+          "authorityRequestDraftOnly": true
+        }
+      },
+      {
+        "nodeId": "hapa-janus-world-node",
+        "displayName": "hapa-janus-world-node",
+        "shipClass": "World Truth Kernel",
+        "consoleTitle": "hapa-janus-world-node Crew Ops",
+        "shipCard": {
+          "cardId": "hapa-ship-card-hapa-janus-world-node",
+          "title": "hapa-janus-world-node",
+          "rarity": "Epic",
+          "case": {
+            "case": "ember-forge-case",
+            "material": "smoked steel with ember inlays",
+            "neon": "#FF8A4C"
+          },
+          "runtimeState": "observed_ok",
+          "stats": {
+            "size": 6,
+            "mass": 6,
+            "energy": 7,
+            "armor": 9,
+            "sensors": 10,
+            "cargo": 8,
+            "thrust": 4,
+            "crewCapacity": 6,
+            "complexity": 7,
+            "alignment": 10
+          },
+          "repoSignals": {
+            "fileCount": 24,
+            "dependencyCount": 0,
+            "sourceLikeFileCount": 0,
+            "testLikeFileCount": 2,
+            "roomCount": 4,
+            "dutyCount": 4
+          }
+        },
+        "telemetry": {
+          "serviceState": "offline_or_unreachable",
+          "capabilityState": "not_attempted",
+          "freshness": "fresh",
+          "controlState": "attention",
+          "operatorAction": "Leave visible as an offline service state; do not start services from the dashboard."
+        },
+        "crewStations": [
+          {
+            "crewId": "hapa-janus-world-node-crew-01",
+            "label": "hapa-janus-world-node Human Steward",
+            "role": "Captain Avatar",
+            "identityKind": "human_steward",
+            "station": "Event Core",
+            "primaryDuty": "Append event",
+            "avatarKind": "visual_avatar_proxy",
+            "authorityStatus": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "knowledgeScope": [
+              "fleet_manifest",
+              "node_runtime_state",
+              "overwatch_event_log",
+              "crew_identity_provenance"
+            ]
+          },
+          {
+            "crewId": "hapa-janus-world-node-crew-02",
+            "label": "hapa-janus-world-node Hapa Avatar",
+            "role": "Systems Avatar",
+            "identityKind": "hapa_avatar",
+            "station": "Replay Room",
+            "primaryDuty": "Derive snapshot",
+            "avatarKind": "hapa_avatar_placeholder",
+            "authorityStatus": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "knowledgeScope": [
+              "fleet_manifest",
+              "node_runtime_state",
+              "overwatch_event_log",
+              "crew_identity_provenance"
+            ]
+          },
+          {
+            "crewId": "hapa-janus-world-node-crew-03",
+            "label": "hapa-janus-world-node Blue Codex Agent",
+            "role": "Operations Avatar",
+            "identityKind": "codex_agent",
+            "station": "Holo Table",
+            "primaryDuty": "Replay command",
+            "avatarKind": "visual_avatar_proxy",
+            "authorityStatus": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "knowledgeScope": [
+              "fleet_manifest",
+              "node_runtime_state",
+              "overwatch_event_log",
+              "crew_identity_provenance"
+            ]
+          },
+          {
+            "crewId": "hapa-janus-world-node-crew-04",
+            "label": "hapa-janus-world-node Service Duty Watch",
+            "role": "Archive Avatar",
+            "identityKind": "service_duty",
+            "station": "Fork Lab",
+            "primaryDuty": "Compare state",
+            "avatarKind": "visual_avatar_proxy",
+            "authorityStatus": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "knowledgeScope": [
+              "fleet_manifest",
+              "node_runtime_state",
+              "overwatch_event_log",
+              "crew_identity_provenance"
+            ]
+          }
+        ],
+        "crewIdentityKinds": {
+          "codex_agent": 1,
+          "hapa_avatar": 1,
+          "human_steward": 1,
+          "service_duty": 1
+        },
+        "dutyQueue": [
+          {
+            "dutyCardId": "hapa-janus-world-node-manifest-append-event-schedule-card",
+            "label": "Append event",
+            "room": "Event Core",
+            "assignedCrewId": "hapa-janus-world-node-crew-01",
+            "assignedCrewLabel": "hapa-janus-world-node Human Steward",
+            "assignedIdentityKind": "human_steward",
+            "cadenceKind": "manual_card_or_crew_order",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "static_manifest",
+            "targetSocketIds": [
+              "hapa-janus-world-node-event-core-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-janus-world-node-manifest-derive-snapshot-schedule-card",
+            "label": "Derive snapshot",
+            "room": "Replay Room",
+            "assignedCrewId": "hapa-janus-world-node-crew-02",
+            "assignedCrewLabel": "hapa-janus-world-node Hapa Avatar",
+            "assignedIdentityKind": "hapa_avatar",
+            "cadenceKind": "manual_card_or_crew_order",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "static_manifest",
+            "targetSocketIds": [
+              "hapa-janus-world-node-replay-room-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-janus-world-node-manifest-replay-command-schedule-card",
+            "label": "Replay command",
+            "room": "Holo Table",
+            "assignedCrewId": "hapa-janus-world-node-crew-03",
+            "assignedCrewLabel": "hapa-janus-world-node Blue Codex Agent",
+            "assignedIdentityKind": "codex_agent",
+            "cadenceKind": "manual_card_or_crew_order",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "static_manifest",
+            "targetSocketIds": [
+              "hapa-janus-world-node-holo-table-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-janus-world-node-manifest-compare-state-schedule-card",
+            "label": "Compare state",
+            "room": "Fork Lab",
+            "assignedCrewId": "hapa-janus-world-node-crew-04",
+            "assignedCrewLabel": "hapa-janus-world-node Service Duty Watch",
+            "assignedIdentityKind": "service_duty",
+            "cadenceKind": "service_watch_visual_only",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "static_manifest",
+            "targetSocketIds": [
+              "hapa-janus-world-node-fork-lab-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-janus-world-node-repo-status-check-schedule-card",
+            "label": "Repo status check",
+            "room": "Operations",
+            "assignedCrewId": "hapa-janus-world-node-crew-01",
+            "assignedCrewLabel": "hapa-janus-world-node Human Steward",
+            "assignedIdentityKind": "human_steward",
+            "cadenceKind": "read_only_refresh_window",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "live_observation",
+            "targetSocketIds": [
+              "hapa-janus-world-node-event-core-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-janus-world-node-service-health-schedule-card",
+            "label": "Service health",
+            "room": "Operations",
+            "assignedCrewId": "hapa-janus-world-node-crew-02",
+            "assignedCrewLabel": "hapa-janus-world-node Hapa Avatar",
+            "assignedIdentityKind": "hapa_avatar",
+            "cadenceKind": "read_only_refresh_window",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "unknown",
+            "targetSocketIds": [
+              "hapa-janus-world-node-replay-room-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          }
+        ],
+        "recentReplay": [
+          {
+            "id": "board-evt_1780164021222_64eff382",
+            "observedAt": "2026-05-30T18:00:21.222Z",
+            "actor": "Overwatch",
+            "actorIdentityKind": "codex_agent",
+            "truthStatus": "verified_event",
+            "taskId": "canon-scene-alpha-upgrade",
+            "sourceEventId": "evt_1780164021222_64eff382",
+            "summary": "Acceptance met: canon counts retained, readability objects are smoke-counted, clock/artifact state is clearer, and Unity smoke is clean.",
+            "replayAction": "show_as_ship_activity",
+            "replaySafety": "visual_only"
+          },
+          {
+            "id": "board-evt_1780171197939_aed06869",
+            "observedAt": "2026-05-30T19:59:57.939Z",
+            "actor": "Blue",
+            "actorIdentityKind": "codex_agent",
+            "truthStatus": "verified_event",
+            "taskId": "phase2-janus-world-state-bridge",
+            "sourceEventId": "evt_1780171197939_aed06869",
+            "summary": "Janus world-state bridge for ships and matches",
+            "replayAction": "show_as_ship_activity",
+            "replaySafety": "visual_only"
+          },
+          {
+            "id": "board-evt_1780171197940_7c700557",
+            "observedAt": "2026-05-30T19:59:57.940Z",
+            "actor": "Green",
+            "actorIdentityKind": "codex_agent",
+            "truthStatus": "verified_event",
+            "taskId": "phase2-black-horizon-match-loop-v1",
+            "sourceEventId": "evt_1780171197940_7c700557",
+            "summary": "Black Horizon playable match loop v1",
+            "replayAction": "show_as_ship_activity",
+            "replaySafety": "visual_only"
+          }
+        ],
+        "workflowPanes": [
+          {
+            "id": "crew",
+            "label": "Crew",
+            "count": 4,
+            "truthLane": "generated_runtime_context"
+          },
+          {
+            "id": "duty_queue",
+            "label": "Duty Queue",
+            "count": 6,
+            "truthLane": "generated_proposal"
+          },
+          {
+            "id": "recent_replay",
+            "label": "Recent Replay",
+            "count": 3,
+            "truthLane": "verified_event"
+          },
+          {
+            "id": "ship_card",
+            "label": "Ship Card",
+            "count": 1,
+            "truthLane": "generated_card"
+          },
+          {
+            "id": "authority",
+            "label": "Authority",
+            "count": 1,
+            "truthLane": "authority_gated"
+          }
+        ],
+        "operatorActions": [
+          {
+            "id": "focus_ship",
+            "label": "Focus Ship",
+            "command": "FocusSelectedShip",
+            "targetId": "hapa-janus-world-node",
+            "result": "Center the selected ship/card context in the operator view.",
+            "executionAuthorityRequired": false,
+            "mutatesPersistentState": false
+          },
+          {
+            "id": "enter_ops_room",
+            "label": "Enter Ops Room",
+            "command": "Interior",
+            "targetId": "hapa-janus-world-node",
+            "result": "Open the ship interior crew/duty panel context.",
+            "executionAuthorityRequired": false,
+            "mutatesPersistentState": false
+          },
+          {
+            "id": "play_visual_replay",
+            "label": "Play Visual Replay",
+            "command": "PreviewCrewDutyReplay",
+            "targetId": "hapa-janus-world-node",
+            "result": "Animate a visual-only replay of recent crew activity.",
+            "executionAuthorityRequired": false,
+            "mutatesPersistentState": false
+          },
+          {
+            "id": "stage_ship_card",
+            "label": "Stage Ship Card",
+            "command": "StageShipCard",
+            "targetId": "hapa-ship-card-hapa-janus-world-node",
+            "result": "Place the node ship card in the deck/formation preview.",
+            "executionAuthorityRequired": false,
+            "mutatesPersistentState": false
+          },
+          {
+            "id": "draft_authority_request",
+            "label": "Draft Authority Request",
+            "command": "RequestAuthorizedActionDraft",
+            "targetId": "hapa-janus-world-node",
+            "result": "Prepare a review-gated operation request; this console does not execute it.",
+            "executionAuthorityRequired": true,
+            "mutatesPersistentState": false
+          }
+        ],
+        "authority": {
+          "consoleExecutesJobs": false,
+          "consoleCallsServices": false,
+          "consoleWritesDatasets": false,
+          "consoleWritesPrefabs": false,
+          "consoleWritesScenes": false,
+          "consolePromotesCanon": false,
+          "consolePromotesGeneratedAssets": false,
+          "authorityRequestDraftOnly": true
+        }
+      },
+      {
+        "nodeId": "hapa-lance-node",
+        "displayName": "hapa-lance-node",
+        "shipClass": "Sensor Archive Lance",
+        "consoleTitle": "hapa-lance-node Crew Ops",
+        "shipCard": {
+          "cardId": "hapa-ship-card-hapa-lance-node",
+          "title": "hapa-lance-node",
+          "rarity": "Epic",
+          "case": {
+            "case": "ember-forge-case",
+            "material": "smoked steel with ember inlays",
+            "neon": "#FF8A4C"
+          },
+          "runtimeState": "observed_ok",
+          "stats": {
+            "size": 9,
+            "mass": 8,
+            "energy": 6,
+            "armor": 10,
+            "sensors": 10,
+            "cargo": 10,
+            "thrust": 3,
+            "crewCapacity": 7,
+            "complexity": 6,
+            "alignment": 10
+          },
+          "repoSignals": {
+            "fileCount": 94,
+            "dependencyCount": 0,
+            "sourceLikeFileCount": 0,
+            "testLikeFileCount": 51,
+            "roomCount": 4,
+            "dutyCount": 4
+          }
+        },
+        "telemetry": {
+          "serviceState": "unknown_no_candidate",
+          "capabilityState": "not_attempted",
+          "freshness": "fresh",
+          "controlState": "unknown",
+          "operatorAction": "Leave visible as unknown until a safe source or endpoint candidate exists."
+        },
+        "crewStations": [
+          {
+            "crewId": "hapa-lance-node-crew-01",
+            "label": "hapa-lance-node Human Steward",
+            "role": "Captain Avatar",
+            "identityKind": "human_steward",
+            "station": "Sensor Deck",
+            "primaryDuty": "Rebuild index",
+            "avatarKind": "visual_avatar_proxy",
+            "authorityStatus": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "knowledgeScope": [
+              "fleet_manifest",
+              "node_runtime_state",
+              "overwatch_event_log",
+              "crew_identity_provenance"
+            ]
+          },
+          {
+            "crewId": "hapa-lance-node-crew-02",
+            "label": "hapa-lance-node Hapa Avatar",
+            "role": "Systems Avatar",
+            "identityKind": "hapa_avatar",
+            "station": "Archive",
+            "primaryDuty": "Append records",
+            "avatarKind": "hapa_avatar_placeholder",
+            "authorityStatus": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "knowledgeScope": [
+              "fleet_manifest",
+              "node_runtime_state",
+              "overwatch_event_log",
+              "crew_identity_provenance"
+            ]
+          },
+          {
+            "crewId": "hapa-lance-node-crew-03",
+            "label": "hapa-lance-node Blue Codex Agent",
+            "role": "Operations Avatar",
+            "identityKind": "codex_agent",
+            "station": "Projection Bay",
+            "primaryDuty": "Search dataset",
+            "avatarKind": "visual_avatar_proxy",
+            "authorityStatus": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "knowledgeScope": [
+              "fleet_manifest",
+              "node_runtime_state",
+              "overwatch_event_log",
+              "crew_identity_provenance"
+            ]
+          },
+          {
+            "crewId": "hapa-lance-node-crew-04",
+            "label": "hapa-lance-node Service Duty Watch",
+            "role": "Archive Avatar",
+            "identityKind": "service_duty",
+            "station": "Index Lab",
+            "primaryDuty": "Validate embeddings",
+            "avatarKind": "visual_avatar_proxy",
+            "authorityStatus": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "knowledgeScope": [
+              "fleet_manifest",
+              "node_runtime_state",
+              "overwatch_event_log",
+              "crew_identity_provenance"
+            ]
+          }
+        ],
+        "crewIdentityKinds": {
+          "codex_agent": 1,
+          "hapa_avatar": 1,
+          "human_steward": 1,
+          "service_duty": 1
+        },
+        "dutyQueue": [
+          {
+            "dutyCardId": "hapa-lance-node-manifest-rebuild-index-schedule-card",
+            "label": "Rebuild index",
+            "room": "Sensor Deck",
+            "assignedCrewId": "hapa-lance-node-crew-01",
+            "assignedCrewLabel": "hapa-lance-node Human Steward",
+            "assignedIdentityKind": "human_steward",
+            "cadenceKind": "manual_card_or_crew_order",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "static_manifest",
+            "targetSocketIds": [
+              "hapa-lance-node-sensor-deck-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-lance-node-manifest-append-records-schedule-card",
+            "label": "Append records",
+            "room": "Archive",
+            "assignedCrewId": "hapa-lance-node-crew-02",
+            "assignedCrewLabel": "hapa-lance-node Hapa Avatar",
+            "assignedIdentityKind": "hapa_avatar",
+            "cadenceKind": "manual_card_or_crew_order",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "static_manifest",
+            "targetSocketIds": [
+              "hapa-lance-node-archive-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-lance-node-manifest-search-dataset-schedule-card",
+            "label": "Search dataset",
+            "room": "Projection Bay",
+            "assignedCrewId": "hapa-lance-node-crew-03",
+            "assignedCrewLabel": "hapa-lance-node Blue Codex Agent",
+            "assignedIdentityKind": "codex_agent",
+            "cadenceKind": "manual_card_or_crew_order",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "static_manifest",
+            "targetSocketIds": [
+              "hapa-lance-node-projection-bay-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-lance-node-manifest-validate-embeddings-schedule-card",
+            "label": "Validate embeddings",
+            "room": "Index Lab",
+            "assignedCrewId": "hapa-lance-node-crew-04",
+            "assignedCrewLabel": "hapa-lance-node Service Duty Watch",
+            "assignedIdentityKind": "service_duty",
+            "cadenceKind": "service_watch_visual_only",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "static_manifest",
+            "targetSocketIds": [
+              "hapa-lance-node-index-lab-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-lance-node-repo-status-check-schedule-card",
+            "label": "Repo status check",
+            "room": "Operations",
+            "assignedCrewId": "hapa-lance-node-crew-01",
+            "assignedCrewLabel": "hapa-lance-node Human Steward",
+            "assignedIdentityKind": "human_steward",
+            "cadenceKind": "read_only_refresh_window",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "live_observation",
+            "targetSocketIds": [
+              "hapa-lance-node-sensor-deck-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          },
+          {
+            "dutyCardId": "hapa-lance-node-service-health-schedule-card",
+            "label": "Service health",
+            "room": "Operations",
+            "assignedCrewId": "hapa-lance-node-crew-02",
+            "assignedCrewLabel": "hapa-lance-node Hapa Avatar",
+            "assignedIdentityKind": "hapa_avatar",
+            "cadenceKind": "read_only_refresh_window",
+            "scheduleState": "visible_not_executing",
+            "truthStatus": "unknown",
+            "targetSocketIds": [
+              "hapa-lance-node-archive-duty-card-socket"
+            ],
+            "safeToAutoplayVisual": true,
+            "executesWork": false,
+            "mutatesState": false,
+            "replayRoute": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel"
+          }
+        ],
+        "recentReplay": [
+          {
+            "id": "runtime-hapa-lance-node-repo-status-check",
+            "observedAt": "2026-05-30T16:47:25Z",
+            "actor": "Node Runtime",
+            "actorIdentityKind": "service_duty",
+            "truthStatus": "live_observation",
+            "taskId": "",
+            "sourceEventId": "",
+            "summary": "Current git observation: work tree is clean.",
+            "replayAction": "show_as_crew_station_log",
+            "replaySafety": "visual_only"
+          },
+          {
+            "id": "runtime-hapa-lance-node-service-health",
+            "observedAt": "2026-05-30T16:47:25Z",
+            "actor": "Node Runtime",
+            "actorIdentityKind": "service_duty",
+            "truthStatus": "unknown",
+            "taskId": "",
+            "sourceEventId": "",
+            "summary": "A real read-only service endpoint or process check is not connected yet.",
+            "replayAction": "show_as_crew_station_log",
+            "replaySafety": "visual_only"
+          }
+        ],
+        "workflowPanes": [
+          {
+            "id": "crew",
+            "label": "Crew",
+            "count": 4,
+            "truthLane": "generated_runtime_context"
+          },
+          {
+            "id": "duty_queue",
+            "label": "Duty Queue",
+            "count": 7,
+            "truthLane": "generated_proposal"
+          },
+          {
+            "id": "recent_replay",
+            "label": "Recent Replay",
+            "count": 2,
+            "truthLane": "verified_event"
+          },
+          {
+            "id": "ship_card",
+            "label": "Ship Card",
+            "count": 1,
+            "truthLane": "generated_card"
+          },
+          {
+            "id": "authority",
+            "label": "Authority",
+            "count": 1,
+            "truthLane": "authority_gated"
+          }
+        ],
+        "operatorActions": [
+          {
+            "id": "focus_ship",
+            "label": "Focus Ship",
+            "command": "FocusSelectedShip",
+            "targetId": "hapa-lance-node",
+            "result": "Center the selected ship/card context in the operator view.",
+            "executionAuthorityRequired": false,
+            "mutatesPersistentState": false
+          },
+          {
+            "id": "enter_ops_room",
+            "label": "Enter Ops Room",
+            "command": "Interior",
+            "targetId": "hapa-lance-node",
+            "result": "Open the ship interior crew/duty panel context.",
+            "executionAuthorityRequired": false,
+            "mutatesPersistentState": false
+          },
+          {
+            "id": "play_visual_replay",
+            "label": "Play Visual Replay",
+            "command": "PreviewCrewDutyReplay",
+            "targetId": "hapa-lance-node",
+            "result": "Animate a visual-only replay of recent crew activity.",
+            "executionAuthorityRequired": false,
+            "mutatesPersistentState": false
+          },
+          {
+            "id": "stage_ship_card",
+            "label": "Stage Ship Card",
+            "command": "StageShipCard",
+            "targetId": "hapa-ship-card-hapa-lance-node",
+            "result": "Place the node ship card in the deck/formation preview.",
+            "executionAuthorityRequired": false,
+            "mutatesPersistentState": false
+          },
+          {
+            "id": "draft_authority_request",
+            "label": "Draft Authority Request",
+            "command": "RequestAuthorizedActionDraft",
+            "targetId": "hapa-lance-node",
+            "result": "Prepare a review-gated operation request; this console does not execute it.",
+            "executionAuthorityRequired": true,
+            "mutatesPersistentState": false
+          }
+        ],
+        "authority": {
+          "consoleExecutesJobs": false,
+          "consoleCallsServices": false,
+          "consoleWritesDatasets": false,
+          "consoleWritesPrefabs": false,
+          "consoleWritesScenes": false,
+          "consolePromotesCanon": false,
+          "consolePromotesGeneratedAssets": false,
+          "authorityRequestDraftOnly": true
+        }
+      }
+    ],
+    "commandPalette": [
+      {
+        "id": "filter_by_actor",
+        "label": "Filter By Actor",
+        "scope": "board_and_console",
+        "result": "Filter visible duties/replay by Blue, Red, Green, Overwatch, Human, avatar, or service duty.",
+        "mutation": false
+      },
+      {
+        "id": "bring_ship_card_forward",
+        "label": "Bring Ship Card Forward",
+        "scope": "deck_and_scene",
+        "result": "Use the ship-card deck artifact to center a node card and show crew/duty context.",
+        "mutation": false
+      },
+      {
+        "id": "open_duty_queue",
+        "label": "Open Duty Queue",
+        "scope": "ship_interior",
+        "result": "Show visible duties, cadence text, crew assignment, and target sockets for the selected ship.",
+        "mutation": false
+      },
+      {
+        "id": "play_replay",
+        "label": "Play Replay",
+        "scope": "ship_interior",
+        "result": "Play a visual-only replay item with evidence handles.",
+        "mutation": false
+      },
+      {
+        "id": "draft_authority_request",
+        "label": "Draft Authority Request",
+        "scope": "authority_gate",
+        "result": "Prepare an exact-review gated request. The console does not perform the requested write.",
+        "mutation": false
+      },
+      {
+        "id": "handoff_to_phone",
+        "label": "Handoff To Phone",
+        "scope": "phone_deck",
+        "result": "Expose the selected ship/card/duty context to the phone deck bridge as future controller work.",
+        "mutation": false
+      }
+    ],
+    "surfaceContract": {
+      "unityPanel": "BH_AgentCrewOpsConsolePanel",
+      "boardPanel": "Agent Crew Ops",
+      "phoneFutureSurface": "selected-node crew/card/duty context",
+      "safeRuntimeWrites": [
+        "runtime_ephemeral_ui_state"
+      ],
+      "forbiddenWrites": [
+        "job_execution",
+        "automation_execution",
+        "service_execution",
+        "repository_mutation",
+        "dataset_write",
+        "unity_prefab_write",
+        "unity_scene_write",
+        "canon_promotion",
+        "generated_asset_promotion"
+      ]
+    }
+  },
+  "authorityBoundary": {
+    "humanAuthorizationGrantVisible": true,
+    "authorityLedgerRequiredForWrites": true,
+    "rollbackManifestRequiredBeforeWrites": true,
+    "consoleCanDraftRequests": true,
+    "consoleCanExecuteRequests": false,
+    "reviewGateRequired": true
+  },
+  "acceptance": {
+    "allCoreNodesRepresented": true,
+    "allConsoleCardsLinkShipCards": true,
+    "allConsoleCardsHaveCrew": true,
+    "allConsoleCardsHaveDuties": true,
+    "allConsoleCardsHaveTelemetry": true,
+    "commandPaletteVisible": true,
+    "commandsDoNotMutatePersistentState": true,
+    "consoleDoesNotExecuteJobsServicesOrWrites": true,
+    "blockingFailures": []
+  },
+  "safety": {
+    "performedByThisSlice": {
+      "credentialFilesRead": 0,
+      "authorizationHeadersSent": 0,
+      "liveServiceCallsMade": 0,
+      "datasetWritesMade": 0,
+      "prefabWritesMade": 0,
+      "persistentSceneWritesMade": 0,
+      "canonPromotionsMade": 0,
+      "generatedAssetPromotionsMade": 0,
+      "destructiveCleanup": false,
+      "paidExternalActions": false,
+      "rawCredentialValuesEmitted": 0
+    },
+    "consoleAuthority": {
+      "jobExecutionEnabled": false,
+      "automationExecutionEnabled": false,
+      "serviceExecutionEnabled": false,
+      "repositoryMutationEnabled": false,
+      "credentialAccessEnabled": false,
+      "datasetWritesEnabled": false,
+      "prefabWritesEnabled": false,
+      "persistentSceneWritesEnabled": false,
+      "canonPromotionEnabled": false,
+      "generatedAssetPromotionEnabled": false
+    }
+  }
+}

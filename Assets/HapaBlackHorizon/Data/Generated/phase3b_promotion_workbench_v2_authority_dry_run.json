@@ -1,0 +1,279 @@
+{
+  "schemaVersion": "hapa.black_horizon.phase3b.promotion_workbench_v2_authority_dry_run.v0.1",
+  "generatedAt": "2026-05-31T03:54:24Z",
+  "workbenchId": "phase3b-promotion-workbench-v2-authority-dry-run",
+  "truthStatus": "proposal_only_authority_dry_run",
+  "source": {
+    "producer": "hapa-fleet-compiler/generate_phase3b_promotion_workbench_v2_authority_dry_run.py",
+    "buildPromotionProtocol": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/build_recipe_promotion_protocol.json",
+    "buildPromotionProtocolHash": "07baa6572e15cc9efcada9f42f0c7a244279b77bbade2972365834da79f406d0",
+    "buildPromotionDryRun": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/build_recipe_promotion_dry_run.json",
+    "buildPromotionDryRunHash": "d09d6434cf9156d56d3973732c5ca6a8cb298e75c98a53a6586e94d09b111e80",
+    "assetKitPromotion": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/asset_kit_promotion_protocol.json",
+    "assetKitPromotionHash": "aaf6a7e8da147dcdd8a3ddd49b9b48e9ebf5f04e05f7fcac1094cfa28025355b",
+    "janusAnvilLanceReadiness": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase3b_janus_anvil_lance_live_readiness_gates.json",
+    "janusAnvilLanceReadinessHash": "e27c62a6c85bb74489197bbbef081b543ba25ff677f1aeeb775cef057403689d",
+    "anvilLanceImportPlan": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/anvil_lance_card_review_import_plan.json",
+    "anvilLanceImportPlanHash": "065d4c648c3409bf138442b345662d3243d9c35187f8e0f79d36052b1d2814aa",
+    "adrPack": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/black_horizon_adr_pack.json"
+  },
+  "summary": {
+    "laneCount": 5,
+    "scenarioCount": 6,
+    "textOnlyDryRunCount": 6,
+    "reviewRecipeEntries": 3,
+    "acceptedBuildDryRuns": 3,
+    "proposedBuildChanges": 15,
+    "assetAuthorityGates": 6,
+    "janusAnvilLanceGates": 18,
+    "humanAuthorityRequiredCount": 25,
+    "boardEvents": 528,
+    "boardReviewCards": 72,
+    "boardBacklogCards": 0,
+    "writerChannelsEnabled": 0,
+    "mutationChannelsEnabled": 0,
+    "credentialFilesRead": 0,
+    "authorizationHeadersSent": 0,
+    "liveServiceCallsMade": 0,
+    "datasetWritesMade": 0,
+    "prefabWritesEnabled": false,
+    "persistentSceneMutationEnabled": false,
+    "canonPromotionEnabled": false,
+    "generatedAssetPromotionEnabled": false,
+    "readyForReviewGate": true
+  },
+  "authorityLanes": [
+    {
+      "id": "build_recipe",
+      "label": "Build Recipe Prefab Candidate",
+      "currentAuthority": "proposal_only_text_dry_run",
+      "candidateCount": 3,
+      "writerEnabled": false
+    },
+    {
+      "id": "asset_kit",
+      "label": "Asset Kit Hapa Variant Candidate",
+      "currentAuthority": "future_authority_protocol",
+      "candidateCount": 3,
+      "writerEnabled": false
+    },
+    {
+      "id": "janus",
+      "label": "Janus World-State Live Readiness",
+      "currentAuthority": "read_only_candidate_blocked_on_human_token",
+      "candidateCount": 4,
+      "writerEnabled": false
+    },
+    {
+      "id": "anvil_lance",
+      "label": "Anvil/Lance Draft Card Dataset",
+      "currentAuthority": "offline_review_package",
+      "candidateCount": 20,
+      "writerEnabled": false
+    },
+    {
+      "id": "unity_persistence",
+      "label": "Unity Prefab/Scene Persistence",
+      "currentAuthority": "runtime_generated_data_only",
+      "candidateCount": 0,
+      "writerEnabled": false
+    }
+  ],
+  "dryRunScenarios": [
+    {
+      "id": "recipe-confirmation-missing-refused",
+      "lane": "build_recipe",
+      "label": "Missing/Wrong Confirmation Refusal",
+      "source": "build_recipe_promotion_dry_run",
+      "result": "text_only_dry_run",
+      "evidence": [
+        "command attempts 5",
+        "missing refused True",
+        "wrong refused True"
+      ],
+      "missingAuthority": [
+        "exact human confirmation phrase",
+        "Review Gate evidence link"
+      ],
+      "wouldMutateState": false,
+      "authorityGranted": false,
+      "readyForReviewGate": true,
+      "truthStatus": "proposal_only_authority_dry_run"
+    },
+    {
+      "id": "recipe-exact-confirmation-text-only",
+      "lane": "build_recipe",
+      "label": "Exact Confirmation Text-Only Proposal",
+      "source": "build_recipe_promotion_protocol",
+      "result": "text_only_dry_run",
+      "evidence": [
+        "3 review entries",
+        "3 accepted dry-runs",
+        "15 proposed text changes"
+      ],
+      "missingAuthority": [
+        "prefab writer authority",
+        "persistent scene writer authority"
+      ],
+      "wouldMutateState": false,
+      "authorityGranted": false,
+      "readyForReviewGate": true,
+      "truthStatus": "proposal_only_authority_dry_run"
+    },
+    {
+      "id": "asset-kit-hapa-variant-review",
+      "lane": "asset_kit",
+      "label": "Asset Kit Hapa Variant Review",
+      "source": "asset_kit_promotion_protocol",
+      "result": "text_only_dry_run",
+      "evidence": [
+        "12 modules",
+        "3 candidate review entries",
+        "6 authority gates"
+      ],
+      "missingAuthority": [
+        "vendor/license review",
+        "Hapa-owned variant destination authorization",
+        "visual QA acceptance"
+      ],
+      "wouldMutateState": false,
+      "authorityGranted": false,
+      "readyForReviewGate": true,
+      "truthStatus": "proposal_only_authority_dry_run"
+    },
+    {
+      "id": "janus-readiness-live-read",
+      "lane": "janus",
+      "label": "Janus Read-Only Live Readiness",
+      "source": "phase3b_janus_anvil_lance_live_readiness_gates",
+      "result": "text_only_dry_run",
+      "evidence": [
+        "4 read-only endpoints",
+        "3 auth-required reads",
+        "2 mutation endpoints blocked"
+      ],
+      "missingAuthority": [
+        "human token authorization",
+        "live read smoke evidence",
+        "Review Gate return"
+      ],
+      "wouldMutateState": false,
+      "authorityGranted": false,
+      "readyForReviewGate": true,
+      "truthStatus": "proposal_only_authority_dry_run"
+    },
+    {
+      "id": "anvil-lance-draft-import-readiness",
+      "lane": "anvil_lance",
+      "label": "Anvil/Lance Draft Import Readiness",
+      "source": "anvil_lance_card_review_import_plan",
+      "result": "text_only_dry_run",
+      "evidence": [
+        "10 Anvil cards",
+        "10 Lance records",
+        "9 validation checks"
+      ],
+      "missingAuthority": [
+        "Anvil token authority",
+        "Lance dataset authority",
+        "draft write rollback evidence"
+      ],
+      "wouldMutateState": false,
+      "authorityGranted": false,
+      "readyForReviewGate": true,
+      "truthStatus": "proposal_only_authority_dry_run"
+    },
+    {
+      "id": "unity-persistence-authority-preview",
+      "lane": "unity_persistence",
+      "label": "Unity Persistence Authority Preview",
+      "source": "black_horizon_adr_pack",
+      "result": "text_only_dry_run",
+      "evidence": [
+        "ADR-004 keeps runtime/generated copies before persistence",
+        "3 relevant ADRs present"
+      ],
+      "missingAuthority": [
+        "prefab write authority",
+        "persistent scene save authority",
+        "generated asset promotion authority"
+      ],
+      "wouldMutateState": false,
+      "authorityGranted": false,
+      "readyForReviewGate": true,
+      "truthStatus": "proposal_only_authority_dry_run"
+    }
+  ],
+  "reviewGateChecklist": [
+    "Evidence link exists and points to generated dry-run output.",
+    "Exact confirmation phrase is present where a build recipe is involved.",
+    "Source hashes and candidate ids match the selected preview.",
+    "Mutation channels remain zero in the generated workbench summary.",
+    "Rollback steps are named before any future writer card is opened.",
+    "Human decision is recorded with accept, revise, promote, or defer through Review Gate."
+  ],
+  "operatorCommands": [
+    {
+      "id": "preview-authority-lane",
+      "label": "Preview Authority Lane",
+      "mutatesState": false
+    },
+    {
+      "id": "simulate-text-dry-run",
+      "label": "Simulate Text Dry-Run",
+      "mutatesState": false
+    },
+    {
+      "id": "copy-review-checklist",
+      "label": "Copy Review Checklist",
+      "mutatesState": false
+    },
+    {
+      "id": "open-review-gate",
+      "label": "Open Review Gate",
+      "mutatesState": false
+    }
+  ],
+  "unityRuntimeContract": {
+    "loaderHint": "Load as proposal-only authority workbench data. Render dry-run lanes and missing authority, but never execute writer commands.",
+    "displaySurfaces": [
+      "review gate console",
+      "operator telemetry dashboard",
+      "builder review console",
+      "node ship authority panels"
+    ],
+    "safeCommands": [
+      "PreviewAuthorityLane",
+      "SimulateTextDryRun",
+      "CopyReviewChecklist",
+      "OpenReviewGate"
+    ],
+    "forbiddenCommands": [
+      "WritePrefab",
+      "SaveScene",
+      "CallService",
+      "ReadToken",
+      "WriteDataset",
+      "PromoteCanon",
+      "PromoteGeneratedAsset"
+    ],
+    "unityGeneratedDataPath": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Data/Generated/phase3b_promotion_workbench_v2_authority_dry_run.json"
+  },
+  "safety": {
+    "repoMutationEnabled": false,
+    "serviceExecutionEnabled": false,
+    "credentialAccessEnabled": false,
+    "credentialFilesRead": 0,
+    "authorizationHeadersSent": 0,
+    "liveServiceCallsMade": 0,
+    "datasetWritesMade": 0,
+    "prefabWritesEnabled": false,
+    "persistentSceneMutationEnabled": false,
+    "vendorAssetMutationEnabled": false,
+    "canonPromotionEnabled": false,
+    "generatedAssetPromotionEnabled": false,
+    "reviewAutoAcceptanceEnabled": false,
+    "writerChannelsEnabled": 0,
+    "unityGeneratedDataCopyOnly": true
+  }
+}

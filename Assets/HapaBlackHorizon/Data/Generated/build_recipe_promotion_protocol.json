@@ -1,0 +1,152 @@
+{
+  "schemaVersion": "0.1.0",
+  "generatedAt": "2026-05-30T22:16:50Z",
+  "protocolId": "build-promotion-protocol-4eae49aac08aaf10",
+  "truthStatus": "verified_validation_proposal",
+  "safeMode": true,
+  "promotionEnabled": false,
+  "requiresHumanConfirmation": true,
+  "confirmationCommand": "ConfirmBuildRecipePromotion",
+  "confirmationPhrase": "CONFIRM HAPA PROMOTION <recipeId> <validatorHash>",
+  "source": {
+    "recipeSetId": "black-horizon-build-recipes-v2-0bdf655f59878f92",
+    "validationReportGeneratedAt": "2026-05-30T22:16:50Z",
+    "validatorVersion": "build-validator.v0",
+    "recipeHash": "5817f072a31edef9",
+    "moduleLibraryHash": "cd307469897dd470"
+  },
+  "summary": {
+    "validRecipes": 3,
+    "reviewEntries": 3,
+    "promotionEnabled": 0,
+    "humanConfirmationRequired": 3,
+    "mutationDisabled": true
+  },
+  "forbiddenUntilConfirmed": [
+    "prefab_writes",
+    "persistent_scene_mutation",
+    "repository_mutation",
+    "service_execution",
+    "credential_access",
+    "asset_import_overwrite"
+  ],
+  "reviewQueue": [
+    {
+      "recipeId": "recipe_hapa_telemetry_picket_awacs_v001",
+      "recipeKind": "ship",
+      "role": "telemetry",
+      "targetNodeId": "hapa-telemetry-node",
+      "status": "awaiting_human_confirmation",
+      "gate": "human_review_required",
+      "gateReason": "Validated preview is review-only. Promotion remains disabled until a human confirms the exact recipe hash and destination.",
+      "eligibleForReview": true,
+      "humanConfirmationRequired": true,
+      "promotionEnabled": false,
+      "validatorHash": "cebdf4f14ac1356b",
+      "sourceCards": [
+        "hapa-ship-card-hapa-telemetry-node"
+      ],
+      "moduleIds": [
+        "ship.scout.oblivion-drone",
+        "sensor.radar.big",
+        "engine.afterburner.small",
+        "panel.console.group",
+        "fx.holo.target"
+      ],
+      "moduleBindings": 5,
+      "moduleInstances": 5,
+      "trianglesLod0Estimate": 19500,
+      "proposedDestination": "Assets/HapaBlackHorizon/Prefabs/GeneratedCandidates/recipe_hapa_telemetry_picket_awacs_v001.prefab",
+      "reviewerRole": "Human canon/build reviewer",
+      "confirmationCommand": "ConfirmBuildRecipePromotion",
+      "confirmationPhrase": "CONFIRM HAPA PROMOTION recipe_hapa_telemetry_picket_awacs_v001 cebdf4f14ac1356b",
+      "requiredEvidence": [
+        "validation report status remains valid",
+        "validator hash matches the selected preview marker",
+        "source card provenance is visible",
+        "proposed destination is under GeneratedCandidates",
+        "dry-run smoke passes with prefab and scene mutation disabled",
+        "human reviewer enters the exact confirmation phrase"
+      ]
+    },
+    {
+      "recipeId": "recipe_horizon_archive_station_keystone_v001",
+      "recipeKind": "station",
+      "role": "archive",
+      "targetNodeId": "hapa-worldbuilding-wiki",
+      "status": "awaiting_human_confirmation",
+      "gate": "human_review_required",
+      "gateReason": "Validated preview is review-only. Promotion remains disabled until a human confirms the exact recipe hash and destination.",
+      "eligibleForReview": true,
+      "humanConfirmationRequired": true,
+      "promotionEnabled": false,
+      "validatorHash": "4a6b5217f27e0aed",
+      "sourceCards": [
+        "hapa-ship-card-hapa-worldbuilding-wiki"
+      ],
+      "moduleIds": [
+        "station.core.ptolemy",
+        "station.module.space-base",
+        "artifact.crystal.keystone",
+        "panel.console.group",
+        "fx.holo.target"
+      ],
+      "moduleBindings": 5,
+      "moduleInstances": 6,
+      "trianglesLod0Estimate": 54500,
+      "proposedDestination": "Assets/HapaBlackHorizon/Prefabs/GeneratedCandidates/recipe_horizon_archive_station_keystone_v001.prefab",
+      "reviewerRole": "Human canon/build reviewer",
+      "confirmationCommand": "ConfirmBuildRecipePromotion",
+      "confirmationPhrase": "CONFIRM HAPA PROMOTION recipe_horizon_archive_station_keystone_v001 4a6b5217f27e0aed",
+      "requiredEvidence": [
+        "validation report status remains valid",
+        "validator hash matches the selected preview marker",
+        "source card provenance is visible",
+        "proposed destination is under GeneratedCandidates",
+        "dry-run smoke passes with prefab and scene mutation disabled",
+        "human reviewer enters the exact confirmation phrase"
+      ]
+    },
+    {
+      "recipeId": "recipe_hapa_anvil_utility_forge_runner_v001",
+      "recipeKind": "ship",
+      "role": "utility",
+      "targetNodeId": "hapa-anvil-node",
+      "status": "awaiting_human_confirmation",
+      "gate": "human_review_required",
+      "gateReason": "Validated preview is review-only. Promotion remains disabled until a human confirms the exact recipe hash and destination.",
+      "eligibleForReview": true,
+      "humanConfirmationRequired": true,
+      "promotionEnabled": false,
+      "validatorHash": "33f58a3bf69d47a0",
+      "sourceCards": [
+        "hapa-ship-card-hapa-anvil-node"
+      ],
+      "moduleIds": [
+        "ship.runner.akorn",
+        "engine.afterburner.small",
+        "weapon.big-canon",
+        "weapon.big-canon",
+        "interior.command-center",
+        "panel.console.group",
+        "fx.holo.target"
+      ],
+      "moduleBindings": 7,
+      "moduleInstances": 7,
+      "trianglesLod0Estimate": 49000,
+      "proposedDestination": "Assets/HapaBlackHorizon/Prefabs/GeneratedCandidates/recipe_hapa_anvil_utility_forge_runner_v001.prefab",
+      "reviewerRole": "Human canon/build reviewer",
+      "confirmationCommand": "ConfirmBuildRecipePromotion",
+      "confirmationPhrase": "CONFIRM HAPA PROMOTION recipe_hapa_anvil_utility_forge_runner_v001 33f58a3bf69d47a0",
+      "requiredEvidence": [
+        "validation report status remains valid",
+        "validator hash matches the selected preview marker",
+        "source card provenance is visible",
+        "proposed destination is under GeneratedCandidates",
+        "dry-run smoke passes with prefab and scene mutation disabled",
+        "human reviewer enters the exact confirmation phrase"
+      ]
+    }
+  ],
+  "mvpAction": "Render review-only preview metadata and require explicit human confirmation before any promotion implementation is allowed."
+}

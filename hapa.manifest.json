@@ -1,0 +1,120 @@
+{
+  "schemaVersion": "hapa.node.manifest.v0.1",
+  "nodeId": "hapa-space",
+  "displayName": "Hapa Black Horizon Fleet MVP",
+  "nodeType": "Unity/Simulation",
+  "status": "active_prototype",
+  "owner": "Calder Wong",
+  "repoPath": "$HAPA_SPACE_ROOT",
+  "coordination": {
+    "overwatchProjectId": "hapa-black-horizon-mvp",
+    "boardUrl": "http://127.0.0.1:5181/",
+    "phoneDeckUrl": "http://127.0.0.1:5192/",
+    "compilerWorkspace": "$HAPA_COMPILER_WORKSPACE"
+  },
+  "unity": {
+    "version": "6000.4.9f1",
+    "versionFile": "ProjectSettings/ProjectVersion.txt",
+    "renderPipeline": "Universal Render Pipeline 17.4.0",
+    "packageManifest": "Packages/manifest.json",
+    "primaryScene": "Assets/HapaBlackHorizon/Scenes/HapaBlackHorizonFleetMVP.unity",
+    "launchMenu": "Hapa > Black Horizon > Launch MVP Demo",
+    "smokeExecuteMethod": "HapaBlackHorizon.EditorVerification.HapaBlackHorizonBatchVerifier.RunRedGreenSceneWiring"
+  },
+  "sourceTruth": {
+    "runtimeScripts": "Assets/HapaBlackHorizon/Scripts/Runtime",
+    "inputScripts": "Assets/HapaBlackHorizon/Scripts/Input",
+    "demoScripts": "Assets/HapaBlackHorizon/Scripts/Demo",
+    "editorVerificationScripts": "Assets/HapaBlackHorizon/Scripts/Editor",
+    "operatorLaunchScript": "scripts/operator_alpha_launch.py",
+    "generatedData": "Assets/HapaBlackHorizon/Data/Generated",
+    "generatedSchemas": "Assets/HapaBlackHorizon/Data/Schemas",
+    "vendorKit": "Assets/Creepy_Cat/3D Scifi Kit Vol 3",
+    "publicationBoundary": "docs/PUBLICATION_BOUNDARY.md"
+  },
+  "launchCommands": [
+    {
+      "id": "operator-alpha-check",
+      "label": "Operator Alpha one-command check",
+      "command": "python3 $HAPA_SPACE_ROOT/scripts/operator_alpha_launch.py"
+    },
+    {
+      "id": "operator-alpha-launch",
+      "label": "Operator Alpha one-command launch",
+      "command": "python3 $HAPA_SPACE_ROOT/scripts/operator_alpha_launch.py --start-services --open-unity"
+    },
+    {
+      "id": "open-unity-project",
+      "label": "Open Unity project",
+      "command": "/Applications/Unity/Hub/Editor/6000.4.9f1/Unity.app/Contents/MacOS/Unity -projectPath $HAPA_SPACE_ROOT"
+    },
+    {
+      "id": "editor-menu-launch",
+      "label": "Unity editor menu",
+      "command": "Hapa > Black Horizon > Launch MVP Demo"
+    }
+  ],
+  "testCommands": [
+    {
+      "id": "unity-batch-smoke",
+      "label": "Unity batch smoke",
+      "command": "/Applications/Unity/Hub/Editor/6000.4.9f1/Unity.app/Contents/MacOS/Unity -batchmode -projectPath $HAPA_SPACE_ROOT -executeMethod HapaBlackHorizon.EditorVerification.HapaBlackHorizonBatchVerifier.RunRedGreenSceneWiring -logFile /tmp/hapa_black_horizon_unity_batch.log",
+      "report": "/tmp/hapa_red_green_scene_wiring_report.json"
+    },
+    {
+      "id": "generated-data-hub-check",
+      "label": "Generated data hub check",
+      "workingDirectory": "$HAPA_COMPILER_WORKSPACE",
+      "command": "python3 hapa-fleet-compiler/generate_unity_generated_data_hub.py --check"
+    },
+    {
+      "id": "operator-telemetry-check",
+      "label": "Operator telemetry check",
+      "workingDirectory": "$HAPA_COMPILER_WORKSPACE",
+      "command": "python3 hapa-fleet-compiler/generate_operator_telemetry_dashboard_v1.py --check"
+    },
+    {
+      "id": "overwatch-board-smoke",
+      "label": "Overwatch board smoke",
+      "workingDirectory": "$HAPA_COMPILER_WORKSPACE",
+      "command": "node hapa-overwatch-kanban/bin/overwatch-kanban.mjs smoke hapa-black-horizon-mvp"
+    }
+  ],
+  "publication": {
+    "sourceBoundary": "source_code_docs_schemas_sanitized_generated_contracts",
+    "companionBoundary": "$HAPA_VAULT_ROOT/hapa-space",
+    "ignoredHeavyOrPrivateRoots": [
+      "Assets/Creepy_Cat",
+      "Assets/Screenshots"
+    ],
+    "pathTokens": [
+      "$HAPA_SPACE_ROOT",
+      "$HAPA_COMPILER_WORKSPACE",
+      "$HAPA_OVERWATCH_KANBAN_ROOT",
+      "$HAPA_DESKTOP_ROOT",
+      "$HAPA_VAULT_ROOT",
+      "$CODEX_HOME"
+    ]
+  },
+  "authority": {
+    "humanGrant": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
+    "permittedWhenScoped": [
+      "credential_access",
+      "live_service_calls",
+      "dataset_writes",
+      "unity_prefab_writes",
+      "unity_persistent_scene_writes",
+      "canon_promotion",
+      "generated_asset_promotion"
+    ],
+    "standingConstraints": [
+      "keep secrets out of logs, artifacts, docs, frontend state, and screenshots",
+      "prefer read-only probes before writes",
+      "record Overwatch evidence",
+      "preserve rollback notes",
+      "avoid destructive cleanup or paid external actions unless separately requested",
+      "verify before completion"
+    ]
+  },
+  "updatedAt": "2026-06-02T05:37:56Z"
+}

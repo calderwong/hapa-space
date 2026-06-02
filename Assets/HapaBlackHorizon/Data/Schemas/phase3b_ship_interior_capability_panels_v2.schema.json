@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.phase3b.ship_interior_capability_panels_v2.v0.1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "contractId",
+    "truthStatus",
+    "summary",
+    "truthLanes",
+    "coreFleetInteriorContracts",
+    "proposedExpansionInteriorPreview",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.phase3b.ship_interior_capability_panels_v2.v0.1"
+    },
+    "generatedAt": {
+      "type": "string"
+    },
+    "contractId": {
+      "const": "phase3b-ship-interior-capability-panels-v2"
+    },
+    "truthStatus": {
+      "const": "generated_proposal"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "truthLanes": {
+      "type": "array"
+    },
+    "coreFleetInteriorContracts": {
+      "type": "array"
+    },
+    "proposedExpansionInteriorPreview": {
+      "type": "array"
+    },
+    "unityRuntimeContract": {
+      "type": "object"
+    },
+    "safety": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,209 @@
+{
+  "schemaVersion": "hapa.black_horizon.playable_match_loop_v3.v0.1",
+  "generatedAt": "2026-05-31T07:11:03Z",
+  "loopId": "phase4-playable-match-loop-v3-4bb8d4e105bb8f26",
+  "truthStatus": "proposal_playable_unity_contract",
+  "source": {
+    "producer": "hapa-fleet-compiler/generate_phase4_playable_match_loop_v3.py",
+    "matchLoopV2Path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/black_horizon_match_loop_v2_playability.json",
+    "matchLoopV2Hash": "f54ec7a85d77fba2397b5320413cce95f2ab8fcd7249c178ec427a6525b41162",
+    "gameMatchLayerPath": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/game_match_layer.json",
+    "gameMatchLayerHash": "3e065709cf607fb7e907da47c6261dc17cd8c08b8fcad960009f4fb82dcd3be5",
+    "orbitClockPath": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/orbit_epic_clock.json",
+    "orbitClockHash": "22189a3540d33fd1bc986663b89cced4a4bf9da1baee8b5d235e76232116472d",
+    "overwatchEventCount": 901
+  },
+  "safety": {
+    "proposalOnly": true,
+    "matchStateOnly": true,
+    "reviewPaused": true,
+    "canonArtifactOwnershipMutation": false,
+    "canonFleetMutation": false,
+    "repositoryMutation": false,
+    "serviceExecution": false,
+    "credentialAccess": false,
+    "unitySceneMutation": false,
+    "prefabWrites": false,
+    "generatedAssetPromotion": false,
+    "winLossAuthority": false
+  },
+  "summary": {
+    "choiceCount": 3,
+    "visibleChoiceTarget": 3,
+    "resourceFeedbackTarget": 18,
+    "orbitFeedbackTarget": 3,
+    "startPhaseDegrees": 64.29,
+    "reviewPauseState": "pause_after_any_choice",
+    "unityController": "PlayableMatchLoopV3Controller"
+  },
+  "choices": [
+    {
+      "id": "proposal_artifact_truth_scan_001",
+      "title": "Telemetry truth scan of the alien artifact",
+      "kind": "artifact_claim",
+      "sourceCardIds": [
+        "hapa-ship-card-hapa-telemetry-node",
+        "hapa-ship-card-hapa-janus-world-node"
+      ],
+      "sourceCardLabels": [
+        "hapa-telemetry-node",
+        "hapa-janus-world-node"
+      ],
+      "resourceDelta": {
+        "compute": -2,
+        "storage": -1,
+        "time": -3,
+        "love": -1,
+        "truth": -5,
+        "conviction": -2
+      },
+      "artifactPressureDelta": 4,
+      "orbitPhaseDeltaDegrees": 14,
+      "previewOrbitPhaseDegrees": 78.29,
+      "feedbackLabel": "Telemetry truth scan of the alien artifact: orbit +14 deg, artifact pressure +4, resources visible.",
+      "visual": {
+        "caseColor": "#5EE9FF",
+        "resourceColors": {
+          "compute": "#5EE9FF",
+          "storage": "#F2C14E",
+          "time": "#8BD7FF",
+          "love": "#FF71C8",
+          "truth": "#5EF3C8",
+          "conviction": "#FF9A4E"
+        },
+        "orbitArcRadius": 7.5,
+        "cardLane": 0
+      },
+      "safety": {
+        "proposalOnly": true,
+        "reviewPausedAfterChoice": true,
+        "canonArtifactOwnershipMutation": false,
+        "canonFleetMutation": false,
+        "winLossAuthority": false
+      }
+    },
+    {
+      "id": "proposal_card_merge_recipe_review_001",
+      "title": "Merge validated ship cards into a review-only build proposal",
+      "kind": "card_merge",
+      "sourceCardIds": [
+        "hapa-ship-card-hapa-telemetry-node",
+        "hapa-ship-card-hapa-worldbuilding-wiki"
+      ],
+      "sourceCardLabels": [
+        "hapa-telemetry-node",
+        "Hapa Worldbuilding Wiki"
+      ],
+      "resourceDelta": {
+        "compute": -4,
+        "storage": -2,
+        "time": -2,
+        "love": -1,
+        "truth": -4,
+        "conviction": -3
+      },
+      "artifactPressureDelta": 6,
+      "orbitPhaseDeltaDegrees": 20,
+      "previewOrbitPhaseDegrees": 84.29,
+      "feedbackLabel": "Merge validated ship cards into a review-only build proposal: orbit +20 deg, artifact pressure +6, resources visible.",
+      "visual": {
+        "caseColor": "#C061FF",
+        "resourceColors": {
+          "compute": "#5EE9FF",
+          "storage": "#F2C14E",
+          "time": "#8BD7FF",
+          "love": "#FF71C8",
+          "truth": "#5EF3C8",
+          "conviction": "#FF9A4E"
+        },
+        "orbitArcRadius": 8.85,
+        "cardLane": 1
+      },
+      "safety": {
+        "proposalOnly": true,
+        "reviewPausedAfterChoice": true,
+        "canonArtifactOwnershipMutation": false,
+        "canonFleetMutation": false,
+        "winLossAuthority": false
+      }
+    },
+    {
+      "id": "proposal_orbit_resource_dashboard_001",
+      "title": "Orbit resource dashboard for second-screen strategy view",
+      "kind": "resource_dashboard",
+      "sourceCardIds": [
+        "hapa-ship-card-hapa-janus-world-node",
+        "hapa-ship-card-hapa-telemetry-node"
+      ],
+      "sourceCardLabels": [
+        "hapa-janus-world-node",
+        "hapa-telemetry-node"
+      ],
+      "resourceDelta": {
+        "compute": -1,
+        "storage": -1,
+        "time": -2,
+        "love": -2,
+        "truth": -3,
+        "conviction": -1
+      },
+      "artifactPressureDelta": 4,
+      "orbitPhaseDeltaDegrees": 22,
+      "previewOrbitPhaseDegrees": 86.29,
+      "feedbackLabel": "Orbit resource dashboard for second-screen strategy view: orbit +22 deg, artifact pressure +4, resources visible.",
+      "visual": {
+        "caseColor": "#F2C14E",
+        "resourceColors": {
+          "compute": "#5EE9FF",
+          "storage": "#F2C14E",
+          "time": "#8BD7FF",
+          "love": "#FF71C8",
+          "truth": "#5EF3C8",
+          "conviction": "#FF9A4E"
+        },
+        "orbitArcRadius": 10.2,
+        "cardLane": 2
+      },
+      "safety": {
+        "proposalOnly": true,
+        "reviewPausedAfterChoice": true,
+        "canonArtifactOwnershipMutation": false,
+        "canonFleetMutation": false,
+        "winLossAuthority": false
+      }
+    }
+  ],
+  "unityRuntimeContract": {
+    "controllerScript": "Assets/HapaBlackHorizon/Scripts/Runtime/PlayableMatchLoopV3Controller.cs",
+    "generatedDataPath": "Assets/HapaBlackHorizon/Data/Generated/phase4_playable_match_loop_v3.json",
+    "surfaceName": "BH_PlayableMatchLoopV3_Surface",
+    "visibleElements": [
+      "three floating proposal cards",
+      "six resource bars per choice",
+      "one orbit arc per choice",
+      "artifact-pressure pulse label",
+      "review-paused state label"
+    ],
+    "acceptedWrites": [
+      "runtime_ephemeral_visuals"
+    ],
+    "forbiddenWrites": [
+      "canon_artifact_owner",
+      "fleet_manifest",
+      "unity_scene_file",
+      "unity_prefab",
+      "repository",
+      "service",
+      "credential"
+    ]
+  },
+  "acceptanceProof": {
+    "threeChoices": true,
+    "visibleOrbitFeedback": true,
+    "visibleResourceFeedback": true,
+    "proposalOnly": true,
+    "reviewPaused": true,
+    "canonArtifactOwnershipMutationDisabled": true,
+    "canonFleetMutationDisabled": true
+  }
+}

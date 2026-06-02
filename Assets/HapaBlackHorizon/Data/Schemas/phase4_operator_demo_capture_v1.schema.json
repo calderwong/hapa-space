@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.phase4_operator_demo_capture.v0.1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "captureId",
+    "truthStatus",
+    "source",
+    "summary",
+    "route",
+    "captureChecklist",
+    "phoneProof",
+    "boardProof",
+    "authorityBoundary",
+    "privacyAndSafety",
+    "acceptance",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.phase4_operator_demo_capture.v0.1"
+    },
+    "truthStatus": {
+      "const": "operator_demo_capture_route"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "route": {
+      "type": "object"
+    },
+    "captureChecklist": {
+      "type": "array",
+      "minItems": 7
+    },
+    "privacyAndSafety": {
+      "type": "object"
+    },
+    "acceptance": {
+      "type": "object"
+    },
+    "safety": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

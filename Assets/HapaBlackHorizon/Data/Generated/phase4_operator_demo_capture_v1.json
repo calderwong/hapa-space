@@ -1,0 +1,464 @@
+{
+  "schemaVersion": "hapa.black_horizon.phase4_operator_demo_capture.v0.1",
+  "generatedAt": "2026-05-31T05:18:56Z",
+  "captureId": "phase4-operator-demo-capture-v1-0bc47a7765f0c141",
+  "truthStatus": "operator_demo_capture_route",
+  "source": {
+    "producer": "hapa-fleet-compiler/generate_phase4_operator_demo_capture_v1.py",
+    "sourceAnchors": [
+      {
+        "id": "phase4_post_mortem",
+        "label": "Phase 4 post-mortem and backlog refill",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4_POST_MORTEM_AND_BACKLOG_REFILL_2026-05-31.md",
+        "use": "Operator Proof phase definition and accepted next-priority framing.",
+        "exists": true,
+        "sha256": "8fbaa9434ff58c052ca8d0b5de9aaa8e6eebb12250826cd73f9225cd1696754a",
+        "truthStatus": "source_anchor_verified"
+      },
+      {
+        "id": "demo_route_visual_qa_v2",
+        "label": "Demo route visual QA v2",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE3B_DEMO_ROUTE_VISUAL_QA_V2_REPORT.md",
+        "use": "Existing six-step route and known UnitySkills screenshot limitation.",
+        "exists": true,
+        "sha256": "be73c810409a663347d5ebde2d31e7f2b13134d32aa6c5256e17f2fecf33c1fa",
+        "truthStatus": "source_anchor_verified"
+      },
+      {
+        "id": "cross_device_replay",
+        "label": "Cross-device replay capture protocol",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE3B_CROSS_DEVICE_REPLAY_CAPTURE_PROTOCOL_REPORT.md",
+        "use": "Phone/bridge/capture proof and human artifact gate language.",
+        "exists": true,
+        "sha256": "66556621fd8317d958d987037541d489e9741ef47b7cf30b892781030e976881",
+        "truthStatus": "source_anchor_verified"
+      },
+      {
+        "id": "phone_controls",
+        "label": "Phone control wiring fix",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHONE_CONTROL_WIRING_FIX_REPORT.md",
+        "use": "Target-aware Focus, Interior, Exit, unsupported-command rejection proof.",
+        "exists": true,
+        "sha256": "f51345891ae9eece67da9796410c50ad1050e8daac95cc1ab979d6892e6f4f4c",
+        "truthStatus": "source_anchor_verified"
+      },
+      {
+        "id": "operator_onboarding",
+        "label": "Operator onboarding content pack v2",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/OPERATOR_ONBOARDING_CONTENT_PACK_V2_REPORT.md",
+        "use": "Human-facing storyboard, capture prompts, and truth-lane language.",
+        "exists": true,
+        "sha256": "31fdb267b654638217ca85e289af27076fcda302bc8055f7344fd200c50348a6",
+        "truthStatus": "source_anchor_verified"
+      },
+      {
+        "id": "review_workbench",
+        "label": "Phase 4 review burn-down decision workbench",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4_REVIEW_BURN_DOWN_DECISION_WORKBENCH_REPORT.md",
+        "use": "Board review, note starters, evidence links, and read-only Gate handoff proof.",
+        "exists": true,
+        "sha256": "ab2f8eb80378e7e270bd64c200191389e390cc6ce571fe8bf60f51268ee4f950",
+        "truthStatus": "source_anchor_verified"
+      },
+      {
+        "id": "authority_ledger",
+        "label": "Phase 4B authority operation ledger",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4B_AUTHORITY_OPERATION_LEDGER_REPORT.md",
+        "use": "Dry-run/live/promotion ledger fields and secret redaction posture.",
+        "exists": true,
+        "sha256": "f55063fd31ed0d7a388a9976cb1222f050673e700ca8eb2c9c5eb0e2777e193a",
+        "truthStatus": "source_anchor_verified"
+      },
+      {
+        "id": "human_authorization",
+        "label": "Human authorization grant",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
+        "use": "Scoped authority grant and required audit/secret/rollback constraints.",
+        "exists": true,
+        "sha256": "569c076feb7634edfdde8e2b5bd51a8f4bdcec4382eab00a09f3cd104d59c325",
+        "truthStatus": "source_anchor_verified"
+      },
+      {
+        "id": "operator_telemetry",
+        "label": "Operator telemetry dashboard v1",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/OPERATOR_TELEMETRY_DASHBOARD_V1_REPORT.md",
+        "use": "Current board/runtime/phone/generated-data telemetry summary.",
+        "exists": true,
+        "sha256": "0dc5c8876927a60af4a7e8efc437ed536ee84db559eca5ebb09e2840f84c6f28",
+        "truthStatus": "source_anchor_verified"
+      }
+    ],
+    "boardSnapshot": {
+      "eventCount": 861,
+      "taskCount": 111,
+      "columnCounts": {
+        "backlog": 21,
+        "done": 83,
+        "ready": 4,
+        "review": 3
+      },
+      "reviewCount": 3,
+      "readyCount": 4,
+      "backlogCount": 21,
+      "blockedCount": 0,
+      "doneCount": 83,
+      "reviewDecisionCount": 72,
+      "latestEvent": {
+        "id": "evt_1780204729478_e4b98f04",
+        "project_id": "hapa-black-horizon-mvp",
+        "ts": "2026-05-31T05:18:49.477Z",
+        "actor": "Overwatch",
+        "type": "task_moved",
+        "task_id": "phase4-operator-demo-capture-v1",
+        "parent_event_id": null,
+        "visibility": "project",
+        "protocol": {
+          "truthStatus": "verified_event",
+          "recordOwner": "hapa-overwatch-kanban",
+          "source": "operator_entry"
+        },
+        "links": [],
+        "payload": {
+          "to": "review"
+        },
+        "sequence": 861
+      }
+    }
+  },
+  "summary": {
+    "routeBeatCount": 8,
+    "requiredBeatCoverageCount": 7,
+    "requiredBeatCount": 7,
+    "checklistItemCount": 8,
+    "sourceAnchorCount": 9,
+    "verifiedSourceAnchorCount": 9,
+    "boardEvents": 861,
+    "boardTasks": 111,
+    "boardReady": 4,
+    "boardReview": 3,
+    "boardBacklog": 21,
+    "forbiddenClaimCount": 0,
+    "readyForOperatorCapture": true
+  },
+  "route": {
+    "id": "black-horizon-phase4-operator-demo-route-v1",
+    "title": "Black Horizon Phase 4 Operator Demo Capture Route",
+    "goal": "Record a human-safe walkthrough of the Unity fleet, phone second screen, board review, and authority dry-run loop.",
+    "routeBeats": [
+      {
+        "id": "fleet-overview",
+        "order": 1,
+        "title": "Fleet Overview",
+        "truthLane": "runtime_verified",
+        "exactView": "Unity Play Mode / Black Horizon fleet table wide view.",
+        "operatorAction": "Start on the full board: two black holes, two stations, artifact, orbit lanes, epic clock, and ten node ships visible.",
+        "expectedProof": "The viewer can see the canon table, all fleet ships are spawned, and labels are readable enough to orient without opening a terminal.",
+        "failureFallback": "Use the latest full-smoke JSON and the generated data hub instead of claiming fresh visual proof.",
+        "narration": "This is the Hapa ecosystem rendered as a fleet orbiting the Black Horizon conflict clock.",
+        "noGo": "Do not call this a finished game scene; label it as runtime prototype proof."
+      },
+      {
+        "id": "focus-selected-ship",
+        "order": 2,
+        "title": "Focus Selected Ship",
+        "truthLane": "runtime_verified",
+        "exactView": "Unity Play Mode / selected node Focus camera, preferably telemetry or dev proto.",
+        "operatorAction": "Select one ship, trigger Focus, and hold on the node card long enough for repo identity, class, stat profile, and provenance to read.",
+        "expectedProof": "Selected ship is centered, giant overlapping labels are avoided, and node card stats/provenance are visible.",
+        "failureFallback": "Switch to the board report and identify the known focus/interior polish follow-up before continuing.",
+        "narration": "A repository becomes a ship: its purpose, size, maintenance pressure, and dependencies become readable game properties.",
+        "noGo": "Do not show broken Focus framing without naming it as a known visual QA gap."
+      },
+      {
+        "id": "enter-interior",
+        "order": 3,
+        "title": "Enter Interior",
+        "truthLane": "runtime_verified",
+        "exactView": "Unity Play Mode / Interior mode after desktop or phone Interior command.",
+        "operatorAction": "Enter the selected ship, look at room wayfinding markers, deck boundary, gravity behavior, panels, sockets, and readable cockpit surfaces.",
+        "expectedProof": "Interior is walkable enough to explain workflow-as-room, with no oversized telemetry text covering the whole frame.",
+        "failureFallback": "Use runtime interior cockpit contract screenshots/report copy and mark live interior capture as needs polish.",
+        "narration": "Node capabilities become rooms and control panels; work can be staged inside the ship instead of inside a spreadsheet.",
+        "noGo": "Do not claim final navigation, collision, lighting, or art quality."
+      },
+      {
+        "id": "node-duty-proof",
+        "order": 4,
+        "title": "Node Duty Proof",
+        "truthLane": "runtime_verified",
+        "exactView": "Unity Play Mode / selected node telemetry surface or room panel after PlayNodeDutyCard.",
+        "operatorAction": "Play one safe duty card such as repo-status-check or Telemetry Patrol and show result provenance on the node surface.",
+        "expectedProof": "The duty result is read-only, timestamped or source-labeled, and visibly attached to the selected node.",
+        "failureFallback": "Show generated node_runtime_state.json or operator telemetry dashboard instead of implying a live duty ran.",
+        "narration": "Crew duties are the bridge between real Hapa maintenance and replayable in-world action.",
+        "noGo": "Do not imply repo mutation, service execution, or credential access occurred during the demo duty."
+      },
+      {
+        "id": "phone-second-screen",
+        "order": 5,
+        "title": "Phone Second Screen",
+        "truthLane": "runtime_verified",
+        "exactView": "Phone browser at http://127.0.0.1:5192 or LAN QR/session view, plus Unity acknowledgement surface.",
+        "operatorAction": "Show QR/session pairing, phone deck load, Focus, Interior, Exit, orientation/motion state, and one safe card command.",
+        "expectedProof": "Phone commands are target-aware, unsupported commands reject visibly, and motion/orientation data remains bounded and non-authoritative.",
+        "failureFallback": "Use local simulator proof and keep full physical-device acceptance unclaimed unless human phone artifacts are attached.",
+        "narration": "The phone is both a controller and a Hapa card deck, but it still routes through safe, inspectable command envelopes.",
+        "noGo": "Do not show private notifications, browser profiles, personal tabs, or sensor prompts with sensitive context."
+      },
+      {
+        "id": "board-review",
+        "order": 6,
+        "title": "Board Review",
+        "truthLane": "runtime_verified",
+        "exactView": "Overwatch board at http://127.0.0.1:5181, Gate Console and Review Decision form.",
+        "operatorAction": "Open the board, show evidence-linked cards, ready/review counts, note starters, and the read-only handoff into human Review Gate decisions.",
+        "expectedProof": "The viewer sees the board as the source of work state, evidence, and human decision flow.",
+        "failureFallback": "Use board smoke JSON and the review workbench report if the UI is unavailable.",
+        "narration": "The game loop does not bypass project management; it makes work state visible and replayable.",
+        "noGo": "Do not execute review decisions unless the human explicitly asks during the recording."
+      },
+      {
+        "id": "authority-dry-run",
+        "order": 7,
+        "title": "Authority Dry-Run",
+        "truthLane": "future_authority",
+        "exactView": "Generated authority ledger/report, promotion workbench, or in-scene authority status surface.",
+        "operatorAction": "Show a text-only dry-run operation with grant id, target, mode, expected evidence, rollback note, and redaction posture.",
+        "expectedProof": "Credential access, live calls, dataset writes, prefab/scene writes, canon promotion, and generated asset promotion are shown as scoped authority operations requiring evidence.",
+        "failureFallback": "Use the generated authority ledger report and state that no live privileged operation was demonstrated in this capture.",
+        "narration": "Authority can be granted without becoming invisible; privileged actions get an operation id, evidence, and rollback trail.",
+        "noGo": "Do not display credentials, tokens, private terminals, raw request headers, or unreviewed success claims."
+      },
+      {
+        "id": "closing-promise",
+        "order": 8,
+        "title": "Closing Fleet Promise",
+        "truthLane": "lore_frame",
+        "exactView": "Return to Unity fleet overview with board or phone visible as supporting surface.",
+        "operatorAction": "Close by reconnecting repositories, ships, crew duties, cards, phone deck, board review, and controlled promotion.",
+        "expectedProof": "The viewer can repeat the MVP thesis in one sentence: Hapa nodes become ships, work becomes duties, and review decides what becomes real.",
+        "failureFallback": "End on the generated capture checklist and identify the next P4 card instead of forcing a weak visual close.",
+        "narration": "This is the prototype shape: a project management system you can walk through, play, review, and improve from inside the world.",
+        "noGo": "Do not promise production readiness, canon finality, or multiplayer readiness."
+      }
+    ],
+    "requiredBeatIds": [
+      "authority-dry-run",
+      "board-review",
+      "enter-interior",
+      "fleet-overview",
+      "focus-selected-ship",
+      "node-duty-proof",
+      "phone-second-screen"
+    ],
+    "requiredCoverage": [
+      "authority-dry-run",
+      "board-review",
+      "enter-interior",
+      "fleet-overview",
+      "focus-selected-ship",
+      "node-duty-proof",
+      "phone-second-screen"
+    ]
+  },
+  "captureChecklist": [
+    {
+      "id": "capture-01-fleet-overview",
+      "routeBeatId": "fleet-overview",
+      "exactView": "Unity Play Mode / Black Horizon fleet table wide view.",
+      "expectedProof": "The viewer can see the canon table, all fleet ships are spawned, and labels are readable enough to orient without opening a terminal.",
+      "failureFallback": "Use the latest full-smoke JSON and the generated data hub instead of claiming fresh visual proof.",
+      "captureType": "clip",
+      "minimumHoldSeconds": 5,
+      "evidenceNote": "Name source anchor or smoke report before moving past Fleet Overview."
+    },
+    {
+      "id": "capture-02-focus-selected-ship",
+      "routeBeatId": "focus-selected-ship",
+      "exactView": "Unity Play Mode / selected node Focus camera, preferably telemetry or dev proto.",
+      "expectedProof": "Selected ship is centered, giant overlapping labels are avoided, and node card stats/provenance are visible.",
+      "failureFallback": "Switch to the board report and identify the known focus/interior polish follow-up before continuing.",
+      "captureType": "clip",
+      "minimumHoldSeconds": 8,
+      "evidenceNote": "Name source anchor or smoke report before moving past Focus Selected Ship."
+    },
+    {
+      "id": "capture-03-enter-interior",
+      "routeBeatId": "enter-interior",
+      "exactView": "Unity Play Mode / Interior mode after desktop or phone Interior command.",
+      "expectedProof": "Interior is walkable enough to explain workflow-as-room, with no oversized telemetry text covering the whole frame.",
+      "failureFallback": "Use runtime interior cockpit contract screenshots/report copy and mark live interior capture as needs polish.",
+      "captureType": "clip",
+      "minimumHoldSeconds": 8,
+      "evidenceNote": "Name source anchor or smoke report before moving past Enter Interior."
+    },
+    {
+      "id": "capture-04-node-duty-proof",
+      "routeBeatId": "node-duty-proof",
+      "exactView": "Unity Play Mode / selected node telemetry surface or room panel after PlayNodeDutyCard.",
+      "expectedProof": "The duty result is read-only, timestamped or source-labeled, and visibly attached to the selected node.",
+      "failureFallback": "Show generated node_runtime_state.json or operator telemetry dashboard instead of implying a live duty ran.",
+      "captureType": "clip",
+      "minimumHoldSeconds": 5,
+      "evidenceNote": "Name source anchor or smoke report before moving past Node Duty Proof."
+    },
+    {
+      "id": "capture-05-phone-second-screen",
+      "routeBeatId": "phone-second-screen",
+      "exactView": "Phone browser at http://127.0.0.1:5192 or LAN QR/session view, plus Unity acknowledgement surface.",
+      "expectedProof": "Phone commands are target-aware, unsupported commands reject visibly, and motion/orientation data remains bounded and non-authoritative.",
+      "failureFallback": "Use local simulator proof and keep full physical-device acceptance unclaimed unless human phone artifacts are attached.",
+      "captureType": "clip",
+      "minimumHoldSeconds": 8,
+      "evidenceNote": "Name source anchor or smoke report before moving past Phone Second Screen."
+    },
+    {
+      "id": "capture-06-board-review",
+      "routeBeatId": "board-review",
+      "exactView": "Overwatch board at http://127.0.0.1:5181, Gate Console and Review Decision form.",
+      "expectedProof": "The viewer sees the board as the source of work state, evidence, and human decision flow.",
+      "failureFallback": "Use board smoke JSON and the review workbench report if the UI is unavailable.",
+      "captureType": "screen-recording-or-still",
+      "minimumHoldSeconds": 5,
+      "evidenceNote": "Name source anchor or smoke report before moving past Board Review."
+    },
+    {
+      "id": "capture-07-authority-dry-run",
+      "routeBeatId": "authority-dry-run",
+      "exactView": "Generated authority ledger/report, promotion workbench, or in-scene authority status surface.",
+      "expectedProof": "Credential access, live calls, dataset writes, prefab/scene writes, canon promotion, and generated asset promotion are shown as scoped authority operations requiring evidence.",
+      "failureFallback": "Use the generated authority ledger report and state that no live privileged operation was demonstrated in this capture.",
+      "captureType": "screen-recording-or-still",
+      "minimumHoldSeconds": 5,
+      "evidenceNote": "Name source anchor or smoke report before moving past Authority Dry-Run."
+    },
+    {
+      "id": "capture-08-closing-promise",
+      "routeBeatId": "closing-promise",
+      "exactView": "Return to Unity fleet overview with board or phone visible as supporting surface.",
+      "expectedProof": "The viewer can repeat the MVP thesis in one sentence: Hapa nodes become ships, work becomes duties, and review decides what becomes real.",
+      "failureFallback": "End on the generated capture checklist and identify the next P4 card instead of forcing a weak visual close.",
+      "captureType": "clip",
+      "minimumHoldSeconds": 5,
+      "evidenceNote": "Name source anchor or smoke report before moving past Closing Fleet Promise."
+    }
+  ],
+  "phoneProof": {
+    "bridgeUrl": "http://127.0.0.1:5192/",
+    "expectedSurfaces": [
+      "pairing QR",
+      "session code",
+      "phone deck",
+      "safe command status",
+      "orientation/motion state"
+    ],
+    "acceptedCommandsToShow": [
+      "FocusSelectedShip",
+      "Interior",
+      "Exit",
+      "PlayNodeDutyCard",
+      "MotionFocus"
+    ],
+    "humanPhysicalDeviceArtifactsRequiredForFullAcceptance": true
+  },
+  "boardProof": {
+    "boardUrl": "http://127.0.0.1:5181/",
+    "expectedSurfaces": [
+      "Gate Console",
+      "Review Decision selector",
+      "ready/review/backlog counts",
+      "evidence links",
+      "note starter"
+    ],
+    "snapshot": {
+      "eventCount": 861,
+      "taskCount": 111,
+      "columnCounts": {
+        "backlog": 21,
+        "done": 83,
+        "ready": 4,
+        "review": 3
+      },
+      "reviewCount": 3,
+      "readyCount": 4,
+      "backlogCount": 21,
+      "blockedCount": 0,
+      "doneCount": 83,
+      "reviewDecisionCount": 72,
+      "latestEvent": {
+        "id": "evt_1780204729478_e4b98f04",
+        "project_id": "hapa-black-horizon-mvp",
+        "ts": "2026-05-31T05:18:49.477Z",
+        "actor": "Overwatch",
+        "type": "task_moved",
+        "task_id": "phase4-operator-demo-capture-v1",
+        "parent_event_id": null,
+        "visibility": "project",
+        "protocol": {
+          "truthStatus": "verified_event",
+          "recordOwner": "hapa-overwatch-kanban",
+          "source": "operator_entry"
+        },
+        "links": [],
+        "payload": {
+          "to": "review"
+        },
+        "sequence": 861
+      }
+    }
+  },
+  "authorityBoundary": {
+    "humanGrantRecorded": true,
+    "captureDemonstrates": "dry-run and evidence posture unless a separately scoped live operation is recorded with redacted evidence",
+    "neverShow": [
+      "credentials",
+      "tokens",
+      "private terminal contents",
+      "raw authorization headers",
+      "personal browser/profile surfaces"
+    ],
+    "truthLabels": {
+      "runtime_verified": "Scene, phone, board, generated data, or smoke report evidence exists.",
+      "generated_proposal": "Useful planned or staged behavior; do not imply live mutation.",
+      "future_authority": "Authorized only with operation id, redacted evidence, and rollback trail.",
+      "lore_frame": "Story and teaching layer, not operational proof."
+    }
+  },
+  "privacyAndSafety": {
+    "credentialsIncluded": false,
+    "privateTerminalsIncluded": false,
+    "privateBrowserDataIncluded": false,
+    "unreviewedAuthorityClaimsIncluded": false,
+    "liveServiceSuccessClaimedWithoutEvidence": false,
+    "datasetWriteClaimedWithoutEvidence": false,
+    "prefabOrSceneWriteClaimedWithoutEvidence": false,
+    "canonPromotionClaimedWithoutEvidence": false,
+    "generatedAssetPromotionClaimedWithoutEvidence": false,
+    "fallbackRule": "If a live visual fails, cite the exact report/smoke source and mark the beat as deferred instead of overclaiming."
+  },
+  "acceptance": {
+    "routeIncludesFleetOverview": true,
+    "routeIncludesFocus": true,
+    "routeIncludesInterior": true,
+    "routeIncludesNodeDuty": true,
+    "routeIncludesPhoneSecondScreen": true,
+    "routeIncludesBoardReview": true,
+    "routeIncludesAuthorityDryRun": true,
+    "checklistNamesExactViews": true,
+    "checklistNamesExpectedProof": true,
+    "checklistNamesFailureFallback": true,
+    "noCredentials": true,
+    "noPrivateTerminals": true,
+    "noUnreviewedAuthorityClaims": true
+  },
+  "safety": {
+    "credentialReadPerformed": false,
+    "liveServiceCallPerformed": false,
+    "datasetWritePerformed": false,
+    "prefabWritePerformed": false,
+    "persistentSceneMutationPerformed": false,
+    "canonPromotionPerformed": false,
+    "generatedAssetPromotionPerformed": false,
+    "recordingMayShowGeneratedDataOnly": true
+  }
+}

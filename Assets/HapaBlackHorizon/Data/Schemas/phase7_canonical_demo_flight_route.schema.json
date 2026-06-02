@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Hapa Black Horizon Phase 7 Canonical Demo Flight Route",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "summary",
+    "routes",
+    "beats",
+    "acceptance"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.phase7_canonical_demo_flight_route.v0.1"
+    },
+    "generatedAt": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "routes": {
+      "type": "object"
+    },
+    "beats": {
+      "type": "array"
+    },
+    "acceptance": {
+      "type": "object"
+    }
+  }
+}

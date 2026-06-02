@@ -1,0 +1,177 @@
+{
+  "acceptance": {
+    "blockingFailures": [],
+    "docsExposeCommand": true,
+    "manifestExposesCommand": true,
+    "oneCommandScriptPresent": true,
+    "phoneBridgeReachableAfterLaunch": true,
+    "readOnlyCheckReportPassed": true,
+    "startServicesReportPassed": true
+  },
+  "commands": {
+    "operatorCheck": "python3 $HAPA_SPACE_ROOT/scripts/operator_alpha_launch.py",
+    "operatorLaunch": "python3 $HAPA_SPACE_ROOT/scripts/operator_alpha_launch.py --start-services --open-unity",
+    "operatorServiceLaunchProof": "python3 $HAPA_SPACE_ROOT/scripts/operator_alpha_launch.py --start-services --json /tmp/hapa_operator_alpha_launch_report.json --timeout 45"
+  },
+  "generatedAt": "2026-05-31T22:55:02Z",
+  "latestReports": {
+    "checkReportPath": "/tmp/hapa_operator_alpha_check_report.json",
+    "checkReportSha256": "66f625feadc0131dace367031b56cd56c17d33988760448ec7951dacae3bd279",
+    "launchReportPath": "/tmp/hapa_operator_alpha_launch_report.json",
+    "launchReportSha256": "968ebcee6e936ed113d54533bf09cbd82cc8ab2d120672f0e1f784c667afef94"
+  },
+  "producer": "hapa-fleet-compiler/generate_phase5_one_command_operator_launch.py",
+  "proofHash": "32daae0a858b9bb9",
+  "proofId": "black-horizon-phase5-one-command-operator-launch",
+  "requiredTerms": [
+    {
+      "present": true,
+      "term": "operator_alpha_launch.py"
+    },
+    {
+      "present": true,
+      "term": "--start-services"
+    },
+    {
+      "present": true,
+      "term": "--open-unity"
+    },
+    {
+      "present": true,
+      "term": "generate_unity_generated_data_hub.py"
+    },
+    {
+      "present": true,
+      "term": "generate_phase5_first_party_unity_tests.py"
+    },
+    {
+      "present": true,
+      "term": "overwatch-kanban.mjs"
+    },
+    {
+      "present": true,
+      "term": "http://127.0.0.1:5181/"
+    },
+    {
+      "present": true,
+      "term": "http://127.0.0.1:5192/"
+    },
+    {
+      "present": true,
+      "term": "credentialAccessUsed"
+    },
+    {
+      "present": true,
+      "term": "unityPersistentSceneWritesMade"
+    }
+  ],
+  "safety": {
+    "canonPromotionsMade": false,
+    "credentialAccessUsed": false,
+    "datasetWritesMade": false,
+    "destructiveCleanupMade": false,
+    "generatedAssetPromotionsMade": false,
+    "liveExternalServiceCallsMade": false,
+    "paidExternalActionsMade": false,
+    "unityPersistentSceneWritesMade": false,
+    "unityPrefabWritesMade": false
+  },
+  "schemaVersion": "hapa.black_horizon.phase5_one_command_operator_launch.v0.1",
+  "sourceAnchors": [
+    {
+      "exists": true,
+      "label": "Operator Alpha launch script",
+      "path": "$HAPA_SPACE_ROOT/scripts/operator_alpha_launch.py",
+      "purpose": "one-command operator launch/check surface",
+      "sha256": "0beeee3571d30b7d7c07e767e4eadc8d4f680aab57ebf0c20870bb27fc69aff0"
+    },
+    {
+      "exists": true,
+      "label": "Hapa manifest",
+      "path": "$HAPA_SPACE_ROOT/hapa.manifest.json",
+      "purpose": "machine-readable launch commands",
+      "sha256": "b37353a891a542ee680a43b3bebd09a6a388e3257070c69f6f7cb27964e06882"
+    },
+    {
+      "exists": true,
+      "label": "README",
+      "path": "$HAPA_SPACE_ROOT/README.md",
+      "purpose": "human launch docs",
+      "sha256": "6fcb213bc3bc5422308781a45cae2ff653f369c07e4b01120fdf3d7b91a0a68c"
+    },
+    {
+      "exists": true,
+      "label": "AGENTS",
+      "path": "$HAPA_SPACE_ROOT/AGENTS.md",
+      "purpose": "agent launch protocol",
+      "sha256": "7209282a477bb72c8901820f1a9a69274b2d426d748d5b1206f4aeacdc6966cd"
+    },
+    {
+      "exists": true,
+      "label": "TESTING",
+      "path": "$HAPA_SPACE_ROOT/TESTING.md",
+      "purpose": "test ladder",
+      "sha256": "28a28fc9736fcb9f68a6b2a575764d5fecfed5d5a1220b8f25607196251653db"
+    },
+    {
+      "exists": true,
+      "label": "FEATURE_PARITY",
+      "path": "$HAPA_SPACE_ROOT/docs/FEATURE_PARITY.md",
+      "purpose": "standards row",
+      "sha256": "9a69ff0ac98cc0af4489cfefa1e308b235cd68b8e211f9a0ba59ce46952ef34e"
+    },
+    {
+      "exists": true,
+      "label": "Launch report",
+      "path": "/tmp/hapa_operator_alpha_launch_report.json",
+      "purpose": "latest service-launch proof",
+      "sha256": "968ebcee6e936ed113d54533bf09cbd82cc8ab2d120672f0e1f784c667afef94"
+    },
+    {
+      "exists": true,
+      "label": "Check report",
+      "path": "/tmp/hapa_operator_alpha_check_report.json",
+      "purpose": "latest read-only check proof",
+      "sha256": "66f625feadc0131dace367031b56cd56c17d33988760448ec7951dacae3bd279"
+    },
+    {
+      "exists": true,
+      "label": "Overwatch event log",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson",
+      "purpose": "append-only board state",
+      "sha256": null
+    }
+  ],
+  "summary": {
+    "blockingFailureCount": 0,
+    "boardTaskColumn": "review",
+    "checkReport": {
+      "boardUrl": "http://127.0.0.1:5181/",
+      "failed": 0,
+      "failedIds": [],
+      "ok": true,
+      "openUnity": false,
+      "passed": 15,
+      "phoneDeckUrl": "http://127.0.0.1:5192/",
+      "startServices": false,
+      "totalChecks": 15
+    },
+    "launchReport": {
+      "boardUrl": "http://127.0.0.1:5181/",
+      "failed": 0,
+      "failedIds": [],
+      "ok": true,
+      "openUnity": false,
+      "passed": 16,
+      "phoneDeckUrl": "http://127.0.0.1:5192/",
+      "startServices": true,
+      "totalChecks": 16
+    },
+    "manifestCommandCount": 4,
+    "manifestHasOperatorCheck": true,
+    "manifestHasOperatorLaunch": true,
+    "scriptExists": true
+  },
+  "taskId": "phase5-gap-one-command-operator-launch",
+  "truthStatus": "verified_operator_surface"
+}

@@ -1,0 +1,3387 @@
+{
+  "schemaVersion": "hapa.black_horizon.phase3b.crew_duty_scheduler_v1.v0.1",
+  "generatedAt": "2026-05-31T03:07:21Z",
+  "schedulerId": "phase3b-crew-duty-scheduler-v1",
+  "truthStatus": "generated_proposal",
+  "source": {
+    "producer": "hapa-fleet-compiler/generate_phase3b_crew_duty_scheduler_v1.py",
+    "fleetManifest": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/fleet_manifest.json",
+    "fleetManifestHash": "5b662bbf4e34afe2a388942fc80b2a5227941de520b1eaf299803d362e541c23",
+    "crewDutyReplay": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json",
+    "crewDutyReplayHash": "c1a1256b9cb237e485fb456177b2209b9bae4095b699a69d16af540450c1ef85",
+    "runtimeState": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json",
+    "runtimeStateHash": "857066ec41475373a36dda4c004b83230cb68972663455249901c63eac3c8378",
+    "interiorPanels": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase3b_ship_interior_capability_panels_v2.json",
+    "interiorPanelsHash": "c821fac3a1dce9889be56daf013410c67365f75da1ef98efaa29eed837c053b9",
+    "automationDirectory": "$CODEX_HOME/automations",
+    "automationMetadataFilesObserved": 4
+  },
+  "summary": {
+    "nodeCount": 10,
+    "baseCrewDutyCards": 61,
+    "automationDutyCards": 4,
+    "scheduleCardCount": 65,
+    "recurringVisibleCards": 35,
+    "nodeTimelineCount": 10,
+    "replayIntentCount": 65,
+    "existingAutomationsObserved": 4,
+    "rawSchedulesExposed": 0,
+    "executionAuthorityEnabledCount": 0,
+    "mutationAuthorityEnabledCount": 0,
+    "runtimeDataOnly": true
+  },
+  "schedulerRules": [
+    {
+      "id": "visualize_only",
+      "label": "Visualize Duties Only",
+      "summary": "Schedule cards can appear on ship boards, phone decks, and replay timelines, but they do not execute work."
+    },
+    {
+      "id": "use_existing_authority_boundary",
+      "label": "No Authority Expansion",
+      "summary": "Existing automation metadata is observed as local evidence; this contract does not create, update, delete, trigger, pause, or resume automations."
+    },
+    {
+      "id": "keep_review_gate",
+      "label": "Review Gate Required",
+      "summary": "Promoting any scheduled duty into a real job remains a future Review Gate decision with evidence and rollback."
+    }
+  ],
+  "scheduleCards": [
+    {
+      "id": "hapa-dev-proto-manifest-app-build-schedule-card",
+      "sourceDutyId": "hapa-dev-proto-manifest-app-build",
+      "label": "App build",
+      "nodeId": "hapa-dev-proto",
+      "shipClass": "Command Carrier",
+      "room": "Bridge",
+      "assignedCrewId": "hapa-dev-proto-crew-01",
+      "assignedCrewLabel": "hapa-dev-proto Human Steward",
+      "assignedIdentityKind": "human_steward",
+      "cadenceKind": "manual_card_or_crew_order",
+      "scheduleText": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "static_manifest",
+      "commandSafety": "proposal_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-dev-proto-bridge-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-dev-proto-manifest-app-build-schedule-card-replay",
+        "nodeId": "hapa-dev-proto",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render App build as ship activity with schedule context: Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-dev-proto-manifest-card-route-check-schedule-card",
+      "sourceDutyId": "hapa-dev-proto-manifest-card-route-check",
+      "label": "Card route check",
+      "nodeId": "hapa-dev-proto",
+      "shipClass": "Command Carrier",
+      "room": "Comms",
+      "assignedCrewId": "hapa-dev-proto-crew-02",
+      "assignedCrewLabel": "hapa-dev-proto Hapa Avatar",
+      "assignedIdentityKind": "hapa_avatar",
+      "cadenceKind": "manual_card_or_crew_order",
+      "scheduleText": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "static_manifest",
+      "commandSafety": "proposal_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-dev-proto-comms-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-dev-proto-manifest-card-route-check-schedule-card-replay",
+        "nodeId": "hapa-dev-proto",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Card route check as ship activity with schedule context: Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-dev-proto-manifest-chat-flow-test-schedule-card",
+      "sourceDutyId": "hapa-dev-proto-manifest-chat-flow-test",
+      "label": "Chat flow test",
+      "nodeId": "hapa-dev-proto",
+      "shipClass": "Command Carrier",
+      "room": "Card Bay",
+      "assignedCrewId": "hapa-dev-proto-crew-03",
+      "assignedCrewLabel": "hapa-dev-proto Green Codex Agent",
+      "assignedIdentityKind": "codex_agent",
+      "cadenceKind": "manual_card_or_crew_order",
+      "scheduleText": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "static_manifest",
+      "commandSafety": "proposal_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-dev-proto-card-bay-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-dev-proto-manifest-chat-flow-test-schedule-card-replay",
+        "nodeId": "hapa-dev-proto",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Chat flow test as ship activity with schedule context: Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-dev-proto-manifest-sqlite-projection-check-schedule-card",
+      "sourceDutyId": "hapa-dev-proto-manifest-sqlite-projection-check",
+      "label": "SQLite projection check",
+      "nodeId": "hapa-dev-proto",
+      "shipClass": "Command Carrier",
+      "room": "Archive",
+      "assignedCrewId": "hapa-dev-proto-crew-04",
+      "assignedCrewLabel": "hapa-dev-proto Service Duty Watch",
+      "assignedIdentityKind": "service_duty",
+      "cadenceKind": "service_watch_visual_only",
+      "scheduleText": "Visible service-duty watch; it may replay or display state but it does not execute the service duty.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "static_manifest",
+      "commandSafety": "proposal_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-dev-proto-archive-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-dev-proto-manifest-sqlite-projection-check-schedule-card-replay",
+        "nodeId": "hapa-dev-proto",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render SQLite projection check as ship activity with schedule context: Visible service-duty watch; it may replay or display state but it does not execute the service duty.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-dev-proto-repo-status-check-schedule-card",
+      "sourceDutyId": "hapa-dev-proto-repo-status-check",
+      "label": "Repo status check",
+      "nodeId": "hapa-dev-proto",
+      "shipClass": "Command Carrier",
+      "room": "Operations",
+      "assignedCrewId": "hapa-dev-proto-crew-01",
+      "assignedCrewLabel": "hapa-dev-proto Human Steward",
+      "assignedIdentityKind": "human_steward",
+      "cadenceKind": "read_only_refresh_window",
+      "scheduleText": "Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "live_observation",
+      "commandSafety": "read_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-dev-proto-holo-table-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-dev-proto-repo-status-check-schedule-card-replay",
+        "nodeId": "hapa-dev-proto",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Repo status check as ship activity with schedule context: Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-dev-proto-service-health-schedule-card",
+      "sourceDutyId": "hapa-dev-proto-service-health",
+      "label": "Service health",
+      "nodeId": "hapa-dev-proto",
+      "shipClass": "Command Carrier",
+      "room": "Operations",
+      "assignedCrewId": "hapa-dev-proto-crew-02",
+      "assignedCrewLabel": "hapa-dev-proto Hapa Avatar",
+      "assignedIdentityKind": "hapa_avatar",
+      "cadenceKind": "read_only_refresh_window",
+      "scheduleText": "Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "unknown",
+      "commandSafety": "read_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-dev-proto-med-bay-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-dev-proto-service-health-schedule-card-replay",
+        "nodeId": "hapa-dev-proto",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Service health as ship activity with schedule context: Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-telemetry-node-manifest-health-patrol-schedule-card",
+      "sourceDutyId": "hapa-telemetry-node-manifest-health-patrol",
+      "label": "Health patrol",
+      "nodeId": "hapa-telemetry-node",
+      "shipClass": "AWACS Telemetry Picket",
+      "room": "Bridge",
+      "assignedCrewId": "hapa-telemetry-node-crew-01",
+      "assignedCrewLabel": "hapa-telemetry-node Human Steward",
+      "assignedIdentityKind": "human_steward",
+      "cadenceKind": "manual_card_or_crew_order",
+      "scheduleText": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "static_manifest",
+      "commandSafety": "proposal_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-telemetry-node-bridge-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-telemetry-node-manifest-health-patrol-schedule-card-replay",
+        "nodeId": "hapa-telemetry-node",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Health patrol as ship activity with schedule context: Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-telemetry-node-manifest-node-registry-scan-schedule-card",
+      "sourceDutyId": "hapa-telemetry-node-manifest-node-registry-scan",
+      "label": "Node registry scan",
+      "nodeId": "hapa-telemetry-node",
+      "shipClass": "AWACS Telemetry Picket",
+      "room": "Sensor Deck",
+      "assignedCrewId": "hapa-telemetry-node-crew-02",
+      "assignedCrewLabel": "hapa-telemetry-node Hapa Avatar",
+      "assignedIdentityKind": "hapa_avatar",
+      "cadenceKind": "manual_card_or_crew_order",
+      "scheduleText": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "static_manifest",
+      "commandSafety": "proposal_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-telemetry-node-sensor-deck-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-telemetry-node-manifest-node-registry-scan-schedule-card-replay",
+        "nodeId": "hapa-telemetry-node",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Node registry scan as ship activity with schedule context: Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-telemetry-node-manifest-launcher-check-schedule-card",
+      "sourceDutyId": "hapa-telemetry-node-manifest-launcher-check",
+      "label": "Launcher check",
+      "nodeId": "hapa-telemetry-node",
+      "shipClass": "AWACS Telemetry Picket",
+      "room": "Navigation",
+      "assignedCrewId": "hapa-telemetry-node-crew-03",
+      "assignedCrewLabel": "hapa-telemetry-node Green Codex Agent",
+      "assignedIdentityKind": "codex_agent",
+      "cadenceKind": "manual_card_or_crew_order",
+      "scheduleText": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "static_manifest",
+      "commandSafety": "proposal_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-telemetry-node-navigation-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-telemetry-node-manifest-launcher-check-schedule-card-replay",
+        "nodeId": "hapa-telemetry-node",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Launcher check as ship activity with schedule context: Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-telemetry-node-manifest-service-ping-schedule-card",
+      "sourceDutyId": "hapa-telemetry-node-manifest-service-ping",
+      "label": "Service ping",
+      "nodeId": "hapa-telemetry-node",
+      "shipClass": "AWACS Telemetry Picket",
+      "room": "Med Bay",
+      "assignedCrewId": "hapa-telemetry-node-crew-04",
+      "assignedCrewLabel": "hapa-telemetry-node Service Duty Watch",
+      "assignedIdentityKind": "service_duty",
+      "cadenceKind": "service_watch_visual_only",
+      "scheduleText": "Visible service-duty watch; it may replay or display state but it does not execute the service duty.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "static_manifest",
+      "commandSafety": "proposal_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-telemetry-node-med-bay-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-telemetry-node-manifest-service-ping-schedule-card-replay",
+        "nodeId": "hapa-telemetry-node",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Service ping as ship activity with schedule context: Visible service-duty watch; it may replay or display state but it does not execute the service duty.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-telemetry-node-repo-status-check-schedule-card",
+      "sourceDutyId": "hapa-telemetry-node-repo-status-check",
+      "label": "Repo status check",
+      "nodeId": "hapa-telemetry-node",
+      "shipClass": "AWACS Telemetry Picket",
+      "room": "Operations",
+      "assignedCrewId": "hapa-telemetry-node-crew-01",
+      "assignedCrewLabel": "hapa-telemetry-node Human Steward",
+      "assignedIdentityKind": "human_steward",
+      "cadenceKind": "read_only_refresh_window",
+      "scheduleText": "Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "live_observation",
+      "commandSafety": "read_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-telemetry-node-bridge-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-telemetry-node-repo-status-check-schedule-card-replay",
+        "nodeId": "hapa-telemetry-node",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Repo status check as ship activity with schedule context: Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-telemetry-node-service-health-schedule-card",
+      "sourceDutyId": "hapa-telemetry-node-service-health",
+      "label": "Service health",
+      "nodeId": "hapa-telemetry-node",
+      "shipClass": "AWACS Telemetry Picket",
+      "room": "Operations",
+      "assignedCrewId": "hapa-telemetry-node-crew-02",
+      "assignedCrewLabel": "hapa-telemetry-node Hapa Avatar",
+      "assignedIdentityKind": "hapa_avatar",
+      "cadenceKind": "read_only_refresh_window",
+      "scheduleText": "Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "unknown",
+      "commandSafety": "read_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-telemetry-node-sensor-deck-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-telemetry-node-service-health-schedule-card-replay",
+        "nodeId": "hapa-telemetry-node",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Service health as ship activity with schedule context: Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-telemetry-node-telemetry-patrol-visual-route-check-schedule-card",
+      "sourceDutyId": "hapa-telemetry-node-telemetry-patrol-visual-route-check",
+      "label": "Telemetry Patrol visual route",
+      "nodeId": "hapa-telemetry-node",
+      "shipClass": "AWACS Telemetry Picket",
+      "room": "Operations",
+      "assignedCrewId": "hapa-telemetry-node-crew-03",
+      "assignedCrewLabel": "hapa-telemetry-node Green Codex Agent",
+      "assignedIdentityKind": "codex_agent",
+      "cadenceKind": "read_only_refresh_window",
+      "scheduleText": "Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "live_observation",
+      "commandSafety": "read_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-telemetry-node-navigation-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-telemetry-node-telemetry-patrol-visual-route-check-schedule-card-replay",
+        "nodeId": "hapa-telemetry-node",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Telemetry Patrol visual route as ship activity with schedule context: Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-anvil-node-manifest-forge-card-schedule-card",
+      "sourceDutyId": "hapa-anvil-node-manifest-forge-card",
+      "label": "Forge card",
+      "nodeId": "hapa-anvil-node",
+      "shipClass": "Card Forge Shipyard",
+      "room": "Forge",
+      "assignedCrewId": "hapa-anvil-node-crew-01",
+      "assignedCrewLabel": "hapa-anvil-node Human Steward",
+      "assignedIdentityKind": "human_steward",
+      "cadenceKind": "manual_card_or_crew_order",
+      "scheduleText": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "static_manifest",
+      "commandSafety": "proposal_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-anvil-node-forge-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-anvil-node-manifest-forge-card-schedule-card-replay",
+        "nodeId": "hapa-anvil-node",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Forge card as ship activity with schedule context: Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-anvil-node-manifest-evaluate-artifact-schedule-card",
+      "sourceDutyId": "hapa-anvil-node-manifest-evaluate-artifact",
+      "label": "Evaluate artifact",
+      "nodeId": "hapa-anvil-node",
+      "shipClass": "Card Forge Shipyard",
+      "room": "Inspection Table",
+      "assignedCrewId": "hapa-anvil-node-crew-02",
+      "assignedCrewLabel": "hapa-anvil-node Hapa Avatar",
+      "assignedIdentityKind": "hapa_avatar",
+      "cadenceKind": "manual_card_or_crew_order",
+      "scheduleText": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "static_manifest",
+      "commandSafety": "proposal_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-anvil-node-inspection-table-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-anvil-node-manifest-evaluate-artifact-schedule-card-replay",
+        "nodeId": "hapa-anvil-node",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Evaluate artifact as ship activity with schedule context: Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-anvil-node-manifest-validate-metadata-schedule-card",
+      "sourceDutyId": "hapa-anvil-node-manifest-validate-metadata",
+      "label": "Validate metadata",
+      "nodeId": "hapa-anvil-node",
+      "shipClass": "Card Forge Shipyard",
+      "room": "Cargo Bay",
+      "assignedCrewId": "hapa-anvil-node-crew-03",
+      "assignedCrewLabel": "hapa-anvil-node Blue Codex Agent",
+      "assignedIdentityKind": "codex_agent",
+      "cadenceKind": "manual_card_or_crew_order",
+      "scheduleText": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "static_manifest",
+      "commandSafety": "proposal_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-anvil-node-cargo-bay-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-anvil-node-manifest-validate-metadata-schedule-card-replay",
+        "nodeId": "hapa-anvil-node",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Validate metadata as ship activity with schedule context: Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-anvil-node-manifest-mint-ship-card-schedule-card",
+      "sourceDutyId": "hapa-anvil-node-manifest-mint-ship-card",
+      "label": "Mint ship card",
+      "nodeId": "hapa-anvil-node",
+      "shipClass": "Card Forge Shipyard",
+      "room": "Holo Table",
+      "assignedCrewId": "hapa-anvil-node-crew-04",
+      "assignedCrewLabel": "hapa-anvil-node Service Duty Watch",
+      "assignedIdentityKind": "service_duty",
+      "cadenceKind": "service_watch_visual_only",
+      "scheduleText": "Visible service-duty watch; it may replay or display state but it does not execute the service duty.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "static_manifest",
+      "commandSafety": "proposal_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-anvil-node-holo-table-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-anvil-node-manifest-mint-ship-card-schedule-card-replay",
+        "nodeId": "hapa-anvil-node",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Mint ship card as ship activity with schedule context: Visible service-duty watch; it may replay or display state but it does not execute the service duty.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-anvil-node-repo-status-check-schedule-card",
+      "sourceDutyId": "hapa-anvil-node-repo-status-check",
+      "label": "Repo status check",
+      "nodeId": "hapa-anvil-node",
+      "shipClass": "Card Forge Shipyard",
+      "room": "Operations",
+      "assignedCrewId": "hapa-anvil-node-crew-01",
+      "assignedCrewLabel": "hapa-anvil-node Human Steward",
+      "assignedIdentityKind": "human_steward",
+      "cadenceKind": "read_only_refresh_window",
+      "scheduleText": "Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "live_observation",
+      "commandSafety": "read_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-anvil-node-forge-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-anvil-node-repo-status-check-schedule-card-replay",
+        "nodeId": "hapa-anvil-node",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Repo status check as ship activity with schedule context: Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-anvil-node-service-health-schedule-card",
+      "sourceDutyId": "hapa-anvil-node-service-health",
+      "label": "Service health",
+      "nodeId": "hapa-anvil-node",
+      "shipClass": "Card Forge Shipyard",
+      "room": "Operations",
+      "assignedCrewId": "hapa-anvil-node-crew-02",
+      "assignedCrewLabel": "hapa-anvil-node Hapa Avatar",
+      "assignedIdentityKind": "hapa_avatar",
+      "cadenceKind": "read_only_refresh_window",
+      "scheduleText": "Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "unknown",
+      "commandSafety": "read_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-anvil-node-inspection-table-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-anvil-node-service-health-schedule-card-replay",
+        "nodeId": "hapa-anvil-node",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Service health as ship activity with schedule context: Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-mlx-station-manifest-queue-image-video-job-schedule-card",
+      "sourceDutyId": "hapa-mlx-station-manifest-queue-image-video-job",
+      "label": "Queue image/video job",
+      "nodeId": "hapa-mlx-station",
+      "shipClass": "Media Foundry Carrier",
+      "room": "Reactor",
+      "assignedCrewId": "hapa-mlx-station-crew-01",
+      "assignedCrewLabel": "hapa-mlx-station Human Steward",
+      "assignedIdentityKind": "human_steward",
+      "cadenceKind": "manual_card_or_crew_order",
+      "scheduleText": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "static_manifest",
+      "commandSafety": "proposal_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-mlx-station-reactor-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-mlx-station-manifest-queue-image-video-job-schedule-card-replay",
+        "nodeId": "hapa-mlx-station",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Queue image/video job as ship activity with schedule context: Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-mlx-station-manifest-asset-download-schedule-card",
+      "sourceDutyId": "hapa-mlx-station-manifest-asset-download",
+      "label": "Asset download",
+      "nodeId": "hapa-mlx-station",
+      "shipClass": "Media Foundry Carrier",
+      "room": "Launch Bay",
+      "assignedCrewId": "hapa-mlx-station-crew-02",
+      "assignedCrewLabel": "hapa-mlx-station Hapa Avatar",
+      "assignedIdentityKind": "hapa_avatar",
+      "cadenceKind": "manual_card_or_crew_order",
+      "scheduleText": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "static_manifest",
+      "commandSafety": "proposal_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-mlx-station-launch-bay-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-mlx-station-manifest-asset-download-schedule-card-replay",
+        "nodeId": "hapa-mlx-station",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Asset download as ship activity with schedule context: Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-mlx-station-manifest-preset-review-schedule-card",
+      "sourceDutyId": "hapa-mlx-station-manifest-preset-review",
+      "label": "Preset review",
+      "nodeId": "hapa-mlx-station",
+      "shipClass": "Media Foundry Carrier",
+      "room": "Cargo Bay",
+      "assignedCrewId": "hapa-mlx-station-crew-03",
+      "assignedCrewLabel": "hapa-mlx-station Red Codex Agent",
+      "assignedIdentityKind": "codex_agent",
+      "cadenceKind": "manual_card_or_crew_order",
+      "scheduleText": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "static_manifest",
+      "commandSafety": "proposal_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-mlx-station-cargo-bay-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-mlx-station-manifest-preset-review-schedule-card-replay",
+        "nodeId": "hapa-mlx-station",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Preset review as ship activity with schedule context: Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-mlx-station-manifest-queue-health-schedule-card",
+      "sourceDutyId": "hapa-mlx-station-manifest-queue-health",
+      "label": "Queue health",
+      "nodeId": "hapa-mlx-station",
+      "shipClass": "Media Foundry Carrier",
+      "room": "Armory",
+      "assignedCrewId": "hapa-mlx-station-crew-04",
+      "assignedCrewLabel": "hapa-mlx-station Service Duty Watch",
+      "assignedIdentityKind": "service_duty",
+      "cadenceKind": "service_watch_visual_only",
+      "scheduleText": "Visible service-duty watch; it may replay or display state but it does not execute the service duty.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "static_manifest",
+      "commandSafety": "proposal_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-mlx-station-armory-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-mlx-station-manifest-queue-health-schedule-card-replay",
+        "nodeId": "hapa-mlx-station",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Queue health as ship activity with schedule context: Visible service-duty watch; it may replay or display state but it does not execute the service duty.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-mlx-station-repo-status-check-schedule-card",
+      "sourceDutyId": "hapa-mlx-station-repo-status-check",
+      "label": "Repo status check",
+      "nodeId": "hapa-mlx-station",
+      "shipClass": "Media Foundry Carrier",
+      "room": "Operations",
+      "assignedCrewId": "hapa-mlx-station-crew-01",
+      "assignedCrewLabel": "hapa-mlx-station Human Steward",
+      "assignedIdentityKind": "human_steward",
+      "cadenceKind": "read_only_refresh_window",
+      "scheduleText": "Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "live_observation",
+      "commandSafety": "read_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-mlx-station-med-bay-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-mlx-station-repo-status-check-schedule-card-replay",
+        "nodeId": "hapa-mlx-station",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Repo status check as ship activity with schedule context: Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-mlx-station-service-health-schedule-card",
+      "sourceDutyId": "hapa-mlx-station-service-health",
+      "label": "Service health",
+      "nodeId": "hapa-mlx-station",
+      "shipClass": "Media Foundry Carrier",
+      "room": "Operations",
+      "assignedCrewId": "hapa-mlx-station-crew-02",
+      "assignedCrewLabel": "hapa-mlx-station Hapa Avatar",
+      "assignedIdentityKind": "hapa_avatar",
+      "cadenceKind": "read_only_refresh_window",
+      "scheduleText": "Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "unknown",
+      "commandSafety": "read_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-mlx-station-reactor-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-mlx-station-service-health-schedule-card-replay",
+        "nodeId": "hapa-mlx-station",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Service health as ship activity with schedule context: Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-keys-node-manifest-key-audit-schedule-card",
+      "sourceDutyId": "hapa-keys-node-manifest-key-audit",
+      "label": "Key audit",
+      "nodeId": "hapa-keys-node",
+      "shipClass": "Key Vault Shield Ship",
+      "room": "Shield Core",
+      "assignedCrewId": "hapa-keys-node-crew-01",
+      "assignedCrewLabel": "hapa-keys-node Human Steward",
+      "assignedIdentityKind": "human_steward",
+      "cadenceKind": "manual_card_or_crew_order",
+      "scheduleText": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "static_manifest",
+      "commandSafety": "proposal_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-keys-node-shield-core-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-keys-node-manifest-key-audit-schedule-card-replay",
+        "nodeId": "hapa-keys-node",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Key audit as ship activity with schedule context: Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-keys-node-manifest-provider-status-schedule-card",
+      "sourceDutyId": "hapa-keys-node-manifest-provider-status",
+      "label": "Provider status",
+      "nodeId": "hapa-keys-node",
+      "shipClass": "Key Vault Shield Ship",
+      "room": "Vault",
+      "assignedCrewId": "hapa-keys-node-crew-02",
+      "assignedCrewLabel": "hapa-keys-node Hapa Avatar",
+      "assignedIdentityKind": "hapa_avatar",
+      "cadenceKind": "manual_card_or_crew_order",
+      "scheduleText": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "static_manifest",
+      "commandSafety": "proposal_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-keys-node-vault-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-keys-node-manifest-provider-status-schedule-card-replay",
+        "nodeId": "hapa-keys-node",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Provider status as ship activity with schedule context: Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-keys-node-manifest-redacted-secret-inventory-schedule-card",
+      "sourceDutyId": "hapa-keys-node-manifest-redacted-secret-inventory",
+      "label": "Redacted secret inventory",
+      "nodeId": "hapa-keys-node",
+      "shipClass": "Key Vault Shield Ship",
+      "room": "Bridge",
+      "assignedCrewId": "hapa-keys-node-crew-03",
+      "assignedCrewLabel": "hapa-keys-node Overwatch Codex Agent",
+      "assignedIdentityKind": "codex_agent",
+      "cadenceKind": "manual_card_or_crew_order",
+      "scheduleText": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "static_manifest",
+      "commandSafety": "proposal_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-keys-node-bridge-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-keys-node-manifest-redacted-secret-inventory-schedule-card-replay",
+        "nodeId": "hapa-keys-node",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Redacted secret inventory as ship activity with schedule context: Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-keys-node-manifest-access-review-schedule-card",
+      "sourceDutyId": "hapa-keys-node-manifest-access-review",
+      "label": "Access review",
+      "nodeId": "hapa-keys-node",
+      "shipClass": "Key Vault Shield Ship",
+      "room": "Proof Console",
+      "assignedCrewId": "hapa-keys-node-crew-04",
+      "assignedCrewLabel": "hapa-keys-node Service Duty Watch",
+      "assignedIdentityKind": "service_duty",
+      "cadenceKind": "service_watch_visual_only",
+      "scheduleText": "Visible service-duty watch; it may replay or display state but it does not execute the service duty.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "static_manifest",
+      "commandSafety": "proposal_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-keys-node-proof-console-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-keys-node-manifest-access-review-schedule-card-replay",
+        "nodeId": "hapa-keys-node",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Access review as ship activity with schedule context: Visible service-duty watch; it may replay or display state but it does not execute the service duty.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-keys-node-repo-status-check-schedule-card",
+      "sourceDutyId": "hapa-keys-node-repo-status-check",
+      "label": "Repo status check",
+      "nodeId": "hapa-keys-node",
+      "shipClass": "Key Vault Shield Ship",
+      "room": "Operations",
+      "assignedCrewId": "hapa-keys-node-crew-01",
+      "assignedCrewLabel": "hapa-keys-node Human Steward",
+      "assignedIdentityKind": "human_steward",
+      "cadenceKind": "read_only_refresh_window",
+      "scheduleText": "Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "live_observation",
+      "commandSafety": "read_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-keys-node-shield-core-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-keys-node-repo-status-check-schedule-card-replay",
+        "nodeId": "hapa-keys-node",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Repo status check as ship activity with schedule context: Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-keys-node-service-health-schedule-card",
+      "sourceDutyId": "hapa-keys-node-service-health",
+      "label": "Service health",
+      "nodeId": "hapa-keys-node",
+      "shipClass": "Key Vault Shield Ship",
+      "room": "Operations",
+      "assignedCrewId": "hapa-keys-node-crew-02",
+      "assignedCrewLabel": "hapa-keys-node Hapa Avatar",
+      "assignedIdentityKind": "hapa_avatar",
+      "cadenceKind": "read_only_refresh_window",
+      "scheduleText": "Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "unknown",
+      "commandSafety": "read_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-keys-node-vault-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-keys-node-service-health-schedule-card-replay",
+        "nodeId": "hapa-keys-node",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Service health as ship activity with schedule context: Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-worldbuilding-wiki-manifest-wiki-link-repair-schedule-card",
+      "sourceDutyId": "hapa-worldbuilding-wiki-manifest-wiki-link-repair",
+      "label": "Wiki link repair",
+      "nodeId": "hapa-worldbuilding-wiki",
+      "shipClass": "Canon Archive Ark",
+      "room": "Archive",
+      "assignedCrewId": "hapa-worldbuilding-wiki-crew-01",
+      "assignedCrewLabel": "Hapa Worldbuilding Wiki Human Steward",
+      "assignedIdentityKind": "human_steward",
+      "cadenceKind": "manual_card_or_crew_order",
+      "scheduleText": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "static_manifest",
+      "commandSafety": "proposal_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-worldbuilding-wiki-archive-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-worldbuilding-wiki-manifest-wiki-link-repair-schedule-card-replay",
+        "nodeId": "hapa-worldbuilding-wiki",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Wiki link repair as ship activity with schedule context: Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-worldbuilding-wiki-manifest-canon-promotion-schedule-card",
+      "sourceDutyId": "hapa-worldbuilding-wiki-manifest-canon-promotion",
+      "label": "Canon promotion",
+      "nodeId": "hapa-worldbuilding-wiki",
+      "shipClass": "Canon Archive Ark",
+      "room": "Lore Bridge",
+      "assignedCrewId": "hapa-worldbuilding-wiki-crew-02",
+      "assignedCrewLabel": "Hapa Worldbuilding Wiki Hapa Avatar",
+      "assignedIdentityKind": "hapa_avatar",
+      "cadenceKind": "manual_card_or_crew_order",
+      "scheduleText": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "static_manifest",
+      "commandSafety": "proposal_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-worldbuilding-wiki-lore-bridge-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-worldbuilding-wiki-manifest-canon-promotion-schedule-card-replay",
+        "nodeId": "hapa-worldbuilding-wiki",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Canon promotion as ship activity with schedule context: Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-worldbuilding-wiki-manifest-card-source-indexing-schedule-card",
+      "sourceDutyId": "hapa-worldbuilding-wiki-manifest-card-source-indexing",
+      "label": "Card/source indexing",
+      "nodeId": "hapa-worldbuilding-wiki",
+      "shipClass": "Canon Archive Ark",
+      "room": "Holo Table",
+      "assignedCrewId": "hapa-worldbuilding-wiki-crew-03",
+      "assignedCrewLabel": "Hapa Worldbuilding Wiki Blue Codex Agent",
+      "assignedIdentityKind": "codex_agent",
+      "cadenceKind": "manual_card_or_crew_order",
+      "scheduleText": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "static_manifest",
+      "commandSafety": "proposal_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-worldbuilding-wiki-holo-table-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-worldbuilding-wiki-manifest-card-source-indexing-schedule-card-replay",
+        "nodeId": "hapa-worldbuilding-wiki",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Card/source indexing as ship activity with schedule context: Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-worldbuilding-wiki-manifest-source-provenance-sweep-schedule-card",
+      "sourceDutyId": "hapa-worldbuilding-wiki-manifest-source-provenance-sweep",
+      "label": "Source provenance sweep",
+      "nodeId": "hapa-worldbuilding-wiki",
+      "shipClass": "Canon Archive Ark",
+      "room": "Cargo Bay",
+      "assignedCrewId": "hapa-worldbuilding-wiki-crew-04",
+      "assignedCrewLabel": "Hapa Worldbuilding Wiki Service Duty Watch",
+      "assignedIdentityKind": "service_duty",
+      "cadenceKind": "service_watch_visual_only",
+      "scheduleText": "Visible service-duty watch; it may replay or display state but it does not execute the service duty.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "static_manifest",
+      "commandSafety": "proposal_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-worldbuilding-wiki-cargo-bay-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-worldbuilding-wiki-manifest-source-provenance-sweep-schedule-card-replay",
+        "nodeId": "hapa-worldbuilding-wiki",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Source provenance sweep as ship activity with schedule context: Visible service-duty watch; it may replay or display state but it does not execute the service duty.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-worldbuilding-wiki-repo-status-check-schedule-card",
+      "sourceDutyId": "hapa-worldbuilding-wiki-repo-status-check",
+      "label": "Repo status check",
+      "nodeId": "hapa-worldbuilding-wiki",
+      "shipClass": "Canon Archive Ark",
+      "room": "Operations",
+      "assignedCrewId": "hapa-worldbuilding-wiki-crew-01",
+      "assignedCrewLabel": "Hapa Worldbuilding Wiki Human Steward",
+      "assignedIdentityKind": "human_steward",
+      "cadenceKind": "read_only_refresh_window",
+      "scheduleText": "Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "live_observation",
+      "commandSafety": "read_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-worldbuilding-wiki-archive-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-worldbuilding-wiki-repo-status-check-schedule-card-replay",
+        "nodeId": "hapa-worldbuilding-wiki",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Repo status check as ship activity with schedule context: Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-worldbuilding-wiki-service-health-schedule-card",
+      "sourceDutyId": "hapa-worldbuilding-wiki-service-health",
+      "label": "Service health",
+      "nodeId": "hapa-worldbuilding-wiki",
+      "shipClass": "Canon Archive Ark",
+      "room": "Operations",
+      "assignedCrewId": "hapa-worldbuilding-wiki-crew-02",
+      "assignedCrewLabel": "Hapa Worldbuilding Wiki Hapa Avatar",
+      "assignedIdentityKind": "hapa_avatar",
+      "cadenceKind": "read_only_refresh_window",
+      "scheduleText": "Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "unknown",
+      "commandSafety": "read_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-worldbuilding-wiki-lore-bridge-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-worldbuilding-wiki-service-health-schedule-card-replay",
+        "nodeId": "hapa-worldbuilding-wiki",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Service health as ship activity with schedule context: Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-open-tasks-node-manifest-triage-tasks-schedule-card",
+      "sourceDutyId": "hapa-open-tasks-node-manifest-triage-tasks",
+      "label": "Triage tasks",
+      "nodeId": "hapa-open-tasks-node",
+      "shipClass": "Logistics Dispatch Tender",
+      "room": "Dispatch",
+      "assignedCrewId": "hapa-open-tasks-node-crew-01",
+      "assignedCrewLabel": "hapa-open-tasks-node Human Steward",
+      "assignedIdentityKind": "human_steward",
+      "cadenceKind": "manual_card_or_crew_order",
+      "scheduleText": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "static_manifest",
+      "commandSafety": "proposal_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-open-tasks-node-dispatch-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-open-tasks-node-manifest-triage-tasks-schedule-card-replay",
+        "nodeId": "hapa-open-tasks-node",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Triage tasks as ship activity with schedule context: Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-open-tasks-node-manifest-assign-crew-duty-schedule-card",
+      "sourceDutyId": "hapa-open-tasks-node-manifest-assign-crew-duty",
+      "label": "Assign crew duty",
+      "nodeId": "hapa-open-tasks-node",
+      "shipClass": "Logistics Dispatch Tender",
+      "room": "Cargo Bay",
+      "assignedCrewId": "hapa-open-tasks-node-crew-02",
+      "assignedCrewLabel": "hapa-open-tasks-node Hapa Avatar",
+      "assignedIdentityKind": "hapa_avatar",
+      "cadenceKind": "manual_card_or_crew_order",
+      "scheduleText": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "static_manifest",
+      "commandSafety": "proposal_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-open-tasks-node-cargo-bay-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-open-tasks-node-manifest-assign-crew-duty-schedule-card-replay",
+        "nodeId": "hapa-open-tasks-node",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Assign crew duty as ship activity with schedule context: Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-open-tasks-node-manifest-update-kanban-schedule-card",
+      "sourceDutyId": "hapa-open-tasks-node-manifest-update-kanban",
+      "label": "Update Kanban",
+      "nodeId": "hapa-open-tasks-node",
+      "shipClass": "Logistics Dispatch Tender",
+      "room": "Holo Table",
+      "assignedCrewId": "hapa-open-tasks-node-crew-03",
+      "assignedCrewLabel": "hapa-open-tasks-node Green Codex Agent",
+      "assignedIdentityKind": "codex_agent",
+      "cadenceKind": "manual_card_or_crew_order",
+      "scheduleText": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "static_manifest",
+      "commandSafety": "proposal_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-open-tasks-node-holo-table-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-open-tasks-node-manifest-update-kanban-schedule-card-replay",
+        "nodeId": "hapa-open-tasks-node",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Update Kanban as ship activity with schedule context: Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-open-tasks-node-manifest-close-loop-schedule-card",
+      "sourceDutyId": "hapa-open-tasks-node-manifest-close-loop",
+      "label": "Close loop",
+      "nodeId": "hapa-open-tasks-node",
+      "shipClass": "Logistics Dispatch Tender",
+      "room": "Crew Desk",
+      "assignedCrewId": "hapa-open-tasks-node-crew-04",
+      "assignedCrewLabel": "hapa-open-tasks-node Service Duty Watch",
+      "assignedIdentityKind": "service_duty",
+      "cadenceKind": "service_watch_visual_only",
+      "scheduleText": "Visible service-duty watch; it may replay or display state but it does not execute the service duty.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "static_manifest",
+      "commandSafety": "proposal_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-open-tasks-node-crew-desk-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-open-tasks-node-manifest-close-loop-schedule-card-replay",
+        "nodeId": "hapa-open-tasks-node",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Close loop as ship activity with schedule context: Visible service-duty watch; it may replay or display state but it does not execute the service duty.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-open-tasks-node-repo-status-check-schedule-card",
+      "sourceDutyId": "hapa-open-tasks-node-repo-status-check",
+      "label": "Repo status check",
+      "nodeId": "hapa-open-tasks-node",
+      "shipClass": "Logistics Dispatch Tender",
+      "room": "Operations",
+      "assignedCrewId": "hapa-open-tasks-node-crew-01",
+      "assignedCrewLabel": "hapa-open-tasks-node Human Steward",
+      "assignedIdentityKind": "human_steward",
+      "cadenceKind": "read_only_refresh_window",
+      "scheduleText": "Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "live_observation",
+      "commandSafety": "read_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-open-tasks-node-dispatch-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-open-tasks-node-repo-status-check-schedule-card-replay",
+        "nodeId": "hapa-open-tasks-node",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Repo status check as ship activity with schedule context: Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-open-tasks-node-service-health-schedule-card",
+      "sourceDutyId": "hapa-open-tasks-node-service-health",
+      "label": "Service health",
+      "nodeId": "hapa-open-tasks-node",
+      "shipClass": "Logistics Dispatch Tender",
+      "room": "Operations",
+      "assignedCrewId": "hapa-open-tasks-node-crew-02",
+      "assignedCrewLabel": "hapa-open-tasks-node Hapa Avatar",
+      "assignedIdentityKind": "hapa_avatar",
+      "cadenceKind": "read_only_refresh_window",
+      "scheduleText": "Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "unknown",
+      "commandSafety": "read_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-open-tasks-node-cargo-bay-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-open-tasks-node-service-health-schedule-card-replay",
+        "nodeId": "hapa-open-tasks-node",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Service health as ship activity with schedule context: Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-chat-app-manifest-open-workroom-schedule-card",
+      "sourceDutyId": "hapa-chat-app-manifest-open-workroom",
+      "label": "Open workroom",
+      "nodeId": "hapa-chat-app",
+      "shipClass": "Comms Cruiser",
+      "room": "Comms",
+      "assignedCrewId": "hapa-chat-app-crew-01",
+      "assignedCrewLabel": "hapa-chat-app Human Steward",
+      "assignedIdentityKind": "human_steward",
+      "cadenceKind": "manual_card_or_crew_order",
+      "scheduleText": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "static_manifest",
+      "commandSafety": "proposal_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-chat-app-comms-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-chat-app-manifest-open-workroom-schedule-card-replay",
+        "nodeId": "hapa-chat-app",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Open workroom as ship activity with schedule context: Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-chat-app-manifest-agent-visit-schedule-card",
+      "sourceDutyId": "hapa-chat-app-manifest-agent-visit",
+      "label": "Agent visit",
+      "nodeId": "hapa-chat-app",
+      "shipClass": "Comms Cruiser",
+      "room": "Crew Quarters",
+      "assignedCrewId": "hapa-chat-app-crew-02",
+      "assignedCrewLabel": "hapa-chat-app Hapa Avatar",
+      "assignedIdentityKind": "hapa_avatar",
+      "cadenceKind": "manual_card_or_crew_order",
+      "scheduleText": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "static_manifest",
+      "commandSafety": "proposal_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-chat-app-crew-quarters-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-chat-app-manifest-agent-visit-schedule-card-replay",
+        "nodeId": "hapa-chat-app",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Agent visit as ship activity with schedule context: Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-chat-app-manifest-transcript-review-schedule-card",
+      "sourceDutyId": "hapa-chat-app-manifest-transcript-review",
+      "label": "Transcript review",
+      "nodeId": "hapa-chat-app",
+      "shipClass": "Comms Cruiser",
+      "room": "Asset Bay",
+      "assignedCrewId": "hapa-chat-app-crew-03",
+      "assignedCrewLabel": "hapa-chat-app Green Codex Agent",
+      "assignedIdentityKind": "codex_agent",
+      "cadenceKind": "manual_card_or_crew_order",
+      "scheduleText": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "static_manifest",
+      "commandSafety": "proposal_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-chat-app-asset-bay-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-chat-app-manifest-transcript-review-schedule-card-replay",
+        "nodeId": "hapa-chat-app",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Transcript review as ship activity with schedule context: Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-chat-app-manifest-worker-job-dispatch-schedule-card",
+      "sourceDutyId": "hapa-chat-app-manifest-worker-job-dispatch",
+      "label": "Worker job dispatch",
+      "nodeId": "hapa-chat-app",
+      "shipClass": "Comms Cruiser",
+      "room": "Replay Room",
+      "assignedCrewId": "hapa-chat-app-crew-04",
+      "assignedCrewLabel": "hapa-chat-app Service Duty Watch",
+      "assignedIdentityKind": "service_duty",
+      "cadenceKind": "service_watch_visual_only",
+      "scheduleText": "Visible service-duty watch; it may replay or display state but it does not execute the service duty.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "static_manifest",
+      "commandSafety": "proposal_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-chat-app-replay-room-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-chat-app-manifest-worker-job-dispatch-schedule-card-replay",
+        "nodeId": "hapa-chat-app",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Worker job dispatch as ship activity with schedule context: Visible service-duty watch; it may replay or display state but it does not execute the service duty.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-chat-app-repo-status-check-schedule-card",
+      "sourceDutyId": "hapa-chat-app-repo-status-check",
+      "label": "Repo status check",
+      "nodeId": "hapa-chat-app",
+      "shipClass": "Comms Cruiser",
+      "room": "Operations",
+      "assignedCrewId": "hapa-chat-app-crew-01",
+      "assignedCrewLabel": "hapa-chat-app Human Steward",
+      "assignedIdentityKind": "human_steward",
+      "cadenceKind": "read_only_refresh_window",
+      "scheduleText": "Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "live_observation",
+      "commandSafety": "read_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-chat-app-comms-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-chat-app-repo-status-check-schedule-card-replay",
+        "nodeId": "hapa-chat-app",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Repo status check as ship activity with schedule context: Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-chat-app-service-health-schedule-card",
+      "sourceDutyId": "hapa-chat-app-service-health",
+      "label": "Service health",
+      "nodeId": "hapa-chat-app",
+      "shipClass": "Comms Cruiser",
+      "room": "Operations",
+      "assignedCrewId": "hapa-chat-app-crew-02",
+      "assignedCrewLabel": "hapa-chat-app Hapa Avatar",
+      "assignedIdentityKind": "hapa_avatar",
+      "cadenceKind": "read_only_refresh_window",
+      "scheduleText": "Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "unknown",
+      "commandSafety": "read_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-chat-app-crew-quarters-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-chat-app-service-health-schedule-card-replay",
+        "nodeId": "hapa-chat-app",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Service health as ship activity with schedule context: Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-janus-world-node-manifest-append-event-schedule-card",
+      "sourceDutyId": "hapa-janus-world-node-manifest-append-event",
+      "label": "Append event",
+      "nodeId": "hapa-janus-world-node",
+      "shipClass": "World Truth Kernel",
+      "room": "Event Core",
+      "assignedCrewId": "hapa-janus-world-node-crew-01",
+      "assignedCrewLabel": "hapa-janus-world-node Human Steward",
+      "assignedIdentityKind": "human_steward",
+      "cadenceKind": "manual_card_or_crew_order",
+      "scheduleText": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "static_manifest",
+      "commandSafety": "proposal_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-janus-world-node-event-core-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-janus-world-node-manifest-append-event-schedule-card-replay",
+        "nodeId": "hapa-janus-world-node",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Append event as ship activity with schedule context: Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-janus-world-node-manifest-derive-snapshot-schedule-card",
+      "sourceDutyId": "hapa-janus-world-node-manifest-derive-snapshot",
+      "label": "Derive snapshot",
+      "nodeId": "hapa-janus-world-node",
+      "shipClass": "World Truth Kernel",
+      "room": "Replay Room",
+      "assignedCrewId": "hapa-janus-world-node-crew-02",
+      "assignedCrewLabel": "hapa-janus-world-node Hapa Avatar",
+      "assignedIdentityKind": "hapa_avatar",
+      "cadenceKind": "manual_card_or_crew_order",
+      "scheduleText": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "static_manifest",
+      "commandSafety": "proposal_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-janus-world-node-replay-room-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-janus-world-node-manifest-derive-snapshot-schedule-card-replay",
+        "nodeId": "hapa-janus-world-node",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Derive snapshot as ship activity with schedule context: Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-janus-world-node-manifest-replay-command-schedule-card",
+      "sourceDutyId": "hapa-janus-world-node-manifest-replay-command",
+      "label": "Replay command",
+      "nodeId": "hapa-janus-world-node",
+      "shipClass": "World Truth Kernel",
+      "room": "Holo Table",
+      "assignedCrewId": "hapa-janus-world-node-crew-03",
+      "assignedCrewLabel": "hapa-janus-world-node Blue Codex Agent",
+      "assignedIdentityKind": "codex_agent",
+      "cadenceKind": "manual_card_or_crew_order",
+      "scheduleText": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "static_manifest",
+      "commandSafety": "proposal_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-janus-world-node-holo-table-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-janus-world-node-manifest-replay-command-schedule-card-replay",
+        "nodeId": "hapa-janus-world-node",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Replay command as ship activity with schedule context: Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-janus-world-node-manifest-compare-state-schedule-card",
+      "sourceDutyId": "hapa-janus-world-node-manifest-compare-state",
+      "label": "Compare state",
+      "nodeId": "hapa-janus-world-node",
+      "shipClass": "World Truth Kernel",
+      "room": "Fork Lab",
+      "assignedCrewId": "hapa-janus-world-node-crew-04",
+      "assignedCrewLabel": "hapa-janus-world-node Service Duty Watch",
+      "assignedIdentityKind": "service_duty",
+      "cadenceKind": "service_watch_visual_only",
+      "scheduleText": "Visible service-duty watch; it may replay or display state but it does not execute the service duty.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "static_manifest",
+      "commandSafety": "proposal_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-janus-world-node-fork-lab-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-janus-world-node-manifest-compare-state-schedule-card-replay",
+        "nodeId": "hapa-janus-world-node",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Compare state as ship activity with schedule context: Visible service-duty watch; it may replay or display state but it does not execute the service duty.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-janus-world-node-repo-status-check-schedule-card",
+      "sourceDutyId": "hapa-janus-world-node-repo-status-check",
+      "label": "Repo status check",
+      "nodeId": "hapa-janus-world-node",
+      "shipClass": "World Truth Kernel",
+      "room": "Operations",
+      "assignedCrewId": "hapa-janus-world-node-crew-01",
+      "assignedCrewLabel": "hapa-janus-world-node Human Steward",
+      "assignedIdentityKind": "human_steward",
+      "cadenceKind": "read_only_refresh_window",
+      "scheduleText": "Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "live_observation",
+      "commandSafety": "read_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-janus-world-node-event-core-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-janus-world-node-repo-status-check-schedule-card-replay",
+        "nodeId": "hapa-janus-world-node",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Repo status check as ship activity with schedule context: Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-janus-world-node-service-health-schedule-card",
+      "sourceDutyId": "hapa-janus-world-node-service-health",
+      "label": "Service health",
+      "nodeId": "hapa-janus-world-node",
+      "shipClass": "World Truth Kernel",
+      "room": "Operations",
+      "assignedCrewId": "hapa-janus-world-node-crew-02",
+      "assignedCrewLabel": "hapa-janus-world-node Hapa Avatar",
+      "assignedIdentityKind": "hapa_avatar",
+      "cadenceKind": "read_only_refresh_window",
+      "scheduleText": "Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "unknown",
+      "commandSafety": "read_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-janus-world-node-replay-room-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-janus-world-node-service-health-schedule-card-replay",
+        "nodeId": "hapa-janus-world-node",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Service health as ship activity with schedule context: Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-lance-node-manifest-rebuild-index-schedule-card",
+      "sourceDutyId": "hapa-lance-node-manifest-rebuild-index",
+      "label": "Rebuild index",
+      "nodeId": "hapa-lance-node",
+      "shipClass": "Sensor Archive Lance",
+      "room": "Sensor Deck",
+      "assignedCrewId": "hapa-lance-node-crew-01",
+      "assignedCrewLabel": "hapa-lance-node Human Steward",
+      "assignedIdentityKind": "human_steward",
+      "cadenceKind": "manual_card_or_crew_order",
+      "scheduleText": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "static_manifest",
+      "commandSafety": "proposal_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-lance-node-sensor-deck-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-lance-node-manifest-rebuild-index-schedule-card-replay",
+        "nodeId": "hapa-lance-node",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Rebuild index as ship activity with schedule context: Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-lance-node-manifest-append-records-schedule-card",
+      "sourceDutyId": "hapa-lance-node-manifest-append-records",
+      "label": "Append records",
+      "nodeId": "hapa-lance-node",
+      "shipClass": "Sensor Archive Lance",
+      "room": "Archive",
+      "assignedCrewId": "hapa-lance-node-crew-02",
+      "assignedCrewLabel": "hapa-lance-node Hapa Avatar",
+      "assignedIdentityKind": "hapa_avatar",
+      "cadenceKind": "manual_card_or_crew_order",
+      "scheduleText": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "static_manifest",
+      "commandSafety": "proposal_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-lance-node-archive-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-lance-node-manifest-append-records-schedule-card-replay",
+        "nodeId": "hapa-lance-node",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Append records as ship activity with schedule context: Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-lance-node-manifest-search-dataset-schedule-card",
+      "sourceDutyId": "hapa-lance-node-manifest-search-dataset",
+      "label": "Search dataset",
+      "nodeId": "hapa-lance-node",
+      "shipClass": "Sensor Archive Lance",
+      "room": "Projection Bay",
+      "assignedCrewId": "hapa-lance-node-crew-03",
+      "assignedCrewLabel": "hapa-lance-node Blue Codex Agent",
+      "assignedIdentityKind": "codex_agent",
+      "cadenceKind": "manual_card_or_crew_order",
+      "scheduleText": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "static_manifest",
+      "commandSafety": "proposal_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-lance-node-projection-bay-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-lance-node-manifest-search-dataset-schedule-card-replay",
+        "nodeId": "hapa-lance-node",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Search dataset as ship activity with schedule context: Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-lance-node-manifest-validate-embeddings-schedule-card",
+      "sourceDutyId": "hapa-lance-node-manifest-validate-embeddings",
+      "label": "Validate embeddings",
+      "nodeId": "hapa-lance-node",
+      "shipClass": "Sensor Archive Lance",
+      "room": "Index Lab",
+      "assignedCrewId": "hapa-lance-node-crew-04",
+      "assignedCrewLabel": "hapa-lance-node Service Duty Watch",
+      "assignedIdentityKind": "service_duty",
+      "cadenceKind": "service_watch_visual_only",
+      "scheduleText": "Visible service-duty watch; it may replay or display state but it does not execute the service duty.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "static_manifest",
+      "commandSafety": "proposal_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-lance-node-index-lab-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-lance-node-manifest-validate-embeddings-schedule-card-replay",
+        "nodeId": "hapa-lance-node",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Validate embeddings as ship activity with schedule context: Visible service-duty watch; it may replay or display state but it does not execute the service duty.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-lance-node-repo-status-check-schedule-card",
+      "sourceDutyId": "hapa-lance-node-repo-status-check",
+      "label": "Repo status check",
+      "nodeId": "hapa-lance-node",
+      "shipClass": "Sensor Archive Lance",
+      "room": "Operations",
+      "assignedCrewId": "hapa-lance-node-crew-01",
+      "assignedCrewLabel": "hapa-lance-node Human Steward",
+      "assignedIdentityKind": "human_steward",
+      "cadenceKind": "read_only_refresh_window",
+      "scheduleText": "Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "live_observation",
+      "commandSafety": "read_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-lance-node-sensor-deck-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-lance-node-repo-status-check-schedule-card-replay",
+        "nodeId": "hapa-lance-node",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Repo status check as ship activity with schedule context: Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-lance-node-service-health-schedule-card",
+      "sourceDutyId": "hapa-lance-node-service-health",
+      "label": "Service health",
+      "nodeId": "hapa-lance-node",
+      "shipClass": "Sensor Archive Lance",
+      "room": "Operations",
+      "assignedCrewId": "hapa-lance-node-crew-02",
+      "assignedCrewLabel": "hapa-lance-node Hapa Avatar",
+      "assignedIdentityKind": "hapa_avatar",
+      "cadenceKind": "read_only_refresh_window",
+      "scheduleText": "Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+      "scheduleState": "visible_not_executing",
+      "truthStatus": "unknown",
+      "commandSafety": "read_only",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-lance-node-archive-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        },
+        {
+          "label": "Runtime state",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-lance-node-service-health-schedule-card-replay",
+        "nodeId": "hapa-lance-node",
+        "action": "show_as_crew_duty_card",
+        "route": "Unity generated-data display / phone deck proposal card / Overwatch evidence panel",
+        "summary": "Render Service health as ship activity with schedule context: Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-lance-node-daily-ai-spend-ledger-update-automation-duty-card",
+      "sourceAutomationId": "daily-ai-spend-ledger-update",
+      "label": "Daily AI Spend Ledger Update",
+      "nodeId": "hapa-lance-node",
+      "room": "Index Lab",
+      "assignedCrewId": "hapa-lance-node-crew-04",
+      "assignedCrewLabel": "hapa-lance-node Service Duty Watch",
+      "assignedIdentityKind": "service_duty",
+      "cadenceKind": "daily_cron",
+      "scheduleText": "Daily at 08:00 local time.",
+      "scheduleState": "existing_automation_observed_visual_only",
+      "automationStatus": "ACTIVE",
+      "automationKind": "cron",
+      "promptSummary": "Use $ai-spend-ledger to update the Gmail-derived AI Spend Ledger. Read the skill reference for the project paths and rules, inspect the current SQLite ledger state, search Gmail for new AI/code/content paid receipts u...",
+      "rawScheduleHidden": true,
+      "truthStatus": "local_automation_observation",
+      "commandSafety": "display_only_no_trigger",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-lance-node-index-lab-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Automation metadata path",
+          "href": "$CODEX_HOME/automations/daily-ai-spend-ledger-update/automation.toml"
+        },
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-lance-node-daily-ai-spend-ledger-update-automation-duty-card-replay",
+        "nodeId": "hapa-lance-node",
+        "action": "show_as_automation_watch",
+        "route": "ship duty board / Overwatch dashboard / future phone card",
+        "summary": "Show existing automation Daily AI Spend Ledger Update as a crew watch card. The scheduler does not trigger or edit it.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-open-tasks-node-hapa-p3b-overwatch-agent-loop-automation-duty-card",
+      "sourceAutomationId": "hapa-p3b-overwatch-agent-loop",
+      "label": "Hapa P3B Overwatch Agent Loop",
+      "nodeId": "hapa-open-tasks-node",
+      "room": "Dispatch",
+      "assignedCrewId": "hapa-open-tasks-node-crew-04",
+      "assignedCrewLabel": "hapa-open-tasks-node Service Duty Watch",
+      "assignedIdentityKind": "service_duty",
+      "cadenceKind": "heartbeat_interval",
+      "scheduleText": "Every 30 minutes while active.",
+      "scheduleState": "existing_automation_observed_visual_only",
+      "automationStatus": "ACTIVE",
+      "automationKind": "heartbeat",
+      "promptSummary": "Act as the Hapa Black Horizon Phase 3B Overwatch agent. Every run, review current state before working: HAPA_BLACK_HORIZON_MVP_NEXT_STEPS.md, HAPA_BLACK_HORIZON_MVP_NEXT_TASKS.md, hapa-mvp-demo-notes/PHASE3_ARCHITECTU...",
+      "rawScheduleHidden": true,
+      "truthStatus": "local_automation_observation",
+      "commandSafety": "display_only_no_trigger",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-open-tasks-node-dispatch-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Automation metadata path",
+          "href": "$CODEX_HOME/automations/hapa-p3b-overwatch-agent-loop/automation.toml"
+        },
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-open-tasks-node-hapa-p3b-overwatch-agent-loop-automation-duty-card-replay",
+        "nodeId": "hapa-open-tasks-node",
+        "action": "show_as_automation_watch",
+        "route": "ship duty board / Overwatch dashboard / future phone card",
+        "summary": "Show existing automation Hapa P3B Overwatch Agent Loop as a crew watch card. The scheduler does not trigger or edit it.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-anvil-node-refresh-hapa-card-rates-ledger-automation-duty-card",
+      "sourceAutomationId": "refresh-hapa-card-rates-ledger",
+      "label": "Refresh Hapa Card Rates Ledger",
+      "nodeId": "hapa-anvil-node",
+      "room": "Holo Table",
+      "assignedCrewId": "hapa-anvil-node-crew-04",
+      "assignedCrewLabel": "hapa-anvil-node Service Duty Watch",
+      "assignedIdentityKind": "service_duty",
+      "cadenceKind": "weekly_cron",
+      "scheduleText": "Weekly on Monday at 09:30 local time.",
+      "scheduleState": "existing_automation_observed_visual_only",
+      "automationStatus": "ACTIVE",
+      "automationKind": "cron",
+      "promptSummary": "Refresh the Hapa card generation rates ledger from the live Hapa AG card-library, Hapa Dev Proto data JSON, and Hapa wiki markdown sources. In $HAPA_DESKTOP_ROOT/hapa-dev-proto, run npm run card-rates:export so...",
+      "rawScheduleHidden": true,
+      "truthStatus": "local_automation_observation",
+      "commandSafety": "display_only_no_trigger",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-anvil-node-holo-table-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Automation metadata path",
+          "href": "$CODEX_HOME/automations/refresh-hapa-card-rates-ledger/automation.toml"
+        },
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-anvil-node-refresh-hapa-card-rates-ledger-automation-duty-card-replay",
+        "nodeId": "hapa-anvil-node",
+        "action": "show_as_automation_watch",
+        "route": "ship duty board / Overwatch dashboard / future phone card",
+        "summary": "Show existing automation Refresh Hapa Card Rates Ledger as a crew watch card. The scheduler does not trigger or edit it.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    },
+    {
+      "id": "hapa-telemetry-node-refresh-hapa-provider-cost-survey-automation-duty-card",
+      "sourceAutomationId": "refresh-hapa-provider-cost-survey",
+      "label": "Refresh Hapa Provider Cost Survey",
+      "nodeId": "hapa-telemetry-node",
+      "room": "Med Bay",
+      "assignedCrewId": "hapa-telemetry-node-crew-04",
+      "assignedCrewLabel": "hapa-telemetry-node Service Duty Watch",
+      "assignedIdentityKind": "service_duty",
+      "cadenceKind": "weekly_cron",
+      "scheduleText": "Every 2 weeks on Monday at 09:00 local time.",
+      "scheduleState": "existing_automation_observed_visual_only",
+      "automationStatus": "ACTIVE",
+      "automationKind": "cron",
+      "promptSummary": "Refresh $HAPA_HOME/Documents/Codex/2026-05-27/can-you-do-a-servey-of/hapa-provider-cost-survey.md. Re-scan local Hapa provider surfaces and local service health without reading or printing secrets, token files,...",
+      "rawScheduleHidden": true,
+      "truthStatus": "local_automation_observation",
+      "commandSafety": "display_only_no_trigger",
+      "executionAuthorityEnabled": false,
+      "mutationAuthorityEnabled": false,
+      "replaySafety": "visual_only",
+      "targetSocketIds": [
+        "hapa-telemetry-node-med-bay-duty-card-socket"
+      ],
+      "evidence": [
+        {
+          "label": "Automation metadata path",
+          "href": "$CODEX_HOME/automations/refresh-hapa-provider-cost-survey/automation.toml"
+        },
+        {
+          "label": "Crew duty replay",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json"
+        }
+      ],
+      "replayIntent": {
+        "id": "hapa-telemetry-node-refresh-hapa-provider-cost-survey-automation-duty-card-replay",
+        "nodeId": "hapa-telemetry-node",
+        "action": "show_as_automation_watch",
+        "route": "ship duty board / Overwatch dashboard / future phone card",
+        "summary": "Show existing automation Refresh Hapa Provider Cost Survey as a crew watch card. The scheduler does not trigger or edit it.",
+        "safeToAutoplayVisual": true,
+        "executesWork": false,
+        "mutatesState": false
+      }
+    }
+  ],
+  "nodeTimelines": [
+    {
+      "nodeId": "hapa-dev-proto",
+      "shipClass": "Command Carrier",
+      "scheduleCardCount": 6,
+      "roomsCovered": [
+        "Archive",
+        "Bridge",
+        "Card Bay",
+        "Comms",
+        "Operations"
+      ],
+      "cadenceKinds": [
+        "manual_card_or_crew_order",
+        "read_only_refresh_window",
+        "service_watch_visual_only"
+      ],
+      "orbitDutyWindows": [
+        {
+          "windowId": "hapa-dev-proto-orbit-duty-01",
+          "cardId": "hapa-dev-proto-manifest-app-build-schedule-card",
+          "phaseBand": "approach",
+          "summary": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution."
+        },
+        {
+          "windowId": "hapa-dev-proto-orbit-duty-02",
+          "cardId": "hapa-dev-proto-manifest-card-route-check-schedule-card",
+          "phaseBand": "periapsis",
+          "summary": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution."
+        },
+        {
+          "windowId": "hapa-dev-proto-orbit-duty-03",
+          "cardId": "hapa-dev-proto-manifest-chat-flow-test-schedule-card",
+          "phaseBand": "egress",
+          "summary": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution."
+        },
+        {
+          "windowId": "hapa-dev-proto-orbit-duty-04",
+          "cardId": "hapa-dev-proto-manifest-sqlite-projection-check-schedule-card",
+          "phaseBand": "review",
+          "summary": "Visible service-duty watch; it may replay or display state but it does not execute the service duty."
+        },
+        {
+          "windowId": "hapa-dev-proto-orbit-duty-05",
+          "cardId": "hapa-dev-proto-repo-status-check-schedule-card",
+          "phaseBand": "approach",
+          "summary": "Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence."
+        },
+        {
+          "windowId": "hapa-dev-proto-orbit-duty-06",
+          "cardId": "hapa-dev-proto-service-health-schedule-card",
+          "phaseBand": "periapsis",
+          "summary": "Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence."
+        }
+      ]
+    },
+    {
+      "nodeId": "hapa-telemetry-node",
+      "shipClass": "AWACS Telemetry Picket",
+      "scheduleCardCount": 8,
+      "roomsCovered": [
+        "Bridge",
+        "Med Bay",
+        "Navigation",
+        "Operations",
+        "Sensor Deck"
+      ],
+      "cadenceKinds": [
+        "manual_card_or_crew_order",
+        "read_only_refresh_window",
+        "service_watch_visual_only",
+        "weekly_cron"
+      ],
+      "orbitDutyWindows": [
+        {
+          "windowId": "hapa-telemetry-node-orbit-duty-01",
+          "cardId": "hapa-telemetry-node-manifest-health-patrol-schedule-card",
+          "phaseBand": "approach",
+          "summary": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution."
+        },
+        {
+          "windowId": "hapa-telemetry-node-orbit-duty-02",
+          "cardId": "hapa-telemetry-node-manifest-node-registry-scan-schedule-card",
+          "phaseBand": "periapsis",
+          "summary": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution."
+        },
+        {
+          "windowId": "hapa-telemetry-node-orbit-duty-03",
+          "cardId": "hapa-telemetry-node-manifest-launcher-check-schedule-card",
+          "phaseBand": "egress",
+          "summary": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution."
+        },
+        {
+          "windowId": "hapa-telemetry-node-orbit-duty-04",
+          "cardId": "hapa-telemetry-node-manifest-service-ping-schedule-card",
+          "phaseBand": "review",
+          "summary": "Visible service-duty watch; it may replay or display state but it does not execute the service duty."
+        },
+        {
+          "windowId": "hapa-telemetry-node-orbit-duty-05",
+          "cardId": "hapa-telemetry-node-repo-status-check-schedule-card",
+          "phaseBand": "approach",
+          "summary": "Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence."
+        },
+        {
+          "windowId": "hapa-telemetry-node-orbit-duty-06",
+          "cardId": "hapa-telemetry-node-service-health-schedule-card",
+          "phaseBand": "periapsis",
+          "summary": "Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence."
+        }
+      ]
+    },
+    {
+      "nodeId": "hapa-anvil-node",
+      "shipClass": "Card Forge Shipyard",
+      "scheduleCardCount": 7,
+      "roomsCovered": [
+        "Cargo Bay",
+        "Forge",
+        "Holo Table",
+        "Inspection Table",
+        "Operations"
+      ],
+      "cadenceKinds": [
+        "manual_card_or_crew_order",
+        "read_only_refresh_window",
+        "service_watch_visual_only",
+        "weekly_cron"
+      ],
+      "orbitDutyWindows": [
+        {
+          "windowId": "hapa-anvil-node-orbit-duty-01",
+          "cardId": "hapa-anvil-node-manifest-forge-card-schedule-card",
+          "phaseBand": "approach",
+          "summary": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution."
+        },
+        {
+          "windowId": "hapa-anvil-node-orbit-duty-02",
+          "cardId": "hapa-anvil-node-manifest-evaluate-artifact-schedule-card",
+          "phaseBand": "periapsis",
+          "summary": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution."
+        },
+        {
+          "windowId": "hapa-anvil-node-orbit-duty-03",
+          "cardId": "hapa-anvil-node-manifest-validate-metadata-schedule-card",
+          "phaseBand": "egress",
+          "summary": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution."
+        },
+        {
+          "windowId": "hapa-anvil-node-orbit-duty-04",
+          "cardId": "hapa-anvil-node-manifest-mint-ship-card-schedule-card",
+          "phaseBand": "review",
+          "summary": "Visible service-duty watch; it may replay or display state but it does not execute the service duty."
+        },
+        {
+          "windowId": "hapa-anvil-node-orbit-duty-05",
+          "cardId": "hapa-anvil-node-repo-status-check-schedule-card",
+          "phaseBand": "approach",
+          "summary": "Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence."
+        },
+        {
+          "windowId": "hapa-anvil-node-orbit-duty-06",
+          "cardId": "hapa-anvil-node-service-health-schedule-card",
+          "phaseBand": "periapsis",
+          "summary": "Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence."
+        }
+      ]
+    },
+    {
+      "nodeId": "hapa-mlx-station",
+      "shipClass": "Media Foundry Carrier",
+      "scheduleCardCount": 6,
+      "roomsCovered": [
+        "Armory",
+        "Cargo Bay",
+        "Launch Bay",
+        "Operations",
+        "Reactor"
+      ],
+      "cadenceKinds": [
+        "manual_card_or_crew_order",
+        "read_only_refresh_window",
+        "service_watch_visual_only"
+      ],
+      "orbitDutyWindows": [
+        {
+          "windowId": "hapa-mlx-station-orbit-duty-01",
+          "cardId": "hapa-mlx-station-manifest-queue-image-video-job-schedule-card",
+          "phaseBand": "approach",
+          "summary": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution."
+        },
+        {
+          "windowId": "hapa-mlx-station-orbit-duty-02",
+          "cardId": "hapa-mlx-station-manifest-asset-download-schedule-card",
+          "phaseBand": "periapsis",
+          "summary": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution."
+        },
+        {
+          "windowId": "hapa-mlx-station-orbit-duty-03",
+          "cardId": "hapa-mlx-station-manifest-preset-review-schedule-card",
+          "phaseBand": "egress",
+          "summary": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution."
+        },
+        {
+          "windowId": "hapa-mlx-station-orbit-duty-04",
+          "cardId": "hapa-mlx-station-manifest-queue-health-schedule-card",
+          "phaseBand": "review",
+          "summary": "Visible service-duty watch; it may replay or display state but it does not execute the service duty."
+        },
+        {
+          "windowId": "hapa-mlx-station-orbit-duty-05",
+          "cardId": "hapa-mlx-station-repo-status-check-schedule-card",
+          "phaseBand": "approach",
+          "summary": "Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence."
+        },
+        {
+          "windowId": "hapa-mlx-station-orbit-duty-06",
+          "cardId": "hapa-mlx-station-service-health-schedule-card",
+          "phaseBand": "periapsis",
+          "summary": "Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence."
+        }
+      ]
+    },
+    {
+      "nodeId": "hapa-keys-node",
+      "shipClass": "Key Vault Shield Ship",
+      "scheduleCardCount": 6,
+      "roomsCovered": [
+        "Bridge",
+        "Operations",
+        "Proof Console",
+        "Shield Core",
+        "Vault"
+      ],
+      "cadenceKinds": [
+        "manual_card_or_crew_order",
+        "read_only_refresh_window",
+        "service_watch_visual_only"
+      ],
+      "orbitDutyWindows": [
+        {
+          "windowId": "hapa-keys-node-orbit-duty-01",
+          "cardId": "hapa-keys-node-manifest-key-audit-schedule-card",
+          "phaseBand": "approach",
+          "summary": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution."
+        },
+        {
+          "windowId": "hapa-keys-node-orbit-duty-02",
+          "cardId": "hapa-keys-node-manifest-provider-status-schedule-card",
+          "phaseBand": "periapsis",
+          "summary": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution."
+        },
+        {
+          "windowId": "hapa-keys-node-orbit-duty-03",
+          "cardId": "hapa-keys-node-manifest-redacted-secret-inventory-schedule-card",
+          "phaseBand": "egress",
+          "summary": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution."
+        },
+        {
+          "windowId": "hapa-keys-node-orbit-duty-04",
+          "cardId": "hapa-keys-node-manifest-access-review-schedule-card",
+          "phaseBand": "review",
+          "summary": "Visible service-duty watch; it may replay or display state but it does not execute the service duty."
+        },
+        {
+          "windowId": "hapa-keys-node-orbit-duty-05",
+          "cardId": "hapa-keys-node-repo-status-check-schedule-card",
+          "phaseBand": "approach",
+          "summary": "Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence."
+        },
+        {
+          "windowId": "hapa-keys-node-orbit-duty-06",
+          "cardId": "hapa-keys-node-service-health-schedule-card",
+          "phaseBand": "periapsis",
+          "summary": "Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence."
+        }
+      ]
+    },
+    {
+      "nodeId": "hapa-worldbuilding-wiki",
+      "shipClass": "Canon Archive Ark",
+      "scheduleCardCount": 6,
+      "roomsCovered": [
+        "Archive",
+        "Cargo Bay",
+        "Holo Table",
+        "Lore Bridge",
+        "Operations"
+      ],
+      "cadenceKinds": [
+        "manual_card_or_crew_order",
+        "read_only_refresh_window",
+        "service_watch_visual_only"
+      ],
+      "orbitDutyWindows": [
+        {
+          "windowId": "hapa-worldbuilding-wiki-orbit-duty-01",
+          "cardId": "hapa-worldbuilding-wiki-manifest-wiki-link-repair-schedule-card",
+          "phaseBand": "approach",
+          "summary": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution."
+        },
+        {
+          "windowId": "hapa-worldbuilding-wiki-orbit-duty-02",
+          "cardId": "hapa-worldbuilding-wiki-manifest-canon-promotion-schedule-card",
+          "phaseBand": "periapsis",
+          "summary": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution."
+        },
+        {
+          "windowId": "hapa-worldbuilding-wiki-orbit-duty-03",
+          "cardId": "hapa-worldbuilding-wiki-manifest-card-source-indexing-schedule-card",
+          "phaseBand": "egress",
+          "summary": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution."
+        },
+        {
+          "windowId": "hapa-worldbuilding-wiki-orbit-duty-04",
+          "cardId": "hapa-worldbuilding-wiki-manifest-source-provenance-sweep-schedule-card",
+          "phaseBand": "review",
+          "summary": "Visible service-duty watch; it may replay or display state but it does not execute the service duty."
+        },
+        {
+          "windowId": "hapa-worldbuilding-wiki-orbit-duty-05",
+          "cardId": "hapa-worldbuilding-wiki-repo-status-check-schedule-card",
+          "phaseBand": "approach",
+          "summary": "Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence."
+        },
+        {
+          "windowId": "hapa-worldbuilding-wiki-orbit-duty-06",
+          "cardId": "hapa-worldbuilding-wiki-service-health-schedule-card",
+          "phaseBand": "periapsis",
+          "summary": "Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence."
+        }
+      ]
+    },
+    {
+      "nodeId": "hapa-open-tasks-node",
+      "shipClass": "Logistics Dispatch Tender",
+      "scheduleCardCount": 7,
+      "roomsCovered": [
+        "Cargo Bay",
+        "Crew Desk",
+        "Dispatch",
+        "Holo Table",
+        "Operations"
+      ],
+      "cadenceKinds": [
+        "heartbeat_interval",
+        "manual_card_or_crew_order",
+        "read_only_refresh_window",
+        "service_watch_visual_only"
+      ],
+      "orbitDutyWindows": [
+        {
+          "windowId": "hapa-open-tasks-node-orbit-duty-01",
+          "cardId": "hapa-open-tasks-node-manifest-triage-tasks-schedule-card",
+          "phaseBand": "approach",
+          "summary": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution."
+        },
+        {
+          "windowId": "hapa-open-tasks-node-orbit-duty-02",
+          "cardId": "hapa-open-tasks-node-manifest-assign-crew-duty-schedule-card",
+          "phaseBand": "periapsis",
+          "summary": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution."
+        },
+        {
+          "windowId": "hapa-open-tasks-node-orbit-duty-03",
+          "cardId": "hapa-open-tasks-node-manifest-update-kanban-schedule-card",
+          "phaseBand": "egress",
+          "summary": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution."
+        },
+        {
+          "windowId": "hapa-open-tasks-node-orbit-duty-04",
+          "cardId": "hapa-open-tasks-node-manifest-close-loop-schedule-card",
+          "phaseBand": "review",
+          "summary": "Visible service-duty watch; it may replay or display state but it does not execute the service duty."
+        },
+        {
+          "windowId": "hapa-open-tasks-node-orbit-duty-05",
+          "cardId": "hapa-open-tasks-node-repo-status-check-schedule-card",
+          "phaseBand": "approach",
+          "summary": "Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence."
+        },
+        {
+          "windowId": "hapa-open-tasks-node-orbit-duty-06",
+          "cardId": "hapa-open-tasks-node-service-health-schedule-card",
+          "phaseBand": "periapsis",
+          "summary": "Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence."
+        }
+      ]
+    },
+    {
+      "nodeId": "hapa-chat-app",
+      "shipClass": "Comms Cruiser",
+      "scheduleCardCount": 6,
+      "roomsCovered": [
+        "Asset Bay",
+        "Comms",
+        "Crew Quarters",
+        "Operations",
+        "Replay Room"
+      ],
+      "cadenceKinds": [
+        "manual_card_or_crew_order",
+        "read_only_refresh_window",
+        "service_watch_visual_only"
+      ],
+      "orbitDutyWindows": [
+        {
+          "windowId": "hapa-chat-app-orbit-duty-01",
+          "cardId": "hapa-chat-app-manifest-open-workroom-schedule-card",
+          "phaseBand": "approach",
+          "summary": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution."
+        },
+        {
+          "windowId": "hapa-chat-app-orbit-duty-02",
+          "cardId": "hapa-chat-app-manifest-agent-visit-schedule-card",
+          "phaseBand": "periapsis",
+          "summary": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution."
+        },
+        {
+          "windowId": "hapa-chat-app-orbit-duty-03",
+          "cardId": "hapa-chat-app-manifest-transcript-review-schedule-card",
+          "phaseBand": "egress",
+          "summary": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution."
+        },
+        {
+          "windowId": "hapa-chat-app-orbit-duty-04",
+          "cardId": "hapa-chat-app-manifest-worker-job-dispatch-schedule-card",
+          "phaseBand": "review",
+          "summary": "Visible service-duty watch; it may replay or display state but it does not execute the service duty."
+        },
+        {
+          "windowId": "hapa-chat-app-orbit-duty-05",
+          "cardId": "hapa-chat-app-repo-status-check-schedule-card",
+          "phaseBand": "approach",
+          "summary": "Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence."
+        },
+        {
+          "windowId": "hapa-chat-app-orbit-duty-06",
+          "cardId": "hapa-chat-app-service-health-schedule-card",
+          "phaseBand": "periapsis",
+          "summary": "Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence."
+        }
+      ]
+    },
+    {
+      "nodeId": "hapa-janus-world-node",
+      "shipClass": "World Truth Kernel",
+      "scheduleCardCount": 6,
+      "roomsCovered": [
+        "Event Core",
+        "Fork Lab",
+        "Holo Table",
+        "Operations",
+        "Replay Room"
+      ],
+      "cadenceKinds": [
+        "manual_card_or_crew_order",
+        "read_only_refresh_window",
+        "service_watch_visual_only"
+      ],
+      "orbitDutyWindows": [
+        {
+          "windowId": "hapa-janus-world-node-orbit-duty-01",
+          "cardId": "hapa-janus-world-node-manifest-append-event-schedule-card",
+          "phaseBand": "approach",
+          "summary": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution."
+        },
+        {
+          "windowId": "hapa-janus-world-node-orbit-duty-02",
+          "cardId": "hapa-janus-world-node-manifest-derive-snapshot-schedule-card",
+          "phaseBand": "periapsis",
+          "summary": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution."
+        },
+        {
+          "windowId": "hapa-janus-world-node-orbit-duty-03",
+          "cardId": "hapa-janus-world-node-manifest-replay-command-schedule-card",
+          "phaseBand": "egress",
+          "summary": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution."
+        },
+        {
+          "windowId": "hapa-janus-world-node-orbit-duty-04",
+          "cardId": "hapa-janus-world-node-manifest-compare-state-schedule-card",
+          "phaseBand": "review",
+          "summary": "Visible service-duty watch; it may replay or display state but it does not execute the service duty."
+        },
+        {
+          "windowId": "hapa-janus-world-node-orbit-duty-05",
+          "cardId": "hapa-janus-world-node-repo-status-check-schedule-card",
+          "phaseBand": "approach",
+          "summary": "Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence."
+        },
+        {
+          "windowId": "hapa-janus-world-node-orbit-duty-06",
+          "cardId": "hapa-janus-world-node-service-health-schedule-card",
+          "phaseBand": "periapsis",
+          "summary": "Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence."
+        }
+      ]
+    },
+    {
+      "nodeId": "hapa-lance-node",
+      "shipClass": "Sensor Archive Lance",
+      "scheduleCardCount": 7,
+      "roomsCovered": [
+        "Archive",
+        "Index Lab",
+        "Operations",
+        "Projection Bay",
+        "Sensor Deck"
+      ],
+      "cadenceKinds": [
+        "daily_cron",
+        "manual_card_or_crew_order",
+        "read_only_refresh_window",
+        "service_watch_visual_only"
+      ],
+      "orbitDutyWindows": [
+        {
+          "windowId": "hapa-lance-node-orbit-duty-01",
+          "cardId": "hapa-lance-node-manifest-rebuild-index-schedule-card",
+          "phaseBand": "approach",
+          "summary": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution."
+        },
+        {
+          "windowId": "hapa-lance-node-orbit-duty-02",
+          "cardId": "hapa-lance-node-manifest-append-records-schedule-card",
+          "phaseBand": "periapsis",
+          "summary": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution."
+        },
+        {
+          "windowId": "hapa-lance-node-orbit-duty-03",
+          "cardId": "hapa-lance-node-manifest-search-dataset-schedule-card",
+          "phaseBand": "egress",
+          "summary": "Manual card or crew-order slot; visible in the ship/deck scheduler but not scheduled for execution."
+        },
+        {
+          "windowId": "hapa-lance-node-orbit-duty-04",
+          "cardId": "hapa-lance-node-manifest-validate-embeddings-schedule-card",
+          "phaseBand": "review",
+          "summary": "Visible service-duty watch; it may replay or display state but it does not execute the service duty."
+        },
+        {
+          "windowId": "hapa-lance-node-orbit-duty-05",
+          "cardId": "hapa-lance-node-repo-status-check-schedule-card",
+          "phaseBand": "approach",
+          "summary": "Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence."
+        },
+        {
+          "windowId": "hapa-lance-node-orbit-duty-06",
+          "cardId": "hapa-lance-node-service-health-schedule-card",
+          "phaseBand": "periapsis",
+          "summary": "Visible read-only observation duty; stale after 1800 seconds unless a generated refresh updates the evidence."
+        }
+      ]
+    }
+  ],
+  "unityRuntimeContract": {
+    "loaderHint": "Bind by nodeId and card id. Display cards as generated schedule/replay data only.",
+    "displaySurfaces": [
+      "ship duty board",
+      "room duty socket",
+      "phone deck",
+      "Overwatch dashboard"
+    ],
+    "safeCommands": [
+      "SelectDutyCard",
+      "PreviewDutyReplay",
+      "FilterScheduledDuties"
+    ],
+    "forbiddenCommands": [
+      "RunDuty",
+      "CreateCron",
+      "UpdateAutomation",
+      "StartService",
+      "WritePrefab",
+      "SaveScene"
+    ],
+    "unityGeneratedDataPath": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Data/Generated/phase3b_crew_duty_scheduler_v1.json"
+  },
+  "safety": {
+    "repoMutationEnabled": false,
+    "serviceExecutionEnabled": false,
+    "credentialAccessEnabled": false,
+    "automationMutationEnabled": false,
+    "automationTriggerEnabled": false,
+    "prefabWritesEnabled": false,
+    "persistentSceneMutationEnabled": false,
+    "canonPromotionEnabled": false,
+    "generatedAssetPromotionEnabled": false,
+    "reviewAutoAcceptanceEnabled": false,
+    "rawScheduleTextExposed": false,
+    "unityGeneratedDataCopyOnly": true
+  }
+}

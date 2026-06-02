@@ -1,0 +1,403 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hapa.local/schemas/black-horizon/node_runtime_state.schema.json",
+  "title": "Hapa Black Horizon Node Runtime State",
+  "description": "Read-only runtime observations layered beside the static fleet manifest. Every current fact must carry an explicit truth status.",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "runtimeStateId",
+    "generatedAt",
+    "source",
+    "manifestRef",
+    "nodes"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "0.1.0"
+    },
+    "runtimeStateId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "generatedAt": {
+      "type": "string",
+      "minLength": 1
+    },
+    "runtimeStateHash": {
+      "type": "string"
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "producer",
+        "truthRule"
+      ],
+      "properties": {
+        "producer": {
+          "type": "string"
+        },
+        "truthRule": {
+          "type": "string"
+        },
+        "collectionMode": {
+          "type": "string",
+          "enum": [
+            "manual_sample",
+            "compiler_scaffold",
+            "unity_probe",
+            "automated_runtime_probe"
+          ]
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "manifestRef": {
+      "type": "object",
+      "required": [
+        "manifestId",
+        "manifestHash",
+        "manifestGeneratedAt",
+        "manifestPath"
+      ],
+      "properties": {
+        "manifestId": {
+          "type": "string"
+        },
+        "manifestHash": {
+          "type": "string"
+        },
+        "manifestGeneratedAt": {
+          "type": "string"
+        },
+        "manifestPath": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "nodes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/nodeRuntimeState"
+      }
+    }
+  },
+  "$defs": {
+    "nodeRuntimeState": {
+      "type": "object",
+      "required": [
+        "id",
+        "displayName",
+        "staticRef",
+        "liveState",
+        "signals",
+        "readOnlyDuties"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "displayName": {
+          "type": "string"
+        },
+        "staticRef": {
+          "$ref": "#/$defs/staticRef"
+        },
+        "liveState": {
+          "$ref": "#/$defs/liveState"
+        },
+        "signals": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/runtimeSignal"
+          }
+        },
+        "readOnlyDuties": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/readOnlyDuty"
+          }
+        },
+        "deltas": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/runtimeDelta"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "staticRef": {
+      "type": "object",
+      "required": [
+        "manifestNodeId",
+        "repoPath",
+        "branchAtManifest",
+        "commitAtManifest",
+        "manifestStatus",
+        "manifestRepoHealthState",
+        "manifestDirtyCount",
+        "manifestShipClass",
+        "manifestNodeType",
+        "manifestRarity"
+      ],
+      "properties": {
+        "manifestNodeId": {
+          "type": "string"
+        },
+        "repoPath": {
+          "type": "string"
+        },
+        "branchAtManifest": {
+          "type": "string"
+        },
+        "commitAtManifest": {
+          "type": "string"
+        },
+        "manifestStatus": {
+          "type": "string"
+        },
+        "manifestRepoHealthState": {
+          "type": "string"
+        },
+        "manifestDirtyCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "manifestShipClass": {
+          "type": "string"
+        },
+        "manifestNodeType": {
+          "type": "string"
+        },
+        "manifestRarity": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "liveState": {
+      "type": "object",
+      "required": [
+        "overall",
+        "truthStatus",
+        "confidence",
+        "lastObservedAt",
+        "summary"
+      ],
+      "properties": {
+        "overall": {
+          "type": "string",
+          "enum": [
+            "unknown",
+            "observed_ok",
+            "observed_warn",
+            "observed_error",
+            "stale",
+            "unavailable"
+          ]
+        },
+        "truthStatus": {
+          "$ref": "#/$defs/truthStatus"
+        },
+        "confidence": {
+          "type": "string",
+          "enum": [
+            "none",
+            "low",
+            "medium",
+            "high"
+          ]
+        },
+        "lastObservedAt": {
+          "type": "string"
+        },
+        "summary": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "runtimeSignal": {
+      "type": "object",
+      "required": [
+        "id",
+        "kind",
+        "truthStatus",
+        "observedAt",
+        "source",
+        "severity",
+        "summary",
+        "staleAfterSeconds"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "repo",
+            "service",
+            "process",
+            "task",
+            "overwatch_event",
+            "manual",
+            "unknown"
+          ]
+        },
+        "truthStatus": {
+          "$ref": "#/$defs/truthStatus"
+        },
+        "observedAt": {
+          "type": "string"
+        },
+        "source": {
+          "type": "string"
+        },
+        "severity": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5
+        },
+        "value": {},
+        "summary": {
+          "type": "string"
+        },
+        "staleAfterSeconds": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "links": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/link"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "readOnlyDuty": {
+      "type": "object",
+      "required": [
+        "id",
+        "label",
+        "status",
+        "truthStatus",
+        "commandSafety",
+        "lastRunAt",
+        "source",
+        "summary"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "label": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "not_run",
+            "running",
+            "passed",
+            "warning",
+            "failed",
+            "blocked",
+            "unknown"
+          ]
+        },
+        "truthStatus": {
+          "$ref": "#/$defs/truthStatus"
+        },
+        "commandSafety": {
+          "type": "string",
+          "enum": [
+            "read_only",
+            "proposal_only",
+            "requires_confirmation",
+            "forbidden"
+          ]
+        },
+        "lastRunAt": {
+          "type": "string"
+        },
+        "source": {
+          "type": "string"
+        },
+        "summary": {
+          "type": "string"
+        },
+        "outputSummary": {
+          "type": "string"
+        },
+        "signals": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "output": {}
+      },
+      "additionalProperties": false
+    },
+    "runtimeDelta": {
+      "type": "object",
+      "required": [
+        "field",
+        "manifestValue",
+        "runtimeValue",
+        "truthStatus",
+        "summary"
+      ],
+      "properties": {
+        "field": {
+          "type": "string"
+        },
+        "manifestValue": {},
+        "runtimeValue": {},
+        "truthStatus": {
+          "$ref": "#/$defs/truthStatus"
+        },
+        "summary": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "link": {
+      "type": "object",
+      "required": [
+        "label",
+        "href"
+      ],
+      "properties": {
+        "label": {
+          "type": "string"
+        },
+        "href": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "truthStatus": {
+      "type": "string",
+      "enum": [
+        "static_manifest",
+        "live_observation",
+        "inferred",
+        "unknown"
+      ]
+    }
+  },
+  "additionalProperties": false
+}

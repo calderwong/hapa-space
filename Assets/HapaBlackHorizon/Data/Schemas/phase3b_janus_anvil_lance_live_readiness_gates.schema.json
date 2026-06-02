@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.phase3b.janus_anvil_lance_live_readiness_gates.v0.1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "gatePackId",
+    "truthStatus",
+    "summary",
+    "readinessGates",
+    "humanAuthoritySequence",
+    "integrationLanes",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.phase3b.janus_anvil_lance_live_readiness_gates.v0.1"
+    },
+    "gatePackId": {
+      "const": "phase3b-janus-anvil-lance-live-readiness-gates"
+    },
+    "truthStatus": {
+      "const": "future_authority_readiness_gates"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "readinessGates": {
+      "type": "array"
+    },
+    "safety": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

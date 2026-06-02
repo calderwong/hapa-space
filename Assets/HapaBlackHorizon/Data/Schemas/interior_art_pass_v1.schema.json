@@ -1,0 +1,161 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hapa.local/schemas/black-horizon/interior_art_pass_v1.schema.json",
+  "title": "Hapa Black Horizon Interior Art Pass V1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "artPassId",
+    "safety",
+    "source",
+    "summary",
+    "styleTokens",
+    "targetShips"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.interior_art_pass.v0.1"
+    },
+    "generatedAt": {
+      "type": "string"
+    },
+    "artPassId": {
+      "type": "string"
+    },
+    "truthStatus": {
+      "type": "string"
+    },
+    "safety": {
+      "type": "object",
+      "required": [
+        "vendorAssetMutationEnabled",
+        "prefabWritesEnabled",
+        "persistentSceneMutationEnabled",
+        "repositoryMutationEnabled",
+        "serviceExecutionEnabled",
+        "credentialAccessEnabled",
+        "generatedRuntimeOnly"
+      ],
+      "properties": {
+        "vendorAssetMutationEnabled": {
+          "const": false
+        },
+        "prefabWritesEnabled": {
+          "const": false
+        },
+        "persistentSceneMutationEnabled": {
+          "const": false
+        },
+        "repositoryMutationEnabled": {
+          "const": false
+        },
+        "serviceExecutionEnabled": {
+          "const": false
+        },
+        "credentialAccessEnabled": {
+          "const": false
+        },
+        "generatedRuntimeOnly": {
+          "const": true
+        }
+      }
+    },
+    "source": {
+      "type": "object"
+    },
+    "summary": {
+      "type": "object",
+      "required": [
+        "targetShipCount",
+        "roomTreatmentCount",
+        "panelAffordanceCount",
+        "runtimeDataOnly"
+      ],
+      "properties": {
+        "targetShipCount": {
+          "const": 2
+        },
+        "roomTreatmentCount": {
+          "type": "integer",
+          "minimum": 10
+        },
+        "panelAffordanceCount": {
+          "type": "integer",
+          "minimum": 30
+        },
+        "runtimeDataOnly": {
+          "const": true
+        }
+      }
+    },
+    "styleTokens": {
+      "type": "object"
+    },
+    "targetShips": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": [
+          "nodeId",
+          "displayName",
+          "shipClass",
+          "styleIntent",
+          "roomTreatments"
+        ],
+        "properties": {
+          "nodeId": {
+            "type": "string"
+          },
+          "roomTreatments": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "roomName",
+                "diegeticName",
+                "identityLabel",
+                "purpose",
+                "panelAffordances",
+                "wayfinding"
+              ],
+              "properties": {
+                "roomName": {
+                  "type": "string"
+                },
+                "diegeticName": {
+                  "type": "string"
+                },
+                "identityLabel": {
+                  "type": "string"
+                },
+                "purpose": {
+                  "type": "string"
+                },
+                "panelAffordances": {
+                  "type": "array",
+                  "minItems": 3,
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "id",
+                      "label",
+                      "group",
+                      "truthStatus",
+                      "commandSafety",
+                      "visual",
+                      "progressiveDisclosure",
+                      "honestUIRule"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.phase3b.promotion_workbench_v2_authority_dry_run.v0.1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "workbenchId",
+    "truthStatus",
+    "summary",
+    "authorityLanes",
+    "dryRunScenarios",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.phase3b.promotion_workbench_v2_authority_dry_run.v0.1"
+    },
+    "workbenchId": {
+      "const": "phase3b-promotion-workbench-v2-authority-dry-run"
+    },
+    "truthStatus": {
+      "const": "proposal_only_authority_dry_run"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "authorityLanes": {
+      "type": "array"
+    },
+    "dryRunScenarios": {
+      "type": "array"
+    },
+    "safety": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

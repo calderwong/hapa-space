@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.unity_generated_data_hub.v0.1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "hubId",
+    "generatedAt",
+    "truthStatus",
+    "summary",
+    "artifacts",
+    "blockedItems",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.unity_generated_data_hub.v0.1"
+    },
+    "hubId": {
+      "type": "string"
+    },
+    "generatedAt": {
+      "type": "string"
+    },
+    "truthStatus": {
+      "const": "runtime_generated_data_index"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "visualStates": {
+      "type": "object"
+    },
+    "operatorSections": {
+      "type": "array"
+    },
+    "artifacts": {
+      "type": "array"
+    },
+    "blockedItems": {
+      "type": "array"
+    },
+    "safety": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

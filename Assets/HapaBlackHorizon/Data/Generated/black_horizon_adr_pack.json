@@ -1,0 +1,211 @@
+{
+  "schemaVersion": "hapa.black_horizon.adr_pack.v0.1",
+  "generatedAt": "2026-05-31T01:00:10Z",
+  "packId": "black-horizon-architecture-decision-record-pack-v1",
+  "truthStatus": "future_authority_architecture",
+  "source": {
+    "producer": "hapa-fleet-compiler/generate_black_horizon_adr_pack.py",
+    "taskId": "phase3-architecture-decision-record-pack",
+    "skillFormat": "unity-adr"
+  },
+  "summary": {
+    "adrCount": 6,
+    "requiredAdrCount": 5,
+    "evidenceLinkedAdrs": 6,
+    "safetyBoundaryCount": 8,
+    "futureAuthorityRecords": 6,
+    "readyForHumanReview": true
+  },
+  "adrs": [
+    {
+      "id": "ADR-001",
+      "slug": "generated-data-authority",
+      "title": "Generated Data Is Evidence, Not Authority",
+      "status": "accepted-for-prototype",
+      "decision": "Black Horizon generated JSON/schema files are runtime evidence and operator UI input, not authority to mutate repositories, services, Unity prefabs, scenes, canon, or generated assets.",
+      "context": "The MVP now has many generated artifacts: fleet manifest, runtime state, card exports, match loops, cockpit contracts, onboarding packs, telemetry dashboard, and promotion protocols. They make the world legible, but they must not become silent writers.",
+      "options": [
+        "Treat generated files as direct source of truth and let runtimes act on them automatically.",
+        "Treat generated files as proposal/evidence snapshots that require explicit Review Gate decisions before any writer exists.",
+        "Avoid generated files and keep all proof in prose reports only."
+      ],
+      "chosenOption": "Use generated files as proposal/evidence snapshots with truth lanes and human gates.",
+      "whyThisOptionWon": "It preserves the game-like feedback loop while keeping authority visible, reversible, and reviewable.",
+      "consequences": [
+        "Every generated artifact needs truth status, source path, and safety flags.",
+        "Unity can read generated data for display and non-persistent previews.",
+        "Future writers must be separate implementation cards with their own human approval."
+      ],
+      "revisitTriggers": [
+        "A human explicitly authorizes a writer implementation.",
+        "Generated data begins driving persistent scene or prefab changes.",
+        "A live service accepts generated data as canonical input."
+      ],
+      "evidence": [
+        "hapa-fleet-compiler/unity_generated_data_hub.json",
+        "hapa-mvp-demo-notes/UNITY_GENERATED_DATA_HUB_REPORT.md",
+        "hapa-mvp-demo-notes/ASSET_KIT_PROMOTION_PROTOCOL_REPORT.md"
+      ]
+    },
+    {
+      "id": "ADR-002",
+      "slug": "review-gate-promotion-ladder",
+      "title": "Review Gate Is The Promotion Boundary",
+      "status": "accepted-for-prototype",
+      "decision": "Accept, revise, promote, and defer decisions must pass through the evidence-linked Review Gate before review cards become done work or follow-up authority cards.",
+      "context": "The board is intentionally review-heavy. This protects the human from accidental acceptance and makes promotion a deliberate act instead of a side effect of a cool demo animation.",
+      "options": [
+        "Let agents auto-accept cards after smoke checks pass.",
+        "Use Review Gate decisions with notes and evidence links for every acceptance or promotion.",
+        "Keep review decisions outside the board in chat only."
+      ],
+      "chosenOption": "Use Review Gate decisions with notes and evidence links.",
+      "whyThisOptionWon": "It keeps the project auditable and lets the game layer create proposals without pretending to be permission.",
+      "consequences": [
+        "Review cards can accumulate until a human makes decisions.",
+        "Promotion means create or authorize the next card, not silently mutate assets.",
+        "Reports and generated data must include evidence links."
+      ],
+      "revisitTriggers": [
+        "Human asks for batch review tooling.",
+        "Review queue grows too large to inspect manually.",
+        "A card class becomes low-risk enough for predefined acceptance rules."
+      ],
+      "evidence": [
+        "hapa-mvp-demo-notes/HUMAN_REVIEW_ACCEPTANCE_GATE_REPORT.md",
+        "hapa-overwatch-kanban/docs/OVERWATCH_KANBAN_PROTOCOL.md",
+        "hapa-mvp-demo-notes/PHASE3_REVIEW_ACCEPTANCE_SESSION_PACK.md"
+      ]
+    },
+    {
+      "id": "ADR-003",
+      "slug": "janus-anvil-lance-ownership",
+      "title": "Janus, Anvil, And Lance Stay Draft/Read-Only Until Promoted",
+      "status": "accepted-for-prototype",
+      "decision": "Janus world-state, Anvil card records, and Lance retrieval records remain generated/draft/read-only until a human authorizes live service writes or dataset promotion.",
+      "context": "The MVP stages Janus commands, Anvil records, Lance JSONL, ship cards, and match proposals. These are useful for planning but touch future service and dataset authority.",
+      "options": [
+        "Immediately push generated cards and world-state into live services.",
+        "Stage offline import plans with id parity, hashes, rollback steps, and human gates.",
+        "Do not model Janus, Anvil, or Lance until services are fully live."
+      ],
+      "chosenOption": "Stage offline import plans and read-only handshakes.",
+      "whyThisOptionWon": "It lets design and review progress without credentials, auth headers, or live mutation.",
+      "consequences": [
+        "Draft/non-canon labels must remain visible.",
+        "Auth-required endpoints stay marked as blocked until a human grants token authority.",
+        "Card and world-state promotion need separate runbooks."
+      ],
+      "revisitTriggers": [
+        "A human grants token/auth authority for a live read.",
+        "Anvil/Lance import is ready for a human-run service write.",
+        "Janus becomes the authoritative world-state backend for a match."
+      ],
+      "evidence": [
+        "hapa-mvp-demo-notes/JANUS_READONLY_HANDSHAKE_REPORT.md",
+        "hapa-mvp-demo-notes/ANVIL_LANCE_CARD_REVIEW_IMPORT_PLAN_REPORT.md",
+        "hapa-fleet-compiler/anvil_lance_card_review_import_plan.json"
+      ]
+    },
+    {
+      "id": "ADR-004",
+      "slug": "unity-persistence-rules",
+      "title": "Unity Prototype Work Uses Runtime/Generated Copies Before Persistence",
+      "status": "accepted-for-prototype",
+      "decision": "Unity may consume generated data and spawn runtime-only previews, but prefab writes and persistent scene mutation remain disabled unless a human explicitly authorizes a writer card.",
+      "context": "The scene has walkable ships, interiors, preview builders, cards, panels, and kit-backed generated variants. Persistent writes would be high blast-radius and hard to audit during fast prototyping.",
+      "options": [
+        "Apply generated preview changes directly to prefabs and scenes.",
+        "Keep generated data under Assets/HapaBlackHorizon/Data and render runtime-only previews.",
+        "Stop syncing generated data into Unity."
+      ],
+      "chosenOption": "Sync generated data for display and runtime previews only.",
+      "whyThisOptionWon": "It supports fast demo iteration while preserving vendor assets, scene integrity, and reviewability.",
+      "consequences": [
+        "Generated Unity data copies must hash-match source artifacts.",
+        "Runtime previews need visible no-persistence labels.",
+        "Any future prefab writer needs exact confirmation, rollback, and review evidence."
+      ],
+      "revisitTriggers": [
+        "Human accepts an asset promotion protocol and requests a writer design.",
+        "Runtime previews become too expensive to regenerate.",
+        "A stable prefab candidate needs capture/review outside Play Mode."
+      ],
+      "evidence": [
+        "hapa-mvp-demo-notes/PROCEDURAL_FLEET_BUILDER_V2_REPORT.md",
+        "hapa-mvp-demo-notes/ASSET_KIT_PROMOTION_PROTOCOL_REPORT.md",
+        "hapa-fleet-compiler/build_recipe_promotion_dry_run.json"
+      ]
+    },
+    {
+      "id": "ADR-005",
+      "slug": "phone-trust-boundary",
+      "title": "Phone Deck Is Local Visual Control, Not Authentication",
+      "status": "accepted-for-prototype",
+      "decision": "Phone session codes, QR URLs, orientation, motion, and card commands are local visual/control provenance only and do not authenticate identity, grant credentials, or authorize mutation.",
+      "context": "The phone is central to the second-screen design. It can send Focus, Interior, Exit, card, filter, and motion-intent commands, but those commands must stay bounded.",
+      "options": [
+        "Treat possession of the QR/session code as authenticated control.",
+        "Treat the phone as a safe local command surface with an allowlist and visible rejection.",
+        "Remove phone support until full authentication exists."
+      ],
+      "chosenOption": "Use an allowlisted local command surface with visible rejection.",
+      "whyThisOptionWon": "It proves the product interaction without confusing a pairing code with security authority.",
+      "consequences": [
+        "Unsupported commands must be rejected before Unity.",
+        "Motion data must stay local visual intent without GPS or identity claims.",
+        "Physical-phone proof remains human-observed until a dedicated review accepts it."
+      ],
+      "revisitTriggers": [
+        "Phone controls need real account identity.",
+        "Remote network access is introduced.",
+        "Phone commands become capable of mutating services, repos, assets, or scenes."
+      ],
+      "evidence": [
+        "hapa-mvp-demo-notes/PHONE_CONTROL_WIRING_FIX_REPORT.md",
+        "hapa-mvp-demo-notes/PHONE_MOTION_6DOF_PROOF_REPORT.md",
+        "hapa-phone-deck-bridge/smoke-phone-controls.mjs"
+      ]
+    },
+    {
+      "id": "ADR-006",
+      "slug": "asset-kit-source-protection",
+      "title": "Purchased Kit Assets Remain Vendor References Until Hapa Promotion",
+      "status": "accepted-for-prototype",
+      "decision": "Purchased Unity kit assets stay in their vendor root and are referenced by metadata; Hapa-owned variants must be generated or authored under Hapa paths only after human review.",
+      "context": "The sci-fi kit gives the MVP good-enough ships and interiors. It also introduces license, provenance, and destructive-edit risks.",
+      "options": [
+        "Edit vendor kit prefabs directly for speed.",
+        "Reference vendor assets and create Hapa generated candidates behind gates.",
+        "Avoid the purchased kit and build all assets from scratch."
+      ],
+      "chosenOption": "Reference vendor assets and gate Hapa generated candidates.",
+      "whyThisOptionWon": "It protects purchased assets while preserving the fast visual scaffold that made the MVP legible.",
+      "consequences": [
+        "Module metadata must record vendor prefab paths and Hapa variant destinations.",
+        "Rollback must never delete or rewrite vendor sources.",
+        "Canon asset acceptance remains separate from generated preview creation."
+      ],
+      "revisitTriggers": [
+        "A license review changes allowed use.",
+        "A human requests publication/export of kit-backed assets.",
+        "A Hapa-owned replacement asset is available."
+      ],
+      "evidence": [
+        "hapa-fleet-compiler/module_library.json",
+        "hapa-mvp-demo-notes/MODULE_LIBRARY_METADATA_REPORT.md",
+        "hapa-mvp-demo-notes/ASSET_KIT_PROMOTION_PROTOCOL_REPORT.md"
+      ]
+    }
+  ],
+  "safety": {
+    "repoMutationEnabled": false,
+    "serviceExecutionEnabled": false,
+    "credentialAccessEnabled": false,
+    "prefabWritesEnabled": false,
+    "persistentSceneMutationEnabled": false,
+    "canonPromotionEnabled": false,
+    "generatedAssetPromotionEnabled": false,
+    "humanReviewGateRequired": true
+  }
+}

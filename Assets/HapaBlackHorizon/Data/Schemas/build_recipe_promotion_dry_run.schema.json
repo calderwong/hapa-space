@@ -1,0 +1,194 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hapa.local/schemas/black-horizon/build_recipe_promotion_dry_run.schema.json",
+  "title": "Hapa Build Recipe Promotion Dry-Run Command Envelope",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "dryRunId",
+    "truthStatus",
+    "safeMode",
+    "proposalOnly",
+    "dryRunOnly",
+    "promotionEnabled",
+    "source",
+    "summary",
+    "forbiddenWrites",
+    "commandEnvelopes"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.build_recipe_promotion_dry_run.v0.1"
+    },
+    "generatedAt": {
+      "type": "string"
+    },
+    "dryRunId": {
+      "type": "string"
+    },
+    "truthStatus": {
+      "const": "proposal_only_dry_run"
+    },
+    "safeMode": {
+      "const": true
+    },
+    "proposalOnly": {
+      "const": true
+    },
+    "dryRunOnly": {
+      "const": true
+    },
+    "promotionEnabled": {
+      "const": false
+    },
+    "source": {
+      "type": "object"
+    },
+    "summary": {
+      "$ref": "#/$defs/summary"
+    },
+    "forbiddenWrites": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "commandEnvelopes": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "$ref": "#/$defs/commandEnvelope"
+      }
+    },
+    "mvpAction": {
+      "type": "string"
+    }
+  },
+  "$defs": {
+    "summary": {
+      "type": "object",
+      "required": [
+        "reviewEntries",
+        "commandAttempts",
+        "missingConfirmationRefused",
+        "wrongConfirmationRefused",
+        "acceptedDryRuns",
+        "proposedChanges",
+        "prefabWritesEnabled",
+        "sceneMutationEnabled",
+        "repositoryMutationEnabled",
+        "serviceExecutionEnabled",
+        "credentialAccessEnabled",
+        "boardEventProposalReady"
+      ],
+      "properties": {
+        "reviewEntries": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "commandAttempts": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "missingConfirmationRefused": {
+          "const": true
+        },
+        "wrongConfirmationRefused": {
+          "const": true
+        },
+        "acceptedDryRuns": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "proposedChanges": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "prefabWritesEnabled": {
+          "const": false
+        },
+        "sceneMutationEnabled": {
+          "const": false
+        },
+        "repositoryMutationEnabled": {
+          "const": false
+        },
+        "serviceExecutionEnabled": {
+          "const": false
+        },
+        "credentialAccessEnabled": {
+          "const": false
+        },
+        "boardEventProposalReady": {
+          "const": true
+        }
+      },
+      "additionalProperties": false
+    },
+    "commandEnvelope": {
+      "type": "object",
+      "required": [
+        "id",
+        "command",
+        "recipeId",
+        "confirmationPhrase",
+        "status",
+        "reason",
+        "proposalOnly",
+        "dryRunOnly",
+        "mutationEnabled",
+        "proposedChanges",
+        "boardEventTemplate"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "command": {
+          "const": "ConfirmBuildRecipePromotion"
+        },
+        "recipeId": {
+          "type": "string"
+        },
+        "confirmationPhrase": {
+          "type": "string"
+        },
+        "expectedConfirmationPhrase": {
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "refused_missing_confirmation",
+            "refused_wrong_confirmation",
+            "accepted_dry_run_only"
+          ]
+        },
+        "reason": {
+          "type": "string"
+        },
+        "proposalOnly": {
+          "const": true
+        },
+        "dryRunOnly": {
+          "const": true
+        },
+        "mutationEnabled": {
+          "const": false
+        },
+        "proposedChanges": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "boardEventTemplate": {
+          "type": "object"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

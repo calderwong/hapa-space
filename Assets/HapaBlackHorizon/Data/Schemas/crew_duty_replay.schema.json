@@ -1,0 +1,189 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hapa.local/schemas/black-horizon/crew_duty_replay.schema.json",
+  "title": "Hapa Crew Duty Replay",
+  "type": "object",
+  "required": ["schemaVersion", "crewDutyReplayId", "generatedAt", "source", "summary", "nodes"],
+  "properties": {
+    "schemaVersion": { "const": "0.2.0" },
+    "crewDutyReplayId": { "type": "string" },
+    "generatedAt": { "type": "string" },
+    "crewDutyReplayHash": { "type": "string" },
+    "source": {
+      "type": "object",
+      "required": ["producer", "truthRule", "manifestPath", "runtimeStatePath", "eventLogPath"],
+      "properties": {
+        "producer": { "type": "string" },
+        "truthRule": { "type": "string" },
+        "manifestPath": { "type": "string" },
+        "runtimeStatePath": { "type": "string" },
+        "eventLogPath": { "type": "string" },
+        "eventCount": { "type": "integer" }
+      }
+    },
+    "summary": {
+      "type": "object",
+      "required": [
+        "nodeCount",
+        "crewSlots",
+        "assignedDuties",
+        "replayEvents",
+        "mappedBoardTasks",
+        "safeReplayOnly",
+        "identityRecords",
+        "humanIdentityRecords",
+        "avatarIdentityRecords",
+        "agentIdentityRecords",
+        "cronIdentityRecords",
+        "serviceDutyIdentityRecords",
+        "placeholderIdentityRecords",
+        "authorityDisabledRecords"
+      ],
+      "properties": {
+        "nodeCount": { "type": "integer", "minimum": 1 },
+        "crewSlots": { "type": "integer", "minimum": 1 },
+        "assignedDuties": { "type": "integer", "minimum": 1 },
+        "replayEvents": { "type": "integer", "minimum": 0 },
+        "mappedBoardTasks": { "type": "integer", "minimum": 0 },
+        "safeReplayOnly": { "type": "boolean" },
+        "identityRecords": { "type": "integer", "minimum": 1 },
+        "humanIdentityRecords": { "type": "integer", "minimum": 1 },
+        "avatarIdentityRecords": { "type": "integer", "minimum": 1 },
+        "agentIdentityRecords": { "type": "integer", "minimum": 1 },
+        "cronIdentityRecords": { "type": "integer", "minimum": 1 },
+        "serviceDutyIdentityRecords": { "type": "integer", "minimum": 1 },
+        "placeholderIdentityRecords": { "type": "integer", "minimum": 1 },
+        "authorityDisabledRecords": { "type": "integer", "minimum": 1 },
+        "identityKinds": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "nodes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "displayName", "crew", "duties", "replayEvents", "safety"],
+        "properties": {
+          "id": { "type": "string" },
+          "displayName": { "type": "string" },
+          "nodeType": { "type": "string" },
+          "shipClass": { "type": "string" },
+          "crewCapacity": { "type": "integer" },
+          "crew": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["id", "label", "role", "identityKind", "identity", "avatar", "authority", "station", "primaryDuty"],
+              "properties": {
+                "id": { "type": "string" },
+                "label": { "type": "string" },
+                "role": { "type": "string" },
+                "identityKind": { "type": "string" },
+                "provenanceKinds": { "type": "array", "items": { "type": "string" } },
+                "authorityStatus": { "type": "string" },
+                "identity": {
+                  "type": "object",
+                  "required": ["id", "kind", "displayName", "truthStatus", "provenanceSource", "linkedActor", "summary"],
+                  "properties": {
+                    "id": { "type": "string" },
+                    "kind": { "type": "string" },
+                    "displayName": { "type": "string" },
+                    "truthStatus": { "type": "string" },
+                    "provenanceSource": { "type": "string" },
+                    "linkedActor": { "type": "string" },
+                    "attribution": { "type": "string" },
+                    "summary": { "type": "string" }
+                  }
+                },
+                "avatar": {
+                  "type": "object",
+                  "required": ["id", "kind", "truthStatus", "summary"],
+                  "properties": {
+                    "id": { "type": "string" },
+                    "kind": { "type": "string" },
+                    "truthStatus": { "type": "string" },
+                    "summary": { "type": "string" }
+                  }
+                },
+                "authority": {
+                  "type": "object",
+                  "required": ["status", "canExecuteWork", "canMutateRepositories", "canCallServices", "canWriteAssets", "permissionSource", "summary"],
+                  "properties": {
+                    "status": { "const": "visual_only_no_execution_authority" },
+                    "canExecuteWork": { "const": false },
+                    "canMutateRepositories": { "const": false },
+                    "canCallServices": { "const": false },
+                    "canWriteAssets": { "const": false },
+                    "permissionSource": { "type": "string" },
+                    "summary": { "type": "string" }
+                  }
+                },
+                "station": { "type": "string" },
+                "primaryDuty": { "type": "string" },
+                "knowledgeScope": { "type": "array", "items": { "type": "string" } },
+                "source": { "type": "string" }
+              }
+            }
+          },
+          "duties": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["id", "dutyId", "label", "assignedCrewId", "status", "commandSafety", "replaySafety"],
+              "properties": {
+                "id": { "type": "string" },
+                "dutyId": { "type": "string" },
+                "label": { "type": "string" },
+                "assignedCrewId": { "type": "string" },
+                "assignedCrewLabel": { "type": "string" },
+                "assignedIdentityKind": { "type": "string" },
+                "assignedProvenanceKinds": { "type": "array", "items": { "type": "string" } },
+                "assignedAuthorityStatus": { "type": "string" },
+                "room": { "type": "string" },
+                "status": { "type": "string" },
+                "truthStatus": { "type": "string" },
+                "commandSafety": { "type": "string", "enum": ["read_only", "proposal_only", "requires_confirmation", "forbidden"] },
+                "cadence": { "type": "string" },
+                "source": { "type": "string" },
+                "summary": { "type": "string" },
+                "replaySafety": { "const": "visual_only" }
+              }
+            }
+          },
+          "replayEvents": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["id", "kind", "truthStatus", "summary", "replayAction", "replaySafety"],
+              "properties": {
+                "id": { "type": "string" },
+                "kind": { "type": "string" },
+                "truthStatus": { "type": "string" },
+                "observedAt": { "type": "string" },
+                "actor": { "type": "string" },
+                "actorIdentityKind": { "type": "string" },
+                "actorAuthorityStatus": { "type": "string" },
+                "sourceEventId": { "type": "string" },
+                "taskId": { "type": "string" },
+                "summary": { "type": "string" },
+                "replayAction": { "type": "string" },
+                "replaySafety": { "const": "visual_only" }
+              }
+            }
+          },
+          "safety": {
+            "type": "object",
+            "required": ["commandSafety", "mutationEnabled", "rule"],
+            "properties": {
+              "commandSafety": { "const": "visual_only" },
+              "mutationEnabled": { "const": false },
+              "rule": { "type": "string" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,2232 @@
+{
+  "schemaVersion": "hapa.black_horizon.phase9_node_workboard_interiors.v0.1",
+  "contractId": "black-horizon-phase9-node-workboard-interiors-v1",
+  "generatedAt": "2026-06-02T04:47:53.914Z",
+  "truthStatus": "verified_overwatch_projection",
+  "projectId": "hapa-black-horizon-mvp",
+  "phase": "Phase 9",
+  "taskId": "phase9-node-workboard-data-contract",
+  "summary": {
+    "fleetNodeCount": 10,
+    "populatedBoards": 6,
+    "sourceTaskCount": 167,
+    "activeTaskCount": 84,
+    "blockedTaskCount": 5,
+    "reviewTaskCount": 74,
+    "columns": [
+      "backlog",
+      "ready",
+      "in_progress",
+      "review",
+      "done",
+      "blocked"
+    ]
+  },
+  "sourceAnchors": [
+    {
+      "label": "Overwatch Kanban state",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson",
+      "truthLane": "append_only_project_state"
+    },
+    {
+      "label": "Phase 7 web companion node contract",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-card-table-prototype/public/assets/generated/phase7_web_companion_data_contract.json",
+      "truthLane": "web_runtime_node_manifest"
+    }
+  ],
+  "mapping": {
+    "sourceNodeToShipNode": {
+      "hapa-dev-proto": "hapa-dev-proto",
+      "hapa-space": "hapa-dev-proto",
+      "hapa-black-horizon-mvp": "hapa-dev-proto",
+      "hapa-card-table-prototype": "hapa-dev-proto",
+      "hapa-telemetry-node": "hapa-telemetry-node",
+      "hapa-anvil-node": "hapa-anvil-node",
+      "hapa-fleet-compiler": "hapa-anvil-node",
+      "hapa-mlx-station": "hapa-mlx-station",
+      "hapa-media-node": "hapa-mlx-station",
+      "hapa-keys-node": "hapa-keys-node",
+      "hapa-worldbuilding-wiki": "hapa-worldbuilding-wiki",
+      "hapa-wiki-viewer": "hapa-worldbuilding-wiki",
+      "hapa-second-brain": "hapa-worldbuilding-wiki",
+      "hapa-mvp-demo-notes": "hapa-worldbuilding-wiki",
+      "hapa-open-tasks-node": "hapa-open-tasks-node",
+      "hapa-agent-registry-node": "hapa-open-tasks-node",
+      "hapa-overwatch-kanban": "hapa-open-tasks-node",
+      "hapa-quest-keeper": "hapa-open-tasks-node",
+      "hapa-phone-deck-bridge": "hapa-open-tasks-node",
+      "hapa-chat-app": "hapa-chat-app",
+      "hapa-janus-world-node": "hapa-janus-world-node",
+      "hapa-lance-node": "hapa-lance-node"
+    },
+    "note": "Support repos are projected into fleet-facing ship workboards so the interior view can explain repo work as ship duties."
+  },
+  "boards": [
+    {
+      "nodeId": "hapa-dev-proto",
+      "title": "hapa-dev-proto",
+      "role": "Command Station / Integration Control",
+      "columnCounts": {
+        "backlog": 1,
+        "ready": 0,
+        "in_progress": 0,
+        "review": 41,
+        "done": 35,
+        "blocked": 0
+      },
+      "activeCount": 42,
+      "directCount": 3,
+      "supportCount": 74,
+      "blockedCount": 0,
+      "reviewCount": 41,
+      "topCards": [
+        {
+          "id": "phase9-3d-interior-workboard-screen",
+          "title": "Render diegetic 3D workboard screen in the node room",
+          "column": "review",
+          "priority": "P0",
+          "owner": "Red",
+          "sourceNode": "hapa-card-table-prototype",
+          "mappedNode": "hapa-dev-proto",
+          "lane": "Phase 9 / 3D Interior",
+          "tags": [
+            "phase9",
+            "3d",
+            "workboard",
+            "interior"
+          ],
+          "updatedAt": "2026-06-02T03:57:04.028Z",
+          "direct": false
+        },
+        {
+          "id": "phase9-browser-interior-workboard-panel",
+          "title": "Render selected-node Kanban panel in browser interior",
+          "column": "review",
+          "priority": "P0",
+          "owner": "Green",
+          "sourceNode": "hapa-card-table-prototype",
+          "mappedNode": "hapa-dev-proto",
+          "lane": "Phase 9 / Browser Interior",
+          "tags": [
+            "phase9",
+            "browser",
+            "interior",
+            "kanban"
+          ],
+          "updatedAt": "2026-06-02T03:57:04.027Z",
+          "direct": false
+        },
+        {
+          "id": "phase7-unity-scene-launch-repair",
+          "title": "Phase 7 Unity scene launch repair",
+          "column": "review",
+          "priority": "P0",
+          "owner": "Red",
+          "sourceNode": "hapa-space",
+          "mappedNode": "hapa-dev-proto",
+          "lane": "Unity / Launch",
+          "tags": [
+            "phase7",
+            "unity",
+            "scene",
+            "launch"
+          ],
+          "updatedAt": "2026-06-01T22:50:12.055Z",
+          "direct": false
+        },
+        {
+          "id": "phase7-browser-loads-generated-fleet",
+          "title": "Phase 7 browser loads generated fleet",
+          "column": "review",
+          "priority": "P0",
+          "owner": "Green",
+          "sourceNode": "hapa-card-table-prototype",
+          "mappedNode": "hapa-dev-proto",
+          "lane": "Web / Runtime",
+          "tags": [
+            "phase7",
+            "web",
+            "runtime",
+            "fleet"
+          ],
+          "updatedAt": "2026-06-01T22:16:02.946Z",
+          "direct": false
+        },
+        {
+          "id": "phase7-web-generated-data-contract",
+          "title": "Phase 7 web generated-data contract",
+          "column": "review",
+          "priority": "P0",
+          "owner": "Blue",
+          "sourceNode": "hapa-card-table-prototype",
+          "mappedNode": "hapa-dev-proto",
+          "lane": "Web / Data",
+          "tags": [
+            "phase7",
+            "web",
+            "generated-data",
+            "contract"
+          ],
+          "updatedAt": "2026-06-01T22:10:44.779Z",
+          "direct": false
+        },
+        {
+          "id": "phase6-human-demo-flight-script",
+          "title": "Phase 6 human demo flight script",
+          "column": "review",
+          "priority": "P0",
+          "owner": "Green",
+          "sourceNode": "hapa-space",
+          "mappedNode": "hapa-dev-proto",
+          "lane": "Phase 6 / Demo Flight",
+          "tags": [
+            "phase6",
+            "demo",
+            "operator",
+            "phone",
+            "unity"
+          ],
+          "updatedAt": "2026-06-01T09:04:25.475Z",
+          "direct": false
+        }
+      ],
+      "cardsByColumn": {
+        "backlog": [
+          {
+            "id": "hapa-black-horizon-mvp-source-roadmap-extract",
+            "title": "Extract concrete roadmap from source review",
+            "column": "backlog",
+            "priority": "P2",
+            "owner": "Human",
+            "sourceNode": "hapa-space",
+            "mappedNode": "hapa-dev-proto",
+            "lane": "Docs / Roadmap",
+            "tags": [
+              "roadmap",
+              "backlog",
+              "human-priority"
+            ],
+            "updatedAt": "2026-05-31T05:05:32.880Z",
+            "direct": false
+          }
+        ],
+        "ready": [],
+        "in_progress": [],
+        "review": [
+          {
+            "id": "phase9-3d-interior-workboard-screen",
+            "title": "Render diegetic 3D workboard screen in the node room",
+            "column": "review",
+            "priority": "P0",
+            "owner": "Red",
+            "sourceNode": "hapa-card-table-prototype",
+            "mappedNode": "hapa-dev-proto",
+            "lane": "Phase 9 / 3D Interior",
+            "tags": [
+              "phase9",
+              "3d",
+              "workboard",
+              "interior"
+            ],
+            "updatedAt": "2026-06-02T03:57:04.028Z",
+            "direct": false
+          },
+          {
+            "id": "phase9-browser-interior-workboard-panel",
+            "title": "Render selected-node Kanban panel in browser interior",
+            "column": "review",
+            "priority": "P0",
+            "owner": "Green",
+            "sourceNode": "hapa-card-table-prototype",
+            "mappedNode": "hapa-dev-proto",
+            "lane": "Phase 9 / Browser Interior",
+            "tags": [
+              "phase9",
+              "browser",
+              "interior",
+              "kanban"
+            ],
+            "updatedAt": "2026-06-02T03:57:04.027Z",
+            "direct": false
+          },
+          {
+            "id": "phase7-unity-scene-launch-repair",
+            "title": "Phase 7 Unity scene launch repair",
+            "column": "review",
+            "priority": "P0",
+            "owner": "Red",
+            "sourceNode": "hapa-space",
+            "mappedNode": "hapa-dev-proto",
+            "lane": "Unity / Launch",
+            "tags": [
+              "phase7",
+              "unity",
+              "scene",
+              "launch"
+            ],
+            "updatedAt": "2026-06-01T22:50:12.055Z",
+            "direct": false
+          },
+          {
+            "id": "phase7-browser-loads-generated-fleet",
+            "title": "Phase 7 browser loads generated fleet",
+            "column": "review",
+            "priority": "P0",
+            "owner": "Green",
+            "sourceNode": "hapa-card-table-prototype",
+            "mappedNode": "hapa-dev-proto",
+            "lane": "Web / Runtime",
+            "tags": [
+              "phase7",
+              "web",
+              "runtime",
+              "fleet"
+            ],
+            "updatedAt": "2026-06-01T22:16:02.946Z",
+            "direct": false
+          },
+          {
+            "id": "phase7-web-generated-data-contract",
+            "title": "Phase 7 web generated-data contract",
+            "column": "review",
+            "priority": "P0",
+            "owner": "Blue",
+            "sourceNode": "hapa-card-table-prototype",
+            "mappedNode": "hapa-dev-proto",
+            "lane": "Web / Data",
+            "tags": [
+              "phase7",
+              "web",
+              "generated-data",
+              "contract"
+            ],
+            "updatedAt": "2026-06-01T22:10:44.779Z",
+            "direct": false
+          },
+          {
+            "id": "phase6-human-demo-flight-script",
+            "title": "Phase 6 human demo flight script",
+            "column": "review",
+            "priority": "P0",
+            "owner": "Green",
+            "sourceNode": "hapa-space",
+            "mappedNode": "hapa-dev-proto",
+            "lane": "Phase 6 / Demo Flight",
+            "tags": [
+              "phase6",
+              "demo",
+              "operator",
+              "phone",
+              "unity"
+            ],
+            "updatedAt": "2026-06-01T09:04:25.475Z",
+            "direct": false
+          }
+        ],
+        "done": [
+          {
+            "id": "phase3b-unity-scene-contract-smoke-v2",
+            "title": "Unity scene contract smoke v2",
+            "column": "done",
+            "priority": "P0",
+            "owner": "Red",
+            "sourceNode": "hapa-space",
+            "mappedNode": "hapa-dev-proto",
+            "lane": "Phase 3B / Runtime Contracts",
+            "tags": [
+              "phase3b",
+              "unity",
+              "scene-contract",
+              "smoke"
+            ],
+            "updatedAt": "2026-05-31T04:23:45.658Z",
+            "direct": false
+          },
+          {
+            "id": "phase3b-demo-route-visual-qa-v2",
+            "title": "Demo route visual QA v2",
+            "column": "done",
+            "priority": "P0",
+            "owner": "Green",
+            "sourceNode": "hapa-black-horizon-mvp",
+            "mappedNode": "hapa-dev-proto",
+            "lane": "Phase 3B / Demo Hardening",
+            "tags": [
+              "phase3b",
+              "demo",
+              "visual-qa",
+              "phone"
+            ],
+            "updatedAt": "2026-05-31T04:23:45.654Z",
+            "direct": false
+          },
+          {
+            "id": "bug-demo-focus-interior-readability",
+            "title": "Fix demo focus/interior readability",
+            "column": "done",
+            "priority": "P0",
+            "owner": "Red",
+            "sourceNode": "hapa-space",
+            "mappedNode": "hapa-dev-proto",
+            "lane": "Demo Bug / Unity Focus",
+            "tags": [
+              "bug",
+              "demo",
+              "unity",
+              "focus",
+              "interior"
+            ],
+            "updatedAt": "2026-05-31T04:23:45.646Z",
+            "direct": false
+          },
+          {
+            "id": "phase3-unity-generated-data-hub",
+            "title": "Unity generated data hub",
+            "column": "done",
+            "priority": "P0",
+            "owner": "Red",
+            "sourceNode": "hapa-space",
+            "mappedNode": "hapa-dev-proto",
+            "lane": "Phase 3 / Unity Product Coherence",
+            "tags": [
+              "phase3",
+              "unity",
+              "operator-cockpit",
+              "generated-data"
+            ],
+            "updatedAt": "2026-05-31T04:23:45.604Z",
+            "direct": false
+          },
+          {
+            "id": "phase3-mvp-release-candidate-manifest",
+            "title": "Black Horizon MVP release-candidate manifest",
+            "column": "done",
+            "priority": "P0",
+            "owner": "Overwatch",
+            "sourceNode": "hapa-black-horizon-mvp",
+            "mappedNode": "hapa-dev-proto",
+            "lane": "Phase 3 / Release Candidate",
+            "tags": [
+              "phase3",
+              "release-candidate",
+              "manifest",
+              "truth-status"
+            ],
+            "updatedAt": "2026-05-31T04:23:45.601Z",
+            "direct": false
+          },
+          {
+            "id": "phase2-demo-video-capture",
+            "title": "Record Black Horizon MVP demo video",
+            "column": "done",
+            "priority": "P0",
+            "owner": "Green",
+            "sourceNode": "hapa-space",
+            "mappedNode": "hapa-dev-proto",
+            "lane": "Phase 2 / Content",
+            "tags": [
+              "phase2",
+              "demo",
+              "capture",
+              "content",
+              "qa"
+            ],
+            "updatedAt": "2026-05-31T04:23:45.564Z",
+            "direct": false
+          }
+        ],
+        "blocked": []
+      }
+    },
+    {
+      "nodeId": "hapa-telemetry-node",
+      "title": "hapa-telemetry-node",
+      "role": "Sensor Deck / Runtime Health",
+      "columnCounts": {
+        "backlog": 0,
+        "ready": 0,
+        "in_progress": 0,
+        "review": 0,
+        "done": 6,
+        "blocked": 0
+      },
+      "activeCount": 0,
+      "directCount": 6,
+      "supportCount": 0,
+      "blockedCount": 0,
+      "reviewCount": 0,
+      "topCards": [
+        {
+          "id": "phase3b-generated-data-runtime-loader-contract",
+          "title": "Generated data runtime loader contract",
+          "column": "done",
+          "priority": "P0",
+          "owner": "Blue",
+          "sourceNode": "hapa-telemetry-node",
+          "mappedNode": "hapa-telemetry-node",
+          "lane": "Phase 3B / Generated Data",
+          "tags": [
+            "phase3b",
+            "generated-data",
+            "runtime-loader",
+            "truth-lanes"
+          ],
+          "updatedAt": "2026-05-31T04:23:45.665Z",
+          "direct": true
+        },
+        {
+          "id": "phase2-real-node-capability-ingest",
+          "title": "Real node health and capability ingest",
+          "column": "done",
+          "priority": "P0",
+          "owner": "Blue",
+          "sourceNode": "hapa-telemetry-node",
+          "mappedNode": "hapa-telemetry-node",
+          "lane": "Phase 2 / Live Truth",
+          "tags": [
+            "phase2",
+            "telemetry",
+            "capabilities",
+            "health",
+            "truth"
+          ],
+          "updatedAt": "2026-05-31T04:23:45.561Z",
+          "direct": true
+        },
+        {
+          "id": "first-real-readonly-node-duty",
+          "title": "First real read-only node duty",
+          "column": "done",
+          "priority": "P0",
+          "owner": "Green",
+          "sourceNode": "hapa-telemetry-node",
+          "mappedNode": "hapa-telemetry-node",
+          "lane": "Phase 1 / Live Ops",
+          "tags": [
+            "phase1",
+            "duties",
+            "cards",
+            "read-only",
+            "phone"
+          ],
+          "updatedAt": "2026-05-31T04:23:45.509Z",
+          "direct": true
+        },
+        {
+          "id": "telemetry-readonly-duty",
+          "title": "First real read-only telemetry duty",
+          "column": "done",
+          "priority": "P0",
+          "owner": "Green",
+          "sourceNode": "hapa-telemetry-node",
+          "mappedNode": "hapa-telemetry-node",
+          "lane": "Phase 1 / Live Truth",
+          "tags": [
+            "phase1",
+            "telemetry",
+            "safe-duty"
+          ],
+          "updatedAt": "2026-05-31T04:23:45.450Z",
+          "direct": true
+        },
+        {
+          "id": "phase3b-crew-duty-scheduler-v1",
+          "title": "Crew duty scheduler v1",
+          "column": "done",
+          "priority": "P1",
+          "owner": "Blue",
+          "sourceNode": "hapa-telemetry-node",
+          "mappedNode": "hapa-telemetry-node",
+          "lane": "Phase 3B / Crew Duties",
+          "tags": [
+            "phase3b",
+            "crew",
+            "duties",
+            "scheduler"
+          ],
+          "updatedAt": "2026-05-31T04:23:45.681Z",
+          "direct": true
+        },
+        {
+          "id": "phase3-operator-telemetry-dashboard-v1",
+          "title": "Operator telemetry dashboard v1",
+          "column": "done",
+          "priority": "P2",
+          "owner": "Blue",
+          "sourceNode": "hapa-telemetry-node",
+          "mappedNode": "hapa-telemetry-node",
+          "lane": "Phase 3 / Telemetry",
+          "tags": [
+            "phase3",
+            "telemetry",
+            "dashboard",
+            "operator"
+          ],
+          "updatedAt": "2026-05-31T04:23:45.638Z",
+          "direct": true
+        }
+      ],
+      "cardsByColumn": {
+        "backlog": [],
+        "ready": [],
+        "in_progress": [],
+        "review": [],
+        "done": [
+          {
+            "id": "phase3b-generated-data-runtime-loader-contract",
+            "title": "Generated data runtime loader contract",
+            "column": "done",
+            "priority": "P0",
+            "owner": "Blue",
+            "sourceNode": "hapa-telemetry-node",
+            "mappedNode": "hapa-telemetry-node",
+            "lane": "Phase 3B / Generated Data",
+            "tags": [
+              "phase3b",
+              "generated-data",
+              "runtime-loader",
+              "truth-lanes"
+            ],
+            "updatedAt": "2026-05-31T04:23:45.665Z",
+            "direct": true
+          },
+          {
+            "id": "phase2-real-node-capability-ingest",
+            "title": "Real node health and capability ingest",
+            "column": "done",
+            "priority": "P0",
+            "owner": "Blue",
+            "sourceNode": "hapa-telemetry-node",
+            "mappedNode": "hapa-telemetry-node",
+            "lane": "Phase 2 / Live Truth",
+            "tags": [
+              "phase2",
+              "telemetry",
+              "capabilities",
+              "health",
+              "truth"
+            ],
+            "updatedAt": "2026-05-31T04:23:45.561Z",
+            "direct": true
+          },
+          {
+            "id": "first-real-readonly-node-duty",
+            "title": "First real read-only node duty",
+            "column": "done",
+            "priority": "P0",
+            "owner": "Green",
+            "sourceNode": "hapa-telemetry-node",
+            "mappedNode": "hapa-telemetry-node",
+            "lane": "Phase 1 / Live Ops",
+            "tags": [
+              "phase1",
+              "duties",
+              "cards",
+              "read-only",
+              "phone"
+            ],
+            "updatedAt": "2026-05-31T04:23:45.509Z",
+            "direct": true
+          },
+          {
+            "id": "telemetry-readonly-duty",
+            "title": "First real read-only telemetry duty",
+            "column": "done",
+            "priority": "P0",
+            "owner": "Green",
+            "sourceNode": "hapa-telemetry-node",
+            "mappedNode": "hapa-telemetry-node",
+            "lane": "Phase 1 / Live Truth",
+            "tags": [
+              "phase1",
+              "telemetry",
+              "safe-duty"
+            ],
+            "updatedAt": "2026-05-31T04:23:45.450Z",
+            "direct": true
+          },
+          {
+            "id": "phase3b-crew-duty-scheduler-v1",
+            "title": "Crew duty scheduler v1",
+            "column": "done",
+            "priority": "P1",
+            "owner": "Blue",
+            "sourceNode": "hapa-telemetry-node",
+            "mappedNode": "hapa-telemetry-node",
+            "lane": "Phase 3B / Crew Duties",
+            "tags": [
+              "phase3b",
+              "crew",
+              "duties",
+              "scheduler"
+            ],
+            "updatedAt": "2026-05-31T04:23:45.681Z",
+            "direct": true
+          },
+          {
+            "id": "phase3-operator-telemetry-dashboard-v1",
+            "title": "Operator telemetry dashboard v1",
+            "column": "done",
+            "priority": "P2",
+            "owner": "Blue",
+            "sourceNode": "hapa-telemetry-node",
+            "mappedNode": "hapa-telemetry-node",
+            "lane": "Phase 3 / Telemetry",
+            "tags": [
+              "phase3",
+              "telemetry",
+              "dashboard",
+              "operator"
+            ],
+            "updatedAt": "2026-05-31T04:23:45.638Z",
+            "direct": true
+          }
+        ],
+        "blocked": []
+      }
+    },
+    {
+      "nodeId": "hapa-anvil-node",
+      "title": "hapa-anvil-node",
+      "role": "Foundry / Build Contracts",
+      "columnCounts": {
+        "backlog": 0,
+        "ready": 0,
+        "in_progress": 0,
+        "review": 10,
+        "done": 9,
+        "blocked": 0
+      },
+      "activeCount": 10,
+      "directCount": 2,
+      "supportCount": 17,
+      "blockedCount": 0,
+      "reviewCount": 10,
+      "topCards": [
+        {
+          "id": "phase5-live-telemetry-control-plane-alpha",
+          "title": "Phase 5 live telemetry control plane alpha",
+          "column": "review",
+          "priority": "P0",
+          "owner": "Blue",
+          "sourceNode": "hapa-fleet-compiler",
+          "mappedNode": "hapa-anvil-node",
+          "lane": "Runtime",
+          "tags": [
+            "phase5",
+            "operator-alpha",
+            "telemetry",
+            "live-services"
+          ],
+          "updatedAt": "2026-05-31T20:08:20.556Z",
+          "direct": false
+        },
+        {
+          "id": "phase4b-live-node-service-call-pilot",
+          "title": "Phase 4B live node service call pilot",
+          "column": "review",
+          "priority": "P0",
+          "owner": "Blue",
+          "sourceNode": "hapa-fleet-compiler",
+          "mappedNode": "hapa-anvil-node",
+          "lane": "Runtime",
+          "tags": [
+            "phase4b",
+            "live-service",
+            "node-runtime",
+            "credentials"
+          ],
+          "updatedAt": "2026-05-31T06:48:38.176Z",
+          "direct": false
+        },
+        {
+          "id": "phase4b-secret-profile-redaction-harness",
+          "title": "Phase 4B secret profile and redaction harness",
+          "column": "review",
+          "priority": "P0",
+          "owner": "Blue",
+          "sourceNode": "hapa-fleet-compiler",
+          "mappedNode": "hapa-anvil-node",
+          "lane": "Security",
+          "tags": [
+            "phase4b",
+            "credentials",
+            "redaction",
+            "security"
+          ],
+          "updatedAt": "2026-05-31T06:08:00.785Z",
+          "direct": false
+        },
+        {
+          "id": "phase4-end-to-end-node-duty-loop",
+          "title": "Phase 4 end-to-end node duty loop",
+          "column": "review",
+          "priority": "P0",
+          "owner": "Blue",
+          "sourceNode": "hapa-fleet-compiler",
+          "mappedNode": "hapa-anvil-node",
+          "lane": "Runtime",
+          "tags": [
+            "phase4",
+            "node-duty",
+            "evidence"
+          ],
+          "updatedAt": "2026-05-31T05:37:52.870Z",
+          "direct": false
+        },
+        {
+          "id": "phase4b-anvil-lance-live-dataset-promotion",
+          "title": "Phase 4B Anvil Lance live dataset promotion",
+          "column": "review",
+          "priority": "P1",
+          "owner": "Blue",
+          "sourceNode": "hapa-fleet-compiler",
+          "mappedNode": "hapa-anvil-node",
+          "lane": "Cards",
+          "tags": [
+            "phase4b",
+            "anvil",
+            "lance",
+            "dataset",
+            "promotion"
+          ],
+          "updatedAt": "2026-05-31T09:15:19.327Z",
+          "direct": false
+        },
+        {
+          "id": "phase4b-janus-worldstate-live-write-pilot",
+          "title": "Phase 4B Janus world-state live write pilot",
+          "column": "review",
+          "priority": "P1",
+          "owner": "Blue",
+          "sourceNode": "hapa-fleet-compiler",
+          "mappedNode": "hapa-anvil-node",
+          "lane": "Janus",
+          "tags": [
+            "phase4b",
+            "janus",
+            "world-state",
+            "live-write"
+          ],
+          "updatedAt": "2026-05-31T08:43:09.745Z",
+          "direct": false
+        }
+      ],
+      "cardsByColumn": {
+        "backlog": [],
+        "ready": [],
+        "in_progress": [],
+        "review": [
+          {
+            "id": "phase5-live-telemetry-control-plane-alpha",
+            "title": "Phase 5 live telemetry control plane alpha",
+            "column": "review",
+            "priority": "P0",
+            "owner": "Blue",
+            "sourceNode": "hapa-fleet-compiler",
+            "mappedNode": "hapa-anvil-node",
+            "lane": "Runtime",
+            "tags": [
+              "phase5",
+              "operator-alpha",
+              "telemetry",
+              "live-services"
+            ],
+            "updatedAt": "2026-05-31T20:08:20.556Z",
+            "direct": false
+          },
+          {
+            "id": "phase4b-live-node-service-call-pilot",
+            "title": "Phase 4B live node service call pilot",
+            "column": "review",
+            "priority": "P0",
+            "owner": "Blue",
+            "sourceNode": "hapa-fleet-compiler",
+            "mappedNode": "hapa-anvil-node",
+            "lane": "Runtime",
+            "tags": [
+              "phase4b",
+              "live-service",
+              "node-runtime",
+              "credentials"
+            ],
+            "updatedAt": "2026-05-31T06:48:38.176Z",
+            "direct": false
+          },
+          {
+            "id": "phase4b-secret-profile-redaction-harness",
+            "title": "Phase 4B secret profile and redaction harness",
+            "column": "review",
+            "priority": "P0",
+            "owner": "Blue",
+            "sourceNode": "hapa-fleet-compiler",
+            "mappedNode": "hapa-anvil-node",
+            "lane": "Security",
+            "tags": [
+              "phase4b",
+              "credentials",
+              "redaction",
+              "security"
+            ],
+            "updatedAt": "2026-05-31T06:08:00.785Z",
+            "direct": false
+          },
+          {
+            "id": "phase4-end-to-end-node-duty-loop",
+            "title": "Phase 4 end-to-end node duty loop",
+            "column": "review",
+            "priority": "P0",
+            "owner": "Blue",
+            "sourceNode": "hapa-fleet-compiler",
+            "mappedNode": "hapa-anvil-node",
+            "lane": "Runtime",
+            "tags": [
+              "phase4",
+              "node-duty",
+              "evidence"
+            ],
+            "updatedAt": "2026-05-31T05:37:52.870Z",
+            "direct": false
+          },
+          {
+            "id": "phase4b-anvil-lance-live-dataset-promotion",
+            "title": "Phase 4B Anvil Lance live dataset promotion",
+            "column": "review",
+            "priority": "P1",
+            "owner": "Blue",
+            "sourceNode": "hapa-fleet-compiler",
+            "mappedNode": "hapa-anvil-node",
+            "lane": "Cards",
+            "tags": [
+              "phase4b",
+              "anvil",
+              "lance",
+              "dataset",
+              "promotion"
+            ],
+            "updatedAt": "2026-05-31T09:15:19.327Z",
+            "direct": false
+          },
+          {
+            "id": "phase4b-janus-worldstate-live-write-pilot",
+            "title": "Phase 4B Janus world-state live write pilot",
+            "column": "review",
+            "priority": "P1",
+            "owner": "Blue",
+            "sourceNode": "hapa-fleet-compiler",
+            "mappedNode": "hapa-anvil-node",
+            "lane": "Janus",
+            "tags": [
+              "phase4b",
+              "janus",
+              "world-state",
+              "live-write"
+            ],
+            "updatedAt": "2026-05-31T08:43:09.745Z",
+            "direct": false
+          }
+        ],
+        "done": [
+          {
+            "id": "live-node-runtime-state",
+            "title": "Live node runtime state model",
+            "column": "done",
+            "priority": "P0",
+            "owner": "Blue",
+            "sourceNode": "hapa-fleet-compiler",
+            "mappedNode": "hapa-anvil-node",
+            "lane": "Phase 1 / Live Truth",
+            "tags": [
+              "phase1",
+              "runtime-state",
+              "truth"
+            ],
+            "updatedAt": "2026-05-31T04:23:45.443Z",
+            "direct": false
+          },
+          {
+            "id": "blue-fleet-manifest",
+            "title": "Generate 10-node fleet manifest",
+            "column": "done",
+            "priority": "P0",
+            "owner": "Blue",
+            "sourceNode": "hapa-fleet-compiler",
+            "mappedNode": "hapa-anvil-node",
+            "lane": "Data",
+            "tags": [
+              "blue",
+              "manifest",
+              "repo-state"
+            ],
+            "updatedAt": "2026-05-29T21:28:12.501Z",
+            "direct": false
+          },
+          {
+            "id": "phase3-anvil-lance-card-review-import-plan",
+            "title": "Anvil/Lance card review import plan",
+            "column": "done",
+            "priority": "P1",
+            "owner": "Blue",
+            "sourceNode": "hapa-anvil-node",
+            "mappedNode": "hapa-anvil-node",
+            "lane": "Phase 3 / Card Pipeline",
+            "tags": [
+              "phase3",
+              "anvil",
+              "lance",
+              "cards",
+              "import-plan"
+            ],
+            "updatedAt": "2026-05-31T04:23:45.613Z",
+            "direct": true
+          },
+          {
+            "id": "phase2-hapa-card-anvil-lance-export",
+            "title": "Export ship cards to Anvil/Lance pipeline",
+            "column": "done",
+            "priority": "P1",
+            "owner": "Blue",
+            "sourceNode": "hapa-anvil-node",
+            "mappedNode": "hapa-anvil-node",
+            "lane": "Phase 2 / Cards",
+            "tags": [
+              "phase2",
+              "cards",
+              "anvil",
+              "lance",
+              "provenance"
+            ],
+            "updatedAt": "2026-05-31T04:23:45.572Z",
+            "direct": true
+          },
+          {
+            "id": "stat-profile-node-card-detail",
+            "title": "Stat profile node-card detail view",
+            "column": "done",
+            "priority": "P1",
+            "owner": "Blue",
+            "sourceNode": "hapa-fleet-compiler",
+            "mappedNode": "hapa-anvil-node",
+            "lane": "Phase 2 / Deterministic Ships",
+            "tags": [
+              "phase2",
+              "stats",
+              "ship-card",
+              "ui",
+              "provenance"
+            ],
+            "updatedAt": "2026-05-31T04:23:45.541Z",
+            "direct": false
+          },
+          {
+            "id": "repo-to-ship-stat-tuning-v1",
+            "title": "Repo-to-ship stat tuning v1",
+            "column": "done",
+            "priority": "P1",
+            "owner": "Blue",
+            "sourceNode": "hapa-fleet-compiler",
+            "mappedNode": "hapa-anvil-node",
+            "lane": "Phase 2 / Deterministic Ships",
+            "tags": [
+              "phase2",
+              "ship-card",
+              "repo-metrics",
+              "rules"
+            ],
+            "updatedAt": "2026-05-31T04:23:45.531Z",
+            "direct": false
+          }
+        ],
+        "blocked": []
+      }
+    },
+    {
+      "nodeId": "hapa-mlx-station",
+      "title": "hapa-mlx-station",
+      "role": "Carrier / Media and Model Production",
+      "columnCounts": {
+        "backlog": 0,
+        "ready": 0,
+        "in_progress": 0,
+        "review": 0,
+        "done": 0,
+        "blocked": 0
+      },
+      "activeCount": 0,
+      "directCount": 0,
+      "supportCount": 0,
+      "blockedCount": 0,
+      "reviewCount": 0,
+      "topCards": [],
+      "cardsByColumn": {
+        "backlog": [],
+        "ready": [],
+        "in_progress": [],
+        "review": [],
+        "done": [],
+        "blocked": []
+      }
+    },
+    {
+      "nodeId": "hapa-keys-node",
+      "title": "hapa-keys-node",
+      "role": "Vault / Trust and Secrets",
+      "columnCounts": {
+        "backlog": 0,
+        "ready": 0,
+        "in_progress": 0,
+        "review": 0,
+        "done": 0,
+        "blocked": 0
+      },
+      "activeCount": 0,
+      "directCount": 0,
+      "supportCount": 0,
+      "blockedCount": 0,
+      "reviewCount": 0,
+      "topCards": [],
+      "cardsByColumn": {
+        "backlog": [],
+        "ready": [],
+        "in_progress": [],
+        "review": [],
+        "done": [],
+        "blocked": []
+      }
+    },
+    {
+      "nodeId": "hapa-worldbuilding-wiki",
+      "title": "hapa-worldbuilding-wiki",
+      "role": "Archive / Lore and Docs",
+      "columnCounts": {
+        "backlog": 0,
+        "ready": 0,
+        "in_progress": 0,
+        "review": 7,
+        "done": 3,
+        "blocked": 0
+      },
+      "activeCount": 7,
+      "directCount": 3,
+      "supportCount": 7,
+      "blockedCount": 0,
+      "reviewCount": 7,
+      "topCards": [
+        {
+          "id": "phase9-content-capture-workboard-route",
+          "title": "Capture node workboard interior demo route",
+          "column": "review",
+          "priority": "P1",
+          "owner": "Overwatch",
+          "sourceNode": "hapa-mvp-demo-notes",
+          "mappedNode": "hapa-worldbuilding-wiki",
+          "lane": "Phase 9 / Content Capture",
+          "tags": [
+            "phase9",
+            "capture",
+            "demo-route",
+            "kanban"
+          ],
+          "updatedAt": "2026-06-02T04:28:45.176Z",
+          "direct": false
+        },
+        {
+          "id": "phase5-content-capture-pipeline-alpha",
+          "title": "Phase 5 content capture pipeline alpha",
+          "column": "review",
+          "priority": "P1",
+          "owner": "Green",
+          "sourceNode": "hapa-mvp-demo-notes",
+          "mappedNode": "hapa-worldbuilding-wiki",
+          "lane": "Content",
+          "tags": [
+            "phase5",
+            "content",
+            "capture",
+            "demo"
+          ],
+          "updatedAt": "2026-05-31T21:11:17.310Z",
+          "direct": false
+        },
+        {
+          "id": "phase5-release-rollback-smoke-suite",
+          "title": "Phase 5 release rollback smoke suite",
+          "column": "review",
+          "priority": "P1",
+          "owner": "Overwatch",
+          "sourceNode": "hapa-mvp-demo-notes",
+          "mappedNode": "hapa-worldbuilding-wiki",
+          "lane": "QA",
+          "tags": [
+            "phase5",
+            "release",
+            "rollback",
+            "smoke"
+          ],
+          "updatedAt": "2026-05-31T21:01:14.517Z",
+          "direct": false
+        },
+        {
+          "id": "phase4b-canon-orbit-artifact-promotion-pack",
+          "title": "Phase 4B canon orbit artifact promotion pack",
+          "column": "review",
+          "priority": "P1",
+          "owner": "Overwatch",
+          "sourceNode": "hapa-mvp-demo-notes",
+          "mappedNode": "hapa-worldbuilding-wiki",
+          "lane": "Canon",
+          "tags": [
+            "phase4b",
+            "canon",
+            "orbit",
+            "artifact",
+            "wiki"
+          ],
+          "updatedAt": "2026-05-31T10:13:15.669Z",
+          "direct": false
+        },
+        {
+          "id": "phase6-human-handoff-wiki-index",
+          "title": "Phase 6 human handoff wiki index",
+          "column": "review",
+          "priority": "P2",
+          "owner": "Overwatch",
+          "sourceNode": "hapa-second-brain",
+          "mappedNode": "hapa-worldbuilding-wiki",
+          "lane": "Phase 6 / Handoff",
+          "tags": [
+            "phase6",
+            "wiki",
+            "second-brain",
+            "handoff"
+          ],
+          "updatedAt": "2026-06-01T13:37:20.164Z",
+          "direct": false
+        },
+        {
+          "id": "phase5-canon-game-loop-playtest-rules",
+          "title": "Phase 5 canon game-loop playtest rules",
+          "column": "review",
+          "priority": "P2",
+          "owner": "Overwatch",
+          "sourceNode": "hapa-mvp-demo-notes",
+          "mappedNode": "hapa-worldbuilding-wiki",
+          "lane": "Game Design",
+          "tags": [
+            "phase5",
+            "canon",
+            "game-loop",
+            "playtest"
+          ],
+          "updatedAt": "2026-06-01T06:43:26.155Z",
+          "direct": false
+        }
+      ],
+      "cardsByColumn": {
+        "backlog": [],
+        "ready": [],
+        "in_progress": [],
+        "review": [
+          {
+            "id": "phase9-content-capture-workboard-route",
+            "title": "Capture node workboard interior demo route",
+            "column": "review",
+            "priority": "P1",
+            "owner": "Overwatch",
+            "sourceNode": "hapa-mvp-demo-notes",
+            "mappedNode": "hapa-worldbuilding-wiki",
+            "lane": "Phase 9 / Content Capture",
+            "tags": [
+              "phase9",
+              "capture",
+              "demo-route",
+              "kanban"
+            ],
+            "updatedAt": "2026-06-02T04:28:45.176Z",
+            "direct": false
+          },
+          {
+            "id": "phase5-content-capture-pipeline-alpha",
+            "title": "Phase 5 content capture pipeline alpha",
+            "column": "review",
+            "priority": "P1",
+            "owner": "Green",
+            "sourceNode": "hapa-mvp-demo-notes",
+            "mappedNode": "hapa-worldbuilding-wiki",
+            "lane": "Content",
+            "tags": [
+              "phase5",
+              "content",
+              "capture",
+              "demo"
+            ],
+            "updatedAt": "2026-05-31T21:11:17.310Z",
+            "direct": false
+          },
+          {
+            "id": "phase5-release-rollback-smoke-suite",
+            "title": "Phase 5 release rollback smoke suite",
+            "column": "review",
+            "priority": "P1",
+            "owner": "Overwatch",
+            "sourceNode": "hapa-mvp-demo-notes",
+            "mappedNode": "hapa-worldbuilding-wiki",
+            "lane": "QA",
+            "tags": [
+              "phase5",
+              "release",
+              "rollback",
+              "smoke"
+            ],
+            "updatedAt": "2026-05-31T21:01:14.517Z",
+            "direct": false
+          },
+          {
+            "id": "phase4b-canon-orbit-artifact-promotion-pack",
+            "title": "Phase 4B canon orbit artifact promotion pack",
+            "column": "review",
+            "priority": "P1",
+            "owner": "Overwatch",
+            "sourceNode": "hapa-mvp-demo-notes",
+            "mappedNode": "hapa-worldbuilding-wiki",
+            "lane": "Canon",
+            "tags": [
+              "phase4b",
+              "canon",
+              "orbit",
+              "artifact",
+              "wiki"
+            ],
+            "updatedAt": "2026-05-31T10:13:15.669Z",
+            "direct": false
+          },
+          {
+            "id": "phase6-human-handoff-wiki-index",
+            "title": "Phase 6 human handoff wiki index",
+            "column": "review",
+            "priority": "P2",
+            "owner": "Overwatch",
+            "sourceNode": "hapa-second-brain",
+            "mappedNode": "hapa-worldbuilding-wiki",
+            "lane": "Phase 6 / Handoff",
+            "tags": [
+              "phase6",
+              "wiki",
+              "second-brain",
+              "handoff"
+            ],
+            "updatedAt": "2026-06-01T13:37:20.164Z",
+            "direct": false
+          },
+          {
+            "id": "phase5-canon-game-loop-playtest-rules",
+            "title": "Phase 5 canon game-loop playtest rules",
+            "column": "review",
+            "priority": "P2",
+            "owner": "Overwatch",
+            "sourceNode": "hapa-mvp-demo-notes",
+            "mappedNode": "hapa-worldbuilding-wiki",
+            "lane": "Game Design",
+            "tags": [
+              "phase5",
+              "canon",
+              "game-loop",
+              "playtest"
+            ],
+            "updatedAt": "2026-06-01T06:43:26.155Z",
+            "direct": false
+          }
+        ],
+        "done": [
+          {
+            "id": "phase2-lore-wiki-second-brain-sync",
+            "title": "Black Horizon lore/wiki/Second Brain sync",
+            "column": "done",
+            "priority": "P0",
+            "owner": "Overwatch",
+            "sourceNode": "hapa-worldbuilding-wiki",
+            "mappedNode": "hapa-worldbuilding-wiki",
+            "lane": "Phase 2 / Lore Sync",
+            "tags": [
+              "phase2",
+              "wiki",
+              "second-brain",
+              "lore",
+              "flow-explainer"
+            ],
+            "updatedAt": "2026-05-31T04:23:45.553Z",
+            "direct": true
+          },
+          {
+            "id": "phase3-onboarding-content-pack-v2",
+            "title": "Operator onboarding content pack v2",
+            "column": "done",
+            "priority": "P2",
+            "owner": "Green",
+            "sourceNode": "hapa-worldbuilding-wiki",
+            "mappedNode": "hapa-worldbuilding-wiki",
+            "lane": "Phase 3 / Content",
+            "tags": [
+              "phase3",
+              "onboarding",
+              "content",
+              "cards",
+              "storyboard"
+            ],
+            "updatedAt": "2026-05-31T04:23:45.633Z",
+            "direct": true
+          },
+          {
+            "id": "phase2-operator-onboarding-ten-minute-lore",
+            "title": "Ten-minute operator lore onboarding",
+            "column": "done",
+            "priority": "P2",
+            "owner": "Overwatch",
+            "sourceNode": "hapa-worldbuilding-wiki",
+            "mappedNode": "hapa-worldbuilding-wiki",
+            "lane": "Phase 2 / Onboarding",
+            "tags": [
+              "phase2",
+              "onboarding",
+              "lore",
+              "content",
+              "safety"
+            ],
+            "updatedAt": "2026-05-31T04:23:45.593Z",
+            "direct": true
+          }
+        ],
+        "blocked": []
+      }
+    },
+    {
+      "nodeId": "hapa-open-tasks-node",
+      "title": "hapa-open-tasks-node",
+      "role": "Dispatch / Work Queue and Phone Bridge",
+      "columnCounts": {
+        "backlog": 4,
+        "ready": 0,
+        "in_progress": 0,
+        "review": 16,
+        "done": 17,
+        "blocked": 5
+      },
+      "activeCount": 25,
+      "directCount": 2,
+      "supportCount": 40,
+      "blockedCount": 5,
+      "reviewCount": 16,
+      "topCards": [
+        {
+          "id": "phase9-node-workboard-data-contract",
+          "title": "Generate node workboard data contract",
+          "column": "review",
+          "priority": "P0",
+          "owner": "Blue",
+          "sourceNode": "hapa-overwatch-kanban",
+          "mappedNode": "hapa-open-tasks-node",
+          "lane": "Phase 9 / Data Contract",
+          "tags": [
+            "phase9",
+            "kanban",
+            "data-contract",
+            "node-workboards"
+          ],
+          "updatedAt": "2026-06-02T03:57:04.027Z",
+          "direct": false
+        },
+        {
+          "id": "phase8-embedded-phone-qr-in-3d-ui",
+          "title": "Embed phone bridge QR in 3D UI demo",
+          "column": "review",
+          "priority": "P0",
+          "owner": "Green",
+          "sourceNode": "hapa-phone-deck-bridge",
+          "mappedNode": "hapa-open-tasks-node",
+          "lane": "Phase 8 / Phone Interior Camera",
+          "tags": [
+            "phase8",
+            "phone",
+            "qr",
+            "web-demo",
+            "second-screen"
+          ],
+          "updatedAt": "2026-06-02T02:54:11.540Z",
+          "direct": false
+        },
+        {
+          "id": "phase8-browser-phone-interior-camera",
+          "title": "Drive browser interior camera from phone motion",
+          "column": "review",
+          "priority": "P0",
+          "owner": "Green",
+          "sourceNode": "hapa-phone-deck-bridge",
+          "mappedNode": "hapa-open-tasks-node",
+          "lane": "Phase 8 / Phone Interior Camera",
+          "tags": [
+            "phase8",
+            "browser-demo",
+            "interior",
+            "camera",
+            "motion"
+          ],
+          "updatedAt": "2026-06-02T02:33:19.792Z",
+          "direct": false
+        },
+        {
+          "id": "phase8-phone-enter-camera-ui",
+          "title": "Add phone Enter Cam / Stop Cam controls",
+          "column": "review",
+          "priority": "P0",
+          "owner": "Blue",
+          "sourceNode": "hapa-phone-deck-bridge",
+          "mappedNode": "hapa-open-tasks-node",
+          "lane": "Phase 8 / Phone Interior Camera",
+          "tags": [
+            "phase8",
+            "phone-ui",
+            "second-screen",
+            "interior"
+          ],
+          "updatedAt": "2026-06-02T02:33:19.792Z",
+          "direct": false
+        },
+        {
+          "id": "phase8-phone-interior-camera-command-contract",
+          "title": "Define phone interior camera command contract",
+          "column": "review",
+          "priority": "P0",
+          "owner": "Overwatch",
+          "sourceNode": "hapa-phone-deck-bridge",
+          "mappedNode": "hapa-open-tasks-node",
+          "lane": "Phase 8 / Phone Interior Camera",
+          "tags": [
+            "phase8",
+            "phone",
+            "bridge",
+            "camera",
+            "contract"
+          ],
+          "updatedAt": "2026-06-02T02:33:19.791Z",
+          "direct": false
+        },
+        {
+          "id": "phase6-review-burn-down-evidence-pack",
+          "title": "Phase 6 review burn-down evidence pack",
+          "column": "review",
+          "priority": "P0",
+          "owner": "Overwatch",
+          "sourceNode": "hapa-overwatch-kanban",
+          "mappedNode": "hapa-open-tasks-node",
+          "lane": "Phase 6 / Review Gate",
+          "tags": [
+            "phase6",
+            "review",
+            "evidence",
+            "release"
+          ],
+          "updatedAt": "2026-06-01T09:35:16.534Z",
+          "direct": false
+        }
+      ],
+      "cardsByColumn": {
+        "backlog": [
+          {
+            "id": "phase8-content-capture-phone-camera",
+            "title": "Capture phone-camera demo route",
+            "column": "backlog",
+            "priority": "P1",
+            "owner": "Red",
+            "sourceNode": "hapa-phone-deck-bridge",
+            "mappedNode": "hapa-open-tasks-node",
+            "lane": "Phase 8 / Phone Interior Camera",
+            "tags": [
+              "phase8",
+              "content",
+              "capture",
+              "demo-route"
+            ],
+            "updatedAt": "2026-06-02T02:22:15.359Z",
+            "direct": false
+          },
+          {
+            "id": "phase8-unity-phone-camera-parity",
+            "title": "Plan Unity parity for phone interior camera",
+            "column": "backlog",
+            "priority": "P1",
+            "owner": "Overwatch",
+            "sourceNode": "hapa-phone-deck-bridge",
+            "mappedNode": "hapa-open-tasks-node",
+            "lane": "Phase 8 / Phone Interior Camera",
+            "tags": [
+              "phase8",
+              "unity",
+              "parity",
+              "camera"
+            ],
+            "updatedAt": "2026-06-02T02:22:15.359Z",
+            "direct": false
+          },
+          {
+            "id": "phase8-phone-camera-ux-hardening",
+            "title": "Harden phone camera UX and calibration",
+            "column": "backlog",
+            "priority": "P1",
+            "owner": "Blue",
+            "sourceNode": "hapa-phone-deck-bridge",
+            "mappedNode": "hapa-open-tasks-node",
+            "lane": "Phase 8 / Phone Interior Camera",
+            "tags": [
+              "phase8",
+              "ux",
+              "calibration",
+              "phone"
+            ],
+            "updatedAt": "2026-06-02T02:22:15.358Z",
+            "direct": false
+          },
+          {
+            "id": "phase8-interior-walk-plus-phone-look",
+            "title": "Combine desktop walk movement with phone look",
+            "column": "backlog",
+            "priority": "P1",
+            "owner": "Green",
+            "sourceNode": "hapa-phone-deck-bridge",
+            "mappedNode": "hapa-open-tasks-node",
+            "lane": "Phase 8 / Phone Interior Camera",
+            "tags": [
+              "phase8",
+              "interior",
+              "controls",
+              "walkable"
+            ],
+            "updatedAt": "2026-06-02T02:22:15.358Z",
+            "direct": false
+          }
+        ],
+        "ready": [],
+        "in_progress": [],
+        "review": [
+          {
+            "id": "phase9-node-workboard-data-contract",
+            "title": "Generate node workboard data contract",
+            "column": "review",
+            "priority": "P0",
+            "owner": "Blue",
+            "sourceNode": "hapa-overwatch-kanban",
+            "mappedNode": "hapa-open-tasks-node",
+            "lane": "Phase 9 / Data Contract",
+            "tags": [
+              "phase9",
+              "kanban",
+              "data-contract",
+              "node-workboards"
+            ],
+            "updatedAt": "2026-06-02T03:57:04.027Z",
+            "direct": false
+          },
+          {
+            "id": "phase8-embedded-phone-qr-in-3d-ui",
+            "title": "Embed phone bridge QR in 3D UI demo",
+            "column": "review",
+            "priority": "P0",
+            "owner": "Green",
+            "sourceNode": "hapa-phone-deck-bridge",
+            "mappedNode": "hapa-open-tasks-node",
+            "lane": "Phase 8 / Phone Interior Camera",
+            "tags": [
+              "phase8",
+              "phone",
+              "qr",
+              "web-demo",
+              "second-screen"
+            ],
+            "updatedAt": "2026-06-02T02:54:11.540Z",
+            "direct": false
+          },
+          {
+            "id": "phase8-browser-phone-interior-camera",
+            "title": "Drive browser interior camera from phone motion",
+            "column": "review",
+            "priority": "P0",
+            "owner": "Green",
+            "sourceNode": "hapa-phone-deck-bridge",
+            "mappedNode": "hapa-open-tasks-node",
+            "lane": "Phase 8 / Phone Interior Camera",
+            "tags": [
+              "phase8",
+              "browser-demo",
+              "interior",
+              "camera",
+              "motion"
+            ],
+            "updatedAt": "2026-06-02T02:33:19.792Z",
+            "direct": false
+          },
+          {
+            "id": "phase8-phone-enter-camera-ui",
+            "title": "Add phone Enter Cam / Stop Cam controls",
+            "column": "review",
+            "priority": "P0",
+            "owner": "Blue",
+            "sourceNode": "hapa-phone-deck-bridge",
+            "mappedNode": "hapa-open-tasks-node",
+            "lane": "Phase 8 / Phone Interior Camera",
+            "tags": [
+              "phase8",
+              "phone-ui",
+              "second-screen",
+              "interior"
+            ],
+            "updatedAt": "2026-06-02T02:33:19.792Z",
+            "direct": false
+          },
+          {
+            "id": "phase8-phone-interior-camera-command-contract",
+            "title": "Define phone interior camera command contract",
+            "column": "review",
+            "priority": "P0",
+            "owner": "Overwatch",
+            "sourceNode": "hapa-phone-deck-bridge",
+            "mappedNode": "hapa-open-tasks-node",
+            "lane": "Phase 8 / Phone Interior Camera",
+            "tags": [
+              "phase8",
+              "phone",
+              "bridge",
+              "camera",
+              "contract"
+            ],
+            "updatedAt": "2026-06-02T02:33:19.791Z",
+            "direct": false
+          },
+          {
+            "id": "phase6-review-burn-down-evidence-pack",
+            "title": "Phase 6 review burn-down evidence pack",
+            "column": "review",
+            "priority": "P0",
+            "owner": "Overwatch",
+            "sourceNode": "hapa-overwatch-kanban",
+            "mappedNode": "hapa-open-tasks-node",
+            "lane": "Phase 6 / Review Gate",
+            "tags": [
+              "phase6",
+              "review",
+              "evidence",
+              "release"
+            ],
+            "updatedAt": "2026-06-01T09:35:16.534Z",
+            "direct": false
+          }
+        ],
+        "done": [
+          {
+            "id": "phase3b-phone-physical-acceptance-pack",
+            "title": "Physical phone acceptance evidence pack",
+            "column": "done",
+            "priority": "P0",
+            "owner": "Green",
+            "sourceNode": "hapa-phone-deck-bridge",
+            "mappedNode": "hapa-open-tasks-node",
+            "lane": "Phase 3B / Phone Proof",
+            "tags": [
+              "phase3b",
+              "phone",
+              "acceptance",
+              "second-screen"
+            ],
+            "updatedAt": "2026-05-31T04:23:45.662Z",
+            "direct": false
+          },
+          {
+            "id": "bug-phone-deck-control-wiring-audit",
+            "title": "Phone deck control wiring audit",
+            "column": "done",
+            "priority": "P0",
+            "owner": "Green",
+            "sourceNode": "hapa-phone-deck-bridge",
+            "mappedNode": "hapa-open-tasks-node",
+            "lane": "Demo Bug / Phone Controls",
+            "tags": [
+              "bug",
+              "phone",
+              "controls",
+              "qr",
+              "hardware"
+            ],
+            "updatedAt": "2026-05-31T04:23:45.650Z",
+            "direct": false
+          },
+          {
+            "id": "phase3-review-acceptance-session-pack",
+            "title": "Phase 3 review acceptance session pack",
+            "column": "done",
+            "priority": "P0",
+            "owner": "Overwatch",
+            "sourceNode": "hapa-overwatch-kanban",
+            "mappedNode": "hapa-open-tasks-node",
+            "lane": "Phase 3 / Acceptance",
+            "tags": [
+              "phase3",
+              "review",
+              "acceptance",
+              "human-gate"
+            ],
+            "updatedAt": "2026-05-31T04:23:45.597Z",
+            "direct": false
+          },
+          {
+            "id": "phase2-human-review-acceptance-gate",
+            "title": "Human review acceptance gate",
+            "column": "done",
+            "priority": "P0",
+            "owner": "Overwatch",
+            "sourceNode": "hapa-overwatch-kanban",
+            "mappedNode": "hapa-open-tasks-node",
+            "lane": "Phase 2 / Review",
+            "tags": [
+              "phase2",
+              "review",
+              "human-gate",
+              "overwatch",
+              "protocol"
+            ],
+            "updatedAt": "2026-05-31T04:23:45.549Z",
+            "direct": false
+          },
+          {
+            "id": "phone-motion-6dof-proof",
+            "title": "Phone motion and 6DOF proof",
+            "column": "done",
+            "priority": "P0",
+            "owner": "Green",
+            "sourceNode": "hapa-phone-deck-bridge",
+            "mappedNode": "hapa-open-tasks-node",
+            "lane": "Phase 2 / Second Screen",
+            "tags": [
+              "phase2",
+              "phone",
+              "6dof",
+              "controls",
+              "safe-command"
+            ],
+            "updatedAt": "2026-05-31T04:23:45.538Z",
+            "direct": false
+          },
+          {
+            "id": "orbit-epic-clock",
+            "title": "Orbit epic clock prototype",
+            "column": "done",
+            "priority": "P0",
+            "owner": "Blue",
+            "sourceNode": "hapa-open-tasks-node",
+            "mappedNode": "hapa-open-tasks-node",
+            "lane": "Phase 2 / Canon Scene",
+            "tags": [
+              "phase2",
+              "orbit",
+              "epics",
+              "tasks"
+            ],
+            "updatedAt": "2026-05-31T04:23:45.457Z",
+            "direct": true
+          }
+        ],
+        "blocked": [
+          {
+            "id": "phase8-physical-phone-camera-evidence-session",
+            "title": "Capture physical phone camera evidence session",
+            "column": "blocked",
+            "priority": "P1",
+            "owner": "Human",
+            "sourceNode": "hapa-phone-deck-bridge",
+            "mappedNode": "hapa-open-tasks-node",
+            "lane": "Phase 8 / Phone Interior Camera",
+            "tags": [
+              "phase8",
+              "physical-phone",
+              "evidence-gate"
+            ],
+            "updatedAt": "2026-06-02T02:22:15.359Z",
+            "direct": false
+          },
+          {
+            "id": "phase7-physical-phone-artifact-session",
+            "title": "Phase 7 physical phone artifact session",
+            "column": "blocked",
+            "priority": "P1",
+            "owner": "Human",
+            "sourceNode": "hapa-phone-deck-bridge",
+            "mappedNode": "hapa-open-tasks-node",
+            "lane": "Phone",
+            "tags": [
+              "phase7",
+              "phone",
+              "physical-device",
+              "blocked"
+            ],
+            "updatedAt": "2026-06-01T22:08:45.937Z",
+            "direct": false
+          },
+          {
+            "id": "phase6-physical-phone-artifact-capture-session",
+            "title": "Phase 6 physical phone artifact capture session",
+            "column": "blocked",
+            "priority": "P1",
+            "owner": "Green",
+            "sourceNode": "hapa-phone-deck-bridge",
+            "mappedNode": "hapa-open-tasks-node",
+            "lane": "Phase 6 / Physical Phone",
+            "tags": [
+              "phase6",
+              "phone",
+              "physical-device",
+              "blocked",
+              "evidence"
+            ],
+            "updatedAt": "2026-06-01T07:56:38.898Z",
+            "direct": false
+          },
+          {
+            "id": "phase5-physical-phone-controller-alpha",
+            "title": "Phase 5 physical phone controller alpha",
+            "column": "blocked",
+            "priority": "P1",
+            "owner": "Green",
+            "sourceNode": "hapa-phone-deck-bridge",
+            "mappedNode": "hapa-open-tasks-node",
+            "lane": "Phone",
+            "tags": [
+              "phase5",
+              "phone",
+              "controller",
+              "physical-device"
+            ],
+            "updatedAt": "2026-06-01T07:41:47.784Z",
+            "direct": false
+          },
+          {
+            "id": "phase4-physical-phone-device-proof-session",
+            "title": "Phase 4 physical phone device proof session",
+            "column": "blocked",
+            "priority": "P1",
+            "owner": "Green",
+            "sourceNode": "hapa-phone-deck-bridge",
+            "mappedNode": "hapa-open-tasks-node",
+            "lane": "Phone",
+            "tags": [
+              "phase4",
+              "phone",
+              "physical-device"
+            ],
+            "updatedAt": "2026-05-31T06:51:31.804Z",
+            "direct": false
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-chat-app",
+      "title": "hapa-chat-app",
+      "role": "Comms / Human-Agent Collaboration",
+      "columnCounts": {
+        "backlog": 0,
+        "ready": 0,
+        "in_progress": 0,
+        "review": 0,
+        "done": 0,
+        "blocked": 0
+      },
+      "activeCount": 0,
+      "directCount": 0,
+      "supportCount": 0,
+      "blockedCount": 0,
+      "reviewCount": 0,
+      "topCards": [],
+      "cardsByColumn": {
+        "backlog": [],
+        "ready": [],
+        "in_progress": [],
+        "review": [],
+        "done": [],
+        "blocked": []
+      }
+    },
+    {
+      "nodeId": "hapa-janus-world-node",
+      "title": "hapa-janus-world-node",
+      "role": "World State / Match Reality",
+      "columnCounts": {
+        "backlog": 0,
+        "ready": 0,
+        "in_progress": 0,
+        "review": 0,
+        "done": 13,
+        "blocked": 0
+      },
+      "activeCount": 0,
+      "directCount": 13,
+      "supportCount": 0,
+      "blockedCount": 0,
+      "reviewCount": 0,
+      "topCards": [
+        {
+          "id": "phase3-janus-world-state-readonly-handshake",
+          "title": "Janus world-state read-only handshake",
+          "column": "done",
+          "priority": "P0",
+          "owner": "Blue",
+          "sourceNode": "hapa-janus-world-node",
+          "mappedNode": "hapa-janus-world-node",
+          "lane": "Phase 3 / World State",
+          "tags": [
+            "phase3",
+            "janus",
+            "world-state",
+            "read-only"
+          ],
+          "updatedAt": "2026-05-31T04:23:45.608Z",
+          "direct": true
+        },
+        {
+          "id": "phase2-janus-world-state-bridge",
+          "title": "Janus world-state bridge for ships and matches",
+          "column": "done",
+          "priority": "P0",
+          "owner": "Blue",
+          "sourceNode": "hapa-janus-world-node",
+          "mappedNode": "hapa-janus-world-node",
+          "lane": "Phase 2 / World State",
+          "tags": [
+            "phase2",
+            "janus",
+            "world-state",
+            "snapshots",
+            "read-only"
+          ],
+          "updatedAt": "2026-05-31T04:23:45.557Z",
+          "direct": true
+        },
+        {
+          "id": "phase3-match-loop-v2-playability-pass",
+          "title": "Black Horizon match loop v2 playability pass",
+          "column": "done",
+          "priority": "P1",
+          "owner": "Green",
+          "sourceNode": "hapa-janus-world-node",
+          "mappedNode": "hapa-janus-world-node",
+          "lane": "Phase 3 / Match Play",
+          "tags": [
+            "phase3",
+            "match-loop",
+            "playability",
+            "proposal-only"
+          ],
+          "updatedAt": "2026-05-31T04:23:45.621Z",
+          "direct": true
+        },
+        {
+          "id": "phase2-black-horizon-match-loop-v1",
+          "title": "Black Horizon playable match loop v1",
+          "column": "done",
+          "priority": "P1",
+          "owner": "Green",
+          "sourceNode": "hapa-janus-world-node",
+          "mappedNode": "hapa-janus-world-node",
+          "lane": "Phase 2 / Game Loop",
+          "tags": [
+            "phase2",
+            "game",
+            "match",
+            "artifact",
+            "orbit"
+          ],
+          "updatedAt": "2026-05-31T04:23:45.575Z",
+          "direct": true
+        },
+        {
+          "id": "canon-scene-alpha-upgrade",
+          "title": "Canon scene alpha upgrade",
+          "column": "done",
+          "priority": "P1",
+          "owner": "Red",
+          "sourceNode": "hapa-janus-world-node",
+          "mappedNode": "hapa-janus-world-node",
+          "lane": "Phase 1 / Canon Scene",
+          "tags": [
+            "phase1",
+            "unity",
+            "scene",
+            "canon"
+          ],
+          "updatedAt": "2026-05-31T04:23:45.523Z",
+          "direct": true
+        },
+        {
+          "id": "match-proposal-selection",
+          "title": "Match proposal selection UI",
+          "column": "done",
+          "priority": "P1",
+          "owner": "Green",
+          "sourceNode": "hapa-janus-world-node",
+          "mappedNode": "hapa-janus-world-node",
+          "lane": "Phase 1 / Match Layer",
+          "tags": [
+            "phase1",
+            "match",
+            "proposals",
+            "game"
+          ],
+          "updatedAt": "2026-05-31T04:23:45.520Z",
+          "direct": true
+        }
+      ],
+      "cardsByColumn": {
+        "backlog": [],
+        "ready": [],
+        "in_progress": [],
+        "review": [],
+        "done": [
+          {
+            "id": "phase3-janus-world-state-readonly-handshake",
+            "title": "Janus world-state read-only handshake",
+            "column": "done",
+            "priority": "P0",
+            "owner": "Blue",
+            "sourceNode": "hapa-janus-world-node",
+            "mappedNode": "hapa-janus-world-node",
+            "lane": "Phase 3 / World State",
+            "tags": [
+              "phase3",
+              "janus",
+              "world-state",
+              "read-only"
+            ],
+            "updatedAt": "2026-05-31T04:23:45.608Z",
+            "direct": true
+          },
+          {
+            "id": "phase2-janus-world-state-bridge",
+            "title": "Janus world-state bridge for ships and matches",
+            "column": "done",
+            "priority": "P0",
+            "owner": "Blue",
+            "sourceNode": "hapa-janus-world-node",
+            "mappedNode": "hapa-janus-world-node",
+            "lane": "Phase 2 / World State",
+            "tags": [
+              "phase2",
+              "janus",
+              "world-state",
+              "snapshots",
+              "read-only"
+            ],
+            "updatedAt": "2026-05-31T04:23:45.557Z",
+            "direct": true
+          },
+          {
+            "id": "phase3-match-loop-v2-playability-pass",
+            "title": "Black Horizon match loop v2 playability pass",
+            "column": "done",
+            "priority": "P1",
+            "owner": "Green",
+            "sourceNode": "hapa-janus-world-node",
+            "mappedNode": "hapa-janus-world-node",
+            "lane": "Phase 3 / Match Play",
+            "tags": [
+              "phase3",
+              "match-loop",
+              "playability",
+              "proposal-only"
+            ],
+            "updatedAt": "2026-05-31T04:23:45.621Z",
+            "direct": true
+          },
+          {
+            "id": "phase2-black-horizon-match-loop-v1",
+            "title": "Black Horizon playable match loop v1",
+            "column": "done",
+            "priority": "P1",
+            "owner": "Green",
+            "sourceNode": "hapa-janus-world-node",
+            "mappedNode": "hapa-janus-world-node",
+            "lane": "Phase 2 / Game Loop",
+            "tags": [
+              "phase2",
+              "game",
+              "match",
+              "artifact",
+              "orbit"
+            ],
+            "updatedAt": "2026-05-31T04:23:45.575Z",
+            "direct": true
+          },
+          {
+            "id": "canon-scene-alpha-upgrade",
+            "title": "Canon scene alpha upgrade",
+            "column": "done",
+            "priority": "P1",
+            "owner": "Red",
+            "sourceNode": "hapa-janus-world-node",
+            "mappedNode": "hapa-janus-world-node",
+            "lane": "Phase 1 / Canon Scene",
+            "tags": [
+              "phase1",
+              "unity",
+              "scene",
+              "canon"
+            ],
+            "updatedAt": "2026-05-31T04:23:45.523Z",
+            "direct": true
+          },
+          {
+            "id": "match-proposal-selection",
+            "title": "Match proposal selection UI",
+            "column": "done",
+            "priority": "P1",
+            "owner": "Green",
+            "sourceNode": "hapa-janus-world-node",
+            "mappedNode": "hapa-janus-world-node",
+            "lane": "Phase 1 / Match Layer",
+            "tags": [
+              "phase1",
+              "match",
+              "proposals",
+              "game"
+            ],
+            "updatedAt": "2026-05-31T04:23:45.520Z",
+            "direct": true
+          }
+        ],
+        "blocked": []
+      }
+    },
+    {
+      "nodeId": "hapa-lance-node",
+      "title": "hapa-lance-node",
+      "role": "Ops Lance / Delivery and Export",
+      "columnCounts": {
+        "backlog": 0,
+        "ready": 0,
+        "in_progress": 0,
+        "review": 0,
+        "done": 0,
+        "blocked": 0
+      },
+      "activeCount": 0,
+      "directCount": 0,
+      "supportCount": 0,
+      "blockedCount": 0,
+      "reviewCount": 0,
+      "topCards": [],
+      "cardsByColumn": {
+        "backlog": [],
+        "ready": [],
+        "in_progress": [],
+        "review": [],
+        "done": [],
+        "blocked": []
+      }
+    }
+  ]
+}

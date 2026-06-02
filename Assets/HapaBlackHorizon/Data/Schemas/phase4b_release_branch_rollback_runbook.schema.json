@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Hapa Black Horizon Release Branch Rollback Runbook",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "runbookId",
+    "grantId",
+    "branchConventions",
+    "backupConventions",
+    "targetClasses",
+    "rollbackManifest",
+    "destructiveBoundary",
+    "validation"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.release_branch_rollback_runbook.v0.1"
+    },
+    "runbookId": {
+      "type": "string"
+    },
+    "grantId": {
+      "type": "string"
+    },
+    "branchConventions": {
+      "type": "array",
+      "minItems": 3
+    },
+    "backupConventions": {
+      "type": "array",
+      "minItems": 5
+    },
+    "targetClasses": {
+      "type": "array",
+      "minItems": 5
+    },
+    "evidenceRequirements": {
+      "type": "array",
+      "minItems": 6
+    },
+    "rollbackManifest": {
+      "type": "object"
+    },
+    "destructiveBoundary": {
+      "type": "object"
+    },
+    "validation": {
+      "type": "object"
+    }
+  }
+}

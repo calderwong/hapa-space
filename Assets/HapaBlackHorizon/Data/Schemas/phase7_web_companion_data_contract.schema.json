@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.phase7_web_companion_data_contract.v0.1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "contractId",
+    "generatedAt",
+    "summary",
+    "nodes",
+    "acceptance",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.phase7_web_companion_data_contract.v0.1"
+    },
+    "contractId": {
+      "type": "string"
+    },
+    "generatedAt": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "parity": {
+      "type": "object"
+    },
+    "nodes": {
+      "type": "array"
+    },
+    "acceptance": {
+      "type": "object"
+    },
+    "safety": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

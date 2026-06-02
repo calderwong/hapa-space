@@ -1,0 +1,1802 @@
+{
+  "schemaVersion": "hapa.black_horizon.phase3b.fleet_scale_questkeeper_slice.v0.1",
+  "generatedAt": "2026-05-31T02:18:44Z",
+  "sliceId": "phase3b-fleet-scale-questkeeper-slice",
+  "truthStatus": "generated_proposal",
+  "source": {
+    "producer": "hapa-fleet-compiler/generate_phase3b_fleet_scale_questkeeper_slice.py",
+    "questKeeperRoot": "$HAPA_DESKTOP_ROOT/hapa-quest-keeper",
+    "questKeeperReadme": "$HAPA_DESKTOP_ROOT/hapa-quest-keeper/README.md",
+    "questKeeperAgents": "$HAPA_DESKTOP_ROOT/hapa-quest-keeper/AGENTS.md",
+    "auditJson": "$HAPA_DESKTOP_ROOT/hapa-quest-keeper/artifacts/audit/hapa-node-kanban-audit.json",
+    "auditMarkdown": "$HAPA_DESKTOP_ROOT/hapa-quest-keeper/artifacts/audit/hapa-node-kanban-audit.md",
+    "auditHash": "4692b93f2906b140f810bbc73da6520dc4a66c2742d35d8d8b66e7e8425ab600",
+    "runtimeJson": "$HAPA_DESKTOP_ROOT/hapa-quest-keeper/artifacts/runtime/hapa_quest_keeper_runtime.json",
+    "runtimeHash": "012db2444f579cb34ad66d20bd12b9c17643225fda52527510938cb4d275b152",
+    "runtimeBaseUrl": "http://127.0.0.1:8768",
+    "runtimeTokenPathKnownButNotRead": true,
+    "fleetManifest": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/fleet_manifest.json",
+    "fleetManifestHash": "5b662bbf4e34afe2a388942fc80b2a5227941de520b1eaf299803d362e541c23"
+  },
+  "summary": {
+    "questKeeperBoards": 52,
+    "auditCreatedBoards": 0,
+    "auditRepairedBoards": 0,
+    "currentFleetNodes": 10,
+    "candidatePoolCount": 41,
+    "nextSliceCount": 8,
+    "futurePoolCount": 33,
+    "squadronCount": 5,
+    "proposalOnly": true,
+    "coreFleetUnchanged": true
+  },
+  "currentCoreFleet": [
+    "hapa-anvil-node",
+    "hapa-chat-app",
+    "hapa-dev-proto",
+    "hapa-janus-world-node",
+    "hapa-keys-node",
+    "hapa-lance-node",
+    "hapa-mlx-station",
+    "hapa-open-tasks-node",
+    "hapa-telemetry-node",
+    "hapa-worldbuilding-wiki"
+  ],
+  "nextSlice": [
+    {
+      "nodeId": "hapa-quest-keeper",
+      "projectId": "hapa-quest-keeper",
+      "displayName": "hapa-quest-keeper",
+      "nodePath": "$HAPA_DESKTOP_ROOT/hapa-quest-keeper",
+      "source": "quest-extra",
+      "sourcePriority": 42,
+      "coverage": "up_to_protocol",
+      "role": "Consolidated quest and Kanban audit node",
+      "board": {
+        "events": 13,
+        "tasks": 8,
+        "done": 6,
+        "ready": 0,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "backlog": 2,
+        "checkpoints": 2,
+        "messages": 0,
+        "eventLogExists": true
+      },
+      "score": 106,
+      "shipPrototype": {
+        "nodeType": "Coordination / Logistics",
+        "shipClass": "Quest Relay Carrier",
+        "rarity": "Epic",
+        "palette": "amber-cyan",
+        "rooms": [
+          "Bridge",
+          "Quest Table",
+          "Dispatch",
+          "Review Gate",
+          "Comms"
+        ],
+        "duties": [
+          "Audit board coverage",
+          "Route next quest",
+          "Summarize blockers",
+          "Prepare Review Gate handoff"
+        ],
+        "stats": {
+          "size": 8,
+          "mass": 8,
+          "energy": 5,
+          "armor": 10,
+          "sensors": 9,
+          "cargo": 9,
+          "thrust": 5,
+          "crewCapacity": 6,
+          "complexity": 5,
+          "alignment": 7,
+          "dutyPressure": 4
+        },
+        "artPrompt": "Futuristic metallic Hapa fleet ship for hapa-quest-keeper, Quest Relay Carrier / Coordination / Logistics, amber-cyan Hapa/Astros lighting, proposal-only expansion card, transparent background."
+      },
+      "activationState": "proposal_only",
+      "activationGates": [
+        "Human Review Gate accepts this slice.",
+        "Generated data loader can display proposed expansion without replacing core10.",
+        "Unity performance/label budget is checked before adding runtime ships.",
+        "No live repo/service/credential mutation is requested by expansion preview."
+      ],
+      "provenance": [
+        "hapa-quest-keeper audit report",
+        "hapa-overwatch-kanban project config",
+        "append-only project event log",
+        "phase3b fleet-scale scoring rules"
+      ]
+    },
+    {
+      "nodeId": "qwen-creative-writer-agent",
+      "projectId": "qwen-creative-writer-agent",
+      "displayName": "QwenCreativeWriterAgent MLX Build",
+      "nodePath": "$HAPA_HOME/Documents/Codex/2026-05-27/you-are-an-expert-hapa-protocol-4",
+      "source": "quest-extra",
+      "sourcePriority": 42,
+      "coverage": "up_to_protocol",
+      "role": "Coordination board for replacing QwenCreativeWriterAgent mock paths with verified real MLX generation and LoRA training, then registering the app-build Kanban pattern for all Hapa builds.",
+      "board": {
+        "events": 28,
+        "tasks": 8,
+        "done": 8,
+        "ready": 0,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "backlog": 0,
+        "checkpoints": 2,
+        "messages": 1,
+        "eventLogExists": true
+      },
+      "score": 104,
+      "shipPrototype": {
+        "nodeType": "Coordination / Logistics",
+        "shipClass": "Quest Relay Carrier",
+        "rarity": "Epic",
+        "palette": "amber-cyan",
+        "rooms": [
+          "Bridge",
+          "Quest Table",
+          "Dispatch",
+          "Review Gate",
+          "Comms"
+        ],
+        "duties": [
+          "Audit board coverage",
+          "Route next quest",
+          "Summarize blockers",
+          "Prepare Review Gate handoff"
+        ],
+        "stats": {
+          "size": 8,
+          "mass": 8,
+          "energy": 6,
+          "armor": 10,
+          "sensors": 9,
+          "cargo": 7,
+          "thrust": 5,
+          "crewCapacity": 6,
+          "complexity": 6,
+          "alignment": 7,
+          "dutyPressure": 2
+        },
+        "artPrompt": "Futuristic metallic Hapa fleet ship for QwenCreativeWriterAgent MLX Build, Quest Relay Carrier / Coordination / Logistics, amber-cyan Hapa/Astros lighting, proposal-only expansion card, transparent background."
+      },
+      "activationState": "proposal_only",
+      "activationGates": [
+        "Human Review Gate accepts this slice.",
+        "Generated data loader can display proposed expansion without replacing core10.",
+        "Unity performance/label budget is checked before adding runtime ships.",
+        "No live repo/service/credential mutation is requested by expansion preview."
+      ],
+      "provenance": [
+        "hapa-quest-keeper audit report",
+        "hapa-overwatch-kanban project config",
+        "append-only project event log",
+        "phase3b fleet-scale scoring rules"
+      ]
+    },
+    {
+      "nodeId": "overwatch",
+      "projectId": "hapa-app-overwatch",
+      "displayName": ".Overwatch",
+      "nodePath": "$HAPA_DESKTOP_ROOT/.Overwatch",
+      "source": "node-map",
+      "sourcePriority": 50,
+      "coverage": "up_to_protocol",
+      "role": "Operations knowledgebase",
+      "board": {
+        "events": 6,
+        "tasks": 4,
+        "done": 1,
+        "ready": 2,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "backlog": 1,
+        "checkpoints": 1,
+        "messages": 0,
+        "eventLogExists": true
+      },
+      "score": 91,
+      "shipPrototype": {
+        "nodeType": "Coordination / Logistics",
+        "shipClass": "Quest Relay Carrier",
+        "rarity": "Epic",
+        "palette": "amber-cyan",
+        "rooms": [
+          "Bridge",
+          "Quest Table",
+          "Dispatch",
+          "Review Gate",
+          "Comms"
+        ],
+        "duties": [
+          "Audit board coverage",
+          "Route next quest",
+          "Summarize blockers",
+          "Prepare Review Gate handoff"
+        ],
+        "stats": {
+          "size": 7,
+          "mass": 7,
+          "energy": 6,
+          "armor": 5,
+          "sensors": 9,
+          "cargo": 8,
+          "thrust": 6,
+          "crewCapacity": 9,
+          "complexity": 8,
+          "alignment": 8,
+          "dutyPressure": 5
+        },
+        "artPrompt": "Futuristic metallic Hapa fleet ship for .Overwatch, Quest Relay Carrier / Coordination / Logistics, amber-cyan Hapa/Astros lighting, proposal-only expansion card, transparent background."
+      },
+      "activationState": "proposal_only",
+      "activationGates": [
+        "Human Review Gate accepts this slice.",
+        "Generated data loader can display proposed expansion without replacing core10.",
+        "Unity performance/label budget is checked before adding runtime ships.",
+        "No live repo/service/credential mutation is requested by expansion preview."
+      ],
+      "provenance": [
+        "hapa-quest-keeper audit report",
+        "hapa-overwatch-kanban project config",
+        "append-only project event log",
+        "phase3b fleet-scale scoring rules"
+      ]
+    },
+    {
+      "nodeId": "consul-node-proto",
+      "projectId": "hapa-app-consul-node-proto",
+      "displayName": "Consul Node Proto",
+      "nodePath": "$HAPA_DESKTOP_ROOT/Consul Node Proto",
+      "source": "node-map",
+      "sourcePriority": 50,
+      "coverage": "up_to_protocol",
+      "role": "Proof harness",
+      "board": {
+        "events": 6,
+        "tasks": 4,
+        "done": 1,
+        "ready": 2,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "backlog": 1,
+        "checkpoints": 1,
+        "messages": 0,
+        "eventLogExists": true
+      },
+      "score": 87,
+      "shipPrototype": {
+        "nodeType": "Utility / Discovered Node",
+        "shipClass": "Utility Scout",
+        "rarity": "Epic",
+        "palette": "steel-cyan",
+        "rooms": [
+          "Bridge",
+          "Utility Bay",
+          "Cargo Rack",
+          "Review Console"
+        ],
+        "duties": [
+          "Audit consul-node-proto",
+          "Capture state snapshot",
+          "Prepare backlog intake",
+          "Report unknowns"
+        ],
+        "stats": {
+          "size": 7,
+          "mass": 7,
+          "energy": 6,
+          "armor": 5,
+          "sensors": 9,
+          "cargo": 8,
+          "thrust": 6,
+          "crewCapacity": 9,
+          "complexity": 8,
+          "alignment": 8,
+          "dutyPressure": 5
+        },
+        "artPrompt": "Futuristic metallic Hapa fleet ship for Consul Node Proto, Utility Scout / Utility / Discovered Node, steel-cyan Hapa/Astros lighting, proposal-only expansion card, transparent background."
+      },
+      "activationState": "proposal_only",
+      "activationGates": [
+        "Human Review Gate accepts this slice.",
+        "Generated data loader can display proposed expansion without replacing core10.",
+        "Unity performance/label budget is checked before adding runtime ships.",
+        "No live repo/service/credential mutation is requested by expansion preview."
+      ],
+      "provenance": [
+        "hapa-quest-keeper audit report",
+        "hapa-overwatch-kanban project config",
+        "append-only project event log",
+        "phase3b fleet-scale scoring rules"
+      ]
+    },
+    {
+      "nodeId": "cymatica",
+      "projectId": "hapa-app-cymatica",
+      "displayName": "Cymatica",
+      "nodePath": "$HAPA_DESKTOP_ROOT/Project Cymatica_Vision/cymatica",
+      "source": "node-map",
+      "sourcePriority": 50,
+      "coverage": "up_to_protocol",
+      "role": "Spatial audio/RealityKit",
+      "board": {
+        "events": 6,
+        "tasks": 4,
+        "done": 1,
+        "ready": 2,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "backlog": 1,
+        "checkpoints": 1,
+        "messages": 0,
+        "eventLogExists": true
+      },
+      "score": 87,
+      "shipPrototype": {
+        "nodeType": "Sensor / Signal",
+        "shipClass": "Signal Harmonics Picket",
+        "rarity": "Epic",
+        "palette": "cyan-violet",
+        "rooms": [
+          "Sensor Deck",
+          "Signal Bridge",
+          "Waveform Bay",
+          "Navigation"
+        ],
+        "duties": [
+          "Scan signal",
+          "Map resonance",
+          "Update dashboard",
+          "Flag anomalies"
+        ],
+        "stats": {
+          "size": 7,
+          "mass": 7,
+          "energy": 6,
+          "armor": 5,
+          "sensors": 9,
+          "cargo": 8,
+          "thrust": 6,
+          "crewCapacity": 9,
+          "complexity": 8,
+          "alignment": 8,
+          "dutyPressure": 5
+        },
+        "artPrompt": "Futuristic metallic Hapa fleet ship for Cymatica, Signal Harmonics Picket / Sensor / Signal, cyan-violet Hapa/Astros lighting, proposal-only expansion card, transparent background."
+      },
+      "activationState": "proposal_only",
+      "activationGates": [
+        "Human Review Gate accepts this slice.",
+        "Generated data loader can display proposed expansion without replacing core10.",
+        "Unity performance/label budget is checked before adding runtime ships.",
+        "No live repo/service/credential mutation is requested by expansion preview."
+      ],
+      "provenance": [
+        "hapa-quest-keeper audit report",
+        "hapa-overwatch-kanban project config",
+        "append-only project event log",
+        "phase3b fleet-scale scoring rules"
+      ]
+    },
+    {
+      "nodeId": "hapa",
+      "projectId": "hapa-app-hapa",
+      "displayName": "hapa",
+      "nodePath": "$HAPA_DESKTOP_ROOT/hapa",
+      "source": "node-map",
+      "sourcePriority": 50,
+      "coverage": "up_to_protocol",
+      "role": "Master onboarding repo",
+      "board": {
+        "events": 6,
+        "tasks": 4,
+        "done": 1,
+        "ready": 2,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "backlog": 1,
+        "checkpoints": 1,
+        "messages": 0,
+        "eventLogExists": true
+      },
+      "score": 87,
+      "shipPrototype": {
+        "nodeType": "Utility / Discovered Node",
+        "shipClass": "Utility Scout",
+        "rarity": "Epic",
+        "palette": "steel-cyan",
+        "rooms": [
+          "Bridge",
+          "Utility Bay",
+          "Cargo Rack",
+          "Review Console"
+        ],
+        "duties": [
+          "Audit hapa",
+          "Capture state snapshot",
+          "Prepare backlog intake",
+          "Report unknowns"
+        ],
+        "stats": {
+          "size": 7,
+          "mass": 7,
+          "energy": 6,
+          "armor": 5,
+          "sensors": 9,
+          "cargo": 8,
+          "thrust": 6,
+          "crewCapacity": 9,
+          "complexity": 8,
+          "alignment": 8,
+          "dutyPressure": 5
+        },
+        "artPrompt": "Futuristic metallic Hapa fleet ship for hapa, Utility Scout / Utility / Discovered Node, steel-cyan Hapa/Astros lighting, proposal-only expansion card, transparent background."
+      },
+      "activationState": "proposal_only",
+      "activationGates": [
+        "Human Review Gate accepts this slice.",
+        "Generated data loader can display proposed expansion without replacing core10.",
+        "Unity performance/label budget is checked before adding runtime ships.",
+        "No live repo/service/credential mutation is requested by expansion preview."
+      ],
+      "provenance": [
+        "hapa-quest-keeper audit report",
+        "hapa-overwatch-kanban project config",
+        "append-only project event log",
+        "phase3b fleet-scale scoring rules"
+      ]
+    },
+    {
+      "nodeId": "hapa-agent-registry-node",
+      "projectId": "hapa-app-hapa-agent-registry-node",
+      "displayName": "hapa-agent-registry-node",
+      "nodePath": "$HAPA_DESKTOP_ROOT/hapa-agent-registry-node",
+      "source": "node-map",
+      "sourcePriority": 50,
+      "coverage": "up_to_protocol",
+      "role": "Agent registry",
+      "board": {
+        "events": 6,
+        "tasks": 4,
+        "done": 1,
+        "ready": 2,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "backlog": 1,
+        "checkpoints": 1,
+        "messages": 0,
+        "eventLogExists": true
+      },
+      "score": 87,
+      "shipPrototype": {
+        "nodeType": "Agent Dispatch",
+        "shipClass": "Agent Registry Tender",
+        "rarity": "Epic",
+        "palette": "cyan-green",
+        "rooms": [
+          "Bridge",
+          "Crew Registry",
+          "Dispatch Bay",
+          "Protocol Console"
+        ],
+        "duties": [
+          "Register agent",
+          "Check crew roster",
+          "Verify capability card",
+          "Prepare recruitment packet"
+        ],
+        "stats": {
+          "size": 7,
+          "mass": 7,
+          "energy": 6,
+          "armor": 5,
+          "sensors": 9,
+          "cargo": 8,
+          "thrust": 6,
+          "crewCapacity": 9,
+          "complexity": 8,
+          "alignment": 8,
+          "dutyPressure": 5
+        },
+        "artPrompt": "Futuristic metallic Hapa fleet ship for hapa-agent-registry-node, Agent Registry Tender / Agent Dispatch, cyan-green Hapa/Astros lighting, proposal-only expansion card, transparent background."
+      },
+      "activationState": "proposal_only",
+      "activationGates": [
+        "Human Review Gate accepts this slice.",
+        "Generated data loader can display proposed expansion without replacing core10.",
+        "Unity performance/label budget is checked before adding runtime ships.",
+        "No live repo/service/credential mutation is requested by expansion preview."
+      ],
+      "provenance": [
+        "hapa-quest-keeper audit report",
+        "hapa-overwatch-kanban project config",
+        "append-only project event log",
+        "phase3b fleet-scale scoring rules"
+      ]
+    },
+    {
+      "nodeId": "hapa-avatar-node",
+      "projectId": "hapa-app-hapa-avatar-node",
+      "displayName": "hapa-avatar-node",
+      "nodePath": "$HAPA_DESKTOP_ROOT/hapa-avatar-node",
+      "source": "node-map",
+      "sourcePriority": 50,
+      "coverage": "up_to_protocol",
+      "role": "Avatar/phamiliar generator",
+      "board": {
+        "events": 6,
+        "tasks": 4,
+        "done": 1,
+        "ready": 2,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "backlog": 1,
+        "checkpoints": 1,
+        "messages": 0,
+        "eventLogExists": true
+      },
+      "score": 87,
+      "shipPrototype": {
+        "nodeType": "Avatar / Crew",
+        "shipClass": "Crew Avatar Foundry",
+        "rarity": "Epic",
+        "palette": "rose-cyan",
+        "rooms": [
+          "Avatar Bay",
+          "Crew Quarters",
+          "Pose Deck",
+          "Identity Console"
+        ],
+        "duties": [
+          "Generate crew identity",
+          "Bind avatar context",
+          "Review pose asset",
+          "Stage crew card"
+        ],
+        "stats": {
+          "size": 7,
+          "mass": 7,
+          "energy": 6,
+          "armor": 5,
+          "sensors": 9,
+          "cargo": 8,
+          "thrust": 6,
+          "crewCapacity": 9,
+          "complexity": 8,
+          "alignment": 8,
+          "dutyPressure": 5
+        },
+        "artPrompt": "Futuristic metallic Hapa fleet ship for hapa-avatar-node, Crew Avatar Foundry / Avatar / Crew, rose-cyan Hapa/Astros lighting, proposal-only expansion card, transparent background."
+      },
+      "activationState": "proposal_only",
+      "activationGates": [
+        "Human Review Gate accepts this slice.",
+        "Generated data loader can display proposed expansion without replacing core10.",
+        "Unity performance/label budget is checked before adding runtime ships.",
+        "No live repo/service/credential mutation is requested by expansion preview."
+      ],
+      "provenance": [
+        "hapa-quest-keeper audit report",
+        "hapa-overwatch-kanban project config",
+        "append-only project event log",
+        "phase3b fleet-scale scoring rules"
+      ]
+    }
+  ],
+  "futurePoolPreview": [
+    {
+      "nodeId": "hapa-crypto-node",
+      "projectId": "hapa-app-hapa-crypto-node",
+      "displayName": "hapa-crypto-node",
+      "nodePath": "$HAPA_DESKTOP_ROOT/hapa-crypto-node",
+      "source": "node-map",
+      "sourcePriority": 50,
+      "coverage": "up_to_protocol",
+      "role": "Crypto/trust",
+      "board": {
+        "events": 6,
+        "tasks": 4,
+        "done": 1,
+        "ready": 2,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "backlog": 1,
+        "checkpoints": 1,
+        "messages": 0,
+        "eventLogExists": true
+      },
+      "score": 87,
+      "shipPrototype": {
+        "nodeType": "Trust / Keys",
+        "shipClass": "Cipher Vault Escort",
+        "rarity": "Epic",
+        "palette": "blue-silver",
+        "rooms": [
+          "Vault",
+          "Shield Core",
+          "Audit Console",
+          "Bridge"
+        ],
+        "duties": [
+          "Audit provider state",
+          "Show redacted inventory",
+          "Review access boundary",
+          "Prepare key status panel"
+        ],
+        "stats": {
+          "size": 7,
+          "mass": 7,
+          "energy": 6,
+          "armor": 5,
+          "sensors": 9,
+          "cargo": 8,
+          "thrust": 6,
+          "crewCapacity": 9,
+          "complexity": 8,
+          "alignment": 8,
+          "dutyPressure": 5
+        },
+        "artPrompt": "Futuristic metallic Hapa fleet ship for hapa-crypto-node, Cipher Vault Escort / Trust / Keys, blue-silver Hapa/Astros lighting, proposal-only expansion card, transparent background."
+      },
+      "activationState": "proposal_only",
+      "activationGates": [
+        "Human Review Gate accepts this slice.",
+        "Generated data loader can display proposed expansion without replacing core10.",
+        "Unity performance/label budget is checked before adding runtime ships.",
+        "No live repo/service/credential mutation is requested by expansion preview."
+      ],
+      "provenance": [
+        "hapa-quest-keeper audit report",
+        "hapa-overwatch-kanban project config",
+        "append-only project event log",
+        "phase3b fleet-scale scoring rules"
+      ]
+    },
+    {
+      "nodeId": "hapa-cultivation-suite",
+      "projectId": "hapa-app-hapa-cultivation-suite",
+      "displayName": "hapa-cultivation-suite",
+      "nodePath": "$HAPA_DESKTOP_ROOT/pulse-node-proto-dev/hapa-cultivation-suite",
+      "source": "node-map",
+      "sourcePriority": 50,
+      "coverage": "up_to_protocol",
+      "role": "Protocol tooling",
+      "board": {
+        "events": 6,
+        "tasks": 4,
+        "done": 1,
+        "ready": 2,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "backlog": 1,
+        "checkpoints": 1,
+        "messages": 0,
+        "eventLogExists": true
+      },
+      "score": 87,
+      "shipPrototype": {
+        "nodeType": "Protocol Lab",
+        "shipClass": "Protocol Lab Corvette",
+        "rarity": "Epic",
+        "palette": "green-gold",
+        "rooms": [
+          "Protocol Lab",
+          "Spec Table",
+          "Test Bench",
+          "Review Gate"
+        ],
+        "duties": [
+          "Run protocol parity check",
+          "Draft spec diff",
+          "Validate generated schema",
+          "Prepare safe follow-up"
+        ],
+        "stats": {
+          "size": 7,
+          "mass": 7,
+          "energy": 6,
+          "armor": 5,
+          "sensors": 9,
+          "cargo": 8,
+          "thrust": 6,
+          "crewCapacity": 9,
+          "complexity": 8,
+          "alignment": 8,
+          "dutyPressure": 5
+        },
+        "artPrompt": "Futuristic metallic Hapa fleet ship for hapa-cultivation-suite, Protocol Lab Corvette / Protocol Lab, green-gold Hapa/Astros lighting, proposal-only expansion card, transparent background."
+      },
+      "activationState": "proposal_only",
+      "activationGates": [
+        "Human Review Gate accepts this slice.",
+        "Generated data loader can display proposed expansion without replacing core10.",
+        "Unity performance/label budget is checked before adding runtime ships.",
+        "No live repo/service/credential mutation is requested by expansion preview."
+      ],
+      "provenance": [
+        "hapa-quest-keeper audit report",
+        "hapa-overwatch-kanban project config",
+        "append-only project event log",
+        "phase3b fleet-scale scoring rules"
+      ]
+    },
+    {
+      "nodeId": "hapa-living-comic",
+      "projectId": "hapa-app-hapa-living-comic",
+      "displayName": "hapa-living-comic",
+      "nodePath": "$HAPA_DESKTOP_ROOT/hapa-living-comic",
+      "source": "node-map",
+      "sourcePriority": 50,
+      "coverage": "up_to_protocol",
+      "role": "Living comic app",
+      "board": {
+        "events": 6,
+        "tasks": 4,
+        "done": 1,
+        "ready": 2,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "backlog": 1,
+        "checkpoints": 1,
+        "messages": 0,
+        "eventLogExists": true
+      },
+      "score": 87,
+      "shipPrototype": {
+        "nodeType": "Utility / Discovered Node",
+        "shipClass": "Utility Scout",
+        "rarity": "Epic",
+        "palette": "steel-cyan",
+        "rooms": [
+          "Bridge",
+          "Utility Bay",
+          "Cargo Rack",
+          "Review Console"
+        ],
+        "duties": [
+          "Audit hapa-living-comic",
+          "Capture state snapshot",
+          "Prepare backlog intake",
+          "Report unknowns"
+        ],
+        "stats": {
+          "size": 7,
+          "mass": 7,
+          "energy": 6,
+          "armor": 5,
+          "sensors": 9,
+          "cargo": 8,
+          "thrust": 6,
+          "crewCapacity": 9,
+          "complexity": 8,
+          "alignment": 8,
+          "dutyPressure": 5
+        },
+        "artPrompt": "Futuristic metallic Hapa fleet ship for hapa-living-comic, Utility Scout / Utility / Discovered Node, steel-cyan Hapa/Astros lighting, proposal-only expansion card, transparent background."
+      },
+      "activationState": "proposal_only",
+      "activationGates": [
+        "Human Review Gate accepts this slice.",
+        "Generated data loader can display proposed expansion without replacing core10.",
+        "Unity performance/label budget is checked before adding runtime ships.",
+        "No live repo/service/credential mutation is requested by expansion preview."
+      ],
+      "provenance": [
+        "hapa-quest-keeper audit report",
+        "hapa-overwatch-kanban project config",
+        "append-only project event log",
+        "phase3b fleet-scale scoring rules"
+      ]
+    },
+    {
+      "nodeId": "hapa-llada-node",
+      "projectId": "hapa-app-hapa-llada-node",
+      "displayName": "hapa-llada-node",
+      "nodePath": "$HAPA_DESKTOP_ROOT/hapa-llada-node",
+      "source": "node-map",
+      "sourcePriority": 50,
+      "coverage": "up_to_protocol",
+      "role": "Local LLM node",
+      "board": {
+        "events": 6,
+        "tasks": 4,
+        "done": 1,
+        "ready": 2,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "backlog": 1,
+        "checkpoints": 1,
+        "messages": 0,
+        "eventLogExists": true
+      },
+      "score": 87,
+      "shipPrototype": {
+        "nodeType": "Oracle / LLM",
+        "shipClass": "Oracle Compute Frigate",
+        "rarity": "Epic",
+        "palette": "blue-violet",
+        "rooms": [
+          "Compute Core",
+          "Prompt Bridge",
+          "Memory Vault",
+          "Review Console"
+        ],
+        "duties": [
+          "Run read-only inference",
+          "Summarize context",
+          "Draft card text",
+          "Flag uncertainty"
+        ],
+        "stats": {
+          "size": 7,
+          "mass": 7,
+          "energy": 6,
+          "armor": 5,
+          "sensors": 9,
+          "cargo": 8,
+          "thrust": 6,
+          "crewCapacity": 9,
+          "complexity": 8,
+          "alignment": 8,
+          "dutyPressure": 5
+        },
+        "artPrompt": "Futuristic metallic Hapa fleet ship for hapa-llada-node, Oracle Compute Frigate / Oracle / LLM, blue-violet Hapa/Astros lighting, proposal-only expansion card, transparent background."
+      },
+      "activationState": "proposal_only",
+      "activationGates": [
+        "Human Review Gate accepts this slice.",
+        "Generated data loader can display proposed expansion without replacing core10.",
+        "Unity performance/label budget is checked before adding runtime ships.",
+        "No live repo/service/credential mutation is requested by expansion preview."
+      ],
+      "provenance": [
+        "hapa-quest-keeper audit report",
+        "hapa-overwatch-kanban project config",
+        "append-only project event log",
+        "phase3b fleet-scale scoring rules"
+      ]
+    },
+    {
+      "nodeId": "hapa-lore-node",
+      "projectId": "hapa-app-hapa-lore-node",
+      "displayName": "hapa-lore-node",
+      "nodePath": "$HAPA_DESKTOP_ROOT/hapa-lore-node",
+      "source": "node-map",
+      "sourcePriority": 50,
+      "coverage": "up_to_protocol",
+      "role": "Chronicle/search",
+      "board": {
+        "events": 6,
+        "tasks": 4,
+        "done": 1,
+        "ready": 2,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "backlog": 1,
+        "checkpoints": 1,
+        "messages": 0,
+        "eventLogExists": true
+      },
+      "score": 87,
+      "shipPrototype": {
+        "nodeType": "Archive / Lore",
+        "shipClass": "Canon Archive Frigate",
+        "rarity": "Epic",
+        "palette": "violet-gold",
+        "rooms": [
+          "Archive",
+          "Lore Bridge",
+          "Index Hall",
+          "Review Alcove"
+        ],
+        "duties": [
+          "Index lore",
+          "Repair wiki links",
+          "Stage canon proposal",
+          "Trace source lineage"
+        ],
+        "stats": {
+          "size": 7,
+          "mass": 7,
+          "energy": 6,
+          "armor": 5,
+          "sensors": 9,
+          "cargo": 8,
+          "thrust": 6,
+          "crewCapacity": 9,
+          "complexity": 8,
+          "alignment": 8,
+          "dutyPressure": 5
+        },
+        "artPrompt": "Futuristic metallic Hapa fleet ship for hapa-lore-node, Canon Archive Frigate / Archive / Lore, violet-gold Hapa/Astros lighting, proposal-only expansion card, transparent background."
+      },
+      "activationState": "proposal_only",
+      "activationGates": [
+        "Human Review Gate accepts this slice.",
+        "Generated data loader can display proposed expansion without replacing core10.",
+        "Unity performance/label budget is checked before adding runtime ships.",
+        "No live repo/service/credential mutation is requested by expansion preview."
+      ],
+      "provenance": [
+        "hapa-quest-keeper audit report",
+        "hapa-overwatch-kanban project config",
+        "append-only project event log",
+        "phase3b fleet-scale scoring rules"
+      ]
+    },
+    {
+      "nodeId": "hapa-luminastem-station",
+      "projectId": "hapa-app-hapa-luminastem-station",
+      "displayName": "hapa-luminastem-station",
+      "nodePath": "$HAPA_DESKTOP_ROOT/hapa-luminastem-station",
+      "source": "node-map",
+      "sourcePriority": 50,
+      "coverage": "up_to_protocol",
+      "role": "LuminaStem media station",
+      "board": {
+        "events": 6,
+        "tasks": 4,
+        "done": 1,
+        "ready": 2,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "backlog": 1,
+        "checkpoints": 1,
+        "messages": 0,
+        "eventLogExists": true
+      },
+      "score": 87,
+      "shipPrototype": {
+        "nodeType": "Media Factory",
+        "shipClass": "Media Fabricator Carrier",
+        "rarity": "Epic",
+        "palette": "magenta-cyan",
+        "rooms": [
+          "Launch Bay",
+          "Render Deck",
+          "Cargo Bay",
+          "Review Theater"
+        ],
+        "duties": [
+          "Queue render",
+          "Inspect artifact",
+          "Package media card",
+          "Run review playback"
+        ],
+        "stats": {
+          "size": 7,
+          "mass": 7,
+          "energy": 6,
+          "armor": 5,
+          "sensors": 9,
+          "cargo": 8,
+          "thrust": 6,
+          "crewCapacity": 9,
+          "complexity": 8,
+          "alignment": 8,
+          "dutyPressure": 5
+        },
+        "artPrompt": "Futuristic metallic Hapa fleet ship for hapa-luminastem-station, Media Fabricator Carrier / Media Factory, magenta-cyan Hapa/Astros lighting, proposal-only expansion card, transparent background."
+      },
+      "activationState": "proposal_only",
+      "activationGates": [
+        "Human Review Gate accepts this slice.",
+        "Generated data loader can display proposed expansion without replacing core10.",
+        "Unity performance/label budget is checked before adding runtime ships.",
+        "No live repo/service/credential mutation is requested by expansion preview."
+      ],
+      "provenance": [
+        "hapa-quest-keeper audit report",
+        "hapa-overwatch-kanban project config",
+        "append-only project event log",
+        "phase3b fleet-scale scoring rules"
+      ]
+    },
+    {
+      "nodeId": "hapa-og",
+      "projectId": "hapa-app-hapa-og",
+      "displayName": "hapa-og",
+      "nodePath": "$HAPA_DESKTOP_ROOT/hapa-og",
+      "source": "node-map",
+      "sourcePriority": 50,
+      "coverage": "up_to_protocol",
+      "role": "Historical Hapa snapshot",
+      "board": {
+        "events": 6,
+        "tasks": 4,
+        "done": 1,
+        "ready": 2,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "backlog": 1,
+        "checkpoints": 1,
+        "messages": 0,
+        "eventLogExists": true
+      },
+      "score": 87,
+      "shipPrototype": {
+        "nodeType": "Utility / Discovered Node",
+        "shipClass": "Utility Scout",
+        "rarity": "Epic",
+        "palette": "steel-cyan",
+        "rooms": [
+          "Bridge",
+          "Utility Bay",
+          "Cargo Rack",
+          "Review Console"
+        ],
+        "duties": [
+          "Audit hapa-og",
+          "Capture state snapshot",
+          "Prepare backlog intake",
+          "Report unknowns"
+        ],
+        "stats": {
+          "size": 7,
+          "mass": 7,
+          "energy": 6,
+          "armor": 5,
+          "sensors": 9,
+          "cargo": 8,
+          "thrust": 6,
+          "crewCapacity": 9,
+          "complexity": 8,
+          "alignment": 8,
+          "dutyPressure": 5
+        },
+        "artPrompt": "Futuristic metallic Hapa fleet ship for hapa-og, Utility Scout / Utility / Discovered Node, steel-cyan Hapa/Astros lighting, proposal-only expansion card, transparent background."
+      },
+      "activationState": "proposal_only",
+      "activationGates": [
+        "Human Review Gate accepts this slice.",
+        "Generated data loader can display proposed expansion without replacing core10.",
+        "Unity performance/label budget is checked before adding runtime ships.",
+        "No live repo/service/credential mutation is requested by expansion preview."
+      ],
+      "provenance": [
+        "hapa-quest-keeper audit report",
+        "hapa-overwatch-kanban project config",
+        "append-only project event log",
+        "phase3b fleet-scale scoring rules"
+      ]
+    },
+    {
+      "nodeId": "hapa-song-registry",
+      "projectId": "hapa-app-hapa-song-registry",
+      "displayName": "hapa-song-registry",
+      "nodePath": "$HAPA_DESKTOP_ROOT/hapa-song-registry",
+      "source": "node-map",
+      "sourcePriority": 50,
+      "coverage": "up_to_protocol",
+      "role": "Song registry",
+      "board": {
+        "events": 6,
+        "tasks": 4,
+        "done": 1,
+        "ready": 2,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "backlog": 1,
+        "checkpoints": 1,
+        "messages": 0,
+        "eventLogExists": true
+      },
+      "score": 87,
+      "shipPrototype": {
+        "nodeType": "Agent Dispatch",
+        "shipClass": "Agent Registry Tender",
+        "rarity": "Epic",
+        "palette": "cyan-green",
+        "rooms": [
+          "Bridge",
+          "Crew Registry",
+          "Dispatch Bay",
+          "Protocol Console"
+        ],
+        "duties": [
+          "Register agent",
+          "Check crew roster",
+          "Verify capability card",
+          "Prepare recruitment packet"
+        ],
+        "stats": {
+          "size": 7,
+          "mass": 7,
+          "energy": 6,
+          "armor": 5,
+          "sensors": 9,
+          "cargo": 8,
+          "thrust": 6,
+          "crewCapacity": 9,
+          "complexity": 8,
+          "alignment": 8,
+          "dutyPressure": 5
+        },
+        "artPrompt": "Futuristic metallic Hapa fleet ship for hapa-song-registry, Agent Registry Tender / Agent Dispatch, cyan-green Hapa/Astros lighting, proposal-only expansion card, transparent background."
+      },
+      "activationState": "proposal_only",
+      "activationGates": [
+        "Human Review Gate accepts this slice.",
+        "Generated data loader can display proposed expansion without replacing core10.",
+        "Unity performance/label budget is checked before adding runtime ships.",
+        "No live repo/service/credential mutation is requested by expansion preview."
+      ],
+      "provenance": [
+        "hapa-quest-keeper audit report",
+        "hapa-overwatch-kanban project config",
+        "append-only project event log",
+        "phase3b fleet-scale scoring rules"
+      ]
+    },
+    {
+      "nodeId": "hapa-spaceship-desktop-hijack",
+      "projectId": "hapa-app-hapa-spaceship-desktop-hijack",
+      "displayName": "hapa-spaceship-desktop-hijack",
+      "nodePath": "$HAPA_DESKTOP_ROOT/hapa-spaceship-desktop-hijack",
+      "source": "node-map",
+      "sourcePriority": 50,
+      "coverage": "up_to_protocol",
+      "role": "Janus desktop surface",
+      "board": {
+        "events": 6,
+        "tasks": 4,
+        "done": 1,
+        "ready": 2,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "backlog": 1,
+        "checkpoints": 1,
+        "messages": 0,
+        "eventLogExists": true
+      },
+      "score": 87,
+      "shipPrototype": {
+        "nodeType": "Utility / Discovered Node",
+        "shipClass": "Utility Scout",
+        "rarity": "Epic",
+        "palette": "steel-cyan",
+        "rooms": [
+          "Bridge",
+          "Utility Bay",
+          "Cargo Rack",
+          "Review Console"
+        ],
+        "duties": [
+          "Audit hapa-spaceship-desktop-hijack",
+          "Capture state snapshot",
+          "Prepare backlog intake",
+          "Report unknowns"
+        ],
+        "stats": {
+          "size": 7,
+          "mass": 7,
+          "energy": 6,
+          "armor": 5,
+          "sensors": 9,
+          "cargo": 8,
+          "thrust": 6,
+          "crewCapacity": 9,
+          "complexity": 8,
+          "alignment": 8,
+          "dutyPressure": 5
+        },
+        "artPrompt": "Futuristic metallic Hapa fleet ship for hapa-spaceship-desktop-hijack, Utility Scout / Utility / Discovered Node, steel-cyan Hapa/Astros lighting, proposal-only expansion card, transparent background."
+      },
+      "activationState": "proposal_only",
+      "activationGates": [
+        "Human Review Gate accepts this slice.",
+        "Generated data loader can display proposed expansion without replacing core10.",
+        "Unity performance/label budget is checked before adding runtime ships.",
+        "No live repo/service/credential mutation is requested by expansion preview."
+      ],
+      "provenance": [
+        "hapa-quest-keeper audit report",
+        "hapa-overwatch-kanban project config",
+        "append-only project event log",
+        "phase3b fleet-scale scoring rules"
+      ]
+    },
+    {
+      "nodeId": "hapa-spec-scaffold",
+      "projectId": "hapa-app-hapa-spec-scaffold",
+      "displayName": "hapa-spec-scaffold",
+      "nodePath": "$HAPA_DESKTOP_ROOT/hapa-spec-scaffold",
+      "source": "node-map",
+      "sourcePriority": 50,
+      "coverage": "up_to_protocol",
+      "role": "Spec/test scaffold",
+      "board": {
+        "events": 6,
+        "tasks": 4,
+        "done": 1,
+        "ready": 2,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "backlog": 1,
+        "checkpoints": 1,
+        "messages": 0,
+        "eventLogExists": true
+      },
+      "score": 87,
+      "shipPrototype": {
+        "nodeType": "Protocol Lab",
+        "shipClass": "Protocol Lab Corvette",
+        "rarity": "Epic",
+        "palette": "green-gold",
+        "rooms": [
+          "Protocol Lab",
+          "Spec Table",
+          "Test Bench",
+          "Review Gate"
+        ],
+        "duties": [
+          "Run protocol parity check",
+          "Draft spec diff",
+          "Validate generated schema",
+          "Prepare safe follow-up"
+        ],
+        "stats": {
+          "size": 7,
+          "mass": 7,
+          "energy": 6,
+          "armor": 5,
+          "sensors": 9,
+          "cargo": 8,
+          "thrust": 6,
+          "crewCapacity": 9,
+          "complexity": 8,
+          "alignment": 8,
+          "dutyPressure": 5
+        },
+        "artPrompt": "Futuristic metallic Hapa fleet ship for hapa-spec-scaffold, Protocol Lab Corvette / Protocol Lab, green-gold Hapa/Astros lighting, proposal-only expansion card, transparent background."
+      },
+      "activationState": "proposal_only",
+      "activationGates": [
+        "Human Review Gate accepts this slice.",
+        "Generated data loader can display proposed expansion without replacing core10.",
+        "Unity performance/label budget is checked before adding runtime ships.",
+        "No live repo/service/credential mutation is requested by expansion preview."
+      ],
+      "provenance": [
+        "hapa-quest-keeper audit report",
+        "hapa-overwatch-kanban project config",
+        "append-only project event log",
+        "phase3b fleet-scale scoring rules"
+      ]
+    },
+    {
+      "nodeId": "hapa-wiki-growth-agent",
+      "projectId": "hapa-app-hapa-wiki-growth-agent",
+      "displayName": "hapa-wiki-growth-agent",
+      "nodePath": "$HAPA_DESKTOP_ROOT/hapa-wiki-growth-agent",
+      "source": "node-map",
+      "sourcePriority": 50,
+      "coverage": "up_to_protocol",
+      "role": "Wiki expansion agent",
+      "board": {
+        "events": 6,
+        "tasks": 4,
+        "done": 1,
+        "ready": 2,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "backlog": 1,
+        "checkpoints": 1,
+        "messages": 0,
+        "eventLogExists": true
+      },
+      "score": 87,
+      "shipPrototype": {
+        "nodeType": "Agent Dispatch",
+        "shipClass": "Agent Registry Tender",
+        "rarity": "Epic",
+        "palette": "cyan-green",
+        "rooms": [
+          "Bridge",
+          "Crew Registry",
+          "Dispatch Bay",
+          "Protocol Console"
+        ],
+        "duties": [
+          "Register agent",
+          "Check crew roster",
+          "Verify capability card",
+          "Prepare recruitment packet"
+        ],
+        "stats": {
+          "size": 7,
+          "mass": 7,
+          "energy": 6,
+          "armor": 5,
+          "sensors": 9,
+          "cargo": 8,
+          "thrust": 6,
+          "crewCapacity": 9,
+          "complexity": 8,
+          "alignment": 8,
+          "dutyPressure": 5
+        },
+        "artPrompt": "Futuristic metallic Hapa fleet ship for hapa-wiki-growth-agent, Agent Registry Tender / Agent Dispatch, cyan-green Hapa/Astros lighting, proposal-only expansion card, transparent background."
+      },
+      "activationState": "proposal_only",
+      "activationGates": [
+        "Human Review Gate accepts this slice.",
+        "Generated data loader can display proposed expansion without replacing core10.",
+        "Unity performance/label budget is checked before adding runtime ships.",
+        "No live repo/service/credential mutation is requested by expansion preview."
+      ],
+      "provenance": [
+        "hapa-quest-keeper audit report",
+        "hapa-overwatch-kanban project config",
+        "append-only project event log",
+        "phase3b fleet-scale scoring rules"
+      ]
+    },
+    {
+      "nodeId": "hapa-wiki-viewer",
+      "projectId": "hapa-app-hapa-wiki-viewer",
+      "displayName": "hapa-wiki-viewer",
+      "nodePath": "$HAPA_DESKTOP_ROOT/hapa-wiki-viewer",
+      "source": "node-map",
+      "sourcePriority": 50,
+      "coverage": "up_to_protocol",
+      "role": "Wiki UI",
+      "board": {
+        "events": 6,
+        "tasks": 4,
+        "done": 1,
+        "ready": 2,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "backlog": 1,
+        "checkpoints": 1,
+        "messages": 0,
+        "eventLogExists": true
+      },
+      "score": 87,
+      "shipPrototype": {
+        "nodeType": "Archive / Lore",
+        "shipClass": "Canon Archive Frigate",
+        "rarity": "Epic",
+        "palette": "violet-gold",
+        "rooms": [
+          "Archive",
+          "Lore Bridge",
+          "Index Hall",
+          "Review Alcove"
+        ],
+        "duties": [
+          "Index lore",
+          "Repair wiki links",
+          "Stage canon proposal",
+          "Trace source lineage"
+        ],
+        "stats": {
+          "size": 7,
+          "mass": 7,
+          "energy": 6,
+          "armor": 5,
+          "sensors": 9,
+          "cargo": 8,
+          "thrust": 6,
+          "crewCapacity": 9,
+          "complexity": 8,
+          "alignment": 8,
+          "dutyPressure": 5
+        },
+        "artPrompt": "Futuristic metallic Hapa fleet ship for hapa-wiki-viewer, Canon Archive Frigate / Archive / Lore, violet-gold Hapa/Astros lighting, proposal-only expansion card, transparent background."
+      },
+      "activationState": "proposal_only",
+      "activationGates": [
+        "Human Review Gate accepts this slice.",
+        "Generated data loader can display proposed expansion without replacing core10.",
+        "Unity performance/label budget is checked before adding runtime ships.",
+        "No live repo/service/credential mutation is requested by expansion preview."
+      ],
+      "provenance": [
+        "hapa-quest-keeper audit report",
+        "hapa-overwatch-kanban project config",
+        "append-only project event log",
+        "phase3b fleet-scale scoring rules"
+      ]
+    },
+    {
+      "nodeId": "help-fund-hapa-capsule",
+      "projectId": "hapa-app-help-fund-hapa-capsule",
+      "displayName": "Help Fund Hapa Capsule",
+      "nodePath": "$HAPA_DESKTOP_ROOT/help-fun-d-hapa-plz/capsule",
+      "source": "node-map",
+      "sourcePriority": 50,
+      "coverage": "up_to_protocol",
+      "role": "Funding/simulator capsule",
+      "board": {
+        "events": 6,
+        "tasks": 4,
+        "done": 1,
+        "ready": 2,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "backlog": 1,
+        "checkpoints": 1,
+        "messages": 0,
+        "eventLogExists": true
+      },
+      "score": 87,
+      "shipPrototype": {
+        "nodeType": "Simulation / Capsule",
+        "shipClass": "Capsule Simulator Shuttle",
+        "rarity": "Epic",
+        "palette": "gold-rose",
+        "rooms": [
+          "Bridge",
+          "Utility Bay",
+          "Cargo Rack",
+          "Review Console"
+        ],
+        "duties": [
+          "Audit help-fund-hapa-capsule",
+          "Capture state snapshot",
+          "Prepare backlog intake",
+          "Report unknowns"
+        ],
+        "stats": {
+          "size": 7,
+          "mass": 7,
+          "energy": 6,
+          "armor": 5,
+          "sensors": 9,
+          "cargo": 8,
+          "thrust": 6,
+          "crewCapacity": 9,
+          "complexity": 8,
+          "alignment": 8,
+          "dutyPressure": 5
+        },
+        "artPrompt": "Futuristic metallic Hapa fleet ship for Help Fund Hapa Capsule, Capsule Simulator Shuttle / Simulation / Capsule, gold-rose Hapa/Astros lighting, proposal-only expansion card, transparent background."
+      },
+      "activationState": "proposal_only",
+      "activationGates": [
+        "Human Review Gate accepts this slice.",
+        "Generated data loader can display proposed expansion without replacing core10.",
+        "Unity performance/label budget is checked before adding runtime ships.",
+        "No live repo/service/credential mutation is requested by expansion preview."
+      ],
+      "provenance": [
+        "hapa-quest-keeper audit report",
+        "hapa-overwatch-kanban project config",
+        "append-only project event log",
+        "phase3b fleet-scale scoring rules"
+      ]
+    },
+    {
+      "nodeId": "hapa-overwatch-kanban",
+      "projectId": "hapa-app-hapa-overwatch-kanban",
+      "displayName": "hapa-overwatch-kanban",
+      "nodePath": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban",
+      "source": "quest-extra",
+      "sourcePriority": 42,
+      "coverage": "up_to_protocol",
+      "role": "Reusable append-only Kanban app",
+      "board": {
+        "events": 6,
+        "tasks": 4,
+        "done": 1,
+        "ready": 2,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "backlog": 1,
+        "checkpoints": 1,
+        "messages": 0,
+        "eventLogExists": true
+      },
+      "score": 83,
+      "shipPrototype": {
+        "nodeType": "Coordination / Logistics",
+        "shipClass": "Quest Relay Carrier",
+        "rarity": "Epic",
+        "palette": "amber-cyan",
+        "rooms": [
+          "Bridge",
+          "Quest Table",
+          "Dispatch",
+          "Review Gate",
+          "Comms"
+        ],
+        "duties": [
+          "Audit board coverage",
+          "Route next quest",
+          "Summarize blockers",
+          "Prepare Review Gate handoff"
+        ],
+        "stats": {
+          "size": 6,
+          "mass": 6,
+          "energy": 5,
+          "armor": 5,
+          "sensors": 8,
+          "cargo": 8,
+          "thrust": 6,
+          "crewCapacity": 8,
+          "complexity": 7,
+          "alignment": 7,
+          "dutyPressure": 5
+        },
+        "artPrompt": "Futuristic metallic Hapa fleet ship for hapa-overwatch-kanban, Quest Relay Carrier / Coordination / Logistics, amber-cyan Hapa/Astros lighting, proposal-only expansion card, transparent background."
+      },
+      "activationState": "proposal_only",
+      "activationGates": [
+        "Human Review Gate accepts this slice.",
+        "Generated data loader can display proposed expansion without replacing core10.",
+        "Unity performance/label budget is checked before adding runtime ships.",
+        "No live repo/service/credential mutation is requested by expansion preview."
+      ],
+      "provenance": [
+        "hapa-quest-keeper audit report",
+        "hapa-overwatch-kanban project config",
+        "append-only project event log",
+        "phase3b fleet-scale scoring rules"
+      ]
+    },
+    {
+      "nodeId": "hapa-ac",
+      "projectId": "hapa-app-hapa-ac",
+      "displayName": "hapa-ac",
+      "nodePath": "$HAPA_DESKTOP_ROOT/hapa-ac",
+      "source": "directory-scan",
+      "sourcePriority": 18,
+      "coverage": "up_to_protocol",
+      "role": "Discovered local Hapa directory",
+      "board": {
+        "events": 6,
+        "tasks": 4,
+        "done": 1,
+        "ready": 2,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "backlog": 1,
+        "checkpoints": 1,
+        "messages": 0,
+        "eventLogExists": true
+      },
+      "score": 55,
+      "shipPrototype": {
+        "nodeType": "Utility / Discovered Node",
+        "shipClass": "Utility Scout",
+        "rarity": "Uncommon",
+        "palette": "steel-cyan",
+        "rooms": [
+          "Bridge",
+          "Utility Bay",
+          "Cargo Rack",
+          "Review Console"
+        ],
+        "duties": [
+          "Audit hapa-ac",
+          "Capture state snapshot",
+          "Prepare backlog intake",
+          "Report unknowns"
+        ],
+        "stats": {
+          "size": 5,
+          "mass": 5,
+          "energy": 4,
+          "armor": 5,
+          "sensors": 7,
+          "cargo": 8,
+          "thrust": 6,
+          "crewCapacity": 7,
+          "complexity": 6,
+          "alignment": 6,
+          "dutyPressure": 5
+        },
+        "artPrompt": "Futuristic metallic Hapa fleet ship for hapa-ac, Utility Scout / Utility / Discovered Node, steel-cyan Hapa/Astros lighting, proposal-only expansion card, transparent background."
+      },
+      "activationState": "proposal_only",
+      "activationGates": [
+        "Human Review Gate accepts this slice.",
+        "Generated data loader can display proposed expansion without replacing core10.",
+        "Unity performance/label budget is checked before adding runtime ships.",
+        "No live repo/service/credential mutation is requested by expansion preview."
+      ],
+      "provenance": [
+        "hapa-quest-keeper audit report",
+        "hapa-overwatch-kanban project config",
+        "append-only project event log",
+        "phase3b fleet-scale scoring rules"
+      ]
+    },
+    {
+      "nodeId": "hapa-artifacts",
+      "projectId": "hapa-app-hapa-artifacts",
+      "displayName": "hapa-artifacts",
+      "nodePath": "$HAPA_DESKTOP_ROOT/hapa-artifacts",
+      "source": "directory-scan",
+      "sourcePriority": 18,
+      "coverage": "up_to_protocol",
+      "role": "Discovered local Hapa directory",
+      "board": {
+        "events": 6,
+        "tasks": 4,
+        "done": 1,
+        "ready": 2,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "backlog": 1,
+        "checkpoints": 1,
+        "messages": 0,
+        "eventLogExists": true
+      },
+      "score": 55,
+      "shipPrototype": {
+        "nodeType": "Utility / Discovered Node",
+        "shipClass": "Utility Scout",
+        "rarity": "Uncommon",
+        "palette": "steel-cyan",
+        "rooms": [
+          "Bridge",
+          "Utility Bay",
+          "Cargo Rack",
+          "Review Console"
+        ],
+        "duties": [
+          "Audit hapa-artifacts",
+          "Capture state snapshot",
+          "Prepare backlog intake",
+          "Report unknowns"
+        ],
+        "stats": {
+          "size": 5,
+          "mass": 5,
+          "energy": 4,
+          "armor": 5,
+          "sensors": 7,
+          "cargo": 8,
+          "thrust": 6,
+          "crewCapacity": 7,
+          "complexity": 6,
+          "alignment": 6,
+          "dutyPressure": 5
+        },
+        "artPrompt": "Futuristic metallic Hapa fleet ship for hapa-artifacts, Utility Scout / Utility / Discovered Node, steel-cyan Hapa/Astros lighting, proposal-only expansion card, transparent background."
+      },
+      "activationState": "proposal_only",
+      "activationGates": [
+        "Human Review Gate accepts this slice.",
+        "Generated data loader can display proposed expansion without replacing core10.",
+        "Unity performance/label budget is checked before adding runtime ships.",
+        "No live repo/service/credential mutation is requested by expansion preview."
+      ],
+      "provenance": [
+        "hapa-quest-keeper audit report",
+        "hapa-overwatch-kanban project config",
+        "append-only project event log",
+        "phase3b fleet-scale scoring rules"
+      ]
+    }
+  ],
+  "squadrons": [
+    {
+      "id": "agent-dispatch-proposal-squadron",
+      "label": "Agent Dispatch",
+      "nodeIds": [
+        "hapa-agent-registry-node"
+      ],
+      "role": "Agent Dispatch",
+      "formationHint": "single-forward-probe",
+      "readiness": "proposal_only"
+    },
+    {
+      "id": "avatar-proposal-squadron",
+      "label": "Avatar",
+      "nodeIds": [
+        "hapa-avatar-node"
+      ],
+      "role": "Avatar / Crew",
+      "formationHint": "single-forward-probe",
+      "readiness": "proposal_only"
+    },
+    {
+      "id": "coordination-proposal-squadron",
+      "label": "Coordination",
+      "nodeIds": [
+        "hapa-quest-keeper",
+        "qwen-creative-writer-agent",
+        "overwatch"
+      ],
+      "role": "Coordination / Logistics",
+      "formationHint": "outer-orbit-support",
+      "readiness": "proposal_only"
+    },
+    {
+      "id": "sensor-proposal-squadron",
+      "label": "Sensor",
+      "nodeIds": [
+        "cymatica"
+      ],
+      "role": "Sensor / Signal",
+      "formationHint": "single-forward-probe",
+      "readiness": "proposal_only"
+    },
+    {
+      "id": "utility-proposal-squadron",
+      "label": "Utility",
+      "nodeIds": [
+        "consul-node-proto",
+        "hapa"
+      ],
+      "role": "Utility / Discovered Node",
+      "formationHint": "outer-orbit-support",
+      "readiness": "proposal_only"
+    }
+  ],
+  "activationPlan": [
+    {
+      "step": "review_slice",
+      "label": "Human Review Gate",
+      "status": "required",
+      "result": "Accept, revise, defer, or promote this generated expansion proposal."
+    },
+    {
+      "step": "runtime_preview",
+      "label": "Runtime Preview",
+      "status": "future_safe_work",
+      "result": "Load proposed ships as ghost/read-only cards without replacing core10."
+    },
+    {
+      "step": "scene_capacity",
+      "label": "Scene Capacity Check",
+      "status": "future_safe_work",
+      "result": "Verify labels, frame budget, focus/interior routes, and phone selection before spawning more runtime ships."
+    },
+    {
+      "step": "ship_card_generation",
+      "label": "Ship Card Expansion",
+      "status": "future_authority",
+      "result": "Generate draft cards for accepted nodes, still non-canon until explicit promotion."
+    }
+  ],
+  "safety": {
+    "repositoryMutationEnabled": false,
+    "serviceExecutionEnabled": false,
+    "credentialAccessEnabled": false,
+    "questKeeperTokenRead": false,
+    "prefabWritesEnabled": false,
+    "persistentSceneMutationEnabled": false,
+    "canonPromotionEnabled": false,
+    "generatedAssetPromotionEnabled": false,
+    "activeFleetManifestReplaced": false,
+    "unityGeneratedDataCopyOnly": true
+  }
+}

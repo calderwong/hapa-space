@@ -1,0 +1,527 @@
+{
+  "schemaVersion": "hapa.black_horizon.phase5_live_telemetry_control_plane_alpha.v0.1",
+  "generatedAt": "2026-05-31T20:08:27Z",
+  "controlPlaneId": "black-horizon-phase5-live-telemetry-control-plane-alpha",
+  "truthStatus": "operator_alpha_control_plane",
+  "source": {
+    "producer": "hapa-fleet-compiler/generate_phase5_live_telemetry_control_plane_alpha.py",
+    "sourceAnchors": [
+      {
+        "id": "runtime_state",
+        "label": "Node runtime state",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json",
+        "purpose": "Read-only node health and freshness records.",
+        "exists": true,
+        "sha256": "857066ec41475373a36dda4c004b83230cb68972663455249901c63eac3c8378"
+      },
+      {
+        "id": "service_handshake",
+        "label": "Runtime service read-only handshake",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4_runtime_service_readonly_handshake_pack.json",
+        "purpose": "Loopback service posture and unknown/offline visibility.",
+        "exists": true,
+        "sha256": "6cd07eabad1387e1209c91d9b03d48233f6f65dffc5d092b823c25f85a53eddd"
+      },
+      {
+        "id": "live_service_pilot",
+        "label": "Live node service call pilot",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_live_node_service_call_pilot.json",
+        "purpose": "One normalized loopback service result without raw secrets.",
+        "exists": true,
+        "sha256": "60236b1fe35f55c3eb8362e19e8cde11c50f0259c0cad5477ee18f34430b7a61"
+      },
+      {
+        "id": "janus_write",
+        "label": "Janus world-state live write pilot",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_janus_worldstate_live_write_pilot.json",
+        "purpose": "Authorized write/readback outcome with rollback evidence.",
+        "exists": true,
+        "sha256": "c1244ac8526867da3b1f69d9e5bca0796cb8ae57ca620e6bad9e4ac77670efd5"
+      },
+      {
+        "id": "anvil_lance",
+        "label": "Anvil/Lance live dataset promotion",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_anvil_lance_live_dataset_promotion.json",
+        "purpose": "Authorized dataset write/readback outcome with rollback evidence.",
+        "exists": true,
+        "sha256": "249f441f0bb96ac113c21f9c1db067cc09402cfb57f422a2943eb4ee01077a23"
+      },
+      {
+        "id": "authority_ledger",
+        "label": "Authority operation ledger",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_authority_operation_ledger.json",
+        "purpose": "Grant, mode, result, evidence, rollback, and redaction contract.",
+        "exists": true,
+        "sha256": "0b9be7496cbfc8b0605a1435e4f5dcfb136edca1515c3814b6110667938dea31"
+      },
+      {
+        "id": "secret_redaction",
+        "label": "Secret profile redaction harness",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_secret_profile_redaction_harness.json",
+        "purpose": "Synthetic redaction proof and secret boundary.",
+        "exists": true,
+        "sha256": "e8efcadb638ee948193019c839a6067823eb24014d1f6e83cd8cee39da850665"
+      },
+      {
+        "id": "operator_route",
+        "label": "Phase 5 Operator Alpha route",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_operator_alpha_demo_route.json",
+        "purpose": "Demo-route consumer context.",
+        "exists": true,
+        "sha256": "294311cf4d18528984c45f469c399e52cc8e0dc2b8b69f9dc4c0255af924718d"
+      },
+      {
+        "id": "scene_hardening",
+        "label": "Phase 5 Unity scene hardening",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_unity_operator_alpha_scene_hardening.json",
+        "purpose": "Unity consumer context.",
+        "exists": true,
+        "sha256": "7233894fa6d58c0ef74857da2cc2f52ef821084dbe31a731878dd6215cc5e476"
+      },
+      {
+        "id": "burn_down",
+        "label": "Phase 5 release-candidate burn-down",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_review_to_release_candidate_burn_down.json",
+        "purpose": "P5 release claim context.",
+        "exists": true,
+        "sha256": "1f1e072f2dfabb7def7dabfea88c5008d7a3c51597a6433d090e6272bd0f26ef"
+      },
+      {
+        "id": "human_grant",
+        "label": "Human authorization grant",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
+        "purpose": "Scoped authority and safety constraints.",
+        "exists": true,
+        "sha256": "569c076feb7634edfdde8e2b5bd51a8f4bdcec4382eab00a09f3cd104d59c325"
+      },
+      {
+        "id": "board_server",
+        "label": "Overwatch board server",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/server.mjs",
+        "purpose": "Board control-plane endpoint consumer.",
+        "exists": true,
+        "sha256": "966bf00e0f706667e9292d0cae728db7ae33f1feb962b62f25e94e8f1e09c3a5"
+      }
+    ],
+    "boardSnapshot": {
+      "eventCount": 996,
+      "taskCount": 123,
+      "columnCounts": {
+        "backlog": 10,
+        "blocked": 1,
+        "done": 83,
+        "review": 29
+      },
+      "phase5LiveTelemetryColumn": "review",
+      "phase5ReadyCards": [],
+      "phase5ReviewCards": [
+        "phase5-live-telemetry-control-plane-alpha",
+        "phase5-playable-operator-alpha-demo-route",
+        "phase5-review-to-release-candidate-burn-down",
+        "phase5-unity-operator-alpha-scene-hardening"
+      ],
+      "blockedCards": [
+        "phase4-physical-phone-device-proof-session"
+      ]
+    }
+  },
+  "summary": {
+    "laneCount": 4,
+    "nodeRowCount": 10,
+    "readOnlyObservationCount": 12,
+    "authorizedWriteOutcomeCount": 2,
+    "generatedProposalCount": 3,
+    "failureUnknownCount": 10,
+    "healthyServiceCount": 1,
+    "offlineServiceCount": 3,
+    "unknownServiceCount": 6,
+    "authRequiredCapabilityCount": 1,
+    "liveLoopbackServiceSurfaced": true,
+    "liveLoopbackStatusCode": 200,
+    "authorizedDatasetWritesObserved": 13,
+    "authorizedServiceCallsObserved": 20,
+    "authorizationHeadersObserved": 24,
+    "credentialFilesReadObserved": 3,
+    "rawCredentialValuesEmitted": 0,
+    "boardEndpointReady": true,
+    "unityGeneratedDataCopyReady": true,
+    "blockingFailureCount": 0
+  },
+  "lanes": [
+    {
+      "id": "read_only_observations",
+      "label": "Read-Only Observations",
+      "truthLane": "verified_runtime",
+      "count": 12,
+      "items": [
+        {
+          "id": "node-runtime-state",
+          "label": "Node runtime state",
+          "state": "loaded",
+          "summary": "10 node records, {'fresh': 10} freshness counts.",
+          "evidence": [
+            {
+              "label": "Node runtime state",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+            }
+          ]
+        },
+        {
+          "id": "runtime-service-handshake",
+          "label": "Runtime service handshake",
+          "state": "passed",
+          "summary": "1 healthy, 3 offline, 6 unknown, 1 auth-required.",
+          "evidence": [
+            {
+              "label": "Service handshake",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4_runtime_service_readonly_handshake_pack.json"
+            }
+          ]
+        },
+        {
+          "id": "live-loopback-health",
+          "label": "Live loopback health",
+          "state": "ok",
+          "summary": "hapa-mlx-station GET http://127.0.0.1:8723/health -> 200 / ok.",
+          "redaction": {
+            "rawBodyStored": false,
+            "redactedBodyHash": "ed80fa296006da752d5c5692615d3eeddf5460a0a2d8c6ba073ef8c86f1bd584",
+            "rawCredentialValuesEmitted": 0
+          },
+          "evidence": [
+            {
+              "label": "Live service pilot",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_live_node_service_call_pilot.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "authorized_writes",
+      "label": "Authorized Writes",
+      "truthLane": "future_authority",
+      "count": 2,
+      "items": [
+        {
+          "id": "janus-worldstate-write",
+          "label": "Janus world-state write/readback",
+          "state": "verified",
+          "summary": "resource.minted on hapa-janus-world-node with 1 dataset write and rollback backup True.",
+          "metrics": {
+            "datasetWritesMade": 1,
+            "authorizationHeadersSent": 5,
+            "credentialFilesRead": 1,
+            "rawCredentialValuesEmitted": 0
+          },
+          "evidence": [
+            {
+              "label": "Janus live write",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_janus_worldstate_live_write_pilot.json"
+            }
+          ]
+        },
+        {
+          "id": "anvil-lance-dataset-promotion",
+          "label": "Anvil/Lance draft dataset promotion",
+          "state": "verified",
+          "summary": "10 Anvil cards and 10 Lance rows with canon promotion 0.",
+          "metrics": {
+            "datasetWritesMade": 12,
+            "liveServiceCallsMade": 19,
+            "authorizationHeadersSent": 19,
+            "credentialFilesRead": 2,
+            "rawCredentialValuesEmitted": 0
+          },
+          "evidence": [
+            {
+              "label": "Anvil/Lance promotion",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_anvil_lance_live_dataset_promotion.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "generated_proposals",
+      "label": "Generated Proposals",
+      "truthLane": "generated_proposal",
+      "count": 3,
+      "items": [
+        {
+          "id": "operator-alpha-route",
+          "label": "Operator Alpha route",
+          "state": "ready",
+          "summary": "9 beats, 0 forbidden claims.",
+          "evidence": [
+            {
+              "label": "Operator Alpha route",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_operator_alpha_demo_route.json"
+            }
+          ]
+        },
+        {
+          "id": "scene-hardening",
+          "label": "Unity scene hardening",
+          "state": "ready",
+          "summary": "10 scene objects, 0 blocking failures.",
+          "evidence": [
+            {
+              "label": "Scene hardening",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_unity_operator_alpha_scene_hardening.json"
+            }
+          ]
+        },
+        {
+          "id": "release-burn-down",
+          "label": "Release-candidate burn-down",
+          "state": "ready",
+          "summary": "5 claim buckets with P5 successors tracked.",
+          "evidence": [
+            {
+              "label": "P5 burn-down",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_review_to_release_candidate_burn_down.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "failures_and_unknowns",
+      "label": "Failures And Unknowns",
+      "truthLane": "blocked_or_unknown",
+      "count": 10,
+      "items": [
+        {
+          "id": "offline-services",
+          "label": "Offline or unreachable services",
+          "state": "visible",
+          "summary": "3 offline/unreachable services remain visible.",
+          "evidence": [
+            {
+              "label": "Node runtime state",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json"
+            }
+          ]
+        },
+        {
+          "id": "unknown-services",
+          "label": "Unknown services",
+          "state": "visible",
+          "summary": "6 nodes have no safe endpoint candidate.",
+          "evidence": [
+            {
+              "label": "Service handshake",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4_runtime_service_readonly_handshake_pack.json"
+            }
+          ]
+        },
+        {
+          "id": "blocked-phone-proof",
+          "label": "Physical phone proof",
+          "state": "blocked",
+          "summary": "Full physical-device proof remains separate from local simulator/LAN evidence.",
+          "evidence": [
+            {
+              "label": "Board event log",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "nodeControlRows": [
+    {
+      "nodeId": "hapa-dev-proto",
+      "displayName": "hapa-dev-proto",
+      "shipClass": null,
+      "liveState": "observed_warn",
+      "serviceState": "unknown_no_candidate",
+      "capabilityState": "not_attempted",
+      "freshness": "fresh",
+      "observedAt": "2026-05-30T21:11:22Z",
+      "controlState": "unknown",
+      "operatorAction": "Leave visible as unknown until a safe source or endpoint candidate exists."
+    },
+    {
+      "nodeId": "hapa-telemetry-node",
+      "displayName": "hapa-telemetry-node",
+      "shipClass": null,
+      "liveState": "observed_ok",
+      "serviceState": "offline_or_unreachable",
+      "capabilityState": "not_attempted",
+      "freshness": "fresh",
+      "observedAt": "2026-05-30T21:11:22Z",
+      "controlState": "attention",
+      "operatorAction": "Leave visible as an offline service state; do not start services from the dashboard."
+    },
+    {
+      "nodeId": "hapa-anvil-node",
+      "displayName": "hapa-anvil-node",
+      "shipClass": null,
+      "liveState": "observed_ok",
+      "serviceState": "unknown_no_candidate",
+      "capabilityState": "not_attempted",
+      "freshness": "fresh",
+      "observedAt": "2026-05-30T21:11:22Z",
+      "controlState": "unknown",
+      "operatorAction": "Leave visible as unknown until a safe source or endpoint candidate exists."
+    },
+    {
+      "nodeId": "hapa-mlx-station",
+      "displayName": "hapa-mlx-station",
+      "shipClass": null,
+      "liveState": "observed_warn",
+      "serviceState": "healthy",
+      "capabilityState": "auth_required",
+      "freshness": "fresh",
+      "observedAt": "2026-05-30T21:11:22Z",
+      "controlState": "observing",
+      "operatorAction": "Show as live/read-only proof."
+    },
+    {
+      "nodeId": "hapa-keys-node",
+      "displayName": "hapa-keys-node",
+      "shipClass": null,
+      "liveState": "observed_ok",
+      "serviceState": "unknown_no_candidate",
+      "capabilityState": "not_attempted",
+      "freshness": "fresh",
+      "observedAt": "2026-05-30T21:11:22Z",
+      "controlState": "unknown",
+      "operatorAction": "Leave visible as unknown until a safe source or endpoint candidate exists."
+    },
+    {
+      "nodeId": "hapa-worldbuilding-wiki",
+      "displayName": "Hapa Worldbuilding Wiki",
+      "shipClass": null,
+      "liveState": "observed_warn",
+      "serviceState": "unknown_no_candidate",
+      "capabilityState": "not_attempted",
+      "freshness": "fresh",
+      "observedAt": "2026-05-30T21:11:22Z",
+      "controlState": "unknown",
+      "operatorAction": "Leave visible as unknown until a safe source or endpoint candidate exists."
+    },
+    {
+      "nodeId": "hapa-open-tasks-node",
+      "displayName": "hapa-open-tasks-node",
+      "shipClass": null,
+      "liveState": "observed_ok",
+      "serviceState": "offline_or_unreachable",
+      "capabilityState": "not_attempted",
+      "freshness": "fresh",
+      "observedAt": "2026-05-30T21:11:22Z",
+      "controlState": "attention",
+      "operatorAction": "Leave visible as an offline service state; do not start services from the dashboard."
+    },
+    {
+      "nodeId": "hapa-chat-app",
+      "displayName": "hapa-chat-app",
+      "shipClass": null,
+      "liveState": "observed_ok",
+      "serviceState": "unknown_no_candidate",
+      "capabilityState": "not_attempted",
+      "freshness": "fresh",
+      "observedAt": "2026-05-30T21:11:22Z",
+      "controlState": "unknown",
+      "operatorAction": "Leave visible as unknown until a safe source or endpoint candidate exists."
+    },
+    {
+      "nodeId": "hapa-janus-world-node",
+      "displayName": "hapa-janus-world-node",
+      "shipClass": null,
+      "liveState": "observed_ok",
+      "serviceState": "offline_or_unreachable",
+      "capabilityState": "not_attempted",
+      "freshness": "fresh",
+      "observedAt": "2026-05-30T21:11:22Z",
+      "controlState": "attention",
+      "operatorAction": "Leave visible as an offline service state; do not start services from the dashboard."
+    },
+    {
+      "nodeId": "hapa-lance-node",
+      "displayName": "hapa-lance-node",
+      "shipClass": null,
+      "liveState": "observed_ok",
+      "serviceState": "unknown_no_candidate",
+      "capabilityState": "not_attempted",
+      "freshness": "fresh",
+      "observedAt": "2026-05-30T21:11:22Z",
+      "controlState": "unknown",
+      "operatorAction": "Leave visible as unknown until a safe source or endpoint candidate exists."
+    }
+  ],
+  "observedAuthorityMetrics": {
+    "credentialFilesRead": 3,
+    "authorizationHeadersSent": 24,
+    "liveServiceCallsMade": 20,
+    "datasetWritesMade": 13,
+    "prefabWritesMade": 0,
+    "persistentSceneWritesMade": 0,
+    "canonPromotionsMade": 0,
+    "generatedAssetPromotionsMade": 0,
+    "rawCredentialValuesEmitted": 0
+  },
+  "surfaces": {
+    "unity": {
+      "consumer": "Unity generated data loaders / data hub",
+      "path": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Data/Generated/phase5_live_telemetry_control_plane_alpha.json",
+      "schemaPath": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Data/Schemas/phase5_live_telemetry_control_plane_alpha.schema.json",
+      "ready": true
+    },
+    "board": {
+      "consumer": "Overwatch board Control Plane panel",
+      "endpoint": "/v1/projects/hapa-black-horizon-mvp/control-plane",
+      "ready": true
+    },
+    "operatorTelemetry": {
+      "consumer": "Operator telemetry dashboard source panel",
+      "sourcePath": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_live_telemetry_control_plane_alpha.json",
+      "ready": true
+    }
+  },
+  "acceptance": {
+    "separatesReadOnlyAuthorizedProposalAndFailureLanes": true,
+    "surfacesLiveOrLocalAuthorizedServiceResult": true,
+    "liveResultStoresRawBody": false,
+    "rawCredentialValuesEmitted": 0,
+    "unityConsumesNormalizedArtifact": true,
+    "boardConsumesNormalizedArtifact": true,
+    "rollbackEvidencePresentForAuthorizedWrites": true,
+    "unknownAndBlockedStatesRemainVisible": true,
+    "blockingFailures": []
+  },
+  "safety": {
+    "performedByThisSlice": {
+      "credentialFilesRead": 0,
+      "authorizationHeadersSent": 0,
+      "liveServiceCallsMade": 0,
+      "datasetWritesMade": 0,
+      "prefabWritesMade": 0,
+      "persistentSceneWritesMade": 0,
+      "canonPromotionsMade": 0,
+      "generatedAssetPromotionsMade": 0,
+      "destructiveCleanup": false,
+      "paidExternalActions": false,
+      "rawCredentialValuesEmitted": 0
+    },
+    "observedFromPriorAuthorizedOperations": {
+      "credentialFilesRead": 3,
+      "authorizationHeadersSent": 24,
+      "liveServiceCallsMade": 20,
+      "datasetWritesMade": 13,
+      "prefabWritesMade": 0,
+      "persistentSceneWritesMade": 0,
+      "canonPromotionsMade": 0,
+      "generatedAssetPromotionsMade": 0,
+      "rawCredentialValuesEmitted": 0
+    },
+    "secretBoundary": {
+      "rawBodyStoredForLiveLoopback": false,
+      "redactedBodyHashPresent": true,
+      "secretHarnessCasesFailed": 0
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.runtime_interior_cockpit_pass.v0.1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "cockpitPassId",
+    "truthStatus",
+    "summary",
+    "cockpits",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.runtime_interior_cockpit_pass.v0.1"
+    },
+    "cockpitPassId": {
+      "type": "string"
+    },
+    "truthStatus": {
+      "const": "runtime_generated_presentation_contract"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "cockpits": {
+      "type": "array"
+    },
+    "safety": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

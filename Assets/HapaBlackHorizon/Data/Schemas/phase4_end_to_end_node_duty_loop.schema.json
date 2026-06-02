@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.phase4_end_to_end_node_duty_loop.v0.1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "loopId",
+    "truthStatus",
+    "source",
+    "summary",
+    "targetNode",
+    "runtimePanel",
+    "dutyCard",
+    "serviceObservation",
+    "crewReplay",
+    "orbitFeedback",
+    "route",
+    "operatorDemoHandoff",
+    "boardEvidence",
+    "acceptance",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.phase4_end_to_end_node_duty_loop.v0.1"
+    },
+    "truthStatus": {
+      "const": "operator_ready_readonly_node_duty_loop"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "targetNode": {
+      "type": "object"
+    },
+    "route": {
+      "type": "object"
+    },
+    "acceptance": {
+      "type": "object"
+    },
+    "safety": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

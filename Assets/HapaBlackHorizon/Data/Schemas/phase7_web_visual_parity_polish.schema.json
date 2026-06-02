@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Hapa Black Horizon Phase 7 Web Visual Parity Polish",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "summary",
+    "acceptance"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.phase7_web_visual_parity_polish.v0.1"
+    },
+    "truthStatus": {
+      "type": "string"
+    },
+    "generatedAt": {
+      "type": "string"
+    },
+    "taskId": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "acceptance": {
+      "type": "object"
+    },
+    "sourceChecks": {
+      "type": "array"
+    },
+    "cssChecks": {
+      "type": "array"
+    },
+    "browserSmoke": {
+      "type": "object"
+    },
+    "pixelMetrics": {
+      "type": "object"
+    },
+    "sourceFiles": {
+      "type": "array"
+    },
+    "safety": {
+      "type": "object"
+    }
+  }
+}

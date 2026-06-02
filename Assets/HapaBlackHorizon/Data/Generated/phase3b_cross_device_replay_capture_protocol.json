@@ -1,0 +1,455 @@
+{
+  "schemaVersion": "hapa.black_horizon.phase3b.cross_device_replay_capture_protocol.v0.1",
+  "generatedAt": "2026-05-31T03:39:24Z",
+  "protocolId": "phase3b-cross-device-replay-capture-protocol",
+  "truthStatus": "generated_capture_protocol",
+  "source": {
+    "producer": "hapa-fleet-compiler/generate_phase3b_cross_device_replay_capture_protocol.py",
+    "phoneAcceptancePack": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/phase3b_phone_physical_acceptance_pack.json",
+    "demoRouteVisualQa": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/phase3b_demo_route_visual_qa_v2.json",
+    "orbitBinding": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase3b_orbit_epic_progress_binding_v2.json",
+    "operatorTelemetry": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/operator_telemetry_dashboard_v1.json",
+    "phoneBridgeBaseUrl": "http://127.0.0.1:5192"
+  },
+  "summary": {
+    "captureStepCount": 6,
+    "readyAgentVerifiedSteps": 5,
+    "humanRequiredSteps": 1,
+    "boardEvents": 520,
+    "boardReviewCards": 70,
+    "boardBacklogCards": 2,
+    "phoneBridgeReachable": true,
+    "pairingEndpointOk": true,
+    "lanUrlCount": 2,
+    "qrSvgOk": true,
+    "safeCommandCount": 11,
+    "controlsSmokeOk": true,
+    "motionSmokeOk": true,
+    "lastCommandEndpointOk": true,
+    "websocketUnityAccepted": true,
+    "unityFileAccepted": true,
+    "fullPhysicalDeviceAcceptanceClaimed": false,
+    "readyForReviewGate": true
+  },
+  "captureProtocol": [
+    {
+      "id": "desktop-board-preflight",
+      "label": "Desktop Board Preflight",
+      "operatorAction": "Run board smoke and open the local board route.",
+      "evidence": [
+        "overwatch smoke ok",
+        "board events 520",
+        "review cards 70"
+      ],
+      "truthStatus": "agent_verified_local_projection",
+      "ready": true
+    },
+    {
+      "id": "phone-pairing-capture",
+      "label": "Phone Pairing Capture",
+      "operatorAction": "Show the QR/session surface and capture the phone deck load.",
+      "evidence": [
+        "pairing ok True",
+        "session B266-A6E1",
+        "lan urls 2",
+        "qr svg True"
+      ],
+      "truthStatus": "agent_verified_local_endpoint_plus_human_artifact_needed",
+      "ready": true
+    },
+    {
+      "id": "safe-command-replay",
+      "label": "Safe Command Replay",
+      "operatorAction": "Replay safe card/ship/interior commands from the phone bridge and record rejection of unsupported commands.",
+      "evidence": [
+        "accepted commands 11",
+        "unsupported rejected True",
+        "unity websocket ack True",
+        "unity file ack True"
+      ],
+      "truthStatus": "agent_verified_safe_bridge",
+      "ready": true
+    },
+    {
+      "id": "motion-intent-replay",
+      "label": "Motion Intent Replay",
+      "operatorAction": "Replay Motion Focus and label simulated versus physical IMU proof.",
+      "evidence": [
+        "motion source simulated",
+        "orientation mode over-shoulder-left",
+        "unity websocket ack True",
+        "unity file ack True"
+      ],
+      "truthStatus": "simulated_agent_verified_physical_imu_needed",
+      "ready": true
+    },
+    {
+      "id": "unity-acknowledgement-capture",
+      "label": "Unity Acknowledgement Capture",
+      "operatorAction": "Capture `/api/last-command` after safe command and motion smoke.",
+      "evidence": [
+        "last command ok True",
+        "websocket unity clients 1",
+        "latest accepted True"
+      ],
+      "truthStatus": "agent_verified_local_acknowledgement",
+      "ready": true
+    },
+    {
+      "id": "human-device-artifact-gate",
+      "label": "Human Device Artifact Gate",
+      "operatorAction": "Attach screenshots/recording and tester notes before claiming full physical-device acceptance.",
+      "evidence": [
+        "phone screenshot with LAN URL/session",
+        "orientation/motion recording from real device",
+        "phone model/browser/LAN/sensor permission note"
+      ],
+      "truthStatus": "human_required_not_claimed",
+      "ready": false
+    }
+  ],
+  "captureRunbook": [
+    "Open the desktop Unity or browser demo and the Overwatch board.",
+    "Show the pairing QR/session code and load the phone deck on the same LAN.",
+    "Record SelectShip, Focus, EnterInterior, ExitInterior, and PlayNodeDutyCard from the phone surface.",
+    "Record Motion Focus and label whether input is simulated or physical device IMU.",
+    "Capture `/api/last-command`, bridge health, board smoke, and Review Gate state as evidence.",
+    "Do not claim full physical-device acceptance until human artifacts are attached and accepted through Review Gate."
+  ],
+  "evidenceBundle": {
+    "health": {
+      "ok": true,
+      "service": "hapa-phone-deck-bridge",
+      "commandFile": "/tmp/hapa_phone_deck_command.json",
+      "unityStatusFile": "/tmp/hapa_phone_deck_bridge_status.json",
+      "overwatchEventLog": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson",
+      "gameMatchLayer": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/game_match_layer.json",
+      "webSocket": {
+        "endpoint": "/ws",
+        "clients": 1,
+        "unityClients": 1,
+        "lastUnityStatus": {
+          "accepted": true,
+          "processedAtUtc": "2026-05-31T00:26:07.620Z",
+          "source": "HapaWebSocketCommandBridge",
+          "summary": "accepted websocket command",
+          "commandId": "phone_cmd_1780187167425_5c4e53"
+        },
+        "lastBroadcast": {
+          "commandId": "phone_cmd_1780187167425_5c4e53",
+          "sent": 1,
+          "sentAt": "2026-05-31T00:26:07.425Z"
+        },
+        "clientSummary": [
+          {
+            "id": "ws_1780187119832_6fd020",
+            "role": "unity",
+            "connectedAt": "2026-05-31T00:25:19.832Z",
+            "lastSeenAt": "2026-05-31T00:49:49.857Z"
+          }
+        ]
+      },
+      "ts": "2026-05-31T03:39:24.282Z"
+    },
+    "pairing": {
+      "ok": true,
+      "sessionCode": "B266-A6E1",
+      "lanUrls": [
+        "http://192.168.0.36:5192/?session=B266-A6E1",
+        "http://192.168.0.37:5192/?session=B266-A6E1"
+      ],
+      "qrPayload": "http://192.168.0.36:5192/?session=B266-A6E1",
+      "orientationModes": [
+        "strategy-landscape",
+        "avatar-portrait",
+        "over-shoulder-left",
+        "over-shoulder-right"
+      ]
+    },
+    "qr": {
+      "svgReturned": true,
+      "containsQrPayload": true
+    },
+    "controlsSmoke": {
+      "script": "smoke:controls",
+      "returncode": 0,
+      "ok": true,
+      "json": {
+        "ok": true,
+        "baseUrl": "http://127.0.0.1:5192",
+        "selectedNodeId": "hapa-telemetry-node",
+        "sessionCode": "B266-A6E1",
+        "acceptedCommands": [
+          "SelectShip",
+          "FocusSelectedShip",
+          "Recenter",
+          "EnterInterior",
+          "ExitInterior",
+          "PlayNodeDutyCard",
+          "PlaySafeDutyCard",
+          "ApplyOverwatchFilter",
+          "CycleOverwatchFilter",
+          "ClearOverwatchFilter",
+          "Cancel"
+        ],
+        "unsupportedRejected": true,
+        "websocketUnityAccepted": true,
+        "unityFileAccepted": true,
+        "safety": "safe phone commands only; unsupported commands rejected before Unity"
+      },
+      "stdoutTail": "\n> hapa-phone-deck-bridge@0.1.0 smoke:controls\n> node smoke-phone-controls.mjs\n\n{\n  \"ok\": true,\n  \"baseUrl\": \"http://127.0.0.1:5192\",\n  \"selectedNodeId\": \"hapa-telemetry-node\",\n  \"sessionCode\": \"B266-A6E1\",\n  \"acceptedCommands\": [\n    \"SelectShip\",\n    \"FocusSelectedShip\",\n    \"Recenter\",\n    \"EnterInterior\",\n    \"ExitInterior\",\n    \"PlayNodeDutyCard\",\n    \"PlaySafeDutyCard\",\n    \"ApplyOverwatchFilter\",\n    \"CycleOverwatchFilter\",\n    \"ClearOverwatchFilter\",\n    \"Cancel\"\n  ],\n  \"unsupportedRejected\": true,\n  \"websocketUnityAccepted\": true,\n  \"unityFileAccepted\": true,\n  \"safety\": \"safe phone commands only; unsupported commands rejected before Unity\"\n}\n",
+      "stderrTail": ""
+    },
+    "motionSmoke": {
+      "script": "smoke:motion",
+      "returncode": 0,
+      "ok": true,
+      "json": {
+        "ok": true,
+        "baseUrl": "http://127.0.0.1:5192",
+        "selectedNodeId": "hapa-dev-proto",
+        "sessionCode": "B266-A6E1",
+        "commandId": "phone_cmd_1780198764590_e91381",
+        "orientationMode": "over-shoulder-left",
+        "controlIntent": "left shoulder intent",
+        "motion": {
+          "source": "simulated",
+          "permission": "smoke-test",
+          "sensorActive": false,
+          "yaw": 18,
+          "pitch": 64,
+          "roll": -42,
+          "x": 32,
+          "y": -12,
+          "z": 6,
+          "updatedAt": "2026-05-31T03:39:24.588Z"
+        },
+        "motionPrivacy": "local visual-control intent only; no GPS, identity, credential, repo, service, prefab, scene, or asset mutation authority",
+        "websocketUnityAccepted": true,
+        "unityFileAccepted": true,
+        "safety": "motion is visual-control intent only; no mutation authority"
+      },
+      "stdoutTail": "\n> hapa-phone-deck-bridge@0.1.0 smoke:motion\n> node smoke-phone-motion.mjs\n\n{\n  \"ok\": true,\n  \"baseUrl\": \"http://127.0.0.1:5192\",\n  \"selectedNodeId\": \"hapa-dev-proto\",\n  \"sessionCode\": \"B266-A6E1\",\n  \"commandId\": \"phone_cmd_1780198764590_e91381\",\n  \"orientationMode\": \"over-shoulder-left\",\n  \"controlIntent\": \"left shoulder intent\",\n  \"motion\": {\n    \"source\": \"simulated\",\n    \"permission\": \"smoke-test\",\n    \"sensorActive\": false,\n    \"yaw\": 18,\n    \"pitch\": 64,\n    \"roll\": -42,\n    \"x\": 32,\n    \"y\": -12,\n    \"z\": 6,\n    \"updatedAt\": \"2026-05-31T03:39:24.588Z\"\n  },\n  \"motionPrivacy\": \"local visual-control intent only; no GPS, identity, credential, repo, service, prefab, scene, or asset mutation authority\",\n  \"websocketUnityAccepted\": true,\n  \"unityFileAccepted\": true,\n  \"safety\": \"motion is visual-control intent only; no mutation authority\"\n}\n",
+      "stderrTail": ""
+    },
+    "lastCommand": {
+      "ok": true,
+      "command": {
+        "commandId": "phone_cmd_1780198764590_e91381",
+        "createdAt": "2026-05-31T03:39:24.590Z",
+        "command": "FocusSelectedShip",
+        "targetId": "hapa-dev-proto",
+        "cardId": "",
+        "socketId": "",
+        "direction": 0,
+        "filterKind": "",
+        "filterValue": "",
+        "orientationMode": "over-shoulder-left",
+        "controlIntent": "left shoulder intent",
+        "motion": {
+          "source": "simulated",
+          "permission": "smoke-test",
+          "sensorActive": false,
+          "yaw": 18,
+          "pitch": 64,
+          "roll": -42,
+          "x": 32,
+          "y": -12,
+          "z": 6,
+          "updatedAt": "2026-05-31T03:39:24.588Z"
+        },
+        "motionPrivacy": "local visual-control intent only; no GPS, identity, credential, repo, service, prefab, scene, or asset mutation authority",
+        "sessionCode": "B266-A6E1",
+        "provenance": "Phone motion smoke command. Simulated 6DOF visual-control intent only; no GPS, identity, credential, repo, service, prefab, scene, or asset mutation authority."
+      },
+      "unity": {
+        "accepted": true,
+        "observedCommandWriteUtc": "2026-05-31T00:41:54.6182121Z",
+        "processedAtUtc": "2026-05-31T00:49:49.8848900Z",
+        "source": "HapaPhoneDeckBridge",
+        "summary": "accepted phone command",
+        "commandJson": "{\n  \"commandId\": \"phone_cmd_1780188114618_52a84c\",\n  \"createdAt\": \"2026-05-31T00:41:54.618Z\",\n  \"command\": \"Cancel\",\n  \"targetId\": \"hapa-telemetry-node\",\n  \"cardId\": \"\",\n  \"socketId\": \"\",\n  \"direction\": 0,\n  \"filterKind\": \"\",\n  \"filterValue\": \"\",\n  \"orientationMode\": \"avatar-portrait\",\n  \"controlIntent\": \"phone control smoke\",\n  \"motion\": {\n    \"source\": \"simulated\",\n    \"permission\": \"not-requested\",\n    \"sensorActive\": false,\n    \"yaw\": 0,\n    \"pitch\": 0,\n    \"roll\": 0,\n    \"x\": 0,\n    \"y\": 0,\n    \"z\": 0,\n    \"updatedAt\": \"2026-05-31T00:41:54.618Z\"\n  },\n  \"motionPrivacy\": \"local visual-control intent only; no GPS, identity, credential, repo, service, prefab, scene, or asset mutation authority\",\n  \"sessionCode\": \"B266-A6E1\",\n  \"provenance\": \"Phone control smoke for Cancel. Safe visual/read-only command; no repo, service, prefab, scene, credential, or asset mutation.\"\n}\n"
+      },
+      "websocket": {
+        "lastCommand": {
+          "commandId": "phone_cmd_1780187167425_5c4e53",
+          "createdAt": "2026-05-31T00:26:07.425Z",
+          "command": "ExitInterior",
+          "targetId": "hapa-telemetry-node",
+          "cardId": "",
+          "socketId": "",
+          "direction": 0,
+          "filterKind": "",
+          "filterValue": "",
+          "orientationMode": "strategy-landscape",
+          "controlIntent": "deck focus intent",
+          "motion": {
+            "source": "simulated",
+            "permission": "not-requested",
+            "sensorActive": false,
+            "yaw": 0,
+            "pitch": 0,
+            "roll": 0,
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "updatedAt": "2026-05-31T00:26:07.425Z"
+          },
+          "motionPrivacy": "local visual-control intent only; no GPS, identity, credential, repo, service, prefab, scene, or asset mutation authority",
+          "sessionCode": "B266-A6E1",
+          "provenance": "Phone deck UI command (strategy-landscape / Overhead fleet dashboard, session B266-A6E1). Motion simulated/not-requested: yaw 0deg, pitch 0deg, roll 0deg, xyz 0%/0%/0%. Safe visual path only; motion is local control intent, not authentication, identity, location, or service authority."
+        },
+        "unity": {
+          "accepted": true,
+          "processedAtUtc": "2026-05-31T00:26:07.620Z",
+          "source": "HapaWebSocketCommandBridge",
+          "summary": "accepted websocket command",
+          "commandId": "phone_cmd_1780187167425_5c4e53"
+        },
+        "lastBroadcast": {
+          "commandId": "phone_cmd_1780187167425_5c4e53",
+          "sent": 1,
+          "sentAt": "2026-05-31T00:26:07.425Z"
+        },
+        "clients": 1,
+        "unityClients": 1
+      }
+    },
+    "board": {
+      "events": 520,
+      "tasks": 82,
+      "done": 10,
+      "review": 70,
+      "backlog": 2,
+      "inProgress": 0,
+      "blocked": 0,
+      "latestEvent": {
+        "sequence": 520,
+        "type": "task_moved",
+        "taskId": "phase3b-cross-device-replay-capture-protocol",
+        "ts": "2026-05-31T03:39:16.804Z"
+      }
+    },
+    "existingPhoneAcceptanceSummary": {
+      "localHealthOk": true,
+      "pairingEndpointOk": true,
+      "lanUrlCount": 2,
+      "qrSvgOk": true,
+      "controlsSmokeOk": true,
+      "motionSmokeOk": true,
+      "humanPhoneLanLoadObserved": true,
+      "fullPhysicalDevicePassAccepted": false,
+      "physicalImuProofAttached": false,
+      "safeCommandCount": 11,
+      "unsupportedCommandRejected": true,
+      "unityAcknowledgedLocalSmoke": true,
+      "requiredEvidenceItems": 9,
+      "readyForReviewGate": true,
+      "criticalFailures": 0
+    },
+    "demoRouteSummary": {
+      "routeStepCount": 6,
+      "verifiedNowChecks": 4,
+      "priorUnitySmokeChecks": 5,
+      "availableScreenshotRegressionChecks": 1,
+      "criticalBlockers": 0,
+      "safeCodePatches": 0,
+      "readyForReviewGate": true
+    },
+    "orbitBindingSummary": {
+      "boardEvents": 516,
+      "taskCount": 82,
+      "doneTasks": 10,
+      "reviewTasks": 69,
+      "backlogTasks": 3,
+      "readyTasks": 0,
+      "inProgressTasks": 0,
+      "blockedTasks": 0,
+      "progressFraction": 0.122,
+      "phaseDegrees": 43.9,
+      "previousClockPhaseDegrees": 64.29,
+      "phaseDeltaFromPreviousClock": -20.39,
+      "timeDilationMultiplier": 1.686,
+      "feedbackStateCount": 6,
+      "milestoneMarkerCount": 12,
+      "ownerVectorCount": 4,
+      "unityRuntimeDataOnly": true
+    },
+    "operatorTelemetrySummary": {
+      "panelCount": 6,
+      "statusChipCount": 7,
+      "boardEvents": 516,
+      "totalTasks": 82,
+      "reviewTasks": 69,
+      "doneTasks": 10,
+      "backlogTasks": 3,
+      "blockedTasks": 0,
+      "runtimeNodes": 10,
+      "shipCards": 10,
+      "healthyServices": 1,
+      "unknownOrOfflineServices": 9,
+      "generatedArtifacts": 30,
+      "unityCopiedArtifacts": 28,
+      "missingGeneratedSources": 0,
+      "mismatchedUnityCopies": 0,
+      "phoneBridgeReachable": true,
+      "phoneUnityLinked": true,
+      "reviewGateStillRequired": true
+    }
+  },
+  "humanArtifactRequirements": [
+    {
+      "id": "phone-screen-recording",
+      "label": "Phone screen recording",
+      "requiredForFullAcceptance": true,
+      "description": "Shows LAN URL/session code, deck loaded, orientation mode, and at least one safe card command."
+    },
+    {
+      "id": "physical-motion-proof",
+      "label": "Physical motion proof",
+      "requiredForFullAcceptance": true,
+      "description": "Shows a real phone generating orientation/motion input and the matching `/api/last-command` snippet."
+    },
+    {
+      "id": "tester-context",
+      "label": "Tester context",
+      "requiredForFullAcceptance": true,
+      "description": "Phone model, browser, LAN type, sensor permission result, and rough distance from desktop."
+    }
+  ],
+  "unityRuntimeContract": {
+    "loaderHint": "Load as generated data only. Display capture steps, evidence labels, and human-required gates in operator dashboards.",
+    "displaySurfaces": [
+      "operator telemetry dashboard",
+      "phone second-screen status",
+      "review gate console"
+    ],
+    "safeCommands": [
+      "PreviewReplayCaptureStep",
+      "CopyEvidenceChecklist",
+      "OpenReviewGate"
+    ],
+    "forbiddenCommands": [
+      "AcceptPhysicalDeviceProof",
+      "PromoteCanon",
+      "WritePrefab",
+      "SaveScene",
+      "MutateRepository",
+      "StartService"
+    ],
+    "unityGeneratedDataPath": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Data/Generated/phase3b_cross_device_replay_capture_protocol.json"
+  },
+  "safety": {
+    "repoMutationEnabled": false,
+    "serviceExecutionEnabled": false,
+    "credentialAccessEnabled": false,
+    "automationMutationEnabled": false,
+    "prefabWritesEnabled": false,
+    "persistentSceneMutationEnabled": false,
+    "canonPromotionEnabled": false,
+    "generatedAssetPromotionEnabled": false,
+    "reviewAutoAcceptanceEnabled": false,
+    "physicalPhoneAcceptanceClaimed": false,
+    "unityGeneratedDataCopyOnly": true
+  }
+}

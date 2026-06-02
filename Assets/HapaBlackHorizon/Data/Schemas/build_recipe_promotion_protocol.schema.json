@@ -1,0 +1,197 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hapa.local/schemas/black-horizon/build_recipe_promotion_protocol.schema.json",
+  "title": "Hapa Build Recipe Promotion Confirmation Protocol",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "protocolId",
+    "safeMode",
+    "promotionEnabled",
+    "requiresHumanConfirmation",
+    "summary",
+    "reviewQueue"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "0.1.0"
+    },
+    "generatedAt": {
+      "type": "string"
+    },
+    "protocolId": {
+      "type": "string"
+    },
+    "truthStatus": {
+      "type": "string"
+    },
+    "safeMode": {
+      "const": true
+    },
+    "promotionEnabled": {
+      "const": false
+    },
+    "requiresHumanConfirmation": {
+      "const": true
+    },
+    "confirmationCommand": {
+      "type": "string"
+    },
+    "confirmationPhrase": {
+      "type": "string"
+    },
+    "source": {
+      "type": "object"
+    },
+    "summary": {
+      "$ref": "#/$defs/summary"
+    },
+    "forbiddenUntilConfirmed": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "reviewQueue": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/reviewEntry"
+      }
+    },
+    "mvpAction": {
+      "type": "string"
+    }
+  },
+  "$defs": {
+    "summary": {
+      "type": "object",
+      "required": [
+        "validRecipes",
+        "reviewEntries",
+        "promotionEnabled",
+        "humanConfirmationRequired",
+        "mutationDisabled"
+      ],
+      "properties": {
+        "validRecipes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "reviewEntries": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "promotionEnabled": {
+          "const": 0
+        },
+        "humanConfirmationRequired": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "mutationDisabled": {
+          "const": true
+        }
+      },
+      "additionalProperties": false
+    },
+    "reviewEntry": {
+      "type": "object",
+      "required": [
+        "recipeId",
+        "status",
+        "gate",
+        "eligibleForReview",
+        "humanConfirmationRequired",
+        "promotionEnabled",
+        "validatorHash",
+        "sourceCards",
+        "proposedDestination",
+        "confirmationPhrase"
+      ],
+      "properties": {
+        "recipeId": {
+          "type": "string"
+        },
+        "recipeKind": {
+          "type": "string"
+        },
+        "role": {
+          "type": "string"
+        },
+        "targetNodeId": {
+          "type": "string"
+        },
+        "status": {
+          "const": "awaiting_human_confirmation"
+        },
+        "gate": {
+          "const": "human_review_required"
+        },
+        "gateReason": {
+          "type": "string"
+        },
+        "eligibleForReview": {
+          "const": true
+        },
+        "humanConfirmationRequired": {
+          "const": true
+        },
+        "promotionEnabled": {
+          "const": false
+        },
+        "validatorHash": {
+          "type": "string"
+        },
+        "sourceCards": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "moduleIds": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "moduleBindings": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "moduleInstances": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "trianglesLod0Estimate": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "proposedDestination": {
+          "type": "string",
+          "pattern": "^Assets/HapaBlackHorizon/Prefabs/GeneratedCandidates/"
+        },
+        "reviewerRole": {
+          "type": "string"
+        },
+        "confirmationCommand": {
+          "type": "string"
+        },
+        "confirmationPhrase": {
+          "type": "string"
+        },
+        "requiredEvidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

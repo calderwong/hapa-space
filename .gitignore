@@ -108,4 +108,13 @@ InitTestScene*.unity*
 
 # Hapa publication safety: generated secret-profile/redaction harness data stays local
 /[Aa]ssets/HapaBlackHorizon/Data/Generated/phase4b_secret_profile_redaction_harness.json
+/[Aa]ssets/HapaBlackHorizon/Data/Generated/phase4b_secret_profile_redaction_harness.json.meta
 /[Aa]ssets/HapaBlackHorizon/Data/Schemas/phase4b_secret_profile_redaction_harness.schema.json
+/[Aa]ssets/HapaBlackHorizon/Data/Schemas/phase4b_secret_profile_redaction_harness.schema.json.meta
+
+# Hapa publication safety: local captures and purchased/vendor kit assets stay outside public Git.
+# Import/relink these from the companion asset vault when preparing an operator machine.
+/[Aa]ssets/Creepy_Cat/
+/[Aa]ssets/Creepy_Cat.meta
+/[Aa]ssets/Screenshots/
+/[Aa]ssets/Screenshots.meta

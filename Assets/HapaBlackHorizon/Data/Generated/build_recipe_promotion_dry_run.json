@@ -1,0 +1,253 @@
+{
+  "schemaVersion": "hapa.build_recipe_promotion_dry_run.v0.1",
+  "generatedAt": "2026-05-30T22:16:50Z",
+  "dryRunId": "build-recipe-promotion-dry-run-335c392ce57d9d30",
+  "truthStatus": "proposal_only_dry_run",
+  "safeMode": true,
+  "proposalOnly": true,
+  "dryRunOnly": true,
+  "promotionEnabled": false,
+  "source": {
+    "producer": "hapa-fleet-compiler/generate_build_recipe_promotion_dry_run.py",
+    "promotionProtocolId": "build-promotion-protocol-4eae49aac08aaf10",
+    "promotionProtocolGeneratedAt": "2026-05-30T22:16:50Z",
+    "promotionProtocolSafeMode": true,
+    "promotionProtocolEnabled": false
+  },
+  "summary": {
+    "reviewEntries": 3,
+    "commandAttempts": 5,
+    "missingConfirmationRefused": true,
+    "wrongConfirmationRefused": true,
+    "acceptedDryRuns": 3,
+    "proposedChanges": 15,
+    "prefabWritesEnabled": false,
+    "sceneMutationEnabled": false,
+    "repositoryMutationEnabled": false,
+    "serviceExecutionEnabled": false,
+    "credentialAccessEnabled": false,
+    "boardEventProposalReady": true
+  },
+  "forbiddenWrites": [
+    "prefab_writes",
+    "persistent_scene_mutation",
+    "repository_mutation",
+    "service_execution",
+    "credential_access",
+    "asset_import_overwrite"
+  ],
+  "commandEnvelopes": [
+    {
+      "id": "dry-run-recipe_hapa_telemetry_picket_awacs_v001-missing",
+      "command": "ConfirmBuildRecipePromotion",
+      "recipeId": "recipe_hapa_telemetry_picket_awacs_v001",
+      "confirmationPhrase": "",
+      "expectedConfirmationPhrase": "CONFIRM HAPA PROMOTION recipe_hapa_telemetry_picket_awacs_v001 cebdf4f14ac1356b",
+      "status": "refused_missing_confirmation",
+      "reason": "Missing confirmation phrase. Dry-run refuses the command before listing proposed mutations.",
+      "proposalOnly": true,
+      "dryRunOnly": true,
+      "mutationEnabled": false,
+      "proposedChanges": [],
+      "boardEventTemplate": {
+        "type": "telemetry",
+        "actor": "Overwatch",
+        "task_id": "promotion-dry-run-command",
+        "payload": {
+          "scope": "promotion-dry-run",
+          "truthStatus": "proposal_only_dry_run",
+          "recordOwner": "hapa-overwatch-kanban",
+          "source": "build-recipe-promotion-dry-run",
+          "resultId": "dry-run-recipe_hapa_telemetry_picket_awacs_v001-missing",
+          "recipeId": "recipe_hapa_telemetry_picket_awacs_v001",
+          "status": "refused_missing_confirmation",
+          "proposedDestination": "Assets/HapaBlackHorizon/Prefabs/GeneratedCandidates/recipe_hapa_telemetry_picket_awacs_v001.prefab",
+          "proposedChanges": [],
+          "mutationEnabled": false,
+          "prefabWritesEnabled": false,
+          "sceneMutationEnabled": false,
+          "repositoryMutationEnabled": false,
+          "serviceExecutionEnabled": false,
+          "credentialAccessEnabled": false
+        }
+      }
+    },
+    {
+      "id": "dry-run-recipe_hapa_telemetry_picket_awacs_v001-wrong",
+      "command": "ConfirmBuildRecipePromotion",
+      "recipeId": "recipe_hapa_telemetry_picket_awacs_v001",
+      "confirmationPhrase": "CONFIRM HAPA PROMOTION recipe_hapa_telemetry_picket_awacs_v001 WRONG_HASH",
+      "expectedConfirmationPhrase": "CONFIRM HAPA PROMOTION recipe_hapa_telemetry_picket_awacs_v001 cebdf4f14ac1356b",
+      "status": "refused_wrong_confirmation",
+      "reason": "Confirmation phrase does not exactly match the validator hash and recipe id.",
+      "proposalOnly": true,
+      "dryRunOnly": true,
+      "mutationEnabled": false,
+      "proposedChanges": [],
+      "boardEventTemplate": {
+        "type": "telemetry",
+        "actor": "Overwatch",
+        "task_id": "promotion-dry-run-command",
+        "payload": {
+          "scope": "promotion-dry-run",
+          "truthStatus": "proposal_only_dry_run",
+          "recordOwner": "hapa-overwatch-kanban",
+          "source": "build-recipe-promotion-dry-run",
+          "resultId": "dry-run-recipe_hapa_telemetry_picket_awacs_v001-wrong",
+          "recipeId": "recipe_hapa_telemetry_picket_awacs_v001",
+          "status": "refused_wrong_confirmation",
+          "proposedDestination": "Assets/HapaBlackHorizon/Prefabs/GeneratedCandidates/recipe_hapa_telemetry_picket_awacs_v001.prefab",
+          "proposedChanges": [],
+          "mutationEnabled": false,
+          "prefabWritesEnabled": false,
+          "sceneMutationEnabled": false,
+          "repositoryMutationEnabled": false,
+          "serviceExecutionEnabled": false,
+          "credentialAccessEnabled": false
+        }
+      }
+    },
+    {
+      "id": "dry-run-recipe_hapa_telemetry_picket_awacs_v001-accepted",
+      "command": "ConfirmBuildRecipePromotion",
+      "recipeId": "recipe_hapa_telemetry_picket_awacs_v001",
+      "confirmationPhrase": "CONFIRM HAPA PROMOTION recipe_hapa_telemetry_picket_awacs_v001 cebdf4f14ac1356b",
+      "expectedConfirmationPhrase": "CONFIRM HAPA PROMOTION recipe_hapa_telemetry_picket_awacs_v001 cebdf4f14ac1356b",
+      "status": "accepted_dry_run_only",
+      "reason": "Exact confirmation phrase matched; returning proposed changes as text only.",
+      "proposalOnly": true,
+      "dryRunOnly": true,
+      "mutationEnabled": false,
+      "proposedChanges": [
+        "Would stage generated prefab candidate at Assets/HapaBlackHorizon/Prefabs/GeneratedCandidates/recipe_hapa_telemetry_picket_awacs_v001.prefab.",
+        "Would preserve source card provenance: hapa-ship-card-hapa-telemetry-node",
+        "Would bind module ids: ship.scout.oblivion-drone, sensor.radar.big, engine.afterburner.small, panel.console.group, fx.holo.target",
+        "Would require a fresh validator hash match before any future promotion implementation.",
+        "Would append proposal-only Overwatch telemetry instead of writing prefabs, scenes, repos, services, credentials, or imports."
+      ],
+      "boardEventTemplate": {
+        "type": "telemetry",
+        "actor": "Overwatch",
+        "task_id": "promotion-dry-run-command",
+        "payload": {
+          "scope": "promotion-dry-run",
+          "truthStatus": "proposal_only_dry_run",
+          "recordOwner": "hapa-overwatch-kanban",
+          "source": "build-recipe-promotion-dry-run",
+          "resultId": "dry-run-recipe_hapa_telemetry_picket_awacs_v001-accepted",
+          "recipeId": "recipe_hapa_telemetry_picket_awacs_v001",
+          "status": "accepted_dry_run_only",
+          "proposedDestination": "Assets/HapaBlackHorizon/Prefabs/GeneratedCandidates/recipe_hapa_telemetry_picket_awacs_v001.prefab",
+          "proposedChanges": [
+            "Would stage generated prefab candidate at Assets/HapaBlackHorizon/Prefabs/GeneratedCandidates/recipe_hapa_telemetry_picket_awacs_v001.prefab.",
+            "Would preserve source card provenance: hapa-ship-card-hapa-telemetry-node",
+            "Would bind module ids: ship.scout.oblivion-drone, sensor.radar.big, engine.afterburner.small, panel.console.group, fx.holo.target",
+            "Would require a fresh validator hash match before any future promotion implementation.",
+            "Would append proposal-only Overwatch telemetry instead of writing prefabs, scenes, repos, services, credentials, or imports."
+          ],
+          "mutationEnabled": false,
+          "prefabWritesEnabled": false,
+          "sceneMutationEnabled": false,
+          "repositoryMutationEnabled": false,
+          "serviceExecutionEnabled": false,
+          "credentialAccessEnabled": false
+        }
+      }
+    },
+    {
+      "id": "dry-run-recipe_horizon_archive_station_keystone_v001-accepted",
+      "command": "ConfirmBuildRecipePromotion",
+      "recipeId": "recipe_horizon_archive_station_keystone_v001",
+      "confirmationPhrase": "CONFIRM HAPA PROMOTION recipe_horizon_archive_station_keystone_v001 4a6b5217f27e0aed",
+      "expectedConfirmationPhrase": "CONFIRM HAPA PROMOTION recipe_horizon_archive_station_keystone_v001 4a6b5217f27e0aed",
+      "status": "accepted_dry_run_only",
+      "reason": "Exact confirmation phrase matched; returning proposed changes as text only.",
+      "proposalOnly": true,
+      "dryRunOnly": true,
+      "mutationEnabled": false,
+      "proposedChanges": [
+        "Would stage generated prefab candidate at Assets/HapaBlackHorizon/Prefabs/GeneratedCandidates/recipe_horizon_archive_station_keystone_v001.prefab.",
+        "Would preserve source card provenance: hapa-ship-card-hapa-worldbuilding-wiki",
+        "Would bind module ids: station.core.ptolemy, station.module.space-base, artifact.crystal.keystone, panel.console.group, fx.holo.target",
+        "Would require a fresh validator hash match before any future promotion implementation.",
+        "Would append proposal-only Overwatch telemetry instead of writing prefabs, scenes, repos, services, credentials, or imports."
+      ],
+      "boardEventTemplate": {
+        "type": "telemetry",
+        "actor": "Overwatch",
+        "task_id": "promotion-dry-run-command",
+        "payload": {
+          "scope": "promotion-dry-run",
+          "truthStatus": "proposal_only_dry_run",
+          "recordOwner": "hapa-overwatch-kanban",
+          "source": "build-recipe-promotion-dry-run",
+          "resultId": "dry-run-recipe_horizon_archive_station_keystone_v001-accepted",
+          "recipeId": "recipe_horizon_archive_station_keystone_v001",
+          "status": "accepted_dry_run_only",
+          "proposedDestination": "Assets/HapaBlackHorizon/Prefabs/GeneratedCandidates/recipe_horizon_archive_station_keystone_v001.prefab",
+          "proposedChanges": [
+            "Would stage generated prefab candidate at Assets/HapaBlackHorizon/Prefabs/GeneratedCandidates/recipe_horizon_archive_station_keystone_v001.prefab.",
+            "Would preserve source card provenance: hapa-ship-card-hapa-worldbuilding-wiki",
+            "Would bind module ids: station.core.ptolemy, station.module.space-base, artifact.crystal.keystone, panel.console.group, fx.holo.target",
+            "Would require a fresh validator hash match before any future promotion implementation.",
+            "Would append proposal-only Overwatch telemetry instead of writing prefabs, scenes, repos, services, credentials, or imports."
+          ],
+          "mutationEnabled": false,
+          "prefabWritesEnabled": false,
+          "sceneMutationEnabled": false,
+          "repositoryMutationEnabled": false,
+          "serviceExecutionEnabled": false,
+          "credentialAccessEnabled": false
+        }
+      }
+    },
+    {
+      "id": "dry-run-recipe_hapa_anvil_utility_forge_runner_v001-accepted",
+      "command": "ConfirmBuildRecipePromotion",
+      "recipeId": "recipe_hapa_anvil_utility_forge_runner_v001",
+      "confirmationPhrase": "CONFIRM HAPA PROMOTION recipe_hapa_anvil_utility_forge_runner_v001 33f58a3bf69d47a0",
+      "expectedConfirmationPhrase": "CONFIRM HAPA PROMOTION recipe_hapa_anvil_utility_forge_runner_v001 33f58a3bf69d47a0",
+      "status": "accepted_dry_run_only",
+      "reason": "Exact confirmation phrase matched; returning proposed changes as text only.",
+      "proposalOnly": true,
+      "dryRunOnly": true,
+      "mutationEnabled": false,
+      "proposedChanges": [
+        "Would stage generated prefab candidate at Assets/HapaBlackHorizon/Prefabs/GeneratedCandidates/recipe_hapa_anvil_utility_forge_runner_v001.prefab.",
+        "Would preserve source card provenance: hapa-ship-card-hapa-anvil-node",
+        "Would bind module ids: ship.runner.akorn, engine.afterburner.small, weapon.big-canon, weapon.big-canon, interior.command-center, panel.console.group, fx.holo.target",
+        "Would require a fresh validator hash match before any future promotion implementation.",
+        "Would append proposal-only Overwatch telemetry instead of writing prefabs, scenes, repos, services, credentials, or imports."
+      ],
+      "boardEventTemplate": {
+        "type": "telemetry",
+        "actor": "Overwatch",
+        "task_id": "promotion-dry-run-command",
+        "payload": {
+          "scope": "promotion-dry-run",
+          "truthStatus": "proposal_only_dry_run",
+          "recordOwner": "hapa-overwatch-kanban",
+          "source": "build-recipe-promotion-dry-run",
+          "resultId": "dry-run-recipe_hapa_anvil_utility_forge_runner_v001-accepted",
+          "recipeId": "recipe_hapa_anvil_utility_forge_runner_v001",
+          "status": "accepted_dry_run_only",
+          "proposedDestination": "Assets/HapaBlackHorizon/Prefabs/GeneratedCandidates/recipe_hapa_anvil_utility_forge_runner_v001.prefab",
+          "proposedChanges": [
+            "Would stage generated prefab candidate at Assets/HapaBlackHorizon/Prefabs/GeneratedCandidates/recipe_hapa_anvil_utility_forge_runner_v001.prefab.",
+            "Would preserve source card provenance: hapa-ship-card-hapa-anvil-node",
+            "Would bind module ids: ship.runner.akorn, engine.afterburner.small, weapon.big-canon, weapon.big-canon, interior.command-center, panel.console.group, fx.holo.target",
+            "Would require a fresh validator hash match before any future promotion implementation.",
+            "Would append proposal-only Overwatch telemetry instead of writing prefabs, scenes, repos, services, credentials, or imports."
+          ],
+          "mutationEnabled": false,
+          "prefabWritesEnabled": false,
+          "sceneMutationEnabled": false,
+          "repositoryMutationEnabled": false,
+          "serviceExecutionEnabled": false,
+          "credentialAccessEnabled": false
+        }
+      }
+    }
+  ],
+  "mvpAction": "Validate confirmation phrases and return proposed build promotion changes as proposal-only dry-run text."
+}

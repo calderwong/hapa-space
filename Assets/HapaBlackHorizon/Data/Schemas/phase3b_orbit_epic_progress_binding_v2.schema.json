@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.phase3b.orbit_epic_progress_binding_v2.v0.1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "bindingId",
+    "truthStatus",
+    "summary",
+    "epicClockReadout",
+    "taskStateToGameFeedback",
+    "orbitBindings",
+    "milestoneMarkers",
+    "unityRuntimeContract",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.phase3b.orbit_epic_progress_binding_v2.v0.1"
+    },
+    "bindingId": {
+      "const": "phase3b-orbit-epic-progress-binding-v2"
+    },
+    "truthStatus": {
+      "const": "generated_proposal"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "taskStateToGameFeedback": {
+      "type": "array"
+    },
+    "orbitBindings": {
+      "type": "array"
+    },
+    "milestoneMarkers": {
+      "type": "array"
+    },
+    "safety": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

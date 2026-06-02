@@ -1,0 +1,475 @@
+{
+  "schemaVersion": "hapa.black_horizon.phase6_release_candidate_cutline.v0.1",
+  "generatedAt": "2026-06-01T08:35:13Z",
+  "taskId": "phase6-release-candidate-cutline",
+  "phase": "Phase 6",
+  "phaseName": "Release Candidate Flight",
+  "truthStatus": "generated_release_cutline",
+  "sourceReports": {
+    "phase6Architecture": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE6_ARCHITECTURE_PASS_AND_BACKLOG_REFILL_2026-06-01.md",
+    "humanAuthorizationGrant": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
+    "overwatchEventLog": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson"
+  },
+  "summary": {
+    "boardEventCount": 1085,
+    "taskCount": 140,
+    "doneCount": 83,
+    "reviewCount": 43,
+    "readyCount": 3,
+    "backlogCount": 8,
+    "blockedCount": 3,
+    "phase6TaskCount": 12,
+    "phase6ReadyCount": 3,
+    "phase6BacklogCount": 7,
+    "claimCount": 8,
+    "includedClaimCount": 8,
+    "nonClaimCount": 6,
+    "blockedGateCount": 3,
+    "missingEvidenceCount": 0,
+    "blockingFailureCount": 0,
+    "generatedDataArtifacts": 67,
+    "unityGeneratedCopies": 65
+  },
+  "boardSnapshot": {
+    "columns": {
+      "backlog": 8,
+      "blocked": 3,
+      "done": 83,
+      "ready": 3,
+      "review": 43
+    },
+    "phase6Ready": [
+      "phase6-human-demo-flight-script",
+      "phase6-review-burn-down-evidence-pack",
+      "phase6-source-roadmap-extract-closeout"
+    ],
+    "phase6Backlog": [
+      "phase6-canon-match-playtest-session",
+      "phase6-demo-scene-polish-pass",
+      "phase6-generated-data-release-manifest",
+      "phase6-human-handoff-wiki-index",
+      "phase6-operator-demo-recording-pack",
+      "phase6-risk-register-and-rollback-pack",
+      "phase6-unity-play-mode-proof-refresh"
+    ],
+    "phase6Blocked": [
+      "phase6-physical-phone-artifact-capture-session"
+    ],
+    "reviewPressure": 43
+  },
+  "truthLanes": [
+    {
+      "id": "runtime_verified",
+      "label": "Runtime Verified",
+      "meaning": "Runs or is locally verified now through Unity, phone bridge, board, generated data, tests, docs, or launch checks."
+    },
+    {
+      "id": "generated_proposal",
+      "label": "Generated Proposal",
+      "meaning": "Generated and inspectable, useful for playtest or builder decisions, but not automatically canon or shipped."
+    },
+    {
+      "id": "authority_capable",
+      "label": "Authority Capable",
+      "meaning": "Allowed only under the 2026-05-31 human grant with secret handling, rollback, audit, and verification."
+    },
+    {
+      "id": "blocked",
+      "label": "Blocked Proof",
+      "meaning": "Not accepted until the named missing artifacts or external conditions exist."
+    }
+  ],
+  "rcClaims": [
+    {
+      "id": "operator_launch_and_status",
+      "label": "Operator launch and status spine",
+      "truthLane": "runtime_verified",
+      "includedInRc": true,
+      "statement": "A human can use the current docs/launch/check surfaces to orient the Black Horizon prototype and verify board/generated-data health.",
+      "evidence": [
+        "one_command_launch",
+        "operator_telemetry",
+        "data_hub"
+      ],
+      "evidenceRefs": [
+        {
+          "id": "one_command_launch",
+          "label": "Phase 5 One-Command Operator Launch",
+          "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE5_ONE_COMMAND_OPERATOR_LAUNCH_REPORT.md",
+          "exists": true
+        },
+        {
+          "id": "operator_telemetry",
+          "label": "Operator Telemetry Dashboard",
+          "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/operator_telemetry_dashboard_v1.json",
+          "exists": true
+        },
+        {
+          "id": "data_hub",
+          "label": "Unity Generated Data Hub",
+          "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/unity_generated_data_hub.json",
+          "exists": true
+        }
+      ],
+      "missingEvidence": []
+    },
+    {
+      "id": "unity_fleet_scene",
+      "label": "Unity fleet scene and interiors",
+      "truthLane": "runtime_verified",
+      "includedInRc": true,
+      "statement": "The Unity scene can show the Black Horizon fleet, two black holes, two stations, artifact, orbit clock, selected ships, and walkable interior scaffolds.",
+      "evidence": [
+        "unity_scene_hardening",
+        "unity_tests",
+        "data_hub"
+      ],
+      "evidenceRefs": [
+        {
+          "id": "unity_scene_hardening",
+          "label": "Phase 5 Unity Operator Alpha Scene Hardening",
+          "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE5_UNITY_OPERATOR_ALPHA_SCENE_HARDENING_REPORT.md",
+          "exists": true
+        },
+        {
+          "id": "unity_tests",
+          "label": "Phase 5 First-Party Unity Tests",
+          "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE5_FIRST_PARTY_UNITY_TESTS_REPORT.md",
+          "exists": true
+        },
+        {
+          "id": "data_hub",
+          "label": "Unity Generated Data Hub",
+          "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/unity_generated_data_hub.json",
+          "exists": true
+        }
+      ],
+      "missingEvidence": []
+    },
+    {
+      "id": "board_review_evidence",
+      "label": "Append-only board and review evidence",
+      "truthLane": "runtime_verified",
+      "includedInRc": true,
+      "statement": "Overwatch remains the coordination ledger for tasks, blockers, review pressure, checkpoints, and future Review Gate decisions.",
+      "evidence": [
+        "operator_telemetry",
+        "phase6_architecture"
+      ],
+      "evidenceRefs": [
+        {
+          "id": "operator_telemetry",
+          "label": "Operator Telemetry Dashboard",
+          "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/operator_telemetry_dashboard_v1.json",
+          "exists": true
+        },
+        {
+          "id": "phase6_architecture",
+          "label": "Phase 6 Architecture Pass",
+          "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE6_ARCHITECTURE_PASS_AND_BACKLOG_REFILL_2026-06-01.md",
+          "exists": true
+        }
+      ],
+      "missingEvidence": []
+    },
+    {
+      "id": "unity_docs_and_handoff",
+      "label": "Unity docs viewer and source handoff",
+      "truthLane": "runtime_verified",
+      "includedInRc": true,
+      "statement": "The prototype now has enough local docs, manifest, tests, API/feature parity, and Unity docs viewer scaffolding to hand to humans and agents.",
+      "evidence": [
+        "docs_viewer",
+        "one_command_launch"
+      ],
+      "evidenceRefs": [
+        {
+          "id": "docs_viewer",
+          "label": "Phase 5 Unity Docs Viewer Surface",
+          "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE5_UNITY_DOCS_VIEWER_SURFACE_REPORT.md",
+          "exists": true
+        },
+        {
+          "id": "one_command_launch",
+          "label": "Phase 5 One-Command Operator Launch",
+          "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE5_ONE_COMMAND_OPERATOR_LAUNCH_REPORT.md",
+          "exists": true
+        }
+      ],
+      "missingEvidence": []
+    },
+    {
+      "id": "phone_deck_local_controller",
+      "label": "Phone deck local controller path",
+      "truthLane": "runtime_verified",
+      "includedInRc": true,
+      "statement": "Phone bridge, pairing, safe commands, simulated motion, and authority-envelope behavior are demoable locally, but this is not full physical-phone acceptance.",
+      "evidence": [
+        "phone_gate"
+      ],
+      "evidenceRefs": [
+        {
+          "id": "phone_gate",
+          "label": "Phase 5 Physical Phone Evidence Gate",
+          "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE5_PHYSICAL_PHONE_CONTROLLER_ALPHA_GATE_REPORT.md",
+          "exists": true
+        }
+      ],
+      "missingEvidence": []
+    },
+    {
+      "id": "ship_card_builder_and_variants",
+      "label": "Ship card builder and variant preview",
+      "truthLane": "generated_proposal",
+      "includedInRc": true,
+      "statement": "Ship cards, variants, formations, stat provenance, and promotion states are generated and can be inspected as builder material.",
+      "evidence": [
+        "ship_card_deck",
+        "data_hub"
+      ],
+      "evidenceRefs": [
+        {
+          "id": "ship_card_deck",
+          "label": "Phase 5 Ship Card Deck Builder Alpha",
+          "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE5_SHIP_CARD_DECK_BUILDER_ALPHA_REPORT.md",
+          "exists": true
+        },
+        {
+          "id": "data_hub",
+          "label": "Unity Generated Data Hub",
+          "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/unity_generated_data_hub.json",
+          "exists": true
+        }
+      ],
+      "missingEvidence": []
+    },
+    {
+      "id": "canon_match_loop_rules",
+      "label": "Canon match loop proposal",
+      "truthLane": "generated_proposal",
+      "includedInRc": true,
+      "statement": "The current orbit/artifact/cards/crew-duty loop can be playtested as proposal-only rules without assigning final artifact ownership.",
+      "evidence": [
+        "game_loop_rules"
+      ],
+      "evidenceRefs": [
+        {
+          "id": "game_loop_rules",
+          "label": "Phase 5 Canon Game-Loop Playtest Rules",
+          "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE5_CANON_GAME_LOOP_PLAYTEST_RULES_REPORT.md",
+          "exists": true
+        }
+      ],
+      "missingEvidence": []
+    },
+    {
+      "id": "authority_capable_operations",
+      "label": "Authority-capable operations",
+      "truthLane": "authority_capable",
+      "includedInRc": true,
+      "statement": "Credential/live/dataset/prefab/scene/canon/generated-asset authority exists only under the recorded human grant, with redaction, rollback, audit, and verification constraints.",
+      "evidence": [
+        "human_authorization_grant"
+      ],
+      "evidenceRefs": [
+        {
+          "id": "human_authorization_grant",
+          "label": "Human Authorization Grant",
+          "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
+          "exists": true
+        }
+      ],
+      "missingEvidence": []
+    }
+  ],
+  "nonClaims": [
+    "This is not a public release, installer, multiplayer build, or production live service.",
+    "Full physical phone acceptance is not claimed without attached real-device artifacts.",
+    "Final game balance, win/loss conditions, and final artifact ownership remain unresolved.",
+    "Generated ship/card/match assets are not automatically canon unless a separate promotion record says so.",
+    "Review cards are not auto-accepted by this cutline.",
+    "No raw credentials, secrets, private terminal captures, or paid external actions are included."
+  ],
+  "blockedGates": [
+    {
+      "id": "physical_phone_acceptance",
+      "status": "blocked",
+      "reason": "Needs attached real-device phone screenshot/video, orientation/motion proof, one physical safe card command, tester context, and Unity attached/not-attached result.",
+      "relatedTasks": [
+        "phase4-physical-phone-device-proof-session",
+        "phase5-physical-phone-controller-alpha",
+        "phase6-physical-phone-artifact-capture-session"
+      ]
+    },
+    {
+      "id": "review_pressure",
+      "status": "needs_release_burn_down",
+      "reason": "The board still carries 42 review cards. This is acceptable for RC planning but too much for a human release pass.",
+      "relatedTasks": [
+        "phase6-review-burn-down-evidence-pack"
+      ]
+    },
+    {
+      "id": "human_flight_script",
+      "status": "next_ready",
+      "reason": "P5 has a generated demo route; P6 still needs a human-first flight script that can be followed without reading the proof archive.",
+      "relatedTasks": [
+        "phase6-human-demo-flight-script"
+      ]
+    }
+  ],
+  "nextPullOrder": [
+    "phase6-human-demo-flight-script",
+    "phase6-review-burn-down-evidence-pack",
+    "phase6-source-roadmap-extract-closeout",
+    "phase6-unity-play-mode-proof-refresh"
+  ],
+  "evidence": {
+    "phase6_architecture": {
+      "id": "phase6_architecture",
+      "label": "Phase 6 Architecture Pass",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE6_ARCHITECTURE_PASS_AND_BACKLOG_REFILL_2026-06-01.md",
+      "exists": true,
+      "sha256": "2f87fb28beff6f625008548b0db3333a199ea94f7893fbcd9e145cdf5bfc08b7",
+      "truthLane": "planning_refill",
+      "claim": "Defines Release Candidate Flight and P6 pull order."
+    },
+    "phase6_backlog": {
+      "id": "phase6_backlog",
+      "label": "Phase 6 Backlog Sidecar",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/phase6_architecture_backlog_2026_06_01.json",
+      "exists": true,
+      "sha256": "ea3c49cb56f9e160d839783960962ada7ed4905d902b6242310938ff5559cbb4",
+      "truthLane": "planning_refill",
+      "claim": "Machine-readable P6 cards, constraints, and success criteria."
+    },
+    "operator_telemetry": {
+      "id": "operator_telemetry",
+      "label": "Operator Telemetry Dashboard",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/operator_telemetry_dashboard_v1.json",
+      "exists": true,
+      "sha256": "36255032ea02ead4168881b0019968486b9a000c4b270c66dec5f3534218138e",
+      "truthLane": "runtime_verified",
+      "claim": "Current board/runtime/generated-data status summary."
+    },
+    "data_hub": {
+      "id": "data_hub",
+      "label": "Unity Generated Data Hub",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/unity_generated_data_hub.json",
+      "exists": true,
+      "sha256": "5ed1d05a803283bb08a03ae78db8d8e44044697a6907c4204494e5bbf71c7bef",
+      "truthLane": "runtime_verified",
+      "claim": "Unity-facing generated artifact index and hash status."
+    },
+    "human_authorization_grant": {
+      "id": "human_authorization_grant",
+      "label": "Human Authorization Grant",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
+      "exists": true,
+      "sha256": "569c076feb7634edfdde8e2b5bd51a8f4bdcec4382eab00a09f3cd104d59c325",
+      "truthLane": "authority_capable",
+      "claim": "Scoped grant for credentials, live services, datasets, prefab/scene writes, canon, and generated assets."
+    },
+    "one_command_launch": {
+      "id": "one_command_launch",
+      "label": "Phase 5 One-Command Operator Launch",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE5_ONE_COMMAND_OPERATOR_LAUNCH_REPORT.md",
+      "exists": true,
+      "sha256": "fec403036dbf6d2a9b28a9ee6f67451a10dc5cfbf64583e9cdf44cf29a87cf98",
+      "truthLane": "runtime_verified",
+      "claim": "Launch/check path is documented and proof-backed."
+    },
+    "unity_tests": {
+      "id": "unity_tests",
+      "label": "Phase 5 First-Party Unity Tests",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE5_FIRST_PARTY_UNITY_TESTS_REPORT.md",
+      "exists": true,
+      "sha256": "96deab3731e033364c55f27c2268cde547314193039f7c2c8a0d6da61da7acd1",
+      "truthLane": "runtime_verified",
+      "claim": "First-party Unity EditMode contract tests are passing."
+    },
+    "unity_scene_hardening": {
+      "id": "unity_scene_hardening",
+      "label": "Phase 5 Unity Operator Alpha Scene Hardening",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE5_UNITY_OPERATOR_ALPHA_SCENE_HARDENING_REPORT.md",
+      "exists": true,
+      "sha256": "686c563b19ec1da654ab5a999ef2e900e4f067f4c795d504ec6a1a7602a31096",
+      "truthLane": "runtime_verified",
+      "claim": "Scene/camera/focus/interior contracts have zero blocking failures in proof."
+    },
+    "docs_viewer": {
+      "id": "docs_viewer",
+      "label": "Phase 5 Unity Docs Viewer Surface",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE5_UNITY_DOCS_VIEWER_SURFACE_REPORT.md",
+      "exists": true,
+      "sha256": "453e6e9b7c52875216d4b992e0959534576900e4971744bb21f2ca07f1d7b47c",
+      "truthLane": "runtime_verified",
+      "claim": "README/AGENTS/TESTING/FEATURE_PARITY render as sanitized text in Unity."
+    },
+    "demo_route": {
+      "id": "demo_route",
+      "label": "Phase 5 Operator Alpha Demo Route",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE5_OPERATOR_ALPHA_DEMO_ROUTE_REPORT.md",
+      "exists": true,
+      "sha256": "0d774cbe865d3f49a1b1d2d4b862360429170374174c1ca0d2194e4a32affd20",
+      "truthLane": "generated_proposal",
+      "claim": "Nine-beat demo route exists, but P6 still needs the human flight script."
+    },
+    "ship_card_deck": {
+      "id": "ship_card_deck",
+      "label": "Phase 5 Ship Card Deck Builder Alpha",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE5_SHIP_CARD_DECK_BUILDER_ALPHA_REPORT.md",
+      "exists": true,
+      "sha256": "7979f532a6e5ec692ee75d2b36cfe8762868924694304f4d585b52eb62ba5f3e",
+      "truthLane": "generated_proposal",
+      "claim": "Ship cards, variants, formations, and promotion states are generated and inspectable."
+    },
+    "game_loop_rules": {
+      "id": "game_loop_rules",
+      "label": "Phase 5 Canon Game-Loop Playtest Rules",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE5_CANON_GAME_LOOP_PLAYTEST_RULES_REPORT.md",
+      "exists": true,
+      "sha256": "95c8b1df652308c96263c27c32fccb22fe6ebc2ed961066aab8d194feb705f84",
+      "truthLane": "generated_proposal",
+      "claim": "Orbit/artifact/card/crew rules are playtestable as proposal-only rules."
+    },
+    "phone_gate": {
+      "id": "phone_gate",
+      "label": "Phase 5 Physical Phone Evidence Gate",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE5_PHYSICAL_PHONE_CONTROLLER_ALPHA_GATE_REPORT.md",
+      "exists": true,
+      "sha256": "8dff6f63b6e2be38420ef8c69587abfa09a490878db805c46994391f615bf02a",
+      "truthLane": "blocked",
+      "claim": "Local bridge proof exists, but full physical phone acceptance is blocked on attached real-device artifacts."
+    }
+  },
+  "acceptance": {
+    "cutlineIncludesRuntimeProof": true,
+    "cutlineIncludesGeneratedProposal": true,
+    "cutlineIncludesAuthorityCapable": true,
+    "physicalPhoneBlockedNotAccepted": true,
+    "allClaimEvidenceExists": true,
+    "nonClaimsAreExplicit": true,
+    "readyNextPullsNamed": true,
+    "moveToReviewAllowed": true,
+    "blockingFailures": []
+  },
+  "safety": {
+    "performedByThisSlice": {
+      "credentialFilesRead": 0,
+      "authorizationHeadersSent": 0,
+      "liveServiceCallsMade": 0,
+      "datasetWritesMade": 0,
+      "prefabWritesMade": 0,
+      "persistentSceneWritesMade": 0,
+      "canonPromotionsMade": 0,
+      "generatedAssetPromotionsMade": 0,
+      "reviewDecisionsExecuted": 0,
+      "destructiveCleanup": false,
+      "paidExternalActions": false,
+      "rawCredentialValuesEmitted": 0
+    },
+    "standingAuthorityGrant": "human-authorization-grant-2026-05-31",
+    "authorityBoundary": "This cutline documents authority posture but performs no privileged operation."
+  }
+}

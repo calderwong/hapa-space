@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.phase3b.crew_duty_scheduler_v1.v0.1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "schedulerId",
+    "truthStatus",
+    "summary",
+    "scheduleCards",
+    "nodeTimelines",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.phase3b.crew_duty_scheduler_v1.v0.1"
+    },
+    "generatedAt": {
+      "type": "string"
+    },
+    "schedulerId": {
+      "const": "phase3b-crew-duty-scheduler-v1"
+    },
+    "truthStatus": {
+      "const": "generated_proposal"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "scheduleCards": {
+      "type": "array"
+    },
+    "nodeTimelines": {
+      "type": "array"
+    },
+    "safety": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

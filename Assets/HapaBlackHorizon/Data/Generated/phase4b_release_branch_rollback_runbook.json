@@ -1,0 +1,226 @@
+{
+  "schemaVersion": "hapa.black_horizon.release_branch_rollback_runbook.v0.1",
+  "runbookId": "phase4b-release-branch-rollback-runbook",
+  "generatedAt": "2026-05-31T13:09:47Z",
+  "truthStatus": "review_ready_protocol",
+  "grantId": "human-authorization-grant-2026-05-31",
+  "sources": [
+    {
+      "label": "Human authorization grant",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
+      "exists": true,
+      "purpose": "Defines authority and standing constraints."
+    },
+    {
+      "label": "Phase 4B authority architecture pass",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4B_AUTHORITY_ARCHITECTURE_PASS_2026-05-31.md",
+      "exists": true,
+      "purpose": "Defines the release/rollback task."
+    },
+    {
+      "label": "Authority operation ledger",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_authority_operation_ledger.json",
+      "exists": true,
+      "purpose": "Defines operation evidence shape."
+    },
+    {
+      "label": "Secret profile redaction harness",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_secret_profile_redaction_harness.json",
+      "exists": true,
+      "purpose": "Defines redaction proof expectations."
+    },
+    {
+      "label": "Overwatch Kanban protocol",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/docs/OVERWATCH_KANBAN_PROTOCOL.md",
+      "exists": true,
+      "purpose": "Defines append-only board evidence."
+    }
+  ],
+  "branchConventions": [
+    {
+      "id": "work_branch",
+      "pattern": "phase4b/<task-id>/<YYYYMMDD>",
+      "example": "phase4b/phase4b-release-branch-rollback-runbook/20260531",
+      "purpose": "Scoped implementation work before it becomes a release candidate."
+    },
+    {
+      "id": "release_candidate_branch",
+      "pattern": "release/black-horizon/p4b-<YYYYMMDD>-rc<N>",
+      "example": "release/black-horizon/p4b-20260531-rc1",
+      "purpose": "Human-demo or integration candidate after smoke checks pass."
+    },
+    {
+      "id": "rollback_branch",
+      "pattern": "rollback/<operation-id>/<YYYYMMDD-HHMMSSZ>",
+      "example": "rollback/authop-generated-ship-prefab/20260531-130619Z",
+      "purpose": "Corrective branch when a promoted artifact needs restoration evidence."
+    }
+  ],
+  "backupConventions": [
+    {
+      "id": "operation_rollback_root",
+      "pattern": "hapa-mvp-demo-notes/rollback/<task-id>/<operation-id>/<YYYYMMDD-HHMMSSZ>/",
+      "requiredFiles": [
+        "rollback_manifest.json",
+        "README.md",
+        "checks_before.json",
+        "checks_after.json"
+      ]
+    },
+    {
+      "id": "unity_prefab_or_scene_backup",
+      "pattern": "<rollback-root>/unity/<Assets-relative-path> plus .meta when present",
+      "requiredFiles": [
+        "source.prefab-or-scene",
+        "source.meta when present",
+        "asset_guid_record.json"
+      ]
+    },
+    {
+      "id": "dataset_backup",
+      "pattern": "<rollback-root>/datasets/<dataset-id>/",
+      "requiredFiles": [
+        "snapshot/",
+        "readback_before.json",
+        "readback_after.json"
+      ]
+    },
+    {
+      "id": "canon_wiki_backup",
+      "pattern": "<rollback-root>/wiki/<vault-relative-path>/",
+      "requiredFiles": [
+        "before.md",
+        "after.md",
+        "index_before.md when edited"
+      ]
+    },
+    {
+      "id": "generated_asset_backup",
+      "pattern": "<rollback-root>/generated-assets/<target-id>/",
+      "requiredFiles": [
+        "source_hashes.json",
+        "target_before.* when present",
+        "target_after.*"
+      ]
+    }
+  ],
+  "targetClasses": [
+    {
+      "id": "unity_prefab_write",
+      "rollbackRequirement": "Back up target prefab and .meta before write; record GUIDs and source module hashes; verify Unity import after write.",
+      "restoreMethod": "Restore backed-up prefab/meta or create a corrective prefab commit; do not delete promoted files without a separate destructive cleanup approval."
+    },
+    {
+      "id": "unity_scene_write",
+      "rollbackRequirement": "Back up scene file and .meta before save; record opened scene, dirty state, and batch smoke command.",
+      "restoreMethod": "Restore scene backup or apply a corrective scene patch, then run scene-open and batch smoke checks."
+    },
+    {
+      "id": "dataset_write",
+      "rollbackRequirement": "Snapshot local DB/file dataset before write, record readback-before and readback-after, and preserve dataset id.",
+      "restoreMethod": "Restore snapshot only after stopping local writers, or append a compensating dataset record when immutable history is preferred."
+    },
+    {
+      "id": "canon_wiki_promotion",
+      "rollbackRequirement": "Copy affected canon/wiki pages and indexes before edit; record canon version and source evidence links.",
+      "restoreMethod": "Restore prior page/index or publish a superseding correction note; never silently erase canon history."
+    },
+    {
+      "id": "generated_asset_promotion",
+      "rollbackRequirement": "Record source recipe, source hashes, target path, promotion operation id, and rollback manifest before asset write.",
+      "restoreMethod": "Restore prior target if present or mark promoted artifact superseded/quarantined; deletion requires separate approval."
+    }
+  ],
+  "evidenceRequirements": [
+    {
+      "id": "overwatch_start",
+      "required": true,
+      "detail": "Append task start event before authority-crossing work."
+    },
+    {
+      "id": "preflight_readonly",
+      "required": true,
+      "detail": "Run read-only existence/hash/health checks before writes."
+    },
+    {
+      "id": "rollback_manifest",
+      "required": true,
+      "detail": "Write rollback_manifest.json before a write or promotion."
+    },
+    {
+      "id": "secret_redaction",
+      "required": true,
+      "detail": "Record profile references and redaction proof, not raw credentials."
+    },
+    {
+      "id": "post_write_readback",
+      "required": true,
+      "detail": "Read back target after write and compare expected fields/hashes."
+    },
+    {
+      "id": "smoke_checks",
+      "required": true,
+      "detail": "Run relevant board, generator, Unity, phone, or dataset smoke checks."
+    },
+    {
+      "id": "wiki_second_brain",
+      "required": false,
+      "detail": "Mirror major operator/canon/protocol runbooks into wiki/Second Brain."
+    }
+  ],
+  "rollbackManifest": {
+    "requiredFields": [
+      "operationId",
+      "taskId",
+      "grantId",
+      "actor",
+      "targetClass",
+      "targetRefs",
+      "createdAt",
+      "rollbackRoot",
+      "preflightChecks",
+      "backupArtifacts",
+      "writePlan",
+      "postWriteChecks",
+      "rollbackSteps",
+      "redactionProof",
+      "destructiveBoundary",
+      "evidenceLinks"
+    ],
+    "examplePath": "hapa-mvp-demo-notes/rollback/phase4b-generated-ship-prefab-promotion-pipeline/authop-generated-ship-prefab/20260531-130619Z/rollback_manifest.json"
+  },
+  "destructiveBoundary": {
+    "destructiveCleanupAuthorizedByThisRunbook": false,
+    "fileDeletionAuthorizedByThisRunbook": false,
+    "vendorAssetMutationAuthorizedByThisRunbook": false,
+    "paidExternalActionAuthorizedByThisRunbook": false,
+    "allowedWithoutSeparateApproval": [
+      "copy backup artifacts into rollback root",
+      "restore from a recorded backup when rollback is explicitly selected",
+      "append compensating evidence or correction records",
+      "mark artifacts superseded or quarantined without deleting them"
+    ]
+  },
+  "releaseChecklist": [
+    "Confirm current task is in progress on Overwatch.",
+    "Create or name the scoped work branch before write-heavy work.",
+    "Run read-only preflight checks and store results.",
+    "Create rollback root and rollback_manifest.json before writes.",
+    "Perform the smallest scoped write/promotion.",
+    "Run readback and smoke checks.",
+    "Append Overwatch checkpoint with evidence links.",
+    "Move task to review only after acceptance proof is present."
+  ],
+  "validation": {
+    "branchConventionCount": 3,
+    "backupConventionCount": 5,
+    "targetClassCount": 5,
+    "evidenceRequirementCount": 7,
+    "rollbackManifestRequiredFieldCount": 16,
+    "coversUnityScenesPrefabs": true,
+    "coversDatasets": true,
+    "coversCanonWiki": true,
+    "coversGeneratedAssetPromotion": true,
+    "destructiveCleanupAuthorized": false
+  }
+}

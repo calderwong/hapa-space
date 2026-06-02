@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.janus_readonly_handshake.v0.1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "handshakeId",
+    "generatedAt",
+    "truthStatus",
+    "summary",
+    "authorityStages",
+    "endpointMatrix",
+    "credentialPolicy",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.janus_readonly_handshake.v0.1"
+    },
+    "handshakeId": {
+      "type": "string"
+    },
+    "generatedAt": {
+      "type": "string"
+    },
+    "truthStatus": {
+      "const": "read_only_handshake_contract"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "authorityStages": {
+      "type": "array"
+    },
+    "endpointMatrix": {
+      "type": "array"
+    },
+    "credentialPolicy": {
+      "type": "object"
+    },
+    "safety": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

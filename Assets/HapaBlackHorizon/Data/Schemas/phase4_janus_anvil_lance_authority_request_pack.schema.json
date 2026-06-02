@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.phase4_janus_anvil_lance_authority_request_pack.v0.1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "packId",
+    "generatedAt",
+    "truthStatus",
+    "summary",
+    "requestEnvelopes",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.phase4_janus_anvil_lance_authority_request_pack.v0.1"
+    },
+    "packId": {
+      "const": "phase4-janus-anvil-lance-authority-request-pack"
+    },
+    "truthStatus": {
+      "const": "authority_request_pack_no_execution"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "requestEnvelopes": {
+      "type": "array"
+    },
+    "safety": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,281 @@
+{
+  "schemaVersion": "hapa.black_horizon.authority_operation_ledger.v0.1",
+  "ledgerId": "black-horizon-authority-operation-ledger-v1",
+  "generatedAt": "2026-05-31T04:55:28Z",
+  "truthStatus": "authority_operation_ledger_contract",
+  "humanGrant": {
+    "grantId": "human-authorization-grant-2026-05-31",
+    "grantPath": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
+    "grantJsonPath": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/human_authorization_grant_2026_05_31.json",
+    "scope": [
+      "credential_access",
+      "live_service_calls",
+      "dataset_writes",
+      "unity_prefab_writes",
+      "unity_persistent_scene_writes",
+      "canon_promotion",
+      "generated_asset_promotion"
+    ],
+    "standingConstraints": [
+      "keep secrets out of logs/artifacts/frontend state",
+      "prefer read-only checks before writes",
+      "record Overwatch evidence",
+      "preserve rollback notes",
+      "avoid destructive cleanup or paid external actions unless separately requested",
+      "verify before completion"
+    ]
+  },
+  "operationContract": {
+    "appendOnly": true,
+    "sourceOfTruth": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson",
+    "storageRule": "Each privileged action appends start, checkpoint, result, and rollback events to Overwatch; generated ledger snapshots summarize without replacing the event log.",
+    "requiredFields": [
+      {
+        "field": "operationId",
+        "required": true,
+        "description": "Stable id for the privileged action attempt."
+      },
+      {
+        "field": "grantId",
+        "required": true,
+        "description": "Human authorization grant reference."
+      },
+      {
+        "field": "taskId",
+        "required": true,
+        "description": "Overwatch card that owns the operation."
+      },
+      {
+        "field": "targetClass",
+        "required": true,
+        "description": "Credential, service, dataset, Unity, canon, or generated-asset target class."
+      },
+      {
+        "field": "targetRef",
+        "required": true,
+        "description": "Non-secret target identifier or path."
+      },
+      {
+        "field": "mode",
+        "required": true,
+        "description": "dry_run, live_read, live_write, promote, or rollback."
+      },
+      {
+        "field": "result",
+        "required": true,
+        "description": "planned, validated, succeeded, failed, skipped, or rolled_back."
+      },
+      {
+        "field": "evidenceLinks",
+        "required": true,
+        "description": "Evidence links proving what happened."
+      },
+      {
+        "field": "rollback",
+        "required": true,
+        "description": "Rollback requirements, manifest path, and status."
+      },
+      {
+        "field": "redactionProof",
+        "required": true,
+        "description": "Secret handling result for this operation."
+      }
+    ],
+    "allowedModes": [
+      "dry_run",
+      "live_read",
+      "live_write",
+      "promote",
+      "rollback"
+    ],
+    "allowedResults": [
+      "planned",
+      "validated",
+      "succeeded",
+      "failed",
+      "skipped",
+      "rolled_back"
+    ],
+    "targetClasses": [
+      {
+        "id": "credential_access",
+        "label": "Credential Access",
+        "requiresReadOnlyProbe": true,
+        "rollbackRequired": false,
+        "secretStorageAllowed": false
+      },
+      {
+        "id": "live_service_call",
+        "label": "Live Service Call",
+        "requiresReadOnlyProbe": true,
+        "rollbackRequired": false,
+        "secretStorageAllowed": false
+      },
+      {
+        "id": "dataset_write",
+        "label": "Dataset Write",
+        "requiresReadOnlyProbe": true,
+        "rollbackRequired": true,
+        "secretStorageAllowed": false
+      },
+      {
+        "id": "unity_prefab_write",
+        "label": "Unity Prefab Write",
+        "requiresReadOnlyProbe": true,
+        "rollbackRequired": true,
+        "secretStorageAllowed": false
+      },
+      {
+        "id": "unity_scene_write",
+        "label": "Unity Persistent Scene Write",
+        "requiresReadOnlyProbe": true,
+        "rollbackRequired": true,
+        "secretStorageAllowed": false
+      },
+      {
+        "id": "canon_promotion",
+        "label": "Canon Promotion",
+        "requiresReadOnlyProbe": true,
+        "rollbackRequired": true,
+        "secretStorageAllowed": false
+      },
+      {
+        "id": "generated_asset_promotion",
+        "label": "Generated Asset Promotion",
+        "requiresReadOnlyProbe": true,
+        "rollbackRequired": true,
+        "secretStorageAllowed": false
+      }
+    ]
+  },
+  "redactionPolicy": {
+    "rawSecretsAllowed": false,
+    "authorizationHeadersAllowed": false,
+    "credentialProfileReferencesAllowed": true,
+    "redactionCases": [
+      {
+        "id": "bearer-header",
+        "inputShape": "Authorization header",
+        "storedShape": "Authorization: Bearer <redacted>",
+        "rawSecretStored": false
+      },
+      {
+        "id": "env-token",
+        "inputShape": ".env token value",
+        "storedShape": "env:HAPA_SERVICE_TOKEN:<redacted>",
+        "rawSecretStored": false
+      },
+      {
+        "id": "credential-profile",
+        "inputShape": "named local credential profile",
+        "storedShape": "profile:janus-local-readonly",
+        "rawSecretStored": false
+      }
+    ],
+    "forbiddenPatterns": [
+      "raw API keys",
+      "bearer tokens",
+      "private keys",
+      ".env contents",
+      "authorization header values"
+    ]
+  },
+  "operations": [
+    {
+      "operationId": "authop-sample-dry-run-a2edd66cde9b85a8",
+      "grantId": "human-authorization-grant-2026-05-31",
+      "taskId": "phase4b-authority-operation-ledger",
+      "targetClass": "unity_prefab_write",
+      "targetRef": "Assets/HapaBlackHorizon/Prefabs/Generated/HapaShipPreview__sample.prefab",
+      "mode": "dry_run",
+      "result": "validated",
+      "resultSummary": "Sample dry-run record validates the ledger shape without writing a prefab or reading credentials.",
+      "startedAt": "sample-static-time",
+      "completedAt": "sample-static-time",
+      "actor": "Overwatch",
+      "evidenceLinks": [
+        {
+          "label": "Phase 4B authority architecture pass",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4B_AUTHORITY_ARCHITECTURE_PASS_2026-05-31.md"
+        },
+        {
+          "label": "Human authorization grant",
+          "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md"
+        }
+      ],
+      "rollback": {
+        "required": true,
+        "status": "not_needed_dry_run",
+        "manifestPath": null,
+        "notes": "No writer ran. A live prefab promotion would require a backup/diff manifest before execution."
+      },
+      "redactionProof": {
+        "secretValuesStored": 0,
+        "secretPathsStored": 0,
+        "redactionPolicyApplied": true,
+        "notes": "Record contains target metadata only, no credentials, tokens, headers, or .env contents."
+      },
+      "authorityBoundary": {
+        "credentialFilesRead": 0,
+        "authorizationHeadersSent": 0,
+        "liveServiceCallsMade": 0,
+        "datasetWritesMade": 0,
+        "prefabWritesMade": 0,
+        "persistentSceneWritesMade": 0,
+        "canonPromotionsMade": 0,
+        "generatedAssetPromotionsMade": 0
+      }
+    }
+  ],
+  "validation": {
+    "sampleDryRunOperationValidated": true,
+    "operationCount": 1,
+    "sampleDryRunOperationCount": 1,
+    "targetClassCount": 7,
+    "secretValuesStored": 0,
+    "credentialFilesRead": 0,
+    "liveServiceCallsMade": 0,
+    "datasetWritesMade": 0,
+    "prefabWritesMade": 0,
+    "persistentSceneWritesMade": 0,
+    "canonPromotionsMade": 0,
+    "generatedAssetPromotionsMade": 0
+  },
+  "sourceAnchors": [
+    {
+      "label": "Human authorization grant",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
+      "exists": true,
+      "purpose": "Defines current authority scope."
+    },
+    {
+      "label": "Human authorization grant JSON",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/human_authorization_grant_2026_05_31.json",
+      "exists": true,
+      "purpose": "Machine-readable authority evidence."
+    },
+    {
+      "label": "Phase 4B authority architecture pass",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4B_AUTHORITY_ARCHITECTURE_PASS_2026-05-31.md",
+      "exists": true,
+      "purpose": "Defines module and backlog strategy."
+    },
+    {
+      "label": "Overwatch protocol",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/docs/OVERWATCH_KANBAN_PROTOCOL.md",
+      "exists": true,
+      "purpose": "Defines append-only board/event rules."
+    }
+  ],
+  "safety": {
+    "generatedContractOnly": true,
+    "credentialFilesRead": 0,
+    "authorizationHeadersSent": 0,
+    "liveServiceCallsMade": 0,
+    "datasetWritesMade": 0,
+    "prefabWritesMade": 0,
+    "persistentSceneWritesMade": 0,
+    "canonPromotionsMade": 0,
+    "generatedAssetPromotionsMade": 0
+  }
+}

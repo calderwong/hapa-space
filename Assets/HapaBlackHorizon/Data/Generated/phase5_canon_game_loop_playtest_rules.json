@@ -1,0 +1,600 @@
+{
+  "schemaVersion": "hapa.black_horizon.phase5_canon_game_loop_playtest_rules.v0.1",
+  "generatedAt": "2026-06-01T06:43:35Z",
+  "rulesId": "black-horizon-phase5-canon-game-loop-playtest-rules",
+  "truthStatus": "canon_safe_playtest_contract",
+  "taskId": "phase5-canon-game-loop-playtest-rules",
+  "summary": {
+    "ruleCount": 6,
+    "resourceCount": 6,
+    "playtestChoiceCount": 3,
+    "playtestRoundCount": 3,
+    "shipCardCount": 10,
+    "rarityCounts": {
+      "Epic": 4,
+      "Legendary": 2,
+      "Rare": 4
+    },
+    "crewDutyCardCount": 65,
+    "recurringVisibleDutyCards": 35,
+    "artifactPressureChoiceCount": 3,
+    "artifactCanonOwnerAssigned": false,
+    "repeatableSession": true,
+    "feedbackHookCount": 4,
+    "boardEventCount": 1056,
+    "boardTaskColumn": "review",
+    "blockingFailureCount": 0
+  },
+  "source": {
+    "producer": "hapa-fleet-compiler/generate_phase5_canon_game_loop_playtest_rules.py",
+    "sourceAnchors": [
+      {
+        "label": "Draft ship cards",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/ship_cards_draft.json",
+        "purpose": "current generated cards for playtest inputs",
+        "exists": true,
+        "sha256": "59cb1267cdceab10f9b074a3b26755c7db3646c015fcee64214d17f0dc28f561"
+      },
+      {
+        "label": "Orbit epic clock",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/orbit_epic_clock.json",
+        "purpose": "turn/orbit phase source",
+        "exists": true,
+        "sha256": "22189a3540d33fd1bc986663b89cced4a4bf9da1baee8b5d235e76232116472d"
+      },
+      {
+        "label": "Game match layer",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/game_match_layer.json",
+        "purpose": "resource and match safety rules",
+        "exists": true,
+        "sha256": "3e065709cf607fb7e907da47c6261dc17cd8c08b8fcad960009f4fb82dcd3be5"
+      },
+      {
+        "label": "Match loop v2",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/black_horizon_match_loop_v2_playability.json",
+        "purpose": "repeatable proposal playtest loop",
+        "exists": true,
+        "sha256": "f54ec7a85d77fba2397b5320413cce95f2ab8fcd7249c178ec427a6525b41162"
+      },
+      {
+        "label": "Playable match loop v3",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4_playable_match_loop_v3.json",
+        "purpose": "Unity-visible proposal choices",
+        "exists": true,
+        "sha256": "e84a260ff936942fcc60c3937684165d1a357203ca8c5c368cab3578bf9a4a0b"
+      },
+      {
+        "label": "Crew duty replay",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/crew_duty_replay.json",
+        "purpose": "crew/duty replay substrate",
+        "exists": true,
+        "sha256": "c1a1256b9cb237e485fb456177b2209b9bae4095b699a69d16af540450c1ef85"
+      },
+      {
+        "label": "Crew duty scheduler",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase3b_crew_duty_scheduler_v1.json",
+        "purpose": "duty-card schedule substrate",
+        "exists": true,
+        "sha256": "8d098a405f7b187a438b4caeb7ff4cd3d14fec0a471a4be2e28f1390b2c18120"
+      },
+      {
+        "label": "Repo-to-ship rulebook",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4_repo_to_ship_rulebook_v1.json",
+        "purpose": "ship/card stat and rule explanation",
+        "exists": true,
+        "sha256": "4b990d4267c218a19f9e3532d6615a97038b6cb635d3a1e48c6672e1292534b0"
+      },
+      {
+        "label": "Canon orbit artifact pack",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_canon_orbit_artifact_promotion_pack.json",
+        "purpose": "canon frame and unresolved artifact owner",
+        "exists": true,
+        "sha256": "75a84b73f9e5103098e7b1b09ddeff9d46372bc4902bc0d5c4510535c13dcb81"
+      },
+      {
+        "label": "Overwatch event log",
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson",
+        "purpose": "board feedback and task state",
+        "exists": true,
+        "sha256": null
+      }
+    ],
+    "rulebookSummary": {
+      "nodeCount": 10,
+      "cardCount": 10,
+      "shipClassCount": 10,
+      "rarityCount": 3,
+      "deterministicRuleCount": 10,
+      "focusStatCount": 5,
+      "coveredNodeCount": 10,
+      "coveredCardCount": 10,
+      "statProfileVersionCount": 1,
+      "orbitPhaseDegrees": 64.29,
+      "activeFleetManifestReplacement": false
+    },
+    "canonPackSummary": {
+      "canonVersion": "black-horizon-orbit-artifact-loop-v0.1",
+      "claimCount": 6,
+      "sourceCount": 15,
+      "missingSourceCount": 0,
+      "activeFleetNodes": 10,
+      "draftShipCards": 10,
+      "proposalCards": 3,
+      "artifactId": "black-horizon-alien-artifact",
+      "artifactCanonOwner": null,
+      "artifactClaimPressure": 6,
+      "boardEventsAtPromotion": 925,
+      "canonPromotionsMade": 1,
+      "rawCredentialValuesEmitted": 0
+    },
+    "matchLayerSummary": {
+      "canonNodeCount": 10,
+      "resourceCount": 6,
+      "ruleCount": 4,
+      "proposalCount": 3,
+      "proposalTaskTemplates": 3,
+      "directUnityMutationEnabled": false,
+      "directRepositoryMutationEnabled": false,
+      "directServiceExecutionEnabled": false
+    }
+  },
+  "playtestRules": [
+    {
+      "id": "turn_orbit_progression",
+      "label": "Turn And Orbit Progression",
+      "sourceRule": "Done tasks advance orbit phase, review/backlog add project mass, and blockers add drag/time dilation.",
+      "procedure": [
+        "Start each playtest session at the current generated orbit phase.",
+        "Each round allows one proposal card or one crew duty card commitment.",
+        "After feedback resolves, advance orbit by the committed card's orbit phase delta.",
+        "Pause for review after the orbit advance, then either reset or start the next proposal round."
+      ],
+      "currentStartPhaseDegrees": 64.29,
+      "acceptance": "Each sample round has a positive orbit delta and a review pause."
+    },
+    {
+      "id": "resource_pressure",
+      "label": "Resource Pressure",
+      "sourceResources": [
+        "compute",
+        "storage",
+        "time",
+        "love",
+        "truth",
+        "conviction"
+      ],
+      "procedure": [
+        "Every proposal card exposes compute, storage, time, love, truth, and conviction deltas.",
+        "Negative deltas are costs; positive deltas are recovery or gained pressure.",
+        "Resources are playtest pressure only and do not mutate node repos, datasets, or services."
+      ],
+      "acceptance": "Every sample playtest choice exposes all six resource deltas."
+    },
+    {
+      "id": "card_play",
+      "label": "Card Play",
+      "sourceRule": "Three or more Hapa cards can merge into a build-recipe proposal when source-card provenance, resource costs, and node-role fit are present.",
+      "procedure": [
+        "A player selects a generated Hapa Ship Card, proposal card, or crew duty card.",
+        "The card must link to source cards, node ids, or duty ids.",
+        "A card can preview a match outcome, build proposal, or crew duty effect.",
+        "Promotion or persistent mutation remains outside card play unless a separate authority operation runs."
+      ],
+      "acceptance": "The sample loop uses current generated ship/proposal cards without inventing missing deck data."
+    },
+    {
+      "id": "ship_duty_effects",
+      "label": "Ship Duty Effects",
+      "sourceDutyCards": 35,
+      "procedure": [
+        "Crew duty cards can add visual telemetry, repair, scan, archive, forge, or review effects.",
+        "Visual duty cards may affect match pressure and replay logs.",
+        "They do not execute cron jobs, automations, services, or repository mutations."
+      ],
+      "acceptance": "Crew duty effects point at generated scheduler/replay data and keep execution authority disabled."
+    },
+    {
+      "id": "artifact_pressure",
+      "label": "Artifact Pressure",
+      "sourceRule": "Stations and node ships can spend Truth, Time, and Conviction during orbit windows to propose an artifact interpretation or control claim.",
+      "procedure": [
+        "Artifact pressure accumulates from proposal cards and duty outcomes.",
+        "Pressure can open claim windows or interpretation prompts.",
+        "Artifact ownership remains unresolved until explicit canon review/promotion."
+      ],
+      "acceptance": "The sample loop changes artifact pressure but keeps artifact owner null."
+    },
+    {
+      "id": "pause_review_feedback",
+      "label": "Pause, Review, And Feedback",
+      "sourceRule": "Match proposals can become tracked work. Any asset-producing path must reference build-promotion-protocol-e70f229645f13e67, exact human confirmation, and a dry-run command envelope.",
+      "procedure": [
+        "Every committed playtest action ends in a review-paused state.",
+        "Feedback can become Overwatch tasks, ship/card generation hints, or rule-tuning notes.",
+        "Review Gate or authority operation evidence is required before any canon, dataset, prefab, scene, or generated-asset promotion."
+      ],
+      "acceptance": "The generated feedback hooks include board-task and ship/card rule outputs."
+    }
+  ],
+  "resources": [
+    {
+      "id": "compute",
+      "label": "Compute",
+      "pressureUse": "Powers build recipes, analysis actions, and high-output node duties."
+    },
+    {
+      "id": "storage",
+      "label": "Storage",
+      "pressureUse": "Holds lore, datasets, generated media, saved proposals, and artifact fragments."
+    },
+    {
+      "id": "time",
+      "label": "Time",
+      "pressureUse": "Controls orbit windows, time-dilation costs, and when artifact claim phases resolve."
+    },
+    {
+      "id": "love",
+      "label": "Love",
+      "pressureUse": "Stabilizes crew morale, repairs trust, and improves collaborative proposals."
+    },
+    {
+      "id": "truth",
+      "label": "Truth",
+      "pressureUse": "Gates claims, detects false proposals, and improves artifact interpretation."
+    },
+    {
+      "id": "conviction",
+      "label": "Conviction",
+      "pressureUse": "Commits a proposal into the Overwatch queue after review boundaries are explicit."
+    }
+  ],
+  "playtestChoices": [
+    {
+      "id": "proposal_artifact_truth_scan_001",
+      "round": 1,
+      "title": "Telemetry truth scan of the alien artifact",
+      "kind": "artifact_claim",
+      "sourceCards": [
+        {
+          "cardId": "hapa-ship-card-hapa-telemetry-node",
+          "nodeId": "hapa-telemetry-node",
+          "label": "hapa-telemetry-node",
+          "rarity": "Rare",
+          "shipClass": "AWACS Telemetry Picket",
+          "stats": {
+            "energy": 5,
+            "armor": 7,
+            "sensors": 10,
+            "cargo": 8,
+            "crewCapacity": 4,
+            "complexity": 4
+          },
+          "repoSignals": {
+            "fileCount": 35,
+            "dependencyCount": 0,
+            "roomCount": 4,
+            "dutyCount": 4
+          }
+        },
+        {
+          "cardId": "hapa-ship-card-hapa-janus-world-node",
+          "nodeId": "hapa-janus-world-node",
+          "label": "hapa-janus-world-node",
+          "rarity": "Epic",
+          "shipClass": "World Truth Kernel",
+          "stats": {
+            "energy": 7,
+            "armor": 9,
+            "sensors": 10,
+            "cargo": 8,
+            "crewCapacity": 6,
+            "complexity": 7
+          },
+          "repoSignals": {
+            "fileCount": 24,
+            "dependencyCount": 0,
+            "roomCount": 4,
+            "dutyCount": 4
+          }
+        }
+      ],
+      "resourceDelta": {
+        "compute": -2,
+        "storage": -1,
+        "time": -3,
+        "love": -1,
+        "truth": -5,
+        "conviction": -2
+      },
+      "artifactPressureDelta": 4,
+      "orbitPhaseDeltaDegrees": 14,
+      "previewOrbitPhaseDegrees": 78.29,
+      "allowedCardPlay": "proposal_card",
+      "resultLanguage": "match_pressure_only",
+      "boardFeedback": {
+        "mayCreateProposalTask": true,
+        "taskTemplateId": null,
+        "reviewRequiredBeforeCanonOutcome": true
+      },
+      "safety": {
+        "canonArtifactOwnershipMutation": false,
+        "canonFleetMutation": false,
+        "winLossAuthority": false
+      }
+    },
+    {
+      "id": "proposal_card_merge_recipe_review_001",
+      "round": 2,
+      "title": "Merge validated ship cards into a review-only build proposal",
+      "kind": "card_merge",
+      "sourceCards": [
+        {
+          "cardId": "hapa-ship-card-hapa-telemetry-node",
+          "nodeId": "hapa-telemetry-node",
+          "label": "hapa-telemetry-node",
+          "rarity": "Rare",
+          "shipClass": "AWACS Telemetry Picket",
+          "stats": {
+            "energy": 5,
+            "armor": 7,
+            "sensors": 10,
+            "cargo": 8,
+            "crewCapacity": 4,
+            "complexity": 4
+          },
+          "repoSignals": {
+            "fileCount": 35,
+            "dependencyCount": 0,
+            "roomCount": 4,
+            "dutyCount": 4
+          }
+        },
+        {
+          "cardId": "hapa-ship-card-hapa-worldbuilding-wiki",
+          "nodeId": "hapa-worldbuilding-wiki",
+          "label": "Hapa Worldbuilding Wiki",
+          "rarity": "Legendary",
+          "shipClass": "Canon Archive Ark",
+          "stats": {
+            "energy": 6,
+            "armor": 10,
+            "sensors": 10,
+            "cargo": 10,
+            "crewCapacity": 7,
+            "complexity": 6
+          },
+          "repoSignals": {
+            "fileCount": 247575,
+            "dependencyCount": 0,
+            "roomCount": 4,
+            "dutyCount": 4
+          }
+        }
+      ],
+      "resourceDelta": {
+        "compute": -4,
+        "storage": -2,
+        "time": -2,
+        "love": -1,
+        "truth": -4,
+        "conviction": -3
+      },
+      "artifactPressureDelta": 6,
+      "orbitPhaseDeltaDegrees": 20,
+      "previewOrbitPhaseDegrees": 84.29,
+      "allowedCardPlay": "proposal_card",
+      "resultLanguage": "match_pressure_only",
+      "boardFeedback": {
+        "mayCreateProposalTask": true,
+        "taskTemplateId": null,
+        "reviewRequiredBeforeCanonOutcome": true
+      },
+      "safety": {
+        "canonArtifactOwnershipMutation": false,
+        "canonFleetMutation": false,
+        "winLossAuthority": false
+      }
+    },
+    {
+      "id": "proposal_orbit_resource_dashboard_001",
+      "round": 3,
+      "title": "Orbit resource dashboard for second-screen strategy view",
+      "kind": "resource_dashboard",
+      "sourceCards": [
+        {
+          "cardId": "hapa-ship-card-hapa-janus-world-node",
+          "nodeId": "hapa-janus-world-node",
+          "label": "hapa-janus-world-node",
+          "rarity": "Epic",
+          "shipClass": "World Truth Kernel",
+          "stats": {
+            "energy": 7,
+            "armor": 9,
+            "sensors": 10,
+            "cargo": 8,
+            "crewCapacity": 6,
+            "complexity": 7
+          },
+          "repoSignals": {
+            "fileCount": 24,
+            "dependencyCount": 0,
+            "roomCount": 4,
+            "dutyCount": 4
+          }
+        },
+        {
+          "cardId": "hapa-ship-card-hapa-telemetry-node",
+          "nodeId": "hapa-telemetry-node",
+          "label": "hapa-telemetry-node",
+          "rarity": "Rare",
+          "shipClass": "AWACS Telemetry Picket",
+          "stats": {
+            "energy": 5,
+            "armor": 7,
+            "sensors": 10,
+            "cargo": 8,
+            "crewCapacity": 4,
+            "complexity": 4
+          },
+          "repoSignals": {
+            "fileCount": 35,
+            "dependencyCount": 0,
+            "roomCount": 4,
+            "dutyCount": 4
+          }
+        }
+      ],
+      "resourceDelta": {
+        "compute": -1,
+        "storage": -1,
+        "time": -2,
+        "love": -2,
+        "truth": -3,
+        "conviction": -1
+      },
+      "artifactPressureDelta": 4,
+      "orbitPhaseDeltaDegrees": 22,
+      "previewOrbitPhaseDegrees": 86.29,
+      "allowedCardPlay": "proposal_card",
+      "resultLanguage": "match_pressure_only",
+      "boardFeedback": {
+        "mayCreateProposalTask": true,
+        "taskTemplateId": null,
+        "reviewRequiredBeforeCanonOutcome": true
+      },
+      "safety": {
+        "canonArtifactOwnershipMutation": false,
+        "canonFleetMutation": false,
+        "winLossAuthority": false
+      }
+    }
+  ],
+  "sampleSession": {
+    "id": "operator-alpha-three-round-artifact-pressure-session",
+    "setup": [
+      "Start with the current generated orbit phase.",
+      "Reveal the three current proposal choices from playable match loop v3.",
+      "Each round commits one proposal choice, resolves feedback, advances orbit, and pauses for review."
+    ],
+    "rounds": [
+      {
+        "round": 1,
+        "choiceId": "proposal_artifact_truth_scan_001",
+        "verb": "PlayProposalCard",
+        "resourceDelta": {
+          "compute": -2,
+          "storage": -1,
+          "time": -3,
+          "love": -1,
+          "truth": -5,
+          "conviction": -2
+        },
+        "artifactPressureDelta": 4,
+        "orbitPhaseDeltaDegrees": 14,
+        "pauseState": "review_required_before_canon_or_persistent_mutation"
+      },
+      {
+        "round": 2,
+        "choiceId": "proposal_card_merge_recipe_review_001",
+        "verb": "PlayProposalCard",
+        "resourceDelta": {
+          "compute": -4,
+          "storage": -2,
+          "time": -2,
+          "love": -1,
+          "truth": -4,
+          "conviction": -3
+        },
+        "artifactPressureDelta": 6,
+        "orbitPhaseDeltaDegrees": 20,
+        "pauseState": "review_required_before_canon_or_persistent_mutation"
+      },
+      {
+        "round": 3,
+        "choiceId": "proposal_orbit_resource_dashboard_001",
+        "verb": "PlayProposalCard",
+        "resourceDelta": {
+          "compute": -1,
+          "storage": -1,
+          "time": -2,
+          "love": -2,
+          "truth": -3,
+          "conviction": -1
+        },
+        "artifactPressureDelta": 4,
+        "orbitPhaseDeltaDegrees": 22,
+        "pauseState": "review_required_before_canon_or_persistent_mutation"
+      }
+    ],
+    "endState": {
+      "canonArtifactOwner": null,
+      "winLossDeclared": false,
+      "outputs": [
+        "review prompts",
+        "board task templates",
+        "ship/card tuning hooks"
+      ]
+    }
+  },
+  "feedbackHooks": [
+    {
+      "id": "board_task_feedback",
+      "target": "Overwatch board",
+      "trigger": "pause_review_feedback",
+      "output": "proposal task, follow-up card, or rule-tuning card",
+      "mutation": "append-only board event when explicitly submitted"
+    },
+    {
+      "id": "ship_card_generation_feedback",
+      "target": "Hapa Ship Cards",
+      "trigger": "card_play or artifact_pressure",
+      "output": "stat/rule/card balance notes for future generator pass",
+      "mutation": "generated proposal artifact only"
+    },
+    {
+      "id": "orbit_clock_feedback",
+      "target": "Orbit/Epic clock",
+      "trigger": "turn_orbit_progression",
+      "output": "phase delta, review drag, pressure arc",
+      "mutation": "runtime/generated projection only"
+    },
+    {
+      "id": "crew_duty_feedback",
+      "target": "Crew duty scheduler",
+      "trigger": "ship_duty_effects",
+      "output": "visual replay intent and future duty-card tuning note",
+      "mutation": "no job, automation, or service execution"
+    }
+  ],
+  "acceptance": {
+    "definesTurnOrbitProgression": true,
+    "definesResourcePressure": true,
+    "definesCardPlay": true,
+    "definesShipDutyEffects": true,
+    "definesArtifactPressure": true,
+    "definesPauseReviewConditions": true,
+    "playableWithCurrentGeneratedCards": true,
+    "playtestFeedsBackToBoardAndShipRules": true,
+    "finalCanonOwnershipNotClaimed": true,
+    "blockingFailures": []
+  },
+  "safety": {
+    "proposalOnly": true,
+    "canonArtifactOwnershipMutation": false,
+    "canonFleetMutation": false,
+    "winLossAuthority": false,
+    "reviewAutoAcceptance": false,
+    "credentialFilesRead": 0,
+    "authorizationHeadersSent": 0,
+    "liveServiceCallsMade": 0,
+    "datasetWritesMade": 0,
+    "prefabWritesMade": 0,
+    "persistentSceneWritesMade": 0,
+    "canonPromotionsMade": 0,
+    "generatedAssetPromotionsMade": 0,
+    "destructiveCleanup": false,
+    "paidExternalActions": false,
+    "rawCredentialValuesEmitted": 0
+  },
+  "rulesHash": "ae96a888cb655bc9"
+}

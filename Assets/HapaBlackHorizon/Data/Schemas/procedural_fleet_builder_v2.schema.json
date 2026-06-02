@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hapa.local/schemas/black-horizon/procedural_fleet_builder_v2.schema.json",
+  "title": "Hapa Black Horizon Procedural Fleet Builder V2",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "builderId",
+    "safety",
+    "summary",
+    "templateSchema",
+    "archetypes",
+    "generatedVariants",
+    "invalidControls"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.procedural_fleet_builder.v0.2"
+    },
+    "generatedAt": {
+      "type": "string"
+    },
+    "builderId": {
+      "type": "string"
+    },
+    "safety": {
+      "type": "object",
+      "required": [
+        "prefabWritesEnabled",
+        "persistentSceneMutationEnabled",
+        "repositoryMutationEnabled",
+        "serviceExecutionEnabled",
+        "credentialAccessEnabled",
+        "generatedAssetPromotionEnabled",
+        "nonPersistentPreviewOnly"
+      ],
+      "properties": {
+        "prefabWritesEnabled": {
+          "const": false
+        },
+        "persistentSceneMutationEnabled": {
+          "const": false
+        },
+        "repositoryMutationEnabled": {
+          "const": false
+        },
+        "serviceExecutionEnabled": {
+          "const": false
+        },
+        "credentialAccessEnabled": {
+          "const": false
+        },
+        "generatedAssetPromotionEnabled": {
+          "const": false
+        },
+        "nonPersistentPreviewOnly": {
+          "const": true
+        }
+      }
+    },
+    "summary": {
+      "type": "object",
+      "required": [
+        "templateCount",
+        "generatedVariantCount",
+        "invalidControlCount",
+        "promotionEnabled",
+        "dryRunOnly"
+      ],
+      "properties": {
+        "templateCount": {
+          "type": "integer",
+          "minimum": 4
+        },
+        "generatedVariantCount": {
+          "type": "integer",
+          "minimum": 3
+        },
+        "invalidControlCount": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "promotionEnabled": {
+          "const": false
+        },
+        "dryRunOnly": {
+          "const": true
+        }
+      }
+    },
+    "templateSchema": {
+      "type": "object"
+    },
+    "archetypes": {
+      "type": "array",
+      "minItems": 4
+    },
+    "generatedVariants": {
+      "type": "array",
+      "minItems": 3
+    },
+    "invalidControls": {
+      "type": "array",
+      "minItems": 1
+    }
+  }
+}

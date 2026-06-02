@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.phase3b.fleet_scale_questkeeper_slice.v0.1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "sliceId",
+    "truthStatus",
+    "summary",
+    "nextSlice",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.phase3b.fleet_scale_questkeeper_slice.v0.1"
+    },
+    "generatedAt": {
+      "type": "string"
+    },
+    "sliceId": {
+      "const": "phase3b-fleet-scale-questkeeper-slice"
+    },
+    "truthStatus": {
+      "const": "generated_proposal"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "currentCoreFleet": {
+      "type": "array"
+    },
+    "nextSlice": {
+      "type": "array"
+    },
+    "futurePoolPreview": {
+      "type": "array"
+    },
+    "squadrons": {
+      "type": "array"
+    },
+    "activationPlan": {
+      "type": "array"
+    },
+    "safety": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

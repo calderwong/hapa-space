@@ -1,0 +1,1331 @@
+{
+  "schemaVersion": "hapa.black_horizon.phase6_review_burn_down_evidence_pack.v0.1",
+  "generatedAt": "2026-06-01T09:34:50Z",
+  "taskId": "phase6-review-burn-down-evidence-pack",
+  "phase": "Phase 6",
+  "phaseName": "Release Candidate Flight",
+  "truthStatus": "generated_review_burn_down_pack",
+  "sourceReports": {
+    "phase6Architecture": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE6_ARCHITECTURE_PASS_AND_BACKLOG_REFILL_2026-06-01.md",
+    "rcCutline": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase6_release_candidate_cutline.json",
+    "demoScript": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase6_human_demo_flight_script.json",
+    "operatorTelemetry": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/operator_telemetry_dashboard_v1.json",
+    "dataHub": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/unity_generated_data_hub.json",
+    "humanAuthorizationGrant": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
+    "overwatchEventLog": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson"
+  },
+  "summary": {
+    "boardEventCount": 1091,
+    "taskCount": 140,
+    "doneCount": 83,
+    "reviewCount": 44,
+    "readyCount": 1,
+    "backlogCount": 8,
+    "blockedCount": 3,
+    "reviewCardCount": 44,
+    "groupCount": 5,
+    "acceptCandidateCount": 10,
+    "visualSpotCheckCount": 12,
+    "promotionCandidateCount": 13,
+    "deferCandidateCount": 9,
+    "blockerWatchlistCount": 3,
+    "physicalPhoneBlockedCount": 3,
+    "missingEvidenceCount": 0,
+    "blockingFailureCount": 0,
+    "reviewDecisionsExecuted": 0,
+    "rcClaimCount": 8,
+    "demoBeatCount": 10,
+    "telemetryReviewTasks": 44,
+    "dataHubArtifacts": 69
+  },
+  "boardSnapshot": {
+    "columns": {
+      "backlog": 8,
+      "blocked": 3,
+      "done": 83,
+      "in_progress": 1,
+      "ready": 1,
+      "review": 44
+    },
+    "phase6Ready": [
+      "phase6-source-roadmap-extract-closeout"
+    ],
+    "phase6Backlog": [
+      "phase6-canon-match-playtest-session",
+      "phase6-demo-scene-polish-pass",
+      "phase6-generated-data-release-manifest",
+      "phase6-human-handoff-wiki-index",
+      "phase6-operator-demo-recording-pack",
+      "phase6-risk-register-and-rollback-pack",
+      "phase6-unity-play-mode-proof-refresh"
+    ],
+    "reviewByPhase": {
+      "Legacy": 3,
+      "Phase 4": 11,
+      "Phase 4B": 12,
+      "Phase 5": 16,
+      "Phase 6": 2
+    },
+    "recommendedActions": {
+      "accept": 22,
+      "defer": 12,
+      "promote": 13
+    }
+  },
+  "reviewGroups": [
+    {
+      "id": "accept_candidates",
+      "label": "Accept Candidates",
+      "recommendedAction": "accept",
+      "decisionType": "Review Gate",
+      "rationale": "Cards with current evidence that can plausibly move to done after a human skims representative proof.",
+      "cardCount": 10,
+      "cards": [
+        {
+          "id": "hapa-black-horizon-mvp-docs-manifest-gaps",
+          "title": "Close documentation, manifest, and command gaps",
+          "phase": "Legacy",
+          "owner": "Blue",
+          "priority": "P0",
+          "lane": "Docs / Roadmap",
+          "risk": "medium",
+          "recommendedReviewGateAction": "accept",
+          "recommendationNote": "Accept candidate after a short evidence skim; no automatic Review Gate decision is executed here.",
+          "suggestedFollowupTitle": null,
+          "evidenceLinks": [
+            {
+              "label": "HAPA_SPACE_DOCS_MANIFEST_GAPS_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HAPA_SPACE_DOCS_MANIFEST_GAPS_REPORT.md",
+              "exists": true,
+              "sha256": "cb41ca84edbe6a6e1c5e45da09b8c5a1053e59a4744d9c19721c9d8161ab2848"
+            },
+            {
+              "label": "phase5_hapa_space_feature_parity_matrix.json",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_hapa_space_feature_parity_matrix.json",
+              "exists": true,
+              "sha256": "ce6d8a910181d167147d222c8ad54e58ce21867c95b1262928d1094d4365494b"
+            }
+          ]
+        },
+        {
+          "id": "hapa-black-horizon-mvp-runtime-test-audit",
+          "title": "Define runtime and test surface",
+          "phase": "Legacy",
+          "owner": "Green",
+          "priority": "P0",
+          "lane": "Docs / Roadmap",
+          "risk": "medium",
+          "recommendedReviewGateAction": "accept",
+          "recommendationNote": "Accept candidate after a short evidence skim; no automatic Review Gate decision is executed here.",
+          "suggestedFollowupTitle": null,
+          "evidenceLinks": [
+            {
+              "label": "HAPA_SPACE_RUNTIME_TEST_AUDIT_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HAPA_SPACE_RUNTIME_TEST_AUDIT_REPORT.md",
+              "exists": true,
+              "sha256": "58c53b9f7ef9522c1302777f49f839a1fc95e3c653b529b216d6f16786b5f23c"
+            },
+            {
+              "label": "phase5_first_party_unity_tests.json",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_first_party_unity_tests.json",
+              "exists": true,
+              "sha256": "a2fcc4494beb245d902ea24fdde1e50502acdf23d548559843926db7d6f53cd2"
+            }
+          ]
+        },
+        {
+          "id": "phase5-review-to-release-candidate-burn-down",
+          "title": "Phase 5 review to release-candidate burn-down",
+          "phase": "Phase 5",
+          "owner": "Overwatch",
+          "priority": "P0",
+          "lane": "Release",
+          "risk": "medium",
+          "recommendedReviewGateAction": "accept",
+          "recommendationNote": "Accept candidate after a short evidence skim; no automatic Review Gate decision is executed here.",
+          "suggestedFollowupTitle": null,
+          "evidenceLinks": [
+            {
+              "label": "PHASE5_REVIEW_TO_RELEASE_CANDIDATE_BURN_DOWN_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE5_REVIEW_TO_RELEASE_CANDIDATE_BURN_DOWN_REPORT.md",
+              "exists": true,
+              "sha256": "c42a5ad01a05c48f17dada2cdb2b74ca909a18270bd25fbc092c5f22065ab1b5"
+            },
+            {
+              "label": "phase5_review_to_release_candidate_burn_down.json",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_review_to_release_candidate_burn_down.json",
+              "exists": true,
+              "sha256": "1f1e072f2dfabb7def7dabfea88c5008d7a3c51597a6433d090e6272bd0f26ef"
+            }
+          ]
+        },
+        {
+          "id": "phase5-gap-hapa-space-feature-parity-matrix",
+          "title": "Phase 5 gap: Hapa Space feature parity matrix",
+          "phase": "Phase 5",
+          "owner": "Overwatch",
+          "priority": "P1",
+          "lane": "Product Standards",
+          "risk": "low",
+          "recommendedReviewGateAction": "accept",
+          "recommendationNote": "Accept candidate after a short evidence skim; no automatic Review Gate decision is executed here.",
+          "suggestedFollowupTitle": null,
+          "evidenceLinks": [
+            {
+              "label": "PHASE5_HAPA_SPACE_FEATURE_PARITY_MATRIX_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE5_HAPA_SPACE_FEATURE_PARITY_MATRIX_REPORT.md",
+              "exists": true,
+              "sha256": "fe62065a1bf9048ed1f6b3c1b122f73017e02f94da2e6e06f72b3e513120530a"
+            },
+            {
+              "label": "phase5_hapa_space_feature_parity_matrix.json",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_hapa_space_feature_parity_matrix.json",
+              "exists": true,
+              "sha256": "ce6d8a910181d167147d222c8ad54e58ce21867c95b1262928d1094d4365494b"
+            }
+          ]
+        },
+        {
+          "id": "phase5-fleet-scale-source-inventory",
+          "title": "Phase 5 fleet scale source inventory",
+          "phase": "Phase 5",
+          "owner": "Blue",
+          "priority": "P2",
+          "lane": "Fleet Scale",
+          "risk": "low",
+          "recommendedReviewGateAction": "accept",
+          "recommendationNote": "Accept candidate after a short evidence skim; no automatic Review Gate decision is executed here.",
+          "suggestedFollowupTitle": "Select next fleet expansion slice from source inventory",
+          "evidenceLinks": [
+            {
+              "label": "PHASE5_FLEET_SCALE_SOURCE_INVENTORY_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE5_FLEET_SCALE_SOURCE_INVENTORY_REPORT.md",
+              "exists": true,
+              "sha256": "cb3bce597ee3165e5262d17b62c8755b1a4785b6df11225285e718385ed8603d"
+            },
+            {
+              "label": "phase5_fleet_scale_source_inventory.json",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_fleet_scale_source_inventory.json",
+              "exists": true,
+              "sha256": "a1c8764fbe2b7f2feeb44db68201b1094a8f041d8e00ee53762b6cf1b777e1f7"
+            }
+          ]
+        },
+        {
+          "id": "phase5-gap-direct-api-parity-map",
+          "title": "Phase 5 gap: direct API parity map",
+          "phase": "Phase 5",
+          "owner": "Blue",
+          "priority": "P2",
+          "lane": "Product Standards",
+          "risk": "low",
+          "recommendedReviewGateAction": "accept",
+          "recommendationNote": "Accept candidate after a short evidence skim; no automatic Review Gate decision is executed here.",
+          "suggestedFollowupTitle": null,
+          "evidenceLinks": [
+            {
+              "label": "PHASE5_DIRECT_API_PARITY_MAP_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE5_DIRECT_API_PARITY_MAP_REPORT.md",
+              "exists": true,
+              "sha256": "bc613b41657fd5ab515c6468ab34200730ab348d4405f3fa6bdfb4d67ed7399c"
+            },
+            {
+              "label": "phase5_direct_api_parity_map.json",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_direct_api_parity_map.json",
+              "exists": true,
+              "sha256": "a8e5e8e75b69082cf0a6bdc5b31a39e6280ec9fbc5acbfd41e8d54f61f47bbab"
+            }
+          ]
+        },
+        {
+          "id": "phase5-gap-one-command-operator-launch",
+          "title": "Phase 5 gap: one-command operator launch",
+          "phase": "Phase 5",
+          "owner": "Green",
+          "priority": "P2",
+          "lane": "Product Standards",
+          "risk": "low",
+          "recommendedReviewGateAction": "accept",
+          "recommendationNote": "Accept candidate after a short evidence skim; no automatic Review Gate decision is executed here.",
+          "suggestedFollowupTitle": null,
+          "evidenceLinks": [
+            {
+              "label": "PHASE5_ONE_COMMAND_OPERATOR_LAUNCH_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE5_ONE_COMMAND_OPERATOR_LAUNCH_REPORT.md",
+              "exists": true,
+              "sha256": "fec403036dbf6d2a9b28a9ee6f67451a10dc5cfbf64583e9cdf44cf29a87cf98"
+            },
+            {
+              "label": "phase5_one_command_operator_launch.json",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_one_command_operator_launch.json",
+              "exists": true,
+              "sha256": "087e6ddb4770049b9cc69c33878373ac962efe081596a5ba960e067d6ef89f13"
+            }
+          ]
+        },
+        {
+          "id": "phase5-stack-parity-product-audit",
+          "title": "Phase 5 stack parity product audit",
+          "phase": "Phase 5",
+          "owner": "Overwatch",
+          "priority": "P2",
+          "lane": "Product Standards",
+          "risk": "low",
+          "recommendedReviewGateAction": "accept",
+          "recommendationNote": "Accept candidate after a short evidence skim; no automatic Review Gate decision is executed here.",
+          "suggestedFollowupTitle": null,
+          "evidenceLinks": [
+            {
+              "label": "PHASE5_STACK_PARITY_PRODUCT_AUDIT_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE5_STACK_PARITY_PRODUCT_AUDIT_REPORT.md",
+              "exists": true,
+              "sha256": "905c85868e66db4eeb3fa56504d77c97057f35c925cdd6855065a195a7e0a98a"
+            },
+            {
+              "label": "phase5_stack_parity_product_audit.json",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_stack_parity_product_audit.json",
+              "exists": true,
+              "sha256": "dd30dd2bc23b63e210a09fcdf7c020a5b808e7c356aae58846745e7d445fac34"
+            }
+          ]
+        },
+        {
+          "id": "phase6-human-demo-flight-script",
+          "title": "Phase 6 human demo flight script",
+          "phase": "Phase 6",
+          "owner": "Green",
+          "priority": "P0",
+          "lane": "Phase 6 / Demo Flight",
+          "risk": "medium",
+          "recommendedReviewGateAction": "accept",
+          "recommendationNote": "Accept candidate after a short evidence skim; no automatic Review Gate decision is executed here.",
+          "suggestedFollowupTitle": null,
+          "evidenceLinks": [
+            {
+              "label": "PHASE6_HUMAN_DEMO_FLIGHT_SCRIPT_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE6_HUMAN_DEMO_FLIGHT_SCRIPT_REPORT.md",
+              "exists": true,
+              "sha256": "f765a8d52ff7592d6f552d568ace2794a9ccdf246991e8d9dc777acedabfa2ea"
+            },
+            {
+              "label": "phase6_human_demo_flight_script.json",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase6_human_demo_flight_script.json",
+              "exists": true,
+              "sha256": "95e5feb75eb809fbe827b68104fa74ee88982d055221c042a8c9a236f376f51e"
+            }
+          ]
+        },
+        {
+          "id": "phase6-release-candidate-cutline",
+          "title": "Phase 6 release-candidate cutline",
+          "phase": "Phase 6",
+          "owner": "Overwatch",
+          "priority": "P0",
+          "lane": "Phase 6 / Release Candidate",
+          "risk": "medium",
+          "recommendedReviewGateAction": "accept",
+          "recommendationNote": "Accept candidate after a short evidence skim; no automatic Review Gate decision is executed here.",
+          "suggestedFollowupTitle": null,
+          "evidenceLinks": [
+            {
+              "label": "PHASE6_RELEASE_CANDIDATE_CUTLINE_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE6_RELEASE_CANDIDATE_CUTLINE_REPORT.md",
+              "exists": true,
+              "sha256": "2b46ff7751151fe1267d1ada08e5fdd6e333bc6ddb4c6b9c9ba1257612adadba"
+            },
+            {
+              "label": "phase6_release_candidate_cutline.json",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase6_release_candidate_cutline.json",
+              "exists": true,
+              "sha256": "87037ad109dfabfeddf9362f7d7397e8f25308e46307d26555c3e3ff393a8705"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "visual_spot_check",
+      "label": "Visual Spot-Check Before Accept",
+      "recommendedAction": "accept",
+      "decisionType": "Review Gate after live or screenshot spot-check",
+      "rationale": "Cards that should be accepted only if the RC demo route still looks readable in Unity or browser surfaces.",
+      "cardCount": 12,
+      "cards": [
+        {
+          "id": "phase4-operator-demo-capture-v1",
+          "title": "Phase 4 operator demo capture v1",
+          "phase": "Phase 4",
+          "owner": "Green",
+          "priority": "P0",
+          "lane": "Demo",
+          "risk": "medium",
+          "recommendedReviewGateAction": "accept",
+          "recommendationNote": "Accept if the RC demo route still shows readable visuals; revise if fresh Unity/phone proof regresses.",
+          "suggestedFollowupTitle": null,
+          "evidenceLinks": [
+            {
+              "label": "PHASE4_OPERATOR_DEMO_CAPTURE_V1_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4_OPERATOR_DEMO_CAPTURE_V1_REPORT.md",
+              "exists": true,
+              "sha256": "1a29f4907fb0c38baa18764f255407aa207e759519d979f061b9ff149cde8095"
+            },
+            {
+              "label": "phase4_operator_demo_capture_v1.json",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4_operator_demo_capture_v1.json",
+              "exists": true,
+              "sha256": "b171d63123c7d37382d6bfdf3618cd67c90c7f34a11ccd9569a6d19e4757ddd5"
+            }
+          ]
+        },
+        {
+          "id": "phase4-unity-datahub-operator-hud",
+          "title": "Phase 4 Unity datahub operator HUD",
+          "phase": "Phase 4",
+          "owner": "Red",
+          "priority": "P0",
+          "lane": "Unity",
+          "risk": "medium",
+          "recommendedReviewGateAction": "accept",
+          "recommendationNote": "Accept if the RC demo route still shows readable visuals; revise if fresh Unity/phone proof regresses.",
+          "suggestedFollowupTitle": null,
+          "evidenceLinks": [
+            {
+              "label": "PHASE4_UNITY_DATAHUB_OPERATOR_HUD_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4_UNITY_DATAHUB_OPERATOR_HUD_REPORT.md",
+              "exists": true,
+              "sha256": "84fcb6819195f26c18ee01e4603a4ee75b8ee0cf34ffbda14be599f58743c32b"
+            }
+          ]
+        },
+        {
+          "id": "phase4-agent-crew-duty-replay-ui",
+          "title": "Phase 4 agent crew duty replay UI",
+          "phase": "Phase 4",
+          "owner": "Red",
+          "priority": "P1",
+          "lane": "Crew",
+          "risk": "medium",
+          "recommendedReviewGateAction": "accept",
+          "recommendationNote": "Accept if the RC demo route still shows readable visuals; revise if fresh Unity/phone proof regresses.",
+          "suggestedFollowupTitle": null,
+          "evidenceLinks": [
+            {
+              "label": "PHASE4_AGENT_CREW_DUTY_REPLAY_UI_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4_AGENT_CREW_DUTY_REPLAY_UI_REPORT.md",
+              "exists": true,
+              "sha256": "d40d86e5c9c7eb392ace9780b91393841f2f749c154c70bb69844b790c736845"
+            },
+            {
+              "label": "phase4_agent_crew_duty_replay_ui.json",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4_agent_crew_duty_replay_ui.json",
+              "exists": true,
+              "sha256": "dc1fe79f8e043a2489b7642d3c473f68a5ec9cea38903418cc2fef4aa50636f5"
+            }
+          ]
+        },
+        {
+          "id": "phase4-playable-match-loop-v3-in-unity",
+          "title": "Phase 4 playable match loop v3 in Unity",
+          "phase": "Phase 4",
+          "owner": "Green",
+          "priority": "P1",
+          "lane": "Match",
+          "risk": "medium",
+          "recommendedReviewGateAction": "accept",
+          "recommendationNote": "Accept if the RC demo route still shows readable visuals; revise if fresh Unity/phone proof regresses.",
+          "suggestedFollowupTitle": null,
+          "evidenceLinks": [
+            {
+              "label": "PHASE4_PLAYABLE_MATCH_LOOP_V3_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4_PLAYABLE_MATCH_LOOP_V3_REPORT.md",
+              "exists": true,
+              "sha256": "6321ed5e769465922f67bb2c5df6aef96ba679fba038411dc9d8d558bb93ad32"
+            },
+            {
+              "label": "phase4_playable_match_loop_v3.json",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4_playable_match_loop_v3.json",
+              "exists": true,
+              "sha256": "e84a260ff936942fcc60c3937684165d1a357203ca8c5c368cab3578bf9a4a0b"
+            }
+          ]
+        },
+        {
+          "id": "phase4-ship-interior-navigation-polish",
+          "title": "Phase 4 ship interior navigation polish",
+          "phase": "Phase 4",
+          "owner": "Red",
+          "priority": "P1",
+          "lane": "Unity",
+          "risk": "medium",
+          "recommendedReviewGateAction": "accept",
+          "recommendationNote": "Accept if the RC demo route still shows readable visuals; revise if fresh Unity/phone proof regresses.",
+          "suggestedFollowupTitle": null,
+          "evidenceLinks": [
+            {
+              "label": "PHASE4_SHIP_INTERIOR_NAVIGATION_POLISH_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4_SHIP_INTERIOR_NAVIGATION_POLISH_REPORT.md",
+              "exists": true,
+              "sha256": "7d2f84d570e5a01b5e08c15dc8c31b2f2874a5fc04ca6a8346288cdf7d4b0624"
+            }
+          ]
+        },
+        {
+          "id": "phase5-playable-operator-alpha-demo-route",
+          "title": "Phase 5 playable Operator Alpha demo route",
+          "phase": "Phase 5",
+          "owner": "Green",
+          "priority": "P0",
+          "lane": "Demo",
+          "risk": "medium",
+          "recommendedReviewGateAction": "accept",
+          "recommendationNote": "Accept if the RC demo route still shows readable visuals; revise if fresh Unity/phone proof regresses.",
+          "suggestedFollowupTitle": null,
+          "evidenceLinks": [
+            {
+              "label": "Overwatch event log",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson",
+              "exists": true,
+              "sha256": "176331d7b2f2ceeeb27a4a3af3c0446c15e587f10a4f2ad410d9f4ff2066d193"
+            }
+          ]
+        },
+        {
+          "id": "phase5-unity-operator-alpha-scene-hardening",
+          "title": "Phase 5 Unity Operator Alpha scene hardening",
+          "phase": "Phase 5",
+          "owner": "Red",
+          "priority": "P0",
+          "lane": "Unity",
+          "risk": "medium",
+          "recommendedReviewGateAction": "accept",
+          "recommendationNote": "Accept if the RC demo route still shows readable visuals; revise if fresh Unity/phone proof regresses.",
+          "suggestedFollowupTitle": null,
+          "evidenceLinks": [
+            {
+              "label": "PHASE5_UNITY_OPERATOR_ALPHA_SCENE_HARDENING_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE5_UNITY_OPERATOR_ALPHA_SCENE_HARDENING_REPORT.md",
+              "exists": true,
+              "sha256": "686c563b19ec1da654ab5a999ef2e900e4f067f4c795d504ec6a1a7602a31096"
+            },
+            {
+              "label": "phase5_unity_operator_alpha_scene_hardening.json",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_unity_operator_alpha_scene_hardening.json",
+              "exists": true,
+              "sha256": "7233894fa6d58c0ef74857da2cc2f52ef821084dbe31a731878dd6215cc5e476"
+            }
+          ]
+        },
+        {
+          "id": "phase5-agent-crew-ops-console-alpha",
+          "title": "Phase 5 agent crew ops console alpha",
+          "phase": "Phase 5",
+          "owner": "Blue",
+          "priority": "P1",
+          "lane": "Agents",
+          "risk": "medium",
+          "recommendedReviewGateAction": "accept",
+          "recommendationNote": "Accept if the RC demo route still shows readable visuals; revise if fresh Unity/phone proof regresses.",
+          "suggestedFollowupTitle": "Connect agent crew ops console to live crew duties",
+          "evidenceLinks": [
+            {
+              "label": "PHASE5_AGENT_CREW_OPS_CONSOLE_ALPHA_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE5_AGENT_CREW_OPS_CONSOLE_ALPHA_REPORT.md",
+              "exists": true,
+              "sha256": "30773b164916724e2e83a6a109cd128f8b8fa9c4b0fa47d211c9546656c27c7c"
+            },
+            {
+              "label": "phase5_agent_crew_ops_console_alpha.json",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_agent_crew_ops_console_alpha.json",
+              "exists": true,
+              "sha256": "be23e4698bed29735ca97c09a2d1cdc860bbd4086bf05b689171b452d641b03d"
+            }
+          ]
+        },
+        {
+          "id": "phase5-content-capture-pipeline-alpha",
+          "title": "Phase 5 content capture pipeline alpha",
+          "phase": "Phase 5",
+          "owner": "Green",
+          "priority": "P1",
+          "lane": "Content",
+          "risk": "medium",
+          "recommendedReviewGateAction": "accept",
+          "recommendationNote": "Accept if the RC demo route still shows readable visuals; revise if fresh Unity/phone proof regresses.",
+          "suggestedFollowupTitle": null,
+          "evidenceLinks": [
+            {
+              "label": "PHASE5_CONTENT_CAPTURE_PIPELINE_ALPHA_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE5_CONTENT_CAPTURE_PIPELINE_ALPHA_REPORT.md",
+              "exists": true,
+              "sha256": "4635e0ff6dd28c47bf7620577c533643ebacb3abf0593cf8f267c6f5d007036a"
+            },
+            {
+              "label": "phase5_content_capture_pipeline_alpha.json",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_content_capture_pipeline_alpha.json",
+              "exists": true,
+              "sha256": "7c240a12cb1c9f4e6ffe0b8e562c794df2ebf4f114d17ef7131e8c22da0310ef"
+            }
+          ]
+        },
+        {
+          "id": "phase5-gap-first-party-unity-test-folder",
+          "title": "Phase 5 gap: first-party Unity tests",
+          "phase": "Phase 5",
+          "owner": "Green",
+          "priority": "P1",
+          "lane": "Product Standards",
+          "risk": "medium",
+          "recommendedReviewGateAction": "accept",
+          "recommendationNote": "Accept if the RC demo route still shows readable visuals; revise if fresh Unity/phone proof regresses.",
+          "suggestedFollowupTitle": null,
+          "evidenceLinks": [
+            {
+              "label": "PHASE5_FIRST_PARTY_UNITY_TESTS_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE5_FIRST_PARTY_UNITY_TESTS_REPORT.md",
+              "exists": true,
+              "sha256": "96deab3731e033364c55f27c2268cde547314193039f7c2c8a0d6da61da7acd1"
+            }
+          ]
+        },
+        {
+          "id": "phase5-gap-unity-docs-viewer-surface",
+          "title": "Phase 5 gap: Unity README/Docs viewer surface",
+          "phase": "Phase 5",
+          "owner": "Red",
+          "priority": "P1",
+          "lane": "Product Standards",
+          "risk": "medium",
+          "recommendedReviewGateAction": "accept",
+          "recommendationNote": "Accept if the RC demo route still shows readable visuals; revise if fresh Unity/phone proof regresses.",
+          "suggestedFollowupTitle": null,
+          "evidenceLinks": [
+            {
+              "label": "PHASE5_UNITY_DOCS_VIEWER_SURFACE_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE5_UNITY_DOCS_VIEWER_SURFACE_REPORT.md",
+              "exists": true,
+              "sha256": "453e6e9b7c52875216d4b992e0959534576900e4971744bb21f2ca07f1d7b47c"
+            },
+            {
+              "label": "phase5_unity_docs_viewer_surface.json",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_unity_docs_viewer_surface.json",
+              "exists": true,
+              "sha256": "0469106b69fa487de294d8492d1e869dd77b938a69bff27d99ca540fdb323525"
+            }
+          ]
+        },
+        {
+          "id": "phase5-ship-card-deck-builder-alpha",
+          "title": "Phase 5 ship card deck builder alpha",
+          "phase": "Phase 5",
+          "owner": "Red",
+          "priority": "P1",
+          "lane": "Builder",
+          "risk": "medium",
+          "recommendedReviewGateAction": "accept",
+          "recommendationNote": "Accept if the RC demo route still shows readable visuals; revise if fresh Unity/phone proof regresses.",
+          "suggestedFollowupTitle": "Turn ship card deck builder alpha into playable deck UX",
+          "evidenceLinks": [
+            {
+              "label": "PHASE5_SHIP_CARD_DECK_BUILDER_ALPHA_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE5_SHIP_CARD_DECK_BUILDER_ALPHA_REPORT.md",
+              "exists": true,
+              "sha256": "7979f532a6e5ec692ee75d2b36cfe8762868924694304f4d585b52eb62ba5f3e"
+            },
+            {
+              "label": "phase5_ship_card_deck_builder_alpha.json",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_ship_card_deck_builder_alpha.json",
+              "exists": true,
+              "sha256": "19b82442d45a67b6486f522375a51f7851341d54cde4d6bc66c3baf80d15ed4b"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "promotion_candidates",
+      "label": "Promotion Candidates",
+      "recommendedAction": "promote",
+      "decisionType": "Review Gate with follow-up title",
+      "rationale": "Cards that are complete as proof but likely deserve a follow-up backlog card if the human wants production/canon/ship-quality work.",
+      "cardCount": 13,
+      "cards": [
+        {
+          "id": "phase4b-authority-operation-ledger",
+          "title": "Phase 4B authority operation ledger",
+          "phase": "Phase 4B",
+          "owner": "Overwatch",
+          "priority": "P0",
+          "lane": "Authority",
+          "risk": "high",
+          "recommendedReviewGateAction": "promote",
+          "recommendationNote": "Promote if the human wants a production/canon follow-up; otherwise accept as proof and leave future scope to P6/P7 backlog.",
+          "suggestedFollowupTitle": "Phase 7 follow-up for Phase 4B authority operation ledger",
+          "evidenceLinks": [
+            {
+              "label": "PHASE4B_AUTHORITY_OPERATION_LEDGER_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4B_AUTHORITY_OPERATION_LEDGER_REPORT.md",
+              "exists": true,
+              "sha256": "f55063fd31ed0d7a388a9976cb1222f050673e700ca8eb2c9c5eb0e2777e193a"
+            },
+            {
+              "label": "phase4b_authority_operation_ledger.json",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_authority_operation_ledger.json",
+              "exists": true,
+              "sha256": "0b9be7496cbfc8b0605a1435e4f5dcfb136edca1515c3814b6110667938dea31"
+            }
+          ]
+        },
+        {
+          "id": "phase4b-live-node-service-call-pilot",
+          "title": "Phase 4B live node service call pilot",
+          "phase": "Phase 4B",
+          "owner": "Blue",
+          "priority": "P0",
+          "lane": "Runtime",
+          "risk": "high",
+          "recommendedReviewGateAction": "promote",
+          "recommendationNote": "Promote if the human wants a production/canon follow-up; otherwise accept as proof and leave future scope to P6/P7 backlog.",
+          "suggestedFollowupTitle": "Phase 7 follow-up for Phase 4B live node service call pilot",
+          "evidenceLinks": [
+            {
+              "label": "PHASE4B_LIVE_NODE_SERVICE_CALL_PILOT_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4B_LIVE_NODE_SERVICE_CALL_PILOT_REPORT.md",
+              "exists": true,
+              "sha256": "c8b9bf4f8f5b08d17349f25357ba7c4e2b0b538d7be27b3cb9ac24ec975aa276"
+            },
+            {
+              "label": "phase4b_live_node_service_call_pilot.json",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_live_node_service_call_pilot.json",
+              "exists": true,
+              "sha256": "60236b1fe35f55c3eb8362e19e8cde11c50f0259c0cad5477ee18f34430b7a61"
+            }
+          ]
+        },
+        {
+          "id": "phase4b-unity-persistence-promotion-pilot",
+          "title": "Phase 4B Unity persistence promotion pilot",
+          "phase": "Phase 4B",
+          "owner": "Red",
+          "priority": "P0",
+          "lane": "Unity",
+          "risk": "high",
+          "recommendedReviewGateAction": "promote",
+          "recommendationNote": "Promote if the human wants a production/canon follow-up; otherwise accept as proof and leave future scope to P6/P7 backlog.",
+          "suggestedFollowupTitle": "Phase 7 follow-up for Phase 4B Unity persistence promotion pilot",
+          "evidenceLinks": [
+            {
+              "label": "PHASE4B_UNITY_PERSISTENCE_PROMOTION_PILOT_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4B_UNITY_PERSISTENCE_PROMOTION_PILOT_REPORT.md",
+              "exists": true,
+              "sha256": "5477763a61b78ddc79bed63dae9547b398a2cad1e762a1aafea9bdd5c4b5160c"
+            },
+            {
+              "label": "phase4b_unity_persistence_promotion_pilot.json",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_unity_persistence_promotion_pilot.json",
+              "exists": true,
+              "sha256": "53ffa1c334f02d688580ce56b443f37ea10e4b2efac0798f62474b9262945587"
+            }
+          ]
+        },
+        {
+          "id": "phase4b-anvil-lance-live-dataset-promotion",
+          "title": "Phase 4B Anvil Lance live dataset promotion",
+          "phase": "Phase 4B",
+          "owner": "Blue",
+          "priority": "P1",
+          "lane": "Cards",
+          "risk": "high",
+          "recommendedReviewGateAction": "promote",
+          "recommendationNote": "Promote if the human wants a production/canon follow-up; otherwise accept as proof and leave future scope to P6/P7 backlog.",
+          "suggestedFollowupTitle": "Phase 7 follow-up for Phase 4B Anvil Lance live dataset promotion",
+          "evidenceLinks": [
+            {
+              "label": "PHASE4B_ANVIL_LANCE_LIVE_DATASET_PROMOTION_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4B_ANVIL_LANCE_LIVE_DATASET_PROMOTION_REPORT.md",
+              "exists": true,
+              "sha256": "eb72c06021c0c195214d95d1c46ba373941bf9993932456b0f220f391e9db471"
+            },
+            {
+              "label": "phase4b_anvil_lance_live_dataset_promotion.json",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_anvil_lance_live_dataset_promotion.json",
+              "exists": true,
+              "sha256": "249f441f0bb96ac113c21f9c1db067cc09402cfb57f422a2943eb4ee01077a23"
+            }
+          ]
+        },
+        {
+          "id": "phase4b-asset-kit-prefab-library-promotion",
+          "title": "Phase 4B asset kit prefab library promotion",
+          "phase": "Phase 4B",
+          "owner": "Red",
+          "priority": "P1",
+          "lane": "Assets",
+          "risk": "high",
+          "recommendedReviewGateAction": "promote",
+          "recommendationNote": "Promote if the human wants a production/canon follow-up; otherwise accept as proof and leave future scope to P6/P7 backlog.",
+          "suggestedFollowupTitle": "Promote kit library usage into RC scene polish",
+          "evidenceLinks": [
+            {
+              "label": "PHASE4B_ASSET_KIT_PREFAB_LIBRARY_PROMOTION_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4B_ASSET_KIT_PREFAB_LIBRARY_PROMOTION_REPORT.md",
+              "exists": true,
+              "sha256": "35e64b017c01db0e872974231e13ef74e4063ae58facf4ec94e0b13fb6a86890"
+            },
+            {
+              "label": "phase4b_asset_kit_prefab_library_promotion.json",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_asset_kit_prefab_library_promotion.json",
+              "exists": true,
+              "sha256": "a9aec3d276fdd66459ebc8086040054deddcc3ba7e333dc6df846af95f8d848f"
+            }
+          ]
+        },
+        {
+          "id": "phase4b-authority-aware-operator-console",
+          "title": "Phase 4B authority-aware operator console",
+          "phase": "Phase 4B",
+          "owner": "Green",
+          "priority": "P1",
+          "lane": "Operator UI",
+          "risk": "high",
+          "recommendedReviewGateAction": "promote",
+          "recommendationNote": "Promote if the human wants a production/canon follow-up; otherwise accept as proof and leave future scope to P6/P7 backlog.",
+          "suggestedFollowupTitle": "Phase 7 follow-up for Phase 4B authority-aware operator console",
+          "evidenceLinks": [
+            {
+              "label": "PHASE4B_AUTHORITY_AWARE_OPERATOR_CONSOLE_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4B_AUTHORITY_AWARE_OPERATOR_CONSOLE_REPORT.md",
+              "exists": true,
+              "sha256": "a6deae42312dedfbb815383fd95ae1b6fcc266ccf8152a390fc6bf663ca2e93c"
+            }
+          ]
+        },
+        {
+          "id": "phase4b-canon-orbit-artifact-promotion-pack",
+          "title": "Phase 4B canon orbit artifact promotion pack",
+          "phase": "Phase 4B",
+          "owner": "Overwatch",
+          "priority": "P1",
+          "lane": "Canon",
+          "risk": "high",
+          "recommendedReviewGateAction": "promote",
+          "recommendationNote": "Promote if the human wants a production/canon follow-up; otherwise accept as proof and leave future scope to P6/P7 backlog.",
+          "suggestedFollowupTitle": "Resolve artifact ownership and canon playtest promotion",
+          "evidenceLinks": [
+            {
+              "label": "PHASE4B_CANON_ORBIT_ARTIFACT_PROMOTION_PACK_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4B_CANON_ORBIT_ARTIFACT_PROMOTION_PACK_REPORT.md",
+              "exists": true,
+              "sha256": "96217f0f17d6f2da9e70c4a03fe109a62f4b71dc64a8c9a02cc20775bc89885a"
+            },
+            {
+              "label": "phase4b_canon_orbit_artifact_promotion_pack.json",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_canon_orbit_artifact_promotion_pack.json",
+              "exists": true,
+              "sha256": "75a84b73f9e5103098e7b1b09ddeff9d46372bc4902bc0d5c4510535c13dcb81"
+            }
+          ]
+        },
+        {
+          "id": "phase4b-generated-ship-prefab-promotion-pipeline",
+          "title": "Phase 4B generated ship prefab promotion pipeline",
+          "phase": "Phase 4B",
+          "owner": "Red",
+          "priority": "P1",
+          "lane": "Builder",
+          "risk": "high",
+          "recommendedReviewGateAction": "promote",
+          "recommendationNote": "Promote if the human wants a production/canon follow-up; otherwise accept as proof and leave future scope to P6/P7 backlog.",
+          "suggestedFollowupTitle": "Expand generated ship prefab promotion beyond Telemetry AWACS",
+          "evidenceLinks": [
+            {
+              "label": "PHASE4B_GENERATED_SHIP_PREFAB_PROMOTION_PIPELINE_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4B_GENERATED_SHIP_PREFAB_PROMOTION_PIPELINE_REPORT.md",
+              "exists": true,
+              "sha256": "fefd241a332a5f5fed83efe4f0f133a1afb2146dd73dab776d78f8320989c865"
+            },
+            {
+              "label": "phase4b_generated_ship_prefab_promotion_pipeline.json",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_generated_ship_prefab_promotion_pipeline.json",
+              "exists": true,
+              "sha256": "beac79f65611aec362c43852d1db28e432e1e59d69f6a5b294b9c8382a6ba0c7"
+            }
+          ]
+        },
+        {
+          "id": "phase4b-janus-worldstate-live-write-pilot",
+          "title": "Phase 4B Janus world-state live write pilot",
+          "phase": "Phase 4B",
+          "owner": "Blue",
+          "priority": "P1",
+          "lane": "Janus",
+          "risk": "high",
+          "recommendedReviewGateAction": "promote",
+          "recommendationNote": "Promote if the human wants a production/canon follow-up; otherwise accept as proof and leave future scope to P6/P7 backlog.",
+          "suggestedFollowupTitle": "Phase 7 follow-up for Phase 4B Janus world-state live write pilot",
+          "evidenceLinks": [
+            {
+              "label": "PHASE4B_JANUS_WORLDSTATE_LIVE_WRITE_PILOT_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4B_JANUS_WORLDSTATE_LIVE_WRITE_PILOT_REPORT.md",
+              "exists": true,
+              "sha256": "13061cfb17004b770db3822698c2df8e4334e8611634f21da45e83886b06ca7b"
+            },
+            {
+              "label": "phase4b_janus_worldstate_live_write_pilot.json",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_janus_worldstate_live_write_pilot.json",
+              "exists": true,
+              "sha256": "c1244ac8526867da3b1f69d9e5bca0796cb8ae57ca620e6bad9e4ac77670efd5"
+            }
+          ]
+        },
+        {
+          "id": "phase4b-release-branch-rollback-runbook",
+          "title": "Phase 4B release branch and rollback runbook",
+          "phase": "Phase 4B",
+          "owner": "Overwatch",
+          "priority": "P2",
+          "lane": "Release",
+          "risk": "high",
+          "recommendedReviewGateAction": "promote",
+          "recommendationNote": "Promote if the human wants a production/canon follow-up; otherwise accept as proof and leave future scope to P6/P7 backlog.",
+          "suggestedFollowupTitle": "Phase 7 follow-up for Phase 4B release branch and rollback runbook",
+          "evidenceLinks": [
+            {
+              "label": "PHASE4B_RELEASE_BRANCH_ROLLBACK_RUNBOOK_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4B_RELEASE_BRANCH_ROLLBACK_RUNBOOK_REPORT.md",
+              "exists": true,
+              "sha256": "0de0a4b9026fd3e89d6c308e97415f730c2ba8fb2e47e599c5f92b0b660e2cc7"
+            },
+            {
+              "label": "phase4b_release_branch_rollback_runbook.json",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_release_branch_rollback_runbook.json",
+              "exists": true,
+              "sha256": "c86b6014a295b47fae6bd5ecfc4aec91891e3bc11f30fbc7c2bf1d8a5aa7b052"
+            }
+          ]
+        },
+        {
+          "id": "phase5-live-telemetry-control-plane-alpha",
+          "title": "Phase 5 live telemetry control plane alpha",
+          "phase": "Phase 5",
+          "owner": "Blue",
+          "priority": "P0",
+          "lane": "Runtime",
+          "risk": "high",
+          "recommendedReviewGateAction": "promote",
+          "recommendationNote": "Promote if the human wants a production/canon follow-up; otherwise accept as proof and leave future scope to P6/P7 backlog.",
+          "suggestedFollowupTitle": "Phase 7 follow-up for Phase 5 live telemetry control plane alpha",
+          "evidenceLinks": [
+            {
+              "label": "PHASE5_LIVE_TELEMETRY_CONTROL_PLANE_ALPHA_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE5_LIVE_TELEMETRY_CONTROL_PLANE_ALPHA_REPORT.md",
+              "exists": true,
+              "sha256": "7cbf54786fc79d1fac1c671430837638aad4fa9d16fe464dec84eec14d449ec3"
+            },
+            {
+              "label": "phase5_live_telemetry_control_plane_alpha.json",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_live_telemetry_control_plane_alpha.json",
+              "exists": true,
+              "sha256": "ad26a166b4e5420487a49c6647a4bf2d22ac3def276c621ca63f4d48ef69054a"
+            }
+          ]
+        },
+        {
+          "id": "phase5-release-rollback-smoke-suite",
+          "title": "Phase 5 release rollback smoke suite",
+          "phase": "Phase 5",
+          "owner": "Overwatch",
+          "priority": "P1",
+          "lane": "QA",
+          "risk": "high",
+          "recommendedReviewGateAction": "promote",
+          "recommendationNote": "Promote if the human wants a production/canon follow-up; otherwise accept as proof and leave future scope to P6/P7 backlog.",
+          "suggestedFollowupTitle": "Phase 7 follow-up for Phase 5 release rollback smoke suite",
+          "evidenceLinks": [
+            {
+              "label": "PHASE5_RELEASE_ROLLBACK_SMOKE_SUITE_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE5_RELEASE_ROLLBACK_SMOKE_SUITE_REPORT.md",
+              "exists": true,
+              "sha256": "3bec609ad47a60599036fe3b38419a027e208272a31dd3acdea627982afc2511"
+            },
+            {
+              "label": "phase5_release_rollback_smoke_suite.json",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_release_rollback_smoke_suite.json",
+              "exists": true,
+              "sha256": "f091cec65ea5ba849948d018859b58b4fa36a72e482618de0cadbc381b4ceb4f"
+            }
+          ]
+        },
+        {
+          "id": "phase5-canon-game-loop-playtest-rules",
+          "title": "Phase 5 canon game-loop playtest rules",
+          "phase": "Phase 5",
+          "owner": "Overwatch",
+          "priority": "P2",
+          "lane": "Game Design",
+          "risk": "high",
+          "recommendedReviewGateAction": "promote",
+          "recommendationNote": "Promote if the human wants a production/canon follow-up; otherwise accept as proof and leave future scope to P6/P7 backlog.",
+          "suggestedFollowupTitle": "Run canon game-loop playtest and tune card rules",
+          "evidenceLinks": [
+            {
+              "label": "PHASE5_CANON_GAME_LOOP_PLAYTEST_RULES_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE5_CANON_GAME_LOOP_PLAYTEST_RULES_REPORT.md",
+              "exists": true,
+              "sha256": "95c8b1df652308c96263c27c32fccb22fe6ebc2ed961066aab8d194feb705f84"
+            },
+            {
+              "label": "phase5_canon_game_loop_playtest_rules.json",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_canon_game_loop_playtest_rules.json",
+              "exists": true,
+              "sha256": "e4d1eae22780131723fafe23e52224c38c8dfe711da8ce84594b2e34f2edd49f"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defer_candidates",
+      "label": "Defer Or Archive Candidates",
+      "recommendedAction": "defer",
+      "decisionType": "Review Gate",
+      "rationale": "Older proof cards that are superseded by later RC artifacts or useful as historical context rather than current launch blockers.",
+      "cardCount": 9,
+      "cards": [
+        {
+          "id": "hapa-black-horizon-mvp-stack-parity-check",
+          "title": "Check unity parity against Hapa app standards",
+          "phase": "Legacy",
+          "owner": "Overwatch",
+          "priority": "P2",
+          "lane": "Docs / Roadmap",
+          "risk": "low",
+          "recommendedReviewGateAction": "defer",
+          "recommendationNote": "Defer or archive if later P5/P6 artifacts supersede the original review burden.",
+          "suggestedFollowupTitle": null,
+          "evidenceLinks": [
+            {
+              "label": "PHASE5_STACK_PARITY_PRODUCT_AUDIT_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE5_STACK_PARITY_PRODUCT_AUDIT_REPORT.md",
+              "exists": true,
+              "sha256": "905c85868e66db4eeb3fa56504d77c97057f35c925cdd6855065a195a7e0a98a"
+            },
+            {
+              "label": "phase5_stack_parity_product_audit.json",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_stack_parity_product_audit.json",
+              "exists": true,
+              "sha256": "dd30dd2bc23b63e210a09fcdf7c020a5b808e7c356aae58846745e7d445fac34"
+            }
+          ]
+        },
+        {
+          "id": "phase4-end-to-end-node-duty-loop",
+          "title": "Phase 4 end-to-end node duty loop",
+          "phase": "Phase 4",
+          "owner": "Blue",
+          "priority": "P0",
+          "lane": "Runtime",
+          "risk": "medium",
+          "recommendedReviewGateAction": "defer",
+          "recommendationNote": "Defer or archive if later P5/P6 artifacts supersede the original review burden.",
+          "suggestedFollowupTitle": null,
+          "evidenceLinks": [
+            {
+              "label": "PHASE4_END_TO_END_NODE_DUTY_LOOP_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4_END_TO_END_NODE_DUTY_LOOP_REPORT.md",
+              "exists": true,
+              "sha256": "1babde1032f64cbf32b14ac4351a91fec8f050f1122cdccd9c4f5df5121a398b"
+            },
+            {
+              "label": "phase4_end_to_end_node_duty_loop.json",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4_end_to_end_node_duty_loop.json",
+              "exists": true,
+              "sha256": "8af5458b6b38d746d092f45c7327304d1ea47d4be45107b3ac6d73e47e8af04c"
+            }
+          ]
+        },
+        {
+          "id": "phase4-review-burn-down-decision-workbench",
+          "title": "Phase 4 review burn-down decision workbench",
+          "phase": "Phase 4",
+          "owner": "Overwatch",
+          "priority": "P0",
+          "lane": "Review Gate",
+          "risk": "medium",
+          "recommendedReviewGateAction": "defer",
+          "recommendationNote": "Defer or archive if later P5/P6 artifacts supersede the original review burden.",
+          "suggestedFollowupTitle": null,
+          "evidenceLinks": [
+            {
+              "label": "PHASE4_REVIEW_BURN_DOWN_DECISION_WORKBENCH_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4_REVIEW_BURN_DOWN_DECISION_WORKBENCH_REPORT.md",
+              "exists": true,
+              "sha256": "ab2f8eb80378e7e270bd64c200191389e390cc6ce571fe8bf60f51268ee4f950"
+            }
+          ]
+        },
+        {
+          "id": "phase4-repo-to-ship-rulebook-v1",
+          "title": "Phase 4 repo-to-ship rulebook v1",
+          "phase": "Phase 4",
+          "owner": "Blue",
+          "priority": "P1",
+          "lane": "Rules",
+          "risk": "low",
+          "recommendedReviewGateAction": "defer",
+          "recommendationNote": "Defer or archive if later P5/P6 artifacts supersede the original review burden.",
+          "suggestedFollowupTitle": null,
+          "evidenceLinks": [
+            {
+              "label": "PHASE4_REPO_TO_SHIP_RULEBOOK_V1_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4_REPO_TO_SHIP_RULEBOOK_V1_REPORT.md",
+              "exists": true,
+              "sha256": "6d7fdb1f99ce7e7bd5907ccedaf0c78d8d049040788817d8d713a6be3dec7a9c"
+            },
+            {
+              "label": "phase4_repo_to_ship_rulebook_v1.json",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4_repo_to_ship_rulebook_v1.json",
+              "exists": true,
+              "sha256": "4b990d4267c218a19f9e3532d6615a97038b6cb635d3a1e48c6672e1292534b0"
+            }
+          ]
+        },
+        {
+          "id": "phase4-runtime-service-readonly-handshake-pack",
+          "title": "Phase 4 runtime service read-only handshake pack",
+          "phase": "Phase 4",
+          "owner": "Blue",
+          "priority": "P1",
+          "lane": "Runtime",
+          "risk": "low",
+          "recommendedReviewGateAction": "defer",
+          "recommendationNote": "Defer or archive if later P5/P6 artifacts supersede the original review burden.",
+          "suggestedFollowupTitle": null,
+          "evidenceLinks": [
+            {
+              "label": "PHASE4_RUNTIME_SERVICE_READONLY_HANDSHAKE_PACK_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4_RUNTIME_SERVICE_READONLY_HANDSHAKE_PACK_REPORT.md",
+              "exists": true,
+              "sha256": "95856e4958f2bc03a9244ee14ecc5fe483c33ccd4d0f497a7fa0cccc5f80b3f7"
+            },
+            {
+              "label": "phase4_runtime_service_readonly_handshake_pack.json",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4_runtime_service_readonly_handshake_pack.json",
+              "exists": true,
+              "sha256": "6cd07eabad1387e1209c91d9b03d48233f6f65dffc5d092b823c25f85a53eddd"
+            }
+          ]
+        },
+        {
+          "id": "phase4-generated-asset-promotion-workbench-ui",
+          "title": "Phase 4 generated asset promotion workbench UI",
+          "phase": "Phase 4",
+          "owner": "Red",
+          "priority": "P2",
+          "lane": "Builder",
+          "risk": "low",
+          "recommendedReviewGateAction": "defer",
+          "recommendationNote": "Defer or archive if later P5/P6 artifacts supersede the original review burden.",
+          "suggestedFollowupTitle": null,
+          "evidenceLinks": [
+            {
+              "label": "PHASE4_GENERATED_ASSET_PROMOTION_WORKBENCH_UI_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4_GENERATED_ASSET_PROMOTION_WORKBENCH_UI_REPORT.md",
+              "exists": true,
+              "sha256": "4f9ed29b62a202f034163ea6f05209b664e11caf1bf9f7e51ee4bc52fc1bac4b"
+            }
+          ]
+        },
+        {
+          "id": "phase4-janus-anvil-lance-authority-request-pack",
+          "title": "Phase 4 Janus Anvil Lance authority request pack",
+          "phase": "Phase 4",
+          "owner": "Blue",
+          "priority": "P2",
+          "lane": "Authority",
+          "risk": "low",
+          "recommendedReviewGateAction": "defer",
+          "recommendationNote": "Defer or archive if later P5/P6 artifacts supersede the original review burden.",
+          "suggestedFollowupTitle": null,
+          "evidenceLinks": [
+            {
+              "label": "PHASE4_JANUS_ANVIL_LANCE_AUTHORITY_REQUEST_PACK_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4_JANUS_ANVIL_LANCE_AUTHORITY_REQUEST_PACK_REPORT.md",
+              "exists": true,
+              "sha256": "9e4cf86880f3825820548d4f8f8c0ae326b741b7ecc2a672cf78bcf53f812975"
+            },
+            {
+              "label": "phase4_janus_anvil_lance_authority_request_pack.json",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4_janus_anvil_lance_authority_request_pack.json",
+              "exists": true,
+              "sha256": "cda4f2fbc146551098e8fe3fdc1285529caeee47821df155e44f1a63f91aa38b"
+            }
+          ]
+        },
+        {
+          "id": "phase4b-secret-profile-redaction-harness",
+          "title": "Phase 4B secret profile and redaction harness",
+          "phase": "Phase 4B",
+          "owner": "Blue",
+          "priority": "P0",
+          "lane": "Security",
+          "risk": "medium",
+          "recommendedReviewGateAction": "defer",
+          "recommendationNote": "Defer or archive if later P5/P6 artifacts supersede the original review burden.",
+          "suggestedFollowupTitle": null,
+          "evidenceLinks": [
+            {
+              "label": "PHASE4B_SECRET_PROFILE_REDACTION_HARNESS_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4B_SECRET_PROFILE_REDACTION_HARNESS_REPORT.md",
+              "exists": true,
+              "sha256": "d5de394ba1807b080596751aa705bd024824c5be04c59820f5c1eba4ce218f95"
+            },
+            {
+              "label": "phase4b_secret_profile_redaction_harness.json",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_secret_profile_redaction_harness.json",
+              "exists": true,
+              "sha256": "e8efcadb638ee948193019c839a6067823eb24014d1f6e83cd8cee39da850665"
+            }
+          ]
+        },
+        {
+          "id": "phase4b-phone-authorized-action-confirmations",
+          "title": "Phase 4B phone authorized action confirmations",
+          "phase": "Phase 4B",
+          "owner": "Green",
+          "priority": "P2",
+          "lane": "Phone",
+          "risk": "low",
+          "recommendedReviewGateAction": "defer",
+          "recommendationNote": "Defer or archive if later P5/P6 artifacts supersede the original review burden.",
+          "suggestedFollowupTitle": null,
+          "evidenceLinks": [
+            {
+              "label": "PHASE4B_PHONE_AUTHORIZED_ACTION_CONFIRMATIONS_REPORT.md",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4B_PHONE_AUTHORIZED_ACTION_CONFIRMATIONS_REPORT.md",
+              "exists": true,
+              "sha256": "c433c436e76659e2d35e18a9e1c0b86bc6afda1e85f17a5fe89f8f52a8810db2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blocker_watchlist",
+      "label": "Blocked Proof Watchlist",
+      "recommendedAction": "defer",
+      "decisionType": "No Review Gate until blocker clears",
+      "rationale": "Blocked hardware/device proof stays blocked until attached real-device artifacts exist.",
+      "cardCount": 3,
+      "cards": [
+        {
+          "id": "phase4-physical-phone-device-proof-session",
+          "title": "Phase 4 physical phone device proof session",
+          "phase": "Phase 4",
+          "owner": "Green",
+          "priority": "P1",
+          "risk": "blocked",
+          "recommendedReviewGateAction": "defer",
+          "recommendationNote": "Keep blocked until attached real-device artifacts exist; simulator/local proof is useful but not sufficient for physical acceptance.",
+          "blockers": [
+            "Awaiting attached real-device phone artifacts: screenshot/video, orientation and motion proof, safe card command snippet, phone model/browser/LAN/sensor-permission notes."
+          ],
+          "evidenceLinks": [
+            {
+              "label": "Overwatch event log",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson",
+              "exists": true,
+              "sha256": "176331d7b2f2ceeeb27a4a3af3c0446c15e587f10a4f2ad410d9f4ff2066d193"
+            }
+          ]
+        },
+        {
+          "id": "phase5-physical-phone-controller-alpha",
+          "title": "Phase 5 physical phone controller alpha",
+          "phase": "Phase 5",
+          "owner": "Green",
+          "priority": "P1",
+          "risk": "blocked",
+          "recommendedReviewGateAction": "defer",
+          "recommendationNote": "Keep blocked until attached real-device artifacts exist; simulator/local proof is useful but not sufficient for physical acceptance.",
+          "blockers": [
+            "Blocked pending attached physical phone evidence: screenshot/video for LAN/session deck load, real orientation/motion proof, one safe card command, tester context, and Unity visual response or explicit Unity-not-attached note. Simulator/bridge proof is preserved but not accepted as physical proof."
+          ],
+          "evidenceLinks": [
+            {
+              "label": "Overwatch event log",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson",
+              "exists": true,
+              "sha256": "176331d7b2f2ceeeb27a4a3af3c0446c15e587f10a4f2ad410d9f4ff2066d193"
+            }
+          ]
+        },
+        {
+          "id": "phase6-physical-phone-artifact-capture-session",
+          "title": "Phase 6 physical phone artifact capture session",
+          "phase": "Phase 6",
+          "owner": "Green",
+          "priority": "P1",
+          "risk": "blocked",
+          "recommendedReviewGateAction": "defer",
+          "recommendationNote": "Keep blocked until attached real-device artifacts exist; simulator/local proof is useful but not sufficient for physical acceptance.",
+          "blockers": [
+            "Requires human physical phone artifact capture; simulator and local bridge proof are already preserved but are not sufficient."
+          ],
+          "evidenceLinks": [
+            {
+              "label": "Overwatch event log",
+              "href": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson",
+              "exists": true,
+              "sha256": "176331d7b2f2ceeeb27a4a3af3c0446c15e587f10a4f2ad410d9f4ff2066d193"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "humanReviewInstructions": [
+    "Use the Review Gate one card at a time; this pack does not execute decisions.",
+    "For accept candidates, skim the linked report and JSON evidence before pressing accept.",
+    "For visual spot-check cards, use the P6 flight script or a fresh Unity/browser screenshot before accepting.",
+    "For promotion candidates, use promote only when you want a follow-up backlog card; otherwise accept the proof or defer the future scope.",
+    "Keep physical-phone proof blocked until attached real-device artifacts exist."
+  ],
+  "nonClaims": [
+    "No Review Gate accept/revise/promote/defer decision is executed by this generator.",
+    "No review card is moved to done by this generator.",
+    "Physical-phone acceptance remains blocked without attached real-device artifacts.",
+    "Authority-capable cards are recommendations only; raw credentials and secrets are not read or emitted.",
+    "Generated assets, canon, datasets, prefabs, and persistent scenes are not promoted by this slice."
+  ],
+  "acceptance": {
+    "allCurrentReviewCardsGrouped": true,
+    "reviewCardCountMatches": true,
+    "allGroupedCardsHaveEvidenceLinks": true,
+    "recommendationsPresentForEveryCard": true,
+    "acceptPromoteDeferGroupsPresent": true,
+    "blockerWatchlistPresent": true,
+    "physicalPhoneBlockersPreserved": true,
+    "reviewDecisionsExecuted": 0,
+    "noReviewCardsMovedByGenerator": true,
+    "moveToReviewAllowed": true,
+    "blockingFailures": []
+  },
+  "safety": {
+    "performedByThisSlice": {
+      "credentialFilesRead": 0,
+      "authorizationHeadersSent": 0,
+      "liveServiceCallsMade": 0,
+      "datasetWritesMade": 0,
+      "prefabWritesMade": 0,
+      "persistentSceneWritesMade": 0,
+      "canonPromotionsMade": 0,
+      "generatedAssetPromotionsMade": 0,
+      "reviewDecisionsExecuted": 0,
+      "reviewCardsMovedToDone": 0,
+      "destructiveCleanup": false,
+      "paidExternalActions": false,
+      "rawCredentialValuesEmitted": 0
+    },
+    "authorityBoundary": "This pack prepares Review Gate recommendations only and performs no privileged operation."
+  }
+}

@@ -1,0 +1,1238 @@
+{
+  "schemaVersion": "0.1.0",
+  "compilerVersion": "0.1.0",
+  "capturedAt": "2026-05-29T00:00:00Z",
+  "snapshotId": "node-metrics-core10-20260529",
+  "source": {
+    "nodeMapPath": "$HAPA_DESKTOP_ROOT/hapa/docs/NODE_MAP.md",
+    "targetNodeNames": [
+      "hapa-dev-proto",
+      "hapa-telemetry-node",
+      "hapa-anvil-node",
+      "hapa-mlx-station",
+      "hapa-keys-node",
+      "Hapa Worldbuilding Wiki",
+      "hapa-open-tasks-node",
+      "hapa-chat-app",
+      "hapa-janus-world-node",
+      "hapa-lance-node"
+    ]
+  },
+  "nodes": [
+    {
+      "id": "hapa-dev-proto",
+      "displayName": "hapa-dev-proto",
+      "snapshotId": "hapa-dev-proto-20260529",
+      "capturedAt": "2026-05-29T00:00:00Z",
+      "nodeMap": {
+        "status": "Core",
+        "role": "Main Hapa AG app",
+        "ecosystemMeaning": "Operator UI, card library, chat/workspace flows, SQLite projections, Hypercore/P2P experiments.",
+        "sourcePath": "$HAPA_DESKTOP_ROOT/hapa/docs/NODE_MAP.md"
+      },
+      "repo": {
+        "path": "$HAPA_DESKTOP_ROOT/hapa-dev-proto",
+        "exists": true,
+        "isGitWorkTree": true,
+        "branch": "master",
+        "commit": "a120150d8af4",
+        "commitDate": "2026-05-22T11:43:49-07:00",
+        "dirtyCount": 1185,
+        "statusHash": "44f7eaa2a6434072",
+        "statusSample": [
+          "M .gitignore",
+          " M README.md",
+          " D dist-renderer/assets/Card3DViewer-DeVyMbfq.js",
+          " D dist-renderer/assets/MonitoringLabel-4addcddf-Dnw37fYf.js",
+          " D dist-renderer/assets/backgroundRemoval-B1EDDUvp.js",
+          " D dist-renderer/assets/index-BSg3eZLL.js",
+          " D dist-renderer/assets/index-INYs6ONB.js",
+          " D dist-renderer/assets/index-mr1zBXrN.css"
+        ]
+      },
+      "readme": {
+        "exists": true,
+        "path": "$HAPA_DESKTOP_ROOT/hapa-dev-proto/README.md",
+        "title": "Hapa Dev Proto / Hapa AG Mac \u2013 Electron AI + P2P Sandbox",
+        "lineCount": 401,
+        "sha256": "850050740f1153e6"
+      },
+      "package": {
+        "path": "$HAPA_DESKTOP_ROOT/hapa-dev-proto/package.json",
+        "name": "hapa-ag",
+        "version": "0.0.0",
+        "scriptCount": 14,
+        "scripts": [
+          "atlas",
+          "build",
+          "card-rates:export",
+          "dev",
+          "electron",
+          "lint",
+          "postinstall",
+          "preview",
+          "rebuild:native",
+          "stress:memory",
+          "test",
+          "test:gemini",
+          "test:openai",
+          "typecheck"
+        ],
+        "dependencyCount": 33,
+        "devDependencyCount": 21
+      },
+      "metrics": {
+        "fileCount": 6928,
+        "byteCount": 111651041,
+        "markdownFileCount": 143,
+        "testLikeFileCount": 80,
+        "sourceLikeFileCount": 163,
+        "topExtensions": [
+          {
+            "extension": ".svg",
+            "count": 4873
+          },
+          {
+            "extension": ".js",
+            "count": 1223
+          },
+          {
+            "extension": ".md",
+            "count": 143
+          },
+          {
+            "extension": ".tsx",
+            "count": 139
+          },
+          {
+            "extension": ".json",
+            "count": 133
+          },
+          {
+            "extension": ".ts",
+            "count": 116
+          },
+          {
+            "extension": ".py",
+            "count": 95
+          },
+          {
+            "extension": ".gif",
+            "count": 88
+          },
+          {
+            "extension": "[none]",
+            "count": 26
+          },
+          {
+            "extension": ".png",
+            "count": 22
+          }
+        ]
+      },
+      "provenance": {
+        "verifiedRepoFactSources": [
+          {
+            "sourceId": "node-map",
+            "path": "$HAPA_DESKTOP_ROOT/hapa/docs/NODE_MAP.md"
+          },
+          {
+            "sourceId": "git",
+            "path": "$HAPA_DESKTOP_ROOT/hapa-dev-proto",
+            "commands": [
+              "status --short",
+              "branch --show-current",
+              "rev-parse --short=12 HEAD"
+            ]
+          },
+          {
+            "sourceId": "repo-walk",
+            "path": "$HAPA_DESKTOP_ROOT/hapa-dev-proto",
+            "excludedDirs": [
+              ".git",
+              ".mypy_cache",
+              ".next",
+              ".pytest_cache",
+              ".venv",
+              "Library",
+              "Logs",
+              "Obj",
+              "Temp",
+              "__pycache__",
+              "build",
+              "dist",
+              "node_modules",
+              "venv"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hapa-telemetry-node",
+      "displayName": "hapa-telemetry-node",
+      "snapshotId": "hapa-telemetry-node-20260529",
+      "capturedAt": "2026-05-29T00:00:00Z",
+      "nodeMap": {
+        "status": "Core",
+        "role": "Telemetry/discovery",
+        "ecosystemMeaning": "Health, metrics, launcher system, node registry, and service discovery.",
+        "sourcePath": "$HAPA_DESKTOP_ROOT/hapa/docs/NODE_MAP.md"
+      },
+      "repo": {
+        "path": "$HAPA_DESKTOP_ROOT/hapa-telemetry-node",
+        "exists": true,
+        "isGitWorkTree": true,
+        "branch": "main",
+        "commit": "c1e91229dada",
+        "commitDate": "2026-05-27T00:29:23-07:00",
+        "dirtyCount": 2,
+        "statusHash": "c5097b7c69ec127a",
+        "statusSample": [
+          "M .gitignore",
+          "?? SECURITY.md"
+        ]
+      },
+      "readme": {
+        "exists": true,
+        "path": "$HAPA_DESKTOP_ROOT/hapa-telemetry-node/README.md",
+        "title": "Hapa Telemetry Node",
+        "lineCount": 315,
+        "sha256": "a734090aec595681"
+      },
+      "package": null,
+      "metrics": {
+        "fileCount": 35,
+        "byteCount": 2650650422,
+        "markdownFileCount": 5,
+        "testLikeFileCount": 7,
+        "sourceLikeFileCount": 0,
+        "topExtensions": [
+          {
+            "extension": ".py",
+            "count": 16
+          },
+          {
+            "extension": ".json",
+            "count": 5
+          },
+          {
+            "extension": ".md",
+            "count": 5
+          },
+          {
+            "extension": "[none]",
+            "count": 5
+          },
+          {
+            "extension": ".db",
+            "count": 1
+          },
+          {
+            "extension": ".html",
+            "count": 1
+          },
+          {
+            "extension": ".png",
+            "count": 1
+          },
+          {
+            "extension": ".txt",
+            "count": 1
+          }
+        ]
+      },
+      "provenance": {
+        "verifiedRepoFactSources": [
+          {
+            "sourceId": "node-map",
+            "path": "$HAPA_DESKTOP_ROOT/hapa/docs/NODE_MAP.md"
+          },
+          {
+            "sourceId": "git",
+            "path": "$HAPA_DESKTOP_ROOT/hapa-telemetry-node",
+            "commands": [
+              "status --short",
+              "branch --show-current",
+              "rev-parse --short=12 HEAD"
+            ]
+          },
+          {
+            "sourceId": "repo-walk",
+            "path": "$HAPA_DESKTOP_ROOT/hapa-telemetry-node",
+            "excludedDirs": [
+              ".git",
+              ".mypy_cache",
+              ".next",
+              ".pytest_cache",
+              ".venv",
+              "Library",
+              "Logs",
+              "Obj",
+              "Temp",
+              "__pycache__",
+              "build",
+              "dist",
+              "node_modules",
+              "venv"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hapa-anvil-node",
+      "displayName": "hapa-anvil-node",
+      "snapshotId": "hapa-anvil-node-20260529",
+      "capturedAt": "2026-05-29T00:00:00Z",
+      "nodeMap": {
+        "status": "Core",
+        "role": "Card forge/evaluator",
+        "ecosystemMeaning": "Standardizes, evaluates, and forges Hapa cards and artifact vault outputs.",
+        "sourcePath": "$HAPA_DESKTOP_ROOT/hapa/docs/NODE_MAP.md"
+      },
+      "repo": {
+        "path": "$HAPA_DESKTOP_ROOT/hapa-anvil-node",
+        "exists": true,
+        "isGitWorkTree": true,
+        "branch": "main",
+        "commit": "c5c02ce530e8",
+        "commitDate": "2026-05-22T11:43:50-07:00",
+        "dirtyCount": 2,
+        "statusHash": "c5097b7c69ec127a",
+        "statusSample": [
+          "M .gitignore",
+          "?? SECURITY.md"
+        ]
+      },
+      "readme": {
+        "exists": true,
+        "path": "$HAPA_DESKTOP_ROOT/hapa-anvil-node/README.md",
+        "title": "Hapa Anvil Node",
+        "lineCount": 207,
+        "sha256": "3dad4501c200c236"
+      },
+      "package": null,
+      "metrics": {
+        "fileCount": 24,
+        "byteCount": 293892,
+        "markdownFileCount": 5,
+        "testLikeFileCount": 3,
+        "sourceLikeFileCount": 0,
+        "topExtensions": [
+          {
+            "extension": ".py",
+            "count": 11
+          },
+          {
+            "extension": ".md",
+            "count": 5
+          },
+          {
+            "extension": "[none]",
+            "count": 4
+          },
+          {
+            "extension": ".html",
+            "count": 1
+          },
+          {
+            "extension": ".png",
+            "count": 1
+          },
+          {
+            "extension": ".sqlite3",
+            "count": 1
+          },
+          {
+            "extension": ".txt",
+            "count": 1
+          }
+        ]
+      },
+      "provenance": {
+        "verifiedRepoFactSources": [
+          {
+            "sourceId": "node-map",
+            "path": "$HAPA_DESKTOP_ROOT/hapa/docs/NODE_MAP.md"
+          },
+          {
+            "sourceId": "git",
+            "path": "$HAPA_DESKTOP_ROOT/hapa-anvil-node",
+            "commands": [
+              "status --short",
+              "branch --show-current",
+              "rev-parse --short=12 HEAD"
+            ]
+          },
+          {
+            "sourceId": "repo-walk",
+            "path": "$HAPA_DESKTOP_ROOT/hapa-anvil-node",
+            "excludedDirs": [
+              ".git",
+              ".mypy_cache",
+              ".next",
+              ".pytest_cache",
+              ".venv",
+              "Library",
+              "Logs",
+              "Obj",
+              "Temp",
+              "__pycache__",
+              "build",
+              "dist",
+              "node_modules",
+              "venv"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hapa-mlx-station",
+      "displayName": "hapa-mlx-station",
+      "snapshotId": "hapa-mlx-station-20260529",
+      "capturedAt": "2026-05-29T00:00:00Z",
+      "nodeMap": {
+        "status": "Core",
+        "role": "Media generation station",
+        "ecosystemMeaning": "Apple Silicon media node and authenticated hub for local generation jobs.",
+        "sourcePath": "$HAPA_DESKTOP_ROOT/hapa/docs/NODE_MAP.md"
+      },
+      "repo": {
+        "path": "$HAPA_HOME/hapa-mlx-station",
+        "exists": true,
+        "isGitWorkTree": true,
+        "branch": "main",
+        "commit": "0d0bc85d1882",
+        "commitDate": "2026-05-22T11:43:49-07:00",
+        "dirtyCount": 27,
+        "statusHash": "8ccd669dace3a595",
+        "statusSample": [
+          "M .gitignore",
+          " M hapa_media_node/app.py",
+          " M hapa_media_node/cli.py",
+          " M hapa_media_node/config.py",
+          " M hapa_media_node/db.py",
+          " M hapa_media_node/hub_app.py",
+          " M hapa_media_node/hub_config.py",
+          " M hapa_media_node/web/index.html"
+        ]
+      },
+      "readme": {
+        "exists": true,
+        "path": "$HAPA_HOME/hapa-mlx-station/README.md",
+        "title": "Hapa MLX Station",
+        "lineCount": 243,
+        "sha256": "0fbd5e133d4985ab"
+      },
+      "package": null,
+      "metrics": {
+        "fileCount": 4520,
+        "byteCount": 3139079679,
+        "markdownFileCount": 11,
+        "testLikeFileCount": 25,
+        "sourceLikeFileCount": 15,
+        "topExtensions": [
+          {
+            "extension": ".png",
+            "count": 2237
+          },
+          {
+            "extension": ".json",
+            "count": 2225
+          },
+          {
+            "extension": ".py",
+            "count": 26
+          },
+          {
+            "extension": ".md",
+            "count": 11
+          },
+          {
+            "extension": ".sqlite3",
+            "count": 10
+          },
+          {
+            "extension": "[none]",
+            "count": 6
+          },
+          {
+            "extension": ".html",
+            "count": 3
+          },
+          {
+            "extension": ".example",
+            "count": 1
+          },
+          {
+            "extension": ".txt",
+            "count": 1
+          }
+        ]
+      },
+      "provenance": {
+        "verifiedRepoFactSources": [
+          {
+            "sourceId": "node-map",
+            "path": "$HAPA_DESKTOP_ROOT/hapa/docs/NODE_MAP.md"
+          },
+          {
+            "sourceId": "git",
+            "path": "$HAPA_HOME/hapa-mlx-station",
+            "commands": [
+              "status --short",
+              "branch --show-current",
+              "rev-parse --short=12 HEAD"
+            ]
+          },
+          {
+            "sourceId": "repo-walk",
+            "path": "$HAPA_HOME/hapa-mlx-station",
+            "excludedDirs": [
+              ".git",
+              ".mypy_cache",
+              ".next",
+              ".pytest_cache",
+              ".venv",
+              "Library",
+              "Logs",
+              "Obj",
+              "Temp",
+              "__pycache__",
+              "build",
+              "dist",
+              "node_modules",
+              "venv"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hapa-keys-node",
+      "displayName": "hapa-keys-node",
+      "snapshotId": "hapa-keys-node-20260529",
+      "capturedAt": "2026-05-29T00:00:00Z",
+      "nodeMap": {
+        "status": "Core",
+        "role": "Key vault",
+        "ecosystemMeaning": "Local secrets and provider/node keys in one loopback-first service.",
+        "sourcePath": "$HAPA_DESKTOP_ROOT/hapa/docs/NODE_MAP.md"
+      },
+      "repo": {
+        "path": "$HAPA_DESKTOP_ROOT/hapa-keys-node",
+        "exists": true,
+        "isGitWorkTree": true,
+        "branch": "main",
+        "commit": "edc27a722d06",
+        "commitDate": "2026-05-22T11:43:49-07:00",
+        "dirtyCount": 2,
+        "statusHash": "c5097b7c69ec127a",
+        "statusSample": [
+          "M .gitignore",
+          "?? SECURITY.md"
+        ]
+      },
+      "readme": {
+        "exists": true,
+        "path": "$HAPA_DESKTOP_ROOT/hapa-keys-node/README.md",
+        "title": "Hapa Keys Node",
+        "lineCount": 222,
+        "sha256": "8a2e639f6ee567b6"
+      },
+      "package": null,
+      "metrics": {
+        "fileCount": 21,
+        "byteCount": 252198,
+        "markdownFileCount": 3,
+        "testLikeFileCount": 2,
+        "sourceLikeFileCount": 0,
+        "topExtensions": [
+          {
+            "extension": ".py",
+            "count": 9
+          },
+          {
+            "extension": "[none]",
+            "count": 5
+          },
+          {
+            "extension": ".md",
+            "count": 3
+          },
+          {
+            "extension": ".html",
+            "count": 1
+          },
+          {
+            "extension": ".png",
+            "count": 1
+          },
+          {
+            "extension": ".sqlite3",
+            "count": 1
+          },
+          {
+            "extension": ".txt",
+            "count": 1
+          }
+        ]
+      },
+      "provenance": {
+        "verifiedRepoFactSources": [
+          {
+            "sourceId": "node-map",
+            "path": "$HAPA_DESKTOP_ROOT/hapa/docs/NODE_MAP.md"
+          },
+          {
+            "sourceId": "git",
+            "path": "$HAPA_DESKTOP_ROOT/hapa-keys-node",
+            "commands": [
+              "status --short",
+              "branch --show-current",
+              "rev-parse --short=12 HEAD"
+            ]
+          },
+          {
+            "sourceId": "repo-walk",
+            "path": "$HAPA_DESKTOP_ROOT/hapa-keys-node",
+            "excludedDirs": [
+              ".git",
+              ".mypy_cache",
+              ".next",
+              ".pytest_cache",
+              ".venv",
+              "Library",
+              "Logs",
+              "Obj",
+              "Temp",
+              "__pycache__",
+              "build",
+              "dist",
+              "node_modules",
+              "venv"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hapa-worldbuilding-wiki",
+      "displayName": "Hapa Worldbuilding Wiki",
+      "snapshotId": "hapa-worldbuilding-wiki-20260529",
+      "capturedAt": "2026-05-29T00:00:00Z",
+      "nodeMap": {
+        "status": "Core",
+        "role": "Canon/wiki vault",
+        "ecosystemMeaning": "Markdown graph for canon, systems, cards, names, raw sources, and development synthesis.",
+        "sourcePath": "$HAPA_DESKTOP_ROOT/hapa/docs/NODE_MAP.md"
+      },
+      "repo": {
+        "path": "$HAPA_DESKTOP_ROOT/Hapa_Worldbuilding_Wiki",
+        "exists": true,
+        "isGitWorkTree": true,
+        "branch": "main",
+        "commit": "795f1878b11b",
+        "commitDate": "2026-05-22T11:43:50-07:00",
+        "dirtyCount": 77,
+        "statusHash": "4e2af3102d239ca0",
+        "statusSample": [
+          "M .gitignore",
+          " M CAMPFIRE.md",
+          " M \"Nodes/Existing/Hapa Worldbuilding Wiki.md\"",
+          " M Nodes/Index.md",
+          " M README.md",
+          "?? Artifacts/",
+          "?? Assets/",
+          "?? \"Avatar Skill CMS/\""
+        ]
+      },
+      "readme": {
+        "exists": true,
+        "path": "$HAPA_DESKTOP_ROOT/Hapa_Worldbuilding_Wiki/README.md",
+        "title": "Hapa Worldbuilding Wiki Seed",
+        "lineCount": 199,
+        "sha256": "e4f130d00573b77b"
+      },
+      "package": null,
+      "metrics": {
+        "fileCount": 247575,
+        "byteCount": 12432615119,
+        "markdownFileCount": 57502,
+        "testLikeFileCount": 972,
+        "sourceLikeFileCount": 0,
+        "topExtensions": [
+          {
+            "extension": "[none]",
+            "count": 89772
+          },
+          {
+            "extension": ".md",
+            "count": 57502
+          },
+          {
+            "extension": ".log",
+            "count": 12236
+          },
+          {
+            "extension": ".json",
+            "count": 7996
+          },
+          {
+            "extension": ".txt",
+            "count": 7766
+          },
+          {
+            "extension": ".sst",
+            "count": 6055
+          },
+          {
+            "extension": ".blob",
+            "count": 4441
+          },
+          {
+            "extension": ".png",
+            "count": 2226
+          },
+          {
+            "extension": ".jpg",
+            "count": 859
+          },
+          {
+            "extension": ".svg",
+            "count": 326
+          }
+        ]
+      },
+      "provenance": {
+        "verifiedRepoFactSources": [
+          {
+            "sourceId": "node-map",
+            "path": "$HAPA_DESKTOP_ROOT/hapa/docs/NODE_MAP.md"
+          },
+          {
+            "sourceId": "git",
+            "path": "$HAPA_DESKTOP_ROOT/Hapa_Worldbuilding_Wiki",
+            "commands": [
+              "status --short",
+              "branch --show-current",
+              "rev-parse --short=12 HEAD"
+            ]
+          },
+          {
+            "sourceId": "repo-walk",
+            "path": "$HAPA_DESKTOP_ROOT/Hapa_Worldbuilding_Wiki",
+            "excludedDirs": [
+              ".git",
+              ".mypy_cache",
+              ".next",
+              ".pytest_cache",
+              ".venv",
+              "Library",
+              "Logs",
+              "Obj",
+              "Temp",
+              "__pycache__",
+              "build",
+              "dist",
+              "node_modules",
+              "venv"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hapa-open-tasks-node",
+      "displayName": "hapa-open-tasks-node",
+      "snapshotId": "hapa-open-tasks-node-20260529",
+      "capturedAt": "2026-05-29T00:00:00Z",
+      "nodeMap": {
+        "status": "Core",
+        "role": "Task/Kanban node",
+        "ecosystemMeaning": "Cross-agent and human operational task tracking.",
+        "sourcePath": "$HAPA_DESKTOP_ROOT/hapa/docs/NODE_MAP.md"
+      },
+      "repo": {
+        "path": "$HAPA_DESKTOP_ROOT/hapa-open-tasks-node",
+        "exists": true,
+        "isGitWorkTree": true,
+        "branch": "main",
+        "commit": "abba2815026a",
+        "commitDate": "2026-05-22T11:43:49-07:00",
+        "dirtyCount": 2,
+        "statusHash": "c5097b7c69ec127a",
+        "statusSample": [
+          "M .gitignore",
+          "?? SECURITY.md"
+        ]
+      },
+      "readme": {
+        "exists": true,
+        "path": "$HAPA_DESKTOP_ROOT/hapa-open-tasks-node/README.md",
+        "title": "Hapa Open Tasks Node",
+        "lineCount": 230,
+        "sha256": "6b2ccc0875d2890f"
+      },
+      "package": {
+        "path": "$HAPA_DESKTOP_ROOT/hapa-open-tasks-node/package.json",
+        "name": "hapa-open-tasks-node",
+        "version": "0.1.0",
+        "scriptCount": 2,
+        "scripts": [
+          "start",
+          "test"
+        ],
+        "dependencyCount": 5,
+        "devDependencyCount": 0
+      },
+      "metrics": {
+        "fileCount": 40,
+        "byteCount": 486615,
+        "markdownFileCount": 3,
+        "testLikeFileCount": 3,
+        "sourceLikeFileCount": 10,
+        "topExtensions": [
+          {
+            "extension": "[none]",
+            "count": 13
+          },
+          {
+            "extension": ".js",
+            "count": 11
+          },
+          {
+            "extension": ".json",
+            "count": 4
+          },
+          {
+            "extension": ".md",
+            "count": 3
+          },
+          {
+            "extension": ".1779416622765218",
+            "count": 1
+          },
+          {
+            "extension": ".1779417075956312",
+            "count": 1
+          },
+          {
+            "extension": ".1779417223474549",
+            "count": 1
+          },
+          {
+            "extension": ".blob",
+            "count": 1
+          },
+          {
+            "extension": ".db",
+            "count": 1
+          },
+          {
+            "extension": ".html",
+            "count": 1
+          }
+        ]
+      },
+      "provenance": {
+        "verifiedRepoFactSources": [
+          {
+            "sourceId": "node-map",
+            "path": "$HAPA_DESKTOP_ROOT/hapa/docs/NODE_MAP.md"
+          },
+          {
+            "sourceId": "git",
+            "path": "$HAPA_DESKTOP_ROOT/hapa-open-tasks-node",
+            "commands": [
+              "status --short",
+              "branch --show-current",
+              "rev-parse --short=12 HEAD"
+            ]
+          },
+          {
+            "sourceId": "repo-walk",
+            "path": "$HAPA_DESKTOP_ROOT/hapa-open-tasks-node",
+            "excludedDirs": [
+              ".git",
+              ".mypy_cache",
+              ".next",
+              ".pytest_cache",
+              ".venv",
+              "Library",
+              "Logs",
+              "Obj",
+              "Temp",
+              "__pycache__",
+              "build",
+              "dist",
+              "node_modules",
+              "venv"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hapa-chat-app",
+      "displayName": "hapa-chat-app",
+      "snapshotId": "hapa-chat-app-20260529",
+      "capturedAt": "2026-05-29T00:00:00Z",
+      "nodeMap": {
+        "status": "Core/prototype",
+        "role": "Chat/workroom",
+        "ecosystemMeaning": "Rooms, participants, assets, agent visits, worker jobs, and conversation inspection.",
+        "sourcePath": "$HAPA_DESKTOP_ROOT/hapa/docs/NODE_MAP.md"
+      },
+      "repo": {
+        "path": "$HAPA_DESKTOP_ROOT/hapa-chat-app",
+        "exists": true,
+        "isGitWorkTree": true,
+        "branch": "main",
+        "commit": "cf25c65a0adb",
+        "commitDate": "2026-05-22T11:43:50-07:00",
+        "dirtyCount": 2,
+        "statusHash": "c5097b7c69ec127a",
+        "statusSample": [
+          "M .gitignore",
+          "?? SECURITY.md"
+        ]
+      },
+      "readme": {
+        "exists": true,
+        "path": "$HAPA_DESKTOP_ROOT/hapa-chat-app/README.md",
+        "title": "Hapa Chat App",
+        "lineCount": 283,
+        "sha256": "a8a7689ac0186360"
+      },
+      "package": {
+        "path": "$HAPA_DESKTOP_ROOT/hapa-chat-app/package.json",
+        "name": "hapa-chat-app",
+        "version": "0.1.0",
+        "scriptCount": 4,
+        "scripts": [
+          "cli",
+          "server",
+          "start",
+          "test"
+        ],
+        "dependencyCount": 0,
+        "devDependencyCount": 1
+      },
+      "metrics": {
+        "fileCount": 37,
+        "byteCount": 275744,
+        "markdownFileCount": 3,
+        "testLikeFileCount": 16,
+        "sourceLikeFileCount": 12,
+        "topExtensions": [
+          {
+            "extension": ".js",
+            "count": 26
+          },
+          {
+            "extension": ".md",
+            "count": 3
+          },
+          {
+            "extension": ".json",
+            "count": 2
+          },
+          {
+            "extension": "[none]",
+            "count": 2
+          },
+          {
+            "extension": ".command",
+            "count": 1
+          },
+          {
+            "extension": ".css",
+            "count": 1
+          },
+          {
+            "extension": ".html",
+            "count": 1
+          },
+          {
+            "extension": ".png",
+            "count": 1
+          }
+        ]
+      },
+      "provenance": {
+        "verifiedRepoFactSources": [
+          {
+            "sourceId": "node-map",
+            "path": "$HAPA_DESKTOP_ROOT/hapa/docs/NODE_MAP.md"
+          },
+          {
+            "sourceId": "git",
+            "path": "$HAPA_DESKTOP_ROOT/hapa-chat-app",
+            "commands": [
+              "status --short",
+              "branch --show-current",
+              "rev-parse --short=12 HEAD"
+            ]
+          },
+          {
+            "sourceId": "repo-walk",
+            "path": "$HAPA_DESKTOP_ROOT/hapa-chat-app",
+            "excludedDirs": [
+              ".git",
+              ".mypy_cache",
+              ".next",
+              ".pytest_cache",
+              ".venv",
+              "Library",
+              "Logs",
+              "Obj",
+              "Temp",
+              "__pycache__",
+              "build",
+              "dist",
+              "node_modules",
+              "venv"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hapa-janus-world-node",
+      "displayName": "hapa-janus-world-node",
+      "snapshotId": "hapa-janus-world-node-20260529",
+      "capturedAt": "2026-05-29T00:00:00Z",
+      "nodeMap": {
+        "status": "Core/prototype",
+        "role": "World truth kernel",
+        "ecosystemMeaning": "Append-only world events, derived state snapshots, command ingestion.",
+        "sourcePath": "$HAPA_DESKTOP_ROOT/hapa/docs/NODE_MAP.md"
+      },
+      "repo": {
+        "path": "$HAPA_DESKTOP_ROOT/hapa-janus-world-node",
+        "exists": true,
+        "isGitWorkTree": true,
+        "branch": "main",
+        "commit": "5332a50cf863",
+        "commitDate": "2026-05-22T11:43:51-07:00",
+        "dirtyCount": 2,
+        "statusHash": "c5097b7c69ec127a",
+        "statusSample": [
+          "M .gitignore",
+          "?? SECURITY.md"
+        ]
+      },
+      "readme": {
+        "exists": true,
+        "path": "$HAPA_DESKTOP_ROOT/hapa-janus-world-node/README.md",
+        "title": "Hapa Janus World Node",
+        "lineCount": 95,
+        "sha256": "8293dcaec88809f1"
+      },
+      "package": null,
+      "metrics": {
+        "fileCount": 24,
+        "byteCount": 1402344,
+        "markdownFileCount": 3,
+        "testLikeFileCount": 2,
+        "sourceLikeFileCount": 0,
+        "topExtensions": [
+          {
+            "extension": ".py",
+            "count": 10
+          },
+          {
+            "extension": "[none]",
+            "count": 5
+          },
+          {
+            "extension": ".md",
+            "count": 3
+          },
+          {
+            "extension": ".html",
+            "count": 1
+          },
+          {
+            "extension": ".png",
+            "count": 1
+          },
+          {
+            "extension": ".sqlite3",
+            "count": 1
+          },
+          {
+            "extension": ".sqlite3-shm",
+            "count": 1
+          },
+          {
+            "extension": ".sqlite3-wal",
+            "count": 1
+          },
+          {
+            "extension": ".txt",
+            "count": 1
+          }
+        ]
+      },
+      "provenance": {
+        "verifiedRepoFactSources": [
+          {
+            "sourceId": "node-map",
+            "path": "$HAPA_DESKTOP_ROOT/hapa/docs/NODE_MAP.md"
+          },
+          {
+            "sourceId": "git",
+            "path": "$HAPA_DESKTOP_ROOT/hapa-janus-world-node",
+            "commands": [
+              "status --short",
+              "branch --show-current",
+              "rev-parse --short=12 HEAD"
+            ]
+          },
+          {
+            "sourceId": "repo-walk",
+            "path": "$HAPA_DESKTOP_ROOT/hapa-janus-world-node",
+            "excludedDirs": [
+              ".git",
+              ".mypy_cache",
+              ".next",
+              ".pytest_cache",
+              ".venv",
+              "Library",
+              "Logs",
+              "Obj",
+              "Temp",
+              "__pycache__",
+              "build",
+              "dist",
+              "node_modules",
+              "venv"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hapa-lance-node",
+      "displayName": "hapa-lance-node",
+      "snapshotId": "hapa-lance-node-20260529",
+      "capturedAt": "2026-05-29T00:00:00Z",
+      "nodeMap": {
+        "status": "Core",
+        "role": "Index/projection",
+        "ecosystemMeaning": "Cards, wiki chunks, embeddings, multimodal records, and retrieval datasets.",
+        "sourcePath": "$HAPA_DESKTOP_ROOT/hapa/docs/NODE_MAP.md"
+      },
+      "repo": {
+        "path": "$HAPA_DESKTOP_ROOT/hapa-lance-node",
+        "exists": true,
+        "isGitWorkTree": true,
+        "branch": "main",
+        "commit": "7841be15e2ea",
+        "commitDate": "2026-05-27T20:25:13-07:00",
+        "dirtyCount": 0,
+        "statusHash": "e3b0c44298fc1c14",
+        "statusSample": []
+      },
+      "readme": {
+        "exists": true,
+        "path": "$HAPA_DESKTOP_ROOT/hapa-lance-node/README.md",
+        "title": "Hapa Lance Node",
+        "lineCount": 205,
+        "sha256": "78d17c82be344a27"
+      },
+      "package": null,
+      "metrics": {
+        "fileCount": 94,
+        "byteCount": 955817,
+        "markdownFileCount": 5,
+        "testLikeFileCount": 51,
+        "sourceLikeFileCount": 0,
+        "topExtensions": [
+          {
+            "extension": ".lance",
+            "count": 21
+          },
+          {
+            "extension": ".manifest",
+            "count": 21
+          },
+          {
+            "extension": ".txn",
+            "count": 21
+          },
+          {
+            "extension": ".py",
+            "count": 10
+          },
+          {
+            "extension": ".jpg",
+            "count": 7
+          },
+          {
+            "extension": ".md",
+            "count": 5
+          },
+          {
+            "extension": "[none]",
+            "count": 5
+          },
+          {
+            "extension": ".html",
+            "count": 1
+          },
+          {
+            "extension": ".mp4",
+            "count": 1
+          },
+          {
+            "extension": ".png",
+            "count": 1
+          }
+        ]
+      },
+      "provenance": {
+        "verifiedRepoFactSources": [
+          {
+            "sourceId": "node-map",
+            "path": "$HAPA_DESKTOP_ROOT/hapa/docs/NODE_MAP.md"
+          },
+          {
+            "sourceId": "git",
+            "path": "$HAPA_DESKTOP_ROOT/hapa-lance-node",
+            "commands": [
+              "status --short",
+              "branch --show-current",
+              "rev-parse --short=12 HEAD"
+            ]
+          },
+          {
+            "sourceId": "repo-walk",
+            "path": "$HAPA_DESKTOP_ROOT/hapa-lance-node",
+            "excludedDirs": [
+              ".git",
+              ".mypy_cache",
+              ".next",
+              ".pytest_cache",
+              ".venv",
+              "Library",
+              "Logs",
+              "Obj",
+              "Temp",
+              "__pycache__",
+              "build",
+              "dist",
+              "node_modules",
+              "venv"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "contentHash": "999e3634443dad5e"
+}

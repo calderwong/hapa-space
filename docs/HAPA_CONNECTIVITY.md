@@ -61,9 +61,11 @@ This repo is a user-facing Hapa app surface that should link back to the shared 
 
 Source code, docs, schemas, and tiny fixtures are Git candidates after preflight. Runtime DBs, WAL/SHM files, local tokens, generated media, model weights, logs, app bundles, and vault exports stay out of public Git and should be represented by pointer manifests or rebuild instructions.
 
+Repo-specific source and companion-asset rules live in `docs/PUBLICATION_BOUNDARY.md`.
+
 ## Open Gates
 
-- Review 25 dirty working-tree entries before pinning.
+- Review staged Unity source/docs separately from ignored vendor kit and capture output before pushing.
 
 ## Safe Next Commands
 

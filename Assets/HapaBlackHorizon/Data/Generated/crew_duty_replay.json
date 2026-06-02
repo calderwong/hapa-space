@@ -1,0 +1,3794 @@
+{
+  "schemaVersion": "0.2.0",
+  "crewDutyReplayId": "black-horizon-crew-duty-20260530T200025Z",
+  "generatedAt": "2026-05-30T20:00:25Z",
+  "source": {
+    "producer": "hapa-fleet-compiler/generate_crew_duty_replay.py",
+    "truthRule": "Crew duty and identity records are deterministic visual/proposal records derived from manifest duties, runtime read-only duties, append-only Overwatch events, and local project context. Identity does not grant execution authority.",
+    "manifestPath": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/fleet_manifest.json",
+    "runtimeStatePath": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json",
+    "eventLogPath": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson",
+    "eventCount": 306
+  },
+  "summary": {
+    "nodeCount": 10,
+    "crewSlots": 40,
+    "assignedDuties": 61,
+    "replayEvents": 39,
+    "mappedBoardTasks": 19,
+    "safeReplayOnly": true,
+    "identityRecords": 40,
+    "humanIdentityRecords": 10,
+    "avatarIdentityRecords": 10,
+    "agentIdentityRecords": 10,
+    "cronIdentityRecords": 10,
+    "serviceDutyIdentityRecords": 10,
+    "placeholderIdentityRecords": 10,
+    "authorityDisabledRecords": 40,
+    "identityKinds": [
+      "codex_agent",
+      "hapa_avatar",
+      "human_steward",
+      "service_duty"
+    ]
+  },
+  "nodes": [
+    {
+      "id": "hapa-dev-proto",
+      "displayName": "hapa-dev-proto",
+      "nodeType": "Command/App Hub",
+      "shipClass": "Command Carrier",
+      "crewCapacity": 10,
+      "crew": [
+        {
+          "id": "hapa-dev-proto-crew-01",
+          "label": "hapa-dev-proto Human Steward",
+          "role": "Captain Avatar",
+          "identityKind": "human_steward",
+          "provenanceKinds": [
+            "human"
+          ],
+          "authorityStatus": "visual_only_no_execution_authority",
+          "identity": {
+            "id": "human_steward-hapa-dev-proto-01",
+            "kind": "human_steward",
+            "displayName": "Human Steward",
+            "truthStatus": "inferred_from_local_project_context",
+            "provenanceSource": "deterministic crew identity mapping",
+            "linkedActor": "Human",
+            "attribution": "hapa-dev-proto / Bridge / App build",
+            "summary": "Human stewardship slot inferred from local repository/project context; not an authorization grant."
+          },
+          "avatar": {
+            "id": "avatar-proxy-human-steward-hapa-dev-proto-01",
+            "kind": "visual_avatar_proxy",
+            "truthStatus": "inferred_from_local_project_context",
+            "summary": "Visual proxy for Human Steward; not a live actor or permission-bearing identity."
+          },
+          "authority": {
+            "status": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canMutateRepositories": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "permissionSource": "not_granted",
+            "summary": "Identity can be displayed in replay/provenance UI only. It cannot execute jobs, call services, write assets, or mutate repositories."
+          },
+          "station": "Bridge",
+          "primaryDuty": "App build",
+          "knowledgeScope": [
+            "fleet_manifest",
+            "node_runtime_state",
+            "overwatch_event_log",
+            "crew_identity_provenance"
+          ],
+          "source": "deterministic node duty mapping"
+        },
+        {
+          "id": "hapa-dev-proto-crew-02",
+          "label": "hapa-dev-proto Hapa Avatar",
+          "role": "Systems Avatar",
+          "identityKind": "hapa_avatar",
+          "provenanceKinds": [
+            "avatar",
+            "placeholder"
+          ],
+          "authorityStatus": "visual_only_no_execution_authority",
+          "identity": {
+            "id": "hapa_avatar-hapa-dev-proto-02",
+            "kind": "hapa_avatar",
+            "displayName": "Hapa Avatar",
+            "truthStatus": "procedural_placeholder",
+            "provenanceSource": "deterministic crew identity mapping",
+            "linkedActor": "Avatar",
+            "attribution": "hapa-dev-proto / Comms / Card route check",
+            "summary": "Procedural Hapa avatar shell for this node; visual crew identity only until a real avatar record is linked."
+          },
+          "avatar": {
+            "id": "avatar-proxy-hapa-avatar-hapa-dev-proto-02",
+            "kind": "hapa_avatar_placeholder",
+            "truthStatus": "procedural_placeholder",
+            "summary": "Visual proxy for Hapa Avatar; not a live actor or permission-bearing identity."
+          },
+          "authority": {
+            "status": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canMutateRepositories": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "permissionSource": "not_granted",
+            "summary": "Identity can be displayed in replay/provenance UI only. It cannot execute jobs, call services, write assets, or mutate repositories."
+          },
+          "station": "Comms",
+          "primaryDuty": "Card route check",
+          "knowledgeScope": [
+            "fleet_manifest",
+            "node_runtime_state",
+            "overwatch_event_log",
+            "crew_identity_provenance"
+          ],
+          "source": "deterministic node duty mapping"
+        },
+        {
+          "id": "hapa-dev-proto-crew-03",
+          "label": "hapa-dev-proto Green Codex Agent",
+          "role": "Operations Avatar",
+          "identityKind": "codex_agent",
+          "provenanceKinds": [
+            "agent"
+          ],
+          "authorityStatus": "visual_only_no_execution_authority",
+          "identity": {
+            "id": "codex_agent-hapa-dev-proto-03",
+            "kind": "codex_agent",
+            "displayName": "Green Codex Agent",
+            "truthStatus": "procedural_coordination_record",
+            "provenanceSource": "deterministic crew identity mapping",
+            "linkedActor": "Green",
+            "attribution": "hapa-dev-proto / Card Bay / Chat flow test",
+            "summary": "Codex Green work slot inferred from node role and Overwatch protocol ownership."
+          },
+          "avatar": {
+            "id": "avatar-proxy-codex-agent-hapa-dev-proto-03",
+            "kind": "visual_avatar_proxy",
+            "truthStatus": "procedural_coordination_record",
+            "summary": "Visual proxy for Green Codex Agent; not a live actor or permission-bearing identity."
+          },
+          "authority": {
+            "status": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canMutateRepositories": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "permissionSource": "not_granted",
+            "summary": "Identity can be displayed in replay/provenance UI only. It cannot execute jobs, call services, write assets, or mutate repositories."
+          },
+          "station": "Card Bay",
+          "primaryDuty": "Chat flow test",
+          "knowledgeScope": [
+            "fleet_manifest",
+            "node_runtime_state",
+            "overwatch_event_log",
+            "crew_identity_provenance"
+          ],
+          "source": "deterministic node duty mapping"
+        },
+        {
+          "id": "hapa-dev-proto-crew-04",
+          "label": "hapa-dev-proto Service Duty Watch",
+          "role": "Archive Avatar",
+          "identityKind": "service_duty",
+          "provenanceKinds": [
+            "service_duty",
+            "cron_duty"
+          ],
+          "authorityStatus": "visual_only_no_execution_authority",
+          "identity": {
+            "id": "service_duty-hapa-dev-proto-04",
+            "kind": "service_duty",
+            "displayName": "Service Duty Watch",
+            "truthStatus": "procedural_duty_record",
+            "provenanceSource": "deterministic crew identity mapping",
+            "linkedActor": "Node Runtime",
+            "attribution": "hapa-dev-proto / Archive / SQLite projection check",
+            "summary": "Automated watch/cron-service duty slot for read-only checks and visual replay only."
+          },
+          "avatar": {
+            "id": "avatar-proxy-service-duty-hapa-dev-proto-04",
+            "kind": "visual_avatar_proxy",
+            "truthStatus": "procedural_duty_record",
+            "summary": "Visual proxy for Service Duty Watch; not a live actor or permission-bearing identity."
+          },
+          "authority": {
+            "status": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canMutateRepositories": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "permissionSource": "not_granted",
+            "summary": "Identity can be displayed in replay/provenance UI only. It cannot execute jobs, call services, write assets, or mutate repositories."
+          },
+          "station": "Archive",
+          "primaryDuty": "SQLite projection check",
+          "knowledgeScope": [
+            "fleet_manifest",
+            "node_runtime_state",
+            "overwatch_event_log",
+            "crew_identity_provenance"
+          ],
+          "source": "deterministic node duty mapping"
+        }
+      ],
+      "duties": [
+        {
+          "id": "hapa-dev-proto-manifest-app-build",
+          "dutyId": "manifest-app-build",
+          "label": "App build",
+          "assignedCrewId": "hapa-dev-proto-crew-01",
+          "assignedCrewLabel": "hapa-dev-proto Human Steward",
+          "assignedIdentityKind": "human_steward",
+          "assignedProvenanceKinds": [
+            "human"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Bridge",
+          "status": "scheduled",
+          "truthStatus": "static_manifest",
+          "commandSafety": "proposal_only",
+          "cadence": "manual_card_or_crew_order",
+          "source": "fleet_manifest.json",
+          "summary": "Manifest duty slot for hapa-dev-proto.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-dev-proto-manifest-card-route-check",
+          "dutyId": "manifest-card-route-check",
+          "label": "Card route check",
+          "assignedCrewId": "hapa-dev-proto-crew-02",
+          "assignedCrewLabel": "hapa-dev-proto Hapa Avatar",
+          "assignedIdentityKind": "hapa_avatar",
+          "assignedProvenanceKinds": [
+            "avatar",
+            "placeholder"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Comms",
+          "status": "scheduled",
+          "truthStatus": "static_manifest",
+          "commandSafety": "proposal_only",
+          "cadence": "manual_card_or_crew_order",
+          "source": "fleet_manifest.json",
+          "summary": "Manifest duty slot for hapa-dev-proto.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-dev-proto-manifest-chat-flow-test",
+          "dutyId": "manifest-chat-flow-test",
+          "label": "Chat flow test",
+          "assignedCrewId": "hapa-dev-proto-crew-03",
+          "assignedCrewLabel": "hapa-dev-proto Green Codex Agent",
+          "assignedIdentityKind": "codex_agent",
+          "assignedProvenanceKinds": [
+            "agent"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Card Bay",
+          "status": "scheduled",
+          "truthStatus": "static_manifest",
+          "commandSafety": "proposal_only",
+          "cadence": "manual_card_or_crew_order",
+          "source": "fleet_manifest.json",
+          "summary": "Manifest duty slot for hapa-dev-proto.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-dev-proto-manifest-sqlite-projection-check",
+          "dutyId": "manifest-sqlite-projection-check",
+          "label": "SQLite projection check",
+          "assignedCrewId": "hapa-dev-proto-crew-04",
+          "assignedCrewLabel": "hapa-dev-proto Service Duty Watch",
+          "assignedIdentityKind": "service_duty",
+          "assignedProvenanceKinds": [
+            "service_duty",
+            "cron_duty"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Archive",
+          "status": "scheduled",
+          "truthStatus": "static_manifest",
+          "commandSafety": "proposal_only",
+          "cadence": "manual_card_or_crew_order",
+          "source": "fleet_manifest.json",
+          "summary": "Manifest duty slot for hapa-dev-proto.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-dev-proto-repo-status-check",
+          "dutyId": "repo-status-check",
+          "label": "Repo status check",
+          "assignedCrewId": "hapa-dev-proto-crew-01",
+          "assignedCrewLabel": "hapa-dev-proto Human Steward",
+          "assignedIdentityKind": "human_steward",
+          "assignedProvenanceKinds": [
+            "human"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Operations",
+          "status": "warning",
+          "truthStatus": "live_observation",
+          "commandSafety": "read_only",
+          "cadence": "read_only_observation",
+          "source": "local git command",
+          "summary": "Current git observation: 1185 status line(s), treat as a coordination/repair signal.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-dev-proto-service-health",
+          "dutyId": "service-health",
+          "label": "Service health",
+          "assignedCrewId": "hapa-dev-proto-crew-02",
+          "assignedCrewLabel": "hapa-dev-proto Hapa Avatar",
+          "assignedIdentityKind": "hapa_avatar",
+          "assignedProvenanceKinds": [
+            "avatar",
+            "placeholder"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Operations",
+          "status": "not_run",
+          "truthStatus": "unknown",
+          "commandSafety": "read_only",
+          "cadence": "read_only_observation",
+          "source": "planned",
+          "summary": "A real read-only service endpoint or process check is not connected yet.",
+          "replaySafety": "visual_only"
+        }
+      ],
+      "replayEvents": [
+        {
+          "id": "board-evt_1780163303844_2572e322",
+          "kind": "overwatch_board_event",
+          "truthStatus": "verified_event",
+          "observedAt": "2026-05-30T17:48:23.843Z",
+          "actor": "Blue",
+          "actorIdentityKind": "codex_agent",
+          "actorAuthorityStatus": "visual_only_no_execution_authority",
+          "sourceEventId": "evt_1780163303844_2572e322",
+          "taskId": "operational-room-panels-phase1",
+          "summary": "Upgraded room panel manifest to schema 0.2.0 with explicit operational groups and provenance labels. Dev/App Hub and Telemetry ships now separate static manifes",
+          "replayAction": "show_as_ship_activity",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "board-evt_1780163303845_bd2ca437",
+          "kind": "overwatch_board_event",
+          "truthStatus": "verified_event",
+          "observedAt": "2026-05-30T17:48:23.845Z",
+          "actor": "Overwatch",
+          "actorIdentityKind": "codex_agent",
+          "actorAuthorityStatus": "visual_only_no_execution_authority",
+          "sourceEventId": "evt_1780163303845_bd2ca437",
+          "taskId": "operational-room-panels-phase1",
+          "summary": "telemetry",
+          "replayAction": "show_as_ship_activity",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "board-evt_1780163303845_db71560c",
+          "kind": "overwatch_board_event",
+          "truthStatus": "verified_event",
+          "observedAt": "2026-05-30T17:48:23.845Z",
+          "actor": "Overwatch",
+          "actorIdentityKind": "codex_agent",
+          "actorAuthorityStatus": "visual_only_no_execution_authority",
+          "sourceEventId": "evt_1780163303845_db71560c",
+          "taskId": "operational-room-panels-phase1",
+          "summary": "Operational room panels phase 1 verified",
+          "replayAction": "show_as_ship_activity",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "board-evt_1780163303846_e199e45e",
+          "kind": "overwatch_board_event",
+          "truthStatus": "verified_event",
+          "observedAt": "2026-05-30T17:48:23.846Z",
+          "actor": "Overwatch",
+          "actorIdentityKind": "codex_agent",
+          "actorAuthorityStatus": "visual_only_no_execution_authority",
+          "sourceEventId": "evt_1780163303846_e199e45e",
+          "taskId": "operational-room-panels-phase1",
+          "summary": "Acceptance met: schema 0.2.0 group/provenance panels, dev+telemetry grouped operational surfaces, Unity runtime probe failures [].",
+          "replayAction": "show_as_ship_activity",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "runtime-hapa-dev-proto-repo-status-check",
+          "kind": "runtime_duty_snapshot",
+          "truthStatus": "live_observation",
+          "observedAt": "2026-05-30T16:47:25Z",
+          "actor": "Node Runtime",
+          "actorIdentityKind": "service_duty",
+          "actorAuthorityStatus": "visual_only_no_execution_authority",
+          "sourceEventId": "",
+          "taskId": "",
+          "summary": "Current git observation: 1185 status line(s), treat as a coordination/repair signal.",
+          "replayAction": "show_as_crew_station_log",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "runtime-hapa-dev-proto-service-health",
+          "kind": "runtime_duty_snapshot",
+          "truthStatus": "unknown",
+          "observedAt": "2026-05-30T16:47:25Z",
+          "actor": "Node Runtime",
+          "actorIdentityKind": "service_duty",
+          "actorAuthorityStatus": "visual_only_no_execution_authority",
+          "sourceEventId": "",
+          "taskId": "",
+          "summary": "A real read-only service endpoint or process check is not connected yet.",
+          "replayAction": "show_as_crew_station_log",
+          "replaySafety": "visual_only"
+        }
+      ],
+      "safety": {
+        "commandSafety": "visual_only",
+        "mutationEnabled": false,
+        "rule": "Crew duties and replays are display/proposal records only. They do not run jobs, mutate repositories, deploy services, or claim live authority."
+      }
+    },
+    {
+      "id": "hapa-telemetry-node",
+      "displayName": "hapa-telemetry-node",
+      "nodeType": "Telemetry/Discovery",
+      "shipClass": "AWACS Telemetry Picket",
+      "crewCapacity": 4,
+      "crew": [
+        {
+          "id": "hapa-telemetry-node-crew-01",
+          "label": "hapa-telemetry-node Human Steward",
+          "role": "Captain Avatar",
+          "identityKind": "human_steward",
+          "provenanceKinds": [
+            "human"
+          ],
+          "authorityStatus": "visual_only_no_execution_authority",
+          "identity": {
+            "id": "human_steward-hapa-telemetry-node-01",
+            "kind": "human_steward",
+            "displayName": "Human Steward",
+            "truthStatus": "inferred_from_local_project_context",
+            "provenanceSource": "deterministic crew identity mapping",
+            "linkedActor": "Human",
+            "attribution": "hapa-telemetry-node / Bridge / Health patrol",
+            "summary": "Human stewardship slot inferred from local repository/project context; not an authorization grant."
+          },
+          "avatar": {
+            "id": "avatar-proxy-human-steward-hapa-telemetry-node-01",
+            "kind": "visual_avatar_proxy",
+            "truthStatus": "inferred_from_local_project_context",
+            "summary": "Visual proxy for Human Steward; not a live actor or permission-bearing identity."
+          },
+          "authority": {
+            "status": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canMutateRepositories": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "permissionSource": "not_granted",
+            "summary": "Identity can be displayed in replay/provenance UI only. It cannot execute jobs, call services, write assets, or mutate repositories."
+          },
+          "station": "Bridge",
+          "primaryDuty": "Health patrol",
+          "knowledgeScope": [
+            "fleet_manifest",
+            "node_runtime_state",
+            "overwatch_event_log",
+            "crew_identity_provenance"
+          ],
+          "source": "deterministic node duty mapping"
+        },
+        {
+          "id": "hapa-telemetry-node-crew-02",
+          "label": "hapa-telemetry-node Hapa Avatar",
+          "role": "Systems Avatar",
+          "identityKind": "hapa_avatar",
+          "provenanceKinds": [
+            "avatar",
+            "placeholder"
+          ],
+          "authorityStatus": "visual_only_no_execution_authority",
+          "identity": {
+            "id": "hapa_avatar-hapa-telemetry-node-02",
+            "kind": "hapa_avatar",
+            "displayName": "Hapa Avatar",
+            "truthStatus": "procedural_placeholder",
+            "provenanceSource": "deterministic crew identity mapping",
+            "linkedActor": "Avatar",
+            "attribution": "hapa-telemetry-node / Sensor Deck / Node registry scan",
+            "summary": "Procedural Hapa avatar shell for this node; visual crew identity only until a real avatar record is linked."
+          },
+          "avatar": {
+            "id": "avatar-proxy-hapa-avatar-hapa-telemetry-node-02",
+            "kind": "hapa_avatar_placeholder",
+            "truthStatus": "procedural_placeholder",
+            "summary": "Visual proxy for Hapa Avatar; not a live actor or permission-bearing identity."
+          },
+          "authority": {
+            "status": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canMutateRepositories": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "permissionSource": "not_granted",
+            "summary": "Identity can be displayed in replay/provenance UI only. It cannot execute jobs, call services, write assets, or mutate repositories."
+          },
+          "station": "Sensor Deck",
+          "primaryDuty": "Node registry scan",
+          "knowledgeScope": [
+            "fleet_manifest",
+            "node_runtime_state",
+            "overwatch_event_log",
+            "crew_identity_provenance"
+          ],
+          "source": "deterministic node duty mapping"
+        },
+        {
+          "id": "hapa-telemetry-node-crew-03",
+          "label": "hapa-telemetry-node Green Codex Agent",
+          "role": "Operations Avatar",
+          "identityKind": "codex_agent",
+          "provenanceKinds": [
+            "agent"
+          ],
+          "authorityStatus": "visual_only_no_execution_authority",
+          "identity": {
+            "id": "codex_agent-hapa-telemetry-node-03",
+            "kind": "codex_agent",
+            "displayName": "Green Codex Agent",
+            "truthStatus": "procedural_coordination_record",
+            "provenanceSource": "deterministic crew identity mapping",
+            "linkedActor": "Green",
+            "attribution": "hapa-telemetry-node / Navigation / Launcher check",
+            "summary": "Codex Green work slot inferred from node role and Overwatch protocol ownership."
+          },
+          "avatar": {
+            "id": "avatar-proxy-codex-agent-hapa-telemetry-node-03",
+            "kind": "visual_avatar_proxy",
+            "truthStatus": "procedural_coordination_record",
+            "summary": "Visual proxy for Green Codex Agent; not a live actor or permission-bearing identity."
+          },
+          "authority": {
+            "status": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canMutateRepositories": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "permissionSource": "not_granted",
+            "summary": "Identity can be displayed in replay/provenance UI only. It cannot execute jobs, call services, write assets, or mutate repositories."
+          },
+          "station": "Navigation",
+          "primaryDuty": "Launcher check",
+          "knowledgeScope": [
+            "fleet_manifest",
+            "node_runtime_state",
+            "overwatch_event_log",
+            "crew_identity_provenance"
+          ],
+          "source": "deterministic node duty mapping"
+        },
+        {
+          "id": "hapa-telemetry-node-crew-04",
+          "label": "hapa-telemetry-node Service Duty Watch",
+          "role": "Archive Avatar",
+          "identityKind": "service_duty",
+          "provenanceKinds": [
+            "service_duty",
+            "cron_duty"
+          ],
+          "authorityStatus": "visual_only_no_execution_authority",
+          "identity": {
+            "id": "service_duty-hapa-telemetry-node-04",
+            "kind": "service_duty",
+            "displayName": "Service Duty Watch",
+            "truthStatus": "procedural_duty_record",
+            "provenanceSource": "deterministic crew identity mapping",
+            "linkedActor": "Node Runtime",
+            "attribution": "hapa-telemetry-node / Med Bay / Service ping",
+            "summary": "Automated watch/cron-service duty slot for read-only checks and visual replay only."
+          },
+          "avatar": {
+            "id": "avatar-proxy-service-duty-hapa-telemetry-node-04",
+            "kind": "visual_avatar_proxy",
+            "truthStatus": "procedural_duty_record",
+            "summary": "Visual proxy for Service Duty Watch; not a live actor or permission-bearing identity."
+          },
+          "authority": {
+            "status": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canMutateRepositories": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "permissionSource": "not_granted",
+            "summary": "Identity can be displayed in replay/provenance UI only. It cannot execute jobs, call services, write assets, or mutate repositories."
+          },
+          "station": "Med Bay",
+          "primaryDuty": "Service ping",
+          "knowledgeScope": [
+            "fleet_manifest",
+            "node_runtime_state",
+            "overwatch_event_log",
+            "crew_identity_provenance"
+          ],
+          "source": "deterministic node duty mapping"
+        }
+      ],
+      "duties": [
+        {
+          "id": "hapa-telemetry-node-manifest-health-patrol",
+          "dutyId": "manifest-health-patrol",
+          "label": "Health patrol",
+          "assignedCrewId": "hapa-telemetry-node-crew-01",
+          "assignedCrewLabel": "hapa-telemetry-node Human Steward",
+          "assignedIdentityKind": "human_steward",
+          "assignedProvenanceKinds": [
+            "human"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Bridge",
+          "status": "scheduled",
+          "truthStatus": "static_manifest",
+          "commandSafety": "proposal_only",
+          "cadence": "manual_card_or_crew_order",
+          "source": "fleet_manifest.json",
+          "summary": "Manifest duty slot for hapa-telemetry-node.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-telemetry-node-manifest-node-registry-scan",
+          "dutyId": "manifest-node-registry-scan",
+          "label": "Node registry scan",
+          "assignedCrewId": "hapa-telemetry-node-crew-02",
+          "assignedCrewLabel": "hapa-telemetry-node Hapa Avatar",
+          "assignedIdentityKind": "hapa_avatar",
+          "assignedProvenanceKinds": [
+            "avatar",
+            "placeholder"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Sensor Deck",
+          "status": "scheduled",
+          "truthStatus": "static_manifest",
+          "commandSafety": "proposal_only",
+          "cadence": "manual_card_or_crew_order",
+          "source": "fleet_manifest.json",
+          "summary": "Manifest duty slot for hapa-telemetry-node.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-telemetry-node-manifest-launcher-check",
+          "dutyId": "manifest-launcher-check",
+          "label": "Launcher check",
+          "assignedCrewId": "hapa-telemetry-node-crew-03",
+          "assignedCrewLabel": "hapa-telemetry-node Green Codex Agent",
+          "assignedIdentityKind": "codex_agent",
+          "assignedProvenanceKinds": [
+            "agent"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Navigation",
+          "status": "scheduled",
+          "truthStatus": "static_manifest",
+          "commandSafety": "proposal_only",
+          "cadence": "manual_card_or_crew_order",
+          "source": "fleet_manifest.json",
+          "summary": "Manifest duty slot for hapa-telemetry-node.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-telemetry-node-manifest-service-ping",
+          "dutyId": "manifest-service-ping",
+          "label": "Service ping",
+          "assignedCrewId": "hapa-telemetry-node-crew-04",
+          "assignedCrewLabel": "hapa-telemetry-node Service Duty Watch",
+          "assignedIdentityKind": "service_duty",
+          "assignedProvenanceKinds": [
+            "service_duty",
+            "cron_duty"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Med Bay",
+          "status": "scheduled",
+          "truthStatus": "static_manifest",
+          "commandSafety": "proposal_only",
+          "cadence": "manual_card_or_crew_order",
+          "source": "fleet_manifest.json",
+          "summary": "Manifest duty slot for hapa-telemetry-node.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-telemetry-node-repo-status-check",
+          "dutyId": "repo-status-check",
+          "label": "Repo status check",
+          "assignedCrewId": "hapa-telemetry-node-crew-01",
+          "assignedCrewLabel": "hapa-telemetry-node Human Steward",
+          "assignedIdentityKind": "human_steward",
+          "assignedProvenanceKinds": [
+            "human"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Operations",
+          "status": "passed",
+          "truthStatus": "live_observation",
+          "commandSafety": "read_only",
+          "cadence": "read_only_observation",
+          "source": "local git command",
+          "summary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-telemetry-node-service-health",
+          "dutyId": "service-health",
+          "label": "Service health",
+          "assignedCrewId": "hapa-telemetry-node-crew-02",
+          "assignedCrewLabel": "hapa-telemetry-node Hapa Avatar",
+          "assignedIdentityKind": "hapa_avatar",
+          "assignedProvenanceKinds": [
+            "avatar",
+            "placeholder"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Operations",
+          "status": "not_run",
+          "truthStatus": "unknown",
+          "commandSafety": "read_only",
+          "cadence": "read_only_observation",
+          "source": "planned",
+          "summary": "A real read-only service endpoint or process check is not connected yet.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-telemetry-node-telemetry-patrol-visual-route-check",
+          "dutyId": "telemetry-patrol-visual-route-check",
+          "label": "Telemetry Patrol visual route",
+          "assignedCrewId": "hapa-telemetry-node-crew-03",
+          "assignedCrewLabel": "hapa-telemetry-node Green Codex Agent",
+          "assignedIdentityKind": "codex_agent",
+          "assignedProvenanceKinds": [
+            "agent"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Operations",
+          "status": "passed",
+          "truthStatus": "live_observation",
+          "commandSafety": "read_only",
+          "cadence": "read_only_observation",
+          "source": "/tmp/hapa_black_horizon_runtime_probe.json",
+          "summary": "Safe visual duty route accepted. This is not a service-health check.",
+          "replaySafety": "visual_only"
+        }
+      ],
+      "replayEvents": [
+        {
+          "id": "board-evt_1780160103190_4a062995",
+          "kind": "overwatch_board_event",
+          "truthStatus": "live_observation",
+          "observedAt": "2026-05-30T16:55:03.190Z",
+          "actor": "Overwatch",
+          "actorIdentityKind": "codex_agent",
+          "actorAuthorityStatus": "visual_only_no_execution_authority",
+          "sourceEventId": "evt_1780160103190_4a062995",
+          "taskId": "first-real-readonly-node-duty",
+          "summary": "telemetry",
+          "replayAction": "show_as_ship_activity",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "board-evt_1780160103190_8cb63c9d",
+          "kind": "overwatch_board_event",
+          "truthStatus": "verified_event",
+          "observedAt": "2026-05-30T16:55:03.190Z",
+          "actor": "Overwatch",
+          "actorIdentityKind": "codex_agent",
+          "actorAuthorityStatus": "visual_only_no_execution_authority",
+          "sourceEventId": "evt_1780160103190_8cb63c9d",
+          "taskId": "first-real-readonly-node-duty",
+          "summary": "First real read-only node duty verified",
+          "replayAction": "show_as_ship_activity",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "board-evt_1780160103191_e49b1a50",
+          "kind": "overwatch_board_event",
+          "truthStatus": "verified_event",
+          "observedAt": "2026-05-30T16:55:03.191Z",
+          "actor": "Overwatch",
+          "actorIdentityKind": "codex_agent",
+          "actorAuthorityStatus": "visual_only_no_execution_authority",
+          "sourceEventId": "evt_1780160103191_e49b1a50",
+          "taskId": "first-real-readonly-node-duty",
+          "summary": "Acceptance met: selected node duty resolves to a generated read-only runtime duty result, displays in-scene, and smoke verifies the path.",
+          "replayAction": "show_as_ship_activity",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "board-evt_1780171197939_06021b9a",
+          "kind": "overwatch_board_event",
+          "truthStatus": "verified_event",
+          "observedAt": "2026-05-30T19:59:57.939Z",
+          "actor": "Blue",
+          "actorIdentityKind": "codex_agent",
+          "actorAuthorityStatus": "visual_only_no_execution_authority",
+          "sourceEventId": "evt_1780171197939_06021b9a",
+          "taskId": "phase2-real-node-capability-ingest",
+          "summary": "Real node health and capability ingest",
+          "replayAction": "show_as_ship_activity",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "runtime-hapa-telemetry-node-repo-status-check",
+          "kind": "runtime_duty_snapshot",
+          "truthStatus": "live_observation",
+          "observedAt": "2026-05-30T16:47:25Z",
+          "actor": "Node Runtime",
+          "actorIdentityKind": "service_duty",
+          "actorAuthorityStatus": "visual_only_no_execution_authority",
+          "sourceEventId": "",
+          "taskId": "",
+          "summary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits.",
+          "replayAction": "show_as_crew_station_log",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "runtime-hapa-telemetry-node-service-health",
+          "kind": "runtime_duty_snapshot",
+          "truthStatus": "unknown",
+          "observedAt": "2026-05-30T16:47:25Z",
+          "actor": "Node Runtime",
+          "actorIdentityKind": "service_duty",
+          "actorAuthorityStatus": "visual_only_no_execution_authority",
+          "sourceEventId": "",
+          "taskId": "",
+          "summary": "A real read-only service endpoint or process check is not connected yet.",
+          "replayAction": "show_as_crew_station_log",
+          "replaySafety": "visual_only"
+        }
+      ],
+      "safety": {
+        "commandSafety": "visual_only",
+        "mutationEnabled": false,
+        "rule": "Crew duties and replays are display/proposal records only. They do not run jobs, mutate repositories, deploy services, or claim live authority."
+      }
+    },
+    {
+      "id": "hapa-anvil-node",
+      "displayName": "hapa-anvil-node",
+      "nodeType": "Card/Forge/Validator",
+      "shipClass": "Card Forge Shipyard",
+      "crewCapacity": 6,
+      "crew": [
+        {
+          "id": "hapa-anvil-node-crew-01",
+          "label": "hapa-anvil-node Human Steward",
+          "role": "Captain Avatar",
+          "identityKind": "human_steward",
+          "provenanceKinds": [
+            "human"
+          ],
+          "authorityStatus": "visual_only_no_execution_authority",
+          "identity": {
+            "id": "human_steward-hapa-anvil-node-01",
+            "kind": "human_steward",
+            "displayName": "Human Steward",
+            "truthStatus": "inferred_from_local_project_context",
+            "provenanceSource": "deterministic crew identity mapping",
+            "linkedActor": "Human",
+            "attribution": "hapa-anvil-node / Forge / Forge card",
+            "summary": "Human stewardship slot inferred from local repository/project context; not an authorization grant."
+          },
+          "avatar": {
+            "id": "avatar-proxy-human-steward-hapa-anvil-node-01",
+            "kind": "visual_avatar_proxy",
+            "truthStatus": "inferred_from_local_project_context",
+            "summary": "Visual proxy for Human Steward; not a live actor or permission-bearing identity."
+          },
+          "authority": {
+            "status": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canMutateRepositories": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "permissionSource": "not_granted",
+            "summary": "Identity can be displayed in replay/provenance UI only. It cannot execute jobs, call services, write assets, or mutate repositories."
+          },
+          "station": "Forge",
+          "primaryDuty": "Forge card",
+          "knowledgeScope": [
+            "fleet_manifest",
+            "node_runtime_state",
+            "overwatch_event_log",
+            "crew_identity_provenance"
+          ],
+          "source": "deterministic node duty mapping"
+        },
+        {
+          "id": "hapa-anvil-node-crew-02",
+          "label": "hapa-anvil-node Hapa Avatar",
+          "role": "Systems Avatar",
+          "identityKind": "hapa_avatar",
+          "provenanceKinds": [
+            "avatar",
+            "placeholder"
+          ],
+          "authorityStatus": "visual_only_no_execution_authority",
+          "identity": {
+            "id": "hapa_avatar-hapa-anvil-node-02",
+            "kind": "hapa_avatar",
+            "displayName": "Hapa Avatar",
+            "truthStatus": "procedural_placeholder",
+            "provenanceSource": "deterministic crew identity mapping",
+            "linkedActor": "Avatar",
+            "attribution": "hapa-anvil-node / Inspection Table / Evaluate artifact",
+            "summary": "Procedural Hapa avatar shell for this node; visual crew identity only until a real avatar record is linked."
+          },
+          "avatar": {
+            "id": "avatar-proxy-hapa-avatar-hapa-anvil-node-02",
+            "kind": "hapa_avatar_placeholder",
+            "truthStatus": "procedural_placeholder",
+            "summary": "Visual proxy for Hapa Avatar; not a live actor or permission-bearing identity."
+          },
+          "authority": {
+            "status": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canMutateRepositories": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "permissionSource": "not_granted",
+            "summary": "Identity can be displayed in replay/provenance UI only. It cannot execute jobs, call services, write assets, or mutate repositories."
+          },
+          "station": "Inspection Table",
+          "primaryDuty": "Evaluate artifact",
+          "knowledgeScope": [
+            "fleet_manifest",
+            "node_runtime_state",
+            "overwatch_event_log",
+            "crew_identity_provenance"
+          ],
+          "source": "deterministic node duty mapping"
+        },
+        {
+          "id": "hapa-anvil-node-crew-03",
+          "label": "hapa-anvil-node Blue Codex Agent",
+          "role": "Operations Avatar",
+          "identityKind": "codex_agent",
+          "provenanceKinds": [
+            "agent"
+          ],
+          "authorityStatus": "visual_only_no_execution_authority",
+          "identity": {
+            "id": "codex_agent-hapa-anvil-node-03",
+            "kind": "codex_agent",
+            "displayName": "Blue Codex Agent",
+            "truthStatus": "procedural_coordination_record",
+            "provenanceSource": "deterministic crew identity mapping",
+            "linkedActor": "Blue",
+            "attribution": "hapa-anvil-node / Cargo Bay / Validate metadata",
+            "summary": "Codex Blue work slot inferred from node role and Overwatch protocol ownership."
+          },
+          "avatar": {
+            "id": "avatar-proxy-codex-agent-hapa-anvil-node-03",
+            "kind": "visual_avatar_proxy",
+            "truthStatus": "procedural_coordination_record",
+            "summary": "Visual proxy for Blue Codex Agent; not a live actor or permission-bearing identity."
+          },
+          "authority": {
+            "status": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canMutateRepositories": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "permissionSource": "not_granted",
+            "summary": "Identity can be displayed in replay/provenance UI only. It cannot execute jobs, call services, write assets, or mutate repositories."
+          },
+          "station": "Cargo Bay",
+          "primaryDuty": "Validate metadata",
+          "knowledgeScope": [
+            "fleet_manifest",
+            "node_runtime_state",
+            "overwatch_event_log",
+            "crew_identity_provenance"
+          ],
+          "source": "deterministic node duty mapping"
+        },
+        {
+          "id": "hapa-anvil-node-crew-04",
+          "label": "hapa-anvil-node Service Duty Watch",
+          "role": "Archive Avatar",
+          "identityKind": "service_duty",
+          "provenanceKinds": [
+            "service_duty",
+            "cron_duty"
+          ],
+          "authorityStatus": "visual_only_no_execution_authority",
+          "identity": {
+            "id": "service_duty-hapa-anvil-node-04",
+            "kind": "service_duty",
+            "displayName": "Service Duty Watch",
+            "truthStatus": "procedural_duty_record",
+            "provenanceSource": "deterministic crew identity mapping",
+            "linkedActor": "Node Runtime",
+            "attribution": "hapa-anvil-node / Holo Table / Mint ship card",
+            "summary": "Automated watch/cron-service duty slot for read-only checks and visual replay only."
+          },
+          "avatar": {
+            "id": "avatar-proxy-service-duty-hapa-anvil-node-04",
+            "kind": "visual_avatar_proxy",
+            "truthStatus": "procedural_duty_record",
+            "summary": "Visual proxy for Service Duty Watch; not a live actor or permission-bearing identity."
+          },
+          "authority": {
+            "status": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canMutateRepositories": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "permissionSource": "not_granted",
+            "summary": "Identity can be displayed in replay/provenance UI only. It cannot execute jobs, call services, write assets, or mutate repositories."
+          },
+          "station": "Holo Table",
+          "primaryDuty": "Mint ship card",
+          "knowledgeScope": [
+            "fleet_manifest",
+            "node_runtime_state",
+            "overwatch_event_log",
+            "crew_identity_provenance"
+          ],
+          "source": "deterministic node duty mapping"
+        }
+      ],
+      "duties": [
+        {
+          "id": "hapa-anvil-node-manifest-forge-card",
+          "dutyId": "manifest-forge-card",
+          "label": "Forge card",
+          "assignedCrewId": "hapa-anvil-node-crew-01",
+          "assignedCrewLabel": "hapa-anvil-node Human Steward",
+          "assignedIdentityKind": "human_steward",
+          "assignedProvenanceKinds": [
+            "human"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Forge",
+          "status": "scheduled",
+          "truthStatus": "static_manifest",
+          "commandSafety": "proposal_only",
+          "cadence": "manual_card_or_crew_order",
+          "source": "fleet_manifest.json",
+          "summary": "Manifest duty slot for hapa-anvil-node.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-anvil-node-manifest-evaluate-artifact",
+          "dutyId": "manifest-evaluate-artifact",
+          "label": "Evaluate artifact",
+          "assignedCrewId": "hapa-anvil-node-crew-02",
+          "assignedCrewLabel": "hapa-anvil-node Hapa Avatar",
+          "assignedIdentityKind": "hapa_avatar",
+          "assignedProvenanceKinds": [
+            "avatar",
+            "placeholder"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Inspection Table",
+          "status": "scheduled",
+          "truthStatus": "static_manifest",
+          "commandSafety": "proposal_only",
+          "cadence": "manual_card_or_crew_order",
+          "source": "fleet_manifest.json",
+          "summary": "Manifest duty slot for hapa-anvil-node.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-anvil-node-manifest-validate-metadata",
+          "dutyId": "manifest-validate-metadata",
+          "label": "Validate metadata",
+          "assignedCrewId": "hapa-anvil-node-crew-03",
+          "assignedCrewLabel": "hapa-anvil-node Blue Codex Agent",
+          "assignedIdentityKind": "codex_agent",
+          "assignedProvenanceKinds": [
+            "agent"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Cargo Bay",
+          "status": "scheduled",
+          "truthStatus": "static_manifest",
+          "commandSafety": "proposal_only",
+          "cadence": "manual_card_or_crew_order",
+          "source": "fleet_manifest.json",
+          "summary": "Manifest duty slot for hapa-anvil-node.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-anvil-node-manifest-mint-ship-card",
+          "dutyId": "manifest-mint-ship-card",
+          "label": "Mint ship card",
+          "assignedCrewId": "hapa-anvil-node-crew-04",
+          "assignedCrewLabel": "hapa-anvil-node Service Duty Watch",
+          "assignedIdentityKind": "service_duty",
+          "assignedProvenanceKinds": [
+            "service_duty",
+            "cron_duty"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Holo Table",
+          "status": "scheduled",
+          "truthStatus": "static_manifest",
+          "commandSafety": "proposal_only",
+          "cadence": "manual_card_or_crew_order",
+          "source": "fleet_manifest.json",
+          "summary": "Manifest duty slot for hapa-anvil-node.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-anvil-node-repo-status-check",
+          "dutyId": "repo-status-check",
+          "label": "Repo status check",
+          "assignedCrewId": "hapa-anvil-node-crew-01",
+          "assignedCrewLabel": "hapa-anvil-node Human Steward",
+          "assignedIdentityKind": "human_steward",
+          "assignedProvenanceKinds": [
+            "human"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Operations",
+          "status": "passed",
+          "truthStatus": "live_observation",
+          "commandSafety": "read_only",
+          "cadence": "read_only_observation",
+          "source": "local git command",
+          "summary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-anvil-node-service-health",
+          "dutyId": "service-health",
+          "label": "Service health",
+          "assignedCrewId": "hapa-anvil-node-crew-02",
+          "assignedCrewLabel": "hapa-anvil-node Hapa Avatar",
+          "assignedIdentityKind": "hapa_avatar",
+          "assignedProvenanceKinds": [
+            "avatar",
+            "placeholder"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Operations",
+          "status": "not_run",
+          "truthStatus": "unknown",
+          "commandSafety": "read_only",
+          "cadence": "read_only_observation",
+          "source": "planned",
+          "summary": "A real read-only service endpoint or process check is not connected yet.",
+          "replaySafety": "visual_only"
+        }
+      ],
+      "replayEvents": [
+        {
+          "id": "board-evt_1780171197940_464672e7",
+          "kind": "overwatch_board_event",
+          "truthStatus": "verified_event",
+          "observedAt": "2026-05-30T19:59:57.940Z",
+          "actor": "Blue",
+          "actorIdentityKind": "codex_agent",
+          "actorAuthorityStatus": "visual_only_no_execution_authority",
+          "sourceEventId": "evt_1780171197940_464672e7",
+          "taskId": "phase2-hapa-card-anvil-lance-export",
+          "summary": "Export ship cards to Anvil/Lance pipeline",
+          "replayAction": "show_as_ship_activity",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "runtime-hapa-anvil-node-repo-status-check",
+          "kind": "runtime_duty_snapshot",
+          "truthStatus": "live_observation",
+          "observedAt": "2026-05-30T16:47:25Z",
+          "actor": "Node Runtime",
+          "actorIdentityKind": "service_duty",
+          "actorAuthorityStatus": "visual_only_no_execution_authority",
+          "sourceEventId": "",
+          "taskId": "",
+          "summary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits.",
+          "replayAction": "show_as_crew_station_log",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "runtime-hapa-anvil-node-service-health",
+          "kind": "runtime_duty_snapshot",
+          "truthStatus": "unknown",
+          "observedAt": "2026-05-30T16:47:25Z",
+          "actor": "Node Runtime",
+          "actorIdentityKind": "service_duty",
+          "actorAuthorityStatus": "visual_only_no_execution_authority",
+          "sourceEventId": "",
+          "taskId": "",
+          "summary": "A real read-only service endpoint or process check is not connected yet.",
+          "replayAction": "show_as_crew_station_log",
+          "replaySafety": "visual_only"
+        }
+      ],
+      "safety": {
+        "commandSafety": "visual_only",
+        "mutationEnabled": false,
+        "rule": "Crew duties and replays are display/proposal records only. They do not run jobs, mutate repositories, deploy services, or claim live authority."
+      }
+    },
+    {
+      "id": "hapa-mlx-station",
+      "displayName": "hapa-mlx-station",
+      "nodeType": "Media Factory",
+      "shipClass": "Media Foundry Carrier",
+      "crewCapacity": 7,
+      "crew": [
+        {
+          "id": "hapa-mlx-station-crew-01",
+          "label": "hapa-mlx-station Human Steward",
+          "role": "Captain Avatar",
+          "identityKind": "human_steward",
+          "provenanceKinds": [
+            "human"
+          ],
+          "authorityStatus": "visual_only_no_execution_authority",
+          "identity": {
+            "id": "human_steward-hapa-mlx-station-01",
+            "kind": "human_steward",
+            "displayName": "Human Steward",
+            "truthStatus": "inferred_from_local_project_context",
+            "provenanceSource": "deterministic crew identity mapping",
+            "linkedActor": "Human",
+            "attribution": "hapa-mlx-station / Reactor / Queue image/video job",
+            "summary": "Human stewardship slot inferred from local repository/project context; not an authorization grant."
+          },
+          "avatar": {
+            "id": "avatar-proxy-human-steward-hapa-mlx-station-01",
+            "kind": "visual_avatar_proxy",
+            "truthStatus": "inferred_from_local_project_context",
+            "summary": "Visual proxy for Human Steward; not a live actor or permission-bearing identity."
+          },
+          "authority": {
+            "status": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canMutateRepositories": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "permissionSource": "not_granted",
+            "summary": "Identity can be displayed in replay/provenance UI only. It cannot execute jobs, call services, write assets, or mutate repositories."
+          },
+          "station": "Reactor",
+          "primaryDuty": "Queue image/video job",
+          "knowledgeScope": [
+            "fleet_manifest",
+            "node_runtime_state",
+            "overwatch_event_log",
+            "crew_identity_provenance"
+          ],
+          "source": "deterministic node duty mapping"
+        },
+        {
+          "id": "hapa-mlx-station-crew-02",
+          "label": "hapa-mlx-station Hapa Avatar",
+          "role": "Systems Avatar",
+          "identityKind": "hapa_avatar",
+          "provenanceKinds": [
+            "avatar",
+            "placeholder"
+          ],
+          "authorityStatus": "visual_only_no_execution_authority",
+          "identity": {
+            "id": "hapa_avatar-hapa-mlx-station-02",
+            "kind": "hapa_avatar",
+            "displayName": "Hapa Avatar",
+            "truthStatus": "procedural_placeholder",
+            "provenanceSource": "deterministic crew identity mapping",
+            "linkedActor": "Avatar",
+            "attribution": "hapa-mlx-station / Launch Bay / Asset download",
+            "summary": "Procedural Hapa avatar shell for this node; visual crew identity only until a real avatar record is linked."
+          },
+          "avatar": {
+            "id": "avatar-proxy-hapa-avatar-hapa-mlx-station-02",
+            "kind": "hapa_avatar_placeholder",
+            "truthStatus": "procedural_placeholder",
+            "summary": "Visual proxy for Hapa Avatar; not a live actor or permission-bearing identity."
+          },
+          "authority": {
+            "status": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canMutateRepositories": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "permissionSource": "not_granted",
+            "summary": "Identity can be displayed in replay/provenance UI only. It cannot execute jobs, call services, write assets, or mutate repositories."
+          },
+          "station": "Launch Bay",
+          "primaryDuty": "Asset download",
+          "knowledgeScope": [
+            "fleet_manifest",
+            "node_runtime_state",
+            "overwatch_event_log",
+            "crew_identity_provenance"
+          ],
+          "source": "deterministic node duty mapping"
+        },
+        {
+          "id": "hapa-mlx-station-crew-03",
+          "label": "hapa-mlx-station Red Codex Agent",
+          "role": "Operations Avatar",
+          "identityKind": "codex_agent",
+          "provenanceKinds": [
+            "agent"
+          ],
+          "authorityStatus": "visual_only_no_execution_authority",
+          "identity": {
+            "id": "codex_agent-hapa-mlx-station-03",
+            "kind": "codex_agent",
+            "displayName": "Red Codex Agent",
+            "truthStatus": "procedural_coordination_record",
+            "provenanceSource": "deterministic crew identity mapping",
+            "linkedActor": "Red",
+            "attribution": "hapa-mlx-station / Cargo Bay / Preset review",
+            "summary": "Codex Red work slot inferred from node role and Overwatch protocol ownership."
+          },
+          "avatar": {
+            "id": "avatar-proxy-codex-agent-hapa-mlx-station-03",
+            "kind": "visual_avatar_proxy",
+            "truthStatus": "procedural_coordination_record",
+            "summary": "Visual proxy for Red Codex Agent; not a live actor or permission-bearing identity."
+          },
+          "authority": {
+            "status": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canMutateRepositories": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "permissionSource": "not_granted",
+            "summary": "Identity can be displayed in replay/provenance UI only. It cannot execute jobs, call services, write assets, or mutate repositories."
+          },
+          "station": "Cargo Bay",
+          "primaryDuty": "Preset review",
+          "knowledgeScope": [
+            "fleet_manifest",
+            "node_runtime_state",
+            "overwatch_event_log",
+            "crew_identity_provenance"
+          ],
+          "source": "deterministic node duty mapping"
+        },
+        {
+          "id": "hapa-mlx-station-crew-04",
+          "label": "hapa-mlx-station Service Duty Watch",
+          "role": "Archive Avatar",
+          "identityKind": "service_duty",
+          "provenanceKinds": [
+            "service_duty",
+            "cron_duty"
+          ],
+          "authorityStatus": "visual_only_no_execution_authority",
+          "identity": {
+            "id": "service_duty-hapa-mlx-station-04",
+            "kind": "service_duty",
+            "displayName": "Service Duty Watch",
+            "truthStatus": "procedural_duty_record",
+            "provenanceSource": "deterministic crew identity mapping",
+            "linkedActor": "Node Runtime",
+            "attribution": "hapa-mlx-station / Armory / Queue health",
+            "summary": "Automated watch/cron-service duty slot for read-only checks and visual replay only."
+          },
+          "avatar": {
+            "id": "avatar-proxy-service-duty-hapa-mlx-station-04",
+            "kind": "visual_avatar_proxy",
+            "truthStatus": "procedural_duty_record",
+            "summary": "Visual proxy for Service Duty Watch; not a live actor or permission-bearing identity."
+          },
+          "authority": {
+            "status": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canMutateRepositories": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "permissionSource": "not_granted",
+            "summary": "Identity can be displayed in replay/provenance UI only. It cannot execute jobs, call services, write assets, or mutate repositories."
+          },
+          "station": "Armory",
+          "primaryDuty": "Queue health",
+          "knowledgeScope": [
+            "fleet_manifest",
+            "node_runtime_state",
+            "overwatch_event_log",
+            "crew_identity_provenance"
+          ],
+          "source": "deterministic node duty mapping"
+        }
+      ],
+      "duties": [
+        {
+          "id": "hapa-mlx-station-manifest-queue-image-video-job",
+          "dutyId": "manifest-queue-image-video-job",
+          "label": "Queue image/video job",
+          "assignedCrewId": "hapa-mlx-station-crew-01",
+          "assignedCrewLabel": "hapa-mlx-station Human Steward",
+          "assignedIdentityKind": "human_steward",
+          "assignedProvenanceKinds": [
+            "human"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Reactor",
+          "status": "scheduled",
+          "truthStatus": "static_manifest",
+          "commandSafety": "proposal_only",
+          "cadence": "manual_card_or_crew_order",
+          "source": "fleet_manifest.json",
+          "summary": "Manifest duty slot for hapa-mlx-station.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-mlx-station-manifest-asset-download",
+          "dutyId": "manifest-asset-download",
+          "label": "Asset download",
+          "assignedCrewId": "hapa-mlx-station-crew-02",
+          "assignedCrewLabel": "hapa-mlx-station Hapa Avatar",
+          "assignedIdentityKind": "hapa_avatar",
+          "assignedProvenanceKinds": [
+            "avatar",
+            "placeholder"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Launch Bay",
+          "status": "scheduled",
+          "truthStatus": "static_manifest",
+          "commandSafety": "proposal_only",
+          "cadence": "manual_card_or_crew_order",
+          "source": "fleet_manifest.json",
+          "summary": "Manifest duty slot for hapa-mlx-station.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-mlx-station-manifest-preset-review",
+          "dutyId": "manifest-preset-review",
+          "label": "Preset review",
+          "assignedCrewId": "hapa-mlx-station-crew-03",
+          "assignedCrewLabel": "hapa-mlx-station Red Codex Agent",
+          "assignedIdentityKind": "codex_agent",
+          "assignedProvenanceKinds": [
+            "agent"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Cargo Bay",
+          "status": "scheduled",
+          "truthStatus": "static_manifest",
+          "commandSafety": "proposal_only",
+          "cadence": "manual_card_or_crew_order",
+          "source": "fleet_manifest.json",
+          "summary": "Manifest duty slot for hapa-mlx-station.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-mlx-station-manifest-queue-health",
+          "dutyId": "manifest-queue-health",
+          "label": "Queue health",
+          "assignedCrewId": "hapa-mlx-station-crew-04",
+          "assignedCrewLabel": "hapa-mlx-station Service Duty Watch",
+          "assignedIdentityKind": "service_duty",
+          "assignedProvenanceKinds": [
+            "service_duty",
+            "cron_duty"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Armory",
+          "status": "scheduled",
+          "truthStatus": "static_manifest",
+          "commandSafety": "proposal_only",
+          "cadence": "manual_card_or_crew_order",
+          "source": "fleet_manifest.json",
+          "summary": "Manifest duty slot for hapa-mlx-station.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-mlx-station-repo-status-check",
+          "dutyId": "repo-status-check",
+          "label": "Repo status check",
+          "assignedCrewId": "hapa-mlx-station-crew-01",
+          "assignedCrewLabel": "hapa-mlx-station Human Steward",
+          "assignedIdentityKind": "human_steward",
+          "assignedProvenanceKinds": [
+            "human"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Operations",
+          "status": "warning",
+          "truthStatus": "live_observation",
+          "commandSafety": "read_only",
+          "cadence": "read_only_observation",
+          "source": "local git command",
+          "summary": "Current git observation: 27 status line(s), treat as a coordination/repair signal.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-mlx-station-service-health",
+          "dutyId": "service-health",
+          "label": "Service health",
+          "assignedCrewId": "hapa-mlx-station-crew-02",
+          "assignedCrewLabel": "hapa-mlx-station Hapa Avatar",
+          "assignedIdentityKind": "hapa_avatar",
+          "assignedProvenanceKinds": [
+            "avatar",
+            "placeholder"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Operations",
+          "status": "not_run",
+          "truthStatus": "unknown",
+          "commandSafety": "read_only",
+          "cadence": "read_only_observation",
+          "source": "planned",
+          "summary": "A real read-only service endpoint or process check is not connected yet.",
+          "replaySafety": "visual_only"
+        }
+      ],
+      "replayEvents": [
+        {
+          "id": "runtime-hapa-mlx-station-repo-status-check",
+          "kind": "runtime_duty_snapshot",
+          "truthStatus": "live_observation",
+          "observedAt": "2026-05-30T16:47:25Z",
+          "actor": "Node Runtime",
+          "actorIdentityKind": "service_duty",
+          "actorAuthorityStatus": "visual_only_no_execution_authority",
+          "sourceEventId": "",
+          "taskId": "",
+          "summary": "Current git observation: 27 status line(s), treat as a coordination/repair signal.",
+          "replayAction": "show_as_crew_station_log",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "runtime-hapa-mlx-station-service-health",
+          "kind": "runtime_duty_snapshot",
+          "truthStatus": "unknown",
+          "observedAt": "2026-05-30T16:47:25Z",
+          "actor": "Node Runtime",
+          "actorIdentityKind": "service_duty",
+          "actorAuthorityStatus": "visual_only_no_execution_authority",
+          "sourceEventId": "",
+          "taskId": "",
+          "summary": "A real read-only service endpoint or process check is not connected yet.",
+          "replayAction": "show_as_crew_station_log",
+          "replaySafety": "visual_only"
+        }
+      ],
+      "safety": {
+        "commandSafety": "visual_only",
+        "mutationEnabled": false,
+        "rule": "Crew duties and replays are display/proposal records only. They do not run jobs, mutate repositories, deploy services, or claim live authority."
+      }
+    },
+    {
+      "id": "hapa-keys-node",
+      "displayName": "hapa-keys-node",
+      "nodeType": "Trust/Keys/Crypto",
+      "shipClass": "Key Vault Shield Ship",
+      "crewCapacity": 4,
+      "crew": [
+        {
+          "id": "hapa-keys-node-crew-01",
+          "label": "hapa-keys-node Human Steward",
+          "role": "Captain Avatar",
+          "identityKind": "human_steward",
+          "provenanceKinds": [
+            "human"
+          ],
+          "authorityStatus": "visual_only_no_execution_authority",
+          "identity": {
+            "id": "human_steward-hapa-keys-node-01",
+            "kind": "human_steward",
+            "displayName": "Human Steward",
+            "truthStatus": "inferred_from_local_project_context",
+            "provenanceSource": "deterministic crew identity mapping",
+            "linkedActor": "Human",
+            "attribution": "hapa-keys-node / Shield Core / Key audit",
+            "summary": "Human stewardship slot inferred from local repository/project context; not an authorization grant."
+          },
+          "avatar": {
+            "id": "avatar-proxy-human-steward-hapa-keys-node-01",
+            "kind": "visual_avatar_proxy",
+            "truthStatus": "inferred_from_local_project_context",
+            "summary": "Visual proxy for Human Steward; not a live actor or permission-bearing identity."
+          },
+          "authority": {
+            "status": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canMutateRepositories": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "permissionSource": "not_granted",
+            "summary": "Identity can be displayed in replay/provenance UI only. It cannot execute jobs, call services, write assets, or mutate repositories."
+          },
+          "station": "Shield Core",
+          "primaryDuty": "Key audit",
+          "knowledgeScope": [
+            "fleet_manifest",
+            "node_runtime_state",
+            "overwatch_event_log",
+            "crew_identity_provenance"
+          ],
+          "source": "deterministic node duty mapping"
+        },
+        {
+          "id": "hapa-keys-node-crew-02",
+          "label": "hapa-keys-node Hapa Avatar",
+          "role": "Systems Avatar",
+          "identityKind": "hapa_avatar",
+          "provenanceKinds": [
+            "avatar",
+            "placeholder"
+          ],
+          "authorityStatus": "visual_only_no_execution_authority",
+          "identity": {
+            "id": "hapa_avatar-hapa-keys-node-02",
+            "kind": "hapa_avatar",
+            "displayName": "Hapa Avatar",
+            "truthStatus": "procedural_placeholder",
+            "provenanceSource": "deterministic crew identity mapping",
+            "linkedActor": "Avatar",
+            "attribution": "hapa-keys-node / Vault / Provider status",
+            "summary": "Procedural Hapa avatar shell for this node; visual crew identity only until a real avatar record is linked."
+          },
+          "avatar": {
+            "id": "avatar-proxy-hapa-avatar-hapa-keys-node-02",
+            "kind": "hapa_avatar_placeholder",
+            "truthStatus": "procedural_placeholder",
+            "summary": "Visual proxy for Hapa Avatar; not a live actor or permission-bearing identity."
+          },
+          "authority": {
+            "status": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canMutateRepositories": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "permissionSource": "not_granted",
+            "summary": "Identity can be displayed in replay/provenance UI only. It cannot execute jobs, call services, write assets, or mutate repositories."
+          },
+          "station": "Vault",
+          "primaryDuty": "Provider status",
+          "knowledgeScope": [
+            "fleet_manifest",
+            "node_runtime_state",
+            "overwatch_event_log",
+            "crew_identity_provenance"
+          ],
+          "source": "deterministic node duty mapping"
+        },
+        {
+          "id": "hapa-keys-node-crew-03",
+          "label": "hapa-keys-node Overwatch Codex Agent",
+          "role": "Operations Avatar",
+          "identityKind": "codex_agent",
+          "provenanceKinds": [
+            "agent"
+          ],
+          "authorityStatus": "visual_only_no_execution_authority",
+          "identity": {
+            "id": "codex_agent-hapa-keys-node-03",
+            "kind": "codex_agent",
+            "displayName": "Overwatch Codex Agent",
+            "truthStatus": "procedural_coordination_record",
+            "provenanceSource": "deterministic crew identity mapping",
+            "linkedActor": "Overwatch",
+            "attribution": "hapa-keys-node / Bridge / Redacted secret inventory",
+            "summary": "Codex Overwatch work slot inferred from node role and Overwatch protocol ownership."
+          },
+          "avatar": {
+            "id": "avatar-proxy-codex-agent-hapa-keys-node-03",
+            "kind": "visual_avatar_proxy",
+            "truthStatus": "procedural_coordination_record",
+            "summary": "Visual proxy for Overwatch Codex Agent; not a live actor or permission-bearing identity."
+          },
+          "authority": {
+            "status": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canMutateRepositories": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "permissionSource": "not_granted",
+            "summary": "Identity can be displayed in replay/provenance UI only. It cannot execute jobs, call services, write assets, or mutate repositories."
+          },
+          "station": "Bridge",
+          "primaryDuty": "Redacted secret inventory",
+          "knowledgeScope": [
+            "fleet_manifest",
+            "node_runtime_state",
+            "overwatch_event_log",
+            "crew_identity_provenance"
+          ],
+          "source": "deterministic node duty mapping"
+        },
+        {
+          "id": "hapa-keys-node-crew-04",
+          "label": "hapa-keys-node Service Duty Watch",
+          "role": "Archive Avatar",
+          "identityKind": "service_duty",
+          "provenanceKinds": [
+            "service_duty",
+            "cron_duty"
+          ],
+          "authorityStatus": "visual_only_no_execution_authority",
+          "identity": {
+            "id": "service_duty-hapa-keys-node-04",
+            "kind": "service_duty",
+            "displayName": "Service Duty Watch",
+            "truthStatus": "procedural_duty_record",
+            "provenanceSource": "deterministic crew identity mapping",
+            "linkedActor": "Node Runtime",
+            "attribution": "hapa-keys-node / Proof Console / Access review",
+            "summary": "Automated watch/cron-service duty slot for read-only checks and visual replay only."
+          },
+          "avatar": {
+            "id": "avatar-proxy-service-duty-hapa-keys-node-04",
+            "kind": "visual_avatar_proxy",
+            "truthStatus": "procedural_duty_record",
+            "summary": "Visual proxy for Service Duty Watch; not a live actor or permission-bearing identity."
+          },
+          "authority": {
+            "status": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canMutateRepositories": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "permissionSource": "not_granted",
+            "summary": "Identity can be displayed in replay/provenance UI only. It cannot execute jobs, call services, write assets, or mutate repositories."
+          },
+          "station": "Proof Console",
+          "primaryDuty": "Access review",
+          "knowledgeScope": [
+            "fleet_manifest",
+            "node_runtime_state",
+            "overwatch_event_log",
+            "crew_identity_provenance"
+          ],
+          "source": "deterministic node duty mapping"
+        }
+      ],
+      "duties": [
+        {
+          "id": "hapa-keys-node-manifest-key-audit",
+          "dutyId": "manifest-key-audit",
+          "label": "Key audit",
+          "assignedCrewId": "hapa-keys-node-crew-01",
+          "assignedCrewLabel": "hapa-keys-node Human Steward",
+          "assignedIdentityKind": "human_steward",
+          "assignedProvenanceKinds": [
+            "human"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Shield Core",
+          "status": "scheduled",
+          "truthStatus": "static_manifest",
+          "commandSafety": "proposal_only",
+          "cadence": "manual_card_or_crew_order",
+          "source": "fleet_manifest.json",
+          "summary": "Manifest duty slot for hapa-keys-node.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-keys-node-manifest-provider-status",
+          "dutyId": "manifest-provider-status",
+          "label": "Provider status",
+          "assignedCrewId": "hapa-keys-node-crew-02",
+          "assignedCrewLabel": "hapa-keys-node Hapa Avatar",
+          "assignedIdentityKind": "hapa_avatar",
+          "assignedProvenanceKinds": [
+            "avatar",
+            "placeholder"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Vault",
+          "status": "scheduled",
+          "truthStatus": "static_manifest",
+          "commandSafety": "proposal_only",
+          "cadence": "manual_card_or_crew_order",
+          "source": "fleet_manifest.json",
+          "summary": "Manifest duty slot for hapa-keys-node.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-keys-node-manifest-redacted-secret-inventory",
+          "dutyId": "manifest-redacted-secret-inventory",
+          "label": "Redacted secret inventory",
+          "assignedCrewId": "hapa-keys-node-crew-03",
+          "assignedCrewLabel": "hapa-keys-node Overwatch Codex Agent",
+          "assignedIdentityKind": "codex_agent",
+          "assignedProvenanceKinds": [
+            "agent"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Bridge",
+          "status": "scheduled",
+          "truthStatus": "static_manifest",
+          "commandSafety": "proposal_only",
+          "cadence": "manual_card_or_crew_order",
+          "source": "fleet_manifest.json",
+          "summary": "Manifest duty slot for hapa-keys-node.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-keys-node-manifest-access-review",
+          "dutyId": "manifest-access-review",
+          "label": "Access review",
+          "assignedCrewId": "hapa-keys-node-crew-04",
+          "assignedCrewLabel": "hapa-keys-node Service Duty Watch",
+          "assignedIdentityKind": "service_duty",
+          "assignedProvenanceKinds": [
+            "service_duty",
+            "cron_duty"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Proof Console",
+          "status": "scheduled",
+          "truthStatus": "static_manifest",
+          "commandSafety": "proposal_only",
+          "cadence": "manual_card_or_crew_order",
+          "source": "fleet_manifest.json",
+          "summary": "Manifest duty slot for hapa-keys-node.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-keys-node-repo-status-check",
+          "dutyId": "repo-status-check",
+          "label": "Repo status check",
+          "assignedCrewId": "hapa-keys-node-crew-01",
+          "assignedCrewLabel": "hapa-keys-node Human Steward",
+          "assignedIdentityKind": "human_steward",
+          "assignedProvenanceKinds": [
+            "human"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Operations",
+          "status": "passed",
+          "truthStatus": "live_observation",
+          "commandSafety": "read_only",
+          "cadence": "read_only_observation",
+          "source": "local git command",
+          "summary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-keys-node-service-health",
+          "dutyId": "service-health",
+          "label": "Service health",
+          "assignedCrewId": "hapa-keys-node-crew-02",
+          "assignedCrewLabel": "hapa-keys-node Hapa Avatar",
+          "assignedIdentityKind": "hapa_avatar",
+          "assignedProvenanceKinds": [
+            "avatar",
+            "placeholder"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Operations",
+          "status": "not_run",
+          "truthStatus": "unknown",
+          "commandSafety": "read_only",
+          "cadence": "read_only_observation",
+          "source": "planned",
+          "summary": "A real read-only service endpoint or process check is not connected yet.",
+          "replaySafety": "visual_only"
+        }
+      ],
+      "replayEvents": [
+        {
+          "id": "runtime-hapa-keys-node-repo-status-check",
+          "kind": "runtime_duty_snapshot",
+          "truthStatus": "live_observation",
+          "observedAt": "2026-05-30T16:47:25Z",
+          "actor": "Node Runtime",
+          "actorIdentityKind": "service_duty",
+          "actorAuthorityStatus": "visual_only_no_execution_authority",
+          "sourceEventId": "",
+          "taskId": "",
+          "summary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits.",
+          "replayAction": "show_as_crew_station_log",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "runtime-hapa-keys-node-service-health",
+          "kind": "runtime_duty_snapshot",
+          "truthStatus": "unknown",
+          "observedAt": "2026-05-30T16:47:25Z",
+          "actor": "Node Runtime",
+          "actorIdentityKind": "service_duty",
+          "actorAuthorityStatus": "visual_only_no_execution_authority",
+          "sourceEventId": "",
+          "taskId": "",
+          "summary": "A real read-only service endpoint or process check is not connected yet.",
+          "replayAction": "show_as_crew_station_log",
+          "replaySafety": "visual_only"
+        }
+      ],
+      "safety": {
+        "commandSafety": "visual_only",
+        "mutationEnabled": false,
+        "rule": "Crew duties and replays are display/proposal records only. They do not run jobs, mutate repositories, deploy services, or claim live authority."
+      }
+    },
+    {
+      "id": "hapa-worldbuilding-wiki",
+      "displayName": "Hapa Worldbuilding Wiki",
+      "nodeType": "Archive/Wiki/Search",
+      "shipClass": "Canon Archive Ark",
+      "crewCapacity": 7,
+      "crew": [
+        {
+          "id": "hapa-worldbuilding-wiki-crew-01",
+          "label": "Hapa Worldbuilding Wiki Human Steward",
+          "role": "Captain Avatar",
+          "identityKind": "human_steward",
+          "provenanceKinds": [
+            "human"
+          ],
+          "authorityStatus": "visual_only_no_execution_authority",
+          "identity": {
+            "id": "human_steward-hapa-worldbuilding-wiki-01",
+            "kind": "human_steward",
+            "displayName": "Human Steward",
+            "truthStatus": "inferred_from_local_project_context",
+            "provenanceSource": "deterministic crew identity mapping",
+            "linkedActor": "Human",
+            "attribution": "Hapa Worldbuilding Wiki / Archive / Wiki link repair",
+            "summary": "Human stewardship slot inferred from local repository/project context; not an authorization grant."
+          },
+          "avatar": {
+            "id": "avatar-proxy-human-steward-hapa-worldbuilding-wiki-01",
+            "kind": "visual_avatar_proxy",
+            "truthStatus": "inferred_from_local_project_context",
+            "summary": "Visual proxy for Human Steward; not a live actor or permission-bearing identity."
+          },
+          "authority": {
+            "status": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canMutateRepositories": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "permissionSource": "not_granted",
+            "summary": "Identity can be displayed in replay/provenance UI only. It cannot execute jobs, call services, write assets, or mutate repositories."
+          },
+          "station": "Archive",
+          "primaryDuty": "Wiki link repair",
+          "knowledgeScope": [
+            "fleet_manifest",
+            "node_runtime_state",
+            "overwatch_event_log",
+            "crew_identity_provenance"
+          ],
+          "source": "deterministic node duty mapping"
+        },
+        {
+          "id": "hapa-worldbuilding-wiki-crew-02",
+          "label": "Hapa Worldbuilding Wiki Hapa Avatar",
+          "role": "Systems Avatar",
+          "identityKind": "hapa_avatar",
+          "provenanceKinds": [
+            "avatar",
+            "placeholder"
+          ],
+          "authorityStatus": "visual_only_no_execution_authority",
+          "identity": {
+            "id": "hapa_avatar-hapa-worldbuilding-wiki-02",
+            "kind": "hapa_avatar",
+            "displayName": "Hapa Avatar",
+            "truthStatus": "procedural_placeholder",
+            "provenanceSource": "deterministic crew identity mapping",
+            "linkedActor": "Avatar",
+            "attribution": "Hapa Worldbuilding Wiki / Lore Bridge / Canon promotion",
+            "summary": "Procedural Hapa avatar shell for this node; visual crew identity only until a real avatar record is linked."
+          },
+          "avatar": {
+            "id": "avatar-proxy-hapa-avatar-hapa-worldbuilding-wiki-02",
+            "kind": "hapa_avatar_placeholder",
+            "truthStatus": "procedural_placeholder",
+            "summary": "Visual proxy for Hapa Avatar; not a live actor or permission-bearing identity."
+          },
+          "authority": {
+            "status": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canMutateRepositories": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "permissionSource": "not_granted",
+            "summary": "Identity can be displayed in replay/provenance UI only. It cannot execute jobs, call services, write assets, or mutate repositories."
+          },
+          "station": "Lore Bridge",
+          "primaryDuty": "Canon promotion",
+          "knowledgeScope": [
+            "fleet_manifest",
+            "node_runtime_state",
+            "overwatch_event_log",
+            "crew_identity_provenance"
+          ],
+          "source": "deterministic node duty mapping"
+        },
+        {
+          "id": "hapa-worldbuilding-wiki-crew-03",
+          "label": "Hapa Worldbuilding Wiki Blue Codex Agent",
+          "role": "Operations Avatar",
+          "identityKind": "codex_agent",
+          "provenanceKinds": [
+            "agent"
+          ],
+          "authorityStatus": "visual_only_no_execution_authority",
+          "identity": {
+            "id": "codex_agent-hapa-worldbuilding-wiki-03",
+            "kind": "codex_agent",
+            "displayName": "Blue Codex Agent",
+            "truthStatus": "procedural_coordination_record",
+            "provenanceSource": "deterministic crew identity mapping",
+            "linkedActor": "Blue",
+            "attribution": "Hapa Worldbuilding Wiki / Holo Table / Card/source indexing",
+            "summary": "Codex Blue work slot inferred from node role and Overwatch protocol ownership."
+          },
+          "avatar": {
+            "id": "avatar-proxy-codex-agent-hapa-worldbuilding-wiki-03",
+            "kind": "visual_avatar_proxy",
+            "truthStatus": "procedural_coordination_record",
+            "summary": "Visual proxy for Blue Codex Agent; not a live actor or permission-bearing identity."
+          },
+          "authority": {
+            "status": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canMutateRepositories": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "permissionSource": "not_granted",
+            "summary": "Identity can be displayed in replay/provenance UI only. It cannot execute jobs, call services, write assets, or mutate repositories."
+          },
+          "station": "Holo Table",
+          "primaryDuty": "Card/source indexing",
+          "knowledgeScope": [
+            "fleet_manifest",
+            "node_runtime_state",
+            "overwatch_event_log",
+            "crew_identity_provenance"
+          ],
+          "source": "deterministic node duty mapping"
+        },
+        {
+          "id": "hapa-worldbuilding-wiki-crew-04",
+          "label": "Hapa Worldbuilding Wiki Service Duty Watch",
+          "role": "Archive Avatar",
+          "identityKind": "service_duty",
+          "provenanceKinds": [
+            "service_duty",
+            "cron_duty"
+          ],
+          "authorityStatus": "visual_only_no_execution_authority",
+          "identity": {
+            "id": "service_duty-hapa-worldbuilding-wiki-04",
+            "kind": "service_duty",
+            "displayName": "Service Duty Watch",
+            "truthStatus": "procedural_duty_record",
+            "provenanceSource": "deterministic crew identity mapping",
+            "linkedActor": "Node Runtime",
+            "attribution": "Hapa Worldbuilding Wiki / Cargo Bay / Source provenance sweep",
+            "summary": "Automated watch/cron-service duty slot for read-only checks and visual replay only."
+          },
+          "avatar": {
+            "id": "avatar-proxy-service-duty-hapa-worldbuilding-wiki-04",
+            "kind": "visual_avatar_proxy",
+            "truthStatus": "procedural_duty_record",
+            "summary": "Visual proxy for Service Duty Watch; not a live actor or permission-bearing identity."
+          },
+          "authority": {
+            "status": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canMutateRepositories": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "permissionSource": "not_granted",
+            "summary": "Identity can be displayed in replay/provenance UI only. It cannot execute jobs, call services, write assets, or mutate repositories."
+          },
+          "station": "Cargo Bay",
+          "primaryDuty": "Source provenance sweep",
+          "knowledgeScope": [
+            "fleet_manifest",
+            "node_runtime_state",
+            "overwatch_event_log",
+            "crew_identity_provenance"
+          ],
+          "source": "deterministic node duty mapping"
+        }
+      ],
+      "duties": [
+        {
+          "id": "hapa-worldbuilding-wiki-manifest-wiki-link-repair",
+          "dutyId": "manifest-wiki-link-repair",
+          "label": "Wiki link repair",
+          "assignedCrewId": "hapa-worldbuilding-wiki-crew-01",
+          "assignedCrewLabel": "Hapa Worldbuilding Wiki Human Steward",
+          "assignedIdentityKind": "human_steward",
+          "assignedProvenanceKinds": [
+            "human"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Archive",
+          "status": "scheduled",
+          "truthStatus": "static_manifest",
+          "commandSafety": "proposal_only",
+          "cadence": "manual_card_or_crew_order",
+          "source": "fleet_manifest.json",
+          "summary": "Manifest duty slot for Hapa Worldbuilding Wiki.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-worldbuilding-wiki-manifest-canon-promotion",
+          "dutyId": "manifest-canon-promotion",
+          "label": "Canon promotion",
+          "assignedCrewId": "hapa-worldbuilding-wiki-crew-02",
+          "assignedCrewLabel": "Hapa Worldbuilding Wiki Hapa Avatar",
+          "assignedIdentityKind": "hapa_avatar",
+          "assignedProvenanceKinds": [
+            "avatar",
+            "placeholder"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Lore Bridge",
+          "status": "scheduled",
+          "truthStatus": "static_manifest",
+          "commandSafety": "proposal_only",
+          "cadence": "manual_card_or_crew_order",
+          "source": "fleet_manifest.json",
+          "summary": "Manifest duty slot for Hapa Worldbuilding Wiki.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-worldbuilding-wiki-manifest-card-source-indexing",
+          "dutyId": "manifest-card-source-indexing",
+          "label": "Card/source indexing",
+          "assignedCrewId": "hapa-worldbuilding-wiki-crew-03",
+          "assignedCrewLabel": "Hapa Worldbuilding Wiki Blue Codex Agent",
+          "assignedIdentityKind": "codex_agent",
+          "assignedProvenanceKinds": [
+            "agent"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Holo Table",
+          "status": "scheduled",
+          "truthStatus": "static_manifest",
+          "commandSafety": "proposal_only",
+          "cadence": "manual_card_or_crew_order",
+          "source": "fleet_manifest.json",
+          "summary": "Manifest duty slot for Hapa Worldbuilding Wiki.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-worldbuilding-wiki-manifest-source-provenance-sweep",
+          "dutyId": "manifest-source-provenance-sweep",
+          "label": "Source provenance sweep",
+          "assignedCrewId": "hapa-worldbuilding-wiki-crew-04",
+          "assignedCrewLabel": "Hapa Worldbuilding Wiki Service Duty Watch",
+          "assignedIdentityKind": "service_duty",
+          "assignedProvenanceKinds": [
+            "service_duty",
+            "cron_duty"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Cargo Bay",
+          "status": "scheduled",
+          "truthStatus": "static_manifest",
+          "commandSafety": "proposal_only",
+          "cadence": "manual_card_or_crew_order",
+          "source": "fleet_manifest.json",
+          "summary": "Manifest duty slot for Hapa Worldbuilding Wiki.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-worldbuilding-wiki-repo-status-check",
+          "dutyId": "repo-status-check",
+          "label": "Repo status check",
+          "assignedCrewId": "hapa-worldbuilding-wiki-crew-01",
+          "assignedCrewLabel": "Hapa Worldbuilding Wiki Human Steward",
+          "assignedIdentityKind": "human_steward",
+          "assignedProvenanceKinds": [
+            "human"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Operations",
+          "status": "warning",
+          "truthStatus": "live_observation",
+          "commandSafety": "read_only",
+          "cadence": "read_only_observation",
+          "source": "local git command",
+          "summary": "Current git observation: 77 status line(s), treat as a coordination/repair signal.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-worldbuilding-wiki-service-health",
+          "dutyId": "service-health",
+          "label": "Service health",
+          "assignedCrewId": "hapa-worldbuilding-wiki-crew-02",
+          "assignedCrewLabel": "Hapa Worldbuilding Wiki Hapa Avatar",
+          "assignedIdentityKind": "hapa_avatar",
+          "assignedProvenanceKinds": [
+            "avatar",
+            "placeholder"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Operations",
+          "status": "not_run",
+          "truthStatus": "unknown",
+          "commandSafety": "read_only",
+          "cadence": "read_only_observation",
+          "source": "planned",
+          "summary": "A real read-only service endpoint or process check is not connected yet.",
+          "replaySafety": "visual_only"
+        }
+      ],
+      "replayEvents": [
+        {
+          "id": "board-evt_1780171197939_2eed0b68",
+          "kind": "overwatch_board_event",
+          "truthStatus": "verified_event",
+          "observedAt": "2026-05-30T19:59:57.939Z",
+          "actor": "Overwatch",
+          "actorIdentityKind": "codex_agent",
+          "actorAuthorityStatus": "visual_only_no_execution_authority",
+          "sourceEventId": "evt_1780171197939_2eed0b68",
+          "taskId": "phase2-lore-wiki-second-brain-sync",
+          "summary": "Black Horizon lore/wiki/Second Brain sync",
+          "replayAction": "show_as_ship_activity",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "board-evt_1780171197942_1c89ce2b",
+          "kind": "overwatch_board_event",
+          "truthStatus": "verified_event",
+          "observedAt": "2026-05-30T19:59:57.942Z",
+          "actor": "Overwatch",
+          "actorIdentityKind": "codex_agent",
+          "actorAuthorityStatus": "visual_only_no_execution_authority",
+          "sourceEventId": "evt_1780171197942_1c89ce2b",
+          "taskId": "phase2-operator-onboarding-ten-minute-lore",
+          "summary": "Ten-minute operator lore onboarding",
+          "replayAction": "show_as_ship_activity",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "runtime-hapa-worldbuilding-wiki-repo-status-check",
+          "kind": "runtime_duty_snapshot",
+          "truthStatus": "live_observation",
+          "observedAt": "2026-05-30T16:47:25Z",
+          "actor": "Node Runtime",
+          "actorIdentityKind": "service_duty",
+          "actorAuthorityStatus": "visual_only_no_execution_authority",
+          "sourceEventId": "",
+          "taskId": "",
+          "summary": "Current git observation: 77 status line(s), treat as a coordination/repair signal.",
+          "replayAction": "show_as_crew_station_log",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "runtime-hapa-worldbuilding-wiki-service-health",
+          "kind": "runtime_duty_snapshot",
+          "truthStatus": "unknown",
+          "observedAt": "2026-05-30T16:47:25Z",
+          "actor": "Node Runtime",
+          "actorIdentityKind": "service_duty",
+          "actorAuthorityStatus": "visual_only_no_execution_authority",
+          "sourceEventId": "",
+          "taskId": "",
+          "summary": "A real read-only service endpoint or process check is not connected yet.",
+          "replayAction": "show_as_crew_station_log",
+          "replaySafety": "visual_only"
+        }
+      ],
+      "safety": {
+        "commandSafety": "visual_only",
+        "mutationEnabled": false,
+        "rule": "Crew duties and replays are display/proposal records only. They do not run jobs, mutate repositories, deploy services, or claim live authority."
+      }
+    },
+    {
+      "id": "hapa-open-tasks-node",
+      "displayName": "hapa-open-tasks-node",
+      "nodeType": "Task/Logistics",
+      "shipClass": "Logistics Dispatch Tender",
+      "crewCapacity": 5,
+      "crew": [
+        {
+          "id": "hapa-open-tasks-node-crew-01",
+          "label": "hapa-open-tasks-node Human Steward",
+          "role": "Captain Avatar",
+          "identityKind": "human_steward",
+          "provenanceKinds": [
+            "human"
+          ],
+          "authorityStatus": "visual_only_no_execution_authority",
+          "identity": {
+            "id": "human_steward-hapa-open-tasks-node-01",
+            "kind": "human_steward",
+            "displayName": "Human Steward",
+            "truthStatus": "inferred_from_local_project_context",
+            "provenanceSource": "deterministic crew identity mapping",
+            "linkedActor": "Human",
+            "attribution": "hapa-open-tasks-node / Dispatch / Triage tasks",
+            "summary": "Human stewardship slot inferred from local repository/project context; not an authorization grant."
+          },
+          "avatar": {
+            "id": "avatar-proxy-human-steward-hapa-open-tasks-node-01",
+            "kind": "visual_avatar_proxy",
+            "truthStatus": "inferred_from_local_project_context",
+            "summary": "Visual proxy for Human Steward; not a live actor or permission-bearing identity."
+          },
+          "authority": {
+            "status": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canMutateRepositories": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "permissionSource": "not_granted",
+            "summary": "Identity can be displayed in replay/provenance UI only. It cannot execute jobs, call services, write assets, or mutate repositories."
+          },
+          "station": "Dispatch",
+          "primaryDuty": "Triage tasks",
+          "knowledgeScope": [
+            "fleet_manifest",
+            "node_runtime_state",
+            "overwatch_event_log",
+            "crew_identity_provenance"
+          ],
+          "source": "deterministic node duty mapping"
+        },
+        {
+          "id": "hapa-open-tasks-node-crew-02",
+          "label": "hapa-open-tasks-node Hapa Avatar",
+          "role": "Systems Avatar",
+          "identityKind": "hapa_avatar",
+          "provenanceKinds": [
+            "avatar",
+            "placeholder"
+          ],
+          "authorityStatus": "visual_only_no_execution_authority",
+          "identity": {
+            "id": "hapa_avatar-hapa-open-tasks-node-02",
+            "kind": "hapa_avatar",
+            "displayName": "Hapa Avatar",
+            "truthStatus": "procedural_placeholder",
+            "provenanceSource": "deterministic crew identity mapping",
+            "linkedActor": "Avatar",
+            "attribution": "hapa-open-tasks-node / Cargo Bay / Assign crew duty",
+            "summary": "Procedural Hapa avatar shell for this node; visual crew identity only until a real avatar record is linked."
+          },
+          "avatar": {
+            "id": "avatar-proxy-hapa-avatar-hapa-open-tasks-node-02",
+            "kind": "hapa_avatar_placeholder",
+            "truthStatus": "procedural_placeholder",
+            "summary": "Visual proxy for Hapa Avatar; not a live actor or permission-bearing identity."
+          },
+          "authority": {
+            "status": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canMutateRepositories": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "permissionSource": "not_granted",
+            "summary": "Identity can be displayed in replay/provenance UI only. It cannot execute jobs, call services, write assets, or mutate repositories."
+          },
+          "station": "Cargo Bay",
+          "primaryDuty": "Assign crew duty",
+          "knowledgeScope": [
+            "fleet_manifest",
+            "node_runtime_state",
+            "overwatch_event_log",
+            "crew_identity_provenance"
+          ],
+          "source": "deterministic node duty mapping"
+        },
+        {
+          "id": "hapa-open-tasks-node-crew-03",
+          "label": "hapa-open-tasks-node Green Codex Agent",
+          "role": "Operations Avatar",
+          "identityKind": "codex_agent",
+          "provenanceKinds": [
+            "agent"
+          ],
+          "authorityStatus": "visual_only_no_execution_authority",
+          "identity": {
+            "id": "codex_agent-hapa-open-tasks-node-03",
+            "kind": "codex_agent",
+            "displayName": "Green Codex Agent",
+            "truthStatus": "procedural_coordination_record",
+            "provenanceSource": "deterministic crew identity mapping",
+            "linkedActor": "Green",
+            "attribution": "hapa-open-tasks-node / Holo Table / Update Kanban",
+            "summary": "Codex Green work slot inferred from node role and Overwatch protocol ownership."
+          },
+          "avatar": {
+            "id": "avatar-proxy-codex-agent-hapa-open-tasks-node-03",
+            "kind": "visual_avatar_proxy",
+            "truthStatus": "procedural_coordination_record",
+            "summary": "Visual proxy for Green Codex Agent; not a live actor or permission-bearing identity."
+          },
+          "authority": {
+            "status": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canMutateRepositories": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "permissionSource": "not_granted",
+            "summary": "Identity can be displayed in replay/provenance UI only. It cannot execute jobs, call services, write assets, or mutate repositories."
+          },
+          "station": "Holo Table",
+          "primaryDuty": "Update Kanban",
+          "knowledgeScope": [
+            "fleet_manifest",
+            "node_runtime_state",
+            "overwatch_event_log",
+            "crew_identity_provenance"
+          ],
+          "source": "deterministic node duty mapping"
+        },
+        {
+          "id": "hapa-open-tasks-node-crew-04",
+          "label": "hapa-open-tasks-node Service Duty Watch",
+          "role": "Archive Avatar",
+          "identityKind": "service_duty",
+          "provenanceKinds": [
+            "service_duty",
+            "cron_duty"
+          ],
+          "authorityStatus": "visual_only_no_execution_authority",
+          "identity": {
+            "id": "service_duty-hapa-open-tasks-node-04",
+            "kind": "service_duty",
+            "displayName": "Service Duty Watch",
+            "truthStatus": "procedural_duty_record",
+            "provenanceSource": "deterministic crew identity mapping",
+            "linkedActor": "Node Runtime",
+            "attribution": "hapa-open-tasks-node / Crew Desk / Close loop",
+            "summary": "Automated watch/cron-service duty slot for read-only checks and visual replay only."
+          },
+          "avatar": {
+            "id": "avatar-proxy-service-duty-hapa-open-tasks-node-04",
+            "kind": "visual_avatar_proxy",
+            "truthStatus": "procedural_duty_record",
+            "summary": "Visual proxy for Service Duty Watch; not a live actor or permission-bearing identity."
+          },
+          "authority": {
+            "status": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canMutateRepositories": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "permissionSource": "not_granted",
+            "summary": "Identity can be displayed in replay/provenance UI only. It cannot execute jobs, call services, write assets, or mutate repositories."
+          },
+          "station": "Crew Desk",
+          "primaryDuty": "Close loop",
+          "knowledgeScope": [
+            "fleet_manifest",
+            "node_runtime_state",
+            "overwatch_event_log",
+            "crew_identity_provenance"
+          ],
+          "source": "deterministic node duty mapping"
+        }
+      ],
+      "duties": [
+        {
+          "id": "hapa-open-tasks-node-manifest-triage-tasks",
+          "dutyId": "manifest-triage-tasks",
+          "label": "Triage tasks",
+          "assignedCrewId": "hapa-open-tasks-node-crew-01",
+          "assignedCrewLabel": "hapa-open-tasks-node Human Steward",
+          "assignedIdentityKind": "human_steward",
+          "assignedProvenanceKinds": [
+            "human"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Dispatch",
+          "status": "scheduled",
+          "truthStatus": "static_manifest",
+          "commandSafety": "proposal_only",
+          "cadence": "manual_card_or_crew_order",
+          "source": "fleet_manifest.json",
+          "summary": "Manifest duty slot for hapa-open-tasks-node.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-open-tasks-node-manifest-assign-crew-duty",
+          "dutyId": "manifest-assign-crew-duty",
+          "label": "Assign crew duty",
+          "assignedCrewId": "hapa-open-tasks-node-crew-02",
+          "assignedCrewLabel": "hapa-open-tasks-node Hapa Avatar",
+          "assignedIdentityKind": "hapa_avatar",
+          "assignedProvenanceKinds": [
+            "avatar",
+            "placeholder"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Cargo Bay",
+          "status": "scheduled",
+          "truthStatus": "static_manifest",
+          "commandSafety": "proposal_only",
+          "cadence": "manual_card_or_crew_order",
+          "source": "fleet_manifest.json",
+          "summary": "Manifest duty slot for hapa-open-tasks-node.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-open-tasks-node-manifest-update-kanban",
+          "dutyId": "manifest-update-kanban",
+          "label": "Update Kanban",
+          "assignedCrewId": "hapa-open-tasks-node-crew-03",
+          "assignedCrewLabel": "hapa-open-tasks-node Green Codex Agent",
+          "assignedIdentityKind": "codex_agent",
+          "assignedProvenanceKinds": [
+            "agent"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Holo Table",
+          "status": "scheduled",
+          "truthStatus": "static_manifest",
+          "commandSafety": "proposal_only",
+          "cadence": "manual_card_or_crew_order",
+          "source": "fleet_manifest.json",
+          "summary": "Manifest duty slot for hapa-open-tasks-node.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-open-tasks-node-manifest-close-loop",
+          "dutyId": "manifest-close-loop",
+          "label": "Close loop",
+          "assignedCrewId": "hapa-open-tasks-node-crew-04",
+          "assignedCrewLabel": "hapa-open-tasks-node Service Duty Watch",
+          "assignedIdentityKind": "service_duty",
+          "assignedProvenanceKinds": [
+            "service_duty",
+            "cron_duty"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Crew Desk",
+          "status": "scheduled",
+          "truthStatus": "static_manifest",
+          "commandSafety": "proposal_only",
+          "cadence": "manual_card_or_crew_order",
+          "source": "fleet_manifest.json",
+          "summary": "Manifest duty slot for hapa-open-tasks-node.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-open-tasks-node-repo-status-check",
+          "dutyId": "repo-status-check",
+          "label": "Repo status check",
+          "assignedCrewId": "hapa-open-tasks-node-crew-01",
+          "assignedCrewLabel": "hapa-open-tasks-node Human Steward",
+          "assignedIdentityKind": "human_steward",
+          "assignedProvenanceKinds": [
+            "human"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Operations",
+          "status": "passed",
+          "truthStatus": "live_observation",
+          "commandSafety": "read_only",
+          "cadence": "read_only_observation",
+          "source": "local git command",
+          "summary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-open-tasks-node-service-health",
+          "dutyId": "service-health",
+          "label": "Service health",
+          "assignedCrewId": "hapa-open-tasks-node-crew-02",
+          "assignedCrewLabel": "hapa-open-tasks-node Hapa Avatar",
+          "assignedIdentityKind": "hapa_avatar",
+          "assignedProvenanceKinds": [
+            "avatar",
+            "placeholder"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Operations",
+          "status": "not_run",
+          "truthStatus": "unknown",
+          "commandSafety": "read_only",
+          "cadence": "read_only_observation",
+          "source": "planned",
+          "summary": "A real read-only service endpoint or process check is not connected yet.",
+          "replaySafety": "visual_only"
+        }
+      ],
+      "replayEvents": [
+        {
+          "id": "board-evt_1780110712206_9b83c564",
+          "kind": "overwatch_board_event",
+          "truthStatus": "verified_event",
+          "observedAt": "2026-05-30T03:11:52.206Z",
+          "actor": "Green",
+          "actorIdentityKind": "codex_agent",
+          "actorAuthorityStatus": "visual_only_no_execution_authority",
+          "sourceEventId": "evt_1780110712206_9b83c564",
+          "taskId": "first-real-room-panel",
+          "summary": "Rendered manifest-backed HapaRoomPanelSurface mini-panels inside ship rooms. The Telemetry ship now has a read-only Runtime State panel backed by local node_run",
+          "replayAction": "show_as_ship_activity",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "board-evt_1780110712206_deaf2c51",
+          "kind": "overwatch_board_event",
+          "truthStatus": "verified_event",
+          "observedAt": "2026-05-30T03:11:52.206Z",
+          "actor": "Overwatch",
+          "actorIdentityKind": "codex_agent",
+          "actorAuthorityStatus": "visual_only_no_execution_authority",
+          "sourceEventId": "evt_1780110712206_deaf2c51",
+          "taskId": "first-real-room-panel",
+          "summary": "telemetry",
+          "replayAction": "show_as_ship_activity",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "board-evt_1780110712207_522bf8fc",
+          "kind": "overwatch_board_event",
+          "truthStatus": "verified_event",
+          "observedAt": "2026-05-30T03:11:52.207Z",
+          "actor": "Overwatch",
+          "actorIdentityKind": "codex_agent",
+          "actorAuthorityStatus": "visual_only_no_execution_authority",
+          "sourceEventId": "evt_1780110712207_522bf8fc",
+          "taskId": "first-real-room-panel",
+          "summary": "First real room panel verified",
+          "replayAction": "show_as_ship_activity",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "board-evt_1780110712207_7bf69a30",
+          "kind": "overwatch_board_event",
+          "truthStatus": "verified_event",
+          "observedAt": "2026-05-30T03:11:52.207Z",
+          "actor": "Overwatch",
+          "actorIdentityKind": "codex_agent",
+          "actorAuthorityStatus": "visual_only_no_execution_authority",
+          "sourceEventId": "evt_1780110712207_7bf69a30",
+          "taskId": "first-real-room-panel",
+          "summary": "task_moved",
+          "replayAction": "show_as_ship_activity",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "runtime-hapa-open-tasks-node-repo-status-check",
+          "kind": "runtime_duty_snapshot",
+          "truthStatus": "live_observation",
+          "observedAt": "2026-05-30T16:47:25Z",
+          "actor": "Node Runtime",
+          "actorIdentityKind": "service_duty",
+          "actorAuthorityStatus": "visual_only_no_execution_authority",
+          "sourceEventId": "",
+          "taskId": "",
+          "summary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits.",
+          "replayAction": "show_as_crew_station_log",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "runtime-hapa-open-tasks-node-service-health",
+          "kind": "runtime_duty_snapshot",
+          "truthStatus": "unknown",
+          "observedAt": "2026-05-30T16:47:25Z",
+          "actor": "Node Runtime",
+          "actorIdentityKind": "service_duty",
+          "actorAuthorityStatus": "visual_only_no_execution_authority",
+          "sourceEventId": "",
+          "taskId": "",
+          "summary": "A real read-only service endpoint or process check is not connected yet.",
+          "replayAction": "show_as_crew_station_log",
+          "replaySafety": "visual_only"
+        }
+      ],
+      "safety": {
+        "commandSafety": "visual_only",
+        "mutationEnabled": false,
+        "rule": "Crew duties and replays are display/proposal records only. They do not run jobs, mutate repositories, deploy services, or claim live authority."
+      }
+    },
+    {
+      "id": "hapa-chat-app",
+      "displayName": "hapa-chat-app",
+      "nodeType": "Workroom/Chat",
+      "shipClass": "Comms Cruiser",
+      "crewCapacity": 10,
+      "crew": [
+        {
+          "id": "hapa-chat-app-crew-01",
+          "label": "hapa-chat-app Human Steward",
+          "role": "Captain Avatar",
+          "identityKind": "human_steward",
+          "provenanceKinds": [
+            "human"
+          ],
+          "authorityStatus": "visual_only_no_execution_authority",
+          "identity": {
+            "id": "human_steward-hapa-chat-app-01",
+            "kind": "human_steward",
+            "displayName": "Human Steward",
+            "truthStatus": "inferred_from_local_project_context",
+            "provenanceSource": "deterministic crew identity mapping",
+            "linkedActor": "Human",
+            "attribution": "hapa-chat-app / Comms / Open workroom",
+            "summary": "Human stewardship slot inferred from local repository/project context; not an authorization grant."
+          },
+          "avatar": {
+            "id": "avatar-proxy-human-steward-hapa-chat-app-01",
+            "kind": "visual_avatar_proxy",
+            "truthStatus": "inferred_from_local_project_context",
+            "summary": "Visual proxy for Human Steward; not a live actor or permission-bearing identity."
+          },
+          "authority": {
+            "status": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canMutateRepositories": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "permissionSource": "not_granted",
+            "summary": "Identity can be displayed in replay/provenance UI only. It cannot execute jobs, call services, write assets, or mutate repositories."
+          },
+          "station": "Comms",
+          "primaryDuty": "Open workroom",
+          "knowledgeScope": [
+            "fleet_manifest",
+            "node_runtime_state",
+            "overwatch_event_log",
+            "crew_identity_provenance"
+          ],
+          "source": "deterministic node duty mapping"
+        },
+        {
+          "id": "hapa-chat-app-crew-02",
+          "label": "hapa-chat-app Hapa Avatar",
+          "role": "Systems Avatar",
+          "identityKind": "hapa_avatar",
+          "provenanceKinds": [
+            "avatar",
+            "placeholder"
+          ],
+          "authorityStatus": "visual_only_no_execution_authority",
+          "identity": {
+            "id": "hapa_avatar-hapa-chat-app-02",
+            "kind": "hapa_avatar",
+            "displayName": "Hapa Avatar",
+            "truthStatus": "procedural_placeholder",
+            "provenanceSource": "deterministic crew identity mapping",
+            "linkedActor": "Avatar",
+            "attribution": "hapa-chat-app / Crew Quarters / Agent visit",
+            "summary": "Procedural Hapa avatar shell for this node; visual crew identity only until a real avatar record is linked."
+          },
+          "avatar": {
+            "id": "avatar-proxy-hapa-avatar-hapa-chat-app-02",
+            "kind": "hapa_avatar_placeholder",
+            "truthStatus": "procedural_placeholder",
+            "summary": "Visual proxy for Hapa Avatar; not a live actor or permission-bearing identity."
+          },
+          "authority": {
+            "status": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canMutateRepositories": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "permissionSource": "not_granted",
+            "summary": "Identity can be displayed in replay/provenance UI only. It cannot execute jobs, call services, write assets, or mutate repositories."
+          },
+          "station": "Crew Quarters",
+          "primaryDuty": "Agent visit",
+          "knowledgeScope": [
+            "fleet_manifest",
+            "node_runtime_state",
+            "overwatch_event_log",
+            "crew_identity_provenance"
+          ],
+          "source": "deterministic node duty mapping"
+        },
+        {
+          "id": "hapa-chat-app-crew-03",
+          "label": "hapa-chat-app Green Codex Agent",
+          "role": "Operations Avatar",
+          "identityKind": "codex_agent",
+          "provenanceKinds": [
+            "agent"
+          ],
+          "authorityStatus": "visual_only_no_execution_authority",
+          "identity": {
+            "id": "codex_agent-hapa-chat-app-03",
+            "kind": "codex_agent",
+            "displayName": "Green Codex Agent",
+            "truthStatus": "procedural_coordination_record",
+            "provenanceSource": "deterministic crew identity mapping",
+            "linkedActor": "Green",
+            "attribution": "hapa-chat-app / Asset Bay / Transcript review",
+            "summary": "Codex Green work slot inferred from node role and Overwatch protocol ownership."
+          },
+          "avatar": {
+            "id": "avatar-proxy-codex-agent-hapa-chat-app-03",
+            "kind": "visual_avatar_proxy",
+            "truthStatus": "procedural_coordination_record",
+            "summary": "Visual proxy for Green Codex Agent; not a live actor or permission-bearing identity."
+          },
+          "authority": {
+            "status": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canMutateRepositories": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "permissionSource": "not_granted",
+            "summary": "Identity can be displayed in replay/provenance UI only. It cannot execute jobs, call services, write assets, or mutate repositories."
+          },
+          "station": "Asset Bay",
+          "primaryDuty": "Transcript review",
+          "knowledgeScope": [
+            "fleet_manifest",
+            "node_runtime_state",
+            "overwatch_event_log",
+            "crew_identity_provenance"
+          ],
+          "source": "deterministic node duty mapping"
+        },
+        {
+          "id": "hapa-chat-app-crew-04",
+          "label": "hapa-chat-app Service Duty Watch",
+          "role": "Archive Avatar",
+          "identityKind": "service_duty",
+          "provenanceKinds": [
+            "service_duty",
+            "cron_duty"
+          ],
+          "authorityStatus": "visual_only_no_execution_authority",
+          "identity": {
+            "id": "service_duty-hapa-chat-app-04",
+            "kind": "service_duty",
+            "displayName": "Service Duty Watch",
+            "truthStatus": "procedural_duty_record",
+            "provenanceSource": "deterministic crew identity mapping",
+            "linkedActor": "Node Runtime",
+            "attribution": "hapa-chat-app / Replay Room / Worker job dispatch",
+            "summary": "Automated watch/cron-service duty slot for read-only checks and visual replay only."
+          },
+          "avatar": {
+            "id": "avatar-proxy-service-duty-hapa-chat-app-04",
+            "kind": "visual_avatar_proxy",
+            "truthStatus": "procedural_duty_record",
+            "summary": "Visual proxy for Service Duty Watch; not a live actor or permission-bearing identity."
+          },
+          "authority": {
+            "status": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canMutateRepositories": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "permissionSource": "not_granted",
+            "summary": "Identity can be displayed in replay/provenance UI only. It cannot execute jobs, call services, write assets, or mutate repositories."
+          },
+          "station": "Replay Room",
+          "primaryDuty": "Worker job dispatch",
+          "knowledgeScope": [
+            "fleet_manifest",
+            "node_runtime_state",
+            "overwatch_event_log",
+            "crew_identity_provenance"
+          ],
+          "source": "deterministic node duty mapping"
+        }
+      ],
+      "duties": [
+        {
+          "id": "hapa-chat-app-manifest-open-workroom",
+          "dutyId": "manifest-open-workroom",
+          "label": "Open workroom",
+          "assignedCrewId": "hapa-chat-app-crew-01",
+          "assignedCrewLabel": "hapa-chat-app Human Steward",
+          "assignedIdentityKind": "human_steward",
+          "assignedProvenanceKinds": [
+            "human"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Comms",
+          "status": "scheduled",
+          "truthStatus": "static_manifest",
+          "commandSafety": "proposal_only",
+          "cadence": "manual_card_or_crew_order",
+          "source": "fleet_manifest.json",
+          "summary": "Manifest duty slot for hapa-chat-app.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-chat-app-manifest-agent-visit",
+          "dutyId": "manifest-agent-visit",
+          "label": "Agent visit",
+          "assignedCrewId": "hapa-chat-app-crew-02",
+          "assignedCrewLabel": "hapa-chat-app Hapa Avatar",
+          "assignedIdentityKind": "hapa_avatar",
+          "assignedProvenanceKinds": [
+            "avatar",
+            "placeholder"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Crew Quarters",
+          "status": "scheduled",
+          "truthStatus": "static_manifest",
+          "commandSafety": "proposal_only",
+          "cadence": "manual_card_or_crew_order",
+          "source": "fleet_manifest.json",
+          "summary": "Manifest duty slot for hapa-chat-app.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-chat-app-manifest-transcript-review",
+          "dutyId": "manifest-transcript-review",
+          "label": "Transcript review",
+          "assignedCrewId": "hapa-chat-app-crew-03",
+          "assignedCrewLabel": "hapa-chat-app Green Codex Agent",
+          "assignedIdentityKind": "codex_agent",
+          "assignedProvenanceKinds": [
+            "agent"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Asset Bay",
+          "status": "scheduled",
+          "truthStatus": "static_manifest",
+          "commandSafety": "proposal_only",
+          "cadence": "manual_card_or_crew_order",
+          "source": "fleet_manifest.json",
+          "summary": "Manifest duty slot for hapa-chat-app.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-chat-app-manifest-worker-job-dispatch",
+          "dutyId": "manifest-worker-job-dispatch",
+          "label": "Worker job dispatch",
+          "assignedCrewId": "hapa-chat-app-crew-04",
+          "assignedCrewLabel": "hapa-chat-app Service Duty Watch",
+          "assignedIdentityKind": "service_duty",
+          "assignedProvenanceKinds": [
+            "service_duty",
+            "cron_duty"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Replay Room",
+          "status": "scheduled",
+          "truthStatus": "static_manifest",
+          "commandSafety": "proposal_only",
+          "cadence": "manual_card_or_crew_order",
+          "source": "fleet_manifest.json",
+          "summary": "Manifest duty slot for hapa-chat-app.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-chat-app-repo-status-check",
+          "dutyId": "repo-status-check",
+          "label": "Repo status check",
+          "assignedCrewId": "hapa-chat-app-crew-01",
+          "assignedCrewLabel": "hapa-chat-app Human Steward",
+          "assignedIdentityKind": "human_steward",
+          "assignedProvenanceKinds": [
+            "human"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Operations",
+          "status": "passed",
+          "truthStatus": "live_observation",
+          "commandSafety": "read_only",
+          "cadence": "read_only_observation",
+          "source": "local git command",
+          "summary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-chat-app-service-health",
+          "dutyId": "service-health",
+          "label": "Service health",
+          "assignedCrewId": "hapa-chat-app-crew-02",
+          "assignedCrewLabel": "hapa-chat-app Hapa Avatar",
+          "assignedIdentityKind": "hapa_avatar",
+          "assignedProvenanceKinds": [
+            "avatar",
+            "placeholder"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Operations",
+          "status": "not_run",
+          "truthStatus": "unknown",
+          "commandSafety": "read_only",
+          "cadence": "read_only_observation",
+          "source": "planned",
+          "summary": "A real read-only service endpoint or process check is not connected yet.",
+          "replaySafety": "visual_only"
+        }
+      ],
+      "replayEvents": [
+        {
+          "id": "runtime-hapa-chat-app-repo-status-check",
+          "kind": "runtime_duty_snapshot",
+          "truthStatus": "live_observation",
+          "observedAt": "2026-05-30T16:47:25Z",
+          "actor": "Node Runtime",
+          "actorIdentityKind": "service_duty",
+          "actorAuthorityStatus": "visual_only_no_execution_authority",
+          "sourceEventId": "",
+          "taskId": "",
+          "summary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits.",
+          "replayAction": "show_as_crew_station_log",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "runtime-hapa-chat-app-service-health",
+          "kind": "runtime_duty_snapshot",
+          "truthStatus": "unknown",
+          "observedAt": "2026-05-30T16:47:25Z",
+          "actor": "Node Runtime",
+          "actorIdentityKind": "service_duty",
+          "actorAuthorityStatus": "visual_only_no_execution_authority",
+          "sourceEventId": "",
+          "taskId": "",
+          "summary": "A real read-only service endpoint or process check is not connected yet.",
+          "replayAction": "show_as_crew_station_log",
+          "replaySafety": "visual_only"
+        }
+      ],
+      "safety": {
+        "commandSafety": "visual_only",
+        "mutationEnabled": false,
+        "rule": "Crew duties and replays are display/proposal records only. They do not run jobs, mutate repositories, deploy services, or claim live authority."
+      }
+    },
+    {
+      "id": "hapa-janus-world-node",
+      "displayName": "hapa-janus-world-node",
+      "nodeType": "World/Event Kernel",
+      "shipClass": "World Truth Kernel",
+      "crewCapacity": 6,
+      "crew": [
+        {
+          "id": "hapa-janus-world-node-crew-01",
+          "label": "hapa-janus-world-node Human Steward",
+          "role": "Captain Avatar",
+          "identityKind": "human_steward",
+          "provenanceKinds": [
+            "human"
+          ],
+          "authorityStatus": "visual_only_no_execution_authority",
+          "identity": {
+            "id": "human_steward-hapa-janus-world-node-01",
+            "kind": "human_steward",
+            "displayName": "Human Steward",
+            "truthStatus": "inferred_from_local_project_context",
+            "provenanceSource": "deterministic crew identity mapping",
+            "linkedActor": "Human",
+            "attribution": "hapa-janus-world-node / Event Core / Append event",
+            "summary": "Human stewardship slot inferred from local repository/project context; not an authorization grant."
+          },
+          "avatar": {
+            "id": "avatar-proxy-human-steward-hapa-janus-world-node-01",
+            "kind": "visual_avatar_proxy",
+            "truthStatus": "inferred_from_local_project_context",
+            "summary": "Visual proxy for Human Steward; not a live actor or permission-bearing identity."
+          },
+          "authority": {
+            "status": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canMutateRepositories": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "permissionSource": "not_granted",
+            "summary": "Identity can be displayed in replay/provenance UI only. It cannot execute jobs, call services, write assets, or mutate repositories."
+          },
+          "station": "Event Core",
+          "primaryDuty": "Append event",
+          "knowledgeScope": [
+            "fleet_manifest",
+            "node_runtime_state",
+            "overwatch_event_log",
+            "crew_identity_provenance"
+          ],
+          "source": "deterministic node duty mapping"
+        },
+        {
+          "id": "hapa-janus-world-node-crew-02",
+          "label": "hapa-janus-world-node Hapa Avatar",
+          "role": "Systems Avatar",
+          "identityKind": "hapa_avatar",
+          "provenanceKinds": [
+            "avatar",
+            "placeholder"
+          ],
+          "authorityStatus": "visual_only_no_execution_authority",
+          "identity": {
+            "id": "hapa_avatar-hapa-janus-world-node-02",
+            "kind": "hapa_avatar",
+            "displayName": "Hapa Avatar",
+            "truthStatus": "procedural_placeholder",
+            "provenanceSource": "deterministic crew identity mapping",
+            "linkedActor": "Avatar",
+            "attribution": "hapa-janus-world-node / Replay Room / Derive snapshot",
+            "summary": "Procedural Hapa avatar shell for this node; visual crew identity only until a real avatar record is linked."
+          },
+          "avatar": {
+            "id": "avatar-proxy-hapa-avatar-hapa-janus-world-node-02",
+            "kind": "hapa_avatar_placeholder",
+            "truthStatus": "procedural_placeholder",
+            "summary": "Visual proxy for Hapa Avatar; not a live actor or permission-bearing identity."
+          },
+          "authority": {
+            "status": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canMutateRepositories": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "permissionSource": "not_granted",
+            "summary": "Identity can be displayed in replay/provenance UI only. It cannot execute jobs, call services, write assets, or mutate repositories."
+          },
+          "station": "Replay Room",
+          "primaryDuty": "Derive snapshot",
+          "knowledgeScope": [
+            "fleet_manifest",
+            "node_runtime_state",
+            "overwatch_event_log",
+            "crew_identity_provenance"
+          ],
+          "source": "deterministic node duty mapping"
+        },
+        {
+          "id": "hapa-janus-world-node-crew-03",
+          "label": "hapa-janus-world-node Blue Codex Agent",
+          "role": "Operations Avatar",
+          "identityKind": "codex_agent",
+          "provenanceKinds": [
+            "agent"
+          ],
+          "authorityStatus": "visual_only_no_execution_authority",
+          "identity": {
+            "id": "codex_agent-hapa-janus-world-node-03",
+            "kind": "codex_agent",
+            "displayName": "Blue Codex Agent",
+            "truthStatus": "procedural_coordination_record",
+            "provenanceSource": "deterministic crew identity mapping",
+            "linkedActor": "Blue",
+            "attribution": "hapa-janus-world-node / Holo Table / Replay command",
+            "summary": "Codex Blue work slot inferred from node role and Overwatch protocol ownership."
+          },
+          "avatar": {
+            "id": "avatar-proxy-codex-agent-hapa-janus-world-node-03",
+            "kind": "visual_avatar_proxy",
+            "truthStatus": "procedural_coordination_record",
+            "summary": "Visual proxy for Blue Codex Agent; not a live actor or permission-bearing identity."
+          },
+          "authority": {
+            "status": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canMutateRepositories": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "permissionSource": "not_granted",
+            "summary": "Identity can be displayed in replay/provenance UI only. It cannot execute jobs, call services, write assets, or mutate repositories."
+          },
+          "station": "Holo Table",
+          "primaryDuty": "Replay command",
+          "knowledgeScope": [
+            "fleet_manifest",
+            "node_runtime_state",
+            "overwatch_event_log",
+            "crew_identity_provenance"
+          ],
+          "source": "deterministic node duty mapping"
+        },
+        {
+          "id": "hapa-janus-world-node-crew-04",
+          "label": "hapa-janus-world-node Service Duty Watch",
+          "role": "Archive Avatar",
+          "identityKind": "service_duty",
+          "provenanceKinds": [
+            "service_duty",
+            "cron_duty"
+          ],
+          "authorityStatus": "visual_only_no_execution_authority",
+          "identity": {
+            "id": "service_duty-hapa-janus-world-node-04",
+            "kind": "service_duty",
+            "displayName": "Service Duty Watch",
+            "truthStatus": "procedural_duty_record",
+            "provenanceSource": "deterministic crew identity mapping",
+            "linkedActor": "Node Runtime",
+            "attribution": "hapa-janus-world-node / Fork Lab / Compare state",
+            "summary": "Automated watch/cron-service duty slot for read-only checks and visual replay only."
+          },
+          "avatar": {
+            "id": "avatar-proxy-service-duty-hapa-janus-world-node-04",
+            "kind": "visual_avatar_proxy",
+            "truthStatus": "procedural_duty_record",
+            "summary": "Visual proxy for Service Duty Watch; not a live actor or permission-bearing identity."
+          },
+          "authority": {
+            "status": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canMutateRepositories": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "permissionSource": "not_granted",
+            "summary": "Identity can be displayed in replay/provenance UI only. It cannot execute jobs, call services, write assets, or mutate repositories."
+          },
+          "station": "Fork Lab",
+          "primaryDuty": "Compare state",
+          "knowledgeScope": [
+            "fleet_manifest",
+            "node_runtime_state",
+            "overwatch_event_log",
+            "crew_identity_provenance"
+          ],
+          "source": "deterministic node duty mapping"
+        }
+      ],
+      "duties": [
+        {
+          "id": "hapa-janus-world-node-manifest-append-event",
+          "dutyId": "manifest-append-event",
+          "label": "Append event",
+          "assignedCrewId": "hapa-janus-world-node-crew-01",
+          "assignedCrewLabel": "hapa-janus-world-node Human Steward",
+          "assignedIdentityKind": "human_steward",
+          "assignedProvenanceKinds": [
+            "human"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Event Core",
+          "status": "scheduled",
+          "truthStatus": "static_manifest",
+          "commandSafety": "proposal_only",
+          "cadence": "manual_card_or_crew_order",
+          "source": "fleet_manifest.json",
+          "summary": "Manifest duty slot for hapa-janus-world-node.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-janus-world-node-manifest-derive-snapshot",
+          "dutyId": "manifest-derive-snapshot",
+          "label": "Derive snapshot",
+          "assignedCrewId": "hapa-janus-world-node-crew-02",
+          "assignedCrewLabel": "hapa-janus-world-node Hapa Avatar",
+          "assignedIdentityKind": "hapa_avatar",
+          "assignedProvenanceKinds": [
+            "avatar",
+            "placeholder"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Replay Room",
+          "status": "scheduled",
+          "truthStatus": "static_manifest",
+          "commandSafety": "proposal_only",
+          "cadence": "manual_card_or_crew_order",
+          "source": "fleet_manifest.json",
+          "summary": "Manifest duty slot for hapa-janus-world-node.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-janus-world-node-manifest-replay-command",
+          "dutyId": "manifest-replay-command",
+          "label": "Replay command",
+          "assignedCrewId": "hapa-janus-world-node-crew-03",
+          "assignedCrewLabel": "hapa-janus-world-node Blue Codex Agent",
+          "assignedIdentityKind": "codex_agent",
+          "assignedProvenanceKinds": [
+            "agent"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Holo Table",
+          "status": "scheduled",
+          "truthStatus": "static_manifest",
+          "commandSafety": "proposal_only",
+          "cadence": "manual_card_or_crew_order",
+          "source": "fleet_manifest.json",
+          "summary": "Manifest duty slot for hapa-janus-world-node.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-janus-world-node-manifest-compare-state",
+          "dutyId": "manifest-compare-state",
+          "label": "Compare state",
+          "assignedCrewId": "hapa-janus-world-node-crew-04",
+          "assignedCrewLabel": "hapa-janus-world-node Service Duty Watch",
+          "assignedIdentityKind": "service_duty",
+          "assignedProvenanceKinds": [
+            "service_duty",
+            "cron_duty"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Fork Lab",
+          "status": "scheduled",
+          "truthStatus": "static_manifest",
+          "commandSafety": "proposal_only",
+          "cadence": "manual_card_or_crew_order",
+          "source": "fleet_manifest.json",
+          "summary": "Manifest duty slot for hapa-janus-world-node.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-janus-world-node-repo-status-check",
+          "dutyId": "repo-status-check",
+          "label": "Repo status check",
+          "assignedCrewId": "hapa-janus-world-node-crew-01",
+          "assignedCrewLabel": "hapa-janus-world-node Human Steward",
+          "assignedIdentityKind": "human_steward",
+          "assignedProvenanceKinds": [
+            "human"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Operations",
+          "status": "passed",
+          "truthStatus": "live_observation",
+          "commandSafety": "read_only",
+          "cadence": "read_only_observation",
+          "source": "local git command",
+          "summary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-janus-world-node-service-health",
+          "dutyId": "service-health",
+          "label": "Service health",
+          "assignedCrewId": "hapa-janus-world-node-crew-02",
+          "assignedCrewLabel": "hapa-janus-world-node Hapa Avatar",
+          "assignedIdentityKind": "hapa_avatar",
+          "assignedProvenanceKinds": [
+            "avatar",
+            "placeholder"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Operations",
+          "status": "not_run",
+          "truthStatus": "unknown",
+          "commandSafety": "read_only",
+          "cadence": "read_only_observation",
+          "source": "planned",
+          "summary": "A real read-only service endpoint or process check is not connected yet.",
+          "replaySafety": "visual_only"
+        }
+      ],
+      "replayEvents": [
+        {
+          "id": "board-evt_1780164021222_64eff382",
+          "kind": "overwatch_board_event",
+          "truthStatus": "verified_event",
+          "observedAt": "2026-05-30T18:00:21.222Z",
+          "actor": "Overwatch",
+          "actorIdentityKind": "codex_agent",
+          "actorAuthorityStatus": "visual_only_no_execution_authority",
+          "sourceEventId": "evt_1780164021222_64eff382",
+          "taskId": "canon-scene-alpha-upgrade",
+          "summary": "Acceptance met: canon counts retained, readability objects are smoke-counted, clock/artifact state is clearer, and Unity smoke is clean.",
+          "replayAction": "show_as_ship_activity",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "board-evt_1780171197939_aed06869",
+          "kind": "overwatch_board_event",
+          "truthStatus": "verified_event",
+          "observedAt": "2026-05-30T19:59:57.939Z",
+          "actor": "Blue",
+          "actorIdentityKind": "codex_agent",
+          "actorAuthorityStatus": "visual_only_no_execution_authority",
+          "sourceEventId": "evt_1780171197939_aed06869",
+          "taskId": "phase2-janus-world-state-bridge",
+          "summary": "Janus world-state bridge for ships and matches",
+          "replayAction": "show_as_ship_activity",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "board-evt_1780171197940_7c700557",
+          "kind": "overwatch_board_event",
+          "truthStatus": "verified_event",
+          "observedAt": "2026-05-30T19:59:57.940Z",
+          "actor": "Green",
+          "actorIdentityKind": "codex_agent",
+          "actorAuthorityStatus": "visual_only_no_execution_authority",
+          "sourceEventId": "evt_1780171197940_7c700557",
+          "taskId": "phase2-black-horizon-match-loop-v1",
+          "summary": "Black Horizon playable match loop v1",
+          "replayAction": "show_as_ship_activity",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "board-evt_1780171197942_ea874b3b",
+          "kind": "overwatch_board_event",
+          "truthStatus": "verified_event",
+          "observedAt": "2026-05-30T19:59:57.942Z",
+          "actor": "Overwatch",
+          "actorIdentityKind": "codex_agent",
+          "actorAuthorityStatus": "visual_only_no_execution_authority",
+          "sourceEventId": "evt_1780171197942_ea874b3b",
+          "taskId": "phase2-consul-decision-node-mechanics",
+          "summary": "Consul decision-node mechanics mapping",
+          "replayAction": "show_as_ship_activity",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "runtime-hapa-janus-world-node-repo-status-check",
+          "kind": "runtime_duty_snapshot",
+          "truthStatus": "live_observation",
+          "observedAt": "2026-05-30T16:47:25Z",
+          "actor": "Node Runtime",
+          "actorIdentityKind": "service_duty",
+          "actorAuthorityStatus": "visual_only_no_execution_authority",
+          "sourceEventId": "",
+          "taskId": "",
+          "summary": "Current git observation: 2 status line(s), safe to inspect but owner review is still needed before edits.",
+          "replayAction": "show_as_crew_station_log",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "runtime-hapa-janus-world-node-service-health",
+          "kind": "runtime_duty_snapshot",
+          "truthStatus": "unknown",
+          "observedAt": "2026-05-30T16:47:25Z",
+          "actor": "Node Runtime",
+          "actorIdentityKind": "service_duty",
+          "actorAuthorityStatus": "visual_only_no_execution_authority",
+          "sourceEventId": "",
+          "taskId": "",
+          "summary": "A real read-only service endpoint or process check is not connected yet.",
+          "replayAction": "show_as_crew_station_log",
+          "replaySafety": "visual_only"
+        }
+      ],
+      "safety": {
+        "commandSafety": "visual_only",
+        "mutationEnabled": false,
+        "rule": "Crew duties and replays are display/proposal records only. They do not run jobs, mutate repositories, deploy services, or claim live authority."
+      }
+    },
+    {
+      "id": "hapa-lance-node",
+      "displayName": "hapa-lance-node",
+      "nodeType": "Archive/Wiki/Search",
+      "shipClass": "Sensor Archive Lance",
+      "crewCapacity": 7,
+      "crew": [
+        {
+          "id": "hapa-lance-node-crew-01",
+          "label": "hapa-lance-node Human Steward",
+          "role": "Captain Avatar",
+          "identityKind": "human_steward",
+          "provenanceKinds": [
+            "human"
+          ],
+          "authorityStatus": "visual_only_no_execution_authority",
+          "identity": {
+            "id": "human_steward-hapa-lance-node-01",
+            "kind": "human_steward",
+            "displayName": "Human Steward",
+            "truthStatus": "inferred_from_local_project_context",
+            "provenanceSource": "deterministic crew identity mapping",
+            "linkedActor": "Human",
+            "attribution": "hapa-lance-node / Sensor Deck / Rebuild index",
+            "summary": "Human stewardship slot inferred from local repository/project context; not an authorization grant."
+          },
+          "avatar": {
+            "id": "avatar-proxy-human-steward-hapa-lance-node-01",
+            "kind": "visual_avatar_proxy",
+            "truthStatus": "inferred_from_local_project_context",
+            "summary": "Visual proxy for Human Steward; not a live actor or permission-bearing identity."
+          },
+          "authority": {
+            "status": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canMutateRepositories": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "permissionSource": "not_granted",
+            "summary": "Identity can be displayed in replay/provenance UI only. It cannot execute jobs, call services, write assets, or mutate repositories."
+          },
+          "station": "Sensor Deck",
+          "primaryDuty": "Rebuild index",
+          "knowledgeScope": [
+            "fleet_manifest",
+            "node_runtime_state",
+            "overwatch_event_log",
+            "crew_identity_provenance"
+          ],
+          "source": "deterministic node duty mapping"
+        },
+        {
+          "id": "hapa-lance-node-crew-02",
+          "label": "hapa-lance-node Hapa Avatar",
+          "role": "Systems Avatar",
+          "identityKind": "hapa_avatar",
+          "provenanceKinds": [
+            "avatar",
+            "placeholder"
+          ],
+          "authorityStatus": "visual_only_no_execution_authority",
+          "identity": {
+            "id": "hapa_avatar-hapa-lance-node-02",
+            "kind": "hapa_avatar",
+            "displayName": "Hapa Avatar",
+            "truthStatus": "procedural_placeholder",
+            "provenanceSource": "deterministic crew identity mapping",
+            "linkedActor": "Avatar",
+            "attribution": "hapa-lance-node / Archive / Append records",
+            "summary": "Procedural Hapa avatar shell for this node; visual crew identity only until a real avatar record is linked."
+          },
+          "avatar": {
+            "id": "avatar-proxy-hapa-avatar-hapa-lance-node-02",
+            "kind": "hapa_avatar_placeholder",
+            "truthStatus": "procedural_placeholder",
+            "summary": "Visual proxy for Hapa Avatar; not a live actor or permission-bearing identity."
+          },
+          "authority": {
+            "status": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canMutateRepositories": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "permissionSource": "not_granted",
+            "summary": "Identity can be displayed in replay/provenance UI only. It cannot execute jobs, call services, write assets, or mutate repositories."
+          },
+          "station": "Archive",
+          "primaryDuty": "Append records",
+          "knowledgeScope": [
+            "fleet_manifest",
+            "node_runtime_state",
+            "overwatch_event_log",
+            "crew_identity_provenance"
+          ],
+          "source": "deterministic node duty mapping"
+        },
+        {
+          "id": "hapa-lance-node-crew-03",
+          "label": "hapa-lance-node Blue Codex Agent",
+          "role": "Operations Avatar",
+          "identityKind": "codex_agent",
+          "provenanceKinds": [
+            "agent"
+          ],
+          "authorityStatus": "visual_only_no_execution_authority",
+          "identity": {
+            "id": "codex_agent-hapa-lance-node-03",
+            "kind": "codex_agent",
+            "displayName": "Blue Codex Agent",
+            "truthStatus": "procedural_coordination_record",
+            "provenanceSource": "deterministic crew identity mapping",
+            "linkedActor": "Blue",
+            "attribution": "hapa-lance-node / Projection Bay / Search dataset",
+            "summary": "Codex Blue work slot inferred from node role and Overwatch protocol ownership."
+          },
+          "avatar": {
+            "id": "avatar-proxy-codex-agent-hapa-lance-node-03",
+            "kind": "visual_avatar_proxy",
+            "truthStatus": "procedural_coordination_record",
+            "summary": "Visual proxy for Blue Codex Agent; not a live actor or permission-bearing identity."
+          },
+          "authority": {
+            "status": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canMutateRepositories": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "permissionSource": "not_granted",
+            "summary": "Identity can be displayed in replay/provenance UI only. It cannot execute jobs, call services, write assets, or mutate repositories."
+          },
+          "station": "Projection Bay",
+          "primaryDuty": "Search dataset",
+          "knowledgeScope": [
+            "fleet_manifest",
+            "node_runtime_state",
+            "overwatch_event_log",
+            "crew_identity_provenance"
+          ],
+          "source": "deterministic node duty mapping"
+        },
+        {
+          "id": "hapa-lance-node-crew-04",
+          "label": "hapa-lance-node Service Duty Watch",
+          "role": "Archive Avatar",
+          "identityKind": "service_duty",
+          "provenanceKinds": [
+            "service_duty",
+            "cron_duty"
+          ],
+          "authorityStatus": "visual_only_no_execution_authority",
+          "identity": {
+            "id": "service_duty-hapa-lance-node-04",
+            "kind": "service_duty",
+            "displayName": "Service Duty Watch",
+            "truthStatus": "procedural_duty_record",
+            "provenanceSource": "deterministic crew identity mapping",
+            "linkedActor": "Node Runtime",
+            "attribution": "hapa-lance-node / Index Lab / Validate embeddings",
+            "summary": "Automated watch/cron-service duty slot for read-only checks and visual replay only."
+          },
+          "avatar": {
+            "id": "avatar-proxy-service-duty-hapa-lance-node-04",
+            "kind": "visual_avatar_proxy",
+            "truthStatus": "procedural_duty_record",
+            "summary": "Visual proxy for Service Duty Watch; not a live actor or permission-bearing identity."
+          },
+          "authority": {
+            "status": "visual_only_no_execution_authority",
+            "canExecuteWork": false,
+            "canMutateRepositories": false,
+            "canCallServices": false,
+            "canWriteAssets": false,
+            "permissionSource": "not_granted",
+            "summary": "Identity can be displayed in replay/provenance UI only. It cannot execute jobs, call services, write assets, or mutate repositories."
+          },
+          "station": "Index Lab",
+          "primaryDuty": "Validate embeddings",
+          "knowledgeScope": [
+            "fleet_manifest",
+            "node_runtime_state",
+            "overwatch_event_log",
+            "crew_identity_provenance"
+          ],
+          "source": "deterministic node duty mapping"
+        }
+      ],
+      "duties": [
+        {
+          "id": "hapa-lance-node-manifest-rebuild-index",
+          "dutyId": "manifest-rebuild-index",
+          "label": "Rebuild index",
+          "assignedCrewId": "hapa-lance-node-crew-01",
+          "assignedCrewLabel": "hapa-lance-node Human Steward",
+          "assignedIdentityKind": "human_steward",
+          "assignedProvenanceKinds": [
+            "human"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Sensor Deck",
+          "status": "scheduled",
+          "truthStatus": "static_manifest",
+          "commandSafety": "proposal_only",
+          "cadence": "manual_card_or_crew_order",
+          "source": "fleet_manifest.json",
+          "summary": "Manifest duty slot for hapa-lance-node.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-lance-node-manifest-append-records",
+          "dutyId": "manifest-append-records",
+          "label": "Append records",
+          "assignedCrewId": "hapa-lance-node-crew-02",
+          "assignedCrewLabel": "hapa-lance-node Hapa Avatar",
+          "assignedIdentityKind": "hapa_avatar",
+          "assignedProvenanceKinds": [
+            "avatar",
+            "placeholder"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Archive",
+          "status": "scheduled",
+          "truthStatus": "static_manifest",
+          "commandSafety": "proposal_only",
+          "cadence": "manual_card_or_crew_order",
+          "source": "fleet_manifest.json",
+          "summary": "Manifest duty slot for hapa-lance-node.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-lance-node-manifest-search-dataset",
+          "dutyId": "manifest-search-dataset",
+          "label": "Search dataset",
+          "assignedCrewId": "hapa-lance-node-crew-03",
+          "assignedCrewLabel": "hapa-lance-node Blue Codex Agent",
+          "assignedIdentityKind": "codex_agent",
+          "assignedProvenanceKinds": [
+            "agent"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Projection Bay",
+          "status": "scheduled",
+          "truthStatus": "static_manifest",
+          "commandSafety": "proposal_only",
+          "cadence": "manual_card_or_crew_order",
+          "source": "fleet_manifest.json",
+          "summary": "Manifest duty slot for hapa-lance-node.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-lance-node-manifest-validate-embeddings",
+          "dutyId": "manifest-validate-embeddings",
+          "label": "Validate embeddings",
+          "assignedCrewId": "hapa-lance-node-crew-04",
+          "assignedCrewLabel": "hapa-lance-node Service Duty Watch",
+          "assignedIdentityKind": "service_duty",
+          "assignedProvenanceKinds": [
+            "service_duty",
+            "cron_duty"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Index Lab",
+          "status": "scheduled",
+          "truthStatus": "static_manifest",
+          "commandSafety": "proposal_only",
+          "cadence": "manual_card_or_crew_order",
+          "source": "fleet_manifest.json",
+          "summary": "Manifest duty slot for hapa-lance-node.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-lance-node-repo-status-check",
+          "dutyId": "repo-status-check",
+          "label": "Repo status check",
+          "assignedCrewId": "hapa-lance-node-crew-01",
+          "assignedCrewLabel": "hapa-lance-node Human Steward",
+          "assignedIdentityKind": "human_steward",
+          "assignedProvenanceKinds": [
+            "human"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Operations",
+          "status": "passed",
+          "truthStatus": "live_observation",
+          "commandSafety": "read_only",
+          "cadence": "read_only_observation",
+          "source": "local git command",
+          "summary": "Current git observation: work tree is clean.",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "hapa-lance-node-service-health",
+          "dutyId": "service-health",
+          "label": "Service health",
+          "assignedCrewId": "hapa-lance-node-crew-02",
+          "assignedCrewLabel": "hapa-lance-node Hapa Avatar",
+          "assignedIdentityKind": "hapa_avatar",
+          "assignedProvenanceKinds": [
+            "avatar",
+            "placeholder"
+          ],
+          "assignedAuthorityStatus": "visual_only_no_execution_authority",
+          "room": "Operations",
+          "status": "not_run",
+          "truthStatus": "unknown",
+          "commandSafety": "read_only",
+          "cadence": "read_only_observation",
+          "source": "planned",
+          "summary": "A real read-only service endpoint or process check is not connected yet.",
+          "replaySafety": "visual_only"
+        }
+      ],
+      "replayEvents": [
+        {
+          "id": "runtime-hapa-lance-node-repo-status-check",
+          "kind": "runtime_duty_snapshot",
+          "truthStatus": "live_observation",
+          "observedAt": "2026-05-30T16:47:25Z",
+          "actor": "Node Runtime",
+          "actorIdentityKind": "service_duty",
+          "actorAuthorityStatus": "visual_only_no_execution_authority",
+          "sourceEventId": "",
+          "taskId": "",
+          "summary": "Current git observation: work tree is clean.",
+          "replayAction": "show_as_crew_station_log",
+          "replaySafety": "visual_only"
+        },
+        {
+          "id": "runtime-hapa-lance-node-service-health",
+          "kind": "runtime_duty_snapshot",
+          "truthStatus": "unknown",
+          "observedAt": "2026-05-30T16:47:25Z",
+          "actor": "Node Runtime",
+          "actorIdentityKind": "service_duty",
+          "actorAuthorityStatus": "visual_only_no_execution_authority",
+          "sourceEventId": "",
+          "taskId": "",
+          "summary": "A real read-only service endpoint or process check is not connected yet.",
+          "replayAction": "show_as_crew_station_log",
+          "replaySafety": "visual_only"
+        }
+      ],
+      "safety": {
+        "commandSafety": "visual_only",
+        "mutationEnabled": false,
+        "rule": "Crew duties and replays are display/proposal records only. They do not run jobs, mutate repositories, deploy services, or claim live authority."
+      }
+    }
+  ],
+  "crewDutyReplayHash": "072545a4c6e79d69"
+}

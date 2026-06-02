@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.operator_onboarding_content_pack.v0.2",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "packId",
+    "truthStatus",
+    "source",
+    "summary",
+    "operatorModes",
+    "truthLanes",
+    "storyboardCards",
+    "capturePrompts",
+    "reviewPrompts",
+    "facilitatorChecklist",
+    "routeScript",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.operator_onboarding_content_pack.v0.2"
+    },
+    "truthStatus": {
+      "const": "review_ready_onboarding_content_pack"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "storyboardCards": {
+      "type": "array",
+      "minItems": 12
+    },
+    "capturePrompts": {
+      "type": "array",
+      "minItems": 10
+    },
+    "routeScript": {
+      "type": "object"
+    },
+    "safety": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

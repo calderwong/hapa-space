@@ -1,0 +1,552 @@
+{
+  "schemaVersion": "hapa.black_horizon.phase5_release_rollback_smoke_suite.v0.1",
+  "generatedAt": "2026-05-31T21:12:58Z",
+  "suiteId": "black-horizon-phase5-release-rollback-smoke-suite",
+  "truthStatus": "operator_alpha_release_rollback_smoke_contract",
+  "producer": "hapa-fleet-compiler/generate_phase5_release_rollback_smoke_suite.py",
+  "authorityBoundary": {
+    "grantId": "human-authorization-grant-2026-05-31",
+    "executesRollback": false,
+    "executesDestructiveCleanup": false,
+    "readsRawCredentials": false,
+    "emitsRawCredentialValues": false,
+    "paidExternalActions": false,
+    "mode": "verify_and_report_only"
+  },
+  "summary": {
+    "manifestCount": 6,
+    "manifestPassCount": 4,
+    "manifestWarnCount": 2,
+    "manifestFailCount": 0,
+    "backupRefCount": 4,
+    "backupRefReadyCount": 4,
+    "targetRefCount": 10,
+    "targetRefPresentCount": 10,
+    "p5ArtifactCount": 6,
+    "p5ArtifactReadyCount": 6,
+    "smokeGateCount": 4,
+    "smokeGatePassCount": 3,
+    "smokeGateFailCount": 0,
+    "smokeGateManualSkippedCount": 1,
+    "blockingFailureCount": 0,
+    "boardEventCount": 1016,
+    "boardReviewCount": 33,
+    "boardBacklogCount": 6,
+    "boardInProgressCount": 0
+  },
+  "acceptance": {
+    "namesRequiredChecksBeforeAndAfterWrites": true,
+    "verifiesRollbackManifestsAndBackupLocations": true,
+    "singleReportStatesPassFailSkippedAndRollbackReadiness": true,
+    "doesNotExecuteRollbackOrDestructiveCleanup": true,
+    "blockingFailures": []
+  },
+  "smokeGates": [
+    {
+      "id": "prewrite-authority-redaction-gate",
+      "phase": "pre_write",
+      "mode": "executable_or_file_backed",
+      "requiredFor": [
+        "dataset",
+        "unity_asset",
+        "canon_wiki"
+      ],
+      "checks": [
+        "Confirm active grant id is present or legacy absence is called out.",
+        "Confirm no raw credential values appear in generated reports or frontend state.",
+        "Confirm rollback manifest exists before write or includes an equivalent created-before-write proof."
+      ],
+      "evidence": [
+        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_authority_operation_ledger.json",
+        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_secret_profile_redaction_harness.json",
+        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_release_branch_rollback_runbook.json"
+      ],
+      "status": "pass"
+    },
+    {
+      "id": "postwrite-rollback-manifest-gate",
+      "phase": "post_write",
+      "mode": "file_backed",
+      "requiredFor": [
+        "dataset",
+        "unity_asset",
+        "canon_wiki"
+      ],
+      "checks": [
+        "Every rollback manifest has taskId, rollback instructions, and created-before-write proof.",
+        "Every expected backup path exists, or the manifest explicitly records that no prior target existed.",
+        "Current target paths are visible or explicitly warned as unavailable."
+      ],
+      "evidence": [
+        "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-anvil-lance-live-dataset-promotion/rollback_manifest.json",
+        "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-asset-kit-prefab-library-promotion/rollback_manifest.json",
+        "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-canon-orbit-artifact-promotion-pack/rollback_manifest.json",
+        "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-generated-ship-prefab-promotion-pipeline/rollback_manifest.json",
+        "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-janus-worldstate-live-write-pilot/rollback_manifest.json",
+        "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-unity-persistence-promotion-pilot/rollback_manifest.json"
+      ],
+      "status": "pass"
+    },
+    {
+      "id": "generated-data-and-board-gate",
+      "phase": "post_write",
+      "mode": "executable",
+      "requiredFor": [
+        "operator_alpha_release"
+      ],
+      "checks": [
+        "Run `python3 hapa-fleet-compiler/generate_unity_generated_data_hub.py --check`.",
+        "Run `python3 hapa-fleet-compiler/generate_operator_telemetry_dashboard_v1.py --check`.",
+        "Run `node hapa-overwatch-kanban/bin/overwatch-kanban.mjs smoke hapa-black-horizon-mvp`."
+      ],
+      "evidence": [
+        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/unity_generated_data_hub.json",
+        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/operator_telemetry_dashboard_v1.json",
+        "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson"
+      ],
+      "status": "pass"
+    },
+    {
+      "id": "manual-playmode-and-real-device-gate",
+      "phase": "release_candidate",
+      "mode": "manual",
+      "requiredFor": [
+        "human_demo"
+      ],
+      "checks": [
+        "Run Unity Play Mode route visually after data regeneration.",
+        "Verify physical phone LAN QR/device controls with attached artifacts.",
+        "Do not execute rollback automatically; treat rollback as a human-commanded recovery plan."
+      ],
+      "evidence": [
+        "HAPA_BLACK_HORIZON_MVP_NEXT_STEPS.md",
+        "hapa-mvp-demo-notes/PHASE5_OPERATOR_ALPHA_DEMO_ROUTE_REPORT.md"
+      ],
+      "status": "skipped_manual"
+    }
+  ],
+  "rollbackReadiness": [
+    {
+      "id": "phase4b-anvil-lance-live-dataset-promotion-rollback-smoke",
+      "taskId": "phase4b-anvil-lance-live-dataset-promotion",
+      "category": "dataset",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-anvil-lance-live-dataset-promotion/rollback_manifest.json",
+      "exists": true,
+      "sha256": "40038bb9ade1fcff2a9142a0d559f142faeb8083e32010740019e8d8646298f5",
+      "checks": {
+        "manifestExists": true,
+        "hasTaskId": true,
+        "hasRollbackIdentifier": true,
+        "hasGrantId": true,
+        "createdBeforeWrite": true,
+        "hasRestorePlan": true,
+        "backupRefsChecked": 2,
+        "backupRefsReady": 2,
+        "targetsChecked": 2,
+        "targetsPresent": 2
+      },
+      "backupChecks": [
+        {
+          "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-anvil-lance-live-dataset-promotion/anvil-before-8923fb753d77e140.sqlite3",
+          "expectedExists": true,
+          "reason": "target backup object",
+          "exists": true,
+          "sha256": "ba7ec9ace23aaeb49dafd0cf761c33bfdec38d3ec4eab8d247da82b8408c7fc8",
+          "status": "pass"
+        },
+        {
+          "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-anvil-lance-live-dataset-promotion/lance-before-8923fb753d77e140.lance",
+          "expectedExists": false,
+          "reason": "dataset did not exist before write",
+          "exists": false,
+          "sha256": null,
+          "status": "pass"
+        }
+      ],
+      "targetChecks": [
+        {
+          "path": "$HAPA_DESKTOP_ROOT/hapa-anvil-node/data/hapa_anvil_node.sqlite3",
+          "kind": "target",
+          "exists": true,
+          "sha256": "a2a5ef66719adfc558fd244e95fb721c090327c3ab488e5fc6ba960b66aac355",
+          "status": "pass"
+        },
+        {
+          "path": "$HAPA_DESKTOP_ROOT/hapa-lance-node/data/datasets/black-horizon-ship-cards-draft.lance",
+          "kind": "target",
+          "exists": true,
+          "sha256": null,
+          "status": "pass"
+        }
+      ],
+      "rollbackStepCount": 4,
+      "rollbackSteps": [
+        "Stop any local Anvil/Lance processes that may hold file handles.",
+        "Restore the Anvil SQLite backup over the target database path if a backup exists.",
+        "Restore the Lance dataset directory from backup, or remove the created dataset if there was no prior dataset.",
+        "Run this generator with --check only after restoration to confirm artifacts still match the recorded evidence, then rerun promotion if desired."
+      ],
+      "status": "pass",
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "id": "phase4b-asset-kit-prefab-library-promotion-rollback-smoke",
+      "taskId": "phase4b-asset-kit-prefab-library-promotion",
+      "category": "unity_asset",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-asset-kit-prefab-library-promotion/rollback_manifest.json",
+      "exists": true,
+      "sha256": "c4a13040f18f569c4da3b2718068ff44fbc59575dae1587b41e11debb94fc8d3",
+      "checks": {
+        "manifestExists": true,
+        "hasTaskId": true,
+        "hasRollbackIdentifier": true,
+        "hasGrantId": true,
+        "createdBeforeWrite": true,
+        "hasRestorePlan": true,
+        "backupRefsChecked": 0,
+        "backupRefsReady": 0,
+        "targetsChecked": 1,
+        "targetsPresent": 1
+      },
+      "backupChecks": [],
+      "targetChecks": [
+        {
+          "path": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Prefabs/KitLibrary",
+          "kind": "target",
+          "exists": true,
+          "sha256": null,
+          "status": "pass"
+        }
+      ],
+      "rollbackStepCount": 4,
+      "rollbackSteps": [
+        "For each wrapper prefab that existed before this operation, restore the backed-up prefab and .meta files.",
+        "For each wrapper prefab that did not exist before this operation, remove the wrapper prefab and .meta file.",
+        "Do not remove or edit vendor-kit source prefabs; wrappers only hold nested references to them.",
+        "Rerun this promotion check, generated-data hub, operator telemetry, and board smoke after rollback."
+      ],
+      "status": "pass",
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "id": "phase4b-canon-orbit-artifact-promotion-pack-rollback-smoke",
+      "taskId": "phase4b-canon-orbit-artifact-promotion-pack",
+      "category": "canon_wiki",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-canon-orbit-artifact-promotion-pack/rollback_manifest.json",
+      "exists": true,
+      "sha256": "8143b8812754390532ea5bdea5289403145870d9eef87cd539efacaa2155ae38",
+      "checks": {
+        "manifestExists": true,
+        "hasTaskId": true,
+        "hasRollbackIdentifier": true,
+        "hasGrantId": true,
+        "createdBeforeWrite": true,
+        "hasRestorePlan": true,
+        "backupRefsChecked": 1,
+        "backupRefsReady": 1,
+        "targetsChecked": 4,
+        "targetsPresent": 4
+      },
+      "backupChecks": [
+        {
+          "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-canon-orbit-artifact-promotion-pack/Index.md",
+          "expectedExists": true,
+          "reason": "backupFiles entry",
+          "exists": true,
+          "sha256": "d1fc83a23974cf788fe800158fcaa4f4b7616ab13a3f0edb41e39b9b54c8e9f2",
+          "status": "pass"
+        }
+      ],
+      "targetChecks": [
+        {
+          "path": "$HAPA_DESKTOP_ROOT/Hapa_Worldbuilding_Wiki/Canon/Black Horizon Orbit Artifact Loop.md",
+          "kind": "target",
+          "exists": true,
+          "sha256": "5e0249440c32a37b2fa23a210e3e4587afa57791863e1f8a94569cf537cd6ab5",
+          "status": "pass"
+        },
+        {
+          "path": "$HAPA_DESKTOP_ROOT/Hapa_Worldbuilding_Wiki/Operations/Black Horizon Orbit Artifact Game Rules.md",
+          "kind": "target",
+          "exists": true,
+          "sha256": "f94e1b8a99653cd2ed2aa5d49761eaf3a687d1c8645a696f1f825af73d5baa6b",
+          "status": "pass"
+        },
+        {
+          "path": "$HAPA_DESKTOP_ROOT/Hapa_Worldbuilding_Wiki/Operations/Black Horizon Phase 4B Canon Orbit Artifact Promotion Pack.md",
+          "kind": "target",
+          "exists": true,
+          "sha256": "96217f0f17d6f2da9e70c4a03fe109a62f4b71dc64a8c9a02cc20775bc89885a",
+          "status": "pass"
+        },
+        {
+          "path": "$HAPA_DESKTOP_ROOT/Hapa_Worldbuilding_Wiki/Canon/Index.md",
+          "kind": "target",
+          "exists": true,
+          "sha256": "97926a5aa585c074226ff466ce930a829d625f7840ce929f068f0b135074c2a8",
+          "status": "pass"
+        }
+      ],
+      "rollbackStepCount": 5,
+      "rollbackSteps": [
+        "Restore backed-up Canon/Index.md if the index link should be reverted.",
+        "Restore or remove the Black Horizon Orbit Artifact Loop canon page according to preWriteState.",
+        "Restore or remove the Orbit Artifact Game Rules operations page according to preWriteState.",
+        "Restore or remove the Phase 4B operations report copy according to preWriteState.",
+        "Rerun the canon promotion generator, Unity generated-data hub, operator telemetry dashboard, and board smoke after rollback."
+      ],
+      "status": "pass",
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "id": "phase4b-generated-ship-prefab-promotion-pipeline-rollback-smoke",
+      "taskId": "phase4b-generated-ship-prefab-promotion-pipeline",
+      "category": "unity_asset",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-generated-ship-prefab-promotion-pipeline/rollback_manifest.json",
+      "exists": true,
+      "sha256": "9de784671dbf6cbbeedee06e92e2593848e397a039482f429b7f6479511f078c",
+      "checks": {
+        "manifestExists": true,
+        "hasTaskId": true,
+        "hasRollbackIdentifier": true,
+        "hasGrantId": true,
+        "createdBeforeWrite": true,
+        "hasRestorePlan": true,
+        "backupRefsChecked": 0,
+        "backupRefsReady": 0,
+        "targetsChecked": 1,
+        "targetsPresent": 1
+      },
+      "backupChecks": [],
+      "targetChecks": [
+        {
+          "path": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Prefabs/Generated/BH_GeneratedShip_hapa_telemetry_node_AWACS.prefab",
+          "kind": "target",
+          "exists": true,
+          "sha256": "6a5b74429625feff0feda84f7fe30f4c5c4f89342600c781e1ed622126e8941b",
+          "status": "pass"
+        }
+      ],
+      "rollbackStepCount": 4,
+      "rollbackSteps": [
+        "If the generated ship prefab existed before this operation, restore the backup prefab and .meta files.",
+        "If it did not exist before this operation, remove the generated ship prefab and its .meta file.",
+        "Do not remove vendor-kit source prefabs; they are source references only.",
+        "Rerun the generated-data hub, operator telemetry, and Unity prefab promotion checks after rollback."
+      ],
+      "status": "pass",
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "id": "phase4b-janus-worldstate-live-write-pilot-rollback-smoke",
+      "taskId": "phase4b-janus-worldstate-live-write-pilot",
+      "category": "dataset",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-janus-worldstate-live-write-pilot/rollback_manifest.json",
+      "exists": true,
+      "sha256": "9bd5fca0347d9fe302c139469b5eb762e3dc8c93bb774d270161fcf9a99aa20d",
+      "checks": {
+        "manifestExists": true,
+        "hasTaskId": true,
+        "hasRollbackIdentifier": true,
+        "hasGrantId": false,
+        "createdBeforeWrite": true,
+        "hasRestorePlan": true,
+        "backupRefsChecked": 1,
+        "backupRefsReady": 1,
+        "targetsChecked": 1,
+        "targetsPresent": 1
+      },
+      "backupChecks": [
+        {
+          "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-janus-worldstate-live-write-pilot/janus-worldstate-before-authop-janus-live-write-eca997874f73a1c4.sqlite3",
+          "expectedExists": true,
+          "reason": "manifest backup object",
+          "exists": true,
+          "sha256": "08abe9a79e97bd9ef1eccb557c0ec90fc34083c5f70db477bdb11b5c6bde6420",
+          "status": "pass"
+        }
+      ],
+      "targetChecks": [
+        {
+          "path": "$HAPA_DESKTOP_ROOT/hapa-janus-world-node/data/hapa_janus_world_node.sqlite3",
+          "kind": "target",
+          "exists": true,
+          "sha256": "ac55eb1b842021291873e1b54cc5fd35fc589309de994b1b7a074446ba5d969e",
+          "status": "pass"
+        }
+      ],
+      "rollbackStepCount": 3,
+      "rollbackSteps": [
+        "Stop any Janus process using the local SQLite database.",
+        "Copy the backup database over the target database path.",
+        "Restart/read the Janus state and verify the pilot command id is absent."
+      ],
+      "status": "warn",
+      "failures": [],
+      "warnings": [
+        "grantId absent in legacy rollback manifest"
+      ]
+    },
+    {
+      "id": "phase4b-unity-persistence-promotion-pilot-rollback-smoke",
+      "taskId": "phase4b-unity-persistence-promotion-pilot",
+      "category": "unity_asset",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-unity-persistence-promotion-pilot/rollback_manifest.json",
+      "exists": true,
+      "sha256": "ea0559f9eecce5a5fff4ec19d718364d24b0de1c127821145eabd8fc6e8ab680",
+      "checks": {
+        "manifestExists": true,
+        "hasTaskId": true,
+        "hasRollbackIdentifier": true,
+        "hasGrantId": false,
+        "createdBeforeWrite": true,
+        "hasRestorePlan": true,
+        "backupRefsChecked": 0,
+        "backupRefsReady": 0,
+        "targetsChecked": 1,
+        "targetsPresent": 1
+      },
+      "backupChecks": [],
+      "targetChecks": [
+        {
+          "path": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Prefabs/Generated/BH_AuthorityLedgerBeacon.prefab",
+          "kind": "target",
+          "exists": true,
+          "sha256": "023e83ad794a15e6ef1f1f923912b49d22461bfd4767b2509c56866d129cef9c",
+          "status": "pass"
+        }
+      ],
+      "rollbackStepCount": 4,
+      "rollbackSteps": [
+        "If targetExisted is true, restore backup files from this rollback directory.",
+        "If targetExisted is false, remove the promoted prefab and its .meta file after confirming no dependent assets were created.",
+        "If targetDirectoryExisted is false and the directory is empty after removal, remove the Generated directory and Generated.meta.",
+        "Run generated-data hub, operator telemetry, and Unity compile/smoke checks after rollback."
+      ],
+      "status": "warn",
+      "failures": [],
+      "warnings": [
+        "grantId absent in legacy rollback manifest"
+      ]
+    }
+  ],
+  "p5ArtifactChecks": [
+    {
+      "id": "phase5_review_to_release_candidate_burn_down",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_review_to_release_candidate_burn_down.json",
+      "exists": true,
+      "sha256": "1f1e072f2dfabb7def7dabfea88c5008d7a3c51597a6433d090e6272bd0f26ef",
+      "truthStatus": "release_candidate_burn_down",
+      "status": "pass"
+    },
+    {
+      "id": "phase5_operator_alpha_demo_route",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_operator_alpha_demo_route.json",
+      "exists": true,
+      "sha256": "294311cf4d18528984c45f469c399e52cc8e0dc2b8b69f9dc4c0255af924718d",
+      "truthStatus": "operator_alpha_demo_route",
+      "status": "pass"
+    },
+    {
+      "id": "phase5_unity_operator_alpha_scene_hardening",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_unity_operator_alpha_scene_hardening.json",
+      "exists": true,
+      "sha256": "7233894fa6d58c0ef74857da2cc2f52ef821084dbe31a731878dd6215cc5e476",
+      "truthStatus": "verified_runtime_scene_hardening_contract",
+      "status": "pass"
+    },
+    {
+      "id": "phase5_live_telemetry_control_plane_alpha",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_live_telemetry_control_plane_alpha.json",
+      "exists": true,
+      "sha256": "ad26a166b4e5420487a49c6647a4bf2d22ac3def276c621ca63f4d48ef69054a",
+      "truthStatus": "operator_alpha_control_plane",
+      "status": "pass"
+    },
+    {
+      "id": "phase5_ship_card_deck_builder_alpha",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_ship_card_deck_builder_alpha.json",
+      "exists": true,
+      "sha256": "19b82442d45a67b6486f522375a51f7851341d54cde4d6bc66c3baf80d15ed4b",
+      "truthStatus": "operator_alpha_deck_builder_contract",
+      "status": "pass"
+    },
+    {
+      "id": "phase5_agent_crew_ops_console_alpha",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_agent_crew_ops_console_alpha.json",
+      "exists": true,
+      "sha256": "be23e4698bed29735ca97c09a2d1cdc860bbd4086bf05b689171b452d641b03d",
+      "truthStatus": "operator_alpha_agent_crew_ops_console_contract",
+      "status": "pass"
+    }
+  ],
+  "boardSnapshot": {
+    "eventCount": 1016,
+    "taskCount": 123,
+    "columnCounts": {
+      "backlog": 6,
+      "blocked": 1,
+      "done": 83,
+      "review": 33
+    },
+    "phase5ReviewCards": [
+      "phase5-agent-crew-ops-console-alpha",
+      "phase5-content-capture-pipeline-alpha",
+      "phase5-live-telemetry-control-plane-alpha",
+      "phase5-playable-operator-alpha-demo-route",
+      "phase5-release-rollback-smoke-suite",
+      "phase5-review-to-release-candidate-burn-down",
+      "phase5-ship-card-deck-builder-alpha",
+      "phase5-unity-operator-alpha-scene-hardening"
+    ],
+    "phase5BacklogCards": [
+      "phase5-canon-game-loop-playtest-rules",
+      "phase5-fleet-scale-source-inventory",
+      "phase5-physical-phone-controller-alpha",
+      "phase5-stack-parity-product-audit"
+    ],
+    "phase5InProgressCards": []
+  },
+  "sourceAnchors": [
+    {
+      "label": "rollback runbook",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_release_branch_rollback_runbook.json",
+      "purpose": "source rollback rules and required fields",
+      "exists": true,
+      "sha256": "c86b6014a295b47fae6bd5ecfc4aec91891e3bc11f30fbc7c2bf1d8a5aa7b052"
+    },
+    {
+      "label": "authority ledger",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_authority_operation_ledger.json",
+      "purpose": "authority operation record source",
+      "exists": true,
+      "sha256": "0b9be7496cbfc8b0605a1435e4f5dcfb136edca1515c3814b6110667938dea31"
+    },
+    {
+      "label": "secret redaction harness",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_secret_profile_redaction_harness.json",
+      "purpose": "secret boundary source",
+      "exists": true,
+      "sha256": "e8efcadb638ee948193019c839a6067823eb24014d1f6e83cd8cee39da850665"
+    },
+    {
+      "label": "live telemetry control plane",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_live_telemetry_control_plane_alpha.json",
+      "purpose": "authorized outcomes and failure states",
+      "exists": true,
+      "sha256": "ad26a166b4e5420487a49c6647a4bf2d22ac3def276c621ca63f4d48ef69054a"
+    },
+    {
+      "label": "Overwatch event log",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson",
+      "purpose": "append-only board state source",
+      "exists": true,
+      "sha256": "cf17faaa2962f27fc4d345906a7bf8f71fb224e841008de26707a1d0ff7641bf"
+    }
+  ],
+  "reportHash": "cd776839d933c678"
+}

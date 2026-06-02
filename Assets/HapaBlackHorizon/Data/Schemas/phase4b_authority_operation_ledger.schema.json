@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.authority_operation_ledger.v0.1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "ledgerId",
+    "generatedAt",
+    "truthStatus",
+    "humanGrant",
+    "operationContract",
+    "redactionPolicy",
+    "operations",
+    "validation",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.authority_operation_ledger.v0.1"
+    },
+    "ledgerId": {
+      "type": "string"
+    },
+    "generatedAt": {
+      "type": "string"
+    },
+    "truthStatus": {
+      "const": "authority_operation_ledger_contract"
+    },
+    "humanGrant": {
+      "type": "object"
+    },
+    "operationContract": {
+      "type": "object"
+    },
+    "redactionPolicy": {
+      "type": "object"
+    },
+    "operations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "operationId",
+          "grantId",
+          "taskId",
+          "targetClass",
+          "targetRef",
+          "mode",
+          "result",
+          "evidenceLinks",
+          "rollback",
+          "redactionProof"
+        ]
+      }
+    },
+    "validation": {
+      "type": "object"
+    },
+    "sourceAnchors": {
+      "type": "array"
+    },
+    "safety": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

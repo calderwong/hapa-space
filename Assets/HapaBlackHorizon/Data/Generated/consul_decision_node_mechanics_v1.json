@@ -1,0 +1,504 @@
+{
+  "schemaVersion": "hapa.black_horizon.consul_decision_node_mechanics.v0.1",
+  "generatedAt": "2026-05-30T22:26:52Z",
+  "mechanicsId": "consul-decision-node-mechanics-v1-17a2c4ffcf43bf24",
+  "truthStatus": "proposal_protocol",
+  "summary": {
+    "seatCount": 3,
+    "memoryLayerCount": 7,
+    "decisionRuleCount": 4,
+    "trialScenarioCount": 4,
+    "cardCount": 4,
+    "sourceAnchorCount": 8,
+    "verifiedSourceAnchorCount": 8,
+    "loreMetaphorSeparated": true,
+    "proposalStateSeparated": true,
+    "actualAuthoritySeparated": true,
+    "twoOfThreeRepresented": true,
+    "fourthLeafRepresented": true,
+    "autonomousMutationEnabled": false
+  },
+  "source": {
+    "producer": "hapa-fleet-compiler/generate_consul_decision_node_mechanics_v1.py",
+    "overwatchEventCount": 363,
+    "taskId": "phase2-consul-decision-node-mechanics",
+    "sourceAnchors": [
+      {
+        "id": "consul-node-proto-wiki",
+        "label": "Consul Node Proto wiki",
+        "path": "$HAPA_DESKTOP_ROOT/Hapa_Worldbuilding_Wiki/Nodes/Existing/Consul-Node-Proto.md",
+        "use": "Verified local scaffold, loopback API, Warden/Heap/River proof surfaces, and tri-head memory note.",
+        "exists": true,
+        "sha256": "8a858a02e1c7c4949c82321a33b1d7ec0186097001bc8d8eeb057c663772548b",
+        "truthStatus": "source_anchor_verified"
+      },
+      {
+        "id": "consul-source-spec",
+        "label": "Consul source spec digest",
+        "path": "$HAPA_DESKTOP_ROOT/Hapa_Worldbuilding_Wiki/Nodes/consul-node-source-spec-from-chatgpt-export.md",
+        "use": "Triadic deliberation, seven memory visibility layers, and append-only source-of-truth invariant.",
+        "exists": true,
+        "sha256": "8c407fedae52c8961b45d0d43fbc1e3e84cdbeeb352a4f9f6df3745b335d84c7",
+        "truthStatus": "source_anchor_verified"
+      },
+      {
+        "id": "world-bible",
+        "label": "World Bible",
+        "path": "$HAPA_DESKTOP_ROOT/Hapa_Worldbuilding_Wiki/Canon/World Bible.md",
+        "use": "Triadic Consul Mesh, 2/3 majority, Fourth Leaf, and Wizard's Game framing.",
+        "exists": true,
+        "sha256": "2fe266584698f6286247f3951fbf384a9d5f9c536cd0c028aefe59aecd87270a",
+        "truthStatus": "source_anchor_verified"
+      },
+      {
+        "id": "introduction-for-humans",
+        "label": "Introduction for Humans",
+        "path": "$HAPA_DESKTOP_ROOT/Hapa_Worldbuilding_Wiki/Canon/Introduction for Humans.md",
+        "use": "Human-facing summary of Triadic Consul and Fourth Leaf deadlock resolution.",
+        "exists": true,
+        "sha256": "a33e0b3f20fa5cb23a53396df68a7d6ab9c0c6a3ae6e69784920dec7d3cb8bd3",
+        "truthStatus": "source_anchor_verified"
+      },
+      {
+        "id": "process-flow-cards",
+        "label": "Process Flow Cards",
+        "path": "$HAPA_DESKTOP_ROOT/hapa/docs/PROCESS_FLOW_CARDS.md",
+        "use": "Protocol To Cultivation route from specs through Consul proofs into Janus, Game Engine, tasks, and Overwatch.",
+        "exists": true,
+        "sha256": "81e72de5bdf8ff1975b8ccb60b72a90ba992d41995774491b7d25b0e9d1699f7",
+        "truthStatus": "source_anchor_verified"
+      },
+      {
+        "id": "consul-readme",
+        "label": "Consul Node Proto README",
+        "path": "$HAPA_DESKTOP_ROOT/Consul Node Proto/README.md",
+        "use": "Verified local API, CLI, Warden, evidence, PromptPack, journal, River, and heap proof harness capabilities.",
+        "exists": true,
+        "sha256": "46189f531c19c026c61c5f674a7b52aec8f9a35375c5f6c7f55d3c929ec9f3f7",
+        "truthStatus": "source_anchor_verified"
+      },
+      {
+        "id": "consul-api-contract",
+        "label": "Consul Node Proto API contract",
+        "path": "$HAPA_DESKTOP_ROOT/Consul Node Proto/API_CONTRACT.md",
+        "use": "Loopback-only health/capabilities API and bearer-token boundary that must not be crossed by this slice.",
+        "exists": true,
+        "sha256": "62452fa74f5e7fc4fdb10c40fdd2ada2af813d5756eca144e838b1d7c372e3d1",
+        "truthStatus": "source_anchor_verified"
+      },
+      {
+        "id": "fleet-design-pass",
+        "label": "Hapa node fleet design pass",
+        "path": "$HAPA_COMPILER_WORKSPACE/HAPA_NODE_FLEET_DESIGN_PASS.md",
+        "use": "Maps Consul Node Proto to Triadic Consul Tribunal, Proof Chamber, Lab, and governance trial cards.",
+        "exists": true,
+        "sha256": "44524ebe799e87001338b74ebe6f5f46932af7b2756c6bc2b1c1657f8889f345",
+        "truthStatus": "source_anchor_verified"
+      }
+    ]
+  },
+  "consulPrimitive": {
+    "label": "Triadic Consul Tribunal",
+    "gameRole": "A governance/trial card primitive for deciding whether a Black Horizon action becomes proposal state, review work, or a deadlock reframe.",
+    "shipRole": "Consul Node Proto becomes a tribunal ship with three seats, a proof chamber, a lab, and a Fourth Leaf oracle socket.",
+    "doesNotReplace": "Human Review Gate, explicit dry-run protocols, repository ownership, Unity prefab/scene authority, service credentials, or canon promotion."
+  },
+  "triadSeats": [
+    {
+      "id": "love_seat",
+      "label": "Love Seat",
+      "role": "Frames context, people, pain, benefit, and maintenance cost before any proposal is allowed to look decisive.",
+      "cardColor": "magenta",
+      "defaultAvatarLane": "Green",
+      "voteToken": "care_assent",
+      "canApproveActualAuthority": false
+    },
+    {
+      "id": "truth_seat",
+      "label": "Truth Seat",
+      "role": "Audits source anchors, generated data, proof output, uncertainty, and false-positive risk.",
+      "cardColor": "green",
+      "defaultAvatarLane": "Blue",
+      "voteToken": "evidence_assent",
+      "canApproveActualAuthority": false
+    },
+    {
+      "id": "conviction_seat",
+      "label": "Conviction Seat",
+      "role": "Turns stable context and evidence into a scoped proposal with resource cost, boundary, and next review step.",
+      "cardColor": "amber",
+      "defaultAvatarLane": "Red",
+      "voteToken": "scope_assent",
+      "canApproveActualAuthority": false
+    }
+  ],
+  "memoryVisibilityLayers": [
+    {
+      "id": "A",
+      "label": "Love Lens",
+      "visibleTo": [
+        "love_seat"
+      ],
+      "gameUse": "Operator context, stakes, care debt, crew morale, and who benefits."
+    },
+    {
+      "id": "B",
+      "label": "Truth Lens",
+      "visibleTo": [
+        "truth_seat"
+      ],
+      "gameUse": "Evidence hashes, source anchors, runtime observations, uncertainty, and counterexamples."
+    },
+    {
+      "id": "C",
+      "label": "Conviction Lens",
+      "visibleTo": [
+        "conviction_seat"
+      ],
+      "gameUse": "Proposal shape, resource cost, scope boundary, and exact next action."
+    },
+    {
+      "id": "AB",
+      "label": "Care-Evidence Lens",
+      "visibleTo": [
+        "love_seat",
+        "truth_seat"
+      ],
+      "gameUse": "Shows whether evidence supports the human benefit claim."
+    },
+    {
+      "id": "BC",
+      "label": "Evidence-Action Lens",
+      "visibleTo": [
+        "truth_seat",
+        "conviction_seat"
+      ],
+      "gameUse": "Shows whether the proposed action is justified by verified facts."
+    },
+    {
+      "id": "CA",
+      "label": "Action-Care Lens",
+      "visibleTo": [
+        "conviction_seat",
+        "love_seat"
+      ],
+      "gameUse": "Shows whether the proposed action preserves the operator and crew context."
+    },
+    {
+      "id": "ABC",
+      "label": "Shared Hearth Lens",
+      "visibleTo": [
+        "love_seat",
+        "truth_seat",
+        "conviction_seat"
+      ],
+      "gameUse": "The only lens that can produce a review-ready Consul proposal token."
+    }
+  ],
+  "decisionRules": [
+    {
+      "id": "two_of_three_consensus",
+      "label": "2 of 3 Consul Pass",
+      "kind": "vote_threshold",
+      "requiredSeats": 3,
+      "minimumAssents": 2,
+      "allSeatsMustBeHeard": true,
+      "effect": "Creates a proposal-ready token in match state or Overwatch backlog.",
+      "doesNotGrant": [
+        "repo mutation",
+        "service mutation",
+        "Unity prefab write",
+        "persistent scene write",
+        "credential access",
+        "canon promotion"
+      ],
+      "reviewBoundary": "A pass can request human review; it cannot execute the approved work."
+    },
+    {
+      "id": "fourth_leaf_deadlock",
+      "label": "Fourth Leaf Deadlock Path",
+      "kind": "deadlock_resolution",
+      "trigger": "No 2-of-3 pass after one complete triad round, high-risk authority request, or contradictory source anchors.",
+      "fourthLeafRole": "External oracle, human reviewer, or neutral context retriever that supplies an alternate coordinate.",
+      "effect": "Changes the proposal from blocked/deadlocked to reframe-required, review-required, or abandoned.",
+      "doesNotGrant": [
+        "tie-breaking authority",
+        "direct mutation",
+        "secret access",
+        "canon override"
+      ],
+      "reviewBoundary": "Fourth Leaf gives perspective only; the triad or a human Review Gate must still decide next state."
+    },
+    {
+      "id": "seven_layer_visibility",
+      "label": "Seven-Layer Memory Visibility",
+      "kind": "information_asymmetry",
+      "layers": [
+        "A",
+        "B",
+        "C",
+        "AB",
+        "BC",
+        "CA",
+        "ABC"
+      ],
+      "effect": "Turns Consul deliberation into a readable game board: private lenses reveal role-specific evidence, paired lenses reveal tension, and ABC reveals shared proof.",
+      "reviewBoundary": "Visibility controls UI disclosure only; it is not an authentication or credential system."
+    },
+    {
+      "id": "authority_ladder",
+      "label": "Authority Ladder",
+      "kind": "safety_boundary",
+      "steps": [
+        "lore_metaphor",
+        "match_proposal_state",
+        "overwatch_task_proposal",
+        "human_review_gate",
+        "exact_phrase_dry_run",
+        "human_authorized_mutation"
+      ],
+      "effect": "Makes the distance between a cool-looking game decision and real operating authority impossible to miss.",
+      "reviewBoundary": "This slice implements the first three steps only."
+    }
+  ],
+  "authorityModel": [
+    {
+      "layer": "lore_metaphor",
+      "whatItMeans": "A Tribunal room, card animation, three seats, colored vote beams, and Fourth Leaf visual beat.",
+      "allowedWrites": [
+        "ephemeral_visual_state"
+      ],
+      "mutationEnabled": false
+    },
+    {
+      "layer": "match_proposal_state",
+      "whatItMeans": "A generated match-state proposal, resource delta, vote ledger, and deadlock flag.",
+      "allowedWrites": [
+        "generated_json",
+        "ephemeral_match_log"
+      ],
+      "mutationEnabled": false
+    },
+    {
+      "layer": "overwatch_task_proposal",
+      "whatItMeans": "An append-only task/comment/checkpoint request that a human or agent can inspect later.",
+      "allowedWrites": [
+        "append_only_overwatch_event"
+      ],
+      "mutationEnabled": false
+    },
+    {
+      "layer": "human_review_gate",
+      "whatItMeans": "Human supplies note, evidence link, and accept/revise/promote/defer decision.",
+      "allowedWrites": [
+        "append_only_review_decision"
+      ],
+      "mutationEnabled": false
+    },
+    {
+      "layer": "exact_phrase_dry_run",
+      "whatItMeans": "A future dry-run lists proposed repo/Unity/data mutations as text only.",
+      "allowedWrites": [
+        "dry_run_report"
+      ],
+      "mutationEnabled": false
+    },
+    {
+      "layer": "human_authorized_mutation",
+      "whatItMeans": "Out of scope here. Requires explicit human authority for the specific repo/service/prefab/scene/credential boundary.",
+      "allowedWrites": [],
+      "mutationEnabled": false
+    }
+  ],
+  "trialScenarios": [
+    {
+      "id": "artifact_truth_claim_tribunal",
+      "label": "Artifact Truth Claim Tribunal",
+      "sourceNodes": [
+        "hapa-janus-world-node",
+        "hapa-telemetry-node",
+        "hapa-worldbuilding-wiki"
+      ],
+      "question": "Can a match-only artifact interpretation become a tracked Overwatch task?",
+      "seatPrompts": {
+        "love_seat": "Who benefits from this interpretation, and what misunderstanding does it reduce?",
+        "truth_seat": "Which source anchors and telemetry observations support or weaken the claim?",
+        "conviction_seat": "What is the smallest proposal task that moves the artifact question forward?"
+      },
+      "voteExample": {
+        "love_seat": "assent",
+        "truth_seat": "assent",
+        "conviction_seat": "counter"
+      },
+      "thresholdResult": "passes_2_of_3",
+      "output": "append_overwatch_task_proposal",
+      "actualAuthority": "none"
+    },
+    {
+      "id": "ship_build_promotion_tribunal",
+      "label": "Ship Build Promotion Tribunal",
+      "sourceNodes": [
+        "hapa-anvil-node",
+        "hapa-telemetry-node",
+        "Consul Node Proto"
+      ],
+      "question": "Can a validated ghost preview request a human build-promotion review?",
+      "seatPrompts": {
+        "love_seat": "Does the build make the node easier for humans and crews to understand?",
+        "truth_seat": "Do validator hashes, source cards, and module metadata agree?",
+        "conviction_seat": "Which exact dry-run phrase and promotion gate are required next?"
+      },
+      "voteExample": {
+        "love_seat": "assent",
+        "truth_seat": "assent",
+        "conviction_seat": "assent"
+      },
+      "thresholdResult": "passes_3_of_3",
+      "output": "review_ready_promotion_request",
+      "actualAuthority": "human_review_gate_required"
+    },
+    {
+      "id": "node_capability_deadlock",
+      "label": "Node Capability Deadlock",
+      "sourceNodes": [
+        "Consul Node Proto",
+        "hapa-keys-node",
+        "hapa-open-tasks-node"
+      ],
+      "question": "Should a capability probe cross an authenticated route?",
+      "seatPrompts": {
+        "love_seat": "Would crossing the boundary help the operator now, or create trust debt?",
+        "truth_seat": "Is there an unauthenticated health/capability source, and what does 401/403 prove?",
+        "conviction_seat": "What bounded task can be proposed without credential access?"
+      },
+      "voteExample": {
+        "love_seat": "counter",
+        "truth_seat": "counter",
+        "conviction_seat": "assent"
+      },
+      "thresholdResult": "fails_2_of_3",
+      "fourthLeaf": "Ask a human reviewer or security/source-truth page for a narrower test coordinate.",
+      "output": "deadlock_reframe_required",
+      "actualAuthority": "none"
+    },
+    {
+      "id": "crew_duty_orbit_reframe",
+      "label": "Crew Duty Orbit Reframe",
+      "sourceNodes": [
+        "hapa-open-tasks-node",
+        "hapa-agent-registry-node",
+        "hapa-janus-world-node"
+      ],
+      "question": "Can repeated duties move the orbit clock without pretending work is done?",
+      "seatPrompts": {
+        "love_seat": "Does the duty reduce human load and make maintenance visible?",
+        "truth_seat": "Does append-only evidence show the duty ran, and is result freshness labeled?",
+        "conviction_seat": "Should this create orbit pressure, a task proposal, or a review request?"
+      },
+      "voteExample": {
+        "love_seat": "assent",
+        "truth_seat": "counter",
+        "conviction_seat": "assent"
+      },
+      "thresholdResult": "passes_2_of_3_for_pressure_only",
+      "output": "match_pressure_delta",
+      "actualAuthority": "none"
+    }
+  ],
+  "consulCards": [
+    {
+      "id": "consul-card-proof-harness",
+      "label": "Proof Harness",
+      "rarity": "rare",
+      "stateEffect": "Adds Truth if Warden, heap, source hash, or runtime observation proof is attached.",
+      "socket": "truth_seat"
+    },
+    {
+      "id": "consul-card-care-context",
+      "label": "Care Context",
+      "rarity": "uncommon",
+      "stateEffect": "Adds Love when the proposal names user benefit, risk, and maintenance cost.",
+      "socket": "love_seat"
+    },
+    {
+      "id": "consul-card-scope-seal",
+      "label": "Scope Seal",
+      "rarity": "rare",
+      "stateEffect": "Adds Conviction when the proposal has a smallest-next-action and explicit non-authority boundary.",
+      "socket": "conviction_seat"
+    },
+    {
+      "id": "consul-card-fourth-leaf",
+      "label": "Fourth Leaf",
+      "rarity": "legendary",
+      "stateEffect": "Does not pass a vote. Reveals a reframing route after deadlock, contradiction, or high-risk authority request.",
+      "socket": "center_oracle"
+    }
+  ],
+  "unityRuntimeBinding": {
+    "spawnAs": "runtime_data_only",
+    "shipArchetype": "Triadic Consul Tribunal",
+    "roomBindings": [
+      {
+        "room": "Tribunal",
+        "surfaces": [
+          "love_seat",
+          "truth_seat",
+          "conviction_seat",
+          "shared_hearth_lens"
+        ],
+        "visualCue": "three colored vote beams converge only into proposal-ready state"
+      },
+      {
+        "room": "Proof Chamber",
+        "surfaces": [
+          "source_anchor_wall",
+          "evidence_hash_table",
+          "warden_gate_marker"
+        ],
+        "visualCue": "green truth lattice stays brighter when source anchors are verified"
+      },
+      {
+        "room": "Lab",
+        "surfaces": [
+          "fourth_leaf_oracle",
+          "deadlock_reframe_console",
+          "proposal_cost_meter"
+        ],
+        "visualCue": "amber/magenta/cyan warning ring shows review-required state"
+      }
+    ],
+    "nonPersistentPreviewOnly": true,
+    "persistentSceneMutation": false,
+    "prefabWrite": false
+  },
+  "boardIntegration": {
+    "allowedEventTypes": [
+      "task_comment",
+      "message",
+      "checkpoint",
+      "telemetry",
+      "task_created"
+    ],
+    "defaultOutput": "append_overwatch_task_proposal",
+    "reviewCardAcceptance": [
+      "Mechanic distinguishes lore metaphor, proposal state, and actual authority.",
+      "2-of-3 and Fourth Leaf concepts are present as match/proposal mechanics.",
+      "No autonomous repo/service/prefab/scene/credential mutation is introduced.",
+      "Wiki and source anchors are linked with file hashes."
+    ]
+  },
+  "safety": {
+    "loreMetaphorOnly": false,
+    "proposalProtocol": true,
+    "matchStateOnly": true,
+    "repositoryMutationEnabled": false,
+    "serviceExecutionEnabled": false,
+    "credentialAccessEnabled": false,
+    "unityPrefabWriteEnabled": false,
+    "unityPersistentSceneMutationEnabled": false,
+    "canonPromotionEnabled": false,
+    "generatedAssetPromotionEnabled": false,
+    "requiresHumanReviewForActualAuthority": true
+  }
+}

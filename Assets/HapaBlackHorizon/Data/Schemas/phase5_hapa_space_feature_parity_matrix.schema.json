@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.phase5_hapa_space_feature_parity_matrix.v0.1",
+  "title": "Hapa Space Phase 5 Feature Parity Matrix Proof",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "proofId",
+    "summary",
+    "matrixRows",
+    "acceptance",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "hapa.black_horizon.phase5_hapa_space_feature_parity_matrix.v0.1"
+    },
+    "proofId": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "matrixRows": {
+      "type": "array"
+    },
+    "acceptance": {
+      "type": "object"
+    },
+    "safety": {
+      "type": "object"
+    }
+  }
+}

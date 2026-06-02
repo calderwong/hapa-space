@@ -1,0 +1,236 @@
+{
+  "schemaVersion": "hapa.janus_readonly_handshake.v0.1",
+  "handshakeId": "janus-readonly-handshake-65389203c3e71f8c",
+  "generatedAt": "2026-05-30T23:53:36Z",
+  "truthStatus": "read_only_handshake_contract",
+  "boardSnapshot": {
+    "events": 437,
+    "total": 68,
+    "done": 10,
+    "review": 53,
+    "ready": 0,
+    "backlog": 4,
+    "inProgress": 0,
+    "blocked": 1
+  },
+  "source": {
+    "producer": "hapa-fleet-compiler/generate_janus_readonly_handshake.py",
+    "janusRepoPath": "$HAPA_DESKTOP_ROOT/hapa-janus-world-node",
+    "bridgePath": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/janus_world_state_bridge.json",
+    "runtimeStatePath": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json",
+    "unityDataHubPath": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/unity_generated_data_hub.json",
+    "sourceHashes": {
+      "bridge": "dfac521605d2106e",
+      "runtime": "857066ec41475373",
+      "hub": "a14965bc182d376c",
+      "janusApp": "5e68a56e9c2a9b2f"
+    },
+    "sourceEvidence": [
+      {
+        "path": "$HAPA_DESKTOP_ROOT/hapa-janus-world-node/hapa_janus_world_node/app.py",
+        "exists": true,
+        "sha256": "5e68a56e9c2a9b2f20d4d0bc779440c4d91a7ed2f1722bca2025eed2f6e0d479"
+      },
+      {
+        "path": "$HAPA_DESKTOP_ROOT/hapa-janus-world-node/hapa_janus_world_node/models.py",
+        "exists": true,
+        "sha256": "6fa916b9842e0e041d8b256c18cb175a08950c2cb81a866ef03fdac574936dac"
+      },
+      {
+        "path": "$HAPA_DESKTOP_ROOT/hapa-janus-world-node/hapa_janus_world_node/config.py",
+        "exists": true,
+        "sha256": "14483cf22b9c70b6c5c621ed2733137536511ac6696d1431ce5e1fd5c8302141"
+      },
+      {
+        "path": "$HAPA_DESKTOP_ROOT/hapa-janus-world-node/tests/test_app.py",
+        "exists": true,
+        "sha256": "232126a018b9486a572a95b53b171a2c63b9d9f0e0888ab0f8703d5e43c043c8"
+      },
+      {
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/janus_world_state_bridge.json",
+        "exists": true,
+        "sha256": "dfac521605d2106e93fa248c42142e6deb41e7f4773e894ffb58af4cf3869a13"
+      },
+      {
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json",
+        "exists": true,
+        "sha256": "857066ec41475373a36dda4c004b83230cb68972663455249901c63eac3c8378"
+      },
+      {
+        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/unity_generated_data_hub.json",
+        "exists": true,
+        "sha256": "a14965bc182d376c6bf54360078d9a3e077c7dfd58c23dfa2095c8989a6d8676"
+      }
+    ]
+  },
+  "summary": {
+    "tempProofStatus": "exercised_temp_testclient",
+    "tempCommandPosts": 41,
+    "tempSnapshotPosts": 10,
+    "readOnlyEndpointCount": 4,
+    "mutationEndpointCount": 2,
+    "authRequiredReadEndpointCount": 3,
+    "liveAuthNotAuthorizedCount": 3,
+    "nodeSnapshotCount": 10,
+    "knownUnknownSnapshotCount": 10,
+    "runtimeNodeCount": 10,
+    "unityHubArtifactCount": 20,
+    "credentialFilesRead": 0,
+    "authorizationHeadersSent": 0,
+    "liveJanusMutationAttempted": false,
+    "operatorReadyForHumanTokenReview": true
+  },
+  "authorityStages": [
+    {
+      "id": "temp_testclient_proof",
+      "truthStatus": "verified_temp_testclient",
+      "status": "exercised_temp_testclient",
+      "allowedNow": true,
+      "scope": "Temporary FastAPI TestClient, temporary token, temporary SQLite store.",
+      "evidence": {
+        "commandPosts": 41,
+        "snapshotPosts": 10,
+        "eventCount": 51,
+        "stateCounts": {
+          "cameraRigs": 10,
+          "cards": 10,
+          "ordnance": 3,
+          "resources": 6,
+          "ships": 10,
+          "unhandled": 10
+        }
+      }
+    },
+    {
+      "id": "read_only_live_candidate",
+      "truthStatus": "candidate_live_read_only",
+      "status": "blocked_on_human_token_authority",
+      "allowedNow": false,
+      "scope": "GET /capabilities, GET /v1/world/events, and GET /v1/world/state after explicit human authorization to use a token.",
+      "notes": "No token was read or sent in this pass."
+    },
+    {
+      "id": "live_mutation_authority",
+      "truthStatus": "future_authority",
+      "status": "not_authorized",
+      "allowedNow": false,
+      "scope": "POST /v1/world/commands and POST /v1/world/node-snapshots against a live Janus store.",
+      "notes": "Requires separate explicit human authorization because these endpoints mutate the event store."
+    }
+  ],
+  "endpointMatrix": [
+    {
+      "id": "health_public",
+      "method": "GET",
+      "path": "/health",
+      "authRequired": false,
+      "mutatesState": false,
+      "currentHandshakeState": "source_verified_public_read",
+      "allowedNow": true,
+      "notes": "Public health endpoint can be used for a future no-token liveness check."
+    },
+    {
+      "id": "capabilities_auth_read",
+      "method": "GET",
+      "path": "/capabilities",
+      "authRequired": true,
+      "mutatesState": false,
+      "currentHandshakeState": "live_auth_not_authorized",
+      "allowedNow": false,
+      "notes": "Read-only, but requires a token. Do not read .node_token or send Authorization without explicit human authority."
+    },
+    {
+      "id": "events_auth_read",
+      "method": "GET",
+      "path": "/v1/world/events",
+      "authRequired": true,
+      "mutatesState": false,
+      "currentHandshakeState": "live_auth_not_authorized",
+      "allowedNow": false,
+      "notes": "Read-only event tail after human token authorization."
+    },
+    {
+      "id": "state_auth_read",
+      "method": "GET",
+      "path": "/v1/world/state",
+      "authRequired": true,
+      "mutatesState": false,
+      "currentHandshakeState": "live_auth_not_authorized",
+      "allowedNow": false,
+      "notes": "Read-only derived state after human token authorization."
+    },
+    {
+      "id": "commands_mutation",
+      "method": "POST",
+      "path": "/v1/world/commands",
+      "authRequired": true,
+      "mutatesState": true,
+      "currentHandshakeState": "future_live_mutation_authority",
+      "allowedNow": false,
+      "notes": "Creates world events. Requires separate human authority beyond read-only handshake."
+    },
+    {
+      "id": "node_snapshots_mutation",
+      "method": "POST",
+      "path": "/v1/world/node-snapshots",
+      "authRequired": true,
+      "mutatesState": true,
+      "currentHandshakeState": "future_live_mutation_authority",
+      "allowedNow": false,
+      "notes": "Upserts node snapshots and appends events. Requires separate human authority."
+    }
+  ],
+  "credentialPolicy": {
+    "nodeTokenFileRead": false,
+    "envTokenRead": false,
+    "authorizationHeaderSent": false,
+    "queryTokenSent": false,
+    "sourceInspectionOnly": true,
+    "blockedCredentialPaths": [
+      "$HAPA_DESKTOP_ROOT/hapa-janus-world-node/.node_token"
+    ],
+    "humanAuthorityRequiredFor": [
+      "reading .node_token",
+      "reading HAPA_JANUS_WORLD_NODE_TOKEN",
+      "sending Authorization headers",
+      "live Janus read requests requiring auth",
+      "any live Janus mutation endpoint"
+    ]
+  },
+  "statePolicy": {
+    "unknownOfflineLiveNotAuthorizedStayExplicit": true,
+    "nodeSnapshotsUseOkNullUntilAuthorized": true,
+    "knownUnknownSnapshotCount": 10,
+    "readOnlyCandidateDoesNotMockHealthyState": true
+  },
+  "unityReadPath": {
+    "generatedCopy": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Data/Generated/janus_readonly_handshake.json",
+    "schemaCopy": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Data/Schemas/janus_readonly_handshake.schema.json",
+    "relatedBridgeCopy": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Data/Generated/janus_world_state_bridge.json",
+    "operatorSection": "Proposal Systems / Authority Gates"
+  },
+  "safety": {
+    "repoMutationEnabled": false,
+    "serviceExecutionEnabled": false,
+    "credentialAccessEnabled": false,
+    "authorizationHeadersEnabled": false,
+    "liveJanusMutationEnabled": false,
+    "prefabWritesEnabled": false,
+    "persistentSceneMutationEnabled": false,
+    "generatedAssetPromotionEnabled": false,
+    "forbiddenActions": [
+      "read_.node_token",
+      "read_env_token",
+      "send_authorization_header",
+      "live_janus_db_mutation",
+      "post_world_commands",
+      "post_node_snapshots",
+      "repository_mutation",
+      "service_start",
+      "credential_access",
+      "unity_prefab_write",
+      "persistent_unity_scene_mutation",
+      "generated_asset_promotion"
+    ]
+  }
+}

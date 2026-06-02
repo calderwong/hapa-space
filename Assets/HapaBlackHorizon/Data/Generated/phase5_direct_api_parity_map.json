@@ -1,0 +1,425 @@
+{
+  "schemaVersion": "hapa.black_horizon.phase5_direct_api_parity_map.v0.1",
+  "generatedAt": "2026-06-01T06:20:38Z",
+  "proofId": "black-horizon-phase5-direct-api-parity-map",
+  "truthStatus": "repo_local_api_parity_proof",
+  "producer": "hapa-fleet-compiler/generate_phase5_direct_api_parity_map.py",
+  "taskId": "phase5-gap-direct-api-parity-map",
+  "summary": {
+    "mapDocumentExists": true,
+    "laneCount": 5,
+    "documentedLaneCount": 5,
+    "capabilityCount": 11,
+    "documentedCapabilityCount": 11,
+    "boardEndpointCount": 10,
+    "boardEndpointSourcePresentCount": 10,
+    "phoneEndpointCount": 11,
+    "phoneEndpointSourcePresentCount": 11,
+    "unityCommandCount": 14,
+    "unityCommandSourcePresentCount": 14,
+    "generatedDataContractsPresent": true,
+    "futureEndpointBoundariesPresent": true,
+    "directUnityRuntimeBoundaryPresent": true,
+    "featureMatrixLinked": true,
+    "boardTaskColumn": "review",
+    "blockingFailureCount": 0
+  },
+  "lanes": [
+    {
+      "term": "Direct Unity runtime",
+      "documented": true
+    },
+    {
+      "term": "Overwatch board API",
+      "documented": true
+    },
+    {
+      "term": "Phone deck bridge API",
+      "documented": true
+    },
+    {
+      "term": "Generated-data contracts",
+      "documented": true
+    },
+    {
+      "term": "Future Janus/Anvil/Lance endpoints",
+      "documented": true
+    }
+  ],
+  "capabilities": [
+    {
+      "term": "Project health and readiness",
+      "documented": true
+    },
+    {
+      "term": "Board state and review evidence",
+      "documented": true
+    },
+    {
+      "term": "Control plane",
+      "documented": true
+    },
+    {
+      "term": "Agent crew operations",
+      "documented": true
+    },
+    {
+      "term": "Phone pairing and QR",
+      "documented": true
+    },
+    {
+      "term": "Ship selection, focus, recenter, and interior",
+      "documented": true
+    },
+    {
+      "term": "Duty-card and node action loop",
+      "documented": true
+    },
+    {
+      "term": "Overwatch filters",
+      "documented": true
+    },
+    {
+      "term": "Fleet and generated data inventory",
+      "documented": true
+    },
+    {
+      "term": "Physical phone 6DOF",
+      "documented": true
+    },
+    {
+      "term": "Content capture, release, rollback, and promotion",
+      "documented": true
+    }
+  ],
+  "boardApi": {
+    "host": "127.0.0.1",
+    "defaultPort": 5181,
+    "endpoints": [
+      {
+        "method": "GET",
+        "route": "/health",
+        "documented": true,
+        "sourcePresent": true
+      },
+      {
+        "method": "GET",
+        "route": "/capabilities",
+        "documented": true,
+        "sourcePresent": true
+      },
+      {
+        "method": "GET",
+        "route": "/v1/projects",
+        "documented": true,
+        "sourcePresent": true
+      },
+      {
+        "method": "GET",
+        "route": "/v1/projects/:project/state",
+        "documented": true,
+        "sourcePresent": true
+      },
+      {
+        "method": "GET",
+        "route": "/v1/projects/:project/control-plane",
+        "documented": true,
+        "sourcePresent": true
+      },
+      {
+        "method": "GET",
+        "route": "/v1/projects/:project/agent-crew-ops",
+        "documented": true,
+        "sourcePresent": true
+      },
+      {
+        "method": "GET",
+        "route": "/v1/projects/:project/events",
+        "documented": true,
+        "sourcePresent": true
+      },
+      {
+        "method": "POST",
+        "route": "/v1/projects/:project/events",
+        "documented": true,
+        "sourcePresent": true
+      },
+      {
+        "method": "POST",
+        "route": "/v1/projects/:project/review-decisions",
+        "documented": true,
+        "sourcePresent": true
+      },
+      {
+        "method": "GET",
+        "route": "/v1/projects/:project/smoke",
+        "documented": true,
+        "sourcePresent": true
+      }
+    ]
+  },
+  "phoneBridgeApi": {
+    "host": "0.0.0.0",
+    "defaultPort": 5192,
+    "endpoints": [
+      {
+        "method": "GET",
+        "route": "/health",
+        "documented": true,
+        "sourcePresent": true
+      },
+      {
+        "method": "GET",
+        "route": "/pairing",
+        "documented": true,
+        "sourcePresent": true
+      },
+      {
+        "method": "GET",
+        "route": "/pairing-qr.svg",
+        "documented": true,
+        "sourcePresent": true
+      },
+      {
+        "method": "GET",
+        "route": "/api/nodes",
+        "documented": true,
+        "sourcePresent": true
+      },
+      {
+        "method": "GET",
+        "route": "/api/overwatch-filters",
+        "documented": true,
+        "sourcePresent": true
+      },
+      {
+        "method": "GET",
+        "route": "/api/match-proposals",
+        "documented": true,
+        "sourcePresent": true
+      },
+      {
+        "method": "GET",
+        "route": "/api/authority-envelope",
+        "documented": true,
+        "sourcePresent": true
+      },
+      {
+        "method": "GET",
+        "route": "/api/last-command",
+        "documented": true,
+        "sourcePresent": true
+      },
+      {
+        "method": "POST",
+        "route": "/api/commands",
+        "documented": true,
+        "sourcePresent": true
+      },
+      {
+        "method": "WebSocket",
+        "route": "/ws",
+        "documented": true,
+        "sourcePresent": true
+      },
+      {
+        "method": "WebSocket",
+        "route": "/ws/unity",
+        "documented": true,
+        "sourcePresent": true
+      }
+    ]
+  },
+  "directUnityRuntime": {
+    "commandSources": [
+      "KeyboardMouse",
+      "PhoneBridge",
+      "WebSocketBridge",
+      "UI",
+      "Demo",
+      "External"
+    ],
+    "commands": [
+      {
+        "command": "SelectShip",
+        "documented": true,
+        "sourcePresent": true
+      },
+      {
+        "command": "CycleShip",
+        "documented": true,
+        "sourcePresent": true
+      },
+      {
+        "command": "FocusSelectedShip",
+        "documented": true,
+        "sourcePresent": true
+      },
+      {
+        "command": "Cancel",
+        "documented": true,
+        "sourcePresent": true
+      },
+      {
+        "command": "Recenter",
+        "documented": true,
+        "sourcePresent": true
+      },
+      {
+        "command": "PlaySafeDutyCard",
+        "documented": true,
+        "sourcePresent": true
+      },
+      {
+        "command": "PlayNodeDutyCard",
+        "documented": true,
+        "sourcePresent": true
+      },
+      {
+        "command": "ToggleInterior",
+        "documented": true,
+        "sourcePresent": true
+      },
+      {
+        "command": "EnterInterior",
+        "documented": true,
+        "sourcePresent": true
+      },
+      {
+        "command": "ExitInterior",
+        "documented": true,
+        "sourcePresent": true
+      },
+      {
+        "command": "CycleOverwatchFilter",
+        "documented": true,
+        "sourcePresent": true
+      },
+      {
+        "command": "ApplyOverwatchFilter",
+        "documented": true,
+        "sourcePresent": true
+      },
+      {
+        "command": "ClearOverwatchFilter",
+        "documented": true,
+        "sourcePresent": true
+      },
+      {
+        "command": "RequestAuthorizedAction",
+        "documented": true,
+        "sourcePresent": true
+      }
+    ],
+    "bridgeStatusFiles": [
+      "/tmp/hapa_phone_deck_bridge_status.json",
+      "/tmp/hapa_websocket_bridge_status.json"
+    ]
+  },
+  "generatedDataContracts": {
+    "dataHubPresent": true,
+    "artifactCount": 64,
+    "unityCopiedArtifactCount": 62,
+    "missingSourceCount": 0
+  },
+  "futureEndpointBoundaries": {
+    "janusWorldState": "future_authority",
+    "anvilDatasetPromotion": "future_authority",
+    "lanceDatasetPromotion": "future_authority",
+    "scenePrefabCanonPromotion": "future_authority",
+    "requiresSeparateAuthorityProof": true
+  },
+  "acceptance": {
+    "directRuntimeCompanionAndFutureLanesDocumented": true,
+    "allListedEndpointsSourcePresent": true,
+    "allListedUnityCommandsSourcePresent": true,
+    "generatedDataBoundaryProven": true,
+    "futureAuthorityBoundaryProven": true,
+    "secretsFound": 0,
+    "blockingFailures": []
+  },
+  "safety": {
+    "credentialAccessUsed": false,
+    "liveServiceCallsMade": false,
+    "datasetWritesMade": false,
+    "unityPrefabWritesMade": false,
+    "unityPersistentSceneWritesMade": false,
+    "canonPromotionsMade": false,
+    "generatedAssetPromotionsMade": false,
+    "rawCredentialValuesEmitted": false,
+    "boardEventWritesMade": 0
+  },
+  "sourceAnchors": [
+    {
+      "label": "Hapa Space API parity map",
+      "path": "$HAPA_SPACE_ROOT/docs/API_PARITY.md",
+      "purpose": "repo-local API parity map",
+      "exists": true,
+      "sha256": "73f8f3f5f7a73284e56cb8a17f3459ddd63191252f64520868820b84f4c0611e"
+    },
+    {
+      "label": "Hapa Space feature parity matrix",
+      "path": "$HAPA_SPACE_ROOT/docs/FEATURE_PARITY.md",
+      "purpose": "standards matrix",
+      "exists": true,
+      "sha256": "7ea66b9a2109b0834273f0d0c9d29c75e9ecc614a7e34173a2fd235bbbd4302b"
+    },
+    {
+      "label": "Overwatch board server",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/server.mjs",
+      "purpose": "companion board API",
+      "exists": true,
+      "sha256": "4b64c59d729922f4a3f8f855c5bf938b24070df951652d76e1ca277b4265be91"
+    },
+    {
+      "label": "Overwatch board core",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/src/overwatch-core.mjs",
+      "purpose": "append-only board state and review decisions",
+      "exists": true,
+      "sha256": "4162c5b0258bfc9ea190364a127eb1f45b6c9d3a184ae98862f7f6f35e31c5e2"
+    },
+    {
+      "label": "Phone deck bridge server",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-phone-deck-bridge/server.mjs",
+      "purpose": "phone bridge HTTP and WebSocket API",
+      "exists": true,
+      "sha256": "05d4022983b00b36094b5a31a5ca7015d0b3df57fb76ab975880d055ec247b80"
+    },
+    {
+      "label": "Unity Hapa input router",
+      "path": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Scripts/Input/HapaInputRouter.cs",
+      "purpose": "direct Unity runtime command API",
+      "exists": true,
+      "sha256": "e6b45af988bb76ce1134bbbffb97fdf9c755fde8d29f62ddadb60e4c9b60b7ba"
+    },
+    {
+      "label": "Unity phone deck bridge",
+      "path": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Scripts/Input/HapaPhoneDeckBridge.cs",
+      "purpose": "file bridge into Unity input router",
+      "exists": true,
+      "sha256": "e3ceff0736cb54b736def7d6137abe33ee41d24596d298e17487464cf494a230"
+    },
+    {
+      "label": "Unity WebSocket command bridge",
+      "path": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Scripts/Input/HapaWebSocketCommandBridge.cs",
+      "purpose": "WebSocket bridge into Unity input router",
+      "exists": true,
+      "sha256": "6d68b2750dafa6c7d51ce57a5c95a25b378b092a937aaaa482b175e3cd7c137d"
+    },
+    {
+      "label": "Unity generated data hub",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/unity_generated_data_hub.json",
+      "purpose": "generated-data contract hub",
+      "exists": true,
+      "sha256": null
+    },
+    {
+      "label": "Overwatch event log",
+      "path": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson",
+      "purpose": "append-only board state",
+      "exists": true,
+      "sha256": "78cd30d30acf89eb58f80f89c62e90a937e302172170ec8b1feafff65bdf6144"
+    }
+  ],
+  "proofHash": "bf35ae3c1cc18297"
+}
