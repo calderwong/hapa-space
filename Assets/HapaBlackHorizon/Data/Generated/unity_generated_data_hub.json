@@ -1,17 +1,17 @@
 {
   "schemaVersion": "hapa.black_horizon.unity_generated_data_hub.v0.1",
   "hubId": "black-horizon-unity-generated-data-hub-v1",
-  "generatedAt": "2026-06-04T17:23:44Z",
+  "generatedAt": "2026-06-04T17:31:51Z",
   "truthStatus": "runtime_generated_data_index",
   "summary": {
-    "artifactCount": 137,
-    "unityCopiedArtifactCount": 135,
+    "artifactCount": 138,
+    "unityCopiedArtifactCount": 136,
     "missingSourceCount": 0,
     "mismatchedUnityCopyCount": 0,
     "blockedItemCount": 1,
     "countsByTruthLane": {
       "verified_runtime": 30,
-      "generated_proposal": 85,
+      "generated_proposal": 86,
       "blocked": 1,
       "lore_frame": 5,
       "future_authority": 16
@@ -40,7 +40,7 @@
       "demo": 1,
       "boards": 1,
       "truth": 3,
-      "source": 25,
+      "source": 26,
       "lore_mechanics": 1
     },
     "operatorReady": true
@@ -3317,6 +3317,42 @@
         "partialAnchorNodes": 10,
         "sourceAnchorGaps": 53,
         "sourceEquivalence": 0,
+        "physicalPhone": 0,
+        "fullParity": 0
+      },
+      "operatorHint": "Show as proposal/dry-run/staged data only; do not imply live authority."
+    },
+    {
+      "id": "phase13_source_match_decision_review_batch2",
+      "title": "Phase 13 Source Match Decision Review Batch 2",
+      "category": "source",
+      "truthLane": "generated_proposal",
+      "visualState": {
+        "label": "Proposal Only",
+        "accent": "#C061FF",
+        "panel": "proposal",
+        "sort": 20
+      },
+      "sourcePath": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase13_source_match_decision_review_batch2.json",
+      "sourceExists": true,
+      "sourceHash": "00f6b5f4dcfb4375c915bb2e2992a31d2a4ef47001f7ab2c9636eaaf2b80a69b",
+      "unityPath": "/Users/calderwong/hapa-space/Assets/HapaBlackHorizon/Data/Generated/phase13_source_match_decision_review_batch2.json",
+      "unityCopyExists": true,
+      "unityCopyHash": "00f6b5f4dcfb4375c915bb2e2992a31d2a4ef47001f7ab2c9636eaaf2b80a69b",
+      "unityCopyMatchesSource": true,
+      "schemaVersion": "0.1.0",
+      "generatedAt": "2026-06-04T17:31:30.859Z",
+      "truthStatus": "source_match_candidate_review_no_promotion",
+      "summary": {
+        "nodes": 5,
+        "rooms": 20,
+        "candidateMatches": 20,
+        "sourceMatchGaps": 0,
+        "candidateNodes": 5,
+        "partialAnchorNodes": 5,
+        "missingAnchors": 32,
+        "sourceEquivalence": 0,
+        "unityAcceptance": 0,
         "physicalPhone": 0,
         "fullParity": 0
       },
