@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.phase13_runtime_browser_pilot_source_equivalence_pack_v6.v0.1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "truthStatus",
+    "summary",
+    "nodes"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "0.1.0"
+    },
+    "generatedAt": {
+      "type": "string"
+    },
+    "truthStatus": {
+      "const": "generated_runtime_browser_source_equivalence_requirements_v6"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "nodes": {
+      "type": "array"
+    }
+  },
+  "additionalProperties": true
+}

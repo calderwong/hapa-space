@@ -1,0 +1,2851 @@
+{
+  "schemaVersion": "0.1.0",
+  "generatedAt": "2026-06-03T19:16:14.837Z",
+  "phase": "Phase 13 / Parity Promotion Wave 2 Planning",
+  "taskId": "phase13-promotion-wave-2-shortlist",
+  "truthStatus": "promotion_shortlist_only_no_runtime_state_change",
+  "source": {
+    "releaseMatrix": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase12_parity_release_matrix.json",
+    "sourceAudit": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase12_source_behavior_adapter_audit.json",
+    "buildoutProfiles": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase11_node_buildout_profiles.json",
+    "phoneEvidencePack": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase13_phone_physical_evidence_pack_v2.json"
+  },
+  "summary": {
+    "candidatePoolCount": 19,
+    "recommendedBatchSize": 5,
+    "alternateCount": 5,
+    "totalNodeCount": 52,
+    "currentOperatorDemoReadyCount": 14,
+    "currentRuntimeShipCount": 14,
+    "currentPrototypeShipCount": 38,
+    "physicalPhoneAcceptedCount": 0,
+    "fullParityClaims": 0,
+    "phoneEvidenceRuntimePilotCount": 14,
+    "runtimeStateChanged": false,
+    "readyForReviewGate": true,
+    "contractHash": "7451b2dac231184cd1d6bb573e529693273db0a2ea03ae0d0f1183b1a6ce212b"
+  },
+  "scoringModel": {
+    "releaseLane": "20 points for prototype_spec_ready_for_promotion_review.",
+    "sourceReadiness": "18 source_audit_ready / 11 partial / 2 sparse.",
+    "representation": "16 source-core / 11 node-map / 6 discovered-local / 5 prototype.",
+    "sourceEvidence": "Verified and observed source evidence rows, capped at 18.",
+    "scripts": "Tests/checks/build/validate/CLI/start/dev signals, capped at 22.",
+    "workboard": "Active append-only board surface, capped at 10.",
+    "buildoutProfile": "Hull plus four generated rooms, capped at 13.",
+    "strategic": "Goal-specific weight for crew, wiki, media, workflow, AI-writing, and skill surfaces."
+  },
+  "recommendedBatch": [
+    {
+      "nodeId": "hapa-song-registry",
+      "displayName": "hapa-song-registry",
+      "rankScore": 121,
+      "scoreComponents": {
+        "releaseLane": 20,
+        "sourceReadiness": 11,
+        "representation": 16,
+        "sourceEvidence": 14,
+        "scripts": 22,
+        "workboard": 10,
+        "buildoutProfile": 13,
+        "strategic": 15
+      },
+      "releaseLane": "prototype_spec_ready_for_promotion_review",
+      "currentParityTier": "functional_prototype_spec",
+      "browserRuntimeStatus": "prototype_spec",
+      "unityRuntimeStatus": "unity_pending",
+      "phoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "physicalPhoneAccepted": false,
+      "fullParityReady": false,
+      "sourceReadiness": "partial_source_audit_ready",
+      "representationStatus": "source_core_candidate",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-song-registry",
+      "sourceExists": true,
+      "packageName": "hapa-song-registry",
+      "packageScripts": [
+        "test",
+        "start",
+        "ingest",
+        "verify",
+        "check",
+        "analyze-lyrics",
+        "audio:telemetry",
+        "audio:telemetry:enqueue"
+      ],
+      "matchedPromotionScripts": [
+        "test",
+        "check",
+        "verify",
+        "start"
+      ],
+      "workboard": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-song-registry",
+        "counts": {
+          "total": 9,
+          "active": 7,
+          "backlog": 3,
+          "ready": 4,
+          "inProgress": 0,
+          "review": 0,
+          "blocked": 0,
+          "done": 2
+        },
+        "adapterStatus": "linked",
+        "requiredProof": "Open node workboard in the ship interior and verify task state matches the append-only board projection."
+      },
+      "hull": {
+        "archetype": "Agent Registry Tender",
+        "family": "Agent Registry Tender",
+        "silhouette": "tall service tender with docking collars and roster beacons",
+        "material": "Epic metallic frame / cyan-green",
+        "lighting": "#36e1ff + #54f6a5 state lights",
+        "moduleTags": [
+          "agent-dispatch",
+          "source_core_candidate",
+          "prototype_expanded",
+          "medium"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "roomCount": 4,
+      "roomNames": [
+        "Crew Registry",
+        "Dispatch Bay",
+        "Protocol Console",
+        "Recruitment"
+      ],
+      "strategicReason": "Adds media/audio registry operations, timing analysis, and ordnance-like content output to the fleet.",
+      "promotionRationale": [
+        "Adds media/audio registry operations, timing analysis, and ordnance-like content output to the fleet.",
+        "Source readiness: partial_source_audit_ready with 7 source evidence rows.",
+        "Promotion scripts detected: test, check, verify, start.",
+        "Generated buildout profile has 4 rooms and hull archetype Agent Registry Tender."
+      ],
+      "requiredPrePromotionGates": [
+        "Generated promotion contract updates runtime/buildable/walkable truth labels.",
+        "Browser route shows buildable card, focus, interior, room/workboard/buildout panels, and phone command acceptance.",
+        "Source behavior proof requirements are attached before source equivalence is claimed.",
+        "Unity presenter plan exists before claiming Unity runtime parity.",
+        "Physical phone evidence remains pending until real-device artifacts are attached."
+      ],
+      "noGoClaims": [
+        "Do not promote this shortlist by itself.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "rank": 1,
+      "selectedForWave2": true,
+      "selectionState": "recommended_for_generated_promotion_contract"
+    },
+    {
+      "nodeId": "hapa-wiki-viewer",
+      "displayName": "hapa-wiki-viewer",
+      "rankScore": 116,
+      "scoreComponents": {
+        "releaseLane": 20,
+        "sourceReadiness": 11,
+        "representation": 16,
+        "sourceEvidence": 14,
+        "scripts": 16,
+        "workboard": 10,
+        "buildoutProfile": 13,
+        "strategic": 16
+      },
+      "releaseLane": "prototype_spec_ready_for_promotion_review",
+      "currentParityTier": "functional_prototype_spec",
+      "browserRuntimeStatus": "prototype_spec",
+      "unityRuntimeStatus": "unity_pending",
+      "phoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "physicalPhoneAccepted": false,
+      "fullParityReady": false,
+      "sourceReadiness": "partial_source_audit_ready",
+      "representationStatus": "source_core_candidate",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-wiki-viewer",
+      "sourceExists": true,
+      "packageName": "hapa-wiki-viewer",
+      "packageScripts": [
+        "start",
+        "test",
+        "index",
+        "build",
+        "images:plan",
+        "images:generate",
+        "youtube:init",
+        "youtube:import"
+      ],
+      "matchedPromotionScripts": [
+        "test",
+        "build",
+        "start"
+      ],
+      "workboard": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-wiki-viewer",
+        "counts": {
+          "total": 9,
+          "active": 7,
+          "backlog": 3,
+          "ready": 4,
+          "inProgress": 0,
+          "review": 0,
+          "blocked": 0,
+          "done": 2
+        },
+        "adapterStatus": "linked",
+        "requiredProof": "Open node workboard in the ship interior and verify task state matches the append-only board projection."
+      },
+      "hull": {
+        "archetype": "Quest Relay Carrier",
+        "family": "Quest Relay Carrier",
+        "silhouette": "relay carrier with review-gate gantries and task-board bays",
+        "material": "Legendary metallic frame / amber-cyan",
+        "lighting": "#6bd9ff + #f1d36d state lights",
+        "moduleTags": [
+          "coordination-logistics",
+          "source_core_candidate",
+          "prototype_expanded",
+          "medium"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "roomCount": 4,
+      "roomNames": [
+        "Bridge",
+        "Dispatch",
+        "Review Gate",
+        "Comms"
+      ],
+      "strategicReason": "Turns wiki browsing into a live knowledge-viewing room and complements the existing worldbuilding wiki seed ship.",
+      "promotionRationale": [
+        "Turns wiki browsing into a live knowledge-viewing room and complements the existing worldbuilding wiki seed ship.",
+        "Source readiness: partial_source_audit_ready with 7 source evidence rows.",
+        "Promotion scripts detected: test, build, start.",
+        "Generated buildout profile has 4 rooms and hull archetype Quest Relay Carrier."
+      ],
+      "requiredPrePromotionGates": [
+        "Generated promotion contract updates runtime/buildable/walkable truth labels.",
+        "Browser route shows buildable card, focus, interior, room/workboard/buildout panels, and phone command acceptance.",
+        "Source behavior proof requirements are attached before source equivalence is claimed.",
+        "Unity presenter plan exists before claiming Unity runtime parity.",
+        "Physical phone evidence remains pending until real-device artifacts are attached."
+      ],
+      "noGoClaims": [
+        "Do not promote this shortlist by itself.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "rank": 2,
+      "selectedForWave2": true,
+      "selectionState": "recommended_for_generated_promotion_contract"
+    },
+    {
+      "nodeId": "hapa-cultivation-suite",
+      "displayName": "hapa-cultivation-suite",
+      "rankScore": 115,
+      "scoreComponents": {
+        "releaseLane": 20,
+        "sourceReadiness": 11,
+        "representation": 11,
+        "sourceEvidence": 14,
+        "scripts": 22,
+        "workboard": 10,
+        "buildoutProfile": 13,
+        "strategic": 14
+      },
+      "releaseLane": "prototype_spec_ready_for_promotion_review",
+      "currentParityTier": "functional_prototype_spec",
+      "browserRuntimeStatus": "prototype_spec",
+      "unityRuntimeStatus": "unity_pending",
+      "phoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "physicalPhoneAccepted": false,
+      "fullParityReady": false,
+      "sourceReadiness": "partial_source_audit_ready",
+      "representationStatus": "node_map_candidate",
+      "sourcePath": "/Users/calderwong/Desktop/pulse-node-proto-dev/hapa-cultivation-suite",
+      "sourceExists": true,
+      "packageName": "hapa-cultivation-suite",
+      "packageScripts": [
+        "build",
+        "build:zip",
+        "validate:capsules",
+        "validate",
+        "test",
+        "e2e"
+      ],
+      "matchedPromotionScripts": [
+        "test",
+        "e2e",
+        "build",
+        "validate"
+      ],
+      "workboard": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-cultivation-suite",
+        "counts": {
+          "total": 9,
+          "active": 7,
+          "backlog": 3,
+          "ready": 4,
+          "inProgress": 0,
+          "review": 0,
+          "blocked": 0,
+          "done": 2
+        },
+        "adapterStatus": "linked",
+        "requiredProof": "Open node workboard in the ship interior and verify task state matches the append-only board projection."
+      },
+      "hull": {
+        "archetype": "Card Foundry Cruiser",
+        "family": "Card Foundry Cruiser",
+        "silhouette": "armored foundry deck with card press, vault rails, and index mast",
+        "material": "Epic metallic frame / gold-cyan",
+        "lighting": "#f4d46b + #40d8ff state lights",
+        "moduleTags": [
+          "card-index-forge",
+          "node_map_candidate",
+          "prototype_expanded",
+          "medium"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "roomCount": 4,
+      "roomNames": [
+        "Card Forge",
+        "Index Core",
+        "Evaluation Lab",
+        "Vault"
+      ],
+      "strategicReason": "Adds capsule/growth/workflow mechanics with build, validation, test, and e2e scripts.",
+      "promotionRationale": [
+        "Adds capsule/growth/workflow mechanics with build, validation, test, and e2e scripts.",
+        "Source readiness: partial_source_audit_ready with 7 source evidence rows.",
+        "Promotion scripts detected: test, e2e, build, validate.",
+        "Generated buildout profile has 4 rooms and hull archetype Card Foundry Cruiser."
+      ],
+      "requiredPrePromotionGates": [
+        "Generated promotion contract updates runtime/buildable/walkable truth labels.",
+        "Browser route shows buildable card, focus, interior, room/workboard/buildout panels, and phone command acceptance.",
+        "Source behavior proof requirements are attached before source equivalence is claimed.",
+        "Unity presenter plan exists before claiming Unity runtime parity.",
+        "Physical phone evidence remains pending until real-device artifacts are attached."
+      ],
+      "noGoClaims": [
+        "Do not promote this shortlist by itself.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "rank": 3,
+      "selectedForWave2": true,
+      "selectionState": "recommended_for_generated_promotion_contract"
+    },
+    {
+      "nodeId": "hapa-agent-registry-node",
+      "displayName": "hapa-agent-registry-node",
+      "rankScore": 113,
+      "scoreComponents": {
+        "releaseLane": 20,
+        "sourceReadiness": 11,
+        "representation": 16,
+        "sourceEvidence": 14,
+        "scripts": 11,
+        "workboard": 10,
+        "buildoutProfile": 13,
+        "strategic": 18
+      },
+      "releaseLane": "prototype_spec_ready_for_promotion_review",
+      "currentParityTier": "functional_prototype_spec",
+      "browserRuntimeStatus": "prototype_spec",
+      "unityRuntimeStatus": "unity_pending",
+      "phoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "physicalPhoneAccepted": false,
+      "fullParityReady": false,
+      "sourceReadiness": "partial_source_audit_ready",
+      "representationStatus": "source_core_candidate",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-agent-registry-node",
+      "sourceExists": true,
+      "packageName": "hapa-agent-registry-node",
+      "packageScripts": [
+        "start",
+        "test"
+      ],
+      "matchedPromotionScripts": [
+        "test",
+        "start"
+      ],
+      "workboard": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-agent-registry-node",
+        "counts": {
+          "total": 9,
+          "active": 7,
+          "backlog": 3,
+          "ready": 4,
+          "inProgress": 0,
+          "review": 0,
+          "blocked": 0,
+          "done": 2
+        },
+        "adapterStatus": "linked",
+        "requiredProof": "Open node workboard in the ship interior and verify task state matches the append-only board projection."
+      },
+      "hull": {
+        "archetype": "Agent Registry Tender",
+        "family": "Agent Registry Tender",
+        "silhouette": "tall service tender with docking collars and roster beacons",
+        "material": "Epic metallic frame / cyan-green",
+        "lighting": "#36e1ff + #54f6a5 state lights",
+        "moduleTags": [
+          "agent-dispatch",
+          "source_core_candidate",
+          "prototype_expanded",
+          "medium"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "roomCount": 4,
+      "roomNames": [
+        "Crew Registry",
+        "Dispatch Bay",
+        "Protocol Console",
+        "Recruitment"
+      ],
+      "strategicReason": "Turns agent/avatar/crew identity into an inspectable ship system, directly serving crewed node operations.",
+      "promotionRationale": [
+        "Turns agent/avatar/crew identity into an inspectable ship system, directly serving crewed node operations.",
+        "Source readiness: partial_source_audit_ready with 7 source evidence rows.",
+        "Promotion scripts detected: test, start.",
+        "Generated buildout profile has 4 rooms and hull archetype Agent Registry Tender."
+      ],
+      "requiredPrePromotionGates": [
+        "Generated promotion contract updates runtime/buildable/walkable truth labels.",
+        "Browser route shows buildable card, focus, interior, room/workboard/buildout panels, and phone command acceptance.",
+        "Source behavior proof requirements are attached before source equivalence is claimed.",
+        "Unity presenter plan exists before claiming Unity runtime parity.",
+        "Physical phone evidence remains pending until real-device artifacts are attached."
+      ],
+      "noGoClaims": [
+        "Do not promote this shortlist by itself.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "rank": 4,
+      "selectedForWave2": true,
+      "selectionState": "recommended_for_generated_promotion_contract"
+    },
+    {
+      "nodeId": "qwen-creative-writer-agent",
+      "displayName": "QwenCreativeWriterAgent",
+      "rankScore": 112,
+      "scoreComponents": {
+        "releaseLane": 20,
+        "sourceReadiness": 11,
+        "representation": 16,
+        "sourceEvidence": 13,
+        "scripts": 19,
+        "workboard": 7,
+        "buildoutProfile": 13,
+        "strategic": 13
+      },
+      "releaseLane": "prototype_spec_ready_for_promotion_review",
+      "currentParityTier": "functional_prototype_spec",
+      "browserRuntimeStatus": "prototype_spec",
+      "unityRuntimeStatus": "unity_pending",
+      "phoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "physicalPhoneAccepted": false,
+      "fullParityReady": false,
+      "sourceReadiness": "partial_source_audit_ready",
+      "representationStatus": "source_core_candidate",
+      "sourcePath": "/Users/calderwong/Documents/Codex/2026-05-27/you-are-an-expert-hapa-protocol-4",
+      "sourceExists": true,
+      "packageName": "qwen-creative-writer-agent",
+      "packageScripts": [
+        "build",
+        "check",
+        "cli",
+        "desktop",
+        "desktop:mock",
+        "desktop:smoke",
+        "dev",
+        "hapa:mine:smoke"
+      ],
+      "matchedPromotionScripts": [
+        "check",
+        "build",
+        "cli",
+        "dev",
+        "desktop"
+      ],
+      "workboard": {
+        "boardUrl": "http://127.0.0.1:5181/?project=qwen-creative-writer-agent",
+        "counts": {
+          "total": 12,
+          "active": 3,
+          "backlog": 2,
+          "ready": 1,
+          "inProgress": 0,
+          "review": 0,
+          "blocked": 0,
+          "done": 9
+        },
+        "adapterStatus": "linked",
+        "requiredProof": "Open node workboard in the ship interior and verify task state matches the append-only board projection."
+      },
+      "hull": {
+        "archetype": "Quest Relay Carrier",
+        "family": "Quest Relay Carrier",
+        "silhouette": "relay carrier with review-gate gantries and task-board bays",
+        "material": "Legendary metallic frame / amber-cyan",
+        "lighting": "#6bd9ff + #f1d36d state lights",
+        "moduleTags": [
+          "coordination-logistics",
+          "source_core_candidate",
+          "prototype_expanded",
+          "low"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "roomCount": 4,
+      "roomNames": [
+        "Bridge",
+        "Dispatch",
+        "Review Gate",
+        "Comms"
+      ],
+      "strategicReason": "Adds an AI writing/roleplay/data-mining agent ship that is useful for lore and media generation demos.",
+      "promotionRationale": [
+        "Adds an AI writing/roleplay/data-mining agent ship that is useful for lore and media generation demos.",
+        "Source readiness: partial_source_audit_ready with 7 source evidence rows.",
+        "Promotion scripts detected: check, build, cli, dev, desktop.",
+        "Generated buildout profile has 4 rooms and hull archetype Quest Relay Carrier."
+      ],
+      "requiredPrePromotionGates": [
+        "Generated promotion contract updates runtime/buildable/walkable truth labels.",
+        "Browser route shows buildable card, focus, interior, room/workboard/buildout panels, and phone command acceptance.",
+        "Source behavior proof requirements are attached before source equivalence is claimed.",
+        "Unity presenter plan exists before claiming Unity runtime parity.",
+        "Physical phone evidence remains pending until real-device artifacts are attached."
+      ],
+      "noGoClaims": [
+        "Do not promote this shortlist by itself.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "rank": 5,
+      "selectedForWave2": true,
+      "selectionState": "recommended_for_generated_promotion_contract"
+    }
+  ],
+  "alternates": [
+    {
+      "nodeId": "hapa-og",
+      "displayName": "hapa-og",
+      "rankScore": 106,
+      "scoreComponents": {
+        "releaseLane": 20,
+        "sourceReadiness": 11,
+        "representation": 11,
+        "sourceEvidence": 14,
+        "scripts": 22,
+        "workboard": 10,
+        "buildoutProfile": 13,
+        "strategic": 5
+      },
+      "releaseLane": "prototype_spec_ready_for_promotion_review",
+      "currentParityTier": "functional_prototype_spec",
+      "browserRuntimeStatus": "prototype_spec",
+      "unityRuntimeStatus": "unity_pending",
+      "phoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "physicalPhoneAccepted": false,
+      "fullParityReady": false,
+      "sourceReadiness": "partial_source_audit_ready",
+      "representationStatus": "node_map_candidate",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-og",
+      "sourceExists": true,
+      "packageName": "hapa-ag",
+      "packageScripts": [
+        "dev",
+        "electron",
+        "stress:memory",
+        "build",
+        "lint",
+        "preview",
+        "typecheck",
+        "test"
+      ],
+      "matchedPromotionScripts": [
+        "test",
+        "build",
+        "lint",
+        "typecheck",
+        "dev"
+      ],
+      "workboard": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-og",
+        "counts": {
+          "total": 9,
+          "active": 7,
+          "backlog": 3,
+          "ready": 4,
+          "inProgress": 0,
+          "review": 0,
+          "blocked": 0,
+          "done": 2
+        },
+        "adapterStatus": "linked",
+        "requiredProof": "Open node workboard in the ship interior and verify task state matches the append-only board projection."
+      },
+      "hull": {
+        "archetype": "Canon Archive Frigate",
+        "family": "Lore Archive Ark",
+        "silhouette": "vaulted archive ark with canon shelves and memory antennae",
+        "material": "Epic metallic frame / violet-gold",
+        "lighting": "#9a76ff + #f1c96a state lights",
+        "moduleTags": [
+          "archive-lore",
+          "node_map_candidate",
+          "prototype_expanded",
+          "medium"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "roomCount": 4,
+      "roomNames": [
+        "Archive",
+        "Index Hall",
+        "Lore Bridge",
+        "Review Alcove"
+      ],
+      "strategicReason": "Useful archaeology/reference node, but less ideal for a forward-facing Wave 2 pilot.",
+      "promotionRationale": [
+        "Useful archaeology/reference node, but less ideal for a forward-facing Wave 2 pilot.",
+        "Source readiness: partial_source_audit_ready with 7 source evidence rows.",
+        "Promotion scripts detected: test, build, lint, typecheck, dev.",
+        "Generated buildout profile has 4 rooms and hull archetype Canon Archive Frigate."
+      ],
+      "requiredPrePromotionGates": [
+        "Generated promotion contract updates runtime/buildable/walkable truth labels.",
+        "Browser route shows buildable card, focus, interior, room/workboard/buildout panels, and phone command acceptance.",
+        "Source behavior proof requirements are attached before source equivalence is claimed.",
+        "Unity presenter plan exists before claiming Unity runtime parity.",
+        "Physical phone evidence remains pending until real-device artifacts are attached."
+      ],
+      "noGoClaims": [
+        "Do not promote this shortlist by itself.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "rank": 6,
+      "selectedForWave2": false,
+      "selectionState": "alternate_candidate"
+    },
+    {
+      "nodeId": "hapa-avatar-dashboard",
+      "displayName": "hapa-avatar-dashboard",
+      "rankScore": 101,
+      "scoreComponents": {
+        "releaseLane": 20,
+        "sourceReadiness": 11,
+        "representation": 6,
+        "sourceEvidence": 13,
+        "scripts": 17,
+        "workboard": 10,
+        "buildoutProfile": 13,
+        "strategic": 11
+      },
+      "releaseLane": "prototype_spec_ready_for_promotion_review",
+      "currentParityTier": "functional_prototype_spec",
+      "browserRuntimeStatus": "prototype_spec",
+      "unityRuntimeStatus": "unity_pending",
+      "phoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "physicalPhoneAccepted": false,
+      "fullParityReady": false,
+      "sourceReadiness": "partial_source_audit_ready",
+      "representationStatus": "discovered_local_candidate",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-avatar-dashboard",
+      "sourceExists": true,
+      "packageName": "hapa-avatar-dashboard",
+      "packageScripts": [
+        "start",
+        "index",
+        "wiki",
+        "test",
+        "check"
+      ],
+      "matchedPromotionScripts": [
+        "test",
+        "check",
+        "start"
+      ],
+      "workboard": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-avatar-dashboard",
+        "counts": {
+          "total": 9,
+          "active": 7,
+          "backlog": 3,
+          "ready": 4,
+          "inProgress": 0,
+          "review": 0,
+          "blocked": 0,
+          "done": 2
+        },
+        "adapterStatus": "linked",
+        "requiredProof": "Open node workboard in the ship interior and verify task state matches the append-only board projection."
+      },
+      "hull": {
+        "archetype": "Media Fabricator Carrier",
+        "family": "Media Foundry Carrier",
+        "silhouette": "wide carrier hull with render bays, capture crane, and asset magazines",
+        "material": "Rare metallic frame / magenta-cyan",
+        "lighting": "#e849d5 + #41d9ff state lights",
+        "moduleTags": [
+          "media-factory",
+          "discovered_local_candidate",
+          "prototype_expanded",
+          "medium"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "roomCount": 4,
+      "roomNames": [
+        "Render Deck",
+        "Avatar Bay",
+        "Review Theater",
+        "Cargo Bay"
+      ],
+      "strategicReason": "Adds avatar dashboard surface, but source status is discovered-local rather than source-core.",
+      "promotionRationale": [
+        "Adds avatar dashboard surface, but source status is discovered-local rather than source-core.",
+        "Source readiness: partial_source_audit_ready with 7 source evidence rows.",
+        "Promotion scripts detected: test, check, start.",
+        "Generated buildout profile has 4 rooms and hull archetype Media Fabricator Carrier."
+      ],
+      "requiredPrePromotionGates": [
+        "Generated promotion contract updates runtime/buildable/walkable truth labels.",
+        "Browser route shows buildable card, focus, interior, room/workboard/buildout panels, and phone command acceptance.",
+        "Source behavior proof requirements are attached before source equivalence is claimed.",
+        "Unity presenter plan exists before claiming Unity runtime parity.",
+        "Physical phone evidence remains pending until real-device artifacts are attached."
+      ],
+      "noGoClaims": [
+        "Do not promote this shortlist by itself.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "rank": 7,
+      "selectedForWave2": false,
+      "selectionState": "alternate_candidate"
+    },
+    {
+      "nodeId": "hapa-skills-app",
+      "displayName": "hapa-skills-app",
+      "rankScore": 100,
+      "scoreComponents": {
+        "releaseLane": 20,
+        "sourceReadiness": 11,
+        "representation": 6,
+        "sourceEvidence": 13,
+        "scripts": 15,
+        "workboard": 10,
+        "buildoutProfile": 13,
+        "strategic": 12
+      },
+      "releaseLane": "prototype_spec_ready_for_promotion_review",
+      "currentParityTier": "functional_prototype_spec",
+      "browserRuntimeStatus": "prototype_spec",
+      "unityRuntimeStatus": "unity_pending",
+      "phoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "physicalPhoneAccepted": false,
+      "fullParityReady": false,
+      "sourceReadiness": "partial_source_audit_ready",
+      "representationStatus": "discovered_local_candidate",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-skills-app",
+      "sourceExists": true,
+      "packageName": "hapa-skills-app",
+      "packageScripts": [
+        "start",
+        "api",
+        "cli",
+        "generate",
+        "images",
+        "sync",
+        "doctor",
+        "test"
+      ],
+      "matchedPromotionScripts": [
+        "test",
+        "cli",
+        "start"
+      ],
+      "workboard": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-skills-app",
+        "counts": {
+          "total": 9,
+          "active": 7,
+          "backlog": 3,
+          "ready": 4,
+          "inProgress": 0,
+          "review": 0,
+          "blocked": 0,
+          "done": 2
+        },
+        "adapterStatus": "linked",
+        "requiredProof": "Open node workboard in the ship interior and verify task state matches the append-only board projection."
+      },
+      "hull": {
+        "archetype": "Command App Cruiser",
+        "family": "Command App Cruiser",
+        "silhouette": "broad command spine with recessed workspace hangars",
+        "material": "Epic metallic frame / cyan-white",
+        "lighting": "#6bd9ff + #f1d36d state lights",
+        "moduleTags": [
+          "operator-app",
+          "discovered_local_candidate",
+          "prototype_expanded",
+          "medium"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "roomCount": 4,
+      "roomNames": [
+        "Operator Bridge",
+        "Workspace",
+        "Panel Bay",
+        "Comms"
+      ],
+      "strategicReason": "Adds skills/CLI/generation management, useful for converting repo capability into operator controls.",
+      "promotionRationale": [
+        "Adds skills/CLI/generation management, useful for converting repo capability into operator controls.",
+        "Source readiness: partial_source_audit_ready with 7 source evidence rows.",
+        "Promotion scripts detected: test, cli, start.",
+        "Generated buildout profile has 4 rooms and hull archetype Command App Cruiser."
+      ],
+      "requiredPrePromotionGates": [
+        "Generated promotion contract updates runtime/buildable/walkable truth labels.",
+        "Browser route shows buildable card, focus, interior, room/workboard/buildout panels, and phone command acceptance.",
+        "Source behavior proof requirements are attached before source equivalence is claimed.",
+        "Unity presenter plan exists before claiming Unity runtime parity.",
+        "Physical phone evidence remains pending until real-device artifacts are attached."
+      ],
+      "noGoClaims": [
+        "Do not promote this shortlist by itself.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "rank": 8,
+      "selectedForWave2": false,
+      "selectionState": "alternate_candidate"
+    },
+    {
+      "nodeId": "hapa-spaceship-desktop-hijack",
+      "displayName": "hapa-spaceship-desktop-hijack",
+      "rankScore": 96,
+      "scoreComponents": {
+        "releaseLane": 20,
+        "sourceReadiness": 11,
+        "representation": 11,
+        "sourceEvidence": 14,
+        "scripts": 10,
+        "workboard": 10,
+        "buildoutProfile": 13,
+        "strategic": 7
+      },
+      "releaseLane": "prototype_spec_ready_for_promotion_review",
+      "currentParityTier": "functional_prototype_spec",
+      "browserRuntimeStatus": "prototype_spec",
+      "unityRuntimeStatus": "unity_pending",
+      "phoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "physicalPhoneAccepted": false,
+      "fullParityReady": false,
+      "sourceReadiness": "partial_source_audit_ready",
+      "representationStatus": "node_map_candidate",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-spaceship-desktop-hijack",
+      "sourceExists": true,
+      "packageName": "hapa-spaceship-desktop-hijack",
+      "packageScripts": [
+        "start",
+        "dev",
+        "build"
+      ],
+      "matchedPromotionScripts": [
+        "build",
+        "start",
+        "dev"
+      ],
+      "workboard": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-spaceship-desktop-hijack",
+        "counts": {
+          "total": 9,
+          "active": 7,
+          "backlog": 3,
+          "ready": 4,
+          "inProgress": 0,
+          "review": 0,
+          "blocked": 0,
+          "done": 2
+        },
+        "adapterStatus": "linked",
+        "requiredProof": "Open node workboard in the ship interior and verify task state matches the append-only board projection."
+      },
+      "hull": {
+        "archetype": "Scene Carrier",
+        "family": "Scene Runtime Station",
+        "silhouette": "orbital scene ring with camera pylons and simulation docks",
+        "material": "Epic metallic frame / cyan-violet",
+        "lighting": "#40d8ff + #b45cff state lights",
+        "moduleTags": [
+          "game-spatial-runtime",
+          "node_map_candidate",
+          "prototype_expanded",
+          "medium"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "roomCount": 4,
+      "roomNames": [
+        "Hangar",
+        "Bridge",
+        "Interior Lab",
+        "Capture Bay"
+      ],
+      "strategicReason": "General Hapa node with promotion-review lane readiness.",
+      "promotionRationale": [
+        "General Hapa node with promotion-review lane readiness.",
+        "Source readiness: partial_source_audit_ready with 7 source evidence rows.",
+        "Promotion scripts detected: build, start, dev.",
+        "Generated buildout profile has 4 rooms and hull archetype Scene Carrier."
+      ],
+      "requiredPrePromotionGates": [
+        "Generated promotion contract updates runtime/buildable/walkable truth labels.",
+        "Browser route shows buildable card, focus, interior, room/workboard/buildout panels, and phone command acceptance.",
+        "Source behavior proof requirements are attached before source equivalence is claimed.",
+        "Unity presenter plan exists before claiming Unity runtime parity.",
+        "Physical phone evidence remains pending until real-device artifacts are attached."
+      ],
+      "noGoClaims": [
+        "Do not promote this shortlist by itself.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "rank": 9,
+      "selectedForWave2": false,
+      "selectionState": "alternate_candidate"
+    },
+    {
+      "nodeId": "help-fund-hapa-capsule",
+      "displayName": "Help Fund Hapa Capsule",
+      "rankScore": 93,
+      "scoreComponents": {
+        "releaseLane": 20,
+        "sourceReadiness": 11,
+        "representation": 11,
+        "sourceEvidence": 14,
+        "scripts": 7,
+        "workboard": 10,
+        "buildoutProfile": 13,
+        "strategic": 7
+      },
+      "releaseLane": "prototype_spec_ready_for_promotion_review",
+      "currentParityTier": "functional_prototype_spec",
+      "browserRuntimeStatus": "prototype_spec",
+      "unityRuntimeStatus": "unity_pending",
+      "phoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "physicalPhoneAccepted": false,
+      "fullParityReady": false,
+      "sourceReadiness": "partial_source_audit_ready",
+      "representationStatus": "node_map_candidate",
+      "sourcePath": "/Users/calderwong/Desktop/help-fun-d-hapa-plz/capsule",
+      "sourceExists": true,
+      "packageName": "help-fun-d-hapa-plz-capsule",
+      "packageScripts": [
+        "dev",
+        "build",
+        "preview"
+      ],
+      "matchedPromotionScripts": [
+        "build",
+        "dev"
+      ],
+      "workboard": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-help-fund-hapa-capsule",
+        "counts": {
+          "total": 9,
+          "active": 7,
+          "backlog": 3,
+          "ready": 4,
+          "inProgress": 0,
+          "review": 0,
+          "blocked": 0,
+          "done": 2
+        },
+        "adapterStatus": "linked",
+        "requiredProof": "Open node workboard in the ship interior and verify task state matches the append-only board projection."
+      },
+      "hull": {
+        "archetype": "Canon Archive Frigate",
+        "family": "Lore Archive Ark",
+        "silhouette": "vaulted archive ark with canon shelves and memory antennae",
+        "material": "Epic metallic frame / violet-gold",
+        "lighting": "#9a76ff + #f1c96a state lights",
+        "moduleTags": [
+          "archive-lore",
+          "node_map_candidate",
+          "prototype_expanded",
+          "medium"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "roomCount": 4,
+      "roomNames": [
+        "Archive",
+        "Index Hall",
+        "Lore Bridge",
+        "Review Alcove"
+      ],
+      "strategicReason": "General Hapa node with promotion-review lane readiness.",
+      "promotionRationale": [
+        "General Hapa node with promotion-review lane readiness.",
+        "Source readiness: partial_source_audit_ready with 7 source evidence rows.",
+        "Promotion scripts detected: build, dev.",
+        "Generated buildout profile has 4 rooms and hull archetype Canon Archive Frigate."
+      ],
+      "requiredPrePromotionGates": [
+        "Generated promotion contract updates runtime/buildable/walkable truth labels.",
+        "Browser route shows buildable card, focus, interior, room/workboard/buildout panels, and phone command acceptance.",
+        "Source behavior proof requirements are attached before source equivalence is claimed.",
+        "Unity presenter plan exists before claiming Unity runtime parity.",
+        "Physical phone evidence remains pending until real-device artifacts are attached."
+      ],
+      "noGoClaims": [
+        "Do not promote this shortlist by itself.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "rank": 10,
+      "selectedForWave2": false,
+      "selectionState": "alternate_candidate"
+    }
+  ],
+  "rankedCandidates": [
+    {
+      "nodeId": "hapa-song-registry",
+      "displayName": "hapa-song-registry",
+      "rankScore": 121,
+      "scoreComponents": {
+        "releaseLane": 20,
+        "sourceReadiness": 11,
+        "representation": 16,
+        "sourceEvidence": 14,
+        "scripts": 22,
+        "workboard": 10,
+        "buildoutProfile": 13,
+        "strategic": 15
+      },
+      "releaseLane": "prototype_spec_ready_for_promotion_review",
+      "currentParityTier": "functional_prototype_spec",
+      "browserRuntimeStatus": "prototype_spec",
+      "unityRuntimeStatus": "unity_pending",
+      "phoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "physicalPhoneAccepted": false,
+      "fullParityReady": false,
+      "sourceReadiness": "partial_source_audit_ready",
+      "representationStatus": "source_core_candidate",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-song-registry",
+      "sourceExists": true,
+      "packageName": "hapa-song-registry",
+      "packageScripts": [
+        "test",
+        "start",
+        "ingest",
+        "verify",
+        "check",
+        "analyze-lyrics",
+        "audio:telemetry",
+        "audio:telemetry:enqueue"
+      ],
+      "matchedPromotionScripts": [
+        "test",
+        "check",
+        "verify",
+        "start"
+      ],
+      "workboard": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-song-registry",
+        "counts": {
+          "total": 9,
+          "active": 7,
+          "backlog": 3,
+          "ready": 4,
+          "inProgress": 0,
+          "review": 0,
+          "blocked": 0,
+          "done": 2
+        },
+        "adapterStatus": "linked",
+        "requiredProof": "Open node workboard in the ship interior and verify task state matches the append-only board projection."
+      },
+      "hull": {
+        "archetype": "Agent Registry Tender",
+        "family": "Agent Registry Tender",
+        "silhouette": "tall service tender with docking collars and roster beacons",
+        "material": "Epic metallic frame / cyan-green",
+        "lighting": "#36e1ff + #54f6a5 state lights",
+        "moduleTags": [
+          "agent-dispatch",
+          "source_core_candidate",
+          "prototype_expanded",
+          "medium"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "roomCount": 4,
+      "roomNames": [
+        "Crew Registry",
+        "Dispatch Bay",
+        "Protocol Console",
+        "Recruitment"
+      ],
+      "strategicReason": "Adds media/audio registry operations, timing analysis, and ordnance-like content output to the fleet.",
+      "promotionRationale": [
+        "Adds media/audio registry operations, timing analysis, and ordnance-like content output to the fleet.",
+        "Source readiness: partial_source_audit_ready with 7 source evidence rows.",
+        "Promotion scripts detected: test, check, verify, start.",
+        "Generated buildout profile has 4 rooms and hull archetype Agent Registry Tender."
+      ],
+      "requiredPrePromotionGates": [
+        "Generated promotion contract updates runtime/buildable/walkable truth labels.",
+        "Browser route shows buildable card, focus, interior, room/workboard/buildout panels, and phone command acceptance.",
+        "Source behavior proof requirements are attached before source equivalence is claimed.",
+        "Unity presenter plan exists before claiming Unity runtime parity.",
+        "Physical phone evidence remains pending until real-device artifacts are attached."
+      ],
+      "noGoClaims": [
+        "Do not promote this shortlist by itself.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "rank": 1
+    },
+    {
+      "nodeId": "hapa-wiki-viewer",
+      "displayName": "hapa-wiki-viewer",
+      "rankScore": 116,
+      "scoreComponents": {
+        "releaseLane": 20,
+        "sourceReadiness": 11,
+        "representation": 16,
+        "sourceEvidence": 14,
+        "scripts": 16,
+        "workboard": 10,
+        "buildoutProfile": 13,
+        "strategic": 16
+      },
+      "releaseLane": "prototype_spec_ready_for_promotion_review",
+      "currentParityTier": "functional_prototype_spec",
+      "browserRuntimeStatus": "prototype_spec",
+      "unityRuntimeStatus": "unity_pending",
+      "phoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "physicalPhoneAccepted": false,
+      "fullParityReady": false,
+      "sourceReadiness": "partial_source_audit_ready",
+      "representationStatus": "source_core_candidate",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-wiki-viewer",
+      "sourceExists": true,
+      "packageName": "hapa-wiki-viewer",
+      "packageScripts": [
+        "start",
+        "test",
+        "index",
+        "build",
+        "images:plan",
+        "images:generate",
+        "youtube:init",
+        "youtube:import"
+      ],
+      "matchedPromotionScripts": [
+        "test",
+        "build",
+        "start"
+      ],
+      "workboard": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-wiki-viewer",
+        "counts": {
+          "total": 9,
+          "active": 7,
+          "backlog": 3,
+          "ready": 4,
+          "inProgress": 0,
+          "review": 0,
+          "blocked": 0,
+          "done": 2
+        },
+        "adapterStatus": "linked",
+        "requiredProof": "Open node workboard in the ship interior and verify task state matches the append-only board projection."
+      },
+      "hull": {
+        "archetype": "Quest Relay Carrier",
+        "family": "Quest Relay Carrier",
+        "silhouette": "relay carrier with review-gate gantries and task-board bays",
+        "material": "Legendary metallic frame / amber-cyan",
+        "lighting": "#6bd9ff + #f1d36d state lights",
+        "moduleTags": [
+          "coordination-logistics",
+          "source_core_candidate",
+          "prototype_expanded",
+          "medium"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "roomCount": 4,
+      "roomNames": [
+        "Bridge",
+        "Dispatch",
+        "Review Gate",
+        "Comms"
+      ],
+      "strategicReason": "Turns wiki browsing into a live knowledge-viewing room and complements the existing worldbuilding wiki seed ship.",
+      "promotionRationale": [
+        "Turns wiki browsing into a live knowledge-viewing room and complements the existing worldbuilding wiki seed ship.",
+        "Source readiness: partial_source_audit_ready with 7 source evidence rows.",
+        "Promotion scripts detected: test, build, start.",
+        "Generated buildout profile has 4 rooms and hull archetype Quest Relay Carrier."
+      ],
+      "requiredPrePromotionGates": [
+        "Generated promotion contract updates runtime/buildable/walkable truth labels.",
+        "Browser route shows buildable card, focus, interior, room/workboard/buildout panels, and phone command acceptance.",
+        "Source behavior proof requirements are attached before source equivalence is claimed.",
+        "Unity presenter plan exists before claiming Unity runtime parity.",
+        "Physical phone evidence remains pending until real-device artifacts are attached."
+      ],
+      "noGoClaims": [
+        "Do not promote this shortlist by itself.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "rank": 2
+    },
+    {
+      "nodeId": "hapa-cultivation-suite",
+      "displayName": "hapa-cultivation-suite",
+      "rankScore": 115,
+      "scoreComponents": {
+        "releaseLane": 20,
+        "sourceReadiness": 11,
+        "representation": 11,
+        "sourceEvidence": 14,
+        "scripts": 22,
+        "workboard": 10,
+        "buildoutProfile": 13,
+        "strategic": 14
+      },
+      "releaseLane": "prototype_spec_ready_for_promotion_review",
+      "currentParityTier": "functional_prototype_spec",
+      "browserRuntimeStatus": "prototype_spec",
+      "unityRuntimeStatus": "unity_pending",
+      "phoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "physicalPhoneAccepted": false,
+      "fullParityReady": false,
+      "sourceReadiness": "partial_source_audit_ready",
+      "representationStatus": "node_map_candidate",
+      "sourcePath": "/Users/calderwong/Desktop/pulse-node-proto-dev/hapa-cultivation-suite",
+      "sourceExists": true,
+      "packageName": "hapa-cultivation-suite",
+      "packageScripts": [
+        "build",
+        "build:zip",
+        "validate:capsules",
+        "validate",
+        "test",
+        "e2e"
+      ],
+      "matchedPromotionScripts": [
+        "test",
+        "e2e",
+        "build",
+        "validate"
+      ],
+      "workboard": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-cultivation-suite",
+        "counts": {
+          "total": 9,
+          "active": 7,
+          "backlog": 3,
+          "ready": 4,
+          "inProgress": 0,
+          "review": 0,
+          "blocked": 0,
+          "done": 2
+        },
+        "adapterStatus": "linked",
+        "requiredProof": "Open node workboard in the ship interior and verify task state matches the append-only board projection."
+      },
+      "hull": {
+        "archetype": "Card Foundry Cruiser",
+        "family": "Card Foundry Cruiser",
+        "silhouette": "armored foundry deck with card press, vault rails, and index mast",
+        "material": "Epic metallic frame / gold-cyan",
+        "lighting": "#f4d46b + #40d8ff state lights",
+        "moduleTags": [
+          "card-index-forge",
+          "node_map_candidate",
+          "prototype_expanded",
+          "medium"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "roomCount": 4,
+      "roomNames": [
+        "Card Forge",
+        "Index Core",
+        "Evaluation Lab",
+        "Vault"
+      ],
+      "strategicReason": "Adds capsule/growth/workflow mechanics with build, validation, test, and e2e scripts.",
+      "promotionRationale": [
+        "Adds capsule/growth/workflow mechanics with build, validation, test, and e2e scripts.",
+        "Source readiness: partial_source_audit_ready with 7 source evidence rows.",
+        "Promotion scripts detected: test, e2e, build, validate.",
+        "Generated buildout profile has 4 rooms and hull archetype Card Foundry Cruiser."
+      ],
+      "requiredPrePromotionGates": [
+        "Generated promotion contract updates runtime/buildable/walkable truth labels.",
+        "Browser route shows buildable card, focus, interior, room/workboard/buildout panels, and phone command acceptance.",
+        "Source behavior proof requirements are attached before source equivalence is claimed.",
+        "Unity presenter plan exists before claiming Unity runtime parity.",
+        "Physical phone evidence remains pending until real-device artifacts are attached."
+      ],
+      "noGoClaims": [
+        "Do not promote this shortlist by itself.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "rank": 3
+    },
+    {
+      "nodeId": "hapa-agent-registry-node",
+      "displayName": "hapa-agent-registry-node",
+      "rankScore": 113,
+      "scoreComponents": {
+        "releaseLane": 20,
+        "sourceReadiness": 11,
+        "representation": 16,
+        "sourceEvidence": 14,
+        "scripts": 11,
+        "workboard": 10,
+        "buildoutProfile": 13,
+        "strategic": 18
+      },
+      "releaseLane": "prototype_spec_ready_for_promotion_review",
+      "currentParityTier": "functional_prototype_spec",
+      "browserRuntimeStatus": "prototype_spec",
+      "unityRuntimeStatus": "unity_pending",
+      "phoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "physicalPhoneAccepted": false,
+      "fullParityReady": false,
+      "sourceReadiness": "partial_source_audit_ready",
+      "representationStatus": "source_core_candidate",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-agent-registry-node",
+      "sourceExists": true,
+      "packageName": "hapa-agent-registry-node",
+      "packageScripts": [
+        "start",
+        "test"
+      ],
+      "matchedPromotionScripts": [
+        "test",
+        "start"
+      ],
+      "workboard": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-agent-registry-node",
+        "counts": {
+          "total": 9,
+          "active": 7,
+          "backlog": 3,
+          "ready": 4,
+          "inProgress": 0,
+          "review": 0,
+          "blocked": 0,
+          "done": 2
+        },
+        "adapterStatus": "linked",
+        "requiredProof": "Open node workboard in the ship interior and verify task state matches the append-only board projection."
+      },
+      "hull": {
+        "archetype": "Agent Registry Tender",
+        "family": "Agent Registry Tender",
+        "silhouette": "tall service tender with docking collars and roster beacons",
+        "material": "Epic metallic frame / cyan-green",
+        "lighting": "#36e1ff + #54f6a5 state lights",
+        "moduleTags": [
+          "agent-dispatch",
+          "source_core_candidate",
+          "prototype_expanded",
+          "medium"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "roomCount": 4,
+      "roomNames": [
+        "Crew Registry",
+        "Dispatch Bay",
+        "Protocol Console",
+        "Recruitment"
+      ],
+      "strategicReason": "Turns agent/avatar/crew identity into an inspectable ship system, directly serving crewed node operations.",
+      "promotionRationale": [
+        "Turns agent/avatar/crew identity into an inspectable ship system, directly serving crewed node operations.",
+        "Source readiness: partial_source_audit_ready with 7 source evidence rows.",
+        "Promotion scripts detected: test, start.",
+        "Generated buildout profile has 4 rooms and hull archetype Agent Registry Tender."
+      ],
+      "requiredPrePromotionGates": [
+        "Generated promotion contract updates runtime/buildable/walkable truth labels.",
+        "Browser route shows buildable card, focus, interior, room/workboard/buildout panels, and phone command acceptance.",
+        "Source behavior proof requirements are attached before source equivalence is claimed.",
+        "Unity presenter plan exists before claiming Unity runtime parity.",
+        "Physical phone evidence remains pending until real-device artifacts are attached."
+      ],
+      "noGoClaims": [
+        "Do not promote this shortlist by itself.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "rank": 4
+    },
+    {
+      "nodeId": "qwen-creative-writer-agent",
+      "displayName": "QwenCreativeWriterAgent",
+      "rankScore": 112,
+      "scoreComponents": {
+        "releaseLane": 20,
+        "sourceReadiness": 11,
+        "representation": 16,
+        "sourceEvidence": 13,
+        "scripts": 19,
+        "workboard": 7,
+        "buildoutProfile": 13,
+        "strategic": 13
+      },
+      "releaseLane": "prototype_spec_ready_for_promotion_review",
+      "currentParityTier": "functional_prototype_spec",
+      "browserRuntimeStatus": "prototype_spec",
+      "unityRuntimeStatus": "unity_pending",
+      "phoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "physicalPhoneAccepted": false,
+      "fullParityReady": false,
+      "sourceReadiness": "partial_source_audit_ready",
+      "representationStatus": "source_core_candidate",
+      "sourcePath": "/Users/calderwong/Documents/Codex/2026-05-27/you-are-an-expert-hapa-protocol-4",
+      "sourceExists": true,
+      "packageName": "qwen-creative-writer-agent",
+      "packageScripts": [
+        "build",
+        "check",
+        "cli",
+        "desktop",
+        "desktop:mock",
+        "desktop:smoke",
+        "dev",
+        "hapa:mine:smoke"
+      ],
+      "matchedPromotionScripts": [
+        "check",
+        "build",
+        "cli",
+        "dev",
+        "desktop"
+      ],
+      "workboard": {
+        "boardUrl": "http://127.0.0.1:5181/?project=qwen-creative-writer-agent",
+        "counts": {
+          "total": 12,
+          "active": 3,
+          "backlog": 2,
+          "ready": 1,
+          "inProgress": 0,
+          "review": 0,
+          "blocked": 0,
+          "done": 9
+        },
+        "adapterStatus": "linked",
+        "requiredProof": "Open node workboard in the ship interior and verify task state matches the append-only board projection."
+      },
+      "hull": {
+        "archetype": "Quest Relay Carrier",
+        "family": "Quest Relay Carrier",
+        "silhouette": "relay carrier with review-gate gantries and task-board bays",
+        "material": "Legendary metallic frame / amber-cyan",
+        "lighting": "#6bd9ff + #f1d36d state lights",
+        "moduleTags": [
+          "coordination-logistics",
+          "source_core_candidate",
+          "prototype_expanded",
+          "low"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "roomCount": 4,
+      "roomNames": [
+        "Bridge",
+        "Dispatch",
+        "Review Gate",
+        "Comms"
+      ],
+      "strategicReason": "Adds an AI writing/roleplay/data-mining agent ship that is useful for lore and media generation demos.",
+      "promotionRationale": [
+        "Adds an AI writing/roleplay/data-mining agent ship that is useful for lore and media generation demos.",
+        "Source readiness: partial_source_audit_ready with 7 source evidence rows.",
+        "Promotion scripts detected: check, build, cli, dev, desktop.",
+        "Generated buildout profile has 4 rooms and hull archetype Quest Relay Carrier."
+      ],
+      "requiredPrePromotionGates": [
+        "Generated promotion contract updates runtime/buildable/walkable truth labels.",
+        "Browser route shows buildable card, focus, interior, room/workboard/buildout panels, and phone command acceptance.",
+        "Source behavior proof requirements are attached before source equivalence is claimed.",
+        "Unity presenter plan exists before claiming Unity runtime parity.",
+        "Physical phone evidence remains pending until real-device artifacts are attached."
+      ],
+      "noGoClaims": [
+        "Do not promote this shortlist by itself.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "rank": 5
+    },
+    {
+      "nodeId": "hapa-og",
+      "displayName": "hapa-og",
+      "rankScore": 106,
+      "scoreComponents": {
+        "releaseLane": 20,
+        "sourceReadiness": 11,
+        "representation": 11,
+        "sourceEvidence": 14,
+        "scripts": 22,
+        "workboard": 10,
+        "buildoutProfile": 13,
+        "strategic": 5
+      },
+      "releaseLane": "prototype_spec_ready_for_promotion_review",
+      "currentParityTier": "functional_prototype_spec",
+      "browserRuntimeStatus": "prototype_spec",
+      "unityRuntimeStatus": "unity_pending",
+      "phoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "physicalPhoneAccepted": false,
+      "fullParityReady": false,
+      "sourceReadiness": "partial_source_audit_ready",
+      "representationStatus": "node_map_candidate",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-og",
+      "sourceExists": true,
+      "packageName": "hapa-ag",
+      "packageScripts": [
+        "dev",
+        "electron",
+        "stress:memory",
+        "build",
+        "lint",
+        "preview",
+        "typecheck",
+        "test"
+      ],
+      "matchedPromotionScripts": [
+        "test",
+        "build",
+        "lint",
+        "typecheck",
+        "dev"
+      ],
+      "workboard": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-og",
+        "counts": {
+          "total": 9,
+          "active": 7,
+          "backlog": 3,
+          "ready": 4,
+          "inProgress": 0,
+          "review": 0,
+          "blocked": 0,
+          "done": 2
+        },
+        "adapterStatus": "linked",
+        "requiredProof": "Open node workboard in the ship interior and verify task state matches the append-only board projection."
+      },
+      "hull": {
+        "archetype": "Canon Archive Frigate",
+        "family": "Lore Archive Ark",
+        "silhouette": "vaulted archive ark with canon shelves and memory antennae",
+        "material": "Epic metallic frame / violet-gold",
+        "lighting": "#9a76ff + #f1c96a state lights",
+        "moduleTags": [
+          "archive-lore",
+          "node_map_candidate",
+          "prototype_expanded",
+          "medium"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "roomCount": 4,
+      "roomNames": [
+        "Archive",
+        "Index Hall",
+        "Lore Bridge",
+        "Review Alcove"
+      ],
+      "strategicReason": "Useful archaeology/reference node, but less ideal for a forward-facing Wave 2 pilot.",
+      "promotionRationale": [
+        "Useful archaeology/reference node, but less ideal for a forward-facing Wave 2 pilot.",
+        "Source readiness: partial_source_audit_ready with 7 source evidence rows.",
+        "Promotion scripts detected: test, build, lint, typecheck, dev.",
+        "Generated buildout profile has 4 rooms and hull archetype Canon Archive Frigate."
+      ],
+      "requiredPrePromotionGates": [
+        "Generated promotion contract updates runtime/buildable/walkable truth labels.",
+        "Browser route shows buildable card, focus, interior, room/workboard/buildout panels, and phone command acceptance.",
+        "Source behavior proof requirements are attached before source equivalence is claimed.",
+        "Unity presenter plan exists before claiming Unity runtime parity.",
+        "Physical phone evidence remains pending until real-device artifacts are attached."
+      ],
+      "noGoClaims": [
+        "Do not promote this shortlist by itself.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "rank": 6
+    },
+    {
+      "nodeId": "hapa-avatar-dashboard",
+      "displayName": "hapa-avatar-dashboard",
+      "rankScore": 101,
+      "scoreComponents": {
+        "releaseLane": 20,
+        "sourceReadiness": 11,
+        "representation": 6,
+        "sourceEvidence": 13,
+        "scripts": 17,
+        "workboard": 10,
+        "buildoutProfile": 13,
+        "strategic": 11
+      },
+      "releaseLane": "prototype_spec_ready_for_promotion_review",
+      "currentParityTier": "functional_prototype_spec",
+      "browserRuntimeStatus": "prototype_spec",
+      "unityRuntimeStatus": "unity_pending",
+      "phoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "physicalPhoneAccepted": false,
+      "fullParityReady": false,
+      "sourceReadiness": "partial_source_audit_ready",
+      "representationStatus": "discovered_local_candidate",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-avatar-dashboard",
+      "sourceExists": true,
+      "packageName": "hapa-avatar-dashboard",
+      "packageScripts": [
+        "start",
+        "index",
+        "wiki",
+        "test",
+        "check"
+      ],
+      "matchedPromotionScripts": [
+        "test",
+        "check",
+        "start"
+      ],
+      "workboard": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-avatar-dashboard",
+        "counts": {
+          "total": 9,
+          "active": 7,
+          "backlog": 3,
+          "ready": 4,
+          "inProgress": 0,
+          "review": 0,
+          "blocked": 0,
+          "done": 2
+        },
+        "adapterStatus": "linked",
+        "requiredProof": "Open node workboard in the ship interior and verify task state matches the append-only board projection."
+      },
+      "hull": {
+        "archetype": "Media Fabricator Carrier",
+        "family": "Media Foundry Carrier",
+        "silhouette": "wide carrier hull with render bays, capture crane, and asset magazines",
+        "material": "Rare metallic frame / magenta-cyan",
+        "lighting": "#e849d5 + #41d9ff state lights",
+        "moduleTags": [
+          "media-factory",
+          "discovered_local_candidate",
+          "prototype_expanded",
+          "medium"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "roomCount": 4,
+      "roomNames": [
+        "Render Deck",
+        "Avatar Bay",
+        "Review Theater",
+        "Cargo Bay"
+      ],
+      "strategicReason": "Adds avatar dashboard surface, but source status is discovered-local rather than source-core.",
+      "promotionRationale": [
+        "Adds avatar dashboard surface, but source status is discovered-local rather than source-core.",
+        "Source readiness: partial_source_audit_ready with 7 source evidence rows.",
+        "Promotion scripts detected: test, check, start.",
+        "Generated buildout profile has 4 rooms and hull archetype Media Fabricator Carrier."
+      ],
+      "requiredPrePromotionGates": [
+        "Generated promotion contract updates runtime/buildable/walkable truth labels.",
+        "Browser route shows buildable card, focus, interior, room/workboard/buildout panels, and phone command acceptance.",
+        "Source behavior proof requirements are attached before source equivalence is claimed.",
+        "Unity presenter plan exists before claiming Unity runtime parity.",
+        "Physical phone evidence remains pending until real-device artifacts are attached."
+      ],
+      "noGoClaims": [
+        "Do not promote this shortlist by itself.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "rank": 7
+    },
+    {
+      "nodeId": "hapa-skills-app",
+      "displayName": "hapa-skills-app",
+      "rankScore": 100,
+      "scoreComponents": {
+        "releaseLane": 20,
+        "sourceReadiness": 11,
+        "representation": 6,
+        "sourceEvidence": 13,
+        "scripts": 15,
+        "workboard": 10,
+        "buildoutProfile": 13,
+        "strategic": 12
+      },
+      "releaseLane": "prototype_spec_ready_for_promotion_review",
+      "currentParityTier": "functional_prototype_spec",
+      "browserRuntimeStatus": "prototype_spec",
+      "unityRuntimeStatus": "unity_pending",
+      "phoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "physicalPhoneAccepted": false,
+      "fullParityReady": false,
+      "sourceReadiness": "partial_source_audit_ready",
+      "representationStatus": "discovered_local_candidate",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-skills-app",
+      "sourceExists": true,
+      "packageName": "hapa-skills-app",
+      "packageScripts": [
+        "start",
+        "api",
+        "cli",
+        "generate",
+        "images",
+        "sync",
+        "doctor",
+        "test"
+      ],
+      "matchedPromotionScripts": [
+        "test",
+        "cli",
+        "start"
+      ],
+      "workboard": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-skills-app",
+        "counts": {
+          "total": 9,
+          "active": 7,
+          "backlog": 3,
+          "ready": 4,
+          "inProgress": 0,
+          "review": 0,
+          "blocked": 0,
+          "done": 2
+        },
+        "adapterStatus": "linked",
+        "requiredProof": "Open node workboard in the ship interior and verify task state matches the append-only board projection."
+      },
+      "hull": {
+        "archetype": "Command App Cruiser",
+        "family": "Command App Cruiser",
+        "silhouette": "broad command spine with recessed workspace hangars",
+        "material": "Epic metallic frame / cyan-white",
+        "lighting": "#6bd9ff + #f1d36d state lights",
+        "moduleTags": [
+          "operator-app",
+          "discovered_local_candidate",
+          "prototype_expanded",
+          "medium"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "roomCount": 4,
+      "roomNames": [
+        "Operator Bridge",
+        "Workspace",
+        "Panel Bay",
+        "Comms"
+      ],
+      "strategicReason": "Adds skills/CLI/generation management, useful for converting repo capability into operator controls.",
+      "promotionRationale": [
+        "Adds skills/CLI/generation management, useful for converting repo capability into operator controls.",
+        "Source readiness: partial_source_audit_ready with 7 source evidence rows.",
+        "Promotion scripts detected: test, cli, start.",
+        "Generated buildout profile has 4 rooms and hull archetype Command App Cruiser."
+      ],
+      "requiredPrePromotionGates": [
+        "Generated promotion contract updates runtime/buildable/walkable truth labels.",
+        "Browser route shows buildable card, focus, interior, room/workboard/buildout panels, and phone command acceptance.",
+        "Source behavior proof requirements are attached before source equivalence is claimed.",
+        "Unity presenter plan exists before claiming Unity runtime parity.",
+        "Physical phone evidence remains pending until real-device artifacts are attached."
+      ],
+      "noGoClaims": [
+        "Do not promote this shortlist by itself.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "rank": 8
+    },
+    {
+      "nodeId": "hapa-spaceship-desktop-hijack",
+      "displayName": "hapa-spaceship-desktop-hijack",
+      "rankScore": 96,
+      "scoreComponents": {
+        "releaseLane": 20,
+        "sourceReadiness": 11,
+        "representation": 11,
+        "sourceEvidence": 14,
+        "scripts": 10,
+        "workboard": 10,
+        "buildoutProfile": 13,
+        "strategic": 7
+      },
+      "releaseLane": "prototype_spec_ready_for_promotion_review",
+      "currentParityTier": "functional_prototype_spec",
+      "browserRuntimeStatus": "prototype_spec",
+      "unityRuntimeStatus": "unity_pending",
+      "phoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "physicalPhoneAccepted": false,
+      "fullParityReady": false,
+      "sourceReadiness": "partial_source_audit_ready",
+      "representationStatus": "node_map_candidate",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-spaceship-desktop-hijack",
+      "sourceExists": true,
+      "packageName": "hapa-spaceship-desktop-hijack",
+      "packageScripts": [
+        "start",
+        "dev",
+        "build"
+      ],
+      "matchedPromotionScripts": [
+        "build",
+        "start",
+        "dev"
+      ],
+      "workboard": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-spaceship-desktop-hijack",
+        "counts": {
+          "total": 9,
+          "active": 7,
+          "backlog": 3,
+          "ready": 4,
+          "inProgress": 0,
+          "review": 0,
+          "blocked": 0,
+          "done": 2
+        },
+        "adapterStatus": "linked",
+        "requiredProof": "Open node workboard in the ship interior and verify task state matches the append-only board projection."
+      },
+      "hull": {
+        "archetype": "Scene Carrier",
+        "family": "Scene Runtime Station",
+        "silhouette": "orbital scene ring with camera pylons and simulation docks",
+        "material": "Epic metallic frame / cyan-violet",
+        "lighting": "#40d8ff + #b45cff state lights",
+        "moduleTags": [
+          "game-spatial-runtime",
+          "node_map_candidate",
+          "prototype_expanded",
+          "medium"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "roomCount": 4,
+      "roomNames": [
+        "Hangar",
+        "Bridge",
+        "Interior Lab",
+        "Capture Bay"
+      ],
+      "strategicReason": "General Hapa node with promotion-review lane readiness.",
+      "promotionRationale": [
+        "General Hapa node with promotion-review lane readiness.",
+        "Source readiness: partial_source_audit_ready with 7 source evidence rows.",
+        "Promotion scripts detected: build, start, dev.",
+        "Generated buildout profile has 4 rooms and hull archetype Scene Carrier."
+      ],
+      "requiredPrePromotionGates": [
+        "Generated promotion contract updates runtime/buildable/walkable truth labels.",
+        "Browser route shows buildable card, focus, interior, room/workboard/buildout panels, and phone command acceptance.",
+        "Source behavior proof requirements are attached before source equivalence is claimed.",
+        "Unity presenter plan exists before claiming Unity runtime parity.",
+        "Physical phone evidence remains pending until real-device artifacts are attached."
+      ],
+      "noGoClaims": [
+        "Do not promote this shortlist by itself.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "rank": 9
+    },
+    {
+      "nodeId": "help-fund-hapa-capsule",
+      "displayName": "Help Fund Hapa Capsule",
+      "rankScore": 93,
+      "scoreComponents": {
+        "releaseLane": 20,
+        "sourceReadiness": 11,
+        "representation": 11,
+        "sourceEvidence": 14,
+        "scripts": 7,
+        "workboard": 10,
+        "buildoutProfile": 13,
+        "strategic": 7
+      },
+      "releaseLane": "prototype_spec_ready_for_promotion_review",
+      "currentParityTier": "functional_prototype_spec",
+      "browserRuntimeStatus": "prototype_spec",
+      "unityRuntimeStatus": "unity_pending",
+      "phoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "physicalPhoneAccepted": false,
+      "fullParityReady": false,
+      "sourceReadiness": "partial_source_audit_ready",
+      "representationStatus": "node_map_candidate",
+      "sourcePath": "/Users/calderwong/Desktop/help-fun-d-hapa-plz/capsule",
+      "sourceExists": true,
+      "packageName": "help-fun-d-hapa-plz-capsule",
+      "packageScripts": [
+        "dev",
+        "build",
+        "preview"
+      ],
+      "matchedPromotionScripts": [
+        "build",
+        "dev"
+      ],
+      "workboard": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-help-fund-hapa-capsule",
+        "counts": {
+          "total": 9,
+          "active": 7,
+          "backlog": 3,
+          "ready": 4,
+          "inProgress": 0,
+          "review": 0,
+          "blocked": 0,
+          "done": 2
+        },
+        "adapterStatus": "linked",
+        "requiredProof": "Open node workboard in the ship interior and verify task state matches the append-only board projection."
+      },
+      "hull": {
+        "archetype": "Canon Archive Frigate",
+        "family": "Lore Archive Ark",
+        "silhouette": "vaulted archive ark with canon shelves and memory antennae",
+        "material": "Epic metallic frame / violet-gold",
+        "lighting": "#9a76ff + #f1c96a state lights",
+        "moduleTags": [
+          "archive-lore",
+          "node_map_candidate",
+          "prototype_expanded",
+          "medium"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "roomCount": 4,
+      "roomNames": [
+        "Archive",
+        "Index Hall",
+        "Lore Bridge",
+        "Review Alcove"
+      ],
+      "strategicReason": "General Hapa node with promotion-review lane readiness.",
+      "promotionRationale": [
+        "General Hapa node with promotion-review lane readiness.",
+        "Source readiness: partial_source_audit_ready with 7 source evidence rows.",
+        "Promotion scripts detected: build, dev.",
+        "Generated buildout profile has 4 rooms and hull archetype Canon Archive Frigate."
+      ],
+      "requiredPrePromotionGates": [
+        "Generated promotion contract updates runtime/buildable/walkable truth labels.",
+        "Browser route shows buildable card, focus, interior, room/workboard/buildout panels, and phone command acceptance.",
+        "Source behavior proof requirements are attached before source equivalence is claimed.",
+        "Unity presenter plan exists before claiming Unity runtime parity.",
+        "Physical phone evidence remains pending until real-device artifacts are attached."
+      ],
+      "noGoClaims": [
+        "Do not promote this shortlist by itself.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "rank": 10
+    },
+    {
+      "nodeId": "hapa-video",
+      "displayName": "hapa-video",
+      "rankScore": 92,
+      "scoreComponents": {
+        "releaseLane": 20,
+        "sourceReadiness": 11,
+        "representation": 6,
+        "sourceEvidence": 13,
+        "scripts": 8,
+        "workboard": 10,
+        "buildoutProfile": 13,
+        "strategic": 11
+      },
+      "releaseLane": "prototype_spec_ready_for_promotion_review",
+      "currentParityTier": "functional_prototype_spec",
+      "browserRuntimeStatus": "prototype_spec",
+      "unityRuntimeStatus": "unity_pending",
+      "phoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "physicalPhoneAccepted": false,
+      "fullParityReady": false,
+      "sourceReadiness": "partial_source_audit_ready",
+      "representationStatus": "discovered_local_candidate",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-video",
+      "sourceExists": true,
+      "packageName": "hapa-video-desktop",
+      "packageScripts": [
+        "desktop",
+        "desktop:dev",
+        "check"
+      ],
+      "matchedPromotionScripts": [
+        "check",
+        "desktop"
+      ],
+      "workboard": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-video",
+        "counts": {
+          "total": 9,
+          "active": 7,
+          "backlog": 3,
+          "ready": 4,
+          "inProgress": 0,
+          "review": 0,
+          "blocked": 0,
+          "done": 2
+        },
+        "adapterStatus": "linked",
+        "requiredProof": "Open node workboard in the ship interior and verify task state matches the append-only board projection."
+      },
+      "hull": {
+        "archetype": "Media Fabricator Carrier",
+        "family": "Media Foundry Carrier",
+        "silhouette": "wide carrier hull with render bays, capture crane, and asset magazines",
+        "material": "Epic metallic frame / magenta-cyan",
+        "lighting": "#e849d5 + #41d9ff state lights",
+        "moduleTags": [
+          "media-factory",
+          "discovered_local_candidate",
+          "prototype_expanded",
+          "medium"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "roomCount": 4,
+      "roomNames": [
+        "Render Deck",
+        "Avatar Bay",
+        "Review Theater",
+        "Cargo Bay"
+      ],
+      "strategicReason": "Adds video production surface, but source status is discovered-local rather than source-core.",
+      "promotionRationale": [
+        "Adds video production surface, but source status is discovered-local rather than source-core.",
+        "Source readiness: partial_source_audit_ready with 7 source evidence rows.",
+        "Promotion scripts detected: check, desktop.",
+        "Generated buildout profile has 4 rooms and hull archetype Media Fabricator Carrier."
+      ],
+      "requiredPrePromotionGates": [
+        "Generated promotion contract updates runtime/buildable/walkable truth labels.",
+        "Browser route shows buildable card, focus, interior, room/workboard/buildout panels, and phone command acceptance.",
+        "Source behavior proof requirements are attached before source equivalence is claimed.",
+        "Unity presenter plan exists before claiming Unity runtime parity.",
+        "Physical phone evidence remains pending until real-device artifacts are attached."
+      ],
+      "noGoClaims": [
+        "Do not promote this shortlist by itself.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "rank": 11
+    },
+    {
+      "nodeId": "hapa-llada-node",
+      "displayName": "hapa-llada-node",
+      "rankScore": 88,
+      "scoreComponents": {
+        "releaseLane": 20,
+        "sourceReadiness": 11,
+        "representation": 16,
+        "sourceEvidence": 11,
+        "scripts": 0,
+        "workboard": 10,
+        "buildoutProfile": 13,
+        "strategic": 7
+      },
+      "releaseLane": "prototype_spec_ready_for_promotion_review",
+      "currentParityTier": "functional_prototype_spec",
+      "browserRuntimeStatus": "prototype_spec",
+      "unityRuntimeStatus": "unity_pending",
+      "phoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "physicalPhoneAccepted": false,
+      "fullParityReady": false,
+      "sourceReadiness": "partial_source_audit_ready",
+      "representationStatus": "source_core_candidate",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-llada-node",
+      "sourceExists": true,
+      "packageName": null,
+      "packageScripts": [],
+      "matchedPromotionScripts": [],
+      "workboard": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-llada-node",
+        "counts": {
+          "total": 9,
+          "active": 7,
+          "backlog": 3,
+          "ready": 4,
+          "inProgress": 0,
+          "review": 0,
+          "blocked": 0,
+          "done": 2
+        },
+        "adapterStatus": "linked",
+        "requiredProof": "Open node workboard in the ship interior and verify task state matches the append-only board projection."
+      },
+      "hull": {
+        "archetype": "Media Fabricator Carrier",
+        "family": "Media Foundry Carrier",
+        "silhouette": "wide carrier hull with render bays, capture crane, and asset magazines",
+        "material": "Epic metallic frame / magenta-cyan",
+        "lighting": "#e849d5 + #41d9ff state lights",
+        "moduleTags": [
+          "media-factory",
+          "source_core_candidate",
+          "prototype_expanded",
+          "medium"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "roomCount": 4,
+      "roomNames": [
+        "Render Deck",
+        "Avatar Bay",
+        "Review Theater",
+        "Cargo Bay"
+      ],
+      "strategicReason": "General Hapa node with promotion-review lane readiness.",
+      "promotionRationale": [
+        "General Hapa node with promotion-review lane readiness.",
+        "Source readiness: partial_source_audit_ready with 7 source evidence rows.",
+        "Promotion scripts detected: none detected.",
+        "Generated buildout profile has 4 rooms and hull archetype Media Fabricator Carrier."
+      ],
+      "requiredPrePromotionGates": [
+        "Generated promotion contract updates runtime/buildable/walkable truth labels.",
+        "Browser route shows buildable card, focus, interior, room/workboard/buildout panels, and phone command acceptance.",
+        "Source behavior proof requirements are attached before source equivalence is claimed.",
+        "Unity presenter plan exists before claiming Unity runtime parity.",
+        "Physical phone evidence remains pending until real-device artifacts are attached."
+      ],
+      "noGoClaims": [
+        "Do not promote this shortlist by itself.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "rank": 12
+    },
+    {
+      "nodeId": "hapa-dash",
+      "displayName": "hapa-dash",
+      "rankScore": 86,
+      "scoreComponents": {
+        "releaseLane": 20,
+        "sourceReadiness": 11,
+        "representation": 6,
+        "sourceEvidence": 13,
+        "scripts": 6,
+        "workboard": 10,
+        "buildoutProfile": 13,
+        "strategic": 7
+      },
+      "releaseLane": "prototype_spec_ready_for_promotion_review",
+      "currentParityTier": "functional_prototype_spec",
+      "browserRuntimeStatus": "prototype_spec",
+      "unityRuntimeStatus": "unity_pending",
+      "phoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "physicalPhoneAccepted": false,
+      "fullParityReady": false,
+      "sourceReadiness": "partial_source_audit_ready",
+      "representationStatus": "discovered_local_candidate",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-dash",
+      "sourceExists": true,
+      "packageName": "hapa-dash-desktop",
+      "packageScripts": [
+        "electron",
+        "check"
+      ],
+      "matchedPromotionScripts": [
+        "check"
+      ],
+      "workboard": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-dash",
+        "counts": {
+          "total": 8,
+          "active": 6,
+          "backlog": 3,
+          "ready": 3,
+          "inProgress": 0,
+          "review": 0,
+          "blocked": 0,
+          "done": 2
+        },
+        "adapterStatus": "linked",
+        "requiredProof": "Open node workboard in the ship interior and verify task state matches the append-only board projection."
+      },
+      "hull": {
+        "archetype": "Utility Scout",
+        "family": "Utility Scout",
+        "silhouette": "compact scout body with survey antennae and modular cargo rails",
+        "material": "Epic metallic frame / steel-cyan",
+        "lighting": "#8ba4ad + #39d9ff state lights",
+        "moduleTags": [
+          "utility-discovered-node",
+          "discovered_local_candidate",
+          "prototype_expanded",
+          "medium"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "roomCount": 4,
+      "roomNames": [
+        "Bridge",
+        "Utility Bay",
+        "Cargo Rack",
+        "Review Console"
+      ],
+      "strategicReason": "General Hapa node with promotion-review lane readiness.",
+      "promotionRationale": [
+        "General Hapa node with promotion-review lane readiness.",
+        "Source readiness: partial_source_audit_ready with 7 source evidence rows.",
+        "Promotion scripts detected: check.",
+        "Generated buildout profile has 4 rooms and hull archetype Utility Scout."
+      ],
+      "requiredPrePromotionGates": [
+        "Generated promotion contract updates runtime/buildable/walkable truth labels.",
+        "Browser route shows buildable card, focus, interior, room/workboard/buildout panels, and phone command acceptance.",
+        "Source behavior proof requirements are attached before source equivalence is claimed.",
+        "Unity presenter plan exists before claiming Unity runtime parity.",
+        "Physical phone evidence remains pending until real-device artifacts are attached."
+      ],
+      "noGoClaims": [
+        "Do not promote this shortlist by itself.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "rank": 13
+    },
+    {
+      "nodeId": "cymatica",
+      "displayName": "Cymatica",
+      "rankScore": 83,
+      "scoreComponents": {
+        "releaseLane": 20,
+        "sourceReadiness": 11,
+        "representation": 11,
+        "sourceEvidence": 11,
+        "scripts": 0,
+        "workboard": 10,
+        "buildoutProfile": 13,
+        "strategic": 7
+      },
+      "releaseLane": "prototype_spec_ready_for_promotion_review",
+      "currentParityTier": "functional_prototype_spec",
+      "browserRuntimeStatus": "prototype_spec",
+      "unityRuntimeStatus": "unity_pending",
+      "phoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "physicalPhoneAccepted": false,
+      "fullParityReady": false,
+      "sourceReadiness": "partial_source_audit_ready",
+      "representationStatus": "node_map_candidate",
+      "sourcePath": "/Users/calderwong/Desktop/Project Cymatica_Vision/cymatica",
+      "sourceExists": true,
+      "packageName": null,
+      "packageScripts": [],
+      "matchedPromotionScripts": [],
+      "workboard": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-cymatica",
+        "counts": {
+          "total": 9,
+          "active": 7,
+          "backlog": 3,
+          "ready": 4,
+          "inProgress": 0,
+          "review": 0,
+          "blocked": 0,
+          "done": 2
+        },
+        "adapterStatus": "linked",
+        "requiredProof": "Open node workboard in the ship interior and verify task state matches the append-only board projection."
+      },
+      "hull": {
+        "archetype": "Media Fabricator Carrier",
+        "family": "Media Foundry Carrier",
+        "silhouette": "wide carrier hull with render bays, capture crane, and asset magazines",
+        "material": "Epic metallic frame / magenta-cyan",
+        "lighting": "#e849d5 + #41d9ff state lights",
+        "moduleTags": [
+          "media-factory",
+          "node_map_candidate",
+          "prototype_expanded",
+          "medium"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "roomCount": 4,
+      "roomNames": [
+        "Render Deck",
+        "Avatar Bay",
+        "Review Theater",
+        "Cargo Bay"
+      ],
+      "strategicReason": "General Hapa node with promotion-review lane readiness.",
+      "promotionRationale": [
+        "General Hapa node with promotion-review lane readiness.",
+        "Source readiness: partial_source_audit_ready with 7 source evidence rows.",
+        "Promotion scripts detected: none detected.",
+        "Generated buildout profile has 4 rooms and hull archetype Media Fabricator Carrier."
+      ],
+      "requiredPrePromotionGates": [
+        "Generated promotion contract updates runtime/buildable/walkable truth labels.",
+        "Browser route shows buildable card, focus, interior, room/workboard/buildout panels, and phone command acceptance.",
+        "Source behavior proof requirements are attached before source equivalence is claimed.",
+        "Unity presenter plan exists before claiming Unity runtime parity.",
+        "Physical phone evidence remains pending until real-device artifacts are attached."
+      ],
+      "noGoClaims": [
+        "Do not promote this shortlist by itself.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "rank": 14
+    },
+    {
+      "nodeId": "hapa-living-comic",
+      "displayName": "hapa-living-comic",
+      "rankScore": 83,
+      "scoreComponents": {
+        "releaseLane": 20,
+        "sourceReadiness": 11,
+        "representation": 11,
+        "sourceEvidence": 11,
+        "scripts": 0,
+        "workboard": 10,
+        "buildoutProfile": 13,
+        "strategic": 7
+      },
+      "releaseLane": "prototype_spec_ready_for_promotion_review",
+      "currentParityTier": "functional_prototype_spec",
+      "browserRuntimeStatus": "prototype_spec",
+      "unityRuntimeStatus": "unity_pending",
+      "phoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "physicalPhoneAccepted": false,
+      "fullParityReady": false,
+      "sourceReadiness": "partial_source_audit_ready",
+      "representationStatus": "node_map_candidate",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-living-comic",
+      "sourceExists": true,
+      "packageName": null,
+      "packageScripts": [],
+      "matchedPromotionScripts": [],
+      "workboard": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-living-comic",
+        "counts": {
+          "total": 9,
+          "active": 7,
+          "backlog": 3,
+          "ready": 4,
+          "inProgress": 0,
+          "review": 0,
+          "blocked": 0,
+          "done": 2
+        },
+        "adapterStatus": "linked",
+        "requiredProof": "Open node workboard in the ship interior and verify task state matches the append-only board projection."
+      },
+      "hull": {
+        "archetype": "Command App Cruiser",
+        "family": "Command App Cruiser",
+        "silhouette": "broad command spine with recessed workspace hangars",
+        "material": "Epic metallic frame / cyan-white",
+        "lighting": "#6bd9ff + #f1d36d state lights",
+        "moduleTags": [
+          "operator-app",
+          "node_map_candidate",
+          "prototype_expanded",
+          "medium"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "roomCount": 4,
+      "roomNames": [
+        "Operator Bridge",
+        "Workspace",
+        "Panel Bay",
+        "Comms"
+      ],
+      "strategicReason": "General Hapa node with promotion-review lane readiness.",
+      "promotionRationale": [
+        "General Hapa node with promotion-review lane readiness.",
+        "Source readiness: partial_source_audit_ready with 7 source evidence rows.",
+        "Promotion scripts detected: none detected.",
+        "Generated buildout profile has 4 rooms and hull archetype Command App Cruiser."
+      ],
+      "requiredPrePromotionGates": [
+        "Generated promotion contract updates runtime/buildable/walkable truth labels.",
+        "Browser route shows buildable card, focus, interior, room/workboard/buildout panels, and phone command acceptance.",
+        "Source behavior proof requirements are attached before source equivalence is claimed.",
+        "Unity presenter plan exists before claiming Unity runtime parity.",
+        "Physical phone evidence remains pending until real-device artifacts are attached."
+      ],
+      "noGoClaims": [
+        "Do not promote this shortlist by itself.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "rank": 15
+    },
+    {
+      "nodeId": "hapa-trellis",
+      "displayName": "hapa-trellis",
+      "rankScore": 82,
+      "scoreComponents": {
+        "releaseLane": 20,
+        "sourceReadiness": 11,
+        "representation": 6,
+        "sourceEvidence": 13,
+        "scripts": 2,
+        "workboard": 10,
+        "buildoutProfile": 13,
+        "strategic": 7
+      },
+      "releaseLane": "prototype_spec_ready_for_promotion_review",
+      "currentParityTier": "functional_prototype_spec",
+      "browserRuntimeStatus": "prototype_spec",
+      "unityRuntimeStatus": "unity_pending",
+      "phoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "physicalPhoneAccepted": false,
+      "fullParityReady": false,
+      "sourceReadiness": "partial_source_audit_ready",
+      "representationStatus": "discovered_local_candidate",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-trellis",
+      "sourceExists": true,
+      "packageName": "hapa-trellis-desktop",
+      "packageScripts": [
+        "electron",
+        "desktop"
+      ],
+      "matchedPromotionScripts": [
+        "desktop"
+      ],
+      "workboard": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-trellis",
+        "counts": {
+          "total": 9,
+          "active": 7,
+          "backlog": 3,
+          "ready": 4,
+          "inProgress": 0,
+          "review": 0,
+          "blocked": 0,
+          "done": 2
+        },
+        "adapterStatus": "linked",
+        "requiredProof": "Open node workboard in the ship interior and verify task state matches the append-only board projection."
+      },
+      "hull": {
+        "archetype": "Media Fabricator Carrier",
+        "family": "Media Foundry Carrier",
+        "silhouette": "wide carrier hull with render bays, capture crane, and asset magazines",
+        "material": "Epic metallic frame / magenta-cyan",
+        "lighting": "#e849d5 + #41d9ff state lights",
+        "moduleTags": [
+          "media-factory",
+          "discovered_local_candidate",
+          "prototype_expanded",
+          "medium"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "roomCount": 4,
+      "roomNames": [
+        "Render Deck",
+        "Avatar Bay",
+        "Review Theater",
+        "Cargo Bay"
+      ],
+      "strategicReason": "General Hapa node with promotion-review lane readiness.",
+      "promotionRationale": [
+        "General Hapa node with promotion-review lane readiness.",
+        "Source readiness: partial_source_audit_ready with 7 source evidence rows.",
+        "Promotion scripts detected: desktop.",
+        "Generated buildout profile has 4 rooms and hull archetype Media Fabricator Carrier."
+      ],
+      "requiredPrePromotionGates": [
+        "Generated promotion contract updates runtime/buildable/walkable truth labels.",
+        "Browser route shows buildable card, focus, interior, room/workboard/buildout panels, and phone command acceptance.",
+        "Source behavior proof requirements are attached before source equivalence is claimed.",
+        "Unity presenter plan exists before claiming Unity runtime parity.",
+        "Physical phone evidence remains pending until real-device artifacts are attached."
+      ],
+      "noGoClaims": [
+        "Do not promote this shortlist by itself.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "rank": 16
+    },
+    {
+      "nodeId": "hapa-lito",
+      "displayName": "hapa-lito",
+      "rankScore": 78,
+      "scoreComponents": {
+        "releaseLane": 20,
+        "sourceReadiness": 11,
+        "representation": 6,
+        "sourceEvidence": 11,
+        "scripts": 0,
+        "workboard": 10,
+        "buildoutProfile": 13,
+        "strategic": 7
+      },
+      "releaseLane": "prototype_spec_ready_for_promotion_review",
+      "currentParityTier": "functional_prototype_spec",
+      "browserRuntimeStatus": "prototype_spec",
+      "unityRuntimeStatus": "unity_pending",
+      "phoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "physicalPhoneAccepted": false,
+      "fullParityReady": false,
+      "sourceReadiness": "partial_source_audit_ready",
+      "representationStatus": "discovered_local_candidate",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-lito",
+      "sourceExists": true,
+      "packageName": null,
+      "packageScripts": [],
+      "matchedPromotionScripts": [],
+      "workboard": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-lito",
+        "counts": {
+          "total": 8,
+          "active": 6,
+          "backlog": 3,
+          "ready": 3,
+          "inProgress": 0,
+          "review": 0,
+          "blocked": 0,
+          "done": 2
+        },
+        "adapterStatus": "linked",
+        "requiredProof": "Open node workboard in the ship interior and verify task state matches the append-only board projection."
+      },
+      "hull": {
+        "archetype": "Utility Scout",
+        "family": "Utility Scout",
+        "silhouette": "compact scout body with survey antennae and modular cargo rails",
+        "material": "Epic metallic frame / steel-cyan",
+        "lighting": "#8ba4ad + #39d9ff state lights",
+        "moduleTags": [
+          "utility-discovered-node",
+          "discovered_local_candidate",
+          "prototype_expanded",
+          "medium"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "roomCount": 4,
+      "roomNames": [
+        "Bridge",
+        "Utility Bay",
+        "Cargo Rack",
+        "Review Console"
+      ],
+      "strategicReason": "General Hapa node with promotion-review lane readiness.",
+      "promotionRationale": [
+        "General Hapa node with promotion-review lane readiness.",
+        "Source readiness: partial_source_audit_ready with 7 source evidence rows.",
+        "Promotion scripts detected: none detected.",
+        "Generated buildout profile has 4 rooms and hull archetype Utility Scout."
+      ],
+      "requiredPrePromotionGates": [
+        "Generated promotion contract updates runtime/buildable/walkable truth labels.",
+        "Browser route shows buildable card, focus, interior, room/workboard/buildout panels, and phone command acceptance.",
+        "Source behavior proof requirements are attached before source equivalence is claimed.",
+        "Unity presenter plan exists before claiming Unity runtime parity.",
+        "Physical phone evidence remains pending until real-device artifacts are attached."
+      ],
+      "noGoClaims": [
+        "Do not promote this shortlist by itself.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "rank": 17
+    },
+    {
+      "nodeId": "hapa-avatar-skill-cms",
+      "displayName": "hapa-avatar-skill-cms",
+      "rankScore": 77,
+      "scoreComponents": {
+        "releaseLane": 20,
+        "sourceReadiness": 11,
+        "representation": 6,
+        "sourceEvidence": 10,
+        "scripts": 0,
+        "workboard": 10,
+        "buildoutProfile": 13,
+        "strategic": 7
+      },
+      "releaseLane": "prototype_spec_ready_for_promotion_review",
+      "currentParityTier": "functional_prototype_spec",
+      "browserRuntimeStatus": "prototype_spec",
+      "unityRuntimeStatus": "unity_pending",
+      "phoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "physicalPhoneAccepted": false,
+      "fullParityReady": false,
+      "sourceReadiness": "partial_source_audit_ready",
+      "representationStatus": "discovered_local_candidate",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-avatar-skill-cms",
+      "sourceExists": true,
+      "packageName": null,
+      "packageScripts": [],
+      "matchedPromotionScripts": [],
+      "workboard": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-avatar-skill-cms",
+        "counts": {
+          "total": 9,
+          "active": 7,
+          "backlog": 3,
+          "ready": 4,
+          "inProgress": 0,
+          "review": 0,
+          "blocked": 0,
+          "done": 2
+        },
+        "adapterStatus": "linked",
+        "requiredProof": "Open node workboard in the ship interior and verify task state matches the append-only board projection."
+      },
+      "hull": {
+        "archetype": "Media Fabricator Carrier",
+        "family": "Media Foundry Carrier",
+        "silhouette": "wide carrier hull with render bays, capture crane, and asset magazines",
+        "material": "Rare metallic frame / magenta-cyan",
+        "lighting": "#e849d5 + #41d9ff state lights",
+        "moduleTags": [
+          "media-factory",
+          "discovered_local_candidate",
+          "prototype_expanded",
+          "medium"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "roomCount": 4,
+      "roomNames": [
+        "Render Deck",
+        "Avatar Bay",
+        "Review Theater",
+        "Cargo Bay"
+      ],
+      "strategicReason": "General Hapa node with promotion-review lane readiness.",
+      "promotionRationale": [
+        "General Hapa node with promotion-review lane readiness.",
+        "Source readiness: partial_source_audit_ready with 7 source evidence rows.",
+        "Promotion scripts detected: none detected.",
+        "Generated buildout profile has 4 rooms and hull archetype Media Fabricator Carrier."
+      ],
+      "requiredPrePromotionGates": [
+        "Generated promotion contract updates runtime/buildable/walkable truth labels.",
+        "Browser route shows buildable card, focus, interior, room/workboard/buildout panels, and phone command acceptance.",
+        "Source behavior proof requirements are attached before source equivalence is claimed.",
+        "Unity presenter plan exists before claiming Unity runtime parity.",
+        "Physical phone evidence remains pending until real-device artifacts are attached."
+      ],
+      "noGoClaims": [
+        "Do not promote this shortlist by itself.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "rank": 18
+    },
+    {
+      "nodeId": "hapa-opportunity-node",
+      "displayName": "hapa-opportunity-node",
+      "rankScore": 77,
+      "scoreComponents": {
+        "releaseLane": 20,
+        "sourceReadiness": 11,
+        "representation": 6,
+        "sourceEvidence": 10,
+        "scripts": 0,
+        "workboard": 10,
+        "buildoutProfile": 13,
+        "strategic": 7
+      },
+      "releaseLane": "prototype_spec_ready_for_promotion_review",
+      "currentParityTier": "functional_prototype_spec",
+      "browserRuntimeStatus": "prototype_spec",
+      "unityRuntimeStatus": "unity_pending",
+      "phoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "physicalPhoneAccepted": false,
+      "fullParityReady": false,
+      "sourceReadiness": "partial_source_audit_ready",
+      "representationStatus": "discovered_local_candidate",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-opportunity-node",
+      "sourceExists": true,
+      "packageName": null,
+      "packageScripts": [],
+      "matchedPromotionScripts": [],
+      "workboard": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-opportunity-node",
+        "counts": {
+          "total": 9,
+          "active": 7,
+          "backlog": 3,
+          "ready": 4,
+          "inProgress": 0,
+          "review": 0,
+          "blocked": 0,
+          "done": 2
+        },
+        "adapterStatus": "linked",
+        "requiredProof": "Open node workboard in the ship interior and verify task state matches the append-only board projection."
+      },
+      "hull": {
+        "archetype": "Scene Carrier",
+        "family": "Scene Runtime Station",
+        "silhouette": "orbital scene ring with camera pylons and simulation docks",
+        "material": "Epic metallic frame / cyan-violet",
+        "lighting": "#40d8ff + #b45cff state lights",
+        "moduleTags": [
+          "game-spatial-runtime",
+          "discovered_local_candidate",
+          "prototype_expanded",
+          "medium"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "roomCount": 4,
+      "roomNames": [
+        "Hangar",
+        "Bridge",
+        "Interior Lab",
+        "Capture Bay"
+      ],
+      "strategicReason": "General Hapa node with promotion-review lane readiness.",
+      "promotionRationale": [
+        "General Hapa node with promotion-review lane readiness.",
+        "Source readiness: partial_source_audit_ready with 7 source evidence rows.",
+        "Promotion scripts detected: none detected.",
+        "Generated buildout profile has 4 rooms and hull archetype Scene Carrier."
+      ],
+      "requiredPrePromotionGates": [
+        "Generated promotion contract updates runtime/buildable/walkable truth labels.",
+        "Browser route shows buildable card, focus, interior, room/workboard/buildout panels, and phone command acceptance.",
+        "Source behavior proof requirements are attached before source equivalence is claimed.",
+        "Unity presenter plan exists before claiming Unity runtime parity.",
+        "Physical phone evidence remains pending until real-device artifacts are attached."
+      ],
+      "noGoClaims": [
+        "Do not promote this shortlist by itself.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "rank": 19
+    }
+  ],
+  "nextContractRequirements": [
+    "Create a Wave 2 promotion contract before changing any runtime/buildable/walkable state.",
+    "Regenerate cards, truth labels, buildout profiles, parity contract, phone acceptance pack, content capture route, and release matrix if promotion is approved.",
+    "Add browser smoke routes for each selected node.",
+    "Keep Unity presenter parity as acceptance_pending until Unity proof lands.",
+    "Keep physical phone acceptance pending until real-device artifacts are attached."
+  ],
+  "safety": {
+    "shortlistOnly": true,
+    "runtimeStateChanged": false,
+    "browserPromotionApplied": false,
+    "unityRuntimeVerified": false,
+    "sourceBehaviorEquivalenceClaimed": false,
+    "physicalPhoneAcceptanceClaimed": false,
+    "fullParityClaimed": false,
+    "prefabWrites": false,
+    "persistentSceneWrites": false,
+    "generatedAssetPromotion": false,
+    "canonPromotion": false
+  },
+  "validationFailures": []
+}

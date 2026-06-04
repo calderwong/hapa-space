@@ -1,0 +1,321 @@
+{
+  "schemaVersion": "0.1.0",
+  "generatedAt": "2026-06-03T20:00:25.209Z",
+  "taskId": "phase13-promotion-wave-2-apply",
+  "truthStatus": "wave2_runtime_promotion_applied_downstream_regeneration_required",
+  "source": {
+    "contract": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase13_promotion_wave2_contract.json",
+    "promotionPilots": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase12_runtime_promotion_pilots.json",
+    "inputHashes": {
+      "contract": "6727ab2bb2fb7a113bac9da309cb1baa329c91a7a33b1035384760a7e150fd18",
+      "previousPromotionPilots": "50ffb0f79ad62d897b347d8dd7458d43c7bdce7a7ddd6bbf87535622f5a7c2a7",
+      "appliedPromotionPilots": "89e37e9554a279af6f5edf11b58c2736ce02e7c621230f85bcfe35fb6bb9ac9e"
+    }
+  },
+  "summary": {
+    "previousPilotCount": 4,
+    "selectedWave2Count": 5,
+    "addedPilotCount": 5,
+    "pilotCount": 9,
+    "projectedRuntimeShipCount": 19,
+    "projectedPrototypeShipCount": 33,
+    "unityRuntimeVerifiedCount": 0,
+    "sourceBehaviorEquivalenceVerifiedCount": 0,
+    "physicalPhoneAcceptedCount": 0,
+    "fullParityVerifiedCount": 0,
+    "promotionApplied": true,
+    "downstreamRegenerationRequired": true,
+    "prefabWrites": false,
+    "persistentSceneWrites": false,
+    "readyForReviewGate": true
+  },
+  "addedPilots": [
+    {
+      "nodeId": "hapa-song-registry",
+      "displayName": "hapa-song-registry",
+      "promotionStage": "browser_runtime_walkable_pilot",
+      "promotionWave": 2,
+      "promotionAppliedFrom": "phase13_promotion_wave2_contract.json",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "rarity": "Epic",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "sourceBehaviorEquivalenceVerified": false,
+      "physicalPhoneAccepted": false,
+      "fullParityVerified": false,
+      "canonPromoted": false,
+      "generatedAssetPromoted": false,
+      "frame": {
+        "border": "pilot-runtime-gold",
+        "glow": "walkable-cyan",
+        "buildable": true
+      },
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity"
+      ],
+      "evidence": [
+        "Wave 2 shortlist rank 1 with score 121.",
+        "Current release lane: prototype_spec_ready_for_promotion_review.",
+        "Generated buildout hull: Agent Registry Tender with 4 rooms.",
+        "Card deck state before promotion: core-candidate / rarity Epic.",
+        "Source path: /Users/calderwong/Desktop/hapa-song-registry.",
+        "Phase 13 Wave 2 apply promoted this node into browser/runtime walkable pilot state.",
+        "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+      ],
+      "noGoClaims": [
+        "Do not claim Unity prefab/runtime parity for this Wave 2 pilot yet.",
+        "Do not claim original/reference source behavior equivalence for this Wave 2 pilot yet.",
+        "Do not claim physical phone acceptance for this Wave 2 pilot yet.",
+        "Do not claim full all-node parity from this Wave 2 pilot.",
+        "Do not claim canon or generated asset promotion from this Wave 2 pilot."
+      ]
+    },
+    {
+      "nodeId": "hapa-wiki-viewer",
+      "displayName": "hapa-wiki-viewer",
+      "promotionStage": "browser_runtime_walkable_pilot",
+      "promotionWave": 2,
+      "promotionAppliedFrom": "phase13_promotion_wave2_contract.json",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "rarity": "Legendary",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "sourceBehaviorEquivalenceVerified": false,
+      "physicalPhoneAccepted": false,
+      "fullParityVerified": false,
+      "canonPromoted": false,
+      "generatedAssetPromoted": false,
+      "frame": {
+        "border": "pilot-runtime-gold",
+        "glow": "walkable-cyan",
+        "buildable": true
+      },
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity"
+      ],
+      "evidence": [
+        "Wave 2 shortlist rank 2 with score 116.",
+        "Current release lane: prototype_spec_ready_for_promotion_review.",
+        "Generated buildout hull: Quest Relay Carrier with 4 rooms.",
+        "Card deck state before promotion: core-candidate / rarity Legendary.",
+        "Source path: /Users/calderwong/Desktop/hapa-wiki-viewer.",
+        "Phase 13 Wave 2 apply promoted this node into browser/runtime walkable pilot state.",
+        "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+      ],
+      "noGoClaims": [
+        "Do not claim Unity prefab/runtime parity for this Wave 2 pilot yet.",
+        "Do not claim original/reference source behavior equivalence for this Wave 2 pilot yet.",
+        "Do not claim physical phone acceptance for this Wave 2 pilot yet.",
+        "Do not claim full all-node parity from this Wave 2 pilot.",
+        "Do not claim canon or generated asset promotion from this Wave 2 pilot."
+      ]
+    },
+    {
+      "nodeId": "hapa-cultivation-suite",
+      "displayName": "hapa-cultivation-suite",
+      "promotionStage": "browser_runtime_walkable_pilot",
+      "promotionWave": 2,
+      "promotionAppliedFrom": "phase13_promotion_wave2_contract.json",
+      "representationStatus": "node_map_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "rarity": "Epic",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "sourceBehaviorEquivalenceVerified": false,
+      "physicalPhoneAccepted": false,
+      "fullParityVerified": false,
+      "canonPromoted": false,
+      "generatedAssetPromoted": false,
+      "frame": {
+        "border": "pilot-runtime-gold",
+        "glow": "walkable-cyan",
+        "buildable": true
+      },
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity"
+      ],
+      "evidence": [
+        "Wave 2 shortlist rank 3 with score 115.",
+        "Current release lane: prototype_spec_ready_for_promotion_review.",
+        "Generated buildout hull: Card Foundry Cruiser with 4 rooms.",
+        "Card deck state before promotion: prototype / rarity Epic.",
+        "Source path: /Users/calderwong/Desktop/pulse-node-proto-dev/hapa-cultivation-suite.",
+        "Phase 13 Wave 2 apply promoted this node into browser/runtime walkable pilot state.",
+        "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+      ],
+      "noGoClaims": [
+        "Do not claim Unity prefab/runtime parity for this Wave 2 pilot yet.",
+        "Do not claim original/reference source behavior equivalence for this Wave 2 pilot yet.",
+        "Do not claim physical phone acceptance for this Wave 2 pilot yet.",
+        "Do not claim full all-node parity from this Wave 2 pilot.",
+        "Do not claim canon or generated asset promotion from this Wave 2 pilot."
+      ]
+    },
+    {
+      "nodeId": "hapa-agent-registry-node",
+      "displayName": "hapa-agent-registry-node",
+      "promotionStage": "browser_runtime_walkable_pilot",
+      "promotionWave": 2,
+      "promotionAppliedFrom": "phase13_promotion_wave2_contract.json",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "rarity": "Epic",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "sourceBehaviorEquivalenceVerified": false,
+      "physicalPhoneAccepted": false,
+      "fullParityVerified": false,
+      "canonPromoted": false,
+      "generatedAssetPromoted": false,
+      "frame": {
+        "border": "pilot-runtime-gold",
+        "glow": "walkable-cyan",
+        "buildable": true
+      },
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity"
+      ],
+      "evidence": [
+        "Wave 2 shortlist rank 4 with score 113.",
+        "Current release lane: prototype_spec_ready_for_promotion_review.",
+        "Generated buildout hull: Agent Registry Tender with 4 rooms.",
+        "Card deck state before promotion: core-candidate / rarity Epic.",
+        "Source path: /Users/calderwong/Desktop/hapa-agent-registry-node.",
+        "Phase 13 Wave 2 apply promoted this node into browser/runtime walkable pilot state.",
+        "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+      ],
+      "noGoClaims": [
+        "Do not claim Unity prefab/runtime parity for this Wave 2 pilot yet.",
+        "Do not claim original/reference source behavior equivalence for this Wave 2 pilot yet.",
+        "Do not claim physical phone acceptance for this Wave 2 pilot yet.",
+        "Do not claim full all-node parity from this Wave 2 pilot.",
+        "Do not claim canon or generated asset promotion from this Wave 2 pilot."
+      ]
+    },
+    {
+      "nodeId": "qwen-creative-writer-agent",
+      "displayName": "QwenCreativeWriterAgent",
+      "promotionStage": "browser_runtime_walkable_pilot",
+      "promotionWave": 2,
+      "promotionAppliedFrom": "phase13_promotion_wave2_contract.json",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "rarity": "Legendary",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "sourceBehaviorEquivalenceVerified": false,
+      "physicalPhoneAccepted": false,
+      "fullParityVerified": false,
+      "canonPromoted": false,
+      "generatedAssetPromoted": false,
+      "frame": {
+        "border": "pilot-runtime-gold",
+        "glow": "walkable-cyan",
+        "buildable": true
+      },
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity"
+      ],
+      "evidence": [
+        "Wave 2 shortlist rank 5 with score 112.",
+        "Current release lane: prototype_spec_ready_for_promotion_review.",
+        "Generated buildout hull: Quest Relay Carrier with 4 rooms.",
+        "Card deck state before promotion: core-candidate / rarity Legendary.",
+        "Source path: /Users/calderwong/Documents/Codex/2026-05-27/you-are-an-expert-hapa-protocol-4.",
+        "Phase 13 Wave 2 apply promoted this node into browser/runtime walkable pilot state.",
+        "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+      ],
+      "noGoClaims": [
+        "Do not claim Unity prefab/runtime parity for this Wave 2 pilot yet.",
+        "Do not claim original/reference source behavior equivalence for this Wave 2 pilot yet.",
+        "Do not claim physical phone acceptance for this Wave 2 pilot yet.",
+        "Do not claim full all-node parity from this Wave 2 pilot.",
+        "Do not claim canon or generated asset promotion from this Wave 2 pilot."
+      ]
+    }
+  ],
+  "downstreamRegenerationPlan": [
+    {
+      "step": 1,
+      "action": "Apply selectedPilots additively to phase12_runtime_promotion_pilots.json in a separate promotion-apply slice.",
+      "expectedEffect": "Pilot count becomes 9; no Wave 1 pilots are removed."
+    },
+    {
+      "step": 2,
+      "action": "Regenerate Phase 10 card deck and truth labels.",
+      "expectedEffect": "Wave 2 cards become runtime-pilot/buildable/walkable in generated browser truth only."
+    },
+    {
+      "step": 3,
+      "action": "Regenerate Phase 11 buildout profiles and Phase 12 parity/release/phone/content contracts.",
+      "expectedEffect": "Browser operator-demo ready count projects from 14 to 19 while Unity/source/physical/full parity remain gated."
+    },
+    {
+      "step": 4,
+      "action": "Regenerate Phase 13 Unity browser-pilot presenter plan after browser promotion is applied.",
+      "expectedEffect": "New browser pilots receive Unity presenter-plan rows, still acceptance_pending until Unity batch proof lands."
+    },
+    {
+      "step": 5,
+      "action": "Run browser, board, datahub, and Unity presenter smoke checks before moving apply work to review.",
+      "expectedEffect": "Evidence links can support promotion without overclaiming final parity."
+    }
+  ],
+  "noGoClaims": [
+    "Do not treat this contract as applied promotion.",
+    "Do not claim all Hapa nodes are fully functional ships.",
+    "Do not claim Unity runtime parity for Wave 2 nodes.",
+    "Do not claim original/reference source behavior equivalence.",
+    "Do not claim physical phone acceptance.",
+    "Do not claim full parity, canon promotion, generated asset promotion, prefab writes, or persistent Unity scene writes."
+  ],
+  "safety": {
+    "promotionApplied": true,
+    "browserPromotionApplied": true,
+    "runtimeStateChanged": true,
+    "downstreamRegenerationRequired": true,
+    "unityRuntimeVerified": false,
+    "sourceBehaviorEquivalenceClaimed": false,
+    "physicalPhoneAcceptanceClaimed": false,
+    "fullParityClaimed": false,
+    "prefabWrites": false,
+    "persistentSceneWrites": false,
+    "generatedAssetPromotion": false,
+    "canonPromotion": false,
+    "secretsAccessed": false,
+    "paidExternalActions": false
+  },
+  "validationFailures": []
+}

@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Phase 13 Hapa Drama Unity Acceptance Plan",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "taskId",
+    "nodeId",
+    "summary",
+    "acceptanceGates",
+    "verifierRequirements",
+    "noGoClaims"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "string"
+    },
+    "generatedAt": {
+      "type": "string"
+    },
+    "phase": {
+      "type": "string"
+    },
+    "taskId": {
+      "type": "string"
+    },
+    "truthStatus": {
+      "type": "string"
+    },
+    "nodeId": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "projectScout": {
+      "type": "object"
+    },
+    "architecture": {
+      "type": "object"
+    },
+    "sceneObjectContract": {
+      "type": "array"
+    },
+    "acceptanceGates": {
+      "type": "array"
+    },
+    "verifierRequirements": {
+      "type": "array"
+    },
+    "rollbackNotes": {
+      "type": "array"
+    },
+    "noGoClaims": {
+      "type": "array"
+    },
+    "sourceEvidence": {
+      "type": "object"
+    },
+    "contractHash": {
+      "type": "string"
+    }
+  }
+}

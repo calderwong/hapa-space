@@ -1,0 +1,2022 @@
+{
+  "schemaVersion": "0.1.0",
+  "generatedAt": "2026-06-03T19:54:28.979Z",
+  "phase": "Phase 13 / Parity Promotion Wave 2 Contract",
+  "taskId": "phase13-promotion-wave-2-contract",
+  "truthStatus": "promotion_contract_preview_no_runtime_state_change",
+  "source": {
+    "shortlist": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase13_promotion_wave2_shortlist.json",
+    "promotionPilots": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase12_runtime_promotion_pilots.json",
+    "releaseMatrix": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase12_parity_release_matrix.json",
+    "buildoutProfiles": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase11_node_buildout_profiles.json",
+    "sourceAudit": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase12_source_behavior_adapter_audit.json",
+    "cardDeck": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase10_expanded_node_card_deck.json",
+    "inputHashes": {
+      "shortlist": "54e040ebe3c51a02db610a5f1d556c4aefe3f7f0df985aaab1cb908d35b4686e",
+      "promotionPilots": "50ffb0f79ad62d897b347d8dd7458d43c7bdce7a7ddd6bbf87535622f5a7c2a7",
+      "releaseMatrix": "7d7be9400dae0d4de5e00586248ec61ea1c571640d427b650249cf3714559aa1",
+      "buildoutProfiles": "2216565f5e89f78b5ae0f3fb3dbf8b4199baffdd15caa06ce674a64ab09079bd",
+      "sourceAudit": "bf9dc55beb97a29c0c846939a5d1c722c226419897ef970c19e230429f62bf37",
+      "cardDeck": "2e09c5314be992976bfea8658bedfa76d82ac68312bce54d1eae06646fc42d91"
+    }
+  },
+  "summary": {
+    "currentPilotCount": 4,
+    "selectedWave2Count": 5,
+    "projectedPilotCount": 9,
+    "selectedWave2NodeIds": [
+      "hapa-song-registry",
+      "hapa-wiki-viewer",
+      "hapa-cultivation-suite",
+      "hapa-agent-registry-node",
+      "qwen-creative-writer-agent"
+    ],
+    "currentOperatorDemoReadyCount": 14,
+    "projectedOperatorDemoReadyCount": 19,
+    "currentRuntimeShipCount": 14,
+    "projectedRuntimeShipCount": 19,
+    "currentPrototypeShipCount": 38,
+    "projectedPrototypeShipCount": 33,
+    "currentUnityRuntimeSeedCount": 10,
+    "projectedUnityRuntimeSeedCount": 10,
+    "projectedUnityAcceptancePendingCount": 9,
+    "sourceBehaviorEquivalenceVerifiedCount": 0,
+    "physicalPhoneAcceptedCount": 0,
+    "fullParityClaims": 0,
+    "promotionApplied": false,
+    "runtimeStateChanged": false,
+    "prefabWrites": false,
+    "persistentSceneWrites": false,
+    "generatedAssetPromotion": false,
+    "canonPromotion": false,
+    "contractHash": "1b5c6514f9655f2d2afe1b83bac197ec2988545f30f492ec3440ddf0d9867e73",
+    "readyForReviewGate": true
+  },
+  "existingPilots": [
+    {
+      "nodeId": "hapa-drama",
+      "displayName": "hapa-drama",
+      "promotionStage": "browser_runtime_walkable_pilot",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "rarity": "Epic",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "fullParityVerified": false,
+      "frame": {
+        "border": "pilot-runtime-gold",
+        "glow": "walkable-cyan",
+        "buildable": true
+      },
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity"
+      ],
+      "evidence": [
+        "verified local source path /Users/calderwong/Desktop/hapa-drama",
+        "Quest Keeper board linked at http://127.0.0.1:5181/?project=hapa-app-hapa-drama",
+        "Phase 11 generated rooms, panels, sockets, crew, and duties exist",
+        "Phase 12 human-authorized pilot for first non-core walkable browser runtime lane"
+      ],
+      "noGoClaims": [
+        "Do not claim Unity prefab/runtime parity for this pilot yet.",
+        "Do not claim original/reference behavior parity for this pilot yet.",
+        "Do not claim physical phone acceptance for this pilot yet.",
+        "Do not claim full all-node parity from this pilot.",
+        "Do not claim canon or generated asset promotion from this pilot."
+      ],
+      "selectionState": "already_applied_wave1_browser_pilot"
+    },
+    {
+      "nodeId": "hapa",
+      "displayName": "hapa",
+      "promotionStage": "browser_runtime_walkable_pilot",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "rarity": "Legendary",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "fullParityVerified": false,
+      "frame": {
+        "border": "pilot-runtime-gold",
+        "glow": "walkable-cyan",
+        "buildable": true
+      },
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity"
+      ],
+      "evidence": [
+        "verified local source path /Users/calderwong/Desktop/hapa",
+        "Quest Keeper board linked at http://127.0.0.1:5181/?project=hapa-app-hapa",
+        "Phase 11 generated Bridge, Dispatch, Review Gate, and Comms rooms exist",
+        "Phase 13 promotion wave 1 selected this node as ecosystem command/reference root"
+      ],
+      "noGoClaims": [
+        "Do not claim Unity prefab/runtime parity for this pilot yet.",
+        "Do not claim original/reference behavior parity for this pilot yet.",
+        "Do not claim physical phone acceptance for this pilot yet.",
+        "Do not claim full all-node parity from this pilot.",
+        "Do not claim canon or generated asset promotion from this pilot."
+      ],
+      "selectionState": "already_applied_wave1_browser_pilot"
+    },
+    {
+      "nodeId": "hapa-overwatch-kanban",
+      "displayName": "hapa-overwatch-kanban",
+      "promotionStage": "browser_runtime_walkable_pilot",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "rarity": "Legendary",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "fullParityVerified": false,
+      "frame": {
+        "border": "pilot-runtime-gold",
+        "glow": "walkable-cyan",
+        "buildable": true
+      },
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity"
+      ],
+      "evidence": [
+        "verified local source path /Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-overwatch-kanban",
+        "Quest Keeper board linked at http://127.0.0.1:5181/?project=hapa-app-hapa-overwatch-kanban",
+        "Phase 11 generated Bridge, Dispatch, Review Gate, and Comms rooms exist",
+        "Phase 13 promotion wave 1 selected this node as append-only coordination and telemetry ship"
+      ],
+      "noGoClaims": [
+        "Do not claim Unity prefab/runtime parity for this pilot yet.",
+        "Do not claim original/reference behavior parity for this pilot yet.",
+        "Do not claim physical phone acceptance for this pilot yet.",
+        "Do not claim full all-node parity from this pilot.",
+        "Do not claim canon or generated asset promotion from this pilot."
+      ],
+      "selectionState": "already_applied_wave1_browser_pilot"
+    },
+    {
+      "nodeId": "hapa-quest-keeper",
+      "displayName": "hapa-quest-keeper",
+      "promotionStage": "browser_runtime_walkable_pilot",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "rarity": "Epic",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "fullParityVerified": false,
+      "frame": {
+        "border": "pilot-runtime-gold",
+        "glow": "walkable-cyan",
+        "buildable": true
+      },
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity"
+      ],
+      "evidence": [
+        "verified local source path /Users/calderwong/Desktop/hapa-quest-keeper",
+        "Quest Keeper board linked at http://127.0.0.1:5181/?project=hapa-quest-keeper",
+        "Phase 11 generated Bridge, Dispatch, Review Gate, and Comms rooms exist",
+        "Phase 13 promotion wave 1 selected this node as quest/board audit and task surface ship"
+      ],
+      "noGoClaims": [
+        "Do not claim Unity prefab/runtime parity for this pilot yet.",
+        "Do not claim original/reference behavior parity for this pilot yet.",
+        "Do not claim physical phone acceptance for this pilot yet.",
+        "Do not claim full all-node parity from this pilot.",
+        "Do not claim canon or generated asset promotion from this pilot."
+      ],
+      "selectionState": "already_applied_wave1_browser_pilot"
+    }
+  ],
+  "selectedPilots": [
+    {
+      "nodeId": "hapa-song-registry",
+      "displayName": "hapa-song-registry",
+      "selectionRank": 1,
+      "selectionScore": 121,
+      "selectionState": "contract_ready_not_applied",
+      "currentReleaseLane": "prototype_spec_ready_for_promotion_review",
+      "wouldBecomeReleaseLane": "operator_demo_browser_pilot",
+      "currentParityTier": "functional_prototype_spec",
+      "wouldBecomeCurrentParityTier": "browser_walkable_pilot",
+      "currentBrowserRuntimeStatus": "prototype_spec",
+      "wouldBecomeBrowserRuntimeStatus": "browser_runtime_pilot",
+      "currentUnityRuntimeStatus": "unity_pending",
+      "wouldBecomeUnityRuntimeStatus": "acceptance_pending",
+      "currentPhoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "wouldBecomePhoneAcceptanceStatus": "agent_local_acceptance_ready",
+      "promotionStage": "browser_runtime_walkable_pilot",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardId": "hapa-ship-card-hapa-song-registry",
+      "cardStateBefore": "core-candidate",
+      "cardStateAfter": "runtime-pilot",
+      "rarity": "Epic",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "sourceBehaviorEquivalenceVerified": false,
+      "physicalPhoneAccepted": false,
+      "fullParityVerified": false,
+      "canonPromoted": false,
+      "generatedAssetPromoted": false,
+      "sourcePath": "/Users/calderwong/Desktop/hapa-song-registry",
+      "sourceExists": true,
+      "packageName": "hapa-song-registry",
+      "packageScripts": [
+        "test",
+        "start",
+        "ingest",
+        "verify",
+        "check",
+        "analyze-lyrics",
+        "audio:telemetry",
+        "audio:telemetry:enqueue"
+      ],
+      "workboard": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-song-registry",
+        "counts": {
+          "total": 9,
+          "active": 7,
+          "backlog": 3,
+          "ready": 4,
+          "inProgress": 0,
+          "review": 0,
+          "blocked": 0,
+          "done": 2
+        },
+        "adapterStatus": "linked",
+        "requiredProof": "Open node workboard in the ship interior and verify task state matches the append-only board projection."
+      },
+      "hull": {
+        "archetype": "Agent Registry Tender",
+        "family": "Agent Registry Tender",
+        "silhouette": "tall service tender with docking collars and roster beacons",
+        "material": "Epic metallic frame / cyan-green",
+        "lighting": "#36e1ff + #54f6a5 state lights",
+        "moduleTags": [
+          "agent-dispatch",
+          "source_core_candidate",
+          "prototype_expanded",
+          "medium"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "rooms": [
+        {
+          "id": "hapa-song-registry-crew-registry",
+          "name": "Crew Registry",
+          "function": "primary command surface for hapa-song-registry",
+          "panel": "Crew Registry Crew Dispatch Panel",
+          "socket": "crew-registry-hapa-song-registry-card-socket",
+          "duty": "dispatch crew: Crew Registry"
+        },
+        {
+          "id": "hapa-song-registry-dispatch-bay",
+          "name": "Dispatch Bay",
+          "function": "source and telemetry workspace for hapa-song-registry",
+          "panel": "Dispatch Bay Crew Dispatch Panel",
+          "socket": "dispatch-bay-hapa-song-registry-card-socket",
+          "duty": "dispatch crew: Dispatch Bay"
+        },
+        {
+          "id": "hapa-song-registry-protocol-console",
+          "name": "Protocol Console",
+          "function": "review and promotion station for hapa-song-registry",
+          "panel": "Protocol Console Crew Dispatch Panel",
+          "socket": "protocol-console-hapa-song-registry-card-socket",
+          "duty": "dispatch crew: Protocol Console"
+        },
+        {
+          "id": "hapa-song-registry-recruitment",
+          "name": "Recruitment",
+          "function": "support module for hapa-song-registry",
+          "panel": "Recruitment Crew Dispatch Panel",
+          "socket": "recruitment-hapa-song-registry-card-socket",
+          "duty": "dispatch crew: Recruitment"
+        }
+      ],
+      "roomNames": [
+        "Crew Registry",
+        "Dispatch Bay",
+        "Protocol Console",
+        "Recruitment"
+      ],
+      "stats": {
+        "energy": 10,
+        "armor": 5,
+        "crewCapacity": 6,
+        "dutyPressure": 3,
+        "complexity": 10
+      },
+      "frameAfter": {
+        "border": "pilot-runtime-gold",
+        "glow": "walkable-cyan",
+        "buildable": true
+      },
+      "visibleBadgesAfter": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity"
+      ],
+      "promotionRationale": [
+        "Adds media/audio registry operations, timing analysis, and ordnance-like content output to the fleet.",
+        "Source readiness: partial_source_audit_ready with 7 source evidence rows.",
+        "Promotion scripts detected: test, check, verify, start.",
+        "Generated buildout profile has 4 rooms and hull archetype Agent Registry Tender."
+      ],
+      "requiredPreApplyGates": [
+        "Apply step must update phase12_runtime_promotion_pilots.json additively rather than replacing Wave 1 pilots.",
+        "Regenerate Phase 10 card deck, truth labels, Phase 11 profiles, Phase 12 parity contract, phone pack, release matrix, content capture route, and Unity presenter plan after applying.",
+        "Browser route must show buildable card, focus mode, interior rooms, workboard panels, and phone local command readiness.",
+        "Unity presenter proof remains acceptance_pending until a Unity batch verifier covers this Wave 2 node.",
+        "Physical phone acceptance remains pending until real-device artifacts are attached."
+      ],
+      "evidence": [
+        "Wave 2 shortlist rank 1 with score 121.",
+        "Current release lane: prototype_spec_ready_for_promotion_review.",
+        "Generated buildout hull: Agent Registry Tender with 4 rooms.",
+        "Card deck state before promotion: core-candidate / rarity Epic.",
+        "Source path: /Users/calderwong/Desktop/hapa-song-registry."
+      ],
+      "noGoClaims": [
+        "Do not claim Unity prefab/runtime parity for this Wave 2 pilot yet.",
+        "Do not claim original/reference source behavior equivalence for this Wave 2 pilot yet.",
+        "Do not claim physical phone acceptance for this Wave 2 pilot yet.",
+        "Do not claim full all-node parity from this Wave 2 pilot.",
+        "Do not claim canon or generated asset promotion from this Wave 2 pilot."
+      ]
+    },
+    {
+      "nodeId": "hapa-wiki-viewer",
+      "displayName": "hapa-wiki-viewer",
+      "selectionRank": 2,
+      "selectionScore": 116,
+      "selectionState": "contract_ready_not_applied",
+      "currentReleaseLane": "prototype_spec_ready_for_promotion_review",
+      "wouldBecomeReleaseLane": "operator_demo_browser_pilot",
+      "currentParityTier": "functional_prototype_spec",
+      "wouldBecomeCurrentParityTier": "browser_walkable_pilot",
+      "currentBrowserRuntimeStatus": "prototype_spec",
+      "wouldBecomeBrowserRuntimeStatus": "browser_runtime_pilot",
+      "currentUnityRuntimeStatus": "unity_pending",
+      "wouldBecomeUnityRuntimeStatus": "acceptance_pending",
+      "currentPhoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "wouldBecomePhoneAcceptanceStatus": "agent_local_acceptance_ready",
+      "promotionStage": "browser_runtime_walkable_pilot",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardId": "hapa-ship-card-hapa-wiki-viewer",
+      "cardStateBefore": "core-candidate",
+      "cardStateAfter": "runtime-pilot",
+      "rarity": "Legendary",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "sourceBehaviorEquivalenceVerified": false,
+      "physicalPhoneAccepted": false,
+      "fullParityVerified": false,
+      "canonPromoted": false,
+      "generatedAssetPromoted": false,
+      "sourcePath": "/Users/calderwong/Desktop/hapa-wiki-viewer",
+      "sourceExists": true,
+      "packageName": "hapa-wiki-viewer",
+      "packageScripts": [
+        "start",
+        "test",
+        "index",
+        "build",
+        "images:plan",
+        "images:generate",
+        "youtube:init",
+        "youtube:import"
+      ],
+      "workboard": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-wiki-viewer",
+        "counts": {
+          "total": 9,
+          "active": 7,
+          "backlog": 3,
+          "ready": 4,
+          "inProgress": 0,
+          "review": 0,
+          "blocked": 0,
+          "done": 2
+        },
+        "adapterStatus": "linked",
+        "requiredProof": "Open node workboard in the ship interior and verify task state matches the append-only board projection."
+      },
+      "hull": {
+        "archetype": "Quest Relay Carrier",
+        "family": "Quest Relay Carrier",
+        "silhouette": "relay carrier with review-gate gantries and task-board bays",
+        "material": "Legendary metallic frame / amber-cyan",
+        "lighting": "#6bd9ff + #f1d36d state lights",
+        "moduleTags": [
+          "coordination-logistics",
+          "source_core_candidate",
+          "prototype_expanded",
+          "medium"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "rooms": [
+        {
+          "id": "hapa-wiki-viewer-bridge",
+          "name": "Bridge",
+          "function": "primary command surface for hapa-wiki-viewer",
+          "panel": "Bridge Work Queue Relay Panel",
+          "socket": "bridge-hapa-wiki-viewer-card-socket",
+          "duty": "triage work: Bridge"
+        },
+        {
+          "id": "hapa-wiki-viewer-dispatch",
+          "name": "Dispatch",
+          "function": "source and telemetry workspace for hapa-wiki-viewer",
+          "panel": "Dispatch Work Queue Relay Panel",
+          "socket": "dispatch-hapa-wiki-viewer-card-socket",
+          "duty": "triage work: Dispatch"
+        },
+        {
+          "id": "hapa-wiki-viewer-review-gate",
+          "name": "Review Gate",
+          "function": "review and promotion station for hapa-wiki-viewer",
+          "panel": "Review Gate Work Queue Relay Panel",
+          "socket": "review-gate-hapa-wiki-viewer-card-socket",
+          "duty": "triage work: Review Gate"
+        },
+        {
+          "id": "hapa-wiki-viewer-comms",
+          "name": "Comms",
+          "function": "support module for hapa-wiki-viewer",
+          "panel": "Comms Work Queue Relay Panel",
+          "socket": "comms-hapa-wiki-viewer-card-socket",
+          "duty": "triage work: Comms"
+        }
+      ],
+      "roomNames": [
+        "Bridge",
+        "Dispatch",
+        "Review Gate",
+        "Comms"
+      ],
+      "stats": {
+        "energy": 10,
+        "armor": 5,
+        "crewCapacity": 6,
+        "dutyPressure": 5,
+        "complexity": 10
+      },
+      "frameAfter": {
+        "border": "pilot-runtime-gold",
+        "glow": "walkable-cyan",
+        "buildable": true
+      },
+      "visibleBadgesAfter": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity"
+      ],
+      "promotionRationale": [
+        "Turns wiki browsing into a live knowledge-viewing room and complements the existing worldbuilding wiki seed ship.",
+        "Source readiness: partial_source_audit_ready with 7 source evidence rows.",
+        "Promotion scripts detected: test, build, start.",
+        "Generated buildout profile has 4 rooms and hull archetype Quest Relay Carrier."
+      ],
+      "requiredPreApplyGates": [
+        "Apply step must update phase12_runtime_promotion_pilots.json additively rather than replacing Wave 1 pilots.",
+        "Regenerate Phase 10 card deck, truth labels, Phase 11 profiles, Phase 12 parity contract, phone pack, release matrix, content capture route, and Unity presenter plan after applying.",
+        "Browser route must show buildable card, focus mode, interior rooms, workboard panels, and phone local command readiness.",
+        "Unity presenter proof remains acceptance_pending until a Unity batch verifier covers this Wave 2 node.",
+        "Physical phone acceptance remains pending until real-device artifacts are attached."
+      ],
+      "evidence": [
+        "Wave 2 shortlist rank 2 with score 116.",
+        "Current release lane: prototype_spec_ready_for_promotion_review.",
+        "Generated buildout hull: Quest Relay Carrier with 4 rooms.",
+        "Card deck state before promotion: core-candidate / rarity Legendary.",
+        "Source path: /Users/calderwong/Desktop/hapa-wiki-viewer."
+      ],
+      "noGoClaims": [
+        "Do not claim Unity prefab/runtime parity for this Wave 2 pilot yet.",
+        "Do not claim original/reference source behavior equivalence for this Wave 2 pilot yet.",
+        "Do not claim physical phone acceptance for this Wave 2 pilot yet.",
+        "Do not claim full all-node parity from this Wave 2 pilot.",
+        "Do not claim canon or generated asset promotion from this Wave 2 pilot."
+      ]
+    },
+    {
+      "nodeId": "hapa-cultivation-suite",
+      "displayName": "hapa-cultivation-suite",
+      "selectionRank": 3,
+      "selectionScore": 115,
+      "selectionState": "contract_ready_not_applied",
+      "currentReleaseLane": "prototype_spec_ready_for_promotion_review",
+      "wouldBecomeReleaseLane": "operator_demo_browser_pilot",
+      "currentParityTier": "functional_prototype_spec",
+      "wouldBecomeCurrentParityTier": "browser_walkable_pilot",
+      "currentBrowserRuntimeStatus": "prototype_spec",
+      "wouldBecomeBrowserRuntimeStatus": "browser_runtime_pilot",
+      "currentUnityRuntimeStatus": "unity_pending",
+      "wouldBecomeUnityRuntimeStatus": "acceptance_pending",
+      "currentPhoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "wouldBecomePhoneAcceptanceStatus": "agent_local_acceptance_ready",
+      "promotionStage": "browser_runtime_walkable_pilot",
+      "representationStatus": "node_map_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardId": "hapa-ship-card-hapa-cultivation-suite",
+      "cardStateBefore": "prototype",
+      "cardStateAfter": "runtime-pilot",
+      "rarity": "Epic",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "sourceBehaviorEquivalenceVerified": false,
+      "physicalPhoneAccepted": false,
+      "fullParityVerified": false,
+      "canonPromoted": false,
+      "generatedAssetPromoted": false,
+      "sourcePath": "/Users/calderwong/Desktop/pulse-node-proto-dev/hapa-cultivation-suite",
+      "sourceExists": true,
+      "packageName": "hapa-cultivation-suite",
+      "packageScripts": [
+        "build",
+        "build:zip",
+        "validate:capsules",
+        "validate",
+        "test",
+        "e2e"
+      ],
+      "workboard": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-cultivation-suite",
+        "counts": {
+          "total": 9,
+          "active": 7,
+          "backlog": 3,
+          "ready": 4,
+          "inProgress": 0,
+          "review": 0,
+          "blocked": 0,
+          "done": 2
+        },
+        "adapterStatus": "linked",
+        "requiredProof": "Open node workboard in the ship interior and verify task state matches the append-only board projection."
+      },
+      "hull": {
+        "archetype": "Card Foundry Cruiser",
+        "family": "Card Foundry Cruiser",
+        "silhouette": "armored foundry deck with card press, vault rails, and index mast",
+        "material": "Epic metallic frame / gold-cyan",
+        "lighting": "#f4d46b + #40d8ff state lights",
+        "moduleTags": [
+          "card-index-forge",
+          "node_map_candidate",
+          "prototype_expanded",
+          "medium"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "rooms": [
+        {
+          "id": "hapa-cultivation-suite-card-forge",
+          "name": "Card Forge",
+          "function": "primary command surface for hapa-cultivation-suite",
+          "panel": "Card Forge Card Forge Panel",
+          "socket": "card-forge-hapa-cultivation-suite-card-socket",
+          "duty": "forge card: Card Forge"
+        },
+        {
+          "id": "hapa-cultivation-suite-index-core",
+          "name": "Index Core",
+          "function": "source and telemetry workspace for hapa-cultivation-suite",
+          "panel": "Index Core Card Forge Panel",
+          "socket": "index-core-hapa-cultivation-suite-card-socket",
+          "duty": "forge card: Index Core"
+        },
+        {
+          "id": "hapa-cultivation-suite-evaluation-lab",
+          "name": "Evaluation Lab",
+          "function": "review and promotion station for hapa-cultivation-suite",
+          "panel": "Evaluation Lab Card Forge Panel",
+          "socket": "evaluation-lab-hapa-cultivation-suite-card-socket",
+          "duty": "forge card: Evaluation Lab"
+        },
+        {
+          "id": "hapa-cultivation-suite-vault",
+          "name": "Vault",
+          "function": "support module for hapa-cultivation-suite",
+          "panel": "Vault Card Forge Panel",
+          "socket": "vault-hapa-cultivation-suite-card-socket",
+          "duty": "forge card: Vault"
+        }
+      ],
+      "roomNames": [
+        "Card Forge",
+        "Index Core",
+        "Evaluation Lab",
+        "Vault"
+      ],
+      "stats": {
+        "energy": 10,
+        "armor": 5,
+        "crewCapacity": 6,
+        "dutyPressure": 6,
+        "complexity": 10
+      },
+      "frameAfter": {
+        "border": "pilot-runtime-gold",
+        "glow": "walkable-cyan",
+        "buildable": true
+      },
+      "visibleBadgesAfter": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity"
+      ],
+      "promotionRationale": [
+        "Adds capsule/growth/workflow mechanics with build, validation, test, and e2e scripts.",
+        "Source readiness: partial_source_audit_ready with 7 source evidence rows.",
+        "Promotion scripts detected: test, e2e, build, validate.",
+        "Generated buildout profile has 4 rooms and hull archetype Card Foundry Cruiser."
+      ],
+      "requiredPreApplyGates": [
+        "Apply step must update phase12_runtime_promotion_pilots.json additively rather than replacing Wave 1 pilots.",
+        "Regenerate Phase 10 card deck, truth labels, Phase 11 profiles, Phase 12 parity contract, phone pack, release matrix, content capture route, and Unity presenter plan after applying.",
+        "Browser route must show buildable card, focus mode, interior rooms, workboard panels, and phone local command readiness.",
+        "Unity presenter proof remains acceptance_pending until a Unity batch verifier covers this Wave 2 node.",
+        "Physical phone acceptance remains pending until real-device artifacts are attached."
+      ],
+      "evidence": [
+        "Wave 2 shortlist rank 3 with score 115.",
+        "Current release lane: prototype_spec_ready_for_promotion_review.",
+        "Generated buildout hull: Card Foundry Cruiser with 4 rooms.",
+        "Card deck state before promotion: prototype / rarity Epic.",
+        "Source path: /Users/calderwong/Desktop/pulse-node-proto-dev/hapa-cultivation-suite."
+      ],
+      "noGoClaims": [
+        "Do not claim Unity prefab/runtime parity for this Wave 2 pilot yet.",
+        "Do not claim original/reference source behavior equivalence for this Wave 2 pilot yet.",
+        "Do not claim physical phone acceptance for this Wave 2 pilot yet.",
+        "Do not claim full all-node parity from this Wave 2 pilot.",
+        "Do not claim canon or generated asset promotion from this Wave 2 pilot."
+      ]
+    },
+    {
+      "nodeId": "hapa-agent-registry-node",
+      "displayName": "hapa-agent-registry-node",
+      "selectionRank": 4,
+      "selectionScore": 113,
+      "selectionState": "contract_ready_not_applied",
+      "currentReleaseLane": "prototype_spec_ready_for_promotion_review",
+      "wouldBecomeReleaseLane": "operator_demo_browser_pilot",
+      "currentParityTier": "functional_prototype_spec",
+      "wouldBecomeCurrentParityTier": "browser_walkable_pilot",
+      "currentBrowserRuntimeStatus": "prototype_spec",
+      "wouldBecomeBrowserRuntimeStatus": "browser_runtime_pilot",
+      "currentUnityRuntimeStatus": "unity_pending",
+      "wouldBecomeUnityRuntimeStatus": "acceptance_pending",
+      "currentPhoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "wouldBecomePhoneAcceptanceStatus": "agent_local_acceptance_ready",
+      "promotionStage": "browser_runtime_walkable_pilot",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardId": "hapa-ship-card-hapa-agent-registry-node",
+      "cardStateBefore": "core-candidate",
+      "cardStateAfter": "runtime-pilot",
+      "rarity": "Epic",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "sourceBehaviorEquivalenceVerified": false,
+      "physicalPhoneAccepted": false,
+      "fullParityVerified": false,
+      "canonPromoted": false,
+      "generatedAssetPromoted": false,
+      "sourcePath": "/Users/calderwong/Desktop/hapa-agent-registry-node",
+      "sourceExists": true,
+      "packageName": "hapa-agent-registry-node",
+      "packageScripts": [
+        "start",
+        "test"
+      ],
+      "workboard": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-agent-registry-node",
+        "counts": {
+          "total": 9,
+          "active": 7,
+          "backlog": 3,
+          "ready": 4,
+          "inProgress": 0,
+          "review": 0,
+          "blocked": 0,
+          "done": 2
+        },
+        "adapterStatus": "linked",
+        "requiredProof": "Open node workboard in the ship interior and verify task state matches the append-only board projection."
+      },
+      "hull": {
+        "archetype": "Agent Registry Tender",
+        "family": "Agent Registry Tender",
+        "silhouette": "tall service tender with docking collars and roster beacons",
+        "material": "Epic metallic frame / cyan-green",
+        "lighting": "#36e1ff + #54f6a5 state lights",
+        "moduleTags": [
+          "agent-dispatch",
+          "source_core_candidate",
+          "prototype_expanded",
+          "medium"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "rooms": [
+        {
+          "id": "hapa-agent-registry-node-crew-registry",
+          "name": "Crew Registry",
+          "function": "primary command surface for hapa-agent-registry-node",
+          "panel": "Crew Registry Crew Dispatch Panel",
+          "socket": "crew-registry-hapa-agent-registry-node-card-socket",
+          "duty": "dispatch crew: Crew Registry"
+        },
+        {
+          "id": "hapa-agent-registry-node-dispatch-bay",
+          "name": "Dispatch Bay",
+          "function": "source and telemetry workspace for hapa-agent-registry-node",
+          "panel": "Dispatch Bay Crew Dispatch Panel",
+          "socket": "dispatch-bay-hapa-agent-registry-node-card-socket",
+          "duty": "dispatch crew: Dispatch Bay"
+        },
+        {
+          "id": "hapa-agent-registry-node-protocol-console",
+          "name": "Protocol Console",
+          "function": "review and promotion station for hapa-agent-registry-node",
+          "panel": "Protocol Console Crew Dispatch Panel",
+          "socket": "protocol-console-hapa-agent-registry-node-card-socket",
+          "duty": "dispatch crew: Protocol Console"
+        },
+        {
+          "id": "hapa-agent-registry-node-recruitment",
+          "name": "Recruitment",
+          "function": "support module for hapa-agent-registry-node",
+          "panel": "Recruitment Crew Dispatch Panel",
+          "socket": "recruitment-hapa-agent-registry-node-card-socket",
+          "duty": "dispatch crew: Recruitment"
+        }
+      ],
+      "roomNames": [
+        "Crew Registry",
+        "Dispatch Bay",
+        "Protocol Console",
+        "Recruitment"
+      ],
+      "stats": {
+        "energy": 10,
+        "armor": 5,
+        "crewCapacity": 6,
+        "dutyPressure": 4,
+        "complexity": 10
+      },
+      "frameAfter": {
+        "border": "pilot-runtime-gold",
+        "glow": "walkable-cyan",
+        "buildable": true
+      },
+      "visibleBadgesAfter": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity"
+      ],
+      "promotionRationale": [
+        "Turns agent/avatar/crew identity into an inspectable ship system, directly serving crewed node operations.",
+        "Source readiness: partial_source_audit_ready with 7 source evidence rows.",
+        "Promotion scripts detected: test, start.",
+        "Generated buildout profile has 4 rooms and hull archetype Agent Registry Tender."
+      ],
+      "requiredPreApplyGates": [
+        "Apply step must update phase12_runtime_promotion_pilots.json additively rather than replacing Wave 1 pilots.",
+        "Regenerate Phase 10 card deck, truth labels, Phase 11 profiles, Phase 12 parity contract, phone pack, release matrix, content capture route, and Unity presenter plan after applying.",
+        "Browser route must show buildable card, focus mode, interior rooms, workboard panels, and phone local command readiness.",
+        "Unity presenter proof remains acceptance_pending until a Unity batch verifier covers this Wave 2 node.",
+        "Physical phone acceptance remains pending until real-device artifacts are attached."
+      ],
+      "evidence": [
+        "Wave 2 shortlist rank 4 with score 113.",
+        "Current release lane: prototype_spec_ready_for_promotion_review.",
+        "Generated buildout hull: Agent Registry Tender with 4 rooms.",
+        "Card deck state before promotion: core-candidate / rarity Epic.",
+        "Source path: /Users/calderwong/Desktop/hapa-agent-registry-node."
+      ],
+      "noGoClaims": [
+        "Do not claim Unity prefab/runtime parity for this Wave 2 pilot yet.",
+        "Do not claim original/reference source behavior equivalence for this Wave 2 pilot yet.",
+        "Do not claim physical phone acceptance for this Wave 2 pilot yet.",
+        "Do not claim full all-node parity from this Wave 2 pilot.",
+        "Do not claim canon or generated asset promotion from this Wave 2 pilot."
+      ]
+    },
+    {
+      "nodeId": "qwen-creative-writer-agent",
+      "displayName": "QwenCreativeWriterAgent",
+      "selectionRank": 5,
+      "selectionScore": 112,
+      "selectionState": "contract_ready_not_applied",
+      "currentReleaseLane": "prototype_spec_ready_for_promotion_review",
+      "wouldBecomeReleaseLane": "operator_demo_browser_pilot",
+      "currentParityTier": "functional_prototype_spec",
+      "wouldBecomeCurrentParityTier": "browser_walkable_pilot",
+      "currentBrowserRuntimeStatus": "prototype_spec",
+      "wouldBecomeBrowserRuntimeStatus": "browser_runtime_pilot",
+      "currentUnityRuntimeStatus": "unity_pending",
+      "wouldBecomeUnityRuntimeStatus": "acceptance_pending",
+      "currentPhoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "wouldBecomePhoneAcceptanceStatus": "agent_local_acceptance_ready",
+      "promotionStage": "browser_runtime_walkable_pilot",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardId": "hapa-ship-card-qwen-creative-writer-agent",
+      "cardStateBefore": "core-candidate",
+      "cardStateAfter": "runtime-pilot",
+      "rarity": "Legendary",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "sourceBehaviorEquivalenceVerified": false,
+      "physicalPhoneAccepted": false,
+      "fullParityVerified": false,
+      "canonPromoted": false,
+      "generatedAssetPromoted": false,
+      "sourcePath": "/Users/calderwong/Documents/Codex/2026-05-27/you-are-an-expert-hapa-protocol-4",
+      "sourceExists": true,
+      "packageName": "qwen-creative-writer-agent",
+      "packageScripts": [
+        "build",
+        "check",
+        "cli",
+        "desktop",
+        "desktop:mock",
+        "desktop:smoke",
+        "dev",
+        "hapa:mine:smoke"
+      ],
+      "workboard": {
+        "boardUrl": "http://127.0.0.1:5181/?project=qwen-creative-writer-agent",
+        "counts": {
+          "total": 12,
+          "active": 3,
+          "backlog": 2,
+          "ready": 1,
+          "inProgress": 0,
+          "review": 0,
+          "blocked": 0,
+          "done": 9
+        },
+        "adapterStatus": "linked",
+        "requiredProof": "Open node workboard in the ship interior and verify task state matches the append-only board projection."
+      },
+      "hull": {
+        "archetype": "Quest Relay Carrier",
+        "family": "Quest Relay Carrier",
+        "silhouette": "relay carrier with review-gate gantries and task-board bays",
+        "material": "Legendary metallic frame / amber-cyan",
+        "lighting": "#6bd9ff + #f1d36d state lights",
+        "moduleTags": [
+          "coordination-logistics",
+          "source_core_candidate",
+          "prototype_expanded",
+          "low"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "rooms": [
+        {
+          "id": "qwen-creative-writer-agent-bridge",
+          "name": "Bridge",
+          "function": "primary command surface for QwenCreativeWriterAgent",
+          "panel": "Bridge Work Queue Relay Panel",
+          "socket": "bridge-qwen-creative-writer-agent-card-socket",
+          "duty": "triage work: Bridge"
+        },
+        {
+          "id": "qwen-creative-writer-agent-dispatch",
+          "name": "Dispatch",
+          "function": "source and telemetry workspace for QwenCreativeWriterAgent",
+          "panel": "Dispatch Work Queue Relay Panel",
+          "socket": "dispatch-qwen-creative-writer-agent-card-socket",
+          "duty": "triage work: Dispatch"
+        },
+        {
+          "id": "qwen-creative-writer-agent-review-gate",
+          "name": "Review Gate",
+          "function": "review and promotion station for QwenCreativeWriterAgent",
+          "panel": "Review Gate Work Queue Relay Panel",
+          "socket": "review-gate-qwen-creative-writer-agent-card-socket",
+          "duty": "triage work: Review Gate"
+        },
+        {
+          "id": "qwen-creative-writer-agent-comms",
+          "name": "Comms",
+          "function": "support module for QwenCreativeWriterAgent",
+          "panel": "Comms Work Queue Relay Panel",
+          "socket": "comms-qwen-creative-writer-agent-card-socket",
+          "duty": "triage work: Comms"
+        }
+      ],
+      "roomNames": [
+        "Bridge",
+        "Dispatch",
+        "Review Gate",
+        "Comms"
+      ],
+      "stats": {
+        "energy": 10,
+        "armor": 5,
+        "crewCapacity": 5,
+        "dutyPressure": 5,
+        "complexity": 10
+      },
+      "frameAfter": {
+        "border": "pilot-runtime-gold",
+        "glow": "walkable-cyan",
+        "buildable": true
+      },
+      "visibleBadgesAfter": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity"
+      ],
+      "promotionRationale": [
+        "Adds an AI writing/roleplay/data-mining agent ship that is useful for lore and media generation demos.",
+        "Source readiness: partial_source_audit_ready with 7 source evidence rows.",
+        "Promotion scripts detected: check, build, cli, dev, desktop.",
+        "Generated buildout profile has 4 rooms and hull archetype Quest Relay Carrier."
+      ],
+      "requiredPreApplyGates": [
+        "Apply step must update phase12_runtime_promotion_pilots.json additively rather than replacing Wave 1 pilots.",
+        "Regenerate Phase 10 card deck, truth labels, Phase 11 profiles, Phase 12 parity contract, phone pack, release matrix, content capture route, and Unity presenter plan after applying.",
+        "Browser route must show buildable card, focus mode, interior rooms, workboard panels, and phone local command readiness.",
+        "Unity presenter proof remains acceptance_pending until a Unity batch verifier covers this Wave 2 node.",
+        "Physical phone acceptance remains pending until real-device artifacts are attached."
+      ],
+      "evidence": [
+        "Wave 2 shortlist rank 5 with score 112.",
+        "Current release lane: prototype_spec_ready_for_promotion_review.",
+        "Generated buildout hull: Quest Relay Carrier with 4 rooms.",
+        "Card deck state before promotion: core-candidate / rarity Legendary.",
+        "Source path: /Users/calderwong/Documents/Codex/2026-05-27/you-are-an-expert-hapa-protocol-4."
+      ],
+      "noGoClaims": [
+        "Do not claim Unity prefab/runtime parity for this Wave 2 pilot yet.",
+        "Do not claim original/reference source behavior equivalence for this Wave 2 pilot yet.",
+        "Do not claim physical phone acceptance for this Wave 2 pilot yet.",
+        "Do not claim full all-node parity from this Wave 2 pilot.",
+        "Do not claim canon or generated asset promotion from this Wave 2 pilot."
+      ]
+    }
+  ],
+  "projectedPilots": [
+    {
+      "nodeId": "hapa-drama",
+      "displayName": "hapa-drama",
+      "promotionStage": "browser_runtime_walkable_pilot",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "rarity": "Epic",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "fullParityVerified": false,
+      "frame": {
+        "border": "pilot-runtime-gold",
+        "glow": "walkable-cyan",
+        "buildable": true
+      },
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity"
+      ],
+      "evidence": [
+        "verified local source path /Users/calderwong/Desktop/hapa-drama",
+        "Quest Keeper board linked at http://127.0.0.1:5181/?project=hapa-app-hapa-drama",
+        "Phase 11 generated rooms, panels, sockets, crew, and duties exist",
+        "Phase 12 human-authorized pilot for first non-core walkable browser runtime lane"
+      ],
+      "noGoClaims": [
+        "Do not claim Unity prefab/runtime parity for this pilot yet.",
+        "Do not claim original/reference behavior parity for this pilot yet.",
+        "Do not claim physical phone acceptance for this pilot yet.",
+        "Do not claim full all-node parity from this pilot.",
+        "Do not claim canon or generated asset promotion from this pilot."
+      ],
+      "selectionState": "already_applied_wave1_browser_pilot"
+    },
+    {
+      "nodeId": "hapa",
+      "displayName": "hapa",
+      "promotionStage": "browser_runtime_walkable_pilot",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "rarity": "Legendary",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "fullParityVerified": false,
+      "frame": {
+        "border": "pilot-runtime-gold",
+        "glow": "walkable-cyan",
+        "buildable": true
+      },
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity"
+      ],
+      "evidence": [
+        "verified local source path /Users/calderwong/Desktop/hapa",
+        "Quest Keeper board linked at http://127.0.0.1:5181/?project=hapa-app-hapa",
+        "Phase 11 generated Bridge, Dispatch, Review Gate, and Comms rooms exist",
+        "Phase 13 promotion wave 1 selected this node as ecosystem command/reference root"
+      ],
+      "noGoClaims": [
+        "Do not claim Unity prefab/runtime parity for this pilot yet.",
+        "Do not claim original/reference behavior parity for this pilot yet.",
+        "Do not claim physical phone acceptance for this pilot yet.",
+        "Do not claim full all-node parity from this pilot.",
+        "Do not claim canon or generated asset promotion from this pilot."
+      ],
+      "selectionState": "already_applied_wave1_browser_pilot"
+    },
+    {
+      "nodeId": "hapa-overwatch-kanban",
+      "displayName": "hapa-overwatch-kanban",
+      "promotionStage": "browser_runtime_walkable_pilot",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "rarity": "Legendary",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "fullParityVerified": false,
+      "frame": {
+        "border": "pilot-runtime-gold",
+        "glow": "walkable-cyan",
+        "buildable": true
+      },
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity"
+      ],
+      "evidence": [
+        "verified local source path /Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-overwatch-kanban",
+        "Quest Keeper board linked at http://127.0.0.1:5181/?project=hapa-app-hapa-overwatch-kanban",
+        "Phase 11 generated Bridge, Dispatch, Review Gate, and Comms rooms exist",
+        "Phase 13 promotion wave 1 selected this node as append-only coordination and telemetry ship"
+      ],
+      "noGoClaims": [
+        "Do not claim Unity prefab/runtime parity for this pilot yet.",
+        "Do not claim original/reference behavior parity for this pilot yet.",
+        "Do not claim physical phone acceptance for this pilot yet.",
+        "Do not claim full all-node parity from this pilot.",
+        "Do not claim canon or generated asset promotion from this pilot."
+      ],
+      "selectionState": "already_applied_wave1_browser_pilot"
+    },
+    {
+      "nodeId": "hapa-quest-keeper",
+      "displayName": "hapa-quest-keeper",
+      "promotionStage": "browser_runtime_walkable_pilot",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "rarity": "Epic",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "fullParityVerified": false,
+      "frame": {
+        "border": "pilot-runtime-gold",
+        "glow": "walkable-cyan",
+        "buildable": true
+      },
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity"
+      ],
+      "evidence": [
+        "verified local source path /Users/calderwong/Desktop/hapa-quest-keeper",
+        "Quest Keeper board linked at http://127.0.0.1:5181/?project=hapa-quest-keeper",
+        "Phase 11 generated Bridge, Dispatch, Review Gate, and Comms rooms exist",
+        "Phase 13 promotion wave 1 selected this node as quest/board audit and task surface ship"
+      ],
+      "noGoClaims": [
+        "Do not claim Unity prefab/runtime parity for this pilot yet.",
+        "Do not claim original/reference behavior parity for this pilot yet.",
+        "Do not claim physical phone acceptance for this pilot yet.",
+        "Do not claim full all-node parity from this pilot.",
+        "Do not claim canon or generated asset promotion from this pilot."
+      ],
+      "selectionState": "already_applied_wave1_browser_pilot"
+    },
+    {
+      "nodeId": "hapa-song-registry",
+      "displayName": "hapa-song-registry",
+      "selectionRank": 1,
+      "selectionScore": 121,
+      "selectionState": "contract_ready_not_applied",
+      "currentReleaseLane": "prototype_spec_ready_for_promotion_review",
+      "wouldBecomeReleaseLane": "operator_demo_browser_pilot",
+      "currentParityTier": "functional_prototype_spec",
+      "wouldBecomeCurrentParityTier": "browser_walkable_pilot",
+      "currentBrowserRuntimeStatus": "prototype_spec",
+      "wouldBecomeBrowserRuntimeStatus": "browser_runtime_pilot",
+      "currentUnityRuntimeStatus": "unity_pending",
+      "wouldBecomeUnityRuntimeStatus": "acceptance_pending",
+      "currentPhoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "wouldBecomePhoneAcceptanceStatus": "agent_local_acceptance_ready",
+      "promotionStage": "browser_runtime_walkable_pilot",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardId": "hapa-ship-card-hapa-song-registry",
+      "cardStateBefore": "core-candidate",
+      "cardStateAfter": "runtime-pilot",
+      "rarity": "Epic",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "sourceBehaviorEquivalenceVerified": false,
+      "physicalPhoneAccepted": false,
+      "fullParityVerified": false,
+      "canonPromoted": false,
+      "generatedAssetPromoted": false,
+      "sourcePath": "/Users/calderwong/Desktop/hapa-song-registry",
+      "sourceExists": true,
+      "packageName": "hapa-song-registry",
+      "packageScripts": [
+        "test",
+        "start",
+        "ingest",
+        "verify",
+        "check",
+        "analyze-lyrics",
+        "audio:telemetry",
+        "audio:telemetry:enqueue"
+      ],
+      "workboard": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-song-registry",
+        "counts": {
+          "total": 9,
+          "active": 7,
+          "backlog": 3,
+          "ready": 4,
+          "inProgress": 0,
+          "review": 0,
+          "blocked": 0,
+          "done": 2
+        },
+        "adapterStatus": "linked",
+        "requiredProof": "Open node workboard in the ship interior and verify task state matches the append-only board projection."
+      },
+      "hull": {
+        "archetype": "Agent Registry Tender",
+        "family": "Agent Registry Tender",
+        "silhouette": "tall service tender with docking collars and roster beacons",
+        "material": "Epic metallic frame / cyan-green",
+        "lighting": "#36e1ff + #54f6a5 state lights",
+        "moduleTags": [
+          "agent-dispatch",
+          "source_core_candidate",
+          "prototype_expanded",
+          "medium"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "rooms": [
+        {
+          "id": "hapa-song-registry-crew-registry",
+          "name": "Crew Registry",
+          "function": "primary command surface for hapa-song-registry",
+          "panel": "Crew Registry Crew Dispatch Panel",
+          "socket": "crew-registry-hapa-song-registry-card-socket",
+          "duty": "dispatch crew: Crew Registry"
+        },
+        {
+          "id": "hapa-song-registry-dispatch-bay",
+          "name": "Dispatch Bay",
+          "function": "source and telemetry workspace for hapa-song-registry",
+          "panel": "Dispatch Bay Crew Dispatch Panel",
+          "socket": "dispatch-bay-hapa-song-registry-card-socket",
+          "duty": "dispatch crew: Dispatch Bay"
+        },
+        {
+          "id": "hapa-song-registry-protocol-console",
+          "name": "Protocol Console",
+          "function": "review and promotion station for hapa-song-registry",
+          "panel": "Protocol Console Crew Dispatch Panel",
+          "socket": "protocol-console-hapa-song-registry-card-socket",
+          "duty": "dispatch crew: Protocol Console"
+        },
+        {
+          "id": "hapa-song-registry-recruitment",
+          "name": "Recruitment",
+          "function": "support module for hapa-song-registry",
+          "panel": "Recruitment Crew Dispatch Panel",
+          "socket": "recruitment-hapa-song-registry-card-socket",
+          "duty": "dispatch crew: Recruitment"
+        }
+      ],
+      "roomNames": [
+        "Crew Registry",
+        "Dispatch Bay",
+        "Protocol Console",
+        "Recruitment"
+      ],
+      "stats": {
+        "energy": 10,
+        "armor": 5,
+        "crewCapacity": 6,
+        "dutyPressure": 3,
+        "complexity": 10
+      },
+      "frameAfter": {
+        "border": "pilot-runtime-gold",
+        "glow": "walkable-cyan",
+        "buildable": true
+      },
+      "visibleBadgesAfter": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity"
+      ],
+      "promotionRationale": [
+        "Adds media/audio registry operations, timing analysis, and ordnance-like content output to the fleet.",
+        "Source readiness: partial_source_audit_ready with 7 source evidence rows.",
+        "Promotion scripts detected: test, check, verify, start.",
+        "Generated buildout profile has 4 rooms and hull archetype Agent Registry Tender."
+      ],
+      "requiredPreApplyGates": [
+        "Apply step must update phase12_runtime_promotion_pilots.json additively rather than replacing Wave 1 pilots.",
+        "Regenerate Phase 10 card deck, truth labels, Phase 11 profiles, Phase 12 parity contract, phone pack, release matrix, content capture route, and Unity presenter plan after applying.",
+        "Browser route must show buildable card, focus mode, interior rooms, workboard panels, and phone local command readiness.",
+        "Unity presenter proof remains acceptance_pending until a Unity batch verifier covers this Wave 2 node.",
+        "Physical phone acceptance remains pending until real-device artifacts are attached."
+      ],
+      "evidence": [
+        "Wave 2 shortlist rank 1 with score 121.",
+        "Current release lane: prototype_spec_ready_for_promotion_review.",
+        "Generated buildout hull: Agent Registry Tender with 4 rooms.",
+        "Card deck state before promotion: core-candidate / rarity Epic.",
+        "Source path: /Users/calderwong/Desktop/hapa-song-registry."
+      ],
+      "noGoClaims": [
+        "Do not claim Unity prefab/runtime parity for this Wave 2 pilot yet.",
+        "Do not claim original/reference source behavior equivalence for this Wave 2 pilot yet.",
+        "Do not claim physical phone acceptance for this Wave 2 pilot yet.",
+        "Do not claim full all-node parity from this Wave 2 pilot.",
+        "Do not claim canon or generated asset promotion from this Wave 2 pilot."
+      ]
+    },
+    {
+      "nodeId": "hapa-wiki-viewer",
+      "displayName": "hapa-wiki-viewer",
+      "selectionRank": 2,
+      "selectionScore": 116,
+      "selectionState": "contract_ready_not_applied",
+      "currentReleaseLane": "prototype_spec_ready_for_promotion_review",
+      "wouldBecomeReleaseLane": "operator_demo_browser_pilot",
+      "currentParityTier": "functional_prototype_spec",
+      "wouldBecomeCurrentParityTier": "browser_walkable_pilot",
+      "currentBrowserRuntimeStatus": "prototype_spec",
+      "wouldBecomeBrowserRuntimeStatus": "browser_runtime_pilot",
+      "currentUnityRuntimeStatus": "unity_pending",
+      "wouldBecomeUnityRuntimeStatus": "acceptance_pending",
+      "currentPhoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "wouldBecomePhoneAcceptanceStatus": "agent_local_acceptance_ready",
+      "promotionStage": "browser_runtime_walkable_pilot",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardId": "hapa-ship-card-hapa-wiki-viewer",
+      "cardStateBefore": "core-candidate",
+      "cardStateAfter": "runtime-pilot",
+      "rarity": "Legendary",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "sourceBehaviorEquivalenceVerified": false,
+      "physicalPhoneAccepted": false,
+      "fullParityVerified": false,
+      "canonPromoted": false,
+      "generatedAssetPromoted": false,
+      "sourcePath": "/Users/calderwong/Desktop/hapa-wiki-viewer",
+      "sourceExists": true,
+      "packageName": "hapa-wiki-viewer",
+      "packageScripts": [
+        "start",
+        "test",
+        "index",
+        "build",
+        "images:plan",
+        "images:generate",
+        "youtube:init",
+        "youtube:import"
+      ],
+      "workboard": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-wiki-viewer",
+        "counts": {
+          "total": 9,
+          "active": 7,
+          "backlog": 3,
+          "ready": 4,
+          "inProgress": 0,
+          "review": 0,
+          "blocked": 0,
+          "done": 2
+        },
+        "adapterStatus": "linked",
+        "requiredProof": "Open node workboard in the ship interior and verify task state matches the append-only board projection."
+      },
+      "hull": {
+        "archetype": "Quest Relay Carrier",
+        "family": "Quest Relay Carrier",
+        "silhouette": "relay carrier with review-gate gantries and task-board bays",
+        "material": "Legendary metallic frame / amber-cyan",
+        "lighting": "#6bd9ff + #f1d36d state lights",
+        "moduleTags": [
+          "coordination-logistics",
+          "source_core_candidate",
+          "prototype_expanded",
+          "medium"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "rooms": [
+        {
+          "id": "hapa-wiki-viewer-bridge",
+          "name": "Bridge",
+          "function": "primary command surface for hapa-wiki-viewer",
+          "panel": "Bridge Work Queue Relay Panel",
+          "socket": "bridge-hapa-wiki-viewer-card-socket",
+          "duty": "triage work: Bridge"
+        },
+        {
+          "id": "hapa-wiki-viewer-dispatch",
+          "name": "Dispatch",
+          "function": "source and telemetry workspace for hapa-wiki-viewer",
+          "panel": "Dispatch Work Queue Relay Panel",
+          "socket": "dispatch-hapa-wiki-viewer-card-socket",
+          "duty": "triage work: Dispatch"
+        },
+        {
+          "id": "hapa-wiki-viewer-review-gate",
+          "name": "Review Gate",
+          "function": "review and promotion station for hapa-wiki-viewer",
+          "panel": "Review Gate Work Queue Relay Panel",
+          "socket": "review-gate-hapa-wiki-viewer-card-socket",
+          "duty": "triage work: Review Gate"
+        },
+        {
+          "id": "hapa-wiki-viewer-comms",
+          "name": "Comms",
+          "function": "support module for hapa-wiki-viewer",
+          "panel": "Comms Work Queue Relay Panel",
+          "socket": "comms-hapa-wiki-viewer-card-socket",
+          "duty": "triage work: Comms"
+        }
+      ],
+      "roomNames": [
+        "Bridge",
+        "Dispatch",
+        "Review Gate",
+        "Comms"
+      ],
+      "stats": {
+        "energy": 10,
+        "armor": 5,
+        "crewCapacity": 6,
+        "dutyPressure": 5,
+        "complexity": 10
+      },
+      "frameAfter": {
+        "border": "pilot-runtime-gold",
+        "glow": "walkable-cyan",
+        "buildable": true
+      },
+      "visibleBadgesAfter": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity"
+      ],
+      "promotionRationale": [
+        "Turns wiki browsing into a live knowledge-viewing room and complements the existing worldbuilding wiki seed ship.",
+        "Source readiness: partial_source_audit_ready with 7 source evidence rows.",
+        "Promotion scripts detected: test, build, start.",
+        "Generated buildout profile has 4 rooms and hull archetype Quest Relay Carrier."
+      ],
+      "requiredPreApplyGates": [
+        "Apply step must update phase12_runtime_promotion_pilots.json additively rather than replacing Wave 1 pilots.",
+        "Regenerate Phase 10 card deck, truth labels, Phase 11 profiles, Phase 12 parity contract, phone pack, release matrix, content capture route, and Unity presenter plan after applying.",
+        "Browser route must show buildable card, focus mode, interior rooms, workboard panels, and phone local command readiness.",
+        "Unity presenter proof remains acceptance_pending until a Unity batch verifier covers this Wave 2 node.",
+        "Physical phone acceptance remains pending until real-device artifacts are attached."
+      ],
+      "evidence": [
+        "Wave 2 shortlist rank 2 with score 116.",
+        "Current release lane: prototype_spec_ready_for_promotion_review.",
+        "Generated buildout hull: Quest Relay Carrier with 4 rooms.",
+        "Card deck state before promotion: core-candidate / rarity Legendary.",
+        "Source path: /Users/calderwong/Desktop/hapa-wiki-viewer."
+      ],
+      "noGoClaims": [
+        "Do not claim Unity prefab/runtime parity for this Wave 2 pilot yet.",
+        "Do not claim original/reference source behavior equivalence for this Wave 2 pilot yet.",
+        "Do not claim physical phone acceptance for this Wave 2 pilot yet.",
+        "Do not claim full all-node parity from this Wave 2 pilot.",
+        "Do not claim canon or generated asset promotion from this Wave 2 pilot."
+      ]
+    },
+    {
+      "nodeId": "hapa-cultivation-suite",
+      "displayName": "hapa-cultivation-suite",
+      "selectionRank": 3,
+      "selectionScore": 115,
+      "selectionState": "contract_ready_not_applied",
+      "currentReleaseLane": "prototype_spec_ready_for_promotion_review",
+      "wouldBecomeReleaseLane": "operator_demo_browser_pilot",
+      "currentParityTier": "functional_prototype_spec",
+      "wouldBecomeCurrentParityTier": "browser_walkable_pilot",
+      "currentBrowserRuntimeStatus": "prototype_spec",
+      "wouldBecomeBrowserRuntimeStatus": "browser_runtime_pilot",
+      "currentUnityRuntimeStatus": "unity_pending",
+      "wouldBecomeUnityRuntimeStatus": "acceptance_pending",
+      "currentPhoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "wouldBecomePhoneAcceptanceStatus": "agent_local_acceptance_ready",
+      "promotionStage": "browser_runtime_walkable_pilot",
+      "representationStatus": "node_map_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardId": "hapa-ship-card-hapa-cultivation-suite",
+      "cardStateBefore": "prototype",
+      "cardStateAfter": "runtime-pilot",
+      "rarity": "Epic",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "sourceBehaviorEquivalenceVerified": false,
+      "physicalPhoneAccepted": false,
+      "fullParityVerified": false,
+      "canonPromoted": false,
+      "generatedAssetPromoted": false,
+      "sourcePath": "/Users/calderwong/Desktop/pulse-node-proto-dev/hapa-cultivation-suite",
+      "sourceExists": true,
+      "packageName": "hapa-cultivation-suite",
+      "packageScripts": [
+        "build",
+        "build:zip",
+        "validate:capsules",
+        "validate",
+        "test",
+        "e2e"
+      ],
+      "workboard": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-cultivation-suite",
+        "counts": {
+          "total": 9,
+          "active": 7,
+          "backlog": 3,
+          "ready": 4,
+          "inProgress": 0,
+          "review": 0,
+          "blocked": 0,
+          "done": 2
+        },
+        "adapterStatus": "linked",
+        "requiredProof": "Open node workboard in the ship interior and verify task state matches the append-only board projection."
+      },
+      "hull": {
+        "archetype": "Card Foundry Cruiser",
+        "family": "Card Foundry Cruiser",
+        "silhouette": "armored foundry deck with card press, vault rails, and index mast",
+        "material": "Epic metallic frame / gold-cyan",
+        "lighting": "#f4d46b + #40d8ff state lights",
+        "moduleTags": [
+          "card-index-forge",
+          "node_map_candidate",
+          "prototype_expanded",
+          "medium"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "rooms": [
+        {
+          "id": "hapa-cultivation-suite-card-forge",
+          "name": "Card Forge",
+          "function": "primary command surface for hapa-cultivation-suite",
+          "panel": "Card Forge Card Forge Panel",
+          "socket": "card-forge-hapa-cultivation-suite-card-socket",
+          "duty": "forge card: Card Forge"
+        },
+        {
+          "id": "hapa-cultivation-suite-index-core",
+          "name": "Index Core",
+          "function": "source and telemetry workspace for hapa-cultivation-suite",
+          "panel": "Index Core Card Forge Panel",
+          "socket": "index-core-hapa-cultivation-suite-card-socket",
+          "duty": "forge card: Index Core"
+        },
+        {
+          "id": "hapa-cultivation-suite-evaluation-lab",
+          "name": "Evaluation Lab",
+          "function": "review and promotion station for hapa-cultivation-suite",
+          "panel": "Evaluation Lab Card Forge Panel",
+          "socket": "evaluation-lab-hapa-cultivation-suite-card-socket",
+          "duty": "forge card: Evaluation Lab"
+        },
+        {
+          "id": "hapa-cultivation-suite-vault",
+          "name": "Vault",
+          "function": "support module for hapa-cultivation-suite",
+          "panel": "Vault Card Forge Panel",
+          "socket": "vault-hapa-cultivation-suite-card-socket",
+          "duty": "forge card: Vault"
+        }
+      ],
+      "roomNames": [
+        "Card Forge",
+        "Index Core",
+        "Evaluation Lab",
+        "Vault"
+      ],
+      "stats": {
+        "energy": 10,
+        "armor": 5,
+        "crewCapacity": 6,
+        "dutyPressure": 6,
+        "complexity": 10
+      },
+      "frameAfter": {
+        "border": "pilot-runtime-gold",
+        "glow": "walkable-cyan",
+        "buildable": true
+      },
+      "visibleBadgesAfter": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity"
+      ],
+      "promotionRationale": [
+        "Adds capsule/growth/workflow mechanics with build, validation, test, and e2e scripts.",
+        "Source readiness: partial_source_audit_ready with 7 source evidence rows.",
+        "Promotion scripts detected: test, e2e, build, validate.",
+        "Generated buildout profile has 4 rooms and hull archetype Card Foundry Cruiser."
+      ],
+      "requiredPreApplyGates": [
+        "Apply step must update phase12_runtime_promotion_pilots.json additively rather than replacing Wave 1 pilots.",
+        "Regenerate Phase 10 card deck, truth labels, Phase 11 profiles, Phase 12 parity contract, phone pack, release matrix, content capture route, and Unity presenter plan after applying.",
+        "Browser route must show buildable card, focus mode, interior rooms, workboard panels, and phone local command readiness.",
+        "Unity presenter proof remains acceptance_pending until a Unity batch verifier covers this Wave 2 node.",
+        "Physical phone acceptance remains pending until real-device artifacts are attached."
+      ],
+      "evidence": [
+        "Wave 2 shortlist rank 3 with score 115.",
+        "Current release lane: prototype_spec_ready_for_promotion_review.",
+        "Generated buildout hull: Card Foundry Cruiser with 4 rooms.",
+        "Card deck state before promotion: prototype / rarity Epic.",
+        "Source path: /Users/calderwong/Desktop/pulse-node-proto-dev/hapa-cultivation-suite."
+      ],
+      "noGoClaims": [
+        "Do not claim Unity prefab/runtime parity for this Wave 2 pilot yet.",
+        "Do not claim original/reference source behavior equivalence for this Wave 2 pilot yet.",
+        "Do not claim physical phone acceptance for this Wave 2 pilot yet.",
+        "Do not claim full all-node parity from this Wave 2 pilot.",
+        "Do not claim canon or generated asset promotion from this Wave 2 pilot."
+      ]
+    },
+    {
+      "nodeId": "hapa-agent-registry-node",
+      "displayName": "hapa-agent-registry-node",
+      "selectionRank": 4,
+      "selectionScore": 113,
+      "selectionState": "contract_ready_not_applied",
+      "currentReleaseLane": "prototype_spec_ready_for_promotion_review",
+      "wouldBecomeReleaseLane": "operator_demo_browser_pilot",
+      "currentParityTier": "functional_prototype_spec",
+      "wouldBecomeCurrentParityTier": "browser_walkable_pilot",
+      "currentBrowserRuntimeStatus": "prototype_spec",
+      "wouldBecomeBrowserRuntimeStatus": "browser_runtime_pilot",
+      "currentUnityRuntimeStatus": "unity_pending",
+      "wouldBecomeUnityRuntimeStatus": "acceptance_pending",
+      "currentPhoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "wouldBecomePhoneAcceptanceStatus": "agent_local_acceptance_ready",
+      "promotionStage": "browser_runtime_walkable_pilot",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardId": "hapa-ship-card-hapa-agent-registry-node",
+      "cardStateBefore": "core-candidate",
+      "cardStateAfter": "runtime-pilot",
+      "rarity": "Epic",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "sourceBehaviorEquivalenceVerified": false,
+      "physicalPhoneAccepted": false,
+      "fullParityVerified": false,
+      "canonPromoted": false,
+      "generatedAssetPromoted": false,
+      "sourcePath": "/Users/calderwong/Desktop/hapa-agent-registry-node",
+      "sourceExists": true,
+      "packageName": "hapa-agent-registry-node",
+      "packageScripts": [
+        "start",
+        "test"
+      ],
+      "workboard": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-agent-registry-node",
+        "counts": {
+          "total": 9,
+          "active": 7,
+          "backlog": 3,
+          "ready": 4,
+          "inProgress": 0,
+          "review": 0,
+          "blocked": 0,
+          "done": 2
+        },
+        "adapterStatus": "linked",
+        "requiredProof": "Open node workboard in the ship interior and verify task state matches the append-only board projection."
+      },
+      "hull": {
+        "archetype": "Agent Registry Tender",
+        "family": "Agent Registry Tender",
+        "silhouette": "tall service tender with docking collars and roster beacons",
+        "material": "Epic metallic frame / cyan-green",
+        "lighting": "#36e1ff + #54f6a5 state lights",
+        "moduleTags": [
+          "agent-dispatch",
+          "source_core_candidate",
+          "prototype_expanded",
+          "medium"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "rooms": [
+        {
+          "id": "hapa-agent-registry-node-crew-registry",
+          "name": "Crew Registry",
+          "function": "primary command surface for hapa-agent-registry-node",
+          "panel": "Crew Registry Crew Dispatch Panel",
+          "socket": "crew-registry-hapa-agent-registry-node-card-socket",
+          "duty": "dispatch crew: Crew Registry"
+        },
+        {
+          "id": "hapa-agent-registry-node-dispatch-bay",
+          "name": "Dispatch Bay",
+          "function": "source and telemetry workspace for hapa-agent-registry-node",
+          "panel": "Dispatch Bay Crew Dispatch Panel",
+          "socket": "dispatch-bay-hapa-agent-registry-node-card-socket",
+          "duty": "dispatch crew: Dispatch Bay"
+        },
+        {
+          "id": "hapa-agent-registry-node-protocol-console",
+          "name": "Protocol Console",
+          "function": "review and promotion station for hapa-agent-registry-node",
+          "panel": "Protocol Console Crew Dispatch Panel",
+          "socket": "protocol-console-hapa-agent-registry-node-card-socket",
+          "duty": "dispatch crew: Protocol Console"
+        },
+        {
+          "id": "hapa-agent-registry-node-recruitment",
+          "name": "Recruitment",
+          "function": "support module for hapa-agent-registry-node",
+          "panel": "Recruitment Crew Dispatch Panel",
+          "socket": "recruitment-hapa-agent-registry-node-card-socket",
+          "duty": "dispatch crew: Recruitment"
+        }
+      ],
+      "roomNames": [
+        "Crew Registry",
+        "Dispatch Bay",
+        "Protocol Console",
+        "Recruitment"
+      ],
+      "stats": {
+        "energy": 10,
+        "armor": 5,
+        "crewCapacity": 6,
+        "dutyPressure": 4,
+        "complexity": 10
+      },
+      "frameAfter": {
+        "border": "pilot-runtime-gold",
+        "glow": "walkable-cyan",
+        "buildable": true
+      },
+      "visibleBadgesAfter": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity"
+      ],
+      "promotionRationale": [
+        "Turns agent/avatar/crew identity into an inspectable ship system, directly serving crewed node operations.",
+        "Source readiness: partial_source_audit_ready with 7 source evidence rows.",
+        "Promotion scripts detected: test, start.",
+        "Generated buildout profile has 4 rooms and hull archetype Agent Registry Tender."
+      ],
+      "requiredPreApplyGates": [
+        "Apply step must update phase12_runtime_promotion_pilots.json additively rather than replacing Wave 1 pilots.",
+        "Regenerate Phase 10 card deck, truth labels, Phase 11 profiles, Phase 12 parity contract, phone pack, release matrix, content capture route, and Unity presenter plan after applying.",
+        "Browser route must show buildable card, focus mode, interior rooms, workboard panels, and phone local command readiness.",
+        "Unity presenter proof remains acceptance_pending until a Unity batch verifier covers this Wave 2 node.",
+        "Physical phone acceptance remains pending until real-device artifacts are attached."
+      ],
+      "evidence": [
+        "Wave 2 shortlist rank 4 with score 113.",
+        "Current release lane: prototype_spec_ready_for_promotion_review.",
+        "Generated buildout hull: Agent Registry Tender with 4 rooms.",
+        "Card deck state before promotion: core-candidate / rarity Epic.",
+        "Source path: /Users/calderwong/Desktop/hapa-agent-registry-node."
+      ],
+      "noGoClaims": [
+        "Do not claim Unity prefab/runtime parity for this Wave 2 pilot yet.",
+        "Do not claim original/reference source behavior equivalence for this Wave 2 pilot yet.",
+        "Do not claim physical phone acceptance for this Wave 2 pilot yet.",
+        "Do not claim full all-node parity from this Wave 2 pilot.",
+        "Do not claim canon or generated asset promotion from this Wave 2 pilot."
+      ]
+    },
+    {
+      "nodeId": "qwen-creative-writer-agent",
+      "displayName": "QwenCreativeWriterAgent",
+      "selectionRank": 5,
+      "selectionScore": 112,
+      "selectionState": "contract_ready_not_applied",
+      "currentReleaseLane": "prototype_spec_ready_for_promotion_review",
+      "wouldBecomeReleaseLane": "operator_demo_browser_pilot",
+      "currentParityTier": "functional_prototype_spec",
+      "wouldBecomeCurrentParityTier": "browser_walkable_pilot",
+      "currentBrowserRuntimeStatus": "prototype_spec",
+      "wouldBecomeBrowserRuntimeStatus": "browser_runtime_pilot",
+      "currentUnityRuntimeStatus": "unity_pending",
+      "wouldBecomeUnityRuntimeStatus": "acceptance_pending",
+      "currentPhoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "wouldBecomePhoneAcceptanceStatus": "agent_local_acceptance_ready",
+      "promotionStage": "browser_runtime_walkable_pilot",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardId": "hapa-ship-card-qwen-creative-writer-agent",
+      "cardStateBefore": "core-candidate",
+      "cardStateAfter": "runtime-pilot",
+      "rarity": "Legendary",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "sourceBehaviorEquivalenceVerified": false,
+      "physicalPhoneAccepted": false,
+      "fullParityVerified": false,
+      "canonPromoted": false,
+      "generatedAssetPromoted": false,
+      "sourcePath": "/Users/calderwong/Documents/Codex/2026-05-27/you-are-an-expert-hapa-protocol-4",
+      "sourceExists": true,
+      "packageName": "qwen-creative-writer-agent",
+      "packageScripts": [
+        "build",
+        "check",
+        "cli",
+        "desktop",
+        "desktop:mock",
+        "desktop:smoke",
+        "dev",
+        "hapa:mine:smoke"
+      ],
+      "workboard": {
+        "boardUrl": "http://127.0.0.1:5181/?project=qwen-creative-writer-agent",
+        "counts": {
+          "total": 12,
+          "active": 3,
+          "backlog": 2,
+          "ready": 1,
+          "inProgress": 0,
+          "review": 0,
+          "blocked": 0,
+          "done": 9
+        },
+        "adapterStatus": "linked",
+        "requiredProof": "Open node workboard in the ship interior and verify task state matches the append-only board projection."
+      },
+      "hull": {
+        "archetype": "Quest Relay Carrier",
+        "family": "Quest Relay Carrier",
+        "silhouette": "relay carrier with review-gate gantries and task-board bays",
+        "material": "Legendary metallic frame / amber-cyan",
+        "lighting": "#6bd9ff + #f1d36d state lights",
+        "moduleTags": [
+          "coordination-logistics",
+          "source_core_candidate",
+          "prototype_expanded",
+          "low"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "rooms": [
+        {
+          "id": "qwen-creative-writer-agent-bridge",
+          "name": "Bridge",
+          "function": "primary command surface for QwenCreativeWriterAgent",
+          "panel": "Bridge Work Queue Relay Panel",
+          "socket": "bridge-qwen-creative-writer-agent-card-socket",
+          "duty": "triage work: Bridge"
+        },
+        {
+          "id": "qwen-creative-writer-agent-dispatch",
+          "name": "Dispatch",
+          "function": "source and telemetry workspace for QwenCreativeWriterAgent",
+          "panel": "Dispatch Work Queue Relay Panel",
+          "socket": "dispatch-qwen-creative-writer-agent-card-socket",
+          "duty": "triage work: Dispatch"
+        },
+        {
+          "id": "qwen-creative-writer-agent-review-gate",
+          "name": "Review Gate",
+          "function": "review and promotion station for QwenCreativeWriterAgent",
+          "panel": "Review Gate Work Queue Relay Panel",
+          "socket": "review-gate-qwen-creative-writer-agent-card-socket",
+          "duty": "triage work: Review Gate"
+        },
+        {
+          "id": "qwen-creative-writer-agent-comms",
+          "name": "Comms",
+          "function": "support module for QwenCreativeWriterAgent",
+          "panel": "Comms Work Queue Relay Panel",
+          "socket": "comms-qwen-creative-writer-agent-card-socket",
+          "duty": "triage work: Comms"
+        }
+      ],
+      "roomNames": [
+        "Bridge",
+        "Dispatch",
+        "Review Gate",
+        "Comms"
+      ],
+      "stats": {
+        "energy": 10,
+        "armor": 5,
+        "crewCapacity": 5,
+        "dutyPressure": 5,
+        "complexity": 10
+      },
+      "frameAfter": {
+        "border": "pilot-runtime-gold",
+        "glow": "walkable-cyan",
+        "buildable": true
+      },
+      "visibleBadgesAfter": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity"
+      ],
+      "promotionRationale": [
+        "Adds an AI writing/roleplay/data-mining agent ship that is useful for lore and media generation demos.",
+        "Source readiness: partial_source_audit_ready with 7 source evidence rows.",
+        "Promotion scripts detected: check, build, cli, dev, desktop.",
+        "Generated buildout profile has 4 rooms and hull archetype Quest Relay Carrier."
+      ],
+      "requiredPreApplyGates": [
+        "Apply step must update phase12_runtime_promotion_pilots.json additively rather than replacing Wave 1 pilots.",
+        "Regenerate Phase 10 card deck, truth labels, Phase 11 profiles, Phase 12 parity contract, phone pack, release matrix, content capture route, and Unity presenter plan after applying.",
+        "Browser route must show buildable card, focus mode, interior rooms, workboard panels, and phone local command readiness.",
+        "Unity presenter proof remains acceptance_pending until a Unity batch verifier covers this Wave 2 node.",
+        "Physical phone acceptance remains pending until real-device artifacts are attached."
+      ],
+      "evidence": [
+        "Wave 2 shortlist rank 5 with score 112.",
+        "Current release lane: prototype_spec_ready_for_promotion_review.",
+        "Generated buildout hull: Quest Relay Carrier with 4 rooms.",
+        "Card deck state before promotion: core-candidate / rarity Legendary.",
+        "Source path: /Users/calderwong/Documents/Codex/2026-05-27/you-are-an-expert-hapa-protocol-4."
+      ],
+      "noGoClaims": [
+        "Do not claim Unity prefab/runtime parity for this Wave 2 pilot yet.",
+        "Do not claim original/reference source behavior equivalence for this Wave 2 pilot yet.",
+        "Do not claim physical phone acceptance for this Wave 2 pilot yet.",
+        "Do not claim full all-node parity from this Wave 2 pilot.",
+        "Do not claim canon or generated asset promotion from this Wave 2 pilot."
+      ]
+    }
+  ],
+  "downstreamRegenerationPlan": [
+    {
+      "step": 1,
+      "action": "Apply selectedPilots additively to phase12_runtime_promotion_pilots.json in a separate promotion-apply slice.",
+      "expectedEffect": "Pilot count becomes 9; no Wave 1 pilots are removed."
+    },
+    {
+      "step": 2,
+      "action": "Regenerate Phase 10 card deck and truth labels.",
+      "expectedEffect": "Wave 2 cards become runtime-pilot/buildable/walkable in generated browser truth only."
+    },
+    {
+      "step": 3,
+      "action": "Regenerate Phase 11 buildout profiles and Phase 12 parity/release/phone/content contracts.",
+      "expectedEffect": "Browser operator-demo ready count projects from 14 to 19 while Unity/source/physical/full parity remain gated."
+    },
+    {
+      "step": 4,
+      "action": "Regenerate Phase 13 Unity browser-pilot presenter plan after browser promotion is applied.",
+      "expectedEffect": "New browser pilots receive Unity presenter-plan rows, still acceptance_pending until Unity batch proof lands."
+    },
+    {
+      "step": 5,
+      "action": "Run browser, board, datahub, and Unity presenter smoke checks before moving apply work to review.",
+      "expectedEffect": "Evidence links can support promotion without overclaiming final parity."
+    }
+  ],
+  "applyChecklist": [
+    "Confirm this contract check mode passes.",
+    "Apply Wave 2 by updating phase12_runtime_promotion_pilots.json in a separate slice.",
+    "Regenerate all downstream Phase 10-13 artifacts and Unity generated data hub.",
+    "Smoke each selected node in overview, focus, interior, route, and phone-local command paths.",
+    "Run Unity presenter-plan verifier only after the presenter plan includes Wave 2 rows.",
+    "Leave source behavior equivalence, physical phone acceptance, full parity, canon promotion, prefab writes, and persistent scene writes unclaimed until separate evidence exists."
+  ],
+  "rollbackNotes": [
+    "This contract preview is reversible by deleting the generated contract artifacts and data-hub entry.",
+    "If an apply slice fails, restore phase12_runtime_promotion_pilots.json to the Wave 1 four-pilot version and regenerate downstream artifacts.",
+    "Do not delete source repositories, board logs, or generated historical reports as rollback."
+  ],
+  "noGoClaims": [
+    "Do not treat this contract as applied promotion.",
+    "Do not claim all Hapa nodes are fully functional ships.",
+    "Do not claim Unity runtime parity for Wave 2 nodes.",
+    "Do not claim original/reference source behavior equivalence.",
+    "Do not claim physical phone acceptance.",
+    "Do not claim full parity, canon promotion, generated asset promotion, prefab writes, or persistent Unity scene writes."
+  ],
+  "safety": {
+    "contractPreviewOnly": true,
+    "runtimeStateChanged": false,
+    "promotionApplied": false,
+    "browserPromotionApplied": false,
+    "unityRuntimeVerified": false,
+    "sourceBehaviorEquivalenceClaimed": false,
+    "physicalPhoneAcceptanceClaimed": false,
+    "fullParityClaimed": false,
+    "prefabWrites": false,
+    "persistentSceneWrites": false,
+    "generatedAssetPromotion": false,
+    "canonPromotion": false,
+    "secretsAccessed": false,
+    "paidExternalActions": false
+  },
+  "validationFailures": []
+}

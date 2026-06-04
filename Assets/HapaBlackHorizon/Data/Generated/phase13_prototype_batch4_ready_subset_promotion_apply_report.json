@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "0.1.0",
+  "generatedAt": "2026-06-04T00:18:57.736Z",
+  "taskId": "phase13-prototype-batch4-ready-subset-promotion-apply",
+  "truthStatus": "prototype_batch4_ready_subset_runtime_promotion_applied_downstream_regeneration_required",
+  "source": {
+    "behaviorSourcePack": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase13_prototype_batch4_behavior_source_anchor_pack.json",
+    "workContract": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase13_prototype_source_runtime_work_contract.json",
+    "promotionPilots": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase12_runtime_promotion_pilots.json",
+    "inputHashes": {
+      "behaviorSourcePack": "0cde0f3368b0ae0ff2ab83c88a939c4cacc6e7d45e04c0c9de20baec42980b69",
+      "workContract": "74eec1381e378c42754f60b2f6bb9f60b4ff63d1f3810f6e8f00416cb3aa201f",
+      "previousPromotionPilots": "6753c097031b4fb235fda505aa1f8a3945c012bed6f736b89fe57c9ce4aea06e",
+      "appliedPromotionPilots": "48b56368719cadfd937fa94201a539fa750f04317a3c7464545be0d8de392dc9"
+    }
+  },
+  "summary": {
+    "previousPilotCount": 41,
+    "selectedReadyBatch4Count": 3,
+    "excludedBatch4Count": 0,
+    "behaviorReadyForPromotionReviewCount": 3,
+    "behaviorGapCount": 0,
+    "addedPilotCount": 1,
+    "alreadyPresentCount": 2,
+    "pilotCount": 42,
+    "projectedRuntimeShipCount": 52,
+    "projectedPrototypeShipCount": 0,
+    "previousPrototypeShipCount": 3,
+    "previousRuntimeOrBrowserShipCount": 49,
+    "unityRuntimeVerifiedCount": 0,
+    "sourceBehaviorEquivalenceVerifiedCount": 0,
+    "physicalPhoneAcceptedCount": 0,
+    "fullParityVerifiedCount": 0,
+    "promotionApplied": true,
+    "downstreamRegenerationRequired": true,
+    "prefabWrites": false,
+    "persistentSceneWrites": false,
+    "readyForReviewGate": true
+  },
+  "addedPilots": [
+    {
+      "nodeId": "hapa-ac",
+      "displayName": "hapa-ac",
+      "promotionStage": "browser_runtime_walkable_pilot",
+      "promotionWave": 9,
+      "promotionBatch": "prototype_batch_4_ready_subset",
+      "promotionAppliedFrom": "phase13_prototype_batch4_behavior_source_anchor_pack.json",
+      "sourceWorkContract": "phase13_prototype_source_runtime_work_contract.json",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "rarity": "Uncommon",
+      "shipClass": "Utility Scout",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "sourceBehaviorEquivalenceVerified": false,
+      "physicalPhoneAccepted": false,
+      "fullParityVerified": false,
+      "canonPromoted": false,
+      "generatedAssetPromoted": false,
+      "frame": {
+        "border": "pilot-runtime-gold",
+        "glow": "walkable-cyan",
+        "buildable": true
+      },
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Behavior Anchored",
+        "Not Full Parity"
+      ],
+      "sourceAnchorProof": {
+        "proofState": "behavior_anchor_ready_for_runtime_promotion_review",
+        "sourcePath": "/Users/calderwong/Desktop/hapa-ac",
+        "verifiedOrObservedAnchorCount": 3,
+        "missingAnchorIds": [
+          "behavior-source-tree",
+          "asset-or-workspace-corpus"
+        ],
+        "boardStatus": "unknown_in_work_contract"
+      },
+      "evidence": [
+        "nested-documentation: 2 Markdown/README document(s) found",
+        "nested-package-scripts: start, health, smoke",
+        "python-or-tool-entrypoint: 1 Python/tool entrypoint(s) found",
+        "Phase 13 Prototype Batch 4 behavior-source pack marked this node ready for browser/runtime promotion review.",
+        "Phase 13 Prototype Batch 4 ready-subset apply promoted this node into browser/runtime walkable pilot state only.",
+        "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+      ],
+      "noGoClaims": [
+        "Do not claim Unity runtime verification from this Batch 4 browser promotion.",
+        "Do not claim original/reference source behavior equivalence from behavior anchors alone.",
+        "Do not claim physical phone acceptance without a real phone artifact.",
+        "Do not claim generated asset promotion or canon promotion from this apply.",
+        "Do not claim full all-node ship parity from this Batch 4 ready-subset promotion."
+      ]
+    }
+  ],
+  "selectedReadyNodes": [
+    "hapa-proto-dev-alpha-oh-hi-m",
+    "hapa-ac",
+    "hapa-media-snapshot-12-25-2025"
+  ],
+  "excludedNodes": [],
+  "downstreamRegenerationPlan": [
+    "Regenerate Phase 10 expanded card deck and truth labels.",
+    "Regenerate Phase 11 buildout profiles.",
+    "Regenerate Phase 12 parity, source adapter, phone, capture route, and release matrix.",
+    "Regenerate Phase 13 phone evidence, Unity presenter plan, source-equivalence requirements, and Batch 4 Unity acceptance plan.",
+    "Regenerate Unity generated data hub and verify all source/Unity copies."
+  ],
+  "noGoClaims": [
+    "Do not promote nodes not present in the selected ready-subset list from this apply.",
+    "Do not claim Batch 4 ready-subset browser pilots are Unity-runtime verified from this apply.",
+    "Do not claim Batch 4 ready-subset browser pilots have original/reference source behavior equivalence.",
+    "Do not claim Batch 4 ready-subset browser pilots have physical phone acceptance.",
+    "Do not claim Batch 4 ready-subset browser pilots are canon-promoted or generated-asset-promoted.",
+    "Do not claim full all-node ship parity."
+  ],
+  "safety": {
+    "promotionApplied": true,
+    "browserPromotionApplied": true,
+    "runtimeStateChanged": true,
+    "downstreamRegenerationRequired": true,
+    "unityRuntimeVerified": false,
+    "sourceBehaviorEquivalenceClaimed": false,
+    "physicalPhoneAcceptanceClaimed": false,
+    "fullParityClaimed": false,
+    "prefabWrites": false,
+    "persistentSceneWrites": false,
+    "generatedAssetPromotion": false,
+    "canonPromotion": false,
+    "secretsAccessed": false,
+    "paidExternalActions": false
+  },
+  "validationFailures": []
+}

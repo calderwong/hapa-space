@@ -1,0 +1,519 @@
+{
+  "schemaVersion": "0.1.0",
+  "generatedAt": "2026-06-03T19:00:17.539Z",
+  "phase": "Phase 13 / Parity Promotion Wave 1",
+  "taskId": "phase13-hapa-drama-unity-acceptance-plan",
+  "truthStatus": "generated_unity_acceptance_plan_not_runtime_proof",
+  "nodeId": "hapa-drama",
+  "summary": {
+    "nodeId": "hapa-drama",
+    "currentParityTier": "browser_walkable_pilot",
+    "releaseLane": "operator_demo_browser_pilot",
+    "operatorDemoReady": true,
+    "unityRuntimeStatus": "acceptance_pending",
+    "inCurrentUnityFleetManifest": false,
+    "roomCount": 4,
+    "acceptanceGateCount": 6,
+    "moduleCount": 6,
+    "sceneObjectContractCount": 3,
+    "verifierRequirementCount": 6,
+    "sourceBehaviorEquivalenceVerified": 0,
+    "physicalPhoneAccepted": 0,
+    "fullParityClaims": 0
+  },
+  "projectScout": {
+    "projectRoot": "/Users/calderwong/hapa-space",
+    "unityVersion": "6000.4.9f1",
+    "renderPipeline": "URP",
+    "packages": {
+      "unitySkills": "https://github.com/Besty0728/Unity-Skills.git?path=/SkillsForUnity",
+      "inputSystem": "1.19.0",
+      "aiNavigation": "2.0.12",
+      "testFramework": "1.6.0"
+    },
+    "existingConventions": [
+      "Generated JSON contracts live under Assets/HapaBlackHorizon/Data/Generated.",
+      "FleetBootstrap resolves or auto-attaches runtime loaders and HUD components.",
+      "Runtime presentation currently uses thin MonoBehaviour loaders/HUD bridges.",
+      "Editor batch verifiers write generated JSON proof artifacts."
+    ]
+  },
+  "architecture": {
+    "projectTier": "prototype-to-small-game",
+    "recommendedModules": [
+      {
+        "id": "phase13-browser-pilot-presenter-data-source",
+        "layer": "data/config",
+        "responsibility": "Load browser-pilot rows from Phase 12 parity, Phase 12 release matrix, and Phase 11 buildout profiles without editing the 10-node seed fleet manifest.",
+        "existingSignals": [
+          "release lane: operator_demo_browser_pilot",
+          "unity status: acceptance_pending",
+          "buildout rooms: 4"
+        ],
+        "doNow": true,
+        "skipNow": false
+      },
+      {
+        "id": "phase13-browser-pilot-unity-presenter",
+        "layer": "view/presentation",
+        "responsibility": "Spawn or render a clearly labeled Unity acceptance-pending presenter for hapa-drama from generated profile data.",
+        "existingSignals": [
+          "in current fleet_manifest: false",
+          "current parity tier: browser_walkable_pilot"
+        ],
+        "doNow": true,
+        "skipNow": false
+      },
+      {
+        "id": "phase13-drama-interior-contract",
+        "layer": "scene/bootstrap",
+        "responsibility": "Expose the four generated rooms, panels, sockets, and entry anchor as Unity-visible acceptance targets.",
+        "existingSignals": [
+          "Bridge / bridge-hapa-drama-card-socket",
+          "Utility Bay / utility-bay-hapa-drama-card-socket",
+          "Cargo Rack / cargo-rack-hapa-drama-card-socket",
+          "Review Console / review-console-hapa-drama-card-socket"
+        ],
+        "doNow": true,
+        "skipNow": false
+      },
+      {
+        "id": "phase13-drama-selection-and-hud",
+        "layer": "view/presentation",
+        "responsibility": "Ensure selecting hapa-drama updates RepoStateHud and Phase12ShipParityHud with browser-pilot and Unity acceptance-pending status.",
+        "existingSignals": [
+          "verifier presenter references drama: true",
+          "blocking gap: Unity runtime parity not yet verified for promoted pilot"
+        ],
+        "doNow": true,
+        "skipNow": false
+      },
+      {
+        "id": "phase13-drama-phone-command-adapter",
+        "layer": "commands/input",
+        "responsibility": "Route Focus, Recenter, EnterInterior, ExitInterior, and future room-cycle commands to the hapa-drama presenter by target id.",
+        "existingSignals": [
+          "agent_local_acceptance_ready",
+          "physical accepted: false"
+        ],
+        "doNow": true,
+        "skipNow": false
+      },
+      {
+        "id": "phase13-drama-verifier",
+        "layer": "tests/verification",
+        "responsibility": "Add batch-safe verifier rows that keep unityRuntimeStatus acceptance_pending until the presenter, rooms, HUD, and input checks pass.",
+        "existingSignals": [
+          "Unity runtime functional count: 10",
+          "Unity pending count: 42"
+        ],
+        "doNow": true,
+        "skipNow": false
+      }
+    ],
+    "sceneBootstrapPlan": "Keep FleetBootstrap as the composition root. Add a small Phase 13 browser-pilot presenter/data adapter instead of replacing the current seed fleet flow.",
+    "dataOwnership": [
+      "Generated acceptance plan JSON: source of requirements.",
+      "Phase 12 parity/release matrix: source of status truth.",
+      "Phase 11 buildout profile: source of room/panel/socket targets.",
+      "Runtime scene objects: presenter proof only, not source truth."
+    ],
+    "communicationRules": [
+      "Use explicit Configure(...) references from FleetBootstrap where possible.",
+      "Input router commands should carry targetId=hapa-drama and reject unsupported commands.",
+      "HUDs should read generated data through loaders, not hardcoded claims."
+    ],
+    "performanceRisks": [
+      "Avoid per-frame JSON reads; load generated data once and cache normalized rows.",
+      "Keep presenter markers lightweight until the ship becomes a true Unity runtime asset."
+    ],
+    "doNow": [
+      "Generate this acceptance plan and add it to the datahub.",
+      "Implement a runtime-only pilot presenter in a later slice.",
+      "Extend batch verifier fields before changing release status."
+    ],
+    "skipNow": [
+      "Do not promote a prefab or persistent scene from this plan alone.",
+      "Do not add a new service framework.",
+      "Do not merge browser pilot status into Unity verified status."
+    ]
+  },
+  "sceneObjectContract": [
+    {
+      "name": "BH_Runtime_FleetBootstrap",
+      "requiredComponents": [
+        "FleetBootstrap",
+        "Phase12ShipParityLoader",
+        "Phase12ShipParityHud",
+        "UnityGeneratedDataHubLoader",
+        "HapaInputRouter",
+        "HapaShipInteriorNavigator",
+        "HapaGravityBoundaryController"
+      ],
+      "wiringRule": "Bootstrap owns generated data load order and passes explicit references into HUD, input, phone, and interior systems.",
+      "currentStatus": "existing bootstrap pattern"
+    },
+    {
+      "name": "BH_FleetRoot_SpawnedShips",
+      "requiredComponents": [
+        "NodeShipView per seed ship",
+        "HapaNodeControlTelemetry per seed ship",
+        "OrbitDriver per seed ship"
+      ],
+      "wiringRule": "Current root remains the 10 Unity runtime seed fleet until a separate presenter or manifest expansion lands.",
+      "currentStatus": "hapa-drama not in current fleet_manifest"
+    },
+    {
+      "name": "BH_Phase13_BrowserPilotPresenters",
+      "requiredComponents": [
+        "proposed BrowserPilotPresenterRoot",
+        "proposed NodeShipView or pilot-specific presenter for hapa-drama",
+        "proposed runtime-only room marker components"
+      ],
+      "wiringRule": "Create runtime-only presenters from generated data first; do not persist scene or prefab promotion until verifier proof exists.",
+      "currentStatus": "planned"
+    }
+  ],
+  "acceptanceGates": [
+    {
+      "id": "generated-data-contract-loaded",
+      "label": "Generated data contract is loaded",
+      "requiredProof": [
+        "Unity generated-data hub indexes Phase 12 parity, release matrix, buildout profiles, and this Phase 13 plan.",
+        "Source and Unity hashes match."
+      ],
+      "currentStatus": "plan_ready",
+      "acceptanceStatusAfterPlan": "pending_runtime_proof"
+    },
+    {
+      "id": "drama-presenter-spawns",
+      "label": "hapa-drama presenter exists in Unity runtime",
+      "requiredProof": [
+        "A Unity object for hapa-drama exists under a clear Phase 13 browser-pilot presenter root.",
+        "Object exposes node id, card id, hull class, and browser pilot truth label."
+      ],
+      "currentStatus": "requires_browser_pilot_presenter",
+      "acceptanceStatusAfterPlan": "pending_runtime_proof"
+    },
+    {
+      "id": "drama-rooms-present",
+      "label": "Four generated rooms are visible as Unity acceptance targets",
+      "requiredProof": [
+        "Bridge: panel Bridge Source Scout Panel, socket bridge-hapa-drama-card-socket",
+        "Utility Bay: panel Utility Bay Source Scout Panel, socket utility-bay-hapa-drama-card-socket",
+        "Cargo Rack: panel Cargo Rack Source Scout Panel, socket cargo-rack-hapa-drama-card-socket",
+        "Review Console: panel Review Console Source Scout Panel, socket review-console-hapa-drama-card-socket"
+      ],
+      "currentStatus": "requirements_ready",
+      "acceptanceStatusAfterPlan": "pending_runtime_proof"
+    },
+    {
+      "id": "drama-hud-selection",
+      "label": "Selecting hapa-drama updates Unity HUD truth state",
+      "requiredProof": [
+        "RepoStateHud and Phase12ShipParityHud show browser_walkable_pilot.",
+        "Unity runtime line remains acceptance_pending until actual proof passes."
+      ],
+      "currentStatus": "phase12_presenter_probe_exists",
+      "acceptanceStatusAfterPlan": "pending_runtime_proof"
+    },
+    {
+      "id": "drama-phone-input-routing",
+      "label": "Phone/input commands target hapa-drama safely",
+      "requiredProof": [
+        "FocusSelectedShip, EnterInterior, ExitInterior, and Recenter accept targetId=hapa-drama.",
+        "Unsupported or authority-crossing commands are rejected."
+      ],
+      "currentStatus": "agent_local_acceptance_ready",
+      "acceptanceStatusAfterPlan": "pending_runtime_proof"
+    },
+    {
+      "id": "drama-no-false-parity",
+      "label": "Truth labels prevent false full-parity claims",
+      "requiredProof": [
+        "sourceBehaviorEquivalenceVerified remains false.",
+        "physicalPhoneAccepted remains false until real-device artifacts exist.",
+        "fullParityReady remains false."
+      ],
+      "currentStatus": "passing_truth_boundary",
+      "acceptanceStatusAfterPlan": "must_remain_false"
+    }
+  ],
+  "verifierRequirements": [
+    "Find or spawn a hapa-drama presenter row/object without changing current source truth.",
+    "Assert release matrix row is operator_demo_browser_pilot and unityRuntimeStatus is acceptance_pending before runtime proof.",
+    "Assert the presenter exposes 4 room targets matching Phase 11 buildout profile.",
+    "Assert selected-node HUD displays browser_walkable_pilot plus first blocking Unity gap.",
+    "Assert input router can target hapa-drama for focus/interior commands in a safe smoke path.",
+    "Assert source behavior equivalence, physical phone acceptance, and full parity remain false."
+  ],
+  "rollbackNotes": [
+    "If a future implementation writes a scene or prefab, keep a rollback-before-write artifact and board evidence.",
+    "Presenter implementation can be removed by disabling the Phase 13 presenter root without touching the 10 seed fleet manifest.",
+    "Do not delete generated Phase 12/13 data during rollback; revert only the new presenter scripts or scene bindings."
+  ],
+  "noGoClaims": [
+    "Do not claim hapa-drama is Unity-runtime verified.",
+    "Do not claim original/reference behavior parity.",
+    "Do not claim physical phone acceptance.",
+    "Do not claim generated asset promotion or canon promotion.",
+    "Do not claim full all-node ship parity."
+  ],
+  "sourceEvidence": {
+    "releaseMatrixRow": {
+      "nodeId": "hapa-drama",
+      "displayName": "hapa-drama",
+      "parityTier": "browser_walkable_pilot",
+      "releaseLane": "operator_demo_browser_pilot",
+      "operatorDemoReady": true,
+      "fullParityReady": false,
+      "browserRuntimeStatus": "browser_runtime_pilot",
+      "unityRuntimeStatus": "acceptance_pending",
+      "sourceBehaviorStatus": "browser_walkable_pilot_source_pending",
+      "sourceBehaviorEquivalenceVerified": false,
+      "phoneAcceptanceStatus": "agent_local_acceptance_ready",
+      "physicalPhoneAccepted": false,
+      "contentEvidenceStatus": "captured",
+      "contentBeatIds": [
+        "browser-pilot-interior",
+        "source-behavior-audit"
+      ],
+      "buildoutStage": "runtime_built_out",
+      "roomCount": 4,
+      "parityScore": 67,
+      "blockingGaps": [
+        "Unity runtime parity not yet verified for promoted pilot",
+        "original/reference behavior parity proof not yet recorded",
+        "physical phone per-node acceptance not yet recorded"
+      ],
+      "nextGate": "verify Unity runtime/presenter parity"
+    },
+    "parityNode": {
+      "nodeId": "hapa-drama",
+      "displayName": "hapa-drama",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Discovered Local Candidate",
+      "targetParity": "fully_functional_ship_at_reference_parity",
+      "currentParityTier": "browser_walkable_pilot",
+      "parityScore": 67,
+      "parityScoreLabel": "67%",
+      "fullParityVerified": false,
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "shipClass": "Utility Scout",
+      "cardId": "hapa-ship-card-hapa-drama",
+      "profileId": "phase11-buildout-hapa-drama",
+      "workboardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-drama",
+      "shipSystems": [
+        {
+          "id": "source_identity",
+          "label": "Source Identity",
+          "status": "verified",
+          "evidence": [
+            "source: /Users/calderwong/Desktop/hapa-drama",
+            "readme detected"
+          ],
+          "nextStep": "Keep source path and repo proof visible on ship panels."
+        },
+        {
+          "id": "hull_identity",
+          "label": "Hull Identity",
+          "status": "verified",
+          "evidence": [
+            "hull: Utility Scout",
+            "compact scout body with survey antennae and modular cargo rails"
+          ],
+          "nextStep": "Promote matching runtime/prefab proof when available."
+        },
+        {
+          "id": "ship_card",
+          "label": "Ship Card",
+          "status": "web_functional",
+          "evidence": [
+            "hapa-ship-card-hapa-drama",
+            "runtime-pilot"
+          ],
+          "nextStep": "Keep runtime build action wired and tested."
+        },
+        {
+          "id": "interior_rooms",
+          "label": "Interior Rooms",
+          "status": "web_functional",
+          "evidence": [
+            "4 room profile(s)",
+            "walkable browser interior"
+          ],
+          "nextStep": "Verify original/reference interior parity."
+        },
+        {
+          "id": "room_panels",
+          "label": "Room Panels",
+          "status": "web_functional",
+          "evidence": [
+            "4 panel mapping(s)",
+            "Source Scout Buildout"
+          ],
+          "nextStep": "Bind panels to live telemetry and workboard commands."
+        },
+        {
+          "id": "card_sockets",
+          "label": "Card Sockets",
+          "status": "web_functional",
+          "evidence": [
+            "4 socket mapping(s)",
+            "bridge-hapa-drama-card-socket"
+          ],
+          "nextStep": "Verify drag/drop card insertion per room."
+        },
+        {
+          "id": "crew_manifest",
+          "label": "Crew Manifest",
+          "status": "generated_spec",
+          "evidence": [
+            "3 crew role(s)",
+            "Scout Operator / Source Verifier / Manifest Tech"
+          ],
+          "nextStep": "Promote crew roles into avatar seats and replayable ship duties."
+        },
+        {
+          "id": "duty_loop",
+          "label": "Duty Loop",
+          "status": "generated_spec",
+          "evidence": [
+            "5 duty item(s)",
+            "Survey source truth for hapa-drama"
+          ],
+          "nextStep": "Bind duties to board/cron/task events with append-only telemetry."
+        },
+        {
+          "id": "workboard",
+          "label": "Workboard",
+          "status": "web_functional",
+          "evidence": [
+            "ready",
+            "active 7 / review 0"
+          ],
+          "nextStep": "Keep room filters and task cards synced."
+        },
+        {
+          "id": "telemetry",
+          "label": "Telemetry",
+          "status": "web_functional",
+          "evidence": [
+            "repo dirty 21",
+            "pressure medium"
+          ],
+          "nextStep": "Add live node-specific telemetry adapters."
+        },
+        {
+          "id": "phone_controls",
+          "label": "Phone Controls",
+          "status": "acceptance_pending",
+          "evidence": [
+            "shared phone bridge commands exist",
+            "per-node physical acceptance requires fresh real-device artifacts"
+          ],
+          "nextStep": "Run physical phone QR, enter-interior, and camera-control proof for this node."
+        },
+        {
+          "id": "web_interaction",
+          "label": "Web Interaction",
+          "status": "web_functional",
+          "evidence": [
+            "card loaded",
+            "profile loaded",
+            "workboard loaded"
+          ],
+          "nextStep": "Use browser smoke to verify node selection, card, interior, and board panels."
+        },
+        {
+          "id": "unity_runtime",
+          "label": "Unity Runtime",
+          "status": "acceptance_pending",
+          "evidence": [
+            "browser runtime pilot exists; Unity parity pending",
+            "walkable truth label true"
+          ],
+          "nextStep": "Compare against original/reference asset parity."
+        }
+      ],
+      "blockingGaps": [
+        "Unity runtime parity not yet verified for promoted pilot",
+        "original/reference behavior parity proof not yet recorded",
+        "physical phone per-node acceptance not yet recorded"
+      ],
+      "nextImplementationSlice": [
+        "Audit ship behavior against original/reference node asset expectations.",
+        "Add per-node phone camera and card-socket acceptance artifacts.",
+        "Record Review Gate proof before claiming full parity."
+      ],
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not claim Unity prefab/runtime parity for this pilot yet.",
+        "Do not claim original/reference behavior parity for this pilot yet.",
+        "Do not claim physical phone acceptance for this pilot yet.",
+        "Do not claim full all-node parity from this pilot.",
+        "Do not claim canon or generated asset promotion from this pilot.",
+        "Do not claim Phase 11 generated buildout equals promoted Unity prefab or canon state.",
+        "Do not claim runtime-built-out browser pilot equals full Unity/source/phone parity.",
+        "Do not claim all-node full parity until runtime, source behavior, phone, board, and reference checks are verified.",
+        "Do not claim canon or generated asset promotion from this generated Phase 12 contract alone."
+      ]
+    },
+    "buildoutRooms": [
+      {
+        "id": "hapa-drama-bridge",
+        "name": "Bridge",
+        "function": "primary command surface for hapa-drama",
+        "panel": "Bridge Source Scout Panel",
+        "socket": "bridge-hapa-drama-card-socket",
+        "duty": "survey node: Bridge",
+        "state": "runtime_room_mapped",
+        "pressureHint": "active 7 / review 0",
+        "truth": "runtime-backed room mapping"
+      },
+      {
+        "id": "hapa-drama-utility-bay",
+        "name": "Utility Bay",
+        "function": "source and telemetry workspace for hapa-drama",
+        "panel": "Utility Bay Source Scout Panel",
+        "socket": "utility-bay-hapa-drama-card-socket",
+        "duty": "survey node: Utility Bay",
+        "state": "runtime_room_mapped",
+        "pressureHint": "active 7 / review 0",
+        "truth": "runtime-backed room mapping"
+      },
+      {
+        "id": "hapa-drama-cargo-rack",
+        "name": "Cargo Rack",
+        "function": "review and promotion station for hapa-drama",
+        "panel": "Cargo Rack Source Scout Panel",
+        "socket": "cargo-rack-hapa-drama-card-socket",
+        "duty": "survey node: Cargo Rack",
+        "state": "runtime_room_mapped",
+        "pressureHint": "active 7 / review 0",
+        "truth": "runtime-backed room mapping"
+      },
+      {
+        "id": "hapa-drama-review-console",
+        "name": "Review Console",
+        "function": "support module for hapa-drama",
+        "panel": "Review Console Source Scout Panel",
+        "socket": "review-console-hapa-drama-card-socket",
+        "duty": "survey node: Review Console",
+        "state": "runtime_room_mapped",
+        "pressureHint": "active 7 / review 0",
+        "truth": "runtime-backed room mapping"
+      }
+    ],
+    "unityVerifierPresenterRows": [
+      "hapa-dev-proto | runtime_walkable_reference_seed | score 72 | Unity verified | gap original/reference behavior parity proof not yet recorded",
+      "hapa-mlx-station | runtime_walkable_reference_seed | score 72 | Unity verified | gap original/reference behavior parity proof not yet recorded",
+      "hapa-drama | browser_walkable_pilot | score 67 | Unity acceptance_pending | gap Unity runtime parity not yet verified for promoted pilot"
+    ]
+  },
+  "contractHash": "ffdd58f2882b57097b04cca32ec05a1365b8a4a3dbac9807469b27f985395f84"
+}

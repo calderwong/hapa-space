@@ -1,0 +1,931 @@
+{
+  "schemaVersion": "0.1.0",
+  "generatedAt": "2026-06-03T23:57:11.695Z",
+  "taskId": "phase13-runtime-browser-source-proof-runs-v11",
+  "phase": "Phase 13 / Runtime Browser Source Proof Runs",
+  "truthStatus": "read_only_source_proof_run_no_equivalence_claim",
+  "source": {
+    "sourcePack": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase13_runtime_browser_pilot_source_equivalence_pack_v7.json",
+    "sourcePackHash": "36f0195ec641ed538645047b5dd36a2b287e47457c485687d51994ee35fed900",
+    "proofBatch": [
+      {
+        "nodeId": "hapa-wiki-growth-agent",
+        "command": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY",
+        "reason": "Sanitized compile pass validates local Python sources after excluding vendored environments and node dependency trees."
+      },
+      {
+        "nodeId": "hapa-spec-scaffold",
+        "command": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY",
+        "reason": "Sanitized compile pass validates local Python sources after excluding vendored environments and node dependency trees."
+      },
+      {
+        "nodeId": "hapa-crypto-node",
+        "command": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY",
+        "reason": "Sanitized compile pass validates local Python sources after excluding vendored environments and node dependency trees."
+      },
+      {
+        "nodeId": "hapa-avatars-pose-references",
+        "command": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY",
+        "reason": "Sanitized compile pass validates local Python sources after excluding vendored environments and node dependency trees."
+      }
+    ]
+  },
+  "summary": {
+    "proofBatchCount": 4,
+    "commandPassCount": 4,
+    "commandFailCount": 0,
+    "runtimeSeedNodeCount": 0,
+    "browserPilotNodeCount": 4,
+    "roomProofRowsTouched": 16,
+    "sourceBehaviorEquivalenceVerifiedCount": 0,
+    "physicalPhoneAcceptedCount": 0,
+    "fullParityClaims": 0,
+    "canonPromotedCount": 0,
+    "generatedAssetPromotedCount": 0,
+    "prefabWrites": false,
+    "persistentSceneWrites": false,
+    "readyForReviewGate": true,
+    "contractHash": "7cd80131d262b44489ed42adf1524dac7615e26e6a0ee59c92164eec81388584"
+  },
+  "nodes": [
+    {
+      "nodeId": "hapa-wiki-growth-agent",
+      "displayName": "hapa-wiki-growth-agent",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-wiki-growth-agent",
+      "parityTier": "browser_walkable_pilot",
+      "proofLane": "browser_pilot_source_requirements",
+      "releaseLane": "operator_demo_browser_pilot",
+      "shipClass": "Quest Relay Carrier",
+      "selectedReason": "Sanitized compile pass validates local Python sources after excluding vendored environments and node dependency trees.",
+      "behaviorHypothesis": {
+        "nodeRole": "Wiki expansion agent",
+        "nodeMeaning": "Bounded passes that draft wiki articles, card drafts, media hooks, and ledger entries.",
+        "packageName": null,
+        "packageScripts": [],
+        "shipClass": "Quest Relay Carrier",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "readOnlyChecks": [
+        {
+          "id": "source-doc-contract",
+          "type": "source_inspection",
+          "command": "inspect README/AGENTS/manifest without mutation",
+          "expectedEvidence": "Source purpose, supported commands, and operating boundaries are quoted or summarized with file links.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "board-projection-check",
+          "type": "board_read",
+          "command": "read Overwatch/Quest Keeper projection for this node",
+          "expectedEvidence": "Ship workboard counts match append-only board projection.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-room-route-check",
+          "type": "browser_read",
+          "command": "open browser interior for hapa-wiki-growth-agent and verify room/panel/socket labels",
+          "expectedEvidence": "Browser route shows the expected ship rooms and source-behavior panel labels.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "telemetry-refresh-check",
+          "type": "telemetry_read",
+          "command": "run/read safe telemetry snapshot",
+          "expectedEvidence": "Telemetry panel reports repo/runtime signal from the same source path.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-truth-boundary-check",
+          "type": "contract_read",
+          "command": "compare hapa-wiki-growth-agent generated ship state against current parity contract",
+          "expectedEvidence": "Parity tier remains browser_walkable_pilot; no source/full parity claim is made by generated representation alone.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "source-entrypoint-gap",
+          "type": "gap",
+          "command": "define a read-only source behavior check before equivalence can be claimed",
+          "expectedEvidence": "A source-specific command/API/CLI/doc check is selected and added to the adapter.",
+          "mutationAllowed": false
+        }
+      ],
+      "sourceAnchors": [
+        {
+          "id": "source-root",
+          "kind": "source_path",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-wiki-growth-agent",
+          "summary": "/Users/calderwong/Desktop/hapa-wiki-growth-agent"
+        },
+        {
+          "id": "readme",
+          "kind": "documentation",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-wiki-growth-agent/README.md",
+          "summary": "Hapa Wiki Growth Agent"
+        },
+        {
+          "id": "agents",
+          "kind": "agent_protocol",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-wiki-growth-agent/AGENTS.md",
+          "summary": "Hapa Wiki Growth Agent — AI Operating Context"
+        },
+        {
+          "id": "package-scripts",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "package scripts not detected"
+        },
+        {
+          "id": "python-entrypoint",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "Python entrypoint not detected"
+        },
+        {
+          "id": "source-tree",
+          "kind": "source_surface",
+          "status": "missing",
+          "href": null,
+          "summary": "src directory not detected"
+        },
+        {
+          "id": "manifest",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "manifest not detected"
+        },
+        {
+          "id": "metadata",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "metadata manifest not detected"
+        },
+        {
+          "id": "channels",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "channel definition not detected"
+        },
+        {
+          "id": "config",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "config source not detected"
+        }
+      ],
+      "sourceExcerpts": {
+        "packageJson": null,
+        "readmeExcerpt": "# Hapa Wiki Growth Agent\n\nLocal-first repeatable agent for incrementally processing the Hapa Worldbuilding Wiki's `Cards/`, `Artifacts/`, and `MassiveHistory/` materials.\n\nIt is intentionally bounded: each pass selects only a small unprocessed slice, asks local MTPLX/Qwen for synthesis, validates the output shape, writes controlled draft pages, and records a historic ledger.\n\n## Standards posture\n\nThis repo is an active local-first Python agent/CLI, not a Node.js/web node app. The 2026-05-26 Hapa node-app standards audit flagged “API not evident”; after inspection, that gap is resolved here as an explicit parity exception rather than by adding a fake API surface.\n\nWhy no exposed API/UI today:\n\n- Core operation is a local bounded pass that reads/writes the Hapa Worldbuilding Wiki filesystem.\n- It already consumes local APIs (`MTPLX_QWEN_BASE_URL`, optional `HAPA_LTX_URL`) and optionally writes a hapa-dev-proto manifest/SQLite projection.\n- Exposing these writes through HTTP would require auth, job controls, idempotency, and local-file safety design that this repo does not currently need.\n- There is no `package.json`, app server, or browser UI in the repo.\n\nHuman and AI-agent operating notes live in `AGENTS.md`. Parity details and the README/Markdown-viewer exception are tracked in `docs/FEATURE_PARITY.md`. If a UI is introduced later, it must include a Docs/README/Protocol/Help surface that renders `README.md` with provenance and sanitized Markdown behavior.\n\nMain paths:\n\n- Wiki: `HAPA_WIKI_ROOT` or `~/Desktop/Hapa_Worldbuilding_Wiki`\n- Workspace: this repository root or `HAPA_GROWTH_AGENT_ROOT`\n- Local runner: `bin/hapa_wiki_growth_pass.py`\n- Local state: `state/processed.json`, `state/ledger.jsonl`\n- Local prompt archive: `prompts/`\n- Wiki ledger: `Operations/Hapa Wiki Growth Ledger.md`\n- Draft articles: `Development/Auto Growth/`\n- Lore media accounts: `Lore/Media Accounts/`\n- Draft cards: `Cards/Agent Drafted Cards/`\n\nRun local one-pass smoke:\n\n```bash\npython3 bi",
+        "agentsExcerpt": "# Hapa Wiki Growth Agent — AI Operating Context\n\n## Classification\n\nThis repository is an active local-first Python agent/CLI for bounded Hapa Worldbuilding Wiki growth passes. It is not currently a Node.js/web node app and does not expose an HTTP API or browser UI.\n\n## Primary command\n\n```bash\npython3 bin/hapa_wiki_growth_pass.py --dry-run --max-files 1 --char-budget 9000 --no-media --no-register\n```\n\nUse `--no-media` and `--no-register` for cheap/safe checks that avoid external Hapa LTX media jobs and hapa-dev-proto database writes.\n\n## Human + AI safety rules\n\n- Inspect the repo and wiki paths before editing; do not assume the local services are running.\n- Treat `HAPA_WIKI_ROOT` or `~/Desktop/Hapa_Worldbuilding_Wiki` as the canonical wiki graph.\n- Keep generated runtime state out of git unless explicitly asked: `state/*.json`, `state/*.jsonl`, prompt archives, generated media, local databases, secrets, and model outputs.\n- Do not add a network API just to satisfy a parity checkbox. This agent writes directly to local files, appends ledgers, and may register cards into another local app database; a public API would add safety risk unless there is a concrete operator workflow and auth boundary.\n- When a real UI is later added, it must include Docs/README/Protocol/Help that renders `README.md` with provenance, sanitized Markdown, no raw HTML/script execution, and clear local-data warnings.\n\n## Important environment variables\n\n- `HAPA_WIKI_ROOT` — defaults to `~/Desktop/Hapa_Worldbuilding_Wiki`.\n- `HAPA_GROWTH_AGENT_ROOT` — defaults to this repo.\n- `MTPLX_QWEN_BASE_URL` / `MTPLX_QWEN_MODEL` / `MTPLX_QWEN_API_KEY` — local OpenAI-compatible text model endpoint.\n- `HAPA_LTX_URL` / `HAPA_LTX_TOKEN` — optional local media generation node.\n- `HAPA_DEV_PROTO_ROOT` / `HAPA_DEV_PROTO_DB` — optional app registration target.\n\n## Verification\n\nMinimum repo-local checks that do not require long-running services:\n\n```bash\npython3 -m py_compile bin/hapa_wiki_growth_pass.py\npython3 "
+      },
+      "commandResult": {
+        "command": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY",
+        "cwd": "/Users/calderwong/Desktop/hapa-wiki-growth-agent",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 48,
+        "stdoutTail": "OK\n",
+        "stderrTail": "",
+        "outputHash": "3443bb5b383ae23fa47b952f83bf263a199d274cde859b4402cd5d2f0f737bac",
+        "passed": true
+      },
+      "roomProofRows": [
+        {
+          "roomName": "Bridge",
+          "panel": "Bridge Work Queue Relay Panel",
+          "socket": "bridge-hapa-wiki-growth-agent-card-socket",
+          "duty": "triage work: Bridge",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Dispatch",
+          "panel": "Dispatch Work Queue Relay Panel",
+          "socket": "dispatch-hapa-wiki-growth-agent-card-socket",
+          "duty": "triage work: Dispatch",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Review Gate",
+          "panel": "Review Gate Work Queue Relay Panel",
+          "socket": "review-gate-hapa-wiki-growth-agent-card-socket",
+          "duty": "triage work: Review Gate",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Comms",
+          "panel": "Comms Work Queue Relay Panel",
+          "socket": "comms-hapa-wiki-growth-agent-card-socket",
+          "duty": "triage work: Comms",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        }
+      ],
+      "proofState": "source_command_observed_not_equivalent",
+      "remainingGates": [
+        "map command output to each generated room behavior",
+        "capture browser room/panel/socket proof",
+        "compare generated ship behavior against source behavior",
+        "record human or verifier review before source behavior equivalence promotion"
+      ],
+      "noGoClaims": [
+        "Do not claim source behavior equivalence until read-only source checks are run and attached.",
+        "Do not claim Unity behavior parity from this source-equivalence pack alone.",
+        "Do not claim physical phone acceptance from this source-equivalence pack.",
+        "Do not claim full parity until source, Unity, browser, workboard, telemetry, and phone gates are all proven."
+      ]
+    },
+    {
+      "nodeId": "hapa-spec-scaffold",
+      "displayName": "hapa-spec-scaffold",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-spec-scaffold",
+      "parityTier": "browser_walkable_pilot",
+      "proofLane": "browser_pilot_source_requirements",
+      "releaseLane": "operator_demo_browser_pilot",
+      "shipClass": "Card Foundry Cruiser",
+      "selectedReason": "Sanitized compile pass validates local Python sources after excluding vendored environments and node dependency trees.",
+      "behaviorHypothesis": {
+        "nodeRole": "Spec/test scaffold",
+        "nodeMeaning": "Append-only specs and deterministic tests for protocol concepts.",
+        "packageName": null,
+        "packageScripts": [],
+        "shipClass": "Card Foundry Cruiser",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "readOnlyChecks": [
+        {
+          "id": "source-doc-contract",
+          "type": "source_inspection",
+          "command": "inspect README/AGENTS/manifest without mutation",
+          "expectedEvidence": "Source purpose, supported commands, and operating boundaries are quoted or summarized with file links.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "board-projection-check",
+          "type": "board_read",
+          "command": "read Overwatch/Quest Keeper projection for this node",
+          "expectedEvidence": "Ship workboard counts match append-only board projection.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-room-route-check",
+          "type": "browser_read",
+          "command": "open browser interior for hapa-spec-scaffold and verify room/panel/socket labels",
+          "expectedEvidence": "Browser route shows the expected ship rooms and source-behavior panel labels.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "telemetry-refresh-check",
+          "type": "telemetry_read",
+          "command": "run/read safe telemetry snapshot",
+          "expectedEvidence": "Telemetry panel reports repo/runtime signal from the same source path.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-truth-boundary-check",
+          "type": "contract_read",
+          "command": "compare hapa-spec-scaffold generated ship state against current parity contract",
+          "expectedEvidence": "Parity tier remains browser_walkable_pilot; no source/full parity claim is made by generated representation alone.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "source-entrypoint-gap",
+          "type": "gap",
+          "command": "define a read-only source behavior check before equivalence can be claimed",
+          "expectedEvidence": "A source-specific command/API/CLI/doc check is selected and added to the adapter.",
+          "mutationAllowed": false
+        }
+      ],
+      "sourceAnchors": [
+        {
+          "id": "source-root",
+          "kind": "source_path",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-spec-scaffold",
+          "summary": "/Users/calderwong/Desktop/hapa-spec-scaffold"
+        },
+        {
+          "id": "readme",
+          "kind": "documentation",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-spec-scaffold/README.md",
+          "summary": "Hapa Spec Scaffold"
+        },
+        {
+          "id": "agents",
+          "kind": "agent_protocol",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-spec-scaffold/AGENTS.md",
+          "summary": "AGENTS.md — Hapa Spec Scaffold"
+        },
+        {
+          "id": "package-scripts",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "package scripts not detected"
+        },
+        {
+          "id": "python-entrypoint",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "Python entrypoint not detected"
+        },
+        {
+          "id": "source-tree",
+          "kind": "source_surface",
+          "status": "missing",
+          "href": null,
+          "summary": "src directory not detected"
+        },
+        {
+          "id": "manifest",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "manifest not detected"
+        },
+        {
+          "id": "metadata",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "metadata manifest not detected"
+        },
+        {
+          "id": "channels",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "channel definition not detected"
+        },
+        {
+          "id": "config",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "config source not detected"
+        }
+      ],
+      "sourceExcerpts": {
+        "packageJson": null,
+        "readmeExcerpt": "# Hapa Spec Scaffold\n\nAppend-only Hapa specification scaffold and deterministic tests for small protocol/spec validations.\n\n## Status\n\nSource workspace normalized for local Hapa development on 2026-05-22.\n\n2026-05-26 standards determination: **scaffold exception, not an active node app runtime**. This repository intentionally contains an append-only specification ledger and deterministic test harness. It does not currently provide or claim a loopback API, app CLI, UI shell, or UI README/Markdown viewer.\n\nSee:\n\n- `AGENTS.md` for AI-agent operating guidance.\n- `docs/FEATURE_PARITY.md` for the Hapa node-app standard exception and promotion requirements.\n\n## Setup\n\n```bash\nNo package install required for the base scaffold.\n```\n\n## Run\n\n```bash\nEdit SPEC.md and add cases under tests/.\n```\n\n## Test / verification\n\n```bash\npython3 tests/run_all.py\npython3 -m py_compile tests/run_all.py\n```\n\n## Project structure\n\n- Source, tests, scripts, and app files live in this repository root unless noted otherwise.\n- Generated artifacts, databases, dependency folders, build outputs, and secrets are intentionally ignored by `.gitignore`.\n\n## Screenshots\n\nNo README screenshot has been captured yet for this source workspace. If a UI is promoted as canonical, store screenshots under `docs/assets/screenshots/` and embed them here.\n\n## License\n\nMIT License under Hapa.ai / Calder Wong. See `LICENSE`.\n\n\n<!-- HAPA-README-QUALITY-PASS-2026-05-22 -->\n\n## Hapa ecosystem context\n\n### Purpose\n\nSmall append-only specification scaffold for keeping Hapa protocol specs and deterministic tests together.\n\n### Current status\n\n- Status: **spec/test scaffold**.\n- Local source root: `${HAPA_NODE_ROOT}`.\n- This README is intended to be useful to both human operators and future agents: it should explain what the node is for, what it consumes, what it emits, how it connects to other Hapa nodes, and what should stay out of git.\n\n### Inputs\n\n- SPEC.md changes, deterministic test case files, expected outputs\n\n### ",
+        "agentsExcerpt": "# AGENTS.md — Hapa Spec Scaffold\n\nThis repo is a spec/test scaffold, not an active Hapa node app runtime.\n\n## Source of truth\n\n1. `SPEC.md` is append-only ground truth for facts, design choices, tests, changelog entries, and open questions.\n2. `tests/T-*` folders are deterministic replay evidence linked from `SPEC.md`.\n3. `README.md` and `docs/FEATURE_PARITY.md` describe repo status and standard exceptions.\n\n## Safe edit boundaries\n\n- Prefer appending to `SPEC.md`; do not rewrite prior facts, choices, tests, or changelog entries.\n- Add new deterministic tests under `tests/T-####/` by copying `tests/_template/`.\n- Keep generated outputs under `tests/**/out/`; they are ignored by git.\n- Do not add secrets, local credentials, dependency folders, build outputs, databases, or generated media to git.\n\n## Hapa node-app standard determination\n\nThis repository is intentionally a lightweight Markdown + Python deterministic-test scaffold. It currently has no package manifest, no server process, no UI shell, and no canonical feature spine that would justify a fake API/UI implementation.\n\nTherefore the correct standard posture is: explicit scaffold exception. API, CLI, UI, and README/Markdown viewer parity are not claimed as implemented node-app surfaces. The only verified executable surface is the local test harness:\n\n```bash\npython3 tests/run_all.py\n```\n\nIf this repo is later promoted into an active node app, future agents must add real surfaces over the same canonical feature spine before claiming parity:\n\n- loopback-first API, normally `/health`, `/capabilities`, and relevant `/v1/*` endpoints;\n- scriptable CLI commands for the same capabilities;\n- UI with a Docs/README/Protocol/Help entry rendering `README.md` safely with provenance;\n- updated `docs/FEATURE_PARITY.md` rows with verification evidence.\n\n## Verification gate before claiming success\n\nRun from repo root:\n\n```bash\npython3 tests/run_all.py\npython3 -m py_compile tests/run_all.py\n```\n\nThen inspect `git diff` to veri"
+      },
+      "commandResult": {
+        "command": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY",
+        "cwd": "/Users/calderwong/Desktop/hapa-spec-scaffold",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 43,
+        "stdoutTail": "OK\n",
+        "stderrTail": "",
+        "outputHash": "3443bb5b383ae23fa47b952f83bf263a199d274cde859b4402cd5d2f0f737bac",
+        "passed": true
+      },
+      "roomProofRows": [
+        {
+          "roomName": "Card Forge",
+          "panel": "Card Forge Card Forge Panel",
+          "socket": "card-forge-hapa-spec-scaffold-card-socket",
+          "duty": "forge card: Card Forge",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Index Core",
+          "panel": "Index Core Card Forge Panel",
+          "socket": "index-core-hapa-spec-scaffold-card-socket",
+          "duty": "forge card: Index Core",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Evaluation Lab",
+          "panel": "Evaluation Lab Card Forge Panel",
+          "socket": "evaluation-lab-hapa-spec-scaffold-card-socket",
+          "duty": "forge card: Evaluation Lab",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Vault",
+          "panel": "Vault Card Forge Panel",
+          "socket": "vault-hapa-spec-scaffold-card-socket",
+          "duty": "forge card: Vault",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        }
+      ],
+      "proofState": "source_command_observed_not_equivalent",
+      "remainingGates": [
+        "map command output to each generated room behavior",
+        "capture browser room/panel/socket proof",
+        "compare generated ship behavior against source behavior",
+        "record human or verifier review before source behavior equivalence promotion"
+      ],
+      "noGoClaims": [
+        "Do not claim source behavior equivalence until read-only source checks are run and attached.",
+        "Do not claim Unity behavior parity from this source-equivalence pack alone.",
+        "Do not claim physical phone acceptance from this source-equivalence pack.",
+        "Do not claim full parity until source, Unity, browser, workboard, telemetry, and phone gates are all proven."
+      ]
+    },
+    {
+      "nodeId": "hapa-crypto-node",
+      "displayName": "hapa-crypto-node",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-crypto-node",
+      "parityTier": "browser_walkable_pilot",
+      "proofLane": "browser_pilot_source_requirements",
+      "releaseLane": "operator_demo_browser_pilot",
+      "shipClass": "Agent Registry Tender",
+      "selectedReason": "Sanitized compile pass validates local Python sources after excluding vendored environments and node dependency trees.",
+      "behaviorHypothesis": {
+        "nodeRole": "Crypto/trust",
+        "nodeMeaning": "Encryption, signatures, identity proofs, and trust primitives.",
+        "packageName": null,
+        "packageScripts": [],
+        "shipClass": "Agent Registry Tender",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "readOnlyChecks": [
+        {
+          "id": "source-doc-contract",
+          "type": "source_inspection",
+          "command": "inspect README/AGENTS/manifest without mutation",
+          "expectedEvidence": "Source purpose, supported commands, and operating boundaries are quoted or summarized with file links.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "board-projection-check",
+          "type": "board_read",
+          "command": "read Overwatch/Quest Keeper projection for this node",
+          "expectedEvidence": "Ship workboard counts match append-only board projection.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-room-route-check",
+          "type": "browser_read",
+          "command": "open browser interior for hapa-crypto-node and verify room/panel/socket labels",
+          "expectedEvidence": "Browser route shows the expected ship rooms and source-behavior panel labels.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "telemetry-refresh-check",
+          "type": "telemetry_read",
+          "command": "run/read safe telemetry snapshot",
+          "expectedEvidence": "Telemetry panel reports repo/runtime signal from the same source path.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-truth-boundary-check",
+          "type": "contract_read",
+          "command": "compare hapa-crypto-node generated ship state against current parity contract",
+          "expectedEvidence": "Parity tier remains browser_walkable_pilot; no source/full parity claim is made by generated representation alone.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "source-entrypoint-gap",
+          "type": "gap",
+          "command": "define a read-only source behavior check before equivalence can be claimed",
+          "expectedEvidence": "A source-specific command/API/CLI/doc check is selected and added to the adapter.",
+          "mutationAllowed": false
+        }
+      ],
+      "sourceAnchors": [
+        {
+          "id": "source-root",
+          "kind": "source_path",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-crypto-node",
+          "summary": "/Users/calderwong/Desktop/hapa-crypto-node"
+        },
+        {
+          "id": "readme",
+          "kind": "documentation",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-crypto-node/README.md",
+          "summary": "Hapa Crypto Node"
+        },
+        {
+          "id": "agents",
+          "kind": "agent_protocol",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-crypto-node/AGENTS.md",
+          "summary": "Hapa Crypto Node Agent Guide"
+        },
+        {
+          "id": "package-scripts",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "package scripts not detected"
+        },
+        {
+          "id": "python-entrypoint",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "Python entrypoint not detected"
+        },
+        {
+          "id": "source-tree",
+          "kind": "source_surface",
+          "status": "missing",
+          "href": null,
+          "summary": "src directory not detected"
+        },
+        {
+          "id": "manifest",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "manifest not detected"
+        },
+        {
+          "id": "metadata",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "metadata manifest not detected"
+        },
+        {
+          "id": "channels",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "channel definition not detected"
+        },
+        {
+          "id": "config",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "config source not detected"
+        }
+      ],
+      "sourceExcerpts": {
+        "packageJson": null,
+        "readmeExcerpt": "# Hapa Crypto Node\n\nSwift-native cryptography and identity service for the Hapa.ai node ecosystem.\n\nVerified from this repository on 2026-05-21:\n\n- SwiftPM package name: `hapa-crypto-node`\n- Products: executable `hapa-crypto-node`, library `HapaCrypto`\n- Runtime stack: Swift 5.9+, macOS 14+, Hummingbird 2, Swift Argument Parser, CryptoKit\n- Default bind address: `127.0.0.1`\n- Default port: `8736`\n- Auth: `Bearer <token>` for `/v1/*` endpoints; `/health` and `/` are public\n- UI: `web/index.html`, served from `/` when launched from the repository root or with `--cwd` pointing at a directory containing `web/index.html`\n\n## Role in Hapa\n\nHapa Crypto Node is the local trust and cryptography boundary for Hapa. Its job is to keep encryption, signing, hashing, key exchange, and identity key generation detached from wallet/UI layers so higher-level Hapa nodes can request cryptographic operations without owning the implementation details.\n\nInferred ecosystem role: trust/keys/crypto substrate for wallet, provenance, identity, and node-to-node verification workflows. This repo exposes the primitives; it does not yet prove a full wallet, NFT, or peer-to-peer runtime by itself.\n\nGlobal wiki note: `../Hapa_Worldbuilding_Wiki/Nodes/Existing/hapa-crypto-node.md` (Obsidian link: `[[Nodes/Existing/hapa-crypto-node|hapa-crypto-node]]`).\n\n## Capabilities\n\nImplemented in `Sources/HapaCrypto` and wired through `Sources/hapa-crypto-node/App.swift`:\n\n- AES-GCM symmetric encryption/decryption\n- Ed25519 key generation, signing, and verification\n- P256 key agreement/shared secret generation\n- SHA-256 and SHA-512 hashing\n- Token-gated HTTP control plane\n- Static local dashboard for checking connection and capabilities\n\n## HTTP interface\n\nDefault base URL:\n\n```text\nhttp://127.0.0.1:8736\n```\n\nPublic endpoints:\n\n- `GET /` — serves `web/index.html`\n- `GET /health` — returns JSON health status\n\nBearer-authenticated endpoints under `/v1/*`:\n\n- `GET /v1/capabilities`\n- `POST /v1/identity/generate`\n- `",
+        "agentsExcerpt": "# Hapa Crypto Node Agent Guide\n\n## Node Role\n\n`hapa-crypto-node` is the local trust and cryptography boundary for Hapa. It provides loopback HTTP and Swift CLI surfaces for hashing, signing, verification, key generation, encryption, decryption, and key agreement so higher-level nodes do not each reimplement crypto primitives.\n\n## Source Of Truth\n\n- `Package.swift` defines the SwiftPM package, executable, library, and dependency graph.\n- `Sources/HapaCrypto/` contains reusable CryptoKit-backed primitives.\n- `Sources/hapa-crypto-node/` owns the CLI and Hummingbird server.\n- `Tests/hapa-crypto-nodeTests/` covers core crypto behavior.\n- `web/index.html` is the local dashboard and should stay static and dependency-light.\n- `README.md` and `SECURITY.md` define operator-facing usage and publication safety.\n\n## Safe Edit Boundaries\n\n- Keep the default bind host on `127.0.0.1` and keep `/v1/*` bearer-token [REDACTED]\n- Never commit `.node_token`, real private keys, symmetric keys, signatures tied to private material, `.env` files, or generated secret fixtures.\n- Prefer adding endpoint tests before changing request/response shapes.\n- Keep browser UI examples placeholder-only; do not paste live keys or tokens into docs.\n- Treat command output containing private keys as sensitive even when it is generated locally for testing.\n\n## Hapa Connectivity\n\n- Reads requests from local Hapa nodes that need trust, identity, provenance, or payload protection.\n- Produces signatures, hashes, encrypted payloads, public keys, and verification responses for downstream nodes.\n- Related nodes: `hapa-keys-node`, `hapa-telemetry-node`, `hapa-lance-node`, `hapa_second_brain`, and the Hapa wiki node notes.\n- Heavy or durable relation records belong in `hapa-vault`; this repo should keep only source, tests, docs, and tiny fixtures.\n\n## Verification\n\n```bash\nswift build\nswift test\nswift run hapa-crypto-node serve --port 8736 --cwd ${HAPA_NODE_ROOT}\ncurl http://127.0.0.1:8736/health\n```\n\nBefore publication,"
+      },
+      "commandResult": {
+        "command": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY",
+        "cwd": "/Users/calderwong/Desktop/hapa-crypto-node",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 167,
+        "stdoutTail": "OK\n",
+        "stderrTail": "",
+        "outputHash": "3443bb5b383ae23fa47b952f83bf263a199d274cde859b4402cd5d2f0f737bac",
+        "passed": true
+      },
+      "roomProofRows": [
+        {
+          "roomName": "Crew Registry",
+          "panel": "Crew Registry Crew Dispatch Panel",
+          "socket": "crew-registry-hapa-crypto-node-card-socket",
+          "duty": "dispatch crew: Crew Registry",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Dispatch Bay",
+          "panel": "Dispatch Bay Crew Dispatch Panel",
+          "socket": "dispatch-bay-hapa-crypto-node-card-socket",
+          "duty": "dispatch crew: Dispatch Bay",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Protocol Console",
+          "panel": "Protocol Console Crew Dispatch Panel",
+          "socket": "protocol-console-hapa-crypto-node-card-socket",
+          "duty": "dispatch crew: Protocol Console",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Recruitment",
+          "panel": "Recruitment Crew Dispatch Panel",
+          "socket": "recruitment-hapa-crypto-node-card-socket",
+          "duty": "dispatch crew: Recruitment",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        }
+      ],
+      "proofState": "source_command_observed_not_equivalent",
+      "remainingGates": [
+        "map command output to each generated room behavior",
+        "capture browser room/panel/socket proof",
+        "compare generated ship behavior against source behavior",
+        "record human or verifier review before source behavior equivalence promotion"
+      ],
+      "noGoClaims": [
+        "Do not claim source behavior equivalence until read-only source checks are run and attached.",
+        "Do not claim Unity behavior parity from this source-equivalence pack alone.",
+        "Do not claim physical phone acceptance from this source-equivalence pack.",
+        "Do not claim full parity until source, Unity, browser, workboard, telemetry, and phone gates are all proven."
+      ]
+    },
+    {
+      "nodeId": "hapa-avatars-pose-references",
+      "displayName": "Hapa_Avatars_Pose_References",
+      "sourcePath": "/Users/calderwong/Desktop/Hapa_Avatars_Pose_References",
+      "parityTier": "browser_walkable_pilot",
+      "proofLane": "browser_pilot_source_requirements",
+      "releaseLane": "operator_demo_browser_pilot",
+      "shipClass": "Media Foundry Carrier",
+      "selectedReason": "Sanitized compile pass validates local Python sources after excluding vendored environments and node dependency trees.",
+      "behaviorHypothesis": {
+        "nodeRole": "Discovered local Hapa directory",
+        "nodeMeaning": "Detected by Quest Keeper directory scan; verify README/source before treating as canonical.",
+        "packageName": null,
+        "packageScripts": [],
+        "shipClass": "Media Foundry Carrier",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "readOnlyChecks": [
+        {
+          "id": "source-doc-contract",
+          "type": "source_inspection",
+          "command": "inspect README/AGENTS/manifest without mutation",
+          "expectedEvidence": "Source purpose, supported commands, and operating boundaries are quoted or summarized with file links.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "board-projection-check",
+          "type": "board_read",
+          "command": "read Overwatch/Quest Keeper projection for this node",
+          "expectedEvidence": "Ship workboard counts match append-only board projection.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-room-route-check",
+          "type": "browser_read",
+          "command": "open browser interior for hapa-avatars-pose-references and verify room/panel/socket labels",
+          "expectedEvidence": "Browser route shows the expected ship rooms and source-behavior panel labels.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "telemetry-refresh-check",
+          "type": "telemetry_read",
+          "command": "run/read safe telemetry snapshot",
+          "expectedEvidence": "Telemetry panel reports repo/runtime signal from the same source path.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-truth-boundary-check",
+          "type": "contract_read",
+          "command": "compare hapa-avatars-pose-references generated ship state against current parity contract",
+          "expectedEvidence": "Parity tier remains browser_walkable_pilot; no source/full parity claim is made by generated representation alone.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "source-entrypoint-gap",
+          "type": "gap",
+          "command": "define a read-only source behavior check before equivalence can be claimed",
+          "expectedEvidence": "A source-specific command/API/CLI/doc check is selected and added to the adapter.",
+          "mutationAllowed": false
+        }
+      ],
+      "sourceAnchors": [
+        {
+          "id": "source-root",
+          "kind": "source_path",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/Hapa_Avatars_Pose_References",
+          "summary": "/Users/calderwong/Desktop/Hapa_Avatars_Pose_References"
+        },
+        {
+          "id": "readme",
+          "kind": "documentation",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/Hapa_Avatars_Pose_References/README.md",
+          "summary": "Hapa Avatars - Pose Reference Sheets for 3D Generative AI"
+        },
+        {
+          "id": "agents",
+          "kind": "agent_protocol",
+          "status": "missing",
+          "href": null,
+          "summary": "AGENTS.md not detected"
+        },
+        {
+          "id": "package-scripts",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "package scripts not detected"
+        },
+        {
+          "id": "python-entrypoint",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "Python entrypoint not detected"
+        },
+        {
+          "id": "source-tree",
+          "kind": "source_surface",
+          "status": "missing",
+          "href": null,
+          "summary": "src directory not detected"
+        },
+        {
+          "id": "manifest",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "manifest not detected"
+        },
+        {
+          "id": "metadata",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "metadata manifest not detected"
+        },
+        {
+          "id": "channels",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "channel definition not detected"
+        },
+        {
+          "id": "config",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "config source not detected"
+        }
+      ],
+      "sourceExcerpts": {
+        "packageJson": null,
+        "readmeExcerpt": "# Hapa Avatars - Pose Reference Sheets for 3D Generative AI\n\n**Purpose**: Clean, neutral-background multi-pose reference images optimized for image-to-3D pipelines (Trellis, LiTo, Meshy, etc.).\n\n**Format**: Each sheet contains standardized views on a pure light gray seamless background with even studio lighting:\n- Front neutral standing\n- Left side profile\n- Right side profile  \n- Back view\n- Relaxed T-pose\n- Dynamic / action pose (role-appropriate)\n\n**Generated using**: Existing high-quality ChatGPT character references via image editing for maximum identity consistency.\n\n## Generated Pose Sheets (as of 2026-05-30)\n\n| Avatar     | Rarity    | File                        | Notes |\n|------------|-----------|-----------------------------|-------|\n| Reaper     | Mythic    | Reaper_Pose_Sheet.jpg      | Tactical recon with red/white cap + armor |\n| Nat        | Mythic    | Nat_Pose_Sheet.jpg         | Ship operator, black tactical suit |\n| Bella      | Mythic    | Bella_Pose_Sheet.jpg       | Tactical coordinator with headset/sidearm |\n| M.O.T.H.E.R. | Legendary | MOTHER_Pose_Sheet.jpg    | Hardened dual-blade field commander |\n| Thorson    | Mythic    | Thorson_Pose_Sheet.jpg     | Comms/lore-DJ with pink cat-ear headset + cat companion |\n| Blue       | Mythic    | Blue_Pose_Sheet.jpg        | Cool-headed technical support (blue accents) |\n| Eric       | Legendary | Eric_Pose_Sheet.jpg        | Defensive warrior with shield & sword |\n| Magda      | Legendary | Magda_Pose_Sheet.jpg       | Squad protector with signature red shield |\n\n## Source\n- Raw character references: `/Users/calderwong/Desktop/Avatars/<Name>/`\n- Canon dossiers: `/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Avatars/`\n\n## Recommended Usage for 3D\n- Feed the full sheet or individual crops into your preferred image-to-3D tool.\n- For best results, use the T-pose or front/side/back views.\n- These maintain strong visual consistency with the existing Hapa avatar canon.\n\n---\n\n**Next**: More avatars can ",
+        "agentsExcerpt": null
+      },
+      "commandResult": {
+        "command": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY",
+        "cwd": "/Users/calderwong/Desktop/Hapa_Avatars_Pose_References",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 42,
+        "stdoutTail": "OK\n",
+        "stderrTail": "",
+        "outputHash": "3443bb5b383ae23fa47b952f83bf263a199d274cde859b4402cd5d2f0f737bac",
+        "passed": true
+      },
+      "roomProofRows": [
+        {
+          "roomName": "Render Deck",
+          "panel": "Render Deck Media Production Carrier Panel",
+          "socket": "render-deck-hapa-avatars-pose-references-card-socket",
+          "duty": "stage media: Render Deck",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Avatar Bay",
+          "panel": "Avatar Bay Media Production Carrier Panel",
+          "socket": "avatar-bay-hapa-avatars-pose-references-card-socket",
+          "duty": "stage media: Avatar Bay",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Review Theater",
+          "panel": "Review Theater Media Production Carrier Panel",
+          "socket": "review-theater-hapa-avatars-pose-references-card-socket",
+          "duty": "stage media: Review Theater",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Cargo Bay",
+          "panel": "Cargo Bay Media Production Carrier Panel",
+          "socket": "cargo-bay-hapa-avatars-pose-references-card-socket",
+          "duty": "stage media: Cargo Bay",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        }
+      ],
+      "proofState": "source_command_observed_not_equivalent",
+      "remainingGates": [
+        "map command output to each generated room behavior",
+        "capture browser room/panel/socket proof",
+        "compare generated ship behavior against source behavior",
+        "record human or verifier review before source behavior equivalence promotion"
+      ],
+      "noGoClaims": [
+        "Do not claim source behavior equivalence until read-only source checks are run and attached.",
+        "Do not claim Unity behavior parity from this source-equivalence pack alone.",
+        "Do not claim physical phone acceptance from this source-equivalence pack.",
+        "Do not claim full parity until source, Unity, browser, workboard, telemetry, and phone gates are all proven."
+      ]
+    }
+  ],
+  "safety": {
+    "readOnlyCommandsOnly": true,
+    "credentialAccessRequired": false,
+    "authorizationHeadersSent": 0,
+    "liveServiceCalls": false,
+    "datasetWrites": false,
+    "repoMutation": false,
+    "serviceStart": false,
+    "prefabWrites": false,
+    "persistentSceneWrites": false,
+    "sourceBehaviorEquivalenceClaimed": false,
+    "physicalPhoneAcceptanceClaimed": false,
+    "fullParityClaimed": false,
+    "rawSecretsStored": false
+  }
+}

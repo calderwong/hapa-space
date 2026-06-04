@@ -16,12 +16,19 @@ namespace HapaBlackHorizon.Runtime
         [SerializeField] private Vector3 entryOffset = new Vector3(0f, 0.12f, -0.65f);
         [SerializeField] private float interiorFieldOfView = 66f;
         [SerializeField] private float interiorNearClipPlane = 0.04f;
+        [SerializeField] private float phoneYawLimitDegrees = 78f;
+        [SerializeField] private float phonePitchLimitDegrees = 42f;
+        [SerializeField] private float phoneRollLimitDegrees = 14f;
+        [SerializeField] private float phoneTranslationLimitMeters = 0.24f;
 
         private NodeShipView activeInteriorShip;
         private Vector3 previousCameraPosition;
         private Quaternion previousCameraRotation;
         private float previousFieldOfView;
         private float previousNearClipPlane;
+        private Vector3 interiorCameraBasePosition;
+        private Quaternion interiorCameraBaseRotation = Quaternion.identity;
+        private bool hasInteriorCameraBasePose;
 
         public bool IsInsideInterior => activeInteriorShip != null;
         public NodeShipView ActiveInteriorShip => activeInteriorShip;
@@ -117,9 +124,59 @@ namespace HapaBlackHorizon.Runtime
                 controlledCamera.transform.SetPositionAndRotation(
                     cameraPosition,
                     Quaternion.LookRotation(lookDirection, Vector3.up));
+                interiorCameraBasePosition = controlledCamera.transform.position;
+                interiorCameraBaseRotation = controlledCamera.transform.rotation;
+                hasInteriorCameraBasePose = true;
             }
 
             Debug.Log($"Entered walkable Hapa interior for {activeInteriorShip.Node?.id ?? activeInteriorShip.name}. Press O or Esc to exit.", this);
+            return true;
+        }
+
+        public bool ApplyPhoneCameraPose(HapaCommand command, NodeShipView targetShip = null)
+        {
+            ResolveReferences();
+
+            var ship = targetShip != null ? targetShip : activeInteriorShip ?? ResolveSelectedShip();
+            if (ship == null || !ship.HasWalkableInterior)
+            {
+                return false;
+            }
+
+            if (activeInteriorShip != ship)
+            {
+                if (!EnterShip(ship))
+                {
+                    return false;
+                }
+            }
+
+            if (controlledCamera == null)
+            {
+                return false;
+            }
+
+            if (!hasInteriorCameraBasePose)
+            {
+                interiorCameraBasePosition = controlledCamera.transform.position;
+                interiorCameraBaseRotation = controlledCamera.transform.rotation;
+                hasInteriorCameraBasePose = true;
+            }
+
+            var yaw = Mathf.Clamp(command.motionYaw, -phoneYawLimitDegrees, phoneYawLimitDegrees);
+            var pitch = Mathf.Clamp(command.motionPitch, -phonePitchLimitDegrees, phonePitchLimitDegrees);
+            var roll = Mathf.Clamp(command.motionRoll, -phoneRollLimitDegrees, phoneRollLimitDegrees);
+            var localOffset = new Vector3(
+                Mathf.Clamp(command.motionX / 100f, -1f, 1f) * phoneTranslationLimitMeters,
+                Mathf.Clamp(command.motionY / 100f, -1f, 1f) * phoneTranslationLimitMeters,
+                Mathf.Clamp(command.motionZ / 100f, -1f, 1f) * phoneTranslationLimitMeters);
+            var cameraOffset = interiorCameraBaseRotation * localOffset;
+            var cameraRotation = interiorCameraBaseRotation * Quaternion.Euler(-pitch, yaw, -roll);
+
+            controlledCamera.transform.SetPositionAndRotation(
+                interiorCameraBasePosition + cameraOffset,
+                cameraRotation);
+
             return true;
         }
 
@@ -143,6 +200,7 @@ namespace HapaBlackHorizon.Runtime
 
             Debug.Log($"Exited walkable Hapa interior for {activeInteriorShip.Node?.id ?? activeInteriorShip.name}.", this);
             activeInteriorShip = null;
+            hasInteriorCameraBasePose = false;
         }
 
         private NodeShipView ResolveSelectedShip()

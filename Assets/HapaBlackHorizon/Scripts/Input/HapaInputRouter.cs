@@ -18,6 +18,7 @@ namespace HapaBlackHorizon.Interaction
         PlayNodeDutyCard,
         ToggleInterior,
         EnterInterior,
+        SetInteriorCameraPose,
         ExitInterior,
         CycleOverwatchFilter,
         ApplyOverwatchFilter,
@@ -53,6 +54,20 @@ namespace HapaBlackHorizon.Interaction
         public string confirmationState;
         public string authorityResult;
         public string redactedProvenance;
+        public string orientationMode;
+        public string controlIntent;
+        public string motionSource;
+        public string motionPermission;
+        public bool motionSensorActive;
+        public float motionYaw;
+        public float motionPitch;
+        public float motionRoll;
+        public float motionX;
+        public float motionY;
+        public float motionZ;
+        public string motionUpdatedAt;
+        public string motionPrivacy;
+        public string sessionCode;
 
         public static HapaCommand Create(
             HapaCommandType type,
@@ -68,7 +83,21 @@ namespace HapaBlackHorizon.Interaction
             string authorityGrantId = "",
             string confirmationState = "",
             string authorityResult = "",
-            string redactedProvenance = "")
+            string redactedProvenance = "",
+            string orientationMode = "",
+            string controlIntent = "",
+            string motionSource = "",
+            string motionPermission = "",
+            bool motionSensorActive = false,
+            float motionYaw = 0f,
+            float motionPitch = 0f,
+            float motionRoll = 0f,
+            float motionX = 0f,
+            float motionY = 0f,
+            float motionZ = 0f,
+            string motionUpdatedAt = "",
+            string motionPrivacy = "",
+            string sessionCode = "")
         {
             return new HapaCommand
             {
@@ -85,7 +114,21 @@ namespace HapaBlackHorizon.Interaction
                 authorityGrantId = authorityGrantId,
                 confirmationState = confirmationState,
                 authorityResult = authorityResult,
-                redactedProvenance = redactedProvenance
+                redactedProvenance = redactedProvenance,
+                orientationMode = orientationMode,
+                controlIntent = controlIntent,
+                motionSource = motionSource,
+                motionPermission = motionPermission,
+                motionSensorActive = motionSensorActive,
+                motionYaw = motionYaw,
+                motionPitch = motionPitch,
+                motionRoll = motionRoll,
+                motionX = motionX,
+                motionY = motionY,
+                motionZ = motionZ,
+                motionUpdatedAt = motionUpdatedAt,
+                motionPrivacy = motionPrivacy,
+                sessionCode = sessionCode
             };
         }
     }
@@ -99,6 +142,7 @@ namespace HapaBlackHorizon.Interaction
     public sealed class HapaPhoneCommandEnvelope
     {
         public string commandId;
+        public string createdAt;
         public string command;
         public string targetId;
         public string cardId;
@@ -106,6 +150,11 @@ namespace HapaBlackHorizon.Interaction
         public int direction;
         public Vector2 screenPosition;
         public string provenance;
+        public string orientationMode;
+        public string controlIntent;
+        public HapaPhoneMotionEnvelope motion;
+        public string motionPrivacy;
+        public string sessionCode;
         public string filterKind;
         public string filterValue;
         public string operationId;
@@ -113,6 +162,21 @@ namespace HapaBlackHorizon.Interaction
         public string confirmationState;
         public string authorityResult;
         public string redactedProvenance;
+    }
+
+    [Serializable]
+    public sealed class HapaPhoneMotionEnvelope
+    {
+        public string source;
+        public string permission;
+        public bool sensorActive;
+        public float yaw;
+        public float pitch;
+        public float roll;
+        public float x;
+        public float y;
+        public float z;
+        public string updatedAt;
     }
 
     [DisallowMultipleComponent]
@@ -423,7 +487,12 @@ namespace HapaBlackHorizon.Interaction
             string authorityGrantId = "",
             string confirmationState = "",
             string authorityResult = "",
-            string redactedProvenance = "")
+            string redactedProvenance = "",
+            string orientationMode = "",
+            string controlIntent = "",
+            HapaPhoneMotionEnvelope motion = null,
+            string motionPrivacy = "",
+            string sessionCode = "")
         {
             if (!TryParseCommand(command, out var commandType))
             {
@@ -445,7 +514,21 @@ namespace HapaBlackHorizon.Interaction
                 authorityGrantId,
                 confirmationState,
                 authorityResult,
-                redactedProvenance));
+                redactedProvenance,
+                orientationMode,
+                controlIntent,
+                motion?.source ?? string.Empty,
+                motion?.permission ?? string.Empty,
+                motion != null && motion.sensorActive,
+                motion?.yaw ?? 0f,
+                motion?.pitch ?? 0f,
+                motion?.roll ?? 0f,
+                motion?.x ?? 0f,
+                motion?.y ?? 0f,
+                motion?.z ?? 0f,
+                motion?.updatedAt ?? string.Empty,
+                motionPrivacy,
+                sessionCode));
             return true;
         }
 
@@ -494,11 +577,17 @@ namespace HapaBlackHorizon.Interaction
                 envelope.authorityGrantId,
                 envelope.confirmationState,
                 envelope.authorityResult,
-                envelope.redactedProvenance);
+                envelope.redactedProvenance,
+                envelope.orientationMode,
+                envelope.controlIntent,
+                envelope.motion,
+                envelope.motionPrivacy,
+                envelope.sessionCode);
         }
 
         public void Execute(HapaCommand command)
         {
+            ResolveReferences();
             ApplyCommandDefaults(ref command);
 
             if (string.IsNullOrWhiteSpace(command.provenance))
@@ -529,6 +618,14 @@ namespace HapaBlackHorizon.Interaction
                     if (interiorShip != null)
                     {
                         interiorNavigator?.EnterShip(interiorShip);
+                    }
+                    break;
+                case HapaCommandType.SetInteriorCameraPose:
+                    SelectCommandTargetIfPresent(command.targetId);
+                    var cameraShip = ResolveCurrentShip();
+                    if (interiorNavigator == null || !interiorNavigator.ApplyPhoneCameraPose(command, cameraShip))
+                    {
+                        Debug.LogWarning("HapaInputRouter could not apply phone interior camera pose because no walkable interior target was available.", this);
                     }
                     break;
                 case HapaCommandType.ExitInterior:

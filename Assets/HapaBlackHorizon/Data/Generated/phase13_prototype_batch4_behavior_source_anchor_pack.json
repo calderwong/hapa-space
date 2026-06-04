@@ -1,0 +1,388 @@
+{
+  "schemaVersion": "0.1.0",
+  "generatedAt": "2026-06-04T00:18:53.178Z",
+  "truthStatus": "generated_batch4_behavior_source_anchor_requirements",
+  "phase": "Phase 13 / Prototype Batch 4 Behavior Source Proof",
+  "taskId": "phase13-prototype-batch4-behavior-source-anchor-pack",
+  "source": {
+    "workContract": "phase13_prototype_source_runtime_work_contract.json",
+    "workContractHash": "74eec1381e378c42754f60b2f6bb9f60b4ff63d1f3810f6e8f00416cb3aa201f"
+  },
+  "summary": {
+    "nodeCount": 3,
+    "currentPrototypeShipCount": 3,
+    "currentRuntimeOrBrowserShipCount": 49,
+    "excludedBlockedNodeIds": [
+      "hapa-ac"
+    ],
+    "behaviorReadyForPromotionReviewCount": 3,
+    "behaviorPartialCount": 0,
+    "behaviorGapCount": 0,
+    "verifiedOrObservedBehaviorAnchorCount": 13,
+    "proofStateCounts": {
+      "behavior_anchor_ready_for_runtime_promotion_review": 3
+    },
+    "runtimePromotionClaims": 0,
+    "sourceBehaviorEquivalenceVerifiedCount": 0,
+    "unityAcceptedCount": 0,
+    "physicalPhoneAcceptedCount": 0,
+    "fullParityClaims": 0,
+    "canonPromotedCount": 0,
+    "generatedAssetPromotedCount": 0,
+    "prefabWrites": false,
+    "persistentSceneWrites": false,
+    "contractHash": "59635a54649b975e48ae416bbf6eda8255a3e23d17d5a23cd6779597b46e86e0"
+  },
+  "safety": {
+    "readOnlySourceInspection": true,
+    "runtimePromotionApplied": false,
+    "sourceBehaviorEquivalenceClaimed": false,
+    "unityAcceptanceClaimed": false,
+    "physicalPhoneAcceptanceClaimed": false,
+    "fullParityClaimed": false,
+    "canonPromotion": false,
+    "generatedAssetPromotion": false,
+    "prefabWrites": false,
+    "persistentSceneWrites": false
+  },
+  "nodes": [
+    {
+      "nodeId": "hapa-proto-dev-alpha-oh-hi-m",
+      "displayName": "hapa-proto-dev-alpha-oh-hi-m",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-proto-dev-alpha-oh-hi-m",
+      "shipClass": "Command App Cruiser",
+      "board": {
+        "status": "unknown_in_work_contract",
+        "summary": "Work contract does not include a board projection row for this discovered local candidate."
+      },
+      "previousProofState": "ready_for_first_browser_runtime_slice",
+      "behaviorProofState": "behavior_anchor_ready_for_runtime_promotion_review",
+      "behaviorAnchorCount": 5,
+      "verifiedOrObservedBehaviorAnchorCount": 5,
+      "missingBehaviorAnchorIds": [],
+      "anchors": [
+        {
+          "id": "nested-documentation",
+          "status": "verified",
+          "count": 4,
+          "samples": [
+            {
+              "href": "/Users/calderwong/Desktop/hapa-proto-dev-alpha-oh-hi-m/AGENTS.md",
+              "summary": "HAPA Proto Dev Alpha — O H Hi M",
+              "hash": "3010b4032bcda465e0e28151cf55a733f6d5539ce8a3fa64ff3bcda07ee5f29a"
+            },
+            {
+              "href": "/Users/calderwong/Desktop/hapa-proto-dev-alpha-oh-hi-m/campfire.md",
+              "summary": "Start here...",
+              "hash": "4c5e1a142710e4bdd862d57d92bb2f55ebee1c602086df6577127267c9319e55"
+            },
+            {
+              "href": "/Users/calderwong/Desktop/hapa-proto-dev-alpha-oh-hi-m/README.md",
+              "summary": "Hapa Proto Dev Alpha — O H Hi M",
+              "hash": "a279c8ab913437100b5c0ae83098da005f25dcbb4263fd8abb50fe5bf28e631a"
+            },
+            {
+              "href": "/Users/calderwong/Desktop/hapa-proto-dev-alpha-oh-hi-m/src/README.md",
+              "summary": "Behavior source stub for the proto node. This keeps behavior/source evidence",
+              "hash": "f529387e14fa2f6ec60b23d4efdab67de9caeb9d13ea2f6078efc3c297cfbfd0"
+            }
+          ],
+          "summary": "4 Markdown/README document(s) found"
+        },
+        {
+          "id": "nested-package-scripts",
+          "status": "verified",
+          "count": 1,
+          "scripts": [
+            "start",
+            "health",
+            "lint"
+          ],
+          "samples": [
+            {
+              "href": "/Users/calderwong/Desktop/hapa-proto-dev-alpha-oh-hi-m/package.json",
+              "scripts": [
+                "start",
+                "health",
+                "lint"
+              ],
+              "hash": "995ad31f135cd062d922f83f62ad23d7773061f38fa5879b9ef18e4217402534"
+            }
+          ],
+          "summary": "start, health, lint"
+        },
+        {
+          "id": "python-or-tool-entrypoint",
+          "status": "verified",
+          "count": 1,
+          "entrypoints": [
+            "/Users/calderwong/Desktop/hapa-proto-dev-alpha-oh-hi-m/main.py"
+          ],
+          "samples": [
+            "/Users/calderwong/Desktop/hapa-proto-dev-alpha-oh-hi-m/main.py"
+          ],
+          "summary": "1 Python/tool entrypoint(s) found"
+        },
+        {
+          "id": "behavior-source-tree",
+          "status": "observed_source",
+          "count": 1,
+          "dirs": [
+            "src"
+          ],
+          "summary": "src"
+        },
+        {
+          "id": "asset-or-workspace-corpus",
+          "status": "observed_source",
+          "count": 2,
+          "dirs": [
+            "assets",
+            "src"
+          ],
+          "mediaFiles": [],
+          "summary": "2 top-level directorie(s), 0 media/archive file(s)"
+        }
+      ],
+      "runtimePromotionBlockers": [
+        "runtime ship and walkable interior not verified",
+        "ship card cannot yet build runtime ship",
+        "interior remains prototype/spec or preview-only",
+        "original/reference behavior parity proof not yet recorded",
+        "physical phone per-node acceptance not yet recorded",
+        "runtimeBacked=false",
+        "buildableCard=false",
+        "walkableInterior=false",
+        "source behavior equivalence unverified"
+      ],
+      "recommendedNextAction": "Eligible for a separate runtime promotion-review apply slice after generated browser/interior route remains stable.",
+      "noGoClaims": [
+        "Do not claim runtime-backed ship before browser/runtime or Unity proof exists.",
+        "Do not claim source behavior equivalence from generated role/room mappings.",
+        "Do not claim physical phone acceptance without a real phone artifact.",
+        "Do not claim Unity runtime parity from browser promotion alone.",
+        "Do not claim full parity until source, browser, Unity, phone, telemetry, workboard, and room evidence all pass."
+      ]
+    },
+    {
+      "nodeId": "hapa-ac",
+      "displayName": "hapa-ac",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-ac",
+      "shipClass": "Utility Scout",
+      "board": {
+        "status": "unknown_in_work_contract",
+        "summary": "Work contract does not include a board projection row for this discovered local candidate."
+      },
+      "previousProofState": "ready_for_first_browser_runtime_slice",
+      "behaviorProofState": "behavior_anchor_ready_for_runtime_promotion_review",
+      "behaviorAnchorCount": 5,
+      "verifiedOrObservedBehaviorAnchorCount": 3,
+      "missingBehaviorAnchorIds": [
+        "behavior-source-tree",
+        "asset-or-workspace-corpus"
+      ],
+      "anchors": [
+        {
+          "id": "nested-documentation",
+          "status": "verified",
+          "count": 2,
+          "samples": [
+            {
+              "href": "/Users/calderwong/Desktop/hapa-ac/AGENTS.md",
+              "summary": "HAPA AC AGENTS",
+              "hash": "aad94077defcced512626f07fc91c69d88194dec495e8ab39364555dfb6b174d"
+            },
+            {
+              "href": "/Users/calderwong/Desktop/hapa-ac/README.md",
+              "summary": "Hapa AC",
+              "hash": "c382a62549150d37850dd4f419adbc333300d3f3ec9a8bfac318c7cd31b6344f"
+            }
+          ],
+          "summary": "2 Markdown/README document(s) found"
+        },
+        {
+          "id": "nested-package-scripts",
+          "status": "verified",
+          "count": 1,
+          "scripts": [
+            "start",
+            "health",
+            "smoke"
+          ],
+          "samples": [
+            {
+              "href": "/Users/calderwong/Desktop/hapa-ac/package.json",
+              "scripts": [
+                "start",
+                "health",
+                "smoke"
+              ],
+              "hash": "aba19c38e611439efec17e459526d9000df222e8c06d602ec5a24b3fd4b99ea6"
+            }
+          ],
+          "summary": "start, health, smoke"
+        },
+        {
+          "id": "python-or-tool-entrypoint",
+          "status": "verified",
+          "count": 1,
+          "entrypoints": [
+            "/Users/calderwong/Desktop/hapa-ac/main.py"
+          ],
+          "samples": [
+            "/Users/calderwong/Desktop/hapa-ac/main.py"
+          ],
+          "summary": "1 Python/tool entrypoint(s) found"
+        },
+        {
+          "id": "behavior-source-tree",
+          "status": "missing",
+          "count": 0,
+          "dirs": [],
+          "summary": "No behavior/source tree directory found"
+        },
+        {
+          "id": "asset-or-workspace-corpus",
+          "status": "missing",
+          "count": 0,
+          "dirs": [],
+          "mediaFiles": [],
+          "summary": "No asset/workspace corpus found"
+        }
+      ],
+      "runtimePromotionBlockers": [
+        "runtime ship and walkable interior not verified",
+        "ship card cannot yet build runtime ship",
+        "interior remains prototype/spec or preview-only",
+        "original/reference behavior parity proof not yet recorded",
+        "physical phone per-node acceptance not yet recorded",
+        "runtimeBacked=false",
+        "buildableCard=false",
+        "walkableInterior=false",
+        "source behavior equivalence unverified"
+      ],
+      "recommendedNextAction": "Eligible for a separate runtime promotion-review apply slice after generated browser/interior route remains stable.",
+      "noGoClaims": [
+        "Do not claim runtime-backed ship before browser/runtime or Unity proof exists.",
+        "Do not claim source behavior equivalence from generated role/room mappings.",
+        "Do not claim physical phone acceptance without a real phone artifact.",
+        "Do not claim Unity runtime parity from browser promotion alone.",
+        "Do not claim full parity until source, browser, Unity, phone, telemetry, workboard, and room evidence all pass."
+      ]
+    },
+    {
+      "nodeId": "hapa-media-snapshot-12-25-2025",
+      "displayName": "hapa-media-snapshot-12-25-2025",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-media-snapshot-12-25-2025",
+      "shipClass": "Media Foundry Carrier",
+      "board": {
+        "status": "unknown_in_work_contract",
+        "summary": "Work contract does not include a board projection row for this discovered local candidate."
+      },
+      "previousProofState": "ready_for_first_browser_runtime_slice",
+      "behaviorProofState": "behavior_anchor_ready_for_runtime_promotion_review",
+      "behaviorAnchorCount": 5,
+      "verifiedOrObservedBehaviorAnchorCount": 5,
+      "missingBehaviorAnchorIds": [],
+      "anchors": [
+        {
+          "id": "nested-documentation",
+          "status": "verified",
+          "count": 3,
+          "samples": [
+            {
+              "href": "/Users/calderwong/Desktop/hapa-media-snapshot-12-25-2025/AGENTS.md",
+              "summary": "Hapa Media Snapshot 12-25-2025",
+              "hash": "55286b768be04c7f010353f0916090c56096318991082939e3d823805e14a4ad"
+            },
+            {
+              "href": "/Users/calderwong/Desktop/hapa-media-snapshot-12-25-2025/README.md",
+              "summary": "Hapa Media Snapshot 12-25-2025",
+              "hash": "f9d1efeb8acb92face163b7d3ff248779f3c7e34f7a8788df29457a17ac87ede"
+            },
+            {
+              "href": "/Users/calderwong/Desktop/hapa-media-snapshot-12-25-2025/src/manifest.md",
+              "summary": "Hapa Media Snapshot source behavior",
+              "hash": "a13ae90e63ce41b27c23175485af485779a9d48c87d98558b16bb799644f4c54"
+            }
+          ],
+          "summary": "3 Markdown/README document(s) found"
+        },
+        {
+          "id": "nested-package-scripts",
+          "status": "verified",
+          "count": 1,
+          "scripts": [
+            "start",
+            "status",
+            "build"
+          ],
+          "samples": [
+            {
+              "href": "/Users/calderwong/Desktop/hapa-media-snapshot-12-25-2025/package.json",
+              "scripts": [
+                "start",
+                "status",
+                "build"
+              ],
+              "hash": "dd7015c904b5daf5818330a3a6787f3c912ab29d2e043063435a422a80000aef"
+            }
+          ],
+          "summary": "start, status, build"
+        },
+        {
+          "id": "python-or-tool-entrypoint",
+          "status": "verified",
+          "count": 1,
+          "entrypoints": [
+            "/Users/calderwong/Desktop/hapa-media-snapshot-12-25-2025/main.py"
+          ],
+          "samples": [
+            "/Users/calderwong/Desktop/hapa-media-snapshot-12-25-2025/main.py"
+          ],
+          "summary": "1 Python/tool entrypoint(s) found"
+        },
+        {
+          "id": "behavior-source-tree",
+          "status": "observed_source",
+          "count": 1,
+          "dirs": [
+            "src"
+          ],
+          "summary": "src"
+        },
+        {
+          "id": "asset-or-workspace-corpus",
+          "status": "observed_source",
+          "count": 3,
+          "dirs": [
+            "HapaExports",
+            "assets",
+            "src"
+          ],
+          "mediaFiles": [],
+          "summary": "3 top-level directorie(s), 0 media/archive file(s)"
+        }
+      ],
+      "runtimePromotionBlockers": [
+        "runtime ship and walkable interior not verified",
+        "ship card cannot yet build runtime ship",
+        "interior remains prototype/spec or preview-only",
+        "original/reference behavior parity proof not yet recorded",
+        "physical phone per-node acceptance not yet recorded",
+        "runtimeBacked=false",
+        "buildableCard=false",
+        "walkableInterior=false",
+        "source behavior equivalence unverified"
+      ],
+      "recommendedNextAction": "Eligible for a separate runtime promotion-review apply slice after generated browser/interior route remains stable.",
+      "noGoClaims": [
+        "Do not claim runtime-backed ship before browser/runtime or Unity proof exists.",
+        "Do not claim source behavior equivalence from generated role/room mappings.",
+        "Do not claim physical phone acceptance without a real phone artifact.",
+        "Do not claim Unity runtime parity from browser promotion alone.",
+        "Do not claim full parity until source, browser, Unity, phone, telemetry, workboard, and room evidence all pass."
+      ]
+    }
+  ]
+}

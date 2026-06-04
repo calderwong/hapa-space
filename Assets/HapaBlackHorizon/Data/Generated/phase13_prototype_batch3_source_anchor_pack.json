@@ -1,0 +1,648 @@
+{
+  "schemaVersion": "0.1.0",
+  "generatedAt": "2026-06-03T22:29:22.730Z",
+  "truthStatus": "generated_batch3_source_anchor_requirements",
+  "phase": "Phase 13 / Prototype Batch 3 Source Proof",
+  "taskId": "phase13-prototype-batch3-source-anchor-pack",
+  "source": {
+    "humanBatchLabel": "Prototype Batch 3",
+    "prototypeContract": "phase13_prototype_source_runtime_work_contract.json",
+    "contractBatchId": "phase13-prototype-runtime-promotion-batch-1",
+    "contractHash": "b400116a05b5a877f8eb7c0266390b08fb9ff0696c9ee0a4d3610b7ce05b21cf",
+    "remainingPrototypeNodes": [
+      "hapa-lore-intro-video",
+      "hapa-proto-dev-alpha-oh-hi-m",
+      "hapa-sprite-development",
+      "hapa-ac",
+      "hapa-artifacts",
+      "hapa-cu",
+      "hapa-engines",
+      "hapa-media-snapshot-12-25-2025",
+      "hapa-production-runs"
+    ],
+    "sourceHashes": {
+      "prototypeContract": "f94384af074a1d6e938a10459cbd423b4c49aa85d81511e31f1d05e96bed92e4"
+    }
+  },
+  "summary": {
+    "remainingPrototypeShipCount": 9,
+    "nodeCount": 5,
+    "sourceReadyCount": 0,
+    "partialSourceCount": 5,
+    "sourceGapCount": 0,
+    "verifiedOrObservedAnchorCount": 5,
+    "boardVerifiedCount": 5,
+    "proofStateCounts": {
+      "source_anchor_partial_requires_behavior_command": 5
+    },
+    "boardStatusCounts": {
+      "verified": 5
+    },
+    "runtimePromotionClaims": 0,
+    "sourceBehaviorEquivalenceVerifiedCount": 0,
+    "unityAcceptedCount": 0,
+    "physicalPhoneAcceptedCount": 0,
+    "fullParityClaims": 0,
+    "canonPromotedCount": 0,
+    "generatedAssetPromotedCount": 0,
+    "contractHash": "931175a4741ecd0b425684e6c5dc235f66eedc454b38a2eff0925666c876782c"
+  },
+  "safety": {
+    "runtimePromotionApplied": false,
+    "sourceBehaviorEquivalenceClaimed": false,
+    "unityAcceptanceClaimed": false,
+    "physicalPhoneAcceptanceClaimed": false,
+    "fullParityClaimed": false,
+    "canonPromotion": false,
+    "generatedAssetPromotion": false,
+    "prefabWrites": false,
+    "persistentSceneWrites": false,
+    "notes": [
+      "This pack reads source/docs/board anchors only.",
+      "It prepares the next prototype runtime promotion batch, but does not apply promotion state.",
+      "Runtime, source-equivalence, Unity, phone, canon, generated-asset, and full-parity claims stay false."
+    ]
+  },
+  "nodes": [
+    {
+      "nodeId": "hapa-sprite-development",
+      "displayName": "Hapa_Sprite_Development",
+      "shipClass": "Command App Cruiser",
+      "role": "Discovered local Hapa directory",
+      "sourcePath": "/Users/calderwong/Desktop/Hapa_Sprite_Development",
+      "sourceExists": true,
+      "representationStatus": "discovered_local_candidate",
+      "proofState": "source_anchor_partial_requires_behavior_command",
+      "sourceAnchorCount": 7,
+      "verifiedOrObservedAnchorCount": 1,
+      "missingAnchorIds": [
+        "readme",
+        "agents",
+        "manifest",
+        "package-scripts",
+        "python-entrypoint",
+        "source-tree"
+      ],
+      "anchors": [
+        {
+          "id": "source-root",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/Hapa_Sprite_Development",
+          "summary": "/Users/calderwong/Desktop/Hapa_Sprite_Development",
+          "hash": null
+        },
+        {
+          "id": "readme",
+          "status": "missing",
+          "href": null,
+          "summary": "README not detected",
+          "hash": null
+        },
+        {
+          "id": "agents",
+          "status": "missing",
+          "href": null,
+          "summary": "AGENTS.md not detected",
+          "hash": null
+        },
+        {
+          "id": "manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "Hapa/node manifest not detected",
+          "hash": null
+        },
+        {
+          "id": "package-scripts",
+          "status": "missing",
+          "href": null,
+          "summary": "package scripts not detected",
+          "scripts": [],
+          "hash": null
+        },
+        {
+          "id": "python-entrypoint",
+          "status": "missing",
+          "href": null,
+          "summary": "Python entrypoint not detected",
+          "hash": null
+        },
+        {
+          "id": "source-tree",
+          "status": "missing",
+          "href": null,
+          "summary": "src directory not detected",
+          "hash": null
+        }
+      ],
+      "board": {
+        "projectId": "hapa-app-hapa-sprite-development",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-sprite-development",
+        "status": "verified",
+        "taskCount": 9,
+        "columnCounts": {
+          "backlog": 3,
+          "ready": 4,
+          "in_progress": 0,
+          "blocked": 0,
+          "review": 0,
+          "done": 2
+        },
+        "blocked": 0,
+        "review": 0,
+        "lastEventType": null,
+        "requiredEvidence": "Board projection is readable; map room/workboard panels to these counts before runtime promotion."
+      },
+      "runtimePromotionBlockers": [
+        "runtime ship and walkable interior not verified",
+        "ship card cannot yet build runtime ship",
+        "interior remains prototype/spec or preview-only",
+        "original/reference behavior parity proof not yet recorded",
+        "physical phone per-node acceptance not yet recorded",
+        "runtimeBacked=false",
+        "buildableCard=false",
+        "walkableInterior=false",
+        "source behavior equivalence unverified",
+        "source command/manifest anchors incomplete",
+        "source anchor proof incomplete"
+      ],
+      "firstRuntimePromotionWork": [
+        "Preserve source proof row and hashes in generated contract.",
+        "Promote card to browser/runtime pilot only after generated route shows stable ship/interior.",
+        "Regenerate downstream Phase 10-13 contracts, source proof packs, phone packs, Unity acceptance plans, and datahub.",
+        "Keep source equivalence, Unity acceptance, phone acceptance, and full parity unclaimed."
+      ],
+      "noGoClaims": [
+        "Do not claim runtime-backed ship before browser/runtime or Unity proof exists.",
+        "Do not claim source behavior equivalence from generated role/room mappings.",
+        "Do not claim physical phone acceptance without a real phone artifact.",
+        "Do not claim Unity runtime parity from browser promotion alone.",
+        "Do not claim full parity until source, browser, Unity, phone, telemetry, workboard, and room evidence all pass."
+      ]
+    },
+    {
+      "nodeId": "hapa-ac",
+      "displayName": "hapa-ac",
+      "shipClass": "Utility Scout",
+      "role": "Discovered local Hapa directory",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-ac",
+      "sourceExists": true,
+      "representationStatus": "discovered_local_candidate",
+      "proofState": "source_anchor_partial_requires_behavior_command",
+      "sourceAnchorCount": 7,
+      "verifiedOrObservedAnchorCount": 1,
+      "missingAnchorIds": [
+        "readme",
+        "agents",
+        "manifest",
+        "package-scripts",
+        "python-entrypoint",
+        "source-tree"
+      ],
+      "anchors": [
+        {
+          "id": "source-root",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-ac",
+          "summary": "/Users/calderwong/Desktop/hapa-ac",
+          "hash": null
+        },
+        {
+          "id": "readme",
+          "status": "missing",
+          "href": null,
+          "summary": "README not detected",
+          "hash": null
+        },
+        {
+          "id": "agents",
+          "status": "missing",
+          "href": null,
+          "summary": "AGENTS.md not detected",
+          "hash": null
+        },
+        {
+          "id": "manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "Hapa/node manifest not detected",
+          "hash": null
+        },
+        {
+          "id": "package-scripts",
+          "status": "missing",
+          "href": null,
+          "summary": "package scripts not detected",
+          "scripts": [],
+          "hash": null
+        },
+        {
+          "id": "python-entrypoint",
+          "status": "missing",
+          "href": null,
+          "summary": "Python entrypoint not detected",
+          "hash": null
+        },
+        {
+          "id": "source-tree",
+          "status": "missing",
+          "href": null,
+          "summary": "src directory not detected",
+          "hash": null
+        }
+      ],
+      "board": {
+        "projectId": "hapa-app-hapa-ac",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-ac",
+        "status": "verified",
+        "taskCount": 8,
+        "columnCounts": {
+          "backlog": 2,
+          "ready": 4,
+          "in_progress": 0,
+          "blocked": 0,
+          "review": 0,
+          "done": 2
+        },
+        "blocked": 0,
+        "review": 0,
+        "lastEventType": null,
+        "requiredEvidence": "Board projection is readable; map room/workboard panels to these counts before runtime promotion."
+      },
+      "runtimePromotionBlockers": [
+        "runtime ship and walkable interior not verified",
+        "ship card cannot yet build runtime ship",
+        "interior remains prototype/spec or preview-only",
+        "original/reference behavior parity proof not yet recorded",
+        "physical phone per-node acceptance not yet recorded",
+        "runtimeBacked=false",
+        "buildableCard=false",
+        "walkableInterior=false",
+        "source behavior equivalence unverified",
+        "source command/manifest anchors incomplete",
+        "source anchor proof incomplete"
+      ],
+      "firstRuntimePromotionWork": [
+        "Preserve source proof row and hashes in generated contract.",
+        "Promote card to browser/runtime pilot only after generated route shows stable ship/interior.",
+        "Regenerate downstream Phase 10-13 contracts, source proof packs, phone packs, Unity acceptance plans, and datahub.",
+        "Keep source equivalence, Unity acceptance, phone acceptance, and full parity unclaimed."
+      ],
+      "noGoClaims": [
+        "Do not claim runtime-backed ship before browser/runtime or Unity proof exists.",
+        "Do not claim source behavior equivalence from generated role/room mappings.",
+        "Do not claim physical phone acceptance without a real phone artifact.",
+        "Do not claim Unity runtime parity from browser promotion alone.",
+        "Do not claim full parity until source, browser, Unity, phone, telemetry, workboard, and room evidence all pass."
+      ]
+    },
+    {
+      "nodeId": "hapa-artifacts",
+      "displayName": "hapa-artifacts",
+      "shipClass": "Utility Scout",
+      "role": "Discovered local Hapa directory",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-artifacts",
+      "sourceExists": true,
+      "representationStatus": "discovered_local_candidate",
+      "proofState": "source_anchor_partial_requires_behavior_command",
+      "sourceAnchorCount": 7,
+      "verifiedOrObservedAnchorCount": 1,
+      "missingAnchorIds": [
+        "readme",
+        "agents",
+        "manifest",
+        "package-scripts",
+        "python-entrypoint",
+        "source-tree"
+      ],
+      "anchors": [
+        {
+          "id": "source-root",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-artifacts",
+          "summary": "/Users/calderwong/Desktop/hapa-artifacts",
+          "hash": null
+        },
+        {
+          "id": "readme",
+          "status": "missing",
+          "href": null,
+          "summary": "README not detected",
+          "hash": null
+        },
+        {
+          "id": "agents",
+          "status": "missing",
+          "href": null,
+          "summary": "AGENTS.md not detected",
+          "hash": null
+        },
+        {
+          "id": "manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "Hapa/node manifest not detected",
+          "hash": null
+        },
+        {
+          "id": "package-scripts",
+          "status": "missing",
+          "href": null,
+          "summary": "package scripts not detected",
+          "scripts": [],
+          "hash": null
+        },
+        {
+          "id": "python-entrypoint",
+          "status": "missing",
+          "href": null,
+          "summary": "Python entrypoint not detected",
+          "hash": null
+        },
+        {
+          "id": "source-tree",
+          "status": "missing",
+          "href": null,
+          "summary": "src directory not detected",
+          "hash": null
+        }
+      ],
+      "board": {
+        "projectId": "hapa-app-hapa-artifacts",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-artifacts",
+        "status": "verified",
+        "taskCount": 8,
+        "columnCounts": {
+          "backlog": 2,
+          "ready": 4,
+          "in_progress": 0,
+          "blocked": 0,
+          "review": 0,
+          "done": 2
+        },
+        "blocked": 0,
+        "review": 0,
+        "lastEventType": null,
+        "requiredEvidence": "Board projection is readable; map room/workboard panels to these counts before runtime promotion."
+      },
+      "runtimePromotionBlockers": [
+        "runtime ship and walkable interior not verified",
+        "ship card cannot yet build runtime ship",
+        "interior remains prototype/spec or preview-only",
+        "original/reference behavior parity proof not yet recorded",
+        "physical phone per-node acceptance not yet recorded",
+        "runtimeBacked=false",
+        "buildableCard=false",
+        "walkableInterior=false",
+        "source behavior equivalence unverified",
+        "source command/manifest anchors incomplete",
+        "source anchor proof incomplete"
+      ],
+      "firstRuntimePromotionWork": [
+        "Preserve source proof row and hashes in generated contract.",
+        "Promote card to browser/runtime pilot only after generated route shows stable ship/interior.",
+        "Regenerate downstream Phase 10-13 contracts, source proof packs, phone packs, Unity acceptance plans, and datahub.",
+        "Keep source equivalence, Unity acceptance, phone acceptance, and full parity unclaimed."
+      ],
+      "noGoClaims": [
+        "Do not claim runtime-backed ship before browser/runtime or Unity proof exists.",
+        "Do not claim source behavior equivalence from generated role/room mappings.",
+        "Do not claim physical phone acceptance without a real phone artifact.",
+        "Do not claim Unity runtime parity from browser promotion alone.",
+        "Do not claim full parity until source, browser, Unity, phone, telemetry, workboard, and room evidence all pass."
+      ]
+    },
+    {
+      "nodeId": "hapa-cu",
+      "displayName": "hapa-cu",
+      "shipClass": "Utility Scout",
+      "role": "Discovered local Hapa directory",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-cu",
+      "sourceExists": true,
+      "representationStatus": "discovered_local_candidate",
+      "proofState": "source_anchor_partial_requires_behavior_command",
+      "sourceAnchorCount": 7,
+      "verifiedOrObservedAnchorCount": 1,
+      "missingAnchorIds": [
+        "readme",
+        "agents",
+        "manifest",
+        "package-scripts",
+        "python-entrypoint",
+        "source-tree"
+      ],
+      "anchors": [
+        {
+          "id": "source-root",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-cu",
+          "summary": "/Users/calderwong/Desktop/hapa-cu",
+          "hash": null
+        },
+        {
+          "id": "readme",
+          "status": "missing",
+          "href": null,
+          "summary": "README not detected",
+          "hash": null
+        },
+        {
+          "id": "agents",
+          "status": "missing",
+          "href": null,
+          "summary": "AGENTS.md not detected",
+          "hash": null
+        },
+        {
+          "id": "manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "Hapa/node manifest not detected",
+          "hash": null
+        },
+        {
+          "id": "package-scripts",
+          "status": "missing",
+          "href": null,
+          "summary": "package scripts not detected",
+          "scripts": [],
+          "hash": null
+        },
+        {
+          "id": "python-entrypoint",
+          "status": "missing",
+          "href": null,
+          "summary": "Python entrypoint not detected",
+          "hash": null
+        },
+        {
+          "id": "source-tree",
+          "status": "missing",
+          "href": null,
+          "summary": "src directory not detected",
+          "hash": null
+        }
+      ],
+      "board": {
+        "projectId": "hapa-app-hapa-cu",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-cu",
+        "status": "verified",
+        "taskCount": 8,
+        "columnCounts": {
+          "backlog": 2,
+          "ready": 4,
+          "in_progress": 0,
+          "blocked": 0,
+          "review": 0,
+          "done": 2
+        },
+        "blocked": 0,
+        "review": 0,
+        "lastEventType": null,
+        "requiredEvidence": "Board projection is readable; map room/workboard panels to these counts before runtime promotion."
+      },
+      "runtimePromotionBlockers": [
+        "runtime ship and walkable interior not verified",
+        "ship card cannot yet build runtime ship",
+        "interior remains prototype/spec or preview-only",
+        "original/reference behavior parity proof not yet recorded",
+        "physical phone per-node acceptance not yet recorded",
+        "runtimeBacked=false",
+        "buildableCard=false",
+        "walkableInterior=false",
+        "source behavior equivalence unverified",
+        "source command/manifest anchors incomplete",
+        "source anchor proof incomplete"
+      ],
+      "firstRuntimePromotionWork": [
+        "Preserve source proof row and hashes in generated contract.",
+        "Promote card to browser/runtime pilot only after generated route shows stable ship/interior.",
+        "Regenerate downstream Phase 10-13 contracts, source proof packs, phone packs, Unity acceptance plans, and datahub.",
+        "Keep source equivalence, Unity acceptance, phone acceptance, and full parity unclaimed."
+      ],
+      "noGoClaims": [
+        "Do not claim runtime-backed ship before browser/runtime or Unity proof exists.",
+        "Do not claim source behavior equivalence from generated role/room mappings.",
+        "Do not claim physical phone acceptance without a real phone artifact.",
+        "Do not claim Unity runtime parity from browser promotion alone.",
+        "Do not claim full parity until source, browser, Unity, phone, telemetry, workboard, and room evidence all pass."
+      ]
+    },
+    {
+      "nodeId": "hapa-engines",
+      "displayName": "hapa_engines",
+      "shipClass": "Utility Scout",
+      "role": "Discovered local Hapa directory",
+      "sourcePath": "/Users/calderwong/hapa_engines",
+      "sourceExists": true,
+      "representationStatus": "discovered_local_candidate",
+      "proofState": "source_anchor_partial_requires_behavior_command",
+      "sourceAnchorCount": 7,
+      "verifiedOrObservedAnchorCount": 1,
+      "missingAnchorIds": [
+        "readme",
+        "agents",
+        "manifest",
+        "package-scripts",
+        "python-entrypoint",
+        "source-tree"
+      ],
+      "anchors": [
+        {
+          "id": "source-root",
+          "status": "verified",
+          "href": "/Users/calderwong/hapa_engines",
+          "summary": "/Users/calderwong/hapa_engines",
+          "hash": null
+        },
+        {
+          "id": "readme",
+          "status": "missing",
+          "href": null,
+          "summary": "README not detected",
+          "hash": null
+        },
+        {
+          "id": "agents",
+          "status": "missing",
+          "href": null,
+          "summary": "AGENTS.md not detected",
+          "hash": null
+        },
+        {
+          "id": "manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "Hapa/node manifest not detected",
+          "hash": null
+        },
+        {
+          "id": "package-scripts",
+          "status": "missing",
+          "href": null,
+          "summary": "package scripts not detected",
+          "scripts": [],
+          "hash": null
+        },
+        {
+          "id": "python-entrypoint",
+          "status": "missing",
+          "href": null,
+          "summary": "Python entrypoint not detected",
+          "hash": null
+        },
+        {
+          "id": "source-tree",
+          "status": "missing",
+          "href": null,
+          "summary": "src directory not detected",
+          "hash": null
+        }
+      ],
+      "board": {
+        "projectId": "hapa-app-hapa-engines",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-engines",
+        "status": "verified",
+        "taskCount": 8,
+        "columnCounts": {
+          "backlog": 2,
+          "ready": 4,
+          "in_progress": 0,
+          "blocked": 0,
+          "review": 0,
+          "done": 2
+        },
+        "blocked": 0,
+        "review": 0,
+        "lastEventType": null,
+        "requiredEvidence": "Board projection is readable; map room/workboard panels to these counts before runtime promotion."
+      },
+      "runtimePromotionBlockers": [
+        "runtime ship and walkable interior not verified",
+        "ship card cannot yet build runtime ship",
+        "interior remains prototype/spec or preview-only",
+        "original/reference behavior parity proof not yet recorded",
+        "physical phone per-node acceptance not yet recorded",
+        "runtimeBacked=false",
+        "buildableCard=false",
+        "walkableInterior=false",
+        "source behavior equivalence unverified",
+        "source command/manifest anchors incomplete",
+        "source anchor proof incomplete"
+      ],
+      "firstRuntimePromotionWork": [
+        "Preserve source proof row and hashes in generated contract.",
+        "Promote card to browser/runtime pilot only after generated route shows stable ship/interior.",
+        "Regenerate downstream Phase 10-13 contracts, source proof packs, phone packs, Unity acceptance plans, and datahub.",
+        "Keep source equivalence, Unity acceptance, phone acceptance, and full parity unclaimed."
+      ],
+      "noGoClaims": [
+        "Do not claim runtime-backed ship before browser/runtime or Unity proof exists.",
+        "Do not claim source behavior equivalence from generated role/room mappings.",
+        "Do not claim physical phone acceptance without a real phone artifact.",
+        "Do not claim Unity runtime parity from browser promotion alone.",
+        "Do not claim full parity until source, browser, Unity, phone, telemetry, workboard, and room evidence all pass."
+      ]
+    }
+  ]
+}

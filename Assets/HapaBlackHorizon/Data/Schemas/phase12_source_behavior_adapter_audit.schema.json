@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.phase12_source_behavior_adapter_audit.v0.1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "truthStatus",
+    "summary",
+    "nodes"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "0.1.0"
+    },
+    "generatedAt": {
+      "type": "string"
+    },
+    "truthStatus": {
+      "const": "generated_source_behavior_adapter_audit"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "nodes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "nodeId",
+          "adapterStatus",
+          "sourceBehaviorEquivalenceVerified",
+          "sourceEvidence",
+          "roomAdapters",
+          "acceptanceGates"
+        ]
+      }
+    }
+  },
+  "additionalProperties": true
+}

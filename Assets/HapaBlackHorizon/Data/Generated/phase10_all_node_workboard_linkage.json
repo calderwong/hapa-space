@@ -1,0 +1,1967 @@
+{
+  "schemaVersion": "0.1.0",
+  "generatedAt": "2026-06-03T23:25:10.699Z",
+  "truthStatus": "append_only_workboard_projection",
+  "source": {
+    "contract": "phase10_all_node_representation.json",
+    "hash": "11a0f98877216b0d9b0101e5c23a94e9eb55ba65c01f50b0bb8a8eb6dc70af46",
+    "nodeCount": 52
+  },
+  "summary": {
+    "nodeCount": 52,
+    "linkedBoardCount": 52,
+    "populatedBoardCount": 52,
+    "scheduledBoardCount": 0,
+    "emptyBoardCount": 0,
+    "highPressureCount": 1,
+    "boardStateCounts": {
+      "ready": 51,
+      "blocked_attention": 1
+    },
+    "pressureBandCounts": {
+      "medium": 50,
+      "high": 1,
+      "low": 1
+    },
+    "totalTasks": 580,
+    "activeTasks": 383,
+    "readyTasks": 196,
+    "reviewTasks": 28,
+    "blockedTasks": 1,
+    "doneTasks": 197
+  },
+  "links": [
+    {
+      "nodeId": "hapa-dev-proto",
+      "displayName": "hapa-dev-proto",
+      "representationStatus": "core_fleet_ship",
+      "cardState": "built",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-dev-proto",
+      "projectId": "hapa-app-hapa-dev-proto",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 10,
+      "openDocs": [
+        "AGENTS.md missing",
+        "Hapa manifest missing"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.789Z",
+      "counts": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 11,
+        "band": "medium",
+        "progress": 22
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-telemetry-node",
+      "displayName": "hapa-telemetry-node",
+      "representationStatus": "core_fleet_ship",
+      "cardState": "built",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-telemetry-node",
+      "projectId": "hapa-app-hapa-telemetry-node",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 6,
+      "openDocs": [
+        "Hapa manifest missing"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.820Z",
+      "counts": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 11,
+        "band": "medium",
+        "progress": 22
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-anvil-node",
+      "displayName": "hapa-anvil-node",
+      "representationStatus": "core_fleet_ship",
+      "cardState": "built",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-anvil-node",
+      "projectId": "hapa-app-hapa-anvil-node",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 6,
+      "openDocs": [
+        "AGENTS.md missing",
+        "Hapa manifest missing"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.771Z",
+      "counts": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 11,
+        "band": "medium",
+        "progress": 22
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-lance-node",
+      "displayName": "hapa-lance-node",
+      "representationStatus": "core_fleet_ship",
+      "cardState": "built",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-lance-node",
+      "projectId": "hapa-app-hapa-lance-node",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 4,
+      "openDocs": [
+        "AGENTS.md missing",
+        "Hapa manifest missing"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.796Z",
+      "counts": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 11,
+        "band": "medium",
+        "progress": 22
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-worldbuilding-wiki",
+      "displayName": "Hapa Worldbuilding Wiki",
+      "representationStatus": "core_fleet_ship",
+      "cardState": "built",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-worldbuilding-wiki",
+      "projectId": "hapa-app-hapa-worldbuilding-wiki",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 10,
+      "openDocs": [
+        "AGENTS.md missing",
+        "Hapa manifest missing",
+        "No visible test/smoke command"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.834Z",
+      "counts": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 11,
+        "band": "medium",
+        "progress": 22
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-open-tasks-node",
+      "displayName": "hapa-open-tasks-node",
+      "representationStatus": "core_fleet_ship",
+      "cardState": "built",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-open-tasks-node",
+      "projectId": "hapa-app-hapa-open-tasks-node",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 4,
+      "openDocs": [
+        "AGENTS.md missing",
+        "Hapa manifest missing"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.809Z",
+      "counts": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 11,
+        "band": "medium",
+        "progress": 22
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-chat-app",
+      "displayName": "hapa-chat-app",
+      "representationStatus": "core_fleet_ship",
+      "cardState": "built",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-chat-app",
+      "projectId": "hapa-app-hapa-chat-app",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 4,
+      "openDocs": [
+        "AGENTS.md missing",
+        "Hapa manifest missing"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.774Z",
+      "counts": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 11,
+        "band": "medium",
+        "progress": 22
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-janus-world-node",
+      "displayName": "hapa-janus-world-node",
+      "representationStatus": "core_fleet_ship",
+      "cardState": "built",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-janus-world-node",
+      "projectId": "hapa-app-hapa-janus-world-node",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 4,
+      "openDocs": [
+        "AGENTS.md missing",
+        "Hapa manifest missing"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.792Z",
+      "counts": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 11,
+        "band": "medium",
+        "progress": 22
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-keys-node",
+      "displayName": "hapa-keys-node",
+      "representationStatus": "core_fleet_ship",
+      "cardState": "built",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-keys-node",
+      "projectId": "hapa-app-hapa-keys-node",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 4,
+      "openDocs": [
+        "AGENTS.md missing",
+        "Hapa manifest missing",
+        "No visible test/smoke command"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.794Z",
+      "counts": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 11,
+        "band": "medium",
+        "progress": 22
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-mlx-station",
+      "displayName": "hapa-mlx-station",
+      "representationStatus": "core_fleet_ship",
+      "cardState": "built",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-mlx-station",
+      "projectId": "hapa-app-hapa-mlx-station",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 4,
+      "openDocs": [
+        "AGENTS.md missing",
+        "Hapa manifest missing"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.806Z",
+      "counts": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 11,
+        "band": "medium",
+        "progress": 22
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-space",
+      "displayName": "hapa-space",
+      "representationStatus": "prototype_candidate",
+      "cardState": "manifested-prototype",
+      "boardState": "blocked_attention",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-black-horizon-mvp",
+      "projectId": "hapa-black-horizon-mvp",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 0,
+      "openDocs": [],
+      "lastEventType": "task_comment",
+      "lastEventTs": "2026-05-31T19:59:22.184Z",
+      "counts": {
+        "total": 123,
+        "active": 40,
+        "backlog": 10,
+        "ready": 0,
+        "inProgress": 1,
+        "review": 28,
+        "blocked": 1,
+        "done": 83
+      },
+      "pressure": {
+        "score": 99,
+        "band": "high",
+        "progress": 67
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa",
+      "displayName": "hapa",
+      "representationStatus": "source_core_candidate",
+      "cardState": "core-candidate",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa",
+      "projectId": "hapa-app-hapa",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 10,
+      "openDocs": [
+        "Hapa manifest missing"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.763Z",
+      "counts": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 11,
+        "band": "medium",
+        "progress": 22
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "qwen-creative-writer-agent",
+      "displayName": "QwenCreativeWriterAgent",
+      "representationStatus": "source_core_candidate",
+      "cardState": "core-candidate",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=qwen-creative-writer-agent",
+      "projectId": "qwen-creative-writer-agent",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 10,
+      "openDocs": [],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.851Z",
+      "counts": {
+        "total": 12,
+        "active": 3,
+        "backlog": 2,
+        "ready": 1,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 9
+      },
+      "pressure": {
+        "score": 4,
+        "band": "low",
+        "progress": 75
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-wiki-growth-agent",
+      "displayName": "hapa-wiki-growth-agent",
+      "representationStatus": "source_core_candidate",
+      "cardState": "core-candidate",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-wiki-growth-agent",
+      "projectId": "hapa-app-hapa-wiki-growth-agent",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 6,
+      "openDocs": [
+        "Hapa manifest missing",
+        "No visible test/smoke command"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.822Z",
+      "counts": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 11,
+        "band": "medium",
+        "progress": 22
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-wiki-viewer",
+      "displayName": "hapa-wiki-viewer",
+      "representationStatus": "source_core_candidate",
+      "cardState": "core-candidate",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-wiki-viewer",
+      "projectId": "hapa-app-hapa-wiki-viewer",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 4,
+      "openDocs": [
+        "AGENTS.md missing",
+        "Hapa manifest missing"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.825Z",
+      "counts": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 11,
+        "band": "medium",
+        "progress": 22
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "overwatch",
+      "displayName": ".Overwatch",
+      "representationStatus": "source_core_candidate",
+      "cardState": "core-candidate",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-overwatch",
+      "projectId": "hapa-app-overwatch",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 10,
+      "openDocs": [
+        "AGENTS.md missing",
+        "Hapa manifest missing",
+        "No visible test/smoke command"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.847Z",
+      "counts": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 11,
+        "band": "medium",
+        "progress": 22
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-overwatch-kanban",
+      "displayName": "hapa-overwatch-kanban",
+      "representationStatus": "source_core_candidate",
+      "cardState": "core-candidate",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-overwatch-kanban",
+      "projectId": "hapa-app-hapa-overwatch-kanban",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 5,
+      "openDocs": [
+        "AGENTS.md missing",
+        "Hapa manifest missing"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.810Z",
+      "counts": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 11,
+        "band": "medium",
+        "progress": 22
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-agent-registry-node",
+      "displayName": "hapa-agent-registry-node",
+      "representationStatus": "source_core_candidate",
+      "cardState": "core-candidate",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-agent-registry-node",
+      "projectId": "hapa-app-hapa-agent-registry-node",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 4,
+      "openDocs": [
+        "AGENTS.md missing",
+        "Hapa manifest missing"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.768Z",
+      "counts": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 11,
+        "band": "medium",
+        "progress": 22
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-quest-keeper",
+      "displayName": "hapa-quest-keeper",
+      "representationStatus": "source_core_candidate",
+      "cardState": "core-candidate",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-quest-keeper",
+      "projectId": "hapa-quest-keeper",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 7,
+      "openDocs": [],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.812Z",
+      "counts": {
+        "total": 12,
+        "active": 5,
+        "backlog": 4,
+        "ready": 1,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 7
+      },
+      "pressure": {
+        "score": 6,
+        "band": "medium",
+        "progress": 58
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-cultivation-suite",
+      "displayName": "hapa-cultivation-suite",
+      "representationStatus": "node_map_candidate",
+      "cardState": "prototype",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-cultivation-suite",
+      "projectId": "hapa-app-hapa-cultivation-suite",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 4,
+      "openDocs": [
+        "AGENTS.md missing",
+        "Hapa manifest missing"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.869Z",
+      "counts": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 11,
+        "band": "medium",
+        "progress": 22
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-living-comic",
+      "displayName": "hapa-living-comic",
+      "representationStatus": "node_map_candidate",
+      "cardState": "prototype",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-living-comic",
+      "projectId": "hapa-app-hapa-living-comic",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 8,
+      "openDocs": [
+        "Hapa manifest missing",
+        "No visible test/smoke command"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.872Z",
+      "counts": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 11,
+        "band": "medium",
+        "progress": 22
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-spec-scaffold",
+      "displayName": "hapa-spec-scaffold",
+      "representationStatus": "node_map_candidate",
+      "cardState": "prototype",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-spec-scaffold",
+      "projectId": "hapa-app-hapa-spec-scaffold",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 5,
+      "openDocs": [
+        "Hapa manifest missing"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.885Z",
+      "counts": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 11,
+        "band": "medium",
+        "progress": 22
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-song-registry",
+      "displayName": "hapa-song-registry",
+      "representationStatus": "source_core_candidate",
+      "cardState": "core-candidate",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-song-registry",
+      "projectId": "hapa-app-hapa-song-registry",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 8,
+      "openDocs": [
+        "AGENTS.md missing",
+        "Hapa manifest missing"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.817Z",
+      "counts": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 11,
+        "band": "medium",
+        "progress": 22
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-drama",
+      "displayName": "hapa-drama",
+      "representationStatus": "discovered_local_candidate",
+      "cardState": "discovered",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-drama",
+      "projectId": "hapa-app-hapa-drama",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 10,
+      "openDocs": [
+        "Hapa manifest missing"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.906Z",
+      "counts": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 11,
+        "band": "medium",
+        "progress": 22
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "consul-node-proto",
+      "displayName": "Consul Node Proto",
+      "representationStatus": "node_map_candidate",
+      "cardState": "prototype",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-consul-node-proto",
+      "projectId": "hapa-app-consul-node-proto",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 10,
+      "openDocs": [
+        "AGENTS.md missing",
+        "Hapa manifest missing"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.856Z",
+      "counts": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 11,
+        "band": "medium",
+        "progress": 22
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "cymatica",
+      "displayName": "Cymatica",
+      "representationStatus": "node_map_candidate",
+      "cardState": "prototype",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-cymatica",
+      "projectId": "hapa-app-cymatica",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 10,
+      "openDocs": [
+        "AGENTS.md missing",
+        "Hapa manifest missing"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.863Z",
+      "counts": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 11,
+        "band": "medium",
+        "progress": 22
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-avatar-node",
+      "displayName": "hapa-avatar-node",
+      "representationStatus": "node_map_candidate",
+      "cardState": "prototype",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-avatar-node",
+      "projectId": "hapa-app-hapa-avatar-node",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 9,
+      "openDocs": [
+        "AGENTS.md missing",
+        "Hapa manifest missing",
+        "No visible test/smoke command"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.867Z",
+      "counts": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 11,
+        "band": "medium",
+        "progress": 22
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-crypto-node",
+      "displayName": "hapa-crypto-node",
+      "representationStatus": "source_core_candidate",
+      "cardState": "core-candidate",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-crypto-node",
+      "projectId": "hapa-app-hapa-crypto-node",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 3,
+      "openDocs": [
+        "AGENTS.md missing",
+        "Hapa manifest missing",
+        "No visible test/smoke command"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.777Z",
+      "counts": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 11,
+        "band": "medium",
+        "progress": 22
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-llada-node",
+      "displayName": "hapa-llada-node",
+      "representationStatus": "source_core_candidate",
+      "cardState": "core-candidate",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-llada-node",
+      "projectId": "hapa-app-hapa-llada-node",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 6,
+      "openDocs": [
+        "AGENTS.md missing",
+        "Hapa manifest missing",
+        "No visible test/smoke command"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.800Z",
+      "counts": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 11,
+        "band": "medium",
+        "progress": 22
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-lore-node",
+      "displayName": "hapa-lore-node",
+      "representationStatus": "source_core_candidate",
+      "cardState": "core-candidate",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-lore-node",
+      "projectId": "hapa-app-hapa-lore-node",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 5,
+      "openDocs": [
+        "AGENTS.md missing",
+        "Hapa manifest missing"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.802Z",
+      "counts": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 11,
+        "band": "medium",
+        "progress": 22
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-spaceship-desktop-hijack",
+      "displayName": "hapa-spaceship-desktop-hijack",
+      "representationStatus": "node_map_candidate",
+      "cardState": "prototype",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-spaceship-desktop-hijack",
+      "projectId": "hapa-app-hapa-spaceship-desktop-hijack",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 5,
+      "openDocs": [
+        "AGENTS.md missing",
+        "Hapa manifest missing",
+        "No visible test/smoke command"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.883Z",
+      "counts": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 11,
+        "band": "medium",
+        "progress": 22
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-lito",
+      "displayName": "hapa-lito",
+      "representationStatus": "discovered_local_candidate",
+      "cardState": "discovered",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-lito",
+      "projectId": "hapa-app-hapa-lito",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 10,
+      "openDocs": [],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.910Z",
+      "counts": {
+        "total": 8,
+        "active": 6,
+        "backlog": 3,
+        "ready": 3,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 9,
+        "band": "medium",
+        "progress": 25
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-dash",
+      "displayName": "hapa-dash",
+      "representationStatus": "discovered_local_candidate",
+      "cardState": "discovered",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-dash",
+      "projectId": "hapa-app-hapa-dash",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 10,
+      "openDocs": [],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.902Z",
+      "counts": {
+        "total": 8,
+        "active": 6,
+        "backlog": 3,
+        "ready": 3,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 9,
+        "band": "medium",
+        "progress": 25
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-og",
+      "displayName": "hapa-og",
+      "representationStatus": "node_map_candidate",
+      "cardState": "prototype",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-og",
+      "projectId": "hapa-app-hapa-og",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 10,
+      "openDocs": [
+        "AGENTS.md missing",
+        "Hapa manifest missing"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.935Z",
+      "counts": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 11,
+        "band": "medium",
+        "progress": 22
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "help-fund-hapa-capsule",
+      "displayName": "Help Fund Hapa Capsule",
+      "representationStatus": "node_map_candidate",
+      "cardState": "prototype",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-help-fund-hapa-capsule",
+      "projectId": "hapa-app-help-fund-hapa-capsule",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 4,
+      "openDocs": [
+        "AGENTS.md missing",
+        "Hapa manifest missing",
+        "No visible test/smoke command"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.887Z",
+      "counts": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 11,
+        "band": "medium",
+        "progress": 22
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-opportunity-node",
+      "displayName": "hapa-opportunity-node",
+      "representationStatus": "discovered_local_candidate",
+      "cardState": "discovered",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-opportunity-node",
+      "projectId": "hapa-app-hapa-opportunity-node",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 5,
+      "openDocs": [
+        "Hapa manifest missing"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.913Z",
+      "counts": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 11,
+        "band": "medium",
+        "progress": 22
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-skills-app",
+      "displayName": "hapa-skills-app",
+      "representationStatus": "discovered_local_candidate",
+      "cardState": "discovered",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-skills-app",
+      "projectId": "hapa-app-hapa-skills-app",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 4,
+      "openDocs": [
+        "AGENTS.md missing",
+        "Hapa manifest missing"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.916Z",
+      "counts": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 11,
+        "band": "medium",
+        "progress": 22
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-trellis",
+      "displayName": "hapa-trellis",
+      "representationStatus": "discovered_local_candidate",
+      "cardState": "discovered",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-trellis",
+      "projectId": "hapa-app-hapa-trellis",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 5,
+      "openDocs": [
+        "AGENTS.md missing",
+        "Hapa manifest missing"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.921Z",
+      "counts": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 11,
+        "band": "medium",
+        "progress": 22
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-video",
+      "displayName": "hapa-video",
+      "representationStatus": "discovered_local_candidate",
+      "cardState": "discovered",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-video",
+      "projectId": "hapa-app-hapa-video",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 5,
+      "openDocs": [
+        "AGENTS.md missing",
+        "Hapa manifest missing"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.923Z",
+      "counts": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 11,
+        "band": "medium",
+        "progress": 22
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-luminastem-station",
+      "displayName": "hapa-luminastem-station",
+      "representationStatus": "node_map_candidate",
+      "cardState": "prototype",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-luminastem-station",
+      "projectId": "hapa-app-hapa-luminastem-station",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 5,
+      "openDocs": [
+        "AGENTS.md missing",
+        "Hapa manifest missing",
+        "No visible test/smoke command"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.875Z",
+      "counts": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 11,
+        "band": "medium",
+        "progress": 22
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-avatar-skill-cms",
+      "displayName": "hapa-avatar-skill-cms",
+      "representationStatus": "discovered_local_candidate",
+      "cardState": "discovered",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-avatar-skill-cms",
+      "projectId": "hapa-app-hapa-avatar-skill-cms",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 4,
+      "openDocs": [
+        "Hapa manifest missing"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.896Z",
+      "counts": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 11,
+        "band": "medium",
+        "progress": 22
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-avatars-pose-references",
+      "displayName": "Hapa_Avatars_Pose_References",
+      "representationStatus": "discovered_local_candidate",
+      "cardState": "discovered",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-avatars-pose-references",
+      "projectId": "hapa-app-hapa-avatars-pose-references",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 1,
+      "openDocs": [
+        "AGENTS.md missing",
+        "Hapa manifest missing",
+        "No visible test/smoke command",
+        "No visible launch/run command"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.897Z",
+      "counts": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 11,
+        "band": "medium",
+        "progress": 22
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-avatar-dashboard",
+      "displayName": "hapa-avatar-dashboard",
+      "representationStatus": "discovered_local_candidate",
+      "cardState": "discovered",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-avatar-dashboard",
+      "projectId": "hapa-app-hapa-avatar-dashboard",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 2,
+      "openDocs": [
+        "AGENTS.md missing",
+        "Hapa manifest missing"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.894Z",
+      "counts": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 11,
+        "band": "medium",
+        "progress": 22
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-lore-intro-video",
+      "displayName": "Hapa_Lore_Intro_Video",
+      "representationStatus": "discovered_local_candidate",
+      "cardState": "discovered",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-lore-intro-video",
+      "projectId": "hapa-app-hapa-lore-intro-video",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 1,
+      "openDocs": [
+        "README missing",
+        "AGENTS.md missing",
+        "Hapa manifest missing",
+        "No visible test/smoke command"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.911Z",
+      "counts": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 11,
+        "band": "medium",
+        "progress": 22
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-proto-dev-alpha-oh-hi-m",
+      "displayName": "hapa-proto-dev-alpha-oh-hi-m",
+      "representationStatus": "discovered_local_candidate",
+      "cardState": "discovered",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-proto-dev-alpha-oh-hi-m",
+      "projectId": "hapa-app-hapa-proto-dev-alpha-oh-hi-m",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 1,
+      "openDocs": [
+        "README missing",
+        "AGENTS.md missing",
+        "Hapa manifest missing",
+        "No visible test/smoke command"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.914Z",
+      "counts": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 11,
+        "band": "medium",
+        "progress": 22
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-sprite-development",
+      "displayName": "Hapa_Sprite_Development",
+      "representationStatus": "discovered_local_candidate",
+      "cardState": "discovered",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-sprite-development",
+      "projectId": "hapa-app-hapa-sprite-development",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 3,
+      "openDocs": [
+        "README missing",
+        "AGENTS.md missing",
+        "Hapa manifest missing",
+        "No visible test/smoke command"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.919Z",
+      "counts": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 11,
+        "band": "medium",
+        "progress": 22
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-ac",
+      "displayName": "hapa-ac",
+      "representationStatus": "discovered_local_candidate",
+      "cardState": "discovered",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-ac",
+      "projectId": "hapa-app-hapa-ac",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 1,
+      "openDocs": [
+        "README missing",
+        "AGENTS.md missing",
+        "Hapa manifest missing",
+        "No visible test/smoke command"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.892Z",
+      "counts": {
+        "total": 8,
+        "active": 6,
+        "backlog": 2,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 10,
+        "band": "medium",
+        "progress": 25
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-artifacts",
+      "displayName": "hapa-artifacts",
+      "representationStatus": "discovered_local_candidate",
+      "cardState": "discovered",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-artifacts",
+      "projectId": "hapa-app-hapa-artifacts",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 1,
+      "openDocs": [
+        "README missing",
+        "AGENTS.md missing",
+        "Hapa manifest missing",
+        "No visible test/smoke command"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.893Z",
+      "counts": {
+        "total": 8,
+        "active": 6,
+        "backlog": 2,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 10,
+        "band": "medium",
+        "progress": 25
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-cu",
+      "displayName": "hapa-cu",
+      "representationStatus": "discovered_local_candidate",
+      "cardState": "discovered",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-cu",
+      "projectId": "hapa-app-hapa-cu",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 1,
+      "openDocs": [
+        "README missing",
+        "AGENTS.md missing",
+        "Hapa manifest missing",
+        "No visible test/smoke command"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.897Z",
+      "counts": {
+        "total": 8,
+        "active": 6,
+        "backlog": 2,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 10,
+        "band": "medium",
+        "progress": 25
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-engines",
+      "displayName": "hapa_engines",
+      "representationStatus": "discovered_local_candidate",
+      "cardState": "discovered",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-engines",
+      "projectId": "hapa-app-hapa-engines",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 1,
+      "openDocs": [
+        "README missing",
+        "AGENTS.md missing",
+        "Hapa manifest missing",
+        "No visible test/smoke command"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.907Z",
+      "counts": {
+        "total": 8,
+        "active": 6,
+        "backlog": 2,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 10,
+        "band": "medium",
+        "progress": 25
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-media-snapshot-12-25-2025",
+      "displayName": "hapa-media-snapshot-12-25-2025",
+      "representationStatus": "discovered_local_candidate",
+      "cardState": "discovered",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-media-snapshot-12-25-2025",
+      "projectId": "hapa-app-hapa-media-snapshot-12-25-2025",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 1,
+      "openDocs": [
+        "README missing",
+        "AGENTS.md missing",
+        "Hapa manifest missing",
+        "No visible test/smoke command"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.911Z",
+      "counts": {
+        "total": 8,
+        "active": 6,
+        "backlog": 2,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 10,
+        "band": "medium",
+        "progress": 25
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    },
+    {
+      "nodeId": "hapa-production-runs",
+      "displayName": "hapa-production-runs",
+      "representationStatus": "discovered_local_candidate",
+      "cardState": "discovered",
+      "boardState": "ready",
+      "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-production-runs",
+      "projectId": "hapa-app-hapa-production-runs",
+      "coverage": "up_to_protocol",
+      "verifiedDocCount": 1,
+      "openDocs": [
+        "README missing",
+        "AGENTS.md missing",
+        "Hapa manifest missing",
+        "No visible test/smoke command"
+      ],
+      "lastEventType": "checkpoint",
+      "lastEventTs": "2026-05-31T05:05:32.913Z",
+      "counts": {
+        "total": 8,
+        "active": 6,
+        "backlog": 2,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2
+      },
+      "pressure": {
+        "score": 10,
+        "band": "medium",
+        "progress": 25
+      },
+      "truthLabels": [
+        "append_only_projection",
+        "quest_keeper_board_linked",
+        "board_metrics_projected"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,639 @@
+{
+  "schemaVersion": "0.1.0",
+  "generatedAt": "2026-06-03T22:13:46.790Z",
+  "truthStatus": "generated_batch2_source_anchor_requirements",
+  "phase": "Phase 13 / Prototype Batch 2 Source Proof",
+  "taskId": "phase13-prototype-batch2-source-anchor-pack",
+  "source": {
+    "humanBatchLabel": "Prototype Batch 2",
+    "prototypeContract": "phase13_prototype_source_runtime_work_contract.json",
+    "contractBatchId": "phase13-prototype-runtime-promotion-batch-1",
+    "contractHash": "05922e1e776d86611780dfe42031ce982d6a453ec5c2198564978f6e700dcbde",
+    "remainingPrototypeNodes": [
+      "hapa-spec-scaffold",
+      "hapa-crypto-node",
+      "hapa-lore-node",
+      "hapa-luminastem-station",
+      "hapa-avatars-pose-references",
+      "hapa-lore-intro-video",
+      "hapa-proto-dev-alpha-oh-hi-m",
+      "hapa-sprite-development",
+      "hapa-ac",
+      "hapa-artifacts",
+      "hapa-cu",
+      "hapa-engines",
+      "hapa-media-snapshot-12-25-2025",
+      "hapa-production-runs"
+    ],
+    "sourceHashes": {
+      "prototypeContract": "1351c779a7c025ba1ac4b860b62a7a6e39fd1e074849b7c366eb7b7aa4103382"
+    }
+  },
+  "summary": {
+    "remainingPrototypeShipCount": 14,
+    "nodeCount": 5,
+    "sourceReadyCount": 5,
+    "partialSourceCount": 0,
+    "sourceGapCount": 0,
+    "verifiedOrObservedAnchorCount": 14,
+    "boardVerifiedCount": 5,
+    "proofStateCounts": {
+      "source_anchor_ready_for_runtime_promotion": 5
+    },
+    "boardStatusCounts": {
+      "verified": 5
+    },
+    "runtimePromotionClaims": 0,
+    "sourceBehaviorEquivalenceVerifiedCount": 0,
+    "unityAcceptedCount": 0,
+    "physicalPhoneAcceptedCount": 0,
+    "fullParityClaims": 0,
+    "canonPromotedCount": 0,
+    "generatedAssetPromotedCount": 0,
+    "contractHash": "d74c1ad4c3b3d858db1f2bb2534f07068339840b0f4a18eff943f81042daf11d"
+  },
+  "safety": {
+    "runtimePromotionApplied": false,
+    "sourceBehaviorEquivalenceClaimed": false,
+    "unityAcceptanceClaimed": false,
+    "physicalPhoneAcceptanceClaimed": false,
+    "fullParityClaimed": false,
+    "canonPromotion": false,
+    "generatedAssetPromotion": false,
+    "prefabWrites": false,
+    "persistentSceneWrites": false,
+    "notes": [
+      "This pack reads source/docs/board anchors only.",
+      "It prepares the next prototype runtime promotion batch, but does not apply promotion state.",
+      "Runtime, source-equivalence, Unity, phone, canon, generated-asset, and full-parity claims stay false."
+    ]
+  },
+  "nodes": [
+    {
+      "nodeId": "hapa-lore-node",
+      "displayName": "hapa-lore-node",
+      "shipClass": "Lore Archive Ark",
+      "role": "Chronicle/search",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-lore-node",
+      "sourceExists": true,
+      "representationStatus": "source_core_candidate",
+      "proofState": "source_anchor_ready_for_runtime_promotion",
+      "sourceAnchorCount": 7,
+      "verifiedOrObservedAnchorCount": 3,
+      "missingAnchorIds": [
+        "manifest",
+        "package-scripts",
+        "python-entrypoint",
+        "source-tree"
+      ],
+      "anchors": [
+        {
+          "id": "source-root",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-lore-node",
+          "summary": "/Users/calderwong/Desktop/hapa-lore-node",
+          "hash": null
+        },
+        {
+          "id": "readme",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-lore-node/README.md",
+          "summary": "Hapa Lore Node",
+          "hash": "3c32dd2e36bcf84603306a44365353bba06e1f3165cb9c7057a30c44c2ef0b72"
+        },
+        {
+          "id": "agents",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-lore-node/AGENTS.md",
+          "summary": "Hapa Lore Node Agent Guide",
+          "hash": "4af08d7b4a8660400223b7e3ede5a4aef33f27a9c397ceb578cd3e18e82e2147"
+        },
+        {
+          "id": "manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "Hapa/node manifest not detected",
+          "hash": null
+        },
+        {
+          "id": "package-scripts",
+          "status": "missing",
+          "href": null,
+          "summary": "package scripts not detected",
+          "scripts": [],
+          "hash": null
+        },
+        {
+          "id": "python-entrypoint",
+          "status": "missing",
+          "href": null,
+          "summary": "Python entrypoint not detected",
+          "hash": null
+        },
+        {
+          "id": "source-tree",
+          "status": "missing",
+          "href": null,
+          "summary": "src directory not detected",
+          "hash": null
+        }
+      ],
+      "board": {
+        "projectId": "hapa-app-hapa-lore-node",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-lore-node",
+        "status": "verified",
+        "taskCount": 9,
+        "columnCounts": {
+          "backlog": 3,
+          "ready": 4,
+          "in_progress": 0,
+          "blocked": 0,
+          "review": 0,
+          "done": 2
+        },
+        "blocked": 0,
+        "review": 0,
+        "lastEventType": null,
+        "requiredEvidence": "Board projection is readable; map room/workboard panels to these counts before runtime promotion."
+      },
+      "runtimePromotionBlockers": [
+        "runtime ship and walkable interior not verified",
+        "ship card cannot yet build runtime ship",
+        "interior remains prototype/spec or preview-only",
+        "original/reference behavior parity proof not yet recorded",
+        "physical phone per-node acceptance not yet recorded",
+        "runtimeBacked=false",
+        "buildableCard=false",
+        "walkableInterior=false",
+        "source behavior equivalence unverified",
+        "source command/manifest anchors incomplete"
+      ],
+      "firstRuntimePromotionWork": [
+        "Preserve source proof row and hashes in generated contract.",
+        "Promote card to browser/runtime pilot only after generated route shows stable ship/interior.",
+        "Regenerate downstream Phase 10-13 contracts, source proof packs, phone packs, Unity acceptance plans, and datahub.",
+        "Keep source equivalence, Unity acceptance, phone acceptance, and full parity unclaimed."
+      ],
+      "noGoClaims": [
+        "Do not claim runtime-backed ship before browser/runtime or Unity proof exists.",
+        "Do not claim source behavior equivalence from generated role/room mappings.",
+        "Do not claim physical phone acceptance without a real phone artifact.",
+        "Do not claim Unity runtime parity from browser promotion alone.",
+        "Do not claim full parity until source, browser, Unity, phone, telemetry, workboard, and room evidence all pass."
+      ]
+    },
+    {
+      "nodeId": "hapa-crypto-node",
+      "displayName": "hapa-crypto-node",
+      "shipClass": "Agent Registry Tender",
+      "role": "Crypto/trust",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-crypto-node",
+      "sourceExists": true,
+      "representationStatus": "source_core_candidate",
+      "proofState": "source_anchor_ready_for_runtime_promotion",
+      "sourceAnchorCount": 7,
+      "verifiedOrObservedAnchorCount": 3,
+      "missingAnchorIds": [
+        "manifest",
+        "package-scripts",
+        "python-entrypoint",
+        "source-tree"
+      ],
+      "anchors": [
+        {
+          "id": "source-root",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-crypto-node",
+          "summary": "/Users/calderwong/Desktop/hapa-crypto-node",
+          "hash": null
+        },
+        {
+          "id": "readme",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-crypto-node/README.md",
+          "summary": "Hapa Crypto Node",
+          "hash": "e395447df1aa126072fa04eeabf5b7d14abd5576a47a84be42a0df2a195cb201"
+        },
+        {
+          "id": "agents",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-crypto-node/AGENTS.md",
+          "summary": "Hapa Crypto Node Agent Guide",
+          "hash": "7d20c7155b4ef69ab9af3b83b011223f9ff3ab8ce95a56e51fca7bbbf806593d"
+        },
+        {
+          "id": "manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "Hapa/node manifest not detected",
+          "hash": null
+        },
+        {
+          "id": "package-scripts",
+          "status": "missing",
+          "href": null,
+          "summary": "package scripts not detected",
+          "scripts": [],
+          "hash": null
+        },
+        {
+          "id": "python-entrypoint",
+          "status": "missing",
+          "href": null,
+          "summary": "Python entrypoint not detected",
+          "hash": null
+        },
+        {
+          "id": "source-tree",
+          "status": "missing",
+          "href": null,
+          "summary": "src directory not detected",
+          "hash": null
+        }
+      ],
+      "board": {
+        "projectId": "hapa-app-hapa-crypto-node",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-crypto-node",
+        "status": "verified",
+        "taskCount": 9,
+        "columnCounts": {
+          "backlog": 3,
+          "ready": 4,
+          "in_progress": 0,
+          "blocked": 0,
+          "review": 0,
+          "done": 2
+        },
+        "blocked": 0,
+        "review": 0,
+        "lastEventType": null,
+        "requiredEvidence": "Board projection is readable; map room/workboard panels to these counts before runtime promotion."
+      },
+      "runtimePromotionBlockers": [
+        "runtime ship and walkable interior not verified",
+        "ship card cannot yet build runtime ship",
+        "interior remains prototype/spec or preview-only",
+        "original/reference behavior parity proof not yet recorded",
+        "physical phone per-node acceptance not yet recorded",
+        "runtimeBacked=false",
+        "buildableCard=false",
+        "walkableInterior=false",
+        "source behavior equivalence unverified",
+        "source command/manifest anchors incomplete"
+      ],
+      "firstRuntimePromotionWork": [
+        "Preserve source proof row and hashes in generated contract.",
+        "Promote card to browser/runtime pilot only after generated route shows stable ship/interior.",
+        "Regenerate downstream Phase 10-13 contracts, source proof packs, phone packs, Unity acceptance plans, and datahub.",
+        "Keep source equivalence, Unity acceptance, phone acceptance, and full parity unclaimed."
+      ],
+      "noGoClaims": [
+        "Do not claim runtime-backed ship before browser/runtime or Unity proof exists.",
+        "Do not claim source behavior equivalence from generated role/room mappings.",
+        "Do not claim physical phone acceptance without a real phone artifact.",
+        "Do not claim Unity runtime parity from browser promotion alone.",
+        "Do not claim full parity until source, browser, Unity, phone, telemetry, workboard, and room evidence all pass."
+      ]
+    },
+    {
+      "nodeId": "hapa-luminastem-station",
+      "displayName": "hapa-luminastem-station",
+      "shipClass": "Media Foundry Carrier",
+      "role": "LuminaStem media station",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-luminastem-station",
+      "sourceExists": true,
+      "representationStatus": "node_map_candidate",
+      "proofState": "source_anchor_ready_for_runtime_promotion",
+      "sourceAnchorCount": 7,
+      "verifiedOrObservedAnchorCount": 3,
+      "missingAnchorIds": [
+        "manifest",
+        "package-scripts",
+        "python-entrypoint",
+        "source-tree"
+      ],
+      "anchors": [
+        {
+          "id": "source-root",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-luminastem-station",
+          "summary": "/Users/calderwong/Desktop/hapa-luminastem-station",
+          "hash": null
+        },
+        {
+          "id": "readme",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-luminastem-station/README.md",
+          "summary": "Hapa LuminaStem Station",
+          "hash": "b5e69639250099a5d8affc8799178d979641279839d3b326c3bf50ff5b3acf5f"
+        },
+        {
+          "id": "agents",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-luminastem-station/AGENTS.md",
+          "summary": "Hapa LuminaStem Station Agent Guide",
+          "hash": "1fecf08d10e957d4ae767bd777a46a34d0b275fc2acec66e5385de834dafc806"
+        },
+        {
+          "id": "manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "Hapa/node manifest not detected",
+          "hash": null
+        },
+        {
+          "id": "package-scripts",
+          "status": "missing",
+          "href": null,
+          "summary": "package scripts not detected",
+          "scripts": [],
+          "hash": null
+        },
+        {
+          "id": "python-entrypoint",
+          "status": "missing",
+          "href": null,
+          "summary": "Python entrypoint not detected",
+          "hash": null
+        },
+        {
+          "id": "source-tree",
+          "status": "missing",
+          "href": null,
+          "summary": "src directory not detected",
+          "hash": null
+        }
+      ],
+      "board": {
+        "projectId": "hapa-app-hapa-luminastem-station",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-luminastem-station",
+        "status": "verified",
+        "taskCount": 9,
+        "columnCounts": {
+          "backlog": 3,
+          "ready": 4,
+          "in_progress": 0,
+          "blocked": 0,
+          "review": 0,
+          "done": 2
+        },
+        "blocked": 0,
+        "review": 0,
+        "lastEventType": null,
+        "requiredEvidence": "Board projection is readable; map room/workboard panels to these counts before runtime promotion."
+      },
+      "runtimePromotionBlockers": [
+        "runtime ship and walkable interior not verified",
+        "ship card cannot yet build runtime ship",
+        "interior remains prototype/spec or preview-only",
+        "original/reference behavior parity proof not yet recorded",
+        "physical phone per-node acceptance not yet recorded",
+        "runtimeBacked=false",
+        "buildableCard=false",
+        "walkableInterior=false",
+        "source behavior equivalence unverified",
+        "source command/manifest anchors incomplete"
+      ],
+      "firstRuntimePromotionWork": [
+        "Preserve source proof row and hashes in generated contract.",
+        "Promote card to browser/runtime pilot only after generated route shows stable ship/interior.",
+        "Regenerate downstream Phase 10-13 contracts, source proof packs, phone packs, Unity acceptance plans, and datahub.",
+        "Keep source equivalence, Unity acceptance, phone acceptance, and full parity unclaimed."
+      ],
+      "noGoClaims": [
+        "Do not claim runtime-backed ship before browser/runtime or Unity proof exists.",
+        "Do not claim source behavior equivalence from generated role/room mappings.",
+        "Do not claim physical phone acceptance without a real phone artifact.",
+        "Do not claim Unity runtime parity from browser promotion alone.",
+        "Do not claim full parity until source, browser, Unity, phone, telemetry, workboard, and room evidence all pass."
+      ]
+    },
+    {
+      "nodeId": "hapa-spec-scaffold",
+      "displayName": "hapa-spec-scaffold",
+      "shipClass": "Card Foundry Cruiser",
+      "role": "Spec/test scaffold",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-spec-scaffold",
+      "sourceExists": true,
+      "representationStatus": "node_map_candidate",
+      "proofState": "source_anchor_ready_for_runtime_promotion",
+      "sourceAnchorCount": 7,
+      "verifiedOrObservedAnchorCount": 3,
+      "missingAnchorIds": [
+        "manifest",
+        "package-scripts",
+        "python-entrypoint",
+        "source-tree"
+      ],
+      "anchors": [
+        {
+          "id": "source-root",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-spec-scaffold",
+          "summary": "/Users/calderwong/Desktop/hapa-spec-scaffold",
+          "hash": null
+        },
+        {
+          "id": "readme",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-spec-scaffold/README.md",
+          "summary": "Hapa Spec Scaffold",
+          "hash": "d47c9afb69a15919576fe8a14dc71b401c46cc71100c85cfff198c702aa11dff"
+        },
+        {
+          "id": "agents",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-spec-scaffold/AGENTS.md",
+          "summary": "AGENTS.md — Hapa Spec Scaffold",
+          "hash": "6e22bbea3e4775e09abdcbfa37b884a95afa9d91ace3b6d8ac165bf0b3bd06ec"
+        },
+        {
+          "id": "manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "Hapa/node manifest not detected",
+          "hash": null
+        },
+        {
+          "id": "package-scripts",
+          "status": "missing",
+          "href": null,
+          "summary": "package scripts not detected",
+          "scripts": [],
+          "hash": null
+        },
+        {
+          "id": "python-entrypoint",
+          "status": "missing",
+          "href": null,
+          "summary": "Python entrypoint not detected",
+          "hash": null
+        },
+        {
+          "id": "source-tree",
+          "status": "missing",
+          "href": null,
+          "summary": "src directory not detected",
+          "hash": null
+        }
+      ],
+      "board": {
+        "projectId": "hapa-app-hapa-spec-scaffold",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-spec-scaffold",
+        "status": "verified",
+        "taskCount": 9,
+        "columnCounts": {
+          "backlog": 3,
+          "ready": 4,
+          "in_progress": 0,
+          "blocked": 0,
+          "review": 0,
+          "done": 2
+        },
+        "blocked": 0,
+        "review": 0,
+        "lastEventType": null,
+        "requiredEvidence": "Board projection is readable; map room/workboard panels to these counts before runtime promotion."
+      },
+      "runtimePromotionBlockers": [
+        "runtime ship and walkable interior not verified",
+        "ship card cannot yet build runtime ship",
+        "interior remains prototype/spec or preview-only",
+        "original/reference behavior parity proof not yet recorded",
+        "physical phone per-node acceptance not yet recorded",
+        "runtimeBacked=false",
+        "buildableCard=false",
+        "walkableInterior=false",
+        "source behavior equivalence unverified",
+        "source command/manifest anchors incomplete"
+      ],
+      "firstRuntimePromotionWork": [
+        "Preserve source proof row and hashes in generated contract.",
+        "Promote card to browser/runtime pilot only after generated route shows stable ship/interior.",
+        "Regenerate downstream Phase 10-13 contracts, source proof packs, phone packs, Unity acceptance plans, and datahub.",
+        "Keep source equivalence, Unity acceptance, phone acceptance, and full parity unclaimed."
+      ],
+      "noGoClaims": [
+        "Do not claim runtime-backed ship before browser/runtime or Unity proof exists.",
+        "Do not claim source behavior equivalence from generated role/room mappings.",
+        "Do not claim physical phone acceptance without a real phone artifact.",
+        "Do not claim Unity runtime parity from browser promotion alone.",
+        "Do not claim full parity until source, browser, Unity, phone, telemetry, workboard, and room evidence all pass."
+      ]
+    },
+    {
+      "nodeId": "hapa-avatars-pose-references",
+      "displayName": "Hapa_Avatars_Pose_References",
+      "shipClass": "Media Foundry Carrier",
+      "role": "Discovered local Hapa directory",
+      "sourcePath": "/Users/calderwong/Desktop/Hapa_Avatars_Pose_References",
+      "sourceExists": true,
+      "representationStatus": "discovered_local_candidate",
+      "proofState": "source_anchor_ready_for_runtime_promotion",
+      "sourceAnchorCount": 7,
+      "verifiedOrObservedAnchorCount": 2,
+      "missingAnchorIds": [
+        "agents",
+        "manifest",
+        "package-scripts",
+        "python-entrypoint",
+        "source-tree"
+      ],
+      "anchors": [
+        {
+          "id": "source-root",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/Hapa_Avatars_Pose_References",
+          "summary": "/Users/calderwong/Desktop/Hapa_Avatars_Pose_References",
+          "hash": null
+        },
+        {
+          "id": "readme",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/Hapa_Avatars_Pose_References/README.md",
+          "summary": "Hapa Avatars - Pose Reference Sheets for 3D Generative AI",
+          "hash": "7c92e39e3ff3823f9ca7030e9395cf1c6d6863404c90a7fdf331b45388c23027"
+        },
+        {
+          "id": "agents",
+          "status": "missing",
+          "href": null,
+          "summary": "AGENTS.md not detected",
+          "hash": null
+        },
+        {
+          "id": "manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "Hapa/node manifest not detected",
+          "hash": null
+        },
+        {
+          "id": "package-scripts",
+          "status": "missing",
+          "href": null,
+          "summary": "package scripts not detected",
+          "scripts": [],
+          "hash": null
+        },
+        {
+          "id": "python-entrypoint",
+          "status": "missing",
+          "href": null,
+          "summary": "Python entrypoint not detected",
+          "hash": null
+        },
+        {
+          "id": "source-tree",
+          "status": "missing",
+          "href": null,
+          "summary": "src directory not detected",
+          "hash": null
+        }
+      ],
+      "board": {
+        "projectId": "hapa-app-hapa-avatars-pose-references",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-avatars-pose-references",
+        "status": "verified",
+        "taskCount": 9,
+        "columnCounts": {
+          "backlog": 3,
+          "ready": 4,
+          "in_progress": 0,
+          "blocked": 0,
+          "review": 0,
+          "done": 2
+        },
+        "blocked": 0,
+        "review": 0,
+        "lastEventType": null,
+        "requiredEvidence": "Board projection is readable; map room/workboard panels to these counts before runtime promotion."
+      },
+      "runtimePromotionBlockers": [
+        "runtime ship and walkable interior not verified",
+        "ship card cannot yet build runtime ship",
+        "interior remains prototype/spec or preview-only",
+        "original/reference behavior parity proof not yet recorded",
+        "physical phone per-node acceptance not yet recorded",
+        "runtimeBacked=false",
+        "buildableCard=false",
+        "walkableInterior=false",
+        "source behavior equivalence unverified",
+        "source command/manifest anchors incomplete"
+      ],
+      "firstRuntimePromotionWork": [
+        "Preserve source proof row and hashes in generated contract.",
+        "Promote card to browser/runtime pilot only after generated route shows stable ship/interior.",
+        "Regenerate downstream Phase 10-13 contracts, source proof packs, phone packs, Unity acceptance plans, and datahub.",
+        "Keep source equivalence, Unity acceptance, phone acceptance, and full parity unclaimed."
+      ],
+      "noGoClaims": [
+        "Do not claim runtime-backed ship before browser/runtime or Unity proof exists.",
+        "Do not claim source behavior equivalence from generated role/room mappings.",
+        "Do not claim physical phone acceptance without a real phone artifact.",
+        "Do not claim Unity runtime parity from browser promotion alone.",
+        "Do not claim full parity until source, browser, Unity, phone, telemetry, workboard, and room evidence all pass."
+      ]
+    }
+  ]
+}

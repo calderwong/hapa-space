@@ -1,0 +1,423 @@
+{
+  "schemaVersion": "0.1.0",
+  "generatedAt": "2026-06-03T22:19:59.646Z",
+  "taskId": "phase13-prototype-batch2-promotion-apply",
+  "truthStatus": "prototype_batch2_runtime_promotion_applied_downstream_regeneration_required",
+  "source": {
+    "sourceAnchorPack": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase13_prototype_batch2_source_anchor_pack.json",
+    "workContract": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase13_prototype_source_runtime_work_contract.json",
+    "promotionPilots": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase12_runtime_promotion_pilots.json",
+    "inputHashes": {
+      "sourceAnchorPack": "27aba607d50c2bf73e0dd96e2864df67ec28100fb96314e818290817f47c3f0b",
+      "workContract": "1351c779a7c025ba1ac4b860b62a7a6e39fd1e074849b7c366eb7b7aa4103382",
+      "previousPromotionPilots": "bef325552abb22e933cee002de4ab1b7721a7a99cad71565a875cadd7470d927",
+      "appliedPromotionPilots": "1c490fec780f1257d90146056de0961ea94e520cbc29bdab982dd9423765e3ba"
+    }
+  },
+  "summary": {
+    "previousPilotCount": 28,
+    "selectedBatch2Count": 5,
+    "sourceReadyBatch2Count": 5,
+    "addedPilotCount": 5,
+    "alreadyPresentCount": 0,
+    "pilotCount": 33,
+    "projectedRuntimeShipCount": 43,
+    "projectedPrototypeShipCount": 9,
+    "previousPrototypeShipCount": 14,
+    "previousRuntimeOrBrowserShipCount": 38,
+    "unityRuntimeVerifiedCount": 0,
+    "sourceBehaviorEquivalenceVerifiedCount": 0,
+    "physicalPhoneAcceptedCount": 0,
+    "fullParityVerifiedCount": 0,
+    "promotionApplied": true,
+    "downstreamRegenerationRequired": true,
+    "prefabWrites": false,
+    "persistentSceneWrites": false,
+    "readyForReviewGate": true
+  },
+  "addedPilots": [
+    {
+      "nodeId": "hapa-lore-node",
+      "displayName": "hapa-lore-node",
+      "promotionStage": "browser_runtime_walkable_pilot",
+      "promotionWave": 7,
+      "promotionBatch": "prototype_batch_2",
+      "promotionAppliedFrom": "phase13_prototype_batch2_source_anchor_pack.json",
+      "sourceWorkContract": "phase13_prototype_source_runtime_work_contract.json",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "rarity": "Epic",
+      "shipClass": "Lore Archive Ark",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "sourceBehaviorEquivalenceVerified": false,
+      "physicalPhoneAccepted": false,
+      "fullParityVerified": false,
+      "canonPromoted": false,
+      "generatedAssetPromoted": false,
+      "frame": {
+        "border": "pilot-runtime-gold",
+        "glow": "walkable-cyan",
+        "buildable": true
+      },
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Source Anchored",
+        "Not Full Parity"
+      ],
+      "sourceAnchorProof": {
+        "proofState": "source_anchor_ready_for_runtime_promotion",
+        "sourcePath": "/Users/calderwong/Desktop/hapa-lore-node",
+        "verifiedOrObservedAnchorCount": 3,
+        "missingAnchorIds": [
+          "manifest",
+          "package-scripts",
+          "python-entrypoint",
+          "source-tree"
+        ],
+        "boardStatus": "verified"
+      },
+      "evidence": [
+        "source-root: /Users/calderwong/Desktop/hapa-lore-node",
+        "readme: Hapa Lore Node",
+        "agents: Hapa Lore Node Agent Guide",
+        "Phase 13 Prototype Batch 2 source-anchor pack marked this node source-anchor ready for browser/runtime promotion.",
+        "Phase 13 Prototype Batch 2 apply promoted this node into browser/runtime walkable pilot state only.",
+        "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+      ],
+      "noGoClaims": [
+        "Do not claim Unity runtime verification from this Batch 2 browser promotion.",
+        "Do not claim original/reference source behavior equivalence from generated source anchors alone.",
+        "Do not claim physical phone acceptance without a real phone artifact.",
+        "Do not claim generated asset promotion or canon promotion from this apply.",
+        "Do not claim full all-node ship parity from this Batch 2 promotion."
+      ]
+    },
+    {
+      "nodeId": "hapa-crypto-node",
+      "displayName": "hapa-crypto-node",
+      "promotionStage": "browser_runtime_walkable_pilot",
+      "promotionWave": 7,
+      "promotionBatch": "prototype_batch_2",
+      "promotionAppliedFrom": "phase13_prototype_batch2_source_anchor_pack.json",
+      "sourceWorkContract": "phase13_prototype_source_runtime_work_contract.json",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "rarity": "Epic",
+      "shipClass": "Agent Registry Tender",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "sourceBehaviorEquivalenceVerified": false,
+      "physicalPhoneAccepted": false,
+      "fullParityVerified": false,
+      "canonPromoted": false,
+      "generatedAssetPromoted": false,
+      "frame": {
+        "border": "pilot-runtime-gold",
+        "glow": "walkable-cyan",
+        "buildable": true
+      },
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Source Anchored",
+        "Not Full Parity"
+      ],
+      "sourceAnchorProof": {
+        "proofState": "source_anchor_ready_for_runtime_promotion",
+        "sourcePath": "/Users/calderwong/Desktop/hapa-crypto-node",
+        "verifiedOrObservedAnchorCount": 3,
+        "missingAnchorIds": [
+          "manifest",
+          "package-scripts",
+          "python-entrypoint",
+          "source-tree"
+        ],
+        "boardStatus": "verified"
+      },
+      "evidence": [
+        "source-root: /Users/calderwong/Desktop/hapa-crypto-node",
+        "readme: Hapa Crypto Node",
+        "agents: Hapa Crypto Node Agent Guide",
+        "Phase 13 Prototype Batch 2 source-anchor pack marked this node source-anchor ready for browser/runtime promotion.",
+        "Phase 13 Prototype Batch 2 apply promoted this node into browser/runtime walkable pilot state only.",
+        "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+      ],
+      "noGoClaims": [
+        "Do not claim Unity runtime verification from this Batch 2 browser promotion.",
+        "Do not claim original/reference source behavior equivalence from generated source anchors alone.",
+        "Do not claim physical phone acceptance without a real phone artifact.",
+        "Do not claim generated asset promotion or canon promotion from this apply.",
+        "Do not claim full all-node ship parity from this Batch 2 promotion."
+      ]
+    },
+    {
+      "nodeId": "hapa-luminastem-station",
+      "displayName": "hapa-luminastem-station",
+      "promotionStage": "browser_runtime_walkable_pilot",
+      "promotionWave": 7,
+      "promotionBatch": "prototype_batch_2",
+      "promotionAppliedFrom": "phase13_prototype_batch2_source_anchor_pack.json",
+      "sourceWorkContract": "phase13_prototype_source_runtime_work_contract.json",
+      "representationStatus": "node_map_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "rarity": "Rare",
+      "shipClass": "Media Foundry Carrier",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "sourceBehaviorEquivalenceVerified": false,
+      "physicalPhoneAccepted": false,
+      "fullParityVerified": false,
+      "canonPromoted": false,
+      "generatedAssetPromoted": false,
+      "frame": {
+        "border": "pilot-runtime-gold",
+        "glow": "walkable-cyan",
+        "buildable": true
+      },
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Source Anchored",
+        "Not Full Parity"
+      ],
+      "sourceAnchorProof": {
+        "proofState": "source_anchor_ready_for_runtime_promotion",
+        "sourcePath": "/Users/calderwong/Desktop/hapa-luminastem-station",
+        "verifiedOrObservedAnchorCount": 3,
+        "missingAnchorIds": [
+          "manifest",
+          "package-scripts",
+          "python-entrypoint",
+          "source-tree"
+        ],
+        "boardStatus": "verified"
+      },
+      "evidence": [
+        "source-root: /Users/calderwong/Desktop/hapa-luminastem-station",
+        "readme: Hapa LuminaStem Station",
+        "agents: Hapa LuminaStem Station Agent Guide",
+        "Phase 13 Prototype Batch 2 source-anchor pack marked this node source-anchor ready for browser/runtime promotion.",
+        "Phase 13 Prototype Batch 2 apply promoted this node into browser/runtime walkable pilot state only.",
+        "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+      ],
+      "noGoClaims": [
+        "Do not claim Unity runtime verification from this Batch 2 browser promotion.",
+        "Do not claim original/reference source behavior equivalence from generated source anchors alone.",
+        "Do not claim physical phone acceptance without a real phone artifact.",
+        "Do not claim generated asset promotion or canon promotion from this apply.",
+        "Do not claim full all-node ship parity from this Batch 2 promotion."
+      ]
+    },
+    {
+      "nodeId": "hapa-spec-scaffold",
+      "displayName": "hapa-spec-scaffold",
+      "promotionStage": "browser_runtime_walkable_pilot",
+      "promotionWave": 7,
+      "promotionBatch": "prototype_batch_2",
+      "promotionAppliedFrom": "phase13_prototype_batch2_source_anchor_pack.json",
+      "sourceWorkContract": "phase13_prototype_source_runtime_work_contract.json",
+      "representationStatus": "node_map_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "rarity": "Epic",
+      "shipClass": "Card Foundry Cruiser",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "sourceBehaviorEquivalenceVerified": false,
+      "physicalPhoneAccepted": false,
+      "fullParityVerified": false,
+      "canonPromoted": false,
+      "generatedAssetPromoted": false,
+      "frame": {
+        "border": "pilot-runtime-gold",
+        "glow": "walkable-cyan",
+        "buildable": true
+      },
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Source Anchored",
+        "Not Full Parity"
+      ],
+      "sourceAnchorProof": {
+        "proofState": "source_anchor_ready_for_runtime_promotion",
+        "sourcePath": "/Users/calderwong/Desktop/hapa-spec-scaffold",
+        "verifiedOrObservedAnchorCount": 3,
+        "missingAnchorIds": [
+          "manifest",
+          "package-scripts",
+          "python-entrypoint",
+          "source-tree"
+        ],
+        "boardStatus": "verified"
+      },
+      "evidence": [
+        "source-root: /Users/calderwong/Desktop/hapa-spec-scaffold",
+        "readme: Hapa Spec Scaffold",
+        "agents: AGENTS.md — Hapa Spec Scaffold",
+        "Phase 13 Prototype Batch 2 source-anchor pack marked this node source-anchor ready for browser/runtime promotion.",
+        "Phase 13 Prototype Batch 2 apply promoted this node into browser/runtime walkable pilot state only.",
+        "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+      ],
+      "noGoClaims": [
+        "Do not claim Unity runtime verification from this Batch 2 browser promotion.",
+        "Do not claim original/reference source behavior equivalence from generated source anchors alone.",
+        "Do not claim physical phone acceptance without a real phone artifact.",
+        "Do not claim generated asset promotion or canon promotion from this apply.",
+        "Do not claim full all-node ship parity from this Batch 2 promotion."
+      ]
+    },
+    {
+      "nodeId": "hapa-avatars-pose-references",
+      "displayName": "Hapa_Avatars_Pose_References",
+      "promotionStage": "browser_runtime_walkable_pilot",
+      "promotionWave": 7,
+      "promotionBatch": "prototype_batch_2",
+      "promotionAppliedFrom": "phase13_prototype_batch2_source_anchor_pack.json",
+      "sourceWorkContract": "phase13_prototype_source_runtime_work_contract.json",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "rarity": "Rare",
+      "shipClass": "Media Foundry Carrier",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "sourceBehaviorEquivalenceVerified": false,
+      "physicalPhoneAccepted": false,
+      "fullParityVerified": false,
+      "canonPromoted": false,
+      "generatedAssetPromoted": false,
+      "frame": {
+        "border": "pilot-runtime-gold",
+        "glow": "walkable-cyan",
+        "buildable": true
+      },
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Source Anchored",
+        "Not Full Parity"
+      ],
+      "sourceAnchorProof": {
+        "proofState": "source_anchor_ready_for_runtime_promotion",
+        "sourcePath": "/Users/calderwong/Desktop/Hapa_Avatars_Pose_References",
+        "verifiedOrObservedAnchorCount": 2,
+        "missingAnchorIds": [
+          "agents",
+          "manifest",
+          "package-scripts",
+          "python-entrypoint",
+          "source-tree"
+        ],
+        "boardStatus": "verified"
+      },
+      "evidence": [
+        "source-root: /Users/calderwong/Desktop/Hapa_Avatars_Pose_References",
+        "readme: Hapa Avatars - Pose Reference Sheets for 3D Generative AI",
+        "Phase 13 Prototype Batch 2 source-anchor pack marked this node source-anchor ready for browser/runtime promotion.",
+        "Phase 13 Prototype Batch 2 apply promoted this node into browser/runtime walkable pilot state only.",
+        "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+      ],
+      "noGoClaims": [
+        "Do not claim Unity runtime verification from this Batch 2 browser promotion.",
+        "Do not claim original/reference source behavior equivalence from generated source anchors alone.",
+        "Do not claim physical phone acceptance without a real phone artifact.",
+        "Do not claim generated asset promotion or canon promotion from this apply.",
+        "Do not claim full all-node ship parity from this Batch 2 promotion."
+      ]
+    }
+  ],
+  "batch2Nodes": [
+    {
+      "nodeId": "hapa-lore-node",
+      "displayName": "hapa-lore-node",
+      "proofState": "source_anchor_ready_for_runtime_promotion",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-lore-node",
+      "boardStatus": "verified",
+      "verifiedOrObservedAnchorCount": 3
+    },
+    {
+      "nodeId": "hapa-crypto-node",
+      "displayName": "hapa-crypto-node",
+      "proofState": "source_anchor_ready_for_runtime_promotion",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-crypto-node",
+      "boardStatus": "verified",
+      "verifiedOrObservedAnchorCount": 3
+    },
+    {
+      "nodeId": "hapa-luminastem-station",
+      "displayName": "hapa-luminastem-station",
+      "proofState": "source_anchor_ready_for_runtime_promotion",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-luminastem-station",
+      "boardStatus": "verified",
+      "verifiedOrObservedAnchorCount": 3
+    },
+    {
+      "nodeId": "hapa-spec-scaffold",
+      "displayName": "hapa-spec-scaffold",
+      "proofState": "source_anchor_ready_for_runtime_promotion",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-spec-scaffold",
+      "boardStatus": "verified",
+      "verifiedOrObservedAnchorCount": 3
+    },
+    {
+      "nodeId": "hapa-avatars-pose-references",
+      "displayName": "Hapa_Avatars_Pose_References",
+      "proofState": "source_anchor_ready_for_runtime_promotion",
+      "sourcePath": "/Users/calderwong/Desktop/Hapa_Avatars_Pose_References",
+      "boardStatus": "verified",
+      "verifiedOrObservedAnchorCount": 2
+    }
+  ],
+  "downstreamRegenerationPlan": [
+    "Regenerate Phase 10 expanded card deck and truth labels.",
+    "Regenerate Phase 11 buildout profiles.",
+    "Regenerate Phase 12 parity, source adapter, phone, capture route, and release matrix.",
+    "Regenerate Phase 13 phone evidence, Unity presenter plan, source-equivalence requirements, and Batch 2 Unity acceptance plan.",
+    "Regenerate Unity generated data hub and verify all source/Unity copies."
+  ],
+  "noGoClaims": [
+    "Do not claim Batch 2 browser pilots are Unity-runtime verified from this apply.",
+    "Do not claim Batch 2 browser pilots have original/reference source behavior equivalence.",
+    "Do not claim Batch 2 browser pilots have physical phone acceptance.",
+    "Do not claim Batch 2 browser pilots are canon-promoted or generated-asset-promoted.",
+    "Do not claim full all-node ship parity."
+  ],
+  "safety": {
+    "promotionApplied": true,
+    "browserPromotionApplied": true,
+    "runtimeStateChanged": true,
+    "downstreamRegenerationRequired": true,
+    "unityRuntimeVerified": false,
+    "sourceBehaviorEquivalenceClaimed": false,
+    "physicalPhoneAcceptanceClaimed": false,
+    "fullParityClaimed": false,
+    "prefabWrites": false,
+    "persistentSceneWrites": false,
+    "generatedAssetPromotion": false,
+    "canonPromotion": false,
+    "secretsAccessed": false,
+    "paidExternalActions": false
+  },
+  "validationFailures": []
+}

@@ -29,10 +29,14 @@ namespace HapaBlackHorizon.Runtime
         [SerializeField] private PlayableMatchLoopV3Controller playableMatchLoopV3Controller;
         [SerializeField] private CrewDutyReplayLoader crewDutyReplayLoader;
         [SerializeField] private UnityGeneratedDataHubLoader unityGeneratedDataHubLoader;
+        [SerializeField] private Phase12ShipParityLoader phase12ShipParityLoader;
+        [SerializeField] private Phase13BrowserPilotPresenterPlanLoader phase13BrowserPilotPresenterPlanLoader;
+        [SerializeField] private Phase13BrowserPilotPresenterRoot phase13BrowserPilotPresenterRoot;
         [SerializeField] private HapaDemoScenePolishController demoScenePolishController;
         [SerializeField] private ShipSelectionController selectionController;
         [SerializeField] private RepoStateHud repoStateHud;
         [SerializeField] private UnityDataHubOperatorHud dataHubOperatorHud;
+        [SerializeField] private Phase12ShipParityHud phase12ShipParityHud;
         [SerializeField] private HapaDocsViewerHud docsViewerHud;
         [SerializeField] private HapaInputRouter inputRouter;
         [SerializeField] private HapaPhoneDeckBridge phoneDeckBridge;
@@ -42,6 +46,7 @@ namespace HapaBlackHorizon.Runtime
         [SerializeField] private Transform orbitCenter;
         [SerializeField] private bool spawnOnStart = true;
         [SerializeField] private bool clearExistingOnSpawn = true;
+        [SerializeField] private bool spawnBrowserPilotPresenters = true;
         [SerializeField] private float laneHeight = 2.5f;
         [SerializeField] private float fleetScale = 1.15f;
         [SerializeField] private bool positionCameraOnSpawn = true;
@@ -78,8 +83,11 @@ namespace HapaBlackHorizon.Runtime
             gameMatchLayerLoader?.LoadLayer();
             var crewDutyReplay = crewDutyReplayLoader != null ? crewDutyReplayLoader.LoadReplay() : null;
             unityGeneratedDataHubLoader?.LoadDataHub();
+            phase12ShipParityLoader?.LoadParity();
+            phase13BrowserPilotPresenterPlanLoader?.LoadPlan();
             repoStateHud?.SetManifest(manifest, manifestLoader.LoadedManifestPath, manifestLoader.LoadedTemporaryManifest);
             dataHubOperatorHud?.Configure(unityGeneratedDataHubLoader, selectionController);
+            phase12ShipParityHud?.Configure(phase12ShipParityLoader, selectionController);
             docsViewerHud?.Configure();
 
             EnsureStaging(manifest, orbitEpicClock);
@@ -135,7 +143,32 @@ namespace HapaBlackHorizon.Runtime
                 spawnedShips.Add(shipView);
             }
 
-            selectionController?.RegisterShips(spawnedShips);
+            var interactiveShips = new List<NodeShipView>(spawnedShips);
+            if (spawnBrowserPilotPresenters && phase13BrowserPilotPresenterRoot != null)
+            {
+                phase13BrowserPilotPresenterRoot.Configure(
+                    phase13BrowserPilotPresenterPlanLoader,
+                    phase12ShipParityLoader,
+                    inputRouter,
+                    selectionController,
+                    fleetRoot,
+                    orbitCenter);
+
+                var presenters = phase13BrowserPilotPresenterRoot.PresenterShips;
+                for (var i = 0; i < presenters.Count; i++)
+                {
+                    if (presenters[i] != null)
+                    {
+                        interactiveShips.Add(presenters[i]);
+                    }
+                }
+            }
+            else
+            {
+                phase13BrowserPilotPresenterRoot?.ClearPresenters();
+            }
+
+            selectionController?.RegisterShips(interactiveShips);
 
             if (spawnedShips.Count > 0)
             {
@@ -276,6 +309,33 @@ namespace HapaBlackHorizon.Runtime
                 }
             }
 
+            if (phase12ShipParityLoader == null)
+            {
+                phase12ShipParityLoader = GetComponent<Phase12ShipParityLoader>();
+                if (phase12ShipParityLoader == null)
+                {
+                    phase12ShipParityLoader = gameObject.AddComponent<Phase12ShipParityLoader>();
+                }
+            }
+
+            if (phase13BrowserPilotPresenterPlanLoader == null)
+            {
+                phase13BrowserPilotPresenterPlanLoader = GetComponent<Phase13BrowserPilotPresenterPlanLoader>();
+                if (phase13BrowserPilotPresenterPlanLoader == null)
+                {
+                    phase13BrowserPilotPresenterPlanLoader = gameObject.AddComponent<Phase13BrowserPilotPresenterPlanLoader>();
+                }
+            }
+
+            if (phase13BrowserPilotPresenterRoot == null)
+            {
+                phase13BrowserPilotPresenterRoot = GetComponent<Phase13BrowserPilotPresenterRoot>();
+                if (phase13BrowserPilotPresenterRoot == null)
+                {
+                    phase13BrowserPilotPresenterRoot = gameObject.AddComponent<Phase13BrowserPilotPresenterRoot>();
+                }
+            }
+
             if (demoScenePolishController == null)
             {
                 demoScenePolishController = GetComponent<HapaDemoScenePolishController>();
@@ -293,6 +353,16 @@ namespace HapaBlackHorizon.Runtime
             if (dataHubOperatorHud == null)
             {
                 dataHubOperatorHud = gameObject.AddComponent<UnityDataHubOperatorHud>();
+            }
+
+            if (phase12ShipParityHud == null)
+            {
+                phase12ShipParityHud = Object.FindAnyObjectByType<Phase12ShipParityHud>();
+            }
+
+            if (phase12ShipParityHud == null)
+            {
+                phase12ShipParityHud = gameObject.AddComponent<Phase12ShipParityHud>();
             }
 
             if (docsViewerHud == null)

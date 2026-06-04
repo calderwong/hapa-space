@@ -14,7 +14,7 @@
   },
   "authority": {
     "grantId": "human-authorization-grant-2026-05-31",
-    "grantPath": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
+    "grantPath": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
     "targetClass": "live_service_call",
     "mode": "live_read",
     "credentialProfile": "node-service-readonly",
@@ -24,8 +24,8 @@
     "credentialSecretValueStored": false,
     "credentialSecretValueLoaded": false,
     "authorizationHeaderSent": false,
-    "redactionProofPath": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_secret_profile_redaction_harness.json",
-    "operationLedgerPath": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_authority_operation_ledger.json"
+    "redactionProofPath": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase4b_secret_profile_redaction_harness.json",
+    "operationLedgerPath": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase4b_authority_operation_ledger.json"
   },
   "runtimeEvidence": {
     "nodeId": "hapa-mlx-station",
@@ -65,7 +65,7 @@
     },
     "fallback": {
       "used": false,
-      "source": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json",
+      "source": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/node_runtime_state.json",
       "priorObservationSummary": "Safe loopback endpoint http://127.0.0.1:8723 answered health; capabilities require auth and were not read.",
       "priorObservationValue": {
         "overall": "healthy",
@@ -74,7 +74,7 @@
         "attempts": [
           {
             "baseUrl": "http://127.0.0.1:8723",
-            "source": "$HAPA_DESKTOP_ROOT/hapa-telemetry-node/hapa_telemetry_node/discovery.py known port map",
+            "source": "/Users/calderwong/Desktop/hapa-telemetry-node/hapa_telemetry_node/discovery.py known port map",
             "health": {
               "endpoint": "/health",
               "url": "http://127.0.0.1:8723/health",
@@ -128,8 +128,8 @@
           "serviceStarted": false,
           "timeoutSeconds": 0.8,
           "sources": [
-            "$HAPA_DESKTOP_ROOT/hapa-telemetry-node/hapa_telemetry_node/discovery.py known media hub port",
-            "$HAPA_DESKTOP_ROOT/hapa-telemetry-node/hapa_telemetry_node/discovery.py known port map"
+            "/Users/calderwong/Desktop/hapa-telemetry-node/hapa_telemetry_node/discovery.py known media hub port",
+            "/Users/calderwong/Desktop/hapa-telemetry-node/hapa_telemetry_node/discovery.py known port map"
           ]
         }
       }
@@ -158,31 +158,31 @@
   "sourceAnchors": [
     {
       "label": "Human authorization grant",
-      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
+      "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
       "exists": true,
       "purpose": "Authorizes scoped live calls with secret/rollback/evidence constraints."
     },
     {
       "label": "Authority operation ledger",
-      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_authority_operation_ledger.json",
+      "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase4b_authority_operation_ledger.json",
       "exists": true,
       "purpose": "Defines how privileged operations carry evidence and rollback notes."
     },
     {
       "label": "Secret redaction harness",
-      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_secret_profile_redaction_harness.json",
+      "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase4b_secret_profile_redaction_harness.json",
       "exists": true,
       "purpose": "Defines credential profile and no-secret-output proof."
     },
     {
       "label": "Node runtime state",
-      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/node_runtime_state.json",
+      "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/node_runtime_state.json",
       "exists": true,
       "purpose": "Provides target node and fallback service observation."
     },
     {
       "label": "Phase 4B authority architecture pass",
-      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4B_AUTHORITY_ARCHITECTURE_PASS_2026-05-31.md",
+      "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/PHASE4B_AUTHORITY_ARCHITECTURE_PASS_2026-05-31.md",
       "exists": true,
       "purpose": "Defines live adapter architecture."
     }

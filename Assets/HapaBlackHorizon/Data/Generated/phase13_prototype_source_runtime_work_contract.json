@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "0.1.0",
+  "generatedAt": "2026-06-04T03:57:49.303Z",
+  "truthStatus": "generated_prototype_source_runtime_work_contract",
+  "phase": "Phase 13 / Prototype To Functional Ship Path",
+  "taskId": "phase13-prototype-source-runtime-work-contract",
+  "source": {
+    "releaseMatrix": "phase12_parity_release_matrix.json",
+    "parity": "phase12_all_node_ship_functionality_parity.json",
+    "sourceAdapter": "phase12_source_behavior_adapter_audit.json",
+    "buildout": "phase11_node_buildout_profiles.json",
+    "cardDeck": "phase10_expanded_node_card_deck.json",
+    "sourceEquivalencePack": "phase13_runtime_browser_pilot_source_equivalence_pack_v7.json",
+    "sourceHashes": {
+      "releaseMatrix": "f37604e0ba611ecc1318fb4288da93cd035535442e4e1e4d68b916705410403d",
+      "parity": "3bc6708fe0e7bba2b5a01841292b830d9297ade5aa3cc44ac949abe7afbadd1e",
+      "sourceAdapter": "6b8794897a421904134ebc8faf3e30f1acc454eab62e123d380de1c7cd6c72af",
+      "buildout": "dc02e77385e7cb70181edc1861af1c1c65fc9e61bb3fb83ca5371b32ec0c4a51",
+      "cardDeck": "8317988389321166621e571b08b5562e302e78fd021e2fbc2cef8b1cef0d2796",
+      "sourceEquivalencePack": "431cc29b4d7da7e5b43ba1b8019a1caccdeaed05d700bdc5f7b17c0707592198"
+    }
+  },
+  "summary": {
+    "nodeCount": 52,
+    "prototypeShipCount": 0,
+    "runtimeOrBrowserShipCount": 52,
+    "runtimeBackedCount": 0,
+    "buildableCardCount": 0,
+    "walkableInteriorCount": 0,
+    "requiredRoomSystemCount": 0,
+    "requiredRuntimeSystemCount": 0,
+    "promotionBlockerCount": 0,
+    "sourceBehaviorEquivalenceVerifiedCount": 0,
+    "physicalPhoneAcceptedCount": 0,
+    "fullParityClaims": 0,
+    "canonPromotedCount": 0,
+    "generatedAssetPromotedCount": 0,
+    "prefabWrites": false,
+    "persistentSceneWrites": false,
+    "representationStatusCounts": {},
+    "sourceReadinessCounts": {},
+    "shipClassCounts": {},
+    "readinessBandCounts": {},
+    "sourceEquivalencePackCoveredRuntimeBrowserShips": 52,
+    "contractHash": "3bba594c32dbbc1372cf89a0173041a72b908575a45c0767a4e353cb1273c8c7"
+  },
+  "safety": {
+    "runtimeBackedClaimed": false,
+    "sourceBehaviorEquivalenceClaimed": false,
+    "physicalPhoneAcceptanceClaimed": false,
+    "fullParityClaimed": false,
+    "canonPromotionClaimed": false,
+    "generatedAssetPromotionClaimed": false,
+    "prefabWritesClaimed": false,
+    "persistentSceneWritesClaimed": false,
+    "notes": [
+      "This contract defines the work needed to move the remaining prototype/spec ships toward browser/runtime pilots.",
+      "Generated hull, card, room, and duty data are treated as implementation scaffolding, not parity proof.",
+      "Each node still needs source behavior proof, runtime walkability proof, Unity acceptance proof, and phone proof before full parity."
+    ]
+  },
+  "promotionBatches": [],
+  "workRows": []
+}

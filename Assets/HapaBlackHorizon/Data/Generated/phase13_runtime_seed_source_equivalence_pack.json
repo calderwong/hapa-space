@@ -1,0 +1,2095 @@
+{
+  "schemaVersion": "0.1.0",
+  "generatedAt": "2026-06-03T23:43:01.028Z",
+  "truthStatus": "generated_runtime_seed_source_equivalence_requirements",
+  "phase": "Phase 13 / Runtime Seed Source Equivalence Pack",
+  "taskId": "phase13-runtime-seed-source-equivalence-pack",
+  "source": {
+    "parity": "phase12_all_node_ship_functionality_parity.json",
+    "sourceAdapter": "phase12_source_behavior_adapter_audit.json",
+    "buildout": "phase11_node_buildout_profiles.json",
+    "releaseMatrix": "phase12_parity_release_matrix.json",
+    "sourceHashes": {
+      "parity": "e1fddacd8adb24c08166a6c8de61370a475eed40371d89a04c5718cb33cfeeb5",
+      "sourceAdapter": "3b446529acfa6559f8cf2586ba1c77524ba450b525798755c42f8d5f28ca23ab",
+      "buildout": "dc02e77385e7cb70181edc1861af1c1c65fc9e61bb3fb83ca5371b32ec0c4a51",
+      "releaseMatrix": "83a8b3b5b2318c5379f2be0ad4c6f5a91ee7ff8df221f379016e6a90154fe2e4"
+    }
+  },
+  "summary": {
+    "runtimeSeedNodeCount": 10,
+    "roomProofRowCount": 40,
+    "readOnlyCheckCount": 50,
+    "sourceAnchorCount": 90,
+    "verifiedOrObservedAnchorCount": 44,
+    "sourceBehaviorEquivalenceVerifiedCount": 0,
+    "fullParityClaims": 0,
+    "equivalenceStateCounts": {
+      "source_equivalence_requirements_ready": 10
+    },
+    "readOnlyCheckTypeCounts": {
+      "source_inspection": 10,
+      "board_read": 10,
+      "browser_read": 10,
+      "telemetry_read": 10,
+      "local_command": 3,
+      "gap": 7
+    },
+    "contractHash": "4ea23c1e01a670e547a7e9384bce9acdeac5d055ec4d052502ddb2c7b988d86c"
+  },
+  "safety": {
+    "sourceBehaviorEquivalenceClaimed": false,
+    "fullParityClaimed": false,
+    "repoMutationAllowed": false,
+    "serviceMutationAllowed": false,
+    "credentialAccessRequired": false,
+    "physicalPhoneAcceptanceClaimed": false,
+    "notes": [
+      "This pack defines source-equivalence requirements for runtime seed ships.",
+      "It intentionally does not run or claim source behavior equivalence.",
+      "Future proof runs must attach command output or source snapshots before upgrading any node."
+    ]
+  },
+  "nodes": [
+    {
+      "nodeId": "hapa-dev-proto",
+      "displayName": "hapa-dev-proto",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-dev-proto",
+      "parityTier": "runtime_walkable_reference_seed",
+      "releaseLane": "operator_demo_runtime_seed",
+      "shipClass": "Command App Cruiser",
+      "sourceBehaviorEquivalenceVerified": false,
+      "equivalenceState": "source_equivalence_requirements_ready",
+      "nextGate": "run and attach read-only source behavior proof",
+      "behaviorHypothesis": {
+        "nodeRole": "Main Hapa AG app",
+        "nodeMeaning": "Operator UI, card library, chat/workspace flows, SQLite projections, Hypercore/P2P experiments.",
+        "packageName": "hapa-ag",
+        "packageScripts": [
+          "dev",
+          "electron",
+          "stress:memory",
+          "build",
+          "lint",
+          "preview",
+          "typecheck",
+          "test"
+        ],
+        "shipClass": "Command App Cruiser",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "sourceAnchors": [
+        {
+          "id": "source-root",
+          "kind": "source_path",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-dev-proto",
+          "summary": "/Users/calderwong/Desktop/hapa-dev-proto"
+        },
+        {
+          "id": "readme",
+          "kind": "documentation",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-dev-proto/README.md",
+          "summary": "Hapa Dev Proto / Hapa AG Mac – Electron AI + P2P Sandbox"
+        },
+        {
+          "id": "agents",
+          "kind": "agent_protocol",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-dev-proto/AGENTS.md",
+          "summary": "Hapa Dev Proto Agent Guide"
+        },
+        {
+          "id": "package-scripts",
+          "kind": "runtime_commands",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-dev-proto/package.json",
+          "scripts": [
+            "dev",
+            "electron",
+            "stress:memory",
+            "build",
+            "lint",
+            "preview",
+            "typecheck",
+            "test",
+            "atlas",
+            "test:openai",
+            "test:gemini",
+            "card-rates:export",
+            "rebuild:native",
+            "postinstall"
+          ],
+          "summary": "dev, electron, stress:memory, build, lint, preview, typecheck, test, atlas, test:openai, test:gemini, card-rates:export, rebuild:native, postinstall"
+        },
+        {
+          "id": "python-entrypoint",
+          "kind": "runtime_commands",
+          "status": "observed_source",
+          "href": "/Users/calderwong/Desktop/hapa-dev-proto/python/server.py",
+          "summary": "server.py"
+        },
+        {
+          "id": "manifest",
+          "kind": "node_manifest",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-dev-proto/nodes/hapa-avatar-3d-node/hapa-node.json",
+          "summary": "hapa-node.json"
+        },
+        {
+          "id": "metadata",
+          "kind": "node_manifest",
+          "status": "observed_source",
+          "href": "/Users/calderwong/Desktop/hapa-dev-proto/nodes/hapa-luminastem-station/luminastem-3d/metadata.json",
+          "summary": "metadata.json"
+        },
+        {
+          "id": "channels",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "channel definition not detected"
+        },
+        {
+          "id": "config",
+          "kind": "runtime_commands",
+          "status": "observed_source",
+          "href": "/Users/calderwong/Desktop/hapa-dev-proto/nodes/hapa-llada-node/models/LLaDA2.0-mini-4bit/config.json",
+          "summary": "config.json"
+        }
+      ],
+      "readOnlyChecks": [
+        {
+          "id": "source-doc-contract",
+          "type": "source_inspection",
+          "command": "inspect README/AGENTS/manifest without mutation",
+          "expectedEvidence": "Source purpose, supported commands, and operating boundaries are quoted or summarized with file links.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "board-projection-check",
+          "type": "board_read",
+          "command": "read Overwatch/Quest Keeper projection for this node",
+          "expectedEvidence": "Ship workboard counts match append-only board projection.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-room-route-check",
+          "type": "browser_read",
+          "command": "open browser interior for hapa-dev-proto and verify room/panel/socket labels",
+          "expectedEvidence": "Browser route shows the expected ship rooms and source-behavior panel labels.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "telemetry-refresh-check",
+          "type": "telemetry_read",
+          "command": "run/read safe telemetry snapshot",
+          "expectedEvidence": "Telemetry panel reports repo/runtime signal from the same source path.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "source-test-dry-run",
+          "type": "local_command",
+          "command": "npm test",
+          "expectedEvidence": "Test output is attached and mapped to ship behavior claims.",
+          "mutationAllowed": false
+        }
+      ],
+      "roomProofRows": [
+        {
+          "roomName": "Operator Bridge",
+          "panel": "Operator Bridge Command And Control Panel",
+          "socket": "operator-bridge-hapa-dev-proto-card-socket",
+          "duty": "route workflow: Operator Bridge",
+          "sourceBehaviorTarget": "Main Hapa AG app / route workflow: Operator Bridge",
+          "proofState": "requirements_ready_not_verified",
+          "requiredEvidence": [
+            "source anchor for expected behavior",
+            "browser room/panel/socket capture",
+            "safe read-only command or observation",
+            "comparison note explaining match or gap against source behavior"
+          ]
+        },
+        {
+          "roomName": "Workspace",
+          "panel": "Workspace Command And Control Panel",
+          "socket": "workspace-hapa-dev-proto-card-socket",
+          "duty": "route workflow: Workspace",
+          "sourceBehaviorTarget": "Main Hapa AG app / route workflow: Workspace",
+          "proofState": "requirements_ready_not_verified",
+          "requiredEvidence": [
+            "source anchor for expected behavior",
+            "browser room/panel/socket capture",
+            "safe read-only command or observation",
+            "comparison note explaining match or gap against source behavior"
+          ]
+        },
+        {
+          "roomName": "Panel Bay",
+          "panel": "Panel Bay Command And Control Panel",
+          "socket": "panel-bay-hapa-dev-proto-card-socket",
+          "duty": "route workflow: Panel Bay",
+          "sourceBehaviorTarget": "Main Hapa AG app / route workflow: Panel Bay",
+          "proofState": "requirements_ready_not_verified",
+          "requiredEvidence": [
+            "source anchor for expected behavior",
+            "browser room/panel/socket capture",
+            "safe read-only command or observation",
+            "comparison note explaining match or gap against source behavior"
+          ]
+        },
+        {
+          "roomName": "Comms",
+          "panel": "Comms Command And Control Panel",
+          "socket": "comms-hapa-dev-proto-card-socket",
+          "duty": "route workflow: Comms",
+          "sourceBehaviorTarget": "Main Hapa AG app / route workflow: Comms",
+          "proofState": "requirements_ready_not_verified",
+          "requiredEvidence": [
+            "source anchor for expected behavior",
+            "browser room/panel/socket capture",
+            "safe read-only command or observation",
+            "comparison note explaining match or gap against source behavior"
+          ]
+        }
+      ],
+      "workboardProof": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-dev-proto",
+        "expectedEvidence": "Open node workboard in the ship interior and verify task state matches the append-only board projection.",
+        "proofState": "requirements_ready_not_verified"
+      },
+      "telemetryProof": {
+        "adapterStatus": "runtime_observed",
+        "repoDirtyCount": 1189,
+        "boardPressureBand": "medium",
+        "expectedEvidence": "Record node-specific telemetry refresh and compare it to repo/runtime source data.",
+        "proofState": "requirements_ready_not_verified"
+      },
+      "noGoClaims": [
+        "Do not claim source behavior equivalence until read-only source checks are run and attached.",
+        "Do not claim Unity behavior parity from this source-equivalence pack alone.",
+        "Do not claim physical phone acceptance from this source-equivalence pack.",
+        "Do not claim full parity until source, Unity, browser, workboard, telemetry, and phone gates are all proven."
+      ]
+    },
+    {
+      "nodeId": "hapa-telemetry-node",
+      "displayName": "hapa-telemetry-node",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-telemetry-node",
+      "parityTier": "runtime_walkable_reference_seed",
+      "releaseLane": "operator_demo_runtime_seed",
+      "shipClass": "Agent Registry Tender",
+      "sourceBehaviorEquivalenceVerified": false,
+      "equivalenceState": "source_equivalence_requirements_ready",
+      "nextGate": "run and attach read-only source behavior proof",
+      "behaviorHypothesis": {
+        "nodeRole": "Telemetry/discovery",
+        "nodeMeaning": "Health, metrics, launcher system, node registry, and service discovery.",
+        "packageName": null,
+        "packageScripts": [],
+        "shipClass": "Agent Registry Tender",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "sourceAnchors": [
+        {
+          "id": "source-root",
+          "kind": "source_path",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-telemetry-node",
+          "summary": "/Users/calderwong/Desktop/hapa-telemetry-node"
+        },
+        {
+          "id": "readme",
+          "kind": "documentation",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-telemetry-node/README.md",
+          "summary": "Hapa Telemetry Node"
+        },
+        {
+          "id": "agents",
+          "kind": "agent_protocol",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-telemetry-node/AGENTS.md",
+          "summary": "AGENTS.md — Hapa Telemetry Node"
+        },
+        {
+          "id": "package-scripts",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "scripts": [],
+          "summary": "package scripts not detected"
+        },
+        {
+          "id": "python-entrypoint",
+          "kind": "runtime_commands",
+          "status": "observed_source",
+          "href": "/Users/calderwong/Desktop/hapa-telemetry-node/hapa_telemetry_node/app.py",
+          "summary": "app.py"
+        },
+        {
+          "id": "manifest",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "manifest not detected"
+        },
+        {
+          "id": "metadata",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "metadata manifest not detected"
+        },
+        {
+          "id": "channels",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "channel definition not detected"
+        },
+        {
+          "id": "config",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "config source not detected"
+        }
+      ],
+      "readOnlyChecks": [
+        {
+          "id": "source-doc-contract",
+          "type": "source_inspection",
+          "command": "inspect README/AGENTS/manifest without mutation",
+          "expectedEvidence": "Source purpose, supported commands, and operating boundaries are quoted or summarized with file links.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "board-projection-check",
+          "type": "board_read",
+          "command": "read Overwatch/Quest Keeper projection for this node",
+          "expectedEvidence": "Ship workboard counts match append-only board projection.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-room-route-check",
+          "type": "browser_read",
+          "command": "open browser interior for hapa-telemetry-node and verify room/panel/socket labels",
+          "expectedEvidence": "Browser route shows the expected ship rooms and source-behavior panel labels.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "telemetry-refresh-check",
+          "type": "telemetry_read",
+          "command": "run/read safe telemetry snapshot",
+          "expectedEvidence": "Telemetry panel reports repo/runtime signal from the same source path.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "source-entrypoint-gap",
+          "type": "gap",
+          "command": "define a read-only source behavior check before equivalence can be claimed",
+          "expectedEvidence": "A source-specific command/API/CLI/doc check is selected and added to the adapter.",
+          "mutationAllowed": false
+        }
+      ],
+      "roomProofRows": [
+        {
+          "roomName": "Crew Registry",
+          "panel": "Crew Registry Crew Dispatch Panel",
+          "socket": "crew-registry-hapa-telemetry-node-card-socket",
+          "duty": "dispatch crew: Crew Registry",
+          "sourceBehaviorTarget": "Telemetry/discovery / dispatch crew: Crew Registry",
+          "proofState": "requirements_ready_not_verified",
+          "requiredEvidence": [
+            "source anchor for expected behavior",
+            "browser room/panel/socket capture",
+            "safe read-only command or observation",
+            "comparison note explaining match or gap against source behavior"
+          ]
+        },
+        {
+          "roomName": "Dispatch Bay",
+          "panel": "Dispatch Bay Crew Dispatch Panel",
+          "socket": "dispatch-bay-hapa-telemetry-node-card-socket",
+          "duty": "dispatch crew: Dispatch Bay",
+          "sourceBehaviorTarget": "Telemetry/discovery / dispatch crew: Dispatch Bay",
+          "proofState": "requirements_ready_not_verified",
+          "requiredEvidence": [
+            "source anchor for expected behavior",
+            "browser room/panel/socket capture",
+            "safe read-only command or observation",
+            "comparison note explaining match or gap against source behavior"
+          ]
+        },
+        {
+          "roomName": "Protocol Console",
+          "panel": "Protocol Console Crew Dispatch Panel",
+          "socket": "protocol-console-hapa-telemetry-node-card-socket",
+          "duty": "dispatch crew: Protocol Console",
+          "sourceBehaviorTarget": "Telemetry/discovery / dispatch crew: Protocol Console",
+          "proofState": "requirements_ready_not_verified",
+          "requiredEvidence": [
+            "source anchor for expected behavior",
+            "browser room/panel/socket capture",
+            "safe read-only command or observation",
+            "comparison note explaining match or gap against source behavior"
+          ]
+        },
+        {
+          "roomName": "Recruitment",
+          "panel": "Recruitment Crew Dispatch Panel",
+          "socket": "recruitment-hapa-telemetry-node-card-socket",
+          "duty": "dispatch crew: Recruitment",
+          "sourceBehaviorTarget": "Telemetry/discovery / dispatch crew: Recruitment",
+          "proofState": "requirements_ready_not_verified",
+          "requiredEvidence": [
+            "source anchor for expected behavior",
+            "browser room/panel/socket capture",
+            "safe read-only command or observation",
+            "comparison note explaining match or gap against source behavior"
+          ]
+        }
+      ],
+      "workboardProof": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-telemetry-node",
+        "expectedEvidence": "Open node workboard in the ship interior and verify task state matches the append-only board projection.",
+        "proofState": "requirements_ready_not_verified"
+      },
+      "telemetryProof": {
+        "adapterStatus": "runtime_observed",
+        "repoDirtyCount": 2,
+        "boardPressureBand": "medium",
+        "expectedEvidence": "Record node-specific telemetry refresh and compare it to repo/runtime source data.",
+        "proofState": "requirements_ready_not_verified"
+      },
+      "noGoClaims": [
+        "Do not claim source behavior equivalence until read-only source checks are run and attached.",
+        "Do not claim Unity behavior parity from this source-equivalence pack alone.",
+        "Do not claim physical phone acceptance from this source-equivalence pack.",
+        "Do not claim full parity until source, Unity, browser, workboard, telemetry, and phone gates are all proven."
+      ]
+    },
+    {
+      "nodeId": "hapa-anvil-node",
+      "displayName": "hapa-anvil-node",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-anvil-node",
+      "parityTier": "runtime_walkable_reference_seed",
+      "releaseLane": "operator_demo_runtime_seed",
+      "shipClass": "Card Foundry Cruiser",
+      "sourceBehaviorEquivalenceVerified": false,
+      "equivalenceState": "source_equivalence_requirements_ready",
+      "nextGate": "run and attach read-only source behavior proof",
+      "behaviorHypothesis": {
+        "nodeRole": "Card forge/evaluator",
+        "nodeMeaning": "Standardizes, evaluates, and forges Hapa cards and artifact vault outputs.",
+        "packageName": null,
+        "packageScripts": [],
+        "shipClass": "Card Foundry Cruiser",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "sourceAnchors": [
+        {
+          "id": "source-root",
+          "kind": "source_path",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-anvil-node",
+          "summary": "/Users/calderwong/Desktop/hapa-anvil-node"
+        },
+        {
+          "id": "readme",
+          "kind": "documentation",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-anvil-node/README.md",
+          "summary": "Hapa Anvil Node"
+        },
+        {
+          "id": "agents",
+          "kind": "agent_protocol",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-anvil-node/AGENTS.md",
+          "summary": "Hapa Anvil Node Agent Guide"
+        },
+        {
+          "id": "package-scripts",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "scripts": [],
+          "summary": "package scripts not detected"
+        },
+        {
+          "id": "python-entrypoint",
+          "kind": "runtime_commands",
+          "status": "observed_source",
+          "href": "/Users/calderwong/Desktop/hapa-anvil-node/hapa_anvil_node/app.py",
+          "summary": "app.py"
+        },
+        {
+          "id": "manifest",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "manifest not detected"
+        },
+        {
+          "id": "metadata",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "metadata manifest not detected"
+        },
+        {
+          "id": "channels",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "channel definition not detected"
+        },
+        {
+          "id": "config",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "config source not detected"
+        }
+      ],
+      "readOnlyChecks": [
+        {
+          "id": "source-doc-contract",
+          "type": "source_inspection",
+          "command": "inspect README/AGENTS/manifest without mutation",
+          "expectedEvidence": "Source purpose, supported commands, and operating boundaries are quoted or summarized with file links.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "board-projection-check",
+          "type": "board_read",
+          "command": "read Overwatch/Quest Keeper projection for this node",
+          "expectedEvidence": "Ship workboard counts match append-only board projection.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-room-route-check",
+          "type": "browser_read",
+          "command": "open browser interior for hapa-anvil-node and verify room/panel/socket labels",
+          "expectedEvidence": "Browser route shows the expected ship rooms and source-behavior panel labels.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "telemetry-refresh-check",
+          "type": "telemetry_read",
+          "command": "run/read safe telemetry snapshot",
+          "expectedEvidence": "Telemetry panel reports repo/runtime signal from the same source path.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "source-entrypoint-gap",
+          "type": "gap",
+          "command": "define a read-only source behavior check before equivalence can be claimed",
+          "expectedEvidence": "A source-specific command/API/CLI/doc check is selected and added to the adapter.",
+          "mutationAllowed": false
+        }
+      ],
+      "roomProofRows": [
+        {
+          "roomName": "Card Forge",
+          "panel": "Card Forge Card Forge Panel",
+          "socket": "card-forge-hapa-anvil-node-card-socket",
+          "duty": "forge card: Card Forge",
+          "sourceBehaviorTarget": "Card forge/evaluator / forge card: Card Forge",
+          "proofState": "requirements_ready_not_verified",
+          "requiredEvidence": [
+            "source anchor for expected behavior",
+            "browser room/panel/socket capture",
+            "safe read-only command or observation",
+            "comparison note explaining match or gap against source behavior"
+          ]
+        },
+        {
+          "roomName": "Index Core",
+          "panel": "Index Core Card Forge Panel",
+          "socket": "index-core-hapa-anvil-node-card-socket",
+          "duty": "forge card: Index Core",
+          "sourceBehaviorTarget": "Card forge/evaluator / forge card: Index Core",
+          "proofState": "requirements_ready_not_verified",
+          "requiredEvidence": [
+            "source anchor for expected behavior",
+            "browser room/panel/socket capture",
+            "safe read-only command or observation",
+            "comparison note explaining match or gap against source behavior"
+          ]
+        },
+        {
+          "roomName": "Evaluation Lab",
+          "panel": "Evaluation Lab Card Forge Panel",
+          "socket": "evaluation-lab-hapa-anvil-node-card-socket",
+          "duty": "forge card: Evaluation Lab",
+          "sourceBehaviorTarget": "Card forge/evaluator / forge card: Evaluation Lab",
+          "proofState": "requirements_ready_not_verified",
+          "requiredEvidence": [
+            "source anchor for expected behavior",
+            "browser room/panel/socket capture",
+            "safe read-only command or observation",
+            "comparison note explaining match or gap against source behavior"
+          ]
+        },
+        {
+          "roomName": "Vault",
+          "panel": "Vault Card Forge Panel",
+          "socket": "vault-hapa-anvil-node-card-socket",
+          "duty": "forge card: Vault",
+          "sourceBehaviorTarget": "Card forge/evaluator / forge card: Vault",
+          "proofState": "requirements_ready_not_verified",
+          "requiredEvidence": [
+            "source anchor for expected behavior",
+            "browser room/panel/socket capture",
+            "safe read-only command or observation",
+            "comparison note explaining match or gap against source behavior"
+          ]
+        }
+      ],
+      "workboardProof": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-anvil-node",
+        "expectedEvidence": "Open node workboard in the ship interior and verify task state matches the append-only board projection.",
+        "proofState": "requirements_ready_not_verified"
+      },
+      "telemetryProof": {
+        "adapterStatus": "runtime_observed",
+        "repoDirtyCount": 2,
+        "boardPressureBand": "medium",
+        "expectedEvidence": "Record node-specific telemetry refresh and compare it to repo/runtime source data.",
+        "proofState": "requirements_ready_not_verified"
+      },
+      "noGoClaims": [
+        "Do not claim source behavior equivalence until read-only source checks are run and attached.",
+        "Do not claim Unity behavior parity from this source-equivalence pack alone.",
+        "Do not claim physical phone acceptance from this source-equivalence pack.",
+        "Do not claim full parity until source, Unity, browser, workboard, telemetry, and phone gates are all proven."
+      ]
+    },
+    {
+      "nodeId": "hapa-lance-node",
+      "displayName": "hapa-lance-node",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-lance-node",
+      "parityTier": "runtime_walkable_reference_seed",
+      "releaseLane": "operator_demo_runtime_seed",
+      "shipClass": "Card Foundry Cruiser",
+      "sourceBehaviorEquivalenceVerified": false,
+      "equivalenceState": "source_equivalence_requirements_ready",
+      "nextGate": "run and attach read-only source behavior proof",
+      "behaviorHypothesis": {
+        "nodeRole": "Index/projection",
+        "nodeMeaning": "Cards, wiki chunks, embeddings, multimodal records, and retrieval datasets.",
+        "packageName": null,
+        "packageScripts": [],
+        "shipClass": "Card Foundry Cruiser",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "sourceAnchors": [
+        {
+          "id": "source-root",
+          "kind": "source_path",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-lance-node",
+          "summary": "/Users/calderwong/Desktop/hapa-lance-node"
+        },
+        {
+          "id": "readme",
+          "kind": "documentation",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-lance-node/README.md",
+          "summary": "Hapa Lance Node"
+        },
+        {
+          "id": "agents",
+          "kind": "agent_protocol",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-lance-node/AGENTS.md",
+          "summary": "Hapa Lance Node Agent Guide"
+        },
+        {
+          "id": "package-scripts",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "scripts": [],
+          "summary": "package scripts not detected"
+        },
+        {
+          "id": "python-entrypoint",
+          "kind": "runtime_commands",
+          "status": "observed_source",
+          "href": "/Users/calderwong/Desktop/hapa-lance-node/hapa_lance_node/app.py",
+          "summary": "app.py"
+        },
+        {
+          "id": "manifest",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "manifest not detected"
+        },
+        {
+          "id": "metadata",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "metadata manifest not detected"
+        },
+        {
+          "id": "channels",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "channel definition not detected"
+        },
+        {
+          "id": "config",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "config source not detected"
+        }
+      ],
+      "readOnlyChecks": [
+        {
+          "id": "source-doc-contract",
+          "type": "source_inspection",
+          "command": "inspect README/AGENTS/manifest without mutation",
+          "expectedEvidence": "Source purpose, supported commands, and operating boundaries are quoted or summarized with file links.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "board-projection-check",
+          "type": "board_read",
+          "command": "read Overwatch/Quest Keeper projection for this node",
+          "expectedEvidence": "Ship workboard counts match append-only board projection.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-room-route-check",
+          "type": "browser_read",
+          "command": "open browser interior for hapa-lance-node and verify room/panel/socket labels",
+          "expectedEvidence": "Browser route shows the expected ship rooms and source-behavior panel labels.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "telemetry-refresh-check",
+          "type": "telemetry_read",
+          "command": "run/read safe telemetry snapshot",
+          "expectedEvidence": "Telemetry panel reports repo/runtime signal from the same source path.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "source-entrypoint-gap",
+          "type": "gap",
+          "command": "define a read-only source behavior check before equivalence can be claimed",
+          "expectedEvidence": "A source-specific command/API/CLI/doc check is selected and added to the adapter.",
+          "mutationAllowed": false
+        }
+      ],
+      "roomProofRows": [
+        {
+          "roomName": "Card Forge",
+          "panel": "Card Forge Card Forge Panel",
+          "socket": "card-forge-hapa-lance-node-card-socket",
+          "duty": "forge card: Card Forge",
+          "sourceBehaviorTarget": "Index/projection / forge card: Card Forge",
+          "proofState": "requirements_ready_not_verified",
+          "requiredEvidence": [
+            "source anchor for expected behavior",
+            "browser room/panel/socket capture",
+            "safe read-only command or observation",
+            "comparison note explaining match or gap against source behavior"
+          ]
+        },
+        {
+          "roomName": "Index Core",
+          "panel": "Index Core Card Forge Panel",
+          "socket": "index-core-hapa-lance-node-card-socket",
+          "duty": "forge card: Index Core",
+          "sourceBehaviorTarget": "Index/projection / forge card: Index Core",
+          "proofState": "requirements_ready_not_verified",
+          "requiredEvidence": [
+            "source anchor for expected behavior",
+            "browser room/panel/socket capture",
+            "safe read-only command or observation",
+            "comparison note explaining match or gap against source behavior"
+          ]
+        },
+        {
+          "roomName": "Evaluation Lab",
+          "panel": "Evaluation Lab Card Forge Panel",
+          "socket": "evaluation-lab-hapa-lance-node-card-socket",
+          "duty": "forge card: Evaluation Lab",
+          "sourceBehaviorTarget": "Index/projection / forge card: Evaluation Lab",
+          "proofState": "requirements_ready_not_verified",
+          "requiredEvidence": [
+            "source anchor for expected behavior",
+            "browser room/panel/socket capture",
+            "safe read-only command or observation",
+            "comparison note explaining match or gap against source behavior"
+          ]
+        },
+        {
+          "roomName": "Vault",
+          "panel": "Vault Card Forge Panel",
+          "socket": "vault-hapa-lance-node-card-socket",
+          "duty": "forge card: Vault",
+          "sourceBehaviorTarget": "Index/projection / forge card: Vault",
+          "proofState": "requirements_ready_not_verified",
+          "requiredEvidence": [
+            "source anchor for expected behavior",
+            "browser room/panel/socket capture",
+            "safe read-only command or observation",
+            "comparison note explaining match or gap against source behavior"
+          ]
+        }
+      ],
+      "workboardProof": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-lance-node",
+        "expectedEvidence": "Open node workboard in the ship interior and verify task state matches the append-only board projection.",
+        "proofState": "requirements_ready_not_verified"
+      },
+      "telemetryProof": {
+        "adapterStatus": "runtime_observed",
+        "repoDirtyCount": 0,
+        "boardPressureBand": "medium",
+        "expectedEvidence": "Record node-specific telemetry refresh and compare it to repo/runtime source data.",
+        "proofState": "requirements_ready_not_verified"
+      },
+      "noGoClaims": [
+        "Do not claim source behavior equivalence until read-only source checks are run and attached.",
+        "Do not claim Unity behavior parity from this source-equivalence pack alone.",
+        "Do not claim physical phone acceptance from this source-equivalence pack.",
+        "Do not claim full parity until source, Unity, browser, workboard, telemetry, and phone gates are all proven."
+      ]
+    },
+    {
+      "nodeId": "hapa-worldbuilding-wiki",
+      "displayName": "Hapa Worldbuilding Wiki",
+      "sourcePath": "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki",
+      "parityTier": "runtime_walkable_reference_seed",
+      "releaseLane": "operator_demo_runtime_seed",
+      "shipClass": "Quest Relay Carrier",
+      "sourceBehaviorEquivalenceVerified": false,
+      "equivalenceState": "source_equivalence_requirements_ready",
+      "nextGate": "run and attach read-only source behavior proof",
+      "behaviorHypothesis": {
+        "nodeRole": "Canon/wiki vault",
+        "nodeMeaning": "Markdown graph for canon, systems, cards, names, raw sources, and development synthesis.",
+        "packageName": null,
+        "packageScripts": [],
+        "shipClass": "Quest Relay Carrier",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "sourceAnchors": [
+        {
+          "id": "source-root",
+          "kind": "source_path",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki",
+          "summary": "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki"
+        },
+        {
+          "id": "readme",
+          "kind": "documentation",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/README.md",
+          "summary": "Hapa Worldbuilding Wiki Seed"
+        },
+        {
+          "id": "agents",
+          "kind": "agent_protocol",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/AGENTS.md",
+          "summary": "Hapa Worldbuilding Wiki Agent Guide"
+        },
+        {
+          "id": "package-scripts",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "scripts": [],
+          "summary": "package scripts not detected"
+        },
+        {
+          "id": "python-entrypoint",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "Python entrypoint not detected"
+        },
+        {
+          "id": "manifest",
+          "kind": "node_manifest",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Raw/hapa-og-card-migration/manifest.json",
+          "summary": "manifest.json"
+        },
+        {
+          "id": "metadata",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "metadata manifest not detected"
+        },
+        {
+          "id": "channels",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "channel definition not detected"
+        },
+        {
+          "id": "config",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "config source not detected"
+        }
+      ],
+      "readOnlyChecks": [
+        {
+          "id": "source-doc-contract",
+          "type": "source_inspection",
+          "command": "inspect README/AGENTS/manifest without mutation",
+          "expectedEvidence": "Source purpose, supported commands, and operating boundaries are quoted or summarized with file links.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "board-projection-check",
+          "type": "board_read",
+          "command": "read Overwatch/Quest Keeper projection for this node",
+          "expectedEvidence": "Ship workboard counts match append-only board projection.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-room-route-check",
+          "type": "browser_read",
+          "command": "open browser interior for hapa-worldbuilding-wiki and verify room/panel/socket labels",
+          "expectedEvidence": "Browser route shows the expected ship rooms and source-behavior panel labels.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "telemetry-refresh-check",
+          "type": "telemetry_read",
+          "command": "run/read safe telemetry snapshot",
+          "expectedEvidence": "Telemetry panel reports repo/runtime signal from the same source path.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "source-entrypoint-gap",
+          "type": "gap",
+          "command": "define a read-only source behavior check before equivalence can be claimed",
+          "expectedEvidence": "A source-specific command/API/CLI/doc check is selected and added to the adapter.",
+          "mutationAllowed": false
+        }
+      ],
+      "roomProofRows": [
+        {
+          "roomName": "Bridge",
+          "panel": "Bridge Work Queue Relay Panel",
+          "socket": "bridge-hapa-worldbuilding-wiki-card-socket",
+          "duty": "triage work: Bridge",
+          "sourceBehaviorTarget": "Canon/wiki vault / triage work: Bridge",
+          "proofState": "requirements_ready_not_verified",
+          "requiredEvidence": [
+            "source anchor for expected behavior",
+            "browser room/panel/socket capture",
+            "safe read-only command or observation",
+            "comparison note explaining match or gap against source behavior"
+          ]
+        },
+        {
+          "roomName": "Dispatch",
+          "panel": "Dispatch Work Queue Relay Panel",
+          "socket": "dispatch-hapa-worldbuilding-wiki-card-socket",
+          "duty": "triage work: Dispatch",
+          "sourceBehaviorTarget": "Canon/wiki vault / triage work: Dispatch",
+          "proofState": "requirements_ready_not_verified",
+          "requiredEvidence": [
+            "source anchor for expected behavior",
+            "browser room/panel/socket capture",
+            "safe read-only command or observation",
+            "comparison note explaining match or gap against source behavior"
+          ]
+        },
+        {
+          "roomName": "Review Gate",
+          "panel": "Review Gate Work Queue Relay Panel",
+          "socket": "review-gate-hapa-worldbuilding-wiki-card-socket",
+          "duty": "triage work: Review Gate",
+          "sourceBehaviorTarget": "Canon/wiki vault / triage work: Review Gate",
+          "proofState": "requirements_ready_not_verified",
+          "requiredEvidence": [
+            "source anchor for expected behavior",
+            "browser room/panel/socket capture",
+            "safe read-only command or observation",
+            "comparison note explaining match or gap against source behavior"
+          ]
+        },
+        {
+          "roomName": "Comms",
+          "panel": "Comms Work Queue Relay Panel",
+          "socket": "comms-hapa-worldbuilding-wiki-card-socket",
+          "duty": "triage work: Comms",
+          "sourceBehaviorTarget": "Canon/wiki vault / triage work: Comms",
+          "proofState": "requirements_ready_not_verified",
+          "requiredEvidence": [
+            "source anchor for expected behavior",
+            "browser room/panel/socket capture",
+            "safe read-only command or observation",
+            "comparison note explaining match or gap against source behavior"
+          ]
+        }
+      ],
+      "workboardProof": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-worldbuilding-wiki",
+        "expectedEvidence": "Open node workboard in the ship interior and verify task state matches the append-only board projection.",
+        "proofState": "requirements_ready_not_verified"
+      },
+      "telemetryProof": {
+        "adapterStatus": "runtime_observed",
+        "repoDirtyCount": 77,
+        "boardPressureBand": "medium",
+        "expectedEvidence": "Record node-specific telemetry refresh and compare it to repo/runtime source data.",
+        "proofState": "requirements_ready_not_verified"
+      },
+      "noGoClaims": [
+        "Do not claim source behavior equivalence until read-only source checks are run and attached.",
+        "Do not claim Unity behavior parity from this source-equivalence pack alone.",
+        "Do not claim physical phone acceptance from this source-equivalence pack.",
+        "Do not claim full parity until source, Unity, browser, workboard, telemetry, and phone gates are all proven."
+      ]
+    },
+    {
+      "nodeId": "hapa-open-tasks-node",
+      "displayName": "hapa-open-tasks-node",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-open-tasks-node",
+      "parityTier": "runtime_walkable_reference_seed",
+      "releaseLane": "operator_demo_runtime_seed",
+      "shipClass": "Quest Relay Carrier",
+      "sourceBehaviorEquivalenceVerified": false,
+      "equivalenceState": "source_equivalence_requirements_ready",
+      "nextGate": "run and attach read-only source behavior proof",
+      "behaviorHypothesis": {
+        "nodeRole": "Task/Kanban node",
+        "nodeMeaning": "Cross-agent and human operational task tracking.",
+        "packageName": "hapa-open-tasks-node",
+        "packageScripts": [
+          "start",
+          "test"
+        ],
+        "shipClass": "Quest Relay Carrier",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "sourceAnchors": [
+        {
+          "id": "source-root",
+          "kind": "source_path",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-open-tasks-node",
+          "summary": "/Users/calderwong/Desktop/hapa-open-tasks-node"
+        },
+        {
+          "id": "readme",
+          "kind": "documentation",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-open-tasks-node/README.md",
+          "summary": "Hapa Open Tasks Node"
+        },
+        {
+          "id": "agents",
+          "kind": "agent_protocol",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-open-tasks-node/AGENTS.md",
+          "summary": "Hapa Open Tasks Node Agent Guide"
+        },
+        {
+          "id": "package-scripts",
+          "kind": "runtime_commands",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-open-tasks-node/package.json",
+          "scripts": [
+            "start",
+            "test"
+          ],
+          "summary": "start, test"
+        },
+        {
+          "id": "python-entrypoint",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "Python entrypoint not detected"
+        },
+        {
+          "id": "manifest",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "manifest not detected"
+        },
+        {
+          "id": "metadata",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "metadata manifest not detected"
+        },
+        {
+          "id": "channels",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "channel definition not detected"
+        },
+        {
+          "id": "config",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "config source not detected"
+        }
+      ],
+      "readOnlyChecks": [
+        {
+          "id": "source-doc-contract",
+          "type": "source_inspection",
+          "command": "inspect README/AGENTS/manifest without mutation",
+          "expectedEvidence": "Source purpose, supported commands, and operating boundaries are quoted or summarized with file links.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "board-projection-check",
+          "type": "board_read",
+          "command": "read Overwatch/Quest Keeper projection for this node",
+          "expectedEvidence": "Ship workboard counts match append-only board projection.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-room-route-check",
+          "type": "browser_read",
+          "command": "open browser interior for hapa-open-tasks-node and verify room/panel/socket labels",
+          "expectedEvidence": "Browser route shows the expected ship rooms and source-behavior panel labels.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "telemetry-refresh-check",
+          "type": "telemetry_read",
+          "command": "run/read safe telemetry snapshot",
+          "expectedEvidence": "Telemetry panel reports repo/runtime signal from the same source path.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "source-test-dry-run",
+          "type": "local_command",
+          "command": "npm test",
+          "expectedEvidence": "Test output is attached and mapped to ship behavior claims.",
+          "mutationAllowed": false
+        }
+      ],
+      "roomProofRows": [
+        {
+          "roomName": "Bridge",
+          "panel": "Bridge Work Queue Relay Panel",
+          "socket": "bridge-hapa-open-tasks-node-card-socket",
+          "duty": "triage work: Bridge",
+          "sourceBehaviorTarget": "Task/Kanban node / triage work: Bridge",
+          "proofState": "requirements_ready_not_verified",
+          "requiredEvidence": [
+            "source anchor for expected behavior",
+            "browser room/panel/socket capture",
+            "safe read-only command or observation",
+            "comparison note explaining match or gap against source behavior"
+          ]
+        },
+        {
+          "roomName": "Dispatch",
+          "panel": "Dispatch Work Queue Relay Panel",
+          "socket": "dispatch-hapa-open-tasks-node-card-socket",
+          "duty": "triage work: Dispatch",
+          "sourceBehaviorTarget": "Task/Kanban node / triage work: Dispatch",
+          "proofState": "requirements_ready_not_verified",
+          "requiredEvidence": [
+            "source anchor for expected behavior",
+            "browser room/panel/socket capture",
+            "safe read-only command or observation",
+            "comparison note explaining match or gap against source behavior"
+          ]
+        },
+        {
+          "roomName": "Review Gate",
+          "panel": "Review Gate Work Queue Relay Panel",
+          "socket": "review-gate-hapa-open-tasks-node-card-socket",
+          "duty": "triage work: Review Gate",
+          "sourceBehaviorTarget": "Task/Kanban node / triage work: Review Gate",
+          "proofState": "requirements_ready_not_verified",
+          "requiredEvidence": [
+            "source anchor for expected behavior",
+            "browser room/panel/socket capture",
+            "safe read-only command or observation",
+            "comparison note explaining match or gap against source behavior"
+          ]
+        },
+        {
+          "roomName": "Comms",
+          "panel": "Comms Work Queue Relay Panel",
+          "socket": "comms-hapa-open-tasks-node-card-socket",
+          "duty": "triage work: Comms",
+          "sourceBehaviorTarget": "Task/Kanban node / triage work: Comms",
+          "proofState": "requirements_ready_not_verified",
+          "requiredEvidence": [
+            "source anchor for expected behavior",
+            "browser room/panel/socket capture",
+            "safe read-only command or observation",
+            "comparison note explaining match or gap against source behavior"
+          ]
+        }
+      ],
+      "workboardProof": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-open-tasks-node",
+        "expectedEvidence": "Open node workboard in the ship interior and verify task state matches the append-only board projection.",
+        "proofState": "requirements_ready_not_verified"
+      },
+      "telemetryProof": {
+        "adapterStatus": "runtime_observed",
+        "repoDirtyCount": 2,
+        "boardPressureBand": "medium",
+        "expectedEvidence": "Record node-specific telemetry refresh and compare it to repo/runtime source data.",
+        "proofState": "requirements_ready_not_verified"
+      },
+      "noGoClaims": [
+        "Do not claim source behavior equivalence until read-only source checks are run and attached.",
+        "Do not claim Unity behavior parity from this source-equivalence pack alone.",
+        "Do not claim physical phone acceptance from this source-equivalence pack.",
+        "Do not claim full parity until source, Unity, browser, workboard, telemetry, and phone gates are all proven."
+      ]
+    },
+    {
+      "nodeId": "hapa-chat-app",
+      "displayName": "hapa-chat-app",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-chat-app",
+      "parityTier": "runtime_walkable_reference_seed",
+      "releaseLane": "operator_demo_runtime_seed",
+      "shipClass": "Command App Cruiser",
+      "sourceBehaviorEquivalenceVerified": false,
+      "equivalenceState": "source_equivalence_requirements_ready",
+      "nextGate": "run and attach read-only source behavior proof",
+      "behaviorHypothesis": {
+        "nodeRole": "Chat/workroom",
+        "nodeMeaning": "Rooms, participants, assets, agent visits, worker jobs, and conversation inspection.",
+        "packageName": "hapa-chat-app",
+        "packageScripts": [
+          "start",
+          "server",
+          "cli",
+          "test"
+        ],
+        "shipClass": "Command App Cruiser",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "sourceAnchors": [
+        {
+          "id": "source-root",
+          "kind": "source_path",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-chat-app",
+          "summary": "/Users/calderwong/Desktop/hapa-chat-app"
+        },
+        {
+          "id": "readme",
+          "kind": "documentation",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-chat-app/README.md",
+          "summary": "Hapa Chat App"
+        },
+        {
+          "id": "agents",
+          "kind": "agent_protocol",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-chat-app/AGENTS.md",
+          "summary": "Hapa Chat App Agent Guide"
+        },
+        {
+          "id": "package-scripts",
+          "kind": "runtime_commands",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-chat-app/package.json",
+          "scripts": [
+            "start",
+            "server",
+            "cli",
+            "test"
+          ],
+          "summary": "start, server, cli, test"
+        },
+        {
+          "id": "python-entrypoint",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "Python entrypoint not detected"
+        },
+        {
+          "id": "manifest",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "manifest not detected"
+        },
+        {
+          "id": "metadata",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "metadata manifest not detected"
+        },
+        {
+          "id": "channels",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "channel definition not detected"
+        },
+        {
+          "id": "config",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "config source not detected"
+        }
+      ],
+      "readOnlyChecks": [
+        {
+          "id": "source-doc-contract",
+          "type": "source_inspection",
+          "command": "inspect README/AGENTS/manifest without mutation",
+          "expectedEvidence": "Source purpose, supported commands, and operating boundaries are quoted or summarized with file links.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "board-projection-check",
+          "type": "board_read",
+          "command": "read Overwatch/Quest Keeper projection for this node",
+          "expectedEvidence": "Ship workboard counts match append-only board projection.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-room-route-check",
+          "type": "browser_read",
+          "command": "open browser interior for hapa-chat-app and verify room/panel/socket labels",
+          "expectedEvidence": "Browser route shows the expected ship rooms and source-behavior panel labels.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "telemetry-refresh-check",
+          "type": "telemetry_read",
+          "command": "run/read safe telemetry snapshot",
+          "expectedEvidence": "Telemetry panel reports repo/runtime signal from the same source path.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "source-test-dry-run",
+          "type": "local_command",
+          "command": "npm test",
+          "expectedEvidence": "Test output is attached and mapped to ship behavior claims.",
+          "mutationAllowed": false
+        }
+      ],
+      "roomProofRows": [
+        {
+          "roomName": "Operator Bridge",
+          "panel": "Operator Bridge Command And Control Panel",
+          "socket": "operator-bridge-hapa-chat-app-card-socket",
+          "duty": "route workflow: Operator Bridge",
+          "sourceBehaviorTarget": "Chat/workroom / route workflow: Operator Bridge",
+          "proofState": "requirements_ready_not_verified",
+          "requiredEvidence": [
+            "source anchor for expected behavior",
+            "browser room/panel/socket capture",
+            "safe read-only command or observation",
+            "comparison note explaining match or gap against source behavior"
+          ]
+        },
+        {
+          "roomName": "Workspace",
+          "panel": "Workspace Command And Control Panel",
+          "socket": "workspace-hapa-chat-app-card-socket",
+          "duty": "route workflow: Workspace",
+          "sourceBehaviorTarget": "Chat/workroom / route workflow: Workspace",
+          "proofState": "requirements_ready_not_verified",
+          "requiredEvidence": [
+            "source anchor for expected behavior",
+            "browser room/panel/socket capture",
+            "safe read-only command or observation",
+            "comparison note explaining match or gap against source behavior"
+          ]
+        },
+        {
+          "roomName": "Panel Bay",
+          "panel": "Panel Bay Command And Control Panel",
+          "socket": "panel-bay-hapa-chat-app-card-socket",
+          "duty": "route workflow: Panel Bay",
+          "sourceBehaviorTarget": "Chat/workroom / route workflow: Panel Bay",
+          "proofState": "requirements_ready_not_verified",
+          "requiredEvidence": [
+            "source anchor for expected behavior",
+            "browser room/panel/socket capture",
+            "safe read-only command or observation",
+            "comparison note explaining match or gap against source behavior"
+          ]
+        },
+        {
+          "roomName": "Comms",
+          "panel": "Comms Command And Control Panel",
+          "socket": "comms-hapa-chat-app-card-socket",
+          "duty": "route workflow: Comms",
+          "sourceBehaviorTarget": "Chat/workroom / route workflow: Comms",
+          "proofState": "requirements_ready_not_verified",
+          "requiredEvidence": [
+            "source anchor for expected behavior",
+            "browser room/panel/socket capture",
+            "safe read-only command or observation",
+            "comparison note explaining match or gap against source behavior"
+          ]
+        }
+      ],
+      "workboardProof": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-chat-app",
+        "expectedEvidence": "Open node workboard in the ship interior and verify task state matches the append-only board projection.",
+        "proofState": "requirements_ready_not_verified"
+      },
+      "telemetryProof": {
+        "adapterStatus": "runtime_observed",
+        "repoDirtyCount": 2,
+        "boardPressureBand": "medium",
+        "expectedEvidence": "Record node-specific telemetry refresh and compare it to repo/runtime source data.",
+        "proofState": "requirements_ready_not_verified"
+      },
+      "noGoClaims": [
+        "Do not claim source behavior equivalence until read-only source checks are run and attached.",
+        "Do not claim Unity behavior parity from this source-equivalence pack alone.",
+        "Do not claim physical phone acceptance from this source-equivalence pack.",
+        "Do not claim full parity until source, Unity, browser, workboard, telemetry, and phone gates are all proven."
+      ]
+    },
+    {
+      "nodeId": "hapa-janus-world-node",
+      "displayName": "hapa-janus-world-node",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-janus-world-node",
+      "parityTier": "runtime_walkable_reference_seed",
+      "releaseLane": "operator_demo_runtime_seed",
+      "shipClass": "Card Foundry Cruiser",
+      "sourceBehaviorEquivalenceVerified": false,
+      "equivalenceState": "source_equivalence_requirements_ready",
+      "nextGate": "run and attach read-only source behavior proof",
+      "behaviorHypothesis": {
+        "nodeRole": "World truth kernel",
+        "nodeMeaning": "Append-only world events, derived state snapshots, command ingestion.",
+        "packageName": null,
+        "packageScripts": [],
+        "shipClass": "Card Foundry Cruiser",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "sourceAnchors": [
+        {
+          "id": "source-root",
+          "kind": "source_path",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-janus-world-node",
+          "summary": "/Users/calderwong/Desktop/hapa-janus-world-node"
+        },
+        {
+          "id": "readme",
+          "kind": "documentation",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-janus-world-node/README.md",
+          "summary": "Hapa Janus World Node"
+        },
+        {
+          "id": "agents",
+          "kind": "agent_protocol",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-janus-world-node/AGENTS.md",
+          "summary": "Hapa Janus World Node Agent Guide"
+        },
+        {
+          "id": "package-scripts",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "scripts": [],
+          "summary": "package scripts not detected"
+        },
+        {
+          "id": "python-entrypoint",
+          "kind": "runtime_commands",
+          "status": "observed_source",
+          "href": "/Users/calderwong/Desktop/hapa-janus-world-node/hapa_janus_world_node/app.py",
+          "summary": "app.py"
+        },
+        {
+          "id": "manifest",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "manifest not detected"
+        },
+        {
+          "id": "metadata",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "metadata manifest not detected"
+        },
+        {
+          "id": "channels",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "channel definition not detected"
+        },
+        {
+          "id": "config",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "config source not detected"
+        }
+      ],
+      "readOnlyChecks": [
+        {
+          "id": "source-doc-contract",
+          "type": "source_inspection",
+          "command": "inspect README/AGENTS/manifest without mutation",
+          "expectedEvidence": "Source purpose, supported commands, and operating boundaries are quoted or summarized with file links.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "board-projection-check",
+          "type": "board_read",
+          "command": "read Overwatch/Quest Keeper projection for this node",
+          "expectedEvidence": "Ship workboard counts match append-only board projection.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-room-route-check",
+          "type": "browser_read",
+          "command": "open browser interior for hapa-janus-world-node and verify room/panel/socket labels",
+          "expectedEvidence": "Browser route shows the expected ship rooms and source-behavior panel labels.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "telemetry-refresh-check",
+          "type": "telemetry_read",
+          "command": "run/read safe telemetry snapshot",
+          "expectedEvidence": "Telemetry panel reports repo/runtime signal from the same source path.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "source-entrypoint-gap",
+          "type": "gap",
+          "command": "define a read-only source behavior check before equivalence can be claimed",
+          "expectedEvidence": "A source-specific command/API/CLI/doc check is selected and added to the adapter.",
+          "mutationAllowed": false
+        }
+      ],
+      "roomProofRows": [
+        {
+          "roomName": "Card Forge",
+          "panel": "Card Forge Card Forge Panel",
+          "socket": "card-forge-hapa-janus-world-node-card-socket",
+          "duty": "forge card: Card Forge",
+          "sourceBehaviorTarget": "World truth kernel / forge card: Card Forge",
+          "proofState": "requirements_ready_not_verified",
+          "requiredEvidence": [
+            "source anchor for expected behavior",
+            "browser room/panel/socket capture",
+            "safe read-only command or observation",
+            "comparison note explaining match or gap against source behavior"
+          ]
+        },
+        {
+          "roomName": "Index Core",
+          "panel": "Index Core Card Forge Panel",
+          "socket": "index-core-hapa-janus-world-node-card-socket",
+          "duty": "forge card: Index Core",
+          "sourceBehaviorTarget": "World truth kernel / forge card: Index Core",
+          "proofState": "requirements_ready_not_verified",
+          "requiredEvidence": [
+            "source anchor for expected behavior",
+            "browser room/panel/socket capture",
+            "safe read-only command or observation",
+            "comparison note explaining match or gap against source behavior"
+          ]
+        },
+        {
+          "roomName": "Evaluation Lab",
+          "panel": "Evaluation Lab Card Forge Panel",
+          "socket": "evaluation-lab-hapa-janus-world-node-card-socket",
+          "duty": "forge card: Evaluation Lab",
+          "sourceBehaviorTarget": "World truth kernel / forge card: Evaluation Lab",
+          "proofState": "requirements_ready_not_verified",
+          "requiredEvidence": [
+            "source anchor for expected behavior",
+            "browser room/panel/socket capture",
+            "safe read-only command or observation",
+            "comparison note explaining match or gap against source behavior"
+          ]
+        },
+        {
+          "roomName": "Vault",
+          "panel": "Vault Card Forge Panel",
+          "socket": "vault-hapa-janus-world-node-card-socket",
+          "duty": "forge card: Vault",
+          "sourceBehaviorTarget": "World truth kernel / forge card: Vault",
+          "proofState": "requirements_ready_not_verified",
+          "requiredEvidence": [
+            "source anchor for expected behavior",
+            "browser room/panel/socket capture",
+            "safe read-only command or observation",
+            "comparison note explaining match or gap against source behavior"
+          ]
+        }
+      ],
+      "workboardProof": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-janus-world-node",
+        "expectedEvidence": "Open node workboard in the ship interior and verify task state matches the append-only board projection.",
+        "proofState": "requirements_ready_not_verified"
+      },
+      "telemetryProof": {
+        "adapterStatus": "runtime_observed",
+        "repoDirtyCount": 2,
+        "boardPressureBand": "medium",
+        "expectedEvidence": "Record node-specific telemetry refresh and compare it to repo/runtime source data.",
+        "proofState": "requirements_ready_not_verified"
+      },
+      "noGoClaims": [
+        "Do not claim source behavior equivalence until read-only source checks are run and attached.",
+        "Do not claim Unity behavior parity from this source-equivalence pack alone.",
+        "Do not claim physical phone acceptance from this source-equivalence pack.",
+        "Do not claim full parity until source, Unity, browser, workboard, telemetry, and phone gates are all proven."
+      ]
+    },
+    {
+      "nodeId": "hapa-keys-node",
+      "displayName": "hapa-keys-node",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-keys-node",
+      "parityTier": "runtime_walkable_reference_seed",
+      "releaseLane": "operator_demo_runtime_seed",
+      "shipClass": "Agent Registry Tender",
+      "sourceBehaviorEquivalenceVerified": false,
+      "equivalenceState": "source_equivalence_requirements_ready",
+      "nextGate": "run and attach read-only source behavior proof",
+      "behaviorHypothesis": {
+        "nodeRole": "Key vault",
+        "nodeMeaning": "Local secrets and provider/node keys in one loopback-first service.",
+        "packageName": null,
+        "packageScripts": [],
+        "shipClass": "Agent Registry Tender",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "sourceAnchors": [
+        {
+          "id": "source-root",
+          "kind": "source_path",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-keys-node",
+          "summary": "/Users/calderwong/Desktop/hapa-keys-node"
+        },
+        {
+          "id": "readme",
+          "kind": "documentation",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-keys-node/README.md",
+          "summary": "Hapa Keys Node"
+        },
+        {
+          "id": "agents",
+          "kind": "agent_protocol",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-keys-node/AGENTS.md",
+          "summary": "Hapa Keys Node Agent Guide"
+        },
+        {
+          "id": "package-scripts",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "scripts": [],
+          "summary": "package scripts not detected"
+        },
+        {
+          "id": "python-entrypoint",
+          "kind": "runtime_commands",
+          "status": "observed_source",
+          "href": "/Users/calderwong/Desktop/hapa-keys-node/hapa_keys_node/app.py",
+          "summary": "app.py"
+        },
+        {
+          "id": "manifest",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "manifest not detected"
+        },
+        {
+          "id": "metadata",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "metadata manifest not detected"
+        },
+        {
+          "id": "channels",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "channel definition not detected"
+        },
+        {
+          "id": "config",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "config source not detected"
+        }
+      ],
+      "readOnlyChecks": [
+        {
+          "id": "source-doc-contract",
+          "type": "source_inspection",
+          "command": "inspect README/AGENTS/manifest without mutation",
+          "expectedEvidence": "Source purpose, supported commands, and operating boundaries are quoted or summarized with file links.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "board-projection-check",
+          "type": "board_read",
+          "command": "read Overwatch/Quest Keeper projection for this node",
+          "expectedEvidence": "Ship workboard counts match append-only board projection.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-room-route-check",
+          "type": "browser_read",
+          "command": "open browser interior for hapa-keys-node and verify room/panel/socket labels",
+          "expectedEvidence": "Browser route shows the expected ship rooms and source-behavior panel labels.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "telemetry-refresh-check",
+          "type": "telemetry_read",
+          "command": "run/read safe telemetry snapshot",
+          "expectedEvidence": "Telemetry panel reports repo/runtime signal from the same source path.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "source-entrypoint-gap",
+          "type": "gap",
+          "command": "define a read-only source behavior check before equivalence can be claimed",
+          "expectedEvidence": "A source-specific command/API/CLI/doc check is selected and added to the adapter.",
+          "mutationAllowed": false
+        }
+      ],
+      "roomProofRows": [
+        {
+          "roomName": "Crew Registry",
+          "panel": "Crew Registry Crew Dispatch Panel",
+          "socket": "crew-registry-hapa-keys-node-card-socket",
+          "duty": "dispatch crew: Crew Registry",
+          "sourceBehaviorTarget": "Key vault / dispatch crew: Crew Registry",
+          "proofState": "requirements_ready_not_verified",
+          "requiredEvidence": [
+            "source anchor for expected behavior",
+            "browser room/panel/socket capture",
+            "safe read-only command or observation",
+            "comparison note explaining match or gap against source behavior"
+          ]
+        },
+        {
+          "roomName": "Dispatch Bay",
+          "panel": "Dispatch Bay Crew Dispatch Panel",
+          "socket": "dispatch-bay-hapa-keys-node-card-socket",
+          "duty": "dispatch crew: Dispatch Bay",
+          "sourceBehaviorTarget": "Key vault / dispatch crew: Dispatch Bay",
+          "proofState": "requirements_ready_not_verified",
+          "requiredEvidence": [
+            "source anchor for expected behavior",
+            "browser room/panel/socket capture",
+            "safe read-only command or observation",
+            "comparison note explaining match or gap against source behavior"
+          ]
+        },
+        {
+          "roomName": "Protocol Console",
+          "panel": "Protocol Console Crew Dispatch Panel",
+          "socket": "protocol-console-hapa-keys-node-card-socket",
+          "duty": "dispatch crew: Protocol Console",
+          "sourceBehaviorTarget": "Key vault / dispatch crew: Protocol Console",
+          "proofState": "requirements_ready_not_verified",
+          "requiredEvidence": [
+            "source anchor for expected behavior",
+            "browser room/panel/socket capture",
+            "safe read-only command or observation",
+            "comparison note explaining match or gap against source behavior"
+          ]
+        },
+        {
+          "roomName": "Recruitment",
+          "panel": "Recruitment Crew Dispatch Panel",
+          "socket": "recruitment-hapa-keys-node-card-socket",
+          "duty": "dispatch crew: Recruitment",
+          "sourceBehaviorTarget": "Key vault / dispatch crew: Recruitment",
+          "proofState": "requirements_ready_not_verified",
+          "requiredEvidence": [
+            "source anchor for expected behavior",
+            "browser room/panel/socket capture",
+            "safe read-only command or observation",
+            "comparison note explaining match or gap against source behavior"
+          ]
+        }
+      ],
+      "workboardProof": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-keys-node",
+        "expectedEvidence": "Open node workboard in the ship interior and verify task state matches the append-only board projection.",
+        "proofState": "requirements_ready_not_verified"
+      },
+      "telemetryProof": {
+        "adapterStatus": "runtime_observed",
+        "repoDirtyCount": 2,
+        "boardPressureBand": "medium",
+        "expectedEvidence": "Record node-specific telemetry refresh and compare it to repo/runtime source data.",
+        "proofState": "requirements_ready_not_verified"
+      },
+      "noGoClaims": [
+        "Do not claim source behavior equivalence until read-only source checks are run and attached.",
+        "Do not claim Unity behavior parity from this source-equivalence pack alone.",
+        "Do not claim physical phone acceptance from this source-equivalence pack.",
+        "Do not claim full parity until source, Unity, browser, workboard, telemetry, and phone gates are all proven."
+      ]
+    },
+    {
+      "nodeId": "hapa-mlx-station",
+      "displayName": "hapa-mlx-station",
+      "sourcePath": "/Users/calderwong/hapa-mlx-station",
+      "parityTier": "runtime_walkable_reference_seed",
+      "releaseLane": "operator_demo_runtime_seed",
+      "shipClass": "Media Foundry Carrier",
+      "sourceBehaviorEquivalenceVerified": false,
+      "equivalenceState": "source_equivalence_requirements_ready",
+      "nextGate": "run and attach read-only source behavior proof",
+      "behaviorHypothesis": {
+        "nodeRole": "Media generation station",
+        "nodeMeaning": "Apple Silicon media node and authenticated hub for local generation jobs.",
+        "packageName": null,
+        "packageScripts": [],
+        "shipClass": "Media Foundry Carrier",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "sourceAnchors": [
+        {
+          "id": "source-root",
+          "kind": "source_path",
+          "status": "verified",
+          "href": "/Users/calderwong/hapa-mlx-station",
+          "summary": "/Users/calderwong/hapa-mlx-station"
+        },
+        {
+          "id": "readme",
+          "kind": "documentation",
+          "status": "verified",
+          "href": "/Users/calderwong/hapa-mlx-station/README.md",
+          "summary": "Hapa MLX Station"
+        },
+        {
+          "id": "agents",
+          "kind": "agent_protocol",
+          "status": "verified",
+          "href": "/Users/calderwong/hapa-mlx-station/AGENTS.md",
+          "summary": "Hapa MLX Station Agent Guide"
+        },
+        {
+          "id": "package-scripts",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "scripts": [],
+          "summary": "package scripts not detected"
+        },
+        {
+          "id": "python-entrypoint",
+          "kind": "runtime_commands",
+          "status": "observed_source",
+          "href": "/Users/calderwong/hapa-mlx-station/hapa_keys_node/server.py",
+          "summary": "server.py"
+        },
+        {
+          "id": "manifest",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "manifest not detected"
+        },
+        {
+          "id": "metadata",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "metadata manifest not detected"
+        },
+        {
+          "id": "channels",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "channel definition not detected"
+        },
+        {
+          "id": "config",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "config source not detected"
+        }
+      ],
+      "readOnlyChecks": [
+        {
+          "id": "source-doc-contract",
+          "type": "source_inspection",
+          "command": "inspect README/AGENTS/manifest without mutation",
+          "expectedEvidence": "Source purpose, supported commands, and operating boundaries are quoted or summarized with file links.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "board-projection-check",
+          "type": "board_read",
+          "command": "read Overwatch/Quest Keeper projection for this node",
+          "expectedEvidence": "Ship workboard counts match append-only board projection.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-room-route-check",
+          "type": "browser_read",
+          "command": "open browser interior for hapa-mlx-station and verify room/panel/socket labels",
+          "expectedEvidence": "Browser route shows the expected ship rooms and source-behavior panel labels.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "telemetry-refresh-check",
+          "type": "telemetry_read",
+          "command": "run/read safe telemetry snapshot",
+          "expectedEvidence": "Telemetry panel reports repo/runtime signal from the same source path.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "source-entrypoint-gap",
+          "type": "gap",
+          "command": "define a read-only source behavior check before equivalence can be claimed",
+          "expectedEvidence": "A source-specific command/API/CLI/doc check is selected and added to the adapter.",
+          "mutationAllowed": false
+        }
+      ],
+      "roomProofRows": [
+        {
+          "roomName": "Render Deck",
+          "panel": "Render Deck Media Production Carrier Panel",
+          "socket": "render-deck-hapa-mlx-station-card-socket",
+          "duty": "stage media: Render Deck",
+          "sourceBehaviorTarget": "Media generation station / stage media: Render Deck",
+          "proofState": "requirements_ready_not_verified",
+          "requiredEvidence": [
+            "source anchor for expected behavior",
+            "browser room/panel/socket capture",
+            "safe read-only command or observation",
+            "comparison note explaining match or gap against source behavior"
+          ]
+        },
+        {
+          "roomName": "Avatar Bay",
+          "panel": "Avatar Bay Media Production Carrier Panel",
+          "socket": "avatar-bay-hapa-mlx-station-card-socket",
+          "duty": "stage media: Avatar Bay",
+          "sourceBehaviorTarget": "Media generation station / stage media: Avatar Bay",
+          "proofState": "requirements_ready_not_verified",
+          "requiredEvidence": [
+            "source anchor for expected behavior",
+            "browser room/panel/socket capture",
+            "safe read-only command or observation",
+            "comparison note explaining match or gap against source behavior"
+          ]
+        },
+        {
+          "roomName": "Review Theater",
+          "panel": "Review Theater Media Production Carrier Panel",
+          "socket": "review-theater-hapa-mlx-station-card-socket",
+          "duty": "stage media: Review Theater",
+          "sourceBehaviorTarget": "Media generation station / stage media: Review Theater",
+          "proofState": "requirements_ready_not_verified",
+          "requiredEvidence": [
+            "source anchor for expected behavior",
+            "browser room/panel/socket capture",
+            "safe read-only command or observation",
+            "comparison note explaining match or gap against source behavior"
+          ]
+        },
+        {
+          "roomName": "Cargo Bay",
+          "panel": "Cargo Bay Media Production Carrier Panel",
+          "socket": "cargo-bay-hapa-mlx-station-card-socket",
+          "duty": "stage media: Cargo Bay",
+          "sourceBehaviorTarget": "Media generation station / stage media: Cargo Bay",
+          "proofState": "requirements_ready_not_verified",
+          "requiredEvidence": [
+            "source anchor for expected behavior",
+            "browser room/panel/socket capture",
+            "safe read-only command or observation",
+            "comparison note explaining match or gap against source behavior"
+          ]
+        }
+      ],
+      "workboardProof": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-mlx-station",
+        "expectedEvidence": "Open node workboard in the ship interior and verify task state matches the append-only board projection.",
+        "proofState": "requirements_ready_not_verified"
+      },
+      "telemetryProof": {
+        "adapterStatus": "runtime_observed",
+        "repoDirtyCount": 27,
+        "boardPressureBand": "medium",
+        "expectedEvidence": "Record node-specific telemetry refresh and compare it to repo/runtime source data.",
+        "proofState": "requirements_ready_not_verified"
+      },
+      "noGoClaims": [
+        "Do not claim source behavior equivalence until read-only source checks are run and attached.",
+        "Do not claim Unity behavior parity from this source-equivalence pack alone.",
+        "Do not claim physical phone acceptance from this source-equivalence pack.",
+        "Do not claim full parity until source, Unity, browser, workboard, telemetry, and phone gates are all proven."
+      ]
+    }
+  ]
+}

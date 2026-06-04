@@ -1,0 +1,1152 @@
+{
+  "schemaVersion": "0.1.0",
+  "generatedAt": "2026-06-03T23:58:04.527Z",
+  "taskId": "phase13-runtime-browser-source-proof-runs-v12",
+  "phase": "Phase 13 / Runtime Browser Source Proof Runs",
+  "truthStatus": "read_only_source_proof_run_no_equivalence_claim",
+  "source": {
+    "sourcePack": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase13_runtime_browser_pilot_source_equivalence_pack_v7.json",
+    "sourcePackHash": "36f0195ec641ed538645047b5dd36a2b287e47457c485687d51994ee35fed900",
+    "proofBatch": [
+      {
+        "nodeId": "hapa-sprite-development",
+        "command": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git', 'dist', 'build'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY",
+        "reason": "Sanitized compile pass validates local Python sources after excluding vendored environments and node dependency trees."
+      },
+      {
+        "nodeId": "hapa-artifacts",
+        "command": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY",
+        "reason": "Sanitized compile pass validates local Python sources after excluding vendored environments and node dependency trees."
+      },
+      {
+        "nodeId": "hapa-cu",
+        "command": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY",
+        "reason": "Sanitized compile pass validates local Python sources after excluding vendored environments and node dependency trees."
+      },
+      {
+        "nodeId": "hapa-engines",
+        "command": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY",
+        "reason": "Sanitized compile pass validates local Python sources after excluding vendored environments and node dependency trees."
+      },
+      {
+        "nodeId": "hapa-production-runs",
+        "command": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY",
+        "reason": "Sanitized compile pass validates local Python sources after excluding vendored environments and node dependency trees."
+      }
+    ]
+  },
+  "summary": {
+    "proofBatchCount": 5,
+    "commandPassCount": 5,
+    "commandFailCount": 0,
+    "runtimeSeedNodeCount": 0,
+    "browserPilotNodeCount": 5,
+    "roomProofRowsTouched": 20,
+    "sourceBehaviorEquivalenceVerifiedCount": 0,
+    "physicalPhoneAcceptedCount": 0,
+    "fullParityClaims": 0,
+    "canonPromotedCount": 0,
+    "generatedAssetPromotedCount": 0,
+    "prefabWrites": false,
+    "persistentSceneWrites": false,
+    "readyForReviewGate": true,
+    "contractHash": "8f25672495c73e3c79562f782107c5f863f74d88a1d65577353a0110412f3b73"
+  },
+  "nodes": [
+    {
+      "nodeId": "hapa-sprite-development",
+      "displayName": "Hapa_Sprite_Development",
+      "sourcePath": "/Users/calderwong/Desktop/Hapa_Sprite_Development",
+      "parityTier": "browser_walkable_pilot",
+      "proofLane": "browser_pilot_source_requirements",
+      "releaseLane": "operator_demo_browser_pilot",
+      "shipClass": "Command App Cruiser",
+      "selectedReason": "Sanitized compile pass validates local Python sources after excluding vendored environments and node dependency trees.",
+      "behaviorHypothesis": {
+        "nodeRole": "Discovered local Hapa directory",
+        "nodeMeaning": "Detected by Quest Keeper directory scan; verify README/source before treating as canonical.",
+        "packageName": null,
+        "packageScripts": [],
+        "shipClass": "Command App Cruiser",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "readOnlyChecks": [
+        {
+          "id": "source-doc-contract",
+          "type": "source_inspection",
+          "command": "inspect README/AGENTS/manifest without mutation",
+          "expectedEvidence": "Source purpose, supported commands, and operating boundaries are quoted or summarized with file links.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "board-projection-check",
+          "type": "board_read",
+          "command": "read Overwatch/Quest Keeper projection for this node",
+          "expectedEvidence": "Ship workboard counts match append-only board projection.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-room-route-check",
+          "type": "browser_read",
+          "command": "open browser interior for hapa-sprite-development and verify room/panel/socket labels",
+          "expectedEvidence": "Browser route shows the expected ship rooms and source-behavior panel labels.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "telemetry-refresh-check",
+          "type": "telemetry_read",
+          "command": "run/read safe telemetry snapshot",
+          "expectedEvidence": "Telemetry panel reports repo/runtime signal from the same source path.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-truth-boundary-check",
+          "type": "contract_read",
+          "command": "compare hapa-sprite-development generated ship state against current parity contract",
+          "expectedEvidence": "Parity tier remains browser_walkable_pilot; no source/full parity claim is made by generated representation alone.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "source-entrypoint-gap",
+          "type": "gap",
+          "command": "define a read-only source behavior check before equivalence can be claimed",
+          "expectedEvidence": "A source-specific command/API/CLI/doc check is selected and added to the adapter.",
+          "mutationAllowed": false
+        }
+      ],
+      "sourceAnchors": [
+        {
+          "id": "source-root",
+          "kind": "source_path",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/Hapa_Sprite_Development",
+          "summary": "/Users/calderwong/Desktop/Hapa_Sprite_Development"
+        },
+        {
+          "id": "readme",
+          "kind": "documentation",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/Hapa_Sprite_Development/Hapa_Sprite_Viewer/README.md",
+          "summary": "HAPA PROTOCOL — Sprite Animation Viewer"
+        },
+        {
+          "id": "agents",
+          "kind": "agent_protocol",
+          "status": "missing",
+          "href": null,
+          "summary": "AGENTS.md not detected"
+        },
+        {
+          "id": "package-scripts",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "package scripts not detected"
+        },
+        {
+          "id": "python-entrypoint",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "Python entrypoint not detected"
+        },
+        {
+          "id": "source-tree",
+          "kind": "source_surface",
+          "status": "missing",
+          "href": null,
+          "summary": "src directory not detected"
+        },
+        {
+          "id": "manifest",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "manifest not detected"
+        },
+        {
+          "id": "metadata",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "metadata manifest not detected"
+        },
+        {
+          "id": "channels",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "channel definition not detected"
+        },
+        {
+          "id": "config",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "config source not detected"
+        }
+      ],
+      "sourceExcerpts": {
+        "packageJson": null,
+        "readmeExcerpt": null,
+        "agentsExcerpt": null
+      },
+      "commandResult": {
+        "command": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git', 'dist', 'build'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY",
+        "cwd": "/Users/calderwong/Desktop/Hapa_Sprite_Development",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 44,
+        "stdoutTail": "OK\n",
+        "stderrTail": "",
+        "outputHash": "3443bb5b383ae23fa47b952f83bf263a199d274cde859b4402cd5d2f0f737bac",
+        "passed": true
+      },
+      "roomProofRows": [
+        {
+          "roomName": "Operator Bridge",
+          "panel": "Operator Bridge Command And Control Panel",
+          "socket": "operator-bridge-hapa-sprite-development-card-socket",
+          "duty": "route workflow: Operator Bridge",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Workspace",
+          "panel": "Workspace Command And Control Panel",
+          "socket": "workspace-hapa-sprite-development-card-socket",
+          "duty": "route workflow: Workspace",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Panel Bay",
+          "panel": "Panel Bay Command And Control Panel",
+          "socket": "panel-bay-hapa-sprite-development-card-socket",
+          "duty": "route workflow: Panel Bay",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Comms",
+          "panel": "Comms Command And Control Panel",
+          "socket": "comms-hapa-sprite-development-card-socket",
+          "duty": "route workflow: Comms",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        }
+      ],
+      "proofState": "source_command_observed_not_equivalent",
+      "remainingGates": [
+        "map command output to each generated room behavior",
+        "capture browser room/panel/socket proof",
+        "compare generated ship behavior against source behavior",
+        "record human or verifier review before source behavior equivalence promotion"
+      ],
+      "noGoClaims": [
+        "Do not claim source behavior equivalence until read-only source checks are run and attached.",
+        "Do not claim Unity behavior parity from this source-equivalence pack alone.",
+        "Do not claim physical phone acceptance from this source-equivalence pack.",
+        "Do not claim full parity until source, Unity, browser, workboard, telemetry, and phone gates are all proven."
+      ]
+    },
+    {
+      "nodeId": "hapa-artifacts",
+      "displayName": "hapa-artifacts",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-artifacts",
+      "parityTier": "browser_walkable_pilot",
+      "proofLane": "browser_pilot_source_requirements",
+      "releaseLane": "operator_demo_browser_pilot",
+      "shipClass": "Utility Scout",
+      "selectedReason": "Sanitized compile pass validates local Python sources after excluding vendored environments and node dependency trees.",
+      "behaviorHypothesis": {
+        "nodeRole": "Discovered local Hapa directory",
+        "nodeMeaning": "Detected by Quest Keeper directory scan; verify README/source before treating as canonical.",
+        "packageName": null,
+        "packageScripts": [],
+        "shipClass": "Utility Scout",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "readOnlyChecks": [
+        {
+          "id": "source-doc-contract",
+          "type": "source_inspection",
+          "command": "inspect README/AGENTS/manifest without mutation",
+          "expectedEvidence": "Source purpose, supported commands, and operating boundaries are quoted or summarized with file links.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "board-projection-check",
+          "type": "board_read",
+          "command": "read Overwatch/Quest Keeper projection for this node",
+          "expectedEvidence": "Ship workboard counts match append-only board projection.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-room-route-check",
+          "type": "browser_read",
+          "command": "open browser interior for hapa-artifacts and verify room/panel/socket labels",
+          "expectedEvidence": "Browser route shows the expected ship rooms and source-behavior panel labels.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "telemetry-refresh-check",
+          "type": "telemetry_read",
+          "command": "run/read safe telemetry snapshot",
+          "expectedEvidence": "Telemetry panel reports repo/runtime signal from the same source path.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-truth-boundary-check",
+          "type": "contract_read",
+          "command": "compare hapa-artifacts generated ship state against current parity contract",
+          "expectedEvidence": "Parity tier remains browser_walkable_pilot; no source/full parity claim is made by generated representation alone.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "source-entrypoint-gap",
+          "type": "gap",
+          "command": "define a read-only source behavior check before equivalence can be claimed",
+          "expectedEvidence": "A source-specific command/API/CLI/doc check is selected and added to the adapter.",
+          "mutationAllowed": false
+        }
+      ],
+      "sourceAnchors": [
+        {
+          "id": "source-root",
+          "kind": "source_path",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-artifacts",
+          "summary": "/Users/calderwong/Desktop/hapa-artifacts"
+        },
+        {
+          "id": "readme",
+          "kind": "documentation",
+          "status": "missing",
+          "href": null,
+          "summary": "README not detected"
+        },
+        {
+          "id": "agents",
+          "kind": "agent_protocol",
+          "status": "missing",
+          "href": null,
+          "summary": "AGENTS.md not detected"
+        },
+        {
+          "id": "package-scripts",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "package scripts not detected"
+        },
+        {
+          "id": "python-entrypoint",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "Python entrypoint not detected"
+        },
+        {
+          "id": "source-tree",
+          "kind": "source_surface",
+          "status": "missing",
+          "href": null,
+          "summary": "src directory not detected"
+        },
+        {
+          "id": "manifest",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "manifest not detected"
+        },
+        {
+          "id": "metadata",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "metadata manifest not detected"
+        },
+        {
+          "id": "channels",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "channel definition not detected"
+        },
+        {
+          "id": "config",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "config source not detected"
+        }
+      ],
+      "sourceExcerpts": {
+        "packageJson": null,
+        "readmeExcerpt": null,
+        "agentsExcerpt": null
+      },
+      "commandResult": {
+        "command": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY",
+        "cwd": "/Users/calderwong/Desktop/hapa-artifacts",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 50,
+        "stdoutTail": "OK\n",
+        "stderrTail": "",
+        "outputHash": "3443bb5b383ae23fa47b952f83bf263a199d274cde859b4402cd5d2f0f737bac",
+        "passed": true
+      },
+      "roomProofRows": [
+        {
+          "roomName": "Bridge",
+          "panel": "Bridge Source Scout Panel",
+          "socket": "bridge-hapa-artifacts-card-socket",
+          "duty": "survey node: Bridge",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Utility Bay",
+          "panel": "Utility Bay Source Scout Panel",
+          "socket": "utility-bay-hapa-artifacts-card-socket",
+          "duty": "survey node: Utility Bay",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Cargo Rack",
+          "panel": "Cargo Rack Source Scout Panel",
+          "socket": "cargo-rack-hapa-artifacts-card-socket",
+          "duty": "survey node: Cargo Rack",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Review Console",
+          "panel": "Review Console Source Scout Panel",
+          "socket": "review-console-hapa-artifacts-card-socket",
+          "duty": "survey node: Review Console",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        }
+      ],
+      "proofState": "source_command_observed_not_equivalent",
+      "remainingGates": [
+        "map command output to each generated room behavior",
+        "capture browser room/panel/socket proof",
+        "compare generated ship behavior against source behavior",
+        "record human or verifier review before source behavior equivalence promotion"
+      ],
+      "noGoClaims": [
+        "Do not claim source behavior equivalence until read-only source checks are run and attached.",
+        "Do not claim Unity behavior parity from this source-equivalence pack alone.",
+        "Do not claim physical phone acceptance from this source-equivalence pack.",
+        "Do not claim full parity until source, Unity, browser, workboard, telemetry, and phone gates are all proven."
+      ]
+    },
+    {
+      "nodeId": "hapa-cu",
+      "displayName": "hapa-cu",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-cu",
+      "parityTier": "browser_walkable_pilot",
+      "proofLane": "browser_pilot_source_requirements",
+      "releaseLane": "operator_demo_browser_pilot",
+      "shipClass": "Utility Scout",
+      "selectedReason": "Sanitized compile pass validates local Python sources after excluding vendored environments and node dependency trees.",
+      "behaviorHypothesis": {
+        "nodeRole": "Discovered local Hapa directory",
+        "nodeMeaning": "Detected by Quest Keeper directory scan; verify README/source before treating as canonical.",
+        "packageName": null,
+        "packageScripts": [],
+        "shipClass": "Utility Scout",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "readOnlyChecks": [
+        {
+          "id": "source-doc-contract",
+          "type": "source_inspection",
+          "command": "inspect README/AGENTS/manifest without mutation",
+          "expectedEvidence": "Source purpose, supported commands, and operating boundaries are quoted or summarized with file links.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "board-projection-check",
+          "type": "board_read",
+          "command": "read Overwatch/Quest Keeper projection for this node",
+          "expectedEvidence": "Ship workboard counts match append-only board projection.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-room-route-check",
+          "type": "browser_read",
+          "command": "open browser interior for hapa-cu and verify room/panel/socket labels",
+          "expectedEvidence": "Browser route shows the expected ship rooms and source-behavior panel labels.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "telemetry-refresh-check",
+          "type": "telemetry_read",
+          "command": "run/read safe telemetry snapshot",
+          "expectedEvidence": "Telemetry panel reports repo/runtime signal from the same source path.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-truth-boundary-check",
+          "type": "contract_read",
+          "command": "compare hapa-cu generated ship state against current parity contract",
+          "expectedEvidence": "Parity tier remains browser_walkable_pilot; no source/full parity claim is made by generated representation alone.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "source-entrypoint-gap",
+          "type": "gap",
+          "command": "define a read-only source behavior check before equivalence can be claimed",
+          "expectedEvidence": "A source-specific command/API/CLI/doc check is selected and added to the adapter.",
+          "mutationAllowed": false
+        }
+      ],
+      "sourceAnchors": [
+        {
+          "id": "source-root",
+          "kind": "source_path",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-cu",
+          "summary": "/Users/calderwong/Desktop/hapa-cu"
+        },
+        {
+          "id": "readme",
+          "kind": "documentation",
+          "status": "missing",
+          "href": null,
+          "summary": "README not detected"
+        },
+        {
+          "id": "agents",
+          "kind": "agent_protocol",
+          "status": "missing",
+          "href": null,
+          "summary": "AGENTS.md not detected"
+        },
+        {
+          "id": "package-scripts",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "package scripts not detected"
+        },
+        {
+          "id": "python-entrypoint",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "Python entrypoint not detected"
+        },
+        {
+          "id": "source-tree",
+          "kind": "source_surface",
+          "status": "missing",
+          "href": null,
+          "summary": "src directory not detected"
+        },
+        {
+          "id": "manifest",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "manifest not detected"
+        },
+        {
+          "id": "metadata",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "metadata manifest not detected"
+        },
+        {
+          "id": "channels",
+          "kind": "runtime_commands",
+          "status": "observed_source",
+          "href": "/Users/calderwong/Desktop/hapa-cu/user/__manager/channels.list",
+          "summary": "channels.list"
+        },
+        {
+          "id": "config",
+          "kind": "runtime_commands",
+          "status": "observed_source",
+          "href": "/Users/calderwong/Desktop/hapa-cu/user/__manager/config.ini",
+          "summary": "config.ini"
+        }
+      ],
+      "sourceExcerpts": {
+        "packageJson": null,
+        "readmeExcerpt": null,
+        "agentsExcerpt": null
+      },
+      "commandResult": {
+        "command": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY",
+        "cwd": "/Users/calderwong/Desktop/hapa-cu",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 42,
+        "stdoutTail": "OK\n",
+        "stderrTail": "",
+        "outputHash": "3443bb5b383ae23fa47b952f83bf263a199d274cde859b4402cd5d2f0f737bac",
+        "passed": true
+      },
+      "roomProofRows": [
+        {
+          "roomName": "Bridge",
+          "panel": "Bridge Source Scout Panel",
+          "socket": "bridge-hapa-cu-card-socket",
+          "duty": "survey node: Bridge",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Utility Bay",
+          "panel": "Utility Bay Source Scout Panel",
+          "socket": "utility-bay-hapa-cu-card-socket",
+          "duty": "survey node: Utility Bay",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Cargo Rack",
+          "panel": "Cargo Rack Source Scout Panel",
+          "socket": "cargo-rack-hapa-cu-card-socket",
+          "duty": "survey node: Cargo Rack",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Review Console",
+          "panel": "Review Console Source Scout Panel",
+          "socket": "review-console-hapa-cu-card-socket",
+          "duty": "survey node: Review Console",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        }
+      ],
+      "proofState": "source_command_observed_not_equivalent",
+      "remainingGates": [
+        "map command output to each generated room behavior",
+        "capture browser room/panel/socket proof",
+        "compare generated ship behavior against source behavior",
+        "record human or verifier review before source behavior equivalence promotion"
+      ],
+      "noGoClaims": [
+        "Do not claim source behavior equivalence until read-only source checks are run and attached.",
+        "Do not claim Unity behavior parity from this source-equivalence pack alone.",
+        "Do not claim physical phone acceptance from this source-equivalence pack.",
+        "Do not claim full parity until source, Unity, browser, workboard, telemetry, and phone gates are all proven."
+      ]
+    },
+    {
+      "nodeId": "hapa-engines",
+      "displayName": "hapa_engines",
+      "sourcePath": "/Users/calderwong/hapa_engines",
+      "parityTier": "browser_walkable_pilot",
+      "proofLane": "browser_pilot_source_requirements",
+      "releaseLane": "operator_demo_browser_pilot",
+      "shipClass": "Utility Scout",
+      "selectedReason": "Sanitized compile pass validates local Python sources after excluding vendored environments and node dependency trees.",
+      "behaviorHypothesis": {
+        "nodeRole": "Discovered local Hapa directory",
+        "nodeMeaning": "Detected by Quest Keeper directory scan; verify README/source before treating as canonical.",
+        "packageName": null,
+        "packageScripts": [],
+        "shipClass": "Utility Scout",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "readOnlyChecks": [
+        {
+          "id": "source-doc-contract",
+          "type": "source_inspection",
+          "command": "inspect README/AGENTS/manifest without mutation",
+          "expectedEvidence": "Source purpose, supported commands, and operating boundaries are quoted or summarized with file links.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "board-projection-check",
+          "type": "board_read",
+          "command": "read Overwatch/Quest Keeper projection for this node",
+          "expectedEvidence": "Ship workboard counts match append-only board projection.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-room-route-check",
+          "type": "browser_read",
+          "command": "open browser interior for hapa-engines and verify room/panel/socket labels",
+          "expectedEvidence": "Browser route shows the expected ship rooms and source-behavior panel labels.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "telemetry-refresh-check",
+          "type": "telemetry_read",
+          "command": "run/read safe telemetry snapshot",
+          "expectedEvidence": "Telemetry panel reports repo/runtime signal from the same source path.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-truth-boundary-check",
+          "type": "contract_read",
+          "command": "compare hapa-engines generated ship state against current parity contract",
+          "expectedEvidence": "Parity tier remains browser_walkable_pilot; no source/full parity claim is made by generated representation alone.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "source-entrypoint-gap",
+          "type": "gap",
+          "command": "define a read-only source behavior check before equivalence can be claimed",
+          "expectedEvidence": "A source-specific command/API/CLI/doc check is selected and added to the adapter.",
+          "mutationAllowed": false
+        }
+      ],
+      "sourceAnchors": [
+        {
+          "id": "source-root",
+          "kind": "source_path",
+          "status": "verified",
+          "href": "/Users/calderwong/hapa_engines",
+          "summary": "/Users/calderwong/hapa_engines"
+        },
+        {
+          "id": "readme",
+          "kind": "documentation",
+          "status": "verified",
+          "href": "/Users/calderwong/hapa_engines/mugen/README.md",
+          "summary": "Strategy"
+        },
+        {
+          "id": "agents",
+          "kind": "agent_protocol",
+          "status": "missing",
+          "href": null,
+          "summary": "AGENTS.md not detected"
+        },
+        {
+          "id": "package-scripts",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "package scripts not detected"
+        },
+        {
+          "id": "python-entrypoint",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "Python entrypoint not detected"
+        },
+        {
+          "id": "source-tree",
+          "kind": "source_surface",
+          "status": "missing",
+          "href": null,
+          "summary": "src directory not detected"
+        },
+        {
+          "id": "manifest",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "manifest not detected"
+        },
+        {
+          "id": "metadata",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "metadata manifest not detected"
+        },
+        {
+          "id": "channels",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "channel definition not detected"
+        },
+        {
+          "id": "config",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "config source not detected"
+        }
+      ],
+      "sourceExcerpts": {
+        "packageJson": null,
+        "readmeExcerpt": null,
+        "agentsExcerpt": null
+      },
+      "commandResult": {
+        "command": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY",
+        "cwd": "/Users/calderwong/hapa_engines",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 148,
+        "stdoutTail": "OK\n",
+        "stderrTail": "",
+        "outputHash": "3443bb5b383ae23fa47b952f83bf263a199d274cde859b4402cd5d2f0f737bac",
+        "passed": true
+      },
+      "roomProofRows": [
+        {
+          "roomName": "Bridge",
+          "panel": "Bridge Source Scout Panel",
+          "socket": "bridge-hapa-engines-card-socket",
+          "duty": "survey node: Bridge",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Utility Bay",
+          "panel": "Utility Bay Source Scout Panel",
+          "socket": "utility-bay-hapa-engines-card-socket",
+          "duty": "survey node: Utility Bay",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Cargo Rack",
+          "panel": "Cargo Rack Source Scout Panel",
+          "socket": "cargo-rack-hapa-engines-card-socket",
+          "duty": "survey node: Cargo Rack",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Review Console",
+          "panel": "Review Console Source Scout Panel",
+          "socket": "review-console-hapa-engines-card-socket",
+          "duty": "survey node: Review Console",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        }
+      ],
+      "proofState": "source_command_observed_not_equivalent",
+      "remainingGates": [
+        "map command output to each generated room behavior",
+        "capture browser room/panel/socket proof",
+        "compare generated ship behavior against source behavior",
+        "record human or verifier review before source behavior equivalence promotion"
+      ],
+      "noGoClaims": [
+        "Do not claim source behavior equivalence until read-only source checks are run and attached.",
+        "Do not claim Unity behavior parity from this source-equivalence pack alone.",
+        "Do not claim physical phone acceptance from this source-equivalence pack.",
+        "Do not claim full parity until source, Unity, browser, workboard, telemetry, and phone gates are all proven."
+      ]
+    },
+    {
+      "nodeId": "hapa-production-runs",
+      "displayName": "hapa-production-runs",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-production-runs",
+      "parityTier": "browser_walkable_pilot",
+      "proofLane": "browser_pilot_source_requirements",
+      "releaseLane": "operator_demo_browser_pilot",
+      "shipClass": "Utility Scout",
+      "selectedReason": "Sanitized compile pass validates local Python sources after excluding vendored environments and node dependency trees.",
+      "behaviorHypothesis": {
+        "nodeRole": "Discovered local Hapa directory",
+        "nodeMeaning": "Detected by Quest Keeper directory scan; verify README/source before treating as canonical.",
+        "packageName": null,
+        "packageScripts": [],
+        "shipClass": "Utility Scout",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "readOnlyChecks": [
+        {
+          "id": "source-doc-contract",
+          "type": "source_inspection",
+          "command": "inspect README/AGENTS/manifest without mutation",
+          "expectedEvidence": "Source purpose, supported commands, and operating boundaries are quoted or summarized with file links.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "board-projection-check",
+          "type": "board_read",
+          "command": "read Overwatch/Quest Keeper projection for this node",
+          "expectedEvidence": "Ship workboard counts match append-only board projection.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-room-route-check",
+          "type": "browser_read",
+          "command": "open browser interior for hapa-production-runs and verify room/panel/socket labels",
+          "expectedEvidence": "Browser route shows the expected ship rooms and source-behavior panel labels.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "telemetry-refresh-check",
+          "type": "telemetry_read",
+          "command": "run/read safe telemetry snapshot",
+          "expectedEvidence": "Telemetry panel reports repo/runtime signal from the same source path.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-truth-boundary-check",
+          "type": "contract_read",
+          "command": "compare hapa-production-runs generated ship state against current parity contract",
+          "expectedEvidence": "Parity tier remains browser_walkable_pilot; no source/full parity claim is made by generated representation alone.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "source-entrypoint-gap",
+          "type": "gap",
+          "command": "define a read-only source behavior check before equivalence can be claimed",
+          "expectedEvidence": "A source-specific command/API/CLI/doc check is selected and added to the adapter.",
+          "mutationAllowed": false
+        }
+      ],
+      "sourceAnchors": [
+        {
+          "id": "source-root",
+          "kind": "source_path",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-production-runs",
+          "summary": "/Users/calderwong/Desktop/hapa-production-runs"
+        },
+        {
+          "id": "readme",
+          "kind": "documentation",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-production-runs/2026-05-21-huemon-trainer-thor/README.md",
+          "summary": "Hapa Production Run — Huemon Trainer and Thor"
+        },
+        {
+          "id": "agents",
+          "kind": "agent_protocol",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-production-runs/2026-05-21-huemon-trainer-thor/AGENTS.md",
+          "summary": "AGENTS — Huemon Trainer and Thor Production Run"
+        },
+        {
+          "id": "package-scripts",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "package scripts not detected"
+        },
+        {
+          "id": "python-entrypoint",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "Python entrypoint not detected"
+        },
+        {
+          "id": "source-tree",
+          "kind": "source_surface",
+          "status": "missing",
+          "href": null,
+          "summary": "src directory not detected"
+        },
+        {
+          "id": "manifest",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "manifest not detected"
+        },
+        {
+          "id": "metadata",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "metadata manifest not detected"
+        },
+        {
+          "id": "channels",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "channel definition not detected"
+        },
+        {
+          "id": "config",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "config source not detected"
+        }
+      ],
+      "sourceExcerpts": {
+        "packageJson": null,
+        "readmeExcerpt": null,
+        "agentsExcerpt": null
+      },
+      "commandResult": {
+        "command": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY",
+        "cwd": "/Users/calderwong/Desktop/hapa-production-runs",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 42,
+        "stdoutTail": "OK\n",
+        "stderrTail": "",
+        "outputHash": "3443bb5b383ae23fa47b952f83bf263a199d274cde859b4402cd5d2f0f737bac",
+        "passed": true
+      },
+      "roomProofRows": [
+        {
+          "roomName": "Bridge",
+          "panel": "Bridge Source Scout Panel",
+          "socket": "bridge-hapa-production-runs-card-socket",
+          "duty": "survey node: Bridge",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Utility Bay",
+          "panel": "Utility Bay Source Scout Panel",
+          "socket": "utility-bay-hapa-production-runs-card-socket",
+          "duty": "survey node: Utility Bay",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Cargo Rack",
+          "panel": "Cargo Rack Source Scout Panel",
+          "socket": "cargo-rack-hapa-production-runs-card-socket",
+          "duty": "survey node: Cargo Rack",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Review Console",
+          "panel": "Review Console Source Scout Panel",
+          "socket": "review-console-hapa-production-runs-card-socket",
+          "duty": "survey node: Review Console",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        }
+      ],
+      "proofState": "source_command_observed_not_equivalent",
+      "remainingGates": [
+        "map command output to each generated room behavior",
+        "capture browser room/panel/socket proof",
+        "compare generated ship behavior against source behavior",
+        "record human or verifier review before source behavior equivalence promotion"
+      ],
+      "noGoClaims": [
+        "Do not claim source behavior equivalence until read-only source checks are run and attached.",
+        "Do not claim Unity behavior parity from this source-equivalence pack alone.",
+        "Do not claim physical phone acceptance from this source-equivalence pack.",
+        "Do not claim full parity until source, Unity, browser, workboard, telemetry, and phone gates are all proven."
+      ]
+    }
+  ],
+  "safety": {
+    "readOnlyCommandsOnly": true,
+    "credentialAccessRequired": false,
+    "authorizationHeadersSent": 0,
+    "liveServiceCalls": false,
+    "datasetWrites": false,
+    "repoMutation": false,
+    "serviceStart": false,
+    "prefabWrites": false,
+    "persistentSceneWrites": false,
+    "sourceBehaviorEquivalenceClaimed": false,
+    "physicalPhoneAcceptanceClaimed": false,
+    "fullParityClaimed": false,
+    "rawSecretsStored": false
+  }
+}

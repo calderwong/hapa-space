@@ -105,6 +105,13 @@ namespace HapaBlackHorizon.Runtime
         public int targetClasses;
         public int secrets;
         public int liveCalls;
+        public int specified;
+        public int runtimeShips;
+        public int prototypeShips;
+        public int walkable;
+        public int unityRuntime;
+        public int unityPending;
+        public int fullParity;
     }
 
     [Serializable]

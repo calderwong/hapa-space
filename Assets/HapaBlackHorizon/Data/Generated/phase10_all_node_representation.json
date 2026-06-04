@@ -1,0 +1,5758 @@
+{
+  "schemaVersion": "hapa.black_horizon.phase10_all_node_representation.v0.1",
+  "contractId": "black-horizon-phase10-all-node-representation-v1",
+  "generatedAt": "2026-06-03T23:25:10.657Z",
+  "phase": "Phase 10",
+  "taskId": "phase10-all-node-representation-contract",
+  "truthStatus": "verified_phase5_source_inventory_projection",
+  "sourceInventory": {
+    "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase5_fleet_scale_source_inventory.json",
+    "sha256": "a1c8764fbe2b7f2feeb44db68201b1094a8f041d8e00ee53762b6cf1b777e1f7",
+    "inventoryId": "black-horizon-phase5-fleet-scale-source-inventory",
+    "inventoryHash": "3e09e2652d6aceb2",
+    "summary": {
+      "inventoryNodeCount": 52,
+      "nodeMapNodeCount": 29,
+      "questKeeperBoardCount": 52,
+      "questKeeperUpToProtocolCount": 52,
+      "localPathExistsCount": 52,
+      "missingPathCount": 0,
+      "manifestCount": 1,
+      "packageCount": 20,
+      "readmeCount": 43,
+      "roadmapHintCount": 190,
+      "currentCoreFleetCount": 10,
+      "candidatePoolCount": 42,
+      "nextCandidateCount": 12,
+      "futurePoolPreviewCount": 24,
+      "sourceRoadmapTaskLinked": true,
+      "stackParityTaskLinked": true,
+      "coreFleetUnchanged": true,
+      "blockingFailureCount": 0,
+      "boardEventCount": 1021,
+      "boardColumns": {
+        "backlog": 5,
+        "blocked": 1,
+        "done": 83,
+        "review": 34
+      },
+      "truthLabelCounts": {
+        "generated_ship_mapping": 52,
+        "inferred_roadmap_hints": 42,
+        "verified_local_files": 52,
+        "verified_node_map": 29,
+        "verified_quest_keeper_board": 52
+      }
+    }
+  },
+  "currentFleetManifest": {
+    "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/fleet_manifest.json",
+    "sha256": "5b662bbf4e34afe2a388942fc80b2a5227941de520b1eaf299803d362e541c23",
+    "nodeCount": 10,
+    "note": "Read-only anchor only. Phase 10 does not replace the active fleet manifest."
+  },
+  "summary": {
+    "nodeCount": 52,
+    "coreFleetCount": 10,
+    "nonCoreCount": 42,
+    "questKeeperBoardCount": 52,
+    "rankedNextCandidateCount": 12,
+    "squadronCount": 8,
+    "representationStatusCounts": {
+      "core_fleet_ship": 10,
+      "prototype_candidate": 1,
+      "source_core_candidate": 12,
+      "node_map_candidate": 10,
+      "discovered_local_candidate": 19
+    },
+    "cardStateCounts": {
+      "built": 10,
+      "manifested-prototype": 1,
+      "core-candidate": 12,
+      "prototype": 10,
+      "discovered": 19
+    },
+    "nodeTypeCounts": {
+      "Operator App": 6,
+      "Agent Dispatch": 5,
+      "Card / Index Forge": 6,
+      "Coordination / Logistics": 9,
+      "Media Factory": 11,
+      "Game / Spatial Runtime": 3,
+      "Utility / Discovered Node": 8,
+      "Archive / Lore": 4
+    },
+    "boardPressureBands": {
+      "medium": 50,
+      "high": 1,
+      "low": 1
+    }
+  },
+  "sourceAnchors": [
+    {
+      "label": "Phase 5 fleet scale source inventory",
+      "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase5_fleet_scale_source_inventory.json",
+      "truthLane": "verified_local_source_inventory"
+    },
+    {
+      "label": "Current Black Horizon fleet manifest",
+      "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/fleet_manifest.json",
+      "truthLane": "active_core_fleet_manifest_read_only"
+    },
+    {
+      "label": "Hapa node map",
+      "path": "/Users/calderwong/Desktop/hapa/docs/NODE_MAP.md",
+      "truthLane": "verified_node_map"
+    },
+    {
+      "label": "Quest Keeper board audit",
+      "path": "/Users/calderwong/Desktop/hapa-quest-keeper/artifacts/audit/hapa-node-kanban-audit.json",
+      "truthLane": "verified_quest_keeper_board_audit"
+    }
+  ],
+  "coreFleetIds": [
+    "hapa-anvil-node",
+    "hapa-chat-app",
+    "hapa-dev-proto",
+    "hapa-janus-world-node",
+    "hapa-keys-node",
+    "hapa-lance-node",
+    "hapa-mlx-station",
+    "hapa-open-tasks-node",
+    "hapa-telemetry-node",
+    "hapa-worldbuilding-wiki"
+  ],
+  "rankedNextCandidateIds": [
+    "hapa-space",
+    "hapa",
+    "qwen-creative-writer-agent",
+    "hapa-wiki-growth-agent",
+    "hapa-wiki-viewer",
+    "overwatch",
+    "hapa-overwatch-kanban",
+    "hapa-agent-registry-node",
+    "hapa-quest-keeper",
+    "hapa-cultivation-suite",
+    "hapa-living-comic",
+    "hapa-spec-scaffold"
+  ],
+  "squadrons": [
+    {
+      "id": "media-factory",
+      "name": "Media Factory",
+      "nodeType": "Media Factory",
+      "nodeCount": 11,
+      "nodeIds": [
+        "hapa-mlx-station",
+        "cymatica",
+        "hapa-avatar-node",
+        "hapa-llada-node",
+        "hapa-trellis",
+        "hapa-video",
+        "hapa-luminastem-station",
+        "hapa-avatar-skill-cms",
+        "hapa-avatars-pose-references",
+        "hapa-avatar-dashboard",
+        "hapa-media-snapshot-12-25-2025"
+      ],
+      "shipClasses": [
+        "Media Fabricator Carrier"
+      ]
+    },
+    {
+      "id": "coordination-logistics",
+      "name": "Coordination / Logistics",
+      "nodeType": "Coordination / Logistics",
+      "nodeCount": 9,
+      "nodeIds": [
+        "hapa-worldbuilding-wiki",
+        "hapa-open-tasks-node",
+        "hapa",
+        "qwen-creative-writer-agent",
+        "hapa-wiki-growth-agent",
+        "hapa-wiki-viewer",
+        "overwatch",
+        "hapa-overwatch-kanban",
+        "hapa-quest-keeper"
+      ],
+      "shipClasses": [
+        "Quest Relay Carrier"
+      ]
+    },
+    {
+      "id": "utility-discovered-node",
+      "name": "Utility / Discovered Node",
+      "nodeType": "Utility / Discovered Node",
+      "nodeCount": 8,
+      "nodeIds": [
+        "hapa-drama",
+        "hapa-lito",
+        "hapa-dash",
+        "hapa-ac",
+        "hapa-artifacts",
+        "hapa-cu",
+        "hapa-engines",
+        "hapa-production-runs"
+      ],
+      "shipClasses": [
+        "Utility Scout"
+      ]
+    },
+    {
+      "id": "card-index-forge",
+      "name": "Card / Index Forge",
+      "nodeType": "Card / Index Forge",
+      "nodeCount": 6,
+      "nodeIds": [
+        "hapa-anvil-node",
+        "hapa-lance-node",
+        "hapa-janus-world-node",
+        "hapa-cultivation-suite",
+        "hapa-spec-scaffold",
+        "consul-node-proto"
+      ],
+      "shipClasses": [
+        "Card Foundry Cruiser"
+      ]
+    },
+    {
+      "id": "operator-app",
+      "name": "Operator App",
+      "nodeType": "Operator App",
+      "nodeCount": 6,
+      "nodeIds": [
+        "hapa-dev-proto",
+        "hapa-chat-app",
+        "hapa-living-comic",
+        "hapa-skills-app",
+        "hapa-proto-dev-alpha-oh-hi-m",
+        "hapa-sprite-development"
+      ],
+      "shipClasses": [
+        "Command App Cruiser"
+      ]
+    },
+    {
+      "id": "agent-dispatch",
+      "name": "Agent Dispatch",
+      "nodeType": "Agent Dispatch",
+      "nodeCount": 5,
+      "nodeIds": [
+        "hapa-telemetry-node",
+        "hapa-keys-node",
+        "hapa-agent-registry-node",
+        "hapa-song-registry",
+        "hapa-crypto-node"
+      ],
+      "shipClasses": [
+        "Agent Registry Tender"
+      ]
+    },
+    {
+      "id": "archive-lore",
+      "name": "Archive / Lore",
+      "nodeType": "Archive / Lore",
+      "nodeCount": 4,
+      "nodeIds": [
+        "hapa-lore-node",
+        "hapa-og",
+        "help-fund-hapa-capsule",
+        "hapa-lore-intro-video"
+      ],
+      "shipClasses": [
+        "Canon Archive Frigate"
+      ]
+    },
+    {
+      "id": "game-spatial-runtime",
+      "name": "Game / Spatial Runtime",
+      "nodeType": "Game / Spatial Runtime",
+      "nodeCount": 3,
+      "nodeIds": [
+        "hapa-space",
+        "hapa-spaceship-desktop-hijack",
+        "hapa-opportunity-node"
+      ],
+      "shipClasses": [
+        "Scene Carrier"
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "hapa-dev-proto",
+      "displayName": "hapa-dev-proto",
+      "role": "Main Hapa AG app",
+      "meaning": "Operator UI, card library, chat/workspace flows, SQLite projections, Hypercore/P2P experiments.",
+      "section": "Primary app and work surfaces",
+      "status": "Core",
+      "representationStatus": "core_fleet_ship",
+      "representationLabel": "Core Fleet Ship",
+      "cardState": "built",
+      "truthLabels": [
+        "verified_node_map",
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "node-map",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/hapa-dev-proto",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-dev-proto",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-dev-proto",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.789Z",
+        "verifiedDocCount": 10,
+        "openDocs": [
+          "AGENTS.md missing",
+          "Hapa manifest missing"
+        ]
+      },
+      "repo": {
+        "isGitRepo": true,
+        "branch": "master",
+        "commit": "a120150d8af4",
+        "dirtyCount": 1189,
+        "dirtySample": [
+          "M .gitignore",
+          " M README.md",
+          " D dist-renderer/assets/Card3DViewer-DeVyMbfq.js",
+          " D dist-renderer/assets/MonitoringLabel-4addcddf-Dnw37fYf.js"
+        ],
+        "hasReadme": true,
+        "hasAgents": false,
+        "hasManifest": false,
+        "hasPackage": true,
+        "packageName": "hapa-ag",
+        "scriptCount": 14,
+        "roadmapHintCount": 8
+      },
+      "boardPressure": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 22,
+        "pressure": 11,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Command App Cruiser",
+        "nodeType": "Operator App",
+        "palette": "cyan-white",
+        "accentColors": [
+          "#6bd9ff",
+          "#f1d36d"
+        ],
+        "rooms": [
+          "Operator Bridge",
+          "Workspace",
+          "Panel Bay",
+          "Comms"
+        ],
+        "rarity": "Mythic",
+        "stats": {
+          "mass": 10,
+          "energy": 10,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 6,
+          "dutyPressure": 6,
+          "complexity": 10
+        },
+        "candidateScore": 90,
+        "cardIntent": "Draft a Hapa ship card for hapa-dev-proto as a Command App Cruiser with cyan-white Hapa/Astros accents."
+      },
+      "rankedCandidate": false,
+      "formation": {
+        "squadronId": "operator-app",
+        "squadronName": "Operator App",
+        "ring": "core",
+        "slot": 0,
+        "angle": 1.3008,
+        "radius": 25,
+        "x": 6.668,
+        "y": 1.4,
+        "z": 24.094,
+        "scale": 1.35
+      }
+    },
+    {
+      "id": "hapa-telemetry-node",
+      "displayName": "hapa-telemetry-node",
+      "role": "Telemetry/discovery",
+      "meaning": "Health, metrics, launcher system, node registry, and service discovery.",
+      "section": "Reliability, coordination, identity, and trust",
+      "status": "Core",
+      "representationStatus": "core_fleet_ship",
+      "representationLabel": "Core Fleet Ship",
+      "cardState": "built",
+      "truthLabels": [
+        "verified_node_map",
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "node-map",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/hapa-telemetry-node",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-telemetry-node",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-telemetry-node",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.820Z",
+        "verifiedDocCount": 6,
+        "openDocs": [
+          "Hapa manifest missing"
+        ]
+      },
+      "repo": {
+        "isGitRepo": true,
+        "branch": "main",
+        "commit": "c1e91229dada",
+        "dirtyCount": 2,
+        "dirtySample": [
+          "M .gitignore",
+          "?? SECURITY.md"
+        ],
+        "hasReadme": true,
+        "hasAgents": true,
+        "hasManifest": false,
+        "hasPackage": false,
+        "packageName": null,
+        "scriptCount": 0,
+        "roadmapHintCount": 4
+      },
+      "boardPressure": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 22,
+        "pressure": 11,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Agent Registry Tender",
+        "nodeType": "Agent Dispatch",
+        "palette": "cyan-green",
+        "accentColors": [
+          "#36e1ff",
+          "#54f6a5"
+        ],
+        "rooms": [
+          "Crew Registry",
+          "Dispatch Bay",
+          "Protocol Console",
+          "Recruitment"
+        ],
+        "rarity": "Mythic",
+        "stats": {
+          "mass": 10,
+          "energy": 10,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 7,
+          "dutyPressure": 6,
+          "complexity": 10
+        },
+        "candidateScore": 90,
+        "cardIntent": "Draft a Hapa ship card for hapa-telemetry-node as a Agent Registry Tender with cyan-green Hapa/Astros accents."
+      },
+      "rankedCandidate": false,
+      "formation": {
+        "squadronId": "agent-dispatch",
+        "squadronName": "Agent Dispatch",
+        "ring": "core",
+        "slot": 0,
+        "angle": 2.1312,
+        "radius": 25,
+        "x": -13.288,
+        "y": 1.4,
+        "z": 21.176,
+        "scale": 1.35
+      }
+    },
+    {
+      "id": "hapa-anvil-node",
+      "displayName": "hapa-anvil-node",
+      "role": "Card forge/evaluator",
+      "meaning": "Standardizes, evaluates, and forges Hapa cards and artifact vault outputs.",
+      "section": "Cards, indexes, protocol, and world state",
+      "status": "Core",
+      "representationStatus": "core_fleet_ship",
+      "representationLabel": "Core Fleet Ship",
+      "cardState": "built",
+      "truthLabels": [
+        "verified_node_map",
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "node-map",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/hapa-anvil-node",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-anvil-node",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-anvil-node",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.771Z",
+        "verifiedDocCount": 6,
+        "openDocs": [
+          "AGENTS.md missing",
+          "Hapa manifest missing"
+        ]
+      },
+      "repo": {
+        "isGitRepo": true,
+        "branch": "main",
+        "commit": "c5c02ce530e8",
+        "dirtyCount": 2,
+        "dirtySample": [
+          "M .gitignore",
+          "?? SECURITY.md"
+        ],
+        "hasReadme": true,
+        "hasAgents": false,
+        "hasManifest": false,
+        "hasPackage": false,
+        "packageName": null,
+        "scriptCount": 0,
+        "roadmapHintCount": 6
+      },
+      "boardPressure": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 22,
+        "pressure": 11,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Card Foundry Cruiser",
+        "nodeType": "Card / Index Forge",
+        "palette": "gold-cyan",
+        "accentColors": [
+          "#f4d46b",
+          "#40d8ff"
+        ],
+        "rooms": [
+          "Card Forge",
+          "Index Core",
+          "Evaluation Lab",
+          "Vault"
+        ],
+        "rarity": "Mythic",
+        "stats": {
+          "mass": 10,
+          "energy": 10,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 6,
+          "dutyPressure": 6,
+          "complexity": 10
+        },
+        "candidateScore": 86,
+        "cardIntent": "Draft a Hapa ship card for hapa-anvil-node as a Card Foundry Cruiser with gold-cyan Hapa/Astros accents."
+      },
+      "rankedCandidate": false,
+      "formation": {
+        "squadronId": "card-index-forge",
+        "squadronName": "Card / Index Forge",
+        "ring": "core",
+        "slot": 0,
+        "angle": 0.5154,
+        "radius": 25,
+        "x": 21.752,
+        "y": 1.4,
+        "z": 12.322,
+        "scale": 1.35
+      }
+    },
+    {
+      "id": "hapa-lance-node",
+      "displayName": "hapa-lance-node",
+      "role": "Index/projection",
+      "meaning": "Cards, wiki chunks, embeddings, multimodal records, and retrieval datasets.",
+      "section": "Cards, indexes, protocol, and world state",
+      "status": "Core",
+      "representationStatus": "core_fleet_ship",
+      "representationLabel": "Core Fleet Ship",
+      "cardState": "built",
+      "truthLabels": [
+        "verified_node_map",
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "node-map",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/hapa-lance-node",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-lance-node",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-lance-node",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.796Z",
+        "verifiedDocCount": 4,
+        "openDocs": [
+          "AGENTS.md missing",
+          "Hapa manifest missing"
+        ]
+      },
+      "repo": {
+        "isGitRepo": true,
+        "branch": "main",
+        "commit": "7841be15e2ea",
+        "dirtyCount": 0,
+        "dirtySample": [],
+        "hasReadme": true,
+        "hasAgents": false,
+        "hasManifest": false,
+        "hasPackage": false,
+        "packageName": null,
+        "scriptCount": 0,
+        "roadmapHintCount": 4
+      },
+      "boardPressure": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 22,
+        "pressure": 11,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Card Foundry Cruiser",
+        "nodeType": "Card / Index Forge",
+        "palette": "gold-cyan",
+        "accentColors": [
+          "#f4d46b",
+          "#40d8ff"
+        ],
+        "rooms": [
+          "Card Forge",
+          "Index Core",
+          "Evaluation Lab",
+          "Vault"
+        ],
+        "rarity": "Mythic",
+        "stats": {
+          "mass": 10,
+          "energy": 10,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 6,
+          "dutyPressure": 6,
+          "complexity": 10
+        },
+        "candidateScore": 86,
+        "cardIntent": "Draft a Hapa ship card for hapa-lance-node as a Card Foundry Cruiser with gold-cyan Hapa/Astros accents."
+      },
+      "rankedCandidate": false,
+      "formation": {
+        "squadronId": "card-index-forge",
+        "squadronName": "Card / Index Forge",
+        "ring": "core",
+        "slot": 1,
+        "angle": 0.6234,
+        "radius": 25,
+        "x": 20.297,
+        "y": 1.4,
+        "z": 14.595,
+        "scale": 1.35
+      }
+    },
+    {
+      "id": "hapa-worldbuilding-wiki",
+      "displayName": "Hapa Worldbuilding Wiki",
+      "role": "Canon/wiki vault",
+      "meaning": "Markdown graph for canon, systems, cards, names, raw sources, and development synthesis.",
+      "section": "Front door and operations",
+      "status": "Core",
+      "representationStatus": "core_fleet_ship",
+      "representationLabel": "Core Fleet Ship",
+      "cardState": "built",
+      "truthLabels": [
+        "verified_node_map",
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "node-map",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-worldbuilding-wiki",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-worldbuilding-wiki",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.834Z",
+        "verifiedDocCount": 10,
+        "openDocs": [
+          "AGENTS.md missing",
+          "Hapa manifest missing",
+          "No visible test/smoke command"
+        ]
+      },
+      "repo": {
+        "isGitRepo": true,
+        "branch": "main",
+        "commit": "795f1878b11b",
+        "dirtyCount": 77,
+        "dirtySample": [
+          "M .gitignore",
+          " M CAMPFIRE.md",
+          " M \"Nodes/Existing/Hapa Worldbuilding Wiki.md\"",
+          " M Nodes/Index.md"
+        ],
+        "hasReadme": true,
+        "hasAgents": false,
+        "hasManifest": false,
+        "hasPackage": false,
+        "packageName": null,
+        "scriptCount": 0,
+        "roadmapHintCount": 8
+      },
+      "boardPressure": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 22,
+        "pressure": 11,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Quest Relay Carrier",
+        "nodeType": "Coordination / Logistics",
+        "palette": "amber-cyan",
+        "accentColors": [
+          "#6bd9ff",
+          "#f1d36d"
+        ],
+        "rooms": [
+          "Bridge",
+          "Dispatch",
+          "Review Gate",
+          "Comms"
+        ],
+        "rarity": "Mythic",
+        "stats": {
+          "mass": 10,
+          "energy": 10,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 6,
+          "dutyPressure": 6,
+          "complexity": 10
+        },
+        "candidateScore": 86,
+        "cardIntent": "Draft a Hapa ship card for Hapa Worldbuilding Wiki as a Quest Relay Carrier with amber-cyan Hapa/Astros accents."
+      },
+      "rankedCandidate": false,
+      "formation": {
+        "squadronId": "coordination-logistics",
+        "squadronName": "Coordination / Logistics",
+        "ring": "core",
+        "slot": 0,
+        "angle": -1.0996,
+        "radius": 25,
+        "x": 11.35,
+        "y": 1.4,
+        "z": -22.275,
+        "scale": 1.35
+      }
+    },
+    {
+      "id": "hapa-open-tasks-node",
+      "displayName": "hapa-open-tasks-node",
+      "role": "Task/Kanban node",
+      "meaning": "Cross-agent and human operational task tracking.",
+      "section": "Reliability, coordination, identity, and trust",
+      "status": "Core",
+      "representationStatus": "core_fleet_ship",
+      "representationLabel": "Core Fleet Ship",
+      "cardState": "built",
+      "truthLabels": [
+        "verified_node_map",
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "node-map",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/hapa-open-tasks-node",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-open-tasks-node",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-open-tasks-node",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.809Z",
+        "verifiedDocCount": 4,
+        "openDocs": [
+          "AGENTS.md missing",
+          "Hapa manifest missing"
+        ]
+      },
+      "repo": {
+        "isGitRepo": true,
+        "branch": "main",
+        "commit": "abba2815026a",
+        "dirtyCount": 2,
+        "dirtySample": [
+          "M .gitignore",
+          "?? SECURITY.md"
+        ],
+        "hasReadme": true,
+        "hasAgents": false,
+        "hasManifest": false,
+        "hasPackage": true,
+        "packageName": "hapa-open-tasks-node",
+        "scriptCount": 2,
+        "roadmapHintCount": 2
+      },
+      "boardPressure": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 22,
+        "pressure": 11,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Quest Relay Carrier",
+        "nodeType": "Coordination / Logistics",
+        "palette": "amber-cyan",
+        "accentColors": [
+          "#6bd9ff",
+          "#f1d36d"
+        ],
+        "rooms": [
+          "Bridge",
+          "Dispatch",
+          "Review Gate",
+          "Comms"
+        ],
+        "rarity": "Mythic",
+        "stats": {
+          "mass": 10,
+          "energy": 10,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 6,
+          "dutyPressure": 4,
+          "complexity": 10
+        },
+        "candidateScore": 84,
+        "cardIntent": "Draft a Hapa ship card for hapa-open-tasks-node as a Quest Relay Carrier with amber-cyan Hapa/Astros accents."
+      },
+      "rankedCandidate": false,
+      "formation": {
+        "squadronId": "coordination-logistics",
+        "squadronName": "Coordination / Logistics",
+        "ring": "core",
+        "slot": 1,
+        "angle": -1.021,
+        "radius": 25,
+        "x": 13.062,
+        "y": 1.4,
+        "z": -21.316,
+        "scale": 1.35
+      }
+    },
+    {
+      "id": "hapa-chat-app",
+      "displayName": "hapa-chat-app",
+      "role": "Chat/workroom",
+      "meaning": "Rooms, participants, assets, agent visits, worker jobs, and conversation inspection.",
+      "section": "Primary app and work surfaces",
+      "status": "Core/prototype",
+      "representationStatus": "core_fleet_ship",
+      "representationLabel": "Core Fleet Ship",
+      "cardState": "built",
+      "truthLabels": [
+        "verified_node_map",
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "node-map",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/hapa-chat-app",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-chat-app",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-chat-app",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.774Z",
+        "verifiedDocCount": 4,
+        "openDocs": [
+          "AGENTS.md missing",
+          "Hapa manifest missing"
+        ]
+      },
+      "repo": {
+        "isGitRepo": true,
+        "branch": "main",
+        "commit": "cf25c65a0adb",
+        "dirtyCount": 2,
+        "dirtySample": [
+          "M .gitignore",
+          "?? SECURITY.md"
+        ],
+        "hasReadme": true,
+        "hasAgents": false,
+        "hasManifest": false,
+        "hasPackage": true,
+        "packageName": "hapa-chat-app",
+        "scriptCount": 4,
+        "roadmapHintCount": 1
+      },
+      "boardPressure": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 22,
+        "pressure": 11,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Command App Cruiser",
+        "nodeType": "Operator App",
+        "palette": "cyan-white",
+        "accentColors": [
+          "#6bd9ff",
+          "#f1d36d"
+        ],
+        "rooms": [
+          "Operator Bridge",
+          "Workspace",
+          "Panel Bay",
+          "Comms"
+        ],
+        "rarity": "Mythic",
+        "stats": {
+          "mass": 10,
+          "energy": 10,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 6,
+          "dutyPressure": 3,
+          "complexity": 10
+        },
+        "candidateScore": 81,
+        "cardIntent": "Draft a Hapa ship card for hapa-chat-app as a Command App Cruiser with cyan-white Hapa/Astros accents."
+      },
+      "rankedCandidate": false,
+      "formation": {
+        "squadronId": "operator-app",
+        "squadronName": "Operator App",
+        "ring": "core",
+        "slot": 1,
+        "angle": 1.4088,
+        "radius": 25,
+        "x": 4.032,
+        "y": 1.4,
+        "z": 24.673,
+        "scale": 1.35
+      }
+    },
+    {
+      "id": "hapa-janus-world-node",
+      "displayName": "hapa-janus-world-node",
+      "role": "World truth kernel",
+      "meaning": "Append-only world events, derived state snapshots, command ingestion.",
+      "section": "Cards, indexes, protocol, and world state",
+      "status": "Core/prototype",
+      "representationStatus": "core_fleet_ship",
+      "representationLabel": "Core Fleet Ship",
+      "cardState": "built",
+      "truthLabels": [
+        "verified_node_map",
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "node-map",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/hapa-janus-world-node",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-janus-world-node",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-janus-world-node",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.792Z",
+        "verifiedDocCount": 4,
+        "openDocs": [
+          "AGENTS.md missing",
+          "Hapa manifest missing"
+        ]
+      },
+      "repo": {
+        "isGitRepo": true,
+        "branch": "main",
+        "commit": "5332a50cf863",
+        "dirtyCount": 2,
+        "dirtySample": [
+          "M .gitignore",
+          "?? SECURITY.md"
+        ],
+        "hasReadme": true,
+        "hasAgents": false,
+        "hasManifest": false,
+        "hasPackage": false,
+        "packageName": null,
+        "scriptCount": 0,
+        "roadmapHintCount": 1
+      },
+      "boardPressure": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 22,
+        "pressure": 11,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Card Foundry Cruiser",
+        "nodeType": "Card / Index Forge",
+        "palette": "gold-cyan",
+        "accentColors": [
+          "#f4d46b",
+          "#40d8ff"
+        ],
+        "rooms": [
+          "Card Forge",
+          "Index Core",
+          "Evaluation Lab",
+          "Vault"
+        ],
+        "rarity": "Mythic",
+        "stats": {
+          "mass": 10,
+          "energy": 10,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 6,
+          "dutyPressure": 3,
+          "complexity": 10
+        },
+        "candidateScore": 77,
+        "cardIntent": "Draft a Hapa ship card for hapa-janus-world-node as a Card Foundry Cruiser with gold-cyan Hapa/Astros accents."
+      },
+      "rankedCandidate": false,
+      "formation": {
+        "squadronId": "card-index-forge",
+        "squadronName": "Card / Index Forge",
+        "ring": "core",
+        "slot": 2,
+        "angle": 0.7314,
+        "radius": 25,
+        "x": 18.606,
+        "y": 1.4,
+        "z": 16.698,
+        "scale": 1.35
+      }
+    },
+    {
+      "id": "hapa-keys-node",
+      "displayName": "hapa-keys-node",
+      "role": "Key vault",
+      "meaning": "Local secrets and provider/node keys in one loopback-first service.",
+      "section": "Reliability, coordination, identity, and trust",
+      "status": "Core",
+      "representationStatus": "core_fleet_ship",
+      "representationLabel": "Core Fleet Ship",
+      "cardState": "built",
+      "truthLabels": [
+        "verified_node_map",
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "node-map",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/hapa-keys-node",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-keys-node",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-keys-node",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.794Z",
+        "verifiedDocCount": 4,
+        "openDocs": [
+          "AGENTS.md missing",
+          "Hapa manifest missing",
+          "No visible test/smoke command"
+        ]
+      },
+      "repo": {
+        "isGitRepo": true,
+        "branch": "main",
+        "commit": "edc27a722d06",
+        "dirtyCount": 2,
+        "dirtySample": [
+          "M .gitignore",
+          "?? SECURITY.md"
+        ],
+        "hasReadme": true,
+        "hasAgents": false,
+        "hasManifest": false,
+        "hasPackage": false,
+        "packageName": null,
+        "scriptCount": 0,
+        "roadmapHintCount": 1
+      },
+      "boardPressure": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 22,
+        "pressure": 11,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Agent Registry Tender",
+        "nodeType": "Agent Dispatch",
+        "palette": "cyan-green",
+        "accentColors": [
+          "#36e1ff",
+          "#54f6a5"
+        ],
+        "rooms": [
+          "Crew Registry",
+          "Dispatch Bay",
+          "Protocol Console",
+          "Recruitment"
+        ],
+        "rarity": "Mythic",
+        "stats": {
+          "mass": 10,
+          "energy": 10,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 6,
+          "dutyPressure": 3,
+          "complexity": 10
+        },
+        "candidateScore": 77,
+        "cardIntent": "Draft a Hapa ship card for hapa-keys-node as a Agent Registry Tender with cyan-green Hapa/Astros accents."
+      },
+      "rankedCandidate": false,
+      "formation": {
+        "squadronId": "agent-dispatch",
+        "squadronName": "Agent Dispatch",
+        "ring": "core",
+        "slot": 1,
+        "angle": 2.2437,
+        "radius": 25,
+        "x": -15.581,
+        "y": 1.4,
+        "z": 19.55,
+        "scale": 1.35
+      }
+    },
+    {
+      "id": "hapa-mlx-station",
+      "displayName": "hapa-mlx-station",
+      "role": "Media generation station",
+      "meaning": "Apple Silicon media node and authenticated hub for local generation jobs.",
+      "section": "AI, generation, music, and media",
+      "status": "Core",
+      "representationStatus": "core_fleet_ship",
+      "representationLabel": "Core Fleet Ship",
+      "cardState": "built",
+      "truthLabels": [
+        "verified_node_map",
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "node-map",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/hapa-mlx-station",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-mlx-station",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-mlx-station",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.806Z",
+        "verifiedDocCount": 4,
+        "openDocs": [
+          "AGENTS.md missing",
+          "Hapa manifest missing"
+        ]
+      },
+      "repo": {
+        "isGitRepo": true,
+        "branch": "main",
+        "commit": "0d0bc85d1882",
+        "dirtyCount": 27,
+        "dirtySample": [
+          "M .gitignore",
+          " M hapa_media_node/app.py",
+          " M hapa_media_node/cli.py",
+          " M hapa_media_node/config.py"
+        ],
+        "hasReadme": true,
+        "hasAgents": false,
+        "hasManifest": false,
+        "hasPackage": false,
+        "packageName": null,
+        "scriptCount": 0,
+        "roadmapHintCount": 1
+      },
+      "boardPressure": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 22,
+        "pressure": 11,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Media Fabricator Carrier",
+        "nodeType": "Media Factory",
+        "palette": "magenta-cyan",
+        "accentColors": [
+          "#e849d5",
+          "#41d9ff"
+        ],
+        "rooms": [
+          "Render Deck",
+          "Avatar Bay",
+          "Review Theater",
+          "Cargo Bay"
+        ],
+        "rarity": "Mythic",
+        "stats": {
+          "mass": 10,
+          "energy": 10,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 6,
+          "dutyPressure": 3,
+          "complexity": 10
+        },
+        "candidateScore": 77,
+        "cardIntent": "Draft a Hapa ship card for hapa-mlx-station as a Media Fabricator Carrier with magenta-cyan Hapa/Astros accents."
+      },
+      "rankedCandidate": false,
+      "formation": {
+        "squadronId": "media-factory",
+        "squadronName": "Media Factory",
+        "ring": "core",
+        "slot": 0,
+        "angle": -1.885,
+        "radius": 25,
+        "x": -7.725,
+        "y": 1.4,
+        "z": -23.776,
+        "scale": 1.35
+      }
+    },
+    {
+      "id": "hapa-space",
+      "displayName": "hapa-space",
+      "role": "Unity Hapa Black Horizon game surface",
+      "meaning": "Unity node-space/game prototype that consumes Hapa board and repo-to-ship data.",
+      "section": "Discovered local Hapa directories",
+      "status": "Prototype",
+      "representationStatus": "prototype_candidate",
+      "representationLabel": "Prototype Candidate",
+      "cardState": "manifested-prototype",
+      "truthLabels": [
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "quest-extra",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/hapa-space",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-black-horizon-mvp",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-black-horizon-mvp",
+        "coverage": "up_to_protocol",
+        "lastEventType": "task_comment",
+        "lastEventTs": "2026-05-31T19:59:22.184Z",
+        "verifiedDocCount": 0,
+        "openDocs": []
+      },
+      "repo": {
+        "isGitRepo": true,
+        "branch": "main",
+        "commit": "8e2abfe39cec",
+        "dirtyCount": 22,
+        "dirtySample": [
+          "M Assets/Settings/Mobile_RPAsset.asset",
+          " M Assets/Settings/PC_RPAsset.asset",
+          " M Packages/manifest.json",
+          " M Packages/packages-lock.json"
+        ],
+        "hasReadme": true,
+        "hasAgents": true,
+        "hasManifest": true,
+        "hasPackage": false,
+        "packageName": null,
+        "scriptCount": 0,
+        "roadmapHintCount": 8
+      },
+      "boardPressure": {
+        "total": 123,
+        "active": 40,
+        "backlog": 10,
+        "ready": 0,
+        "inProgress": 1,
+        "review": 28,
+        "blocked": 1,
+        "done": 83,
+        "progress": 67,
+        "pressure": 99,
+        "band": "high"
+      },
+      "shipPrototype": {
+        "shipClass": "Scene Carrier",
+        "nodeType": "Game / Spatial Runtime",
+        "palette": "cyan-violet",
+        "accentColors": [
+          "#40d8ff",
+          "#b45cff"
+        ],
+        "rooms": [
+          "Hangar",
+          "Bridge",
+          "Interior Lab",
+          "Capture Bay"
+        ],
+        "rarity": "Legendary",
+        "stats": {
+          "mass": 10,
+          "energy": 10,
+          "armor": 7,
+          "sensors": 7,
+          "crewCapacity": 7,
+          "dutyPressure": 10,
+          "complexity": 10
+        },
+        "candidateScore": 100,
+        "cardIntent": "Draft a Hapa ship card for hapa-space as a Scene Carrier with cyan-violet Hapa/Astros accents."
+      },
+      "rankedCandidate": true,
+      "formation": {
+        "squadronId": "game-spatial-runtime",
+        "squadronName": "Game / Spatial Runtime",
+        "ring": "candidate",
+        "slot": 0,
+        "angle": 3.792,
+        "radius": 39,
+        "x": -31.038,
+        "y": 0.8,
+        "z": -23.615,
+        "scale": 1.05
+      }
+    },
+    {
+      "id": "hapa",
+      "displayName": "hapa",
+      "role": "Master onboarding repo",
+      "meaning": "Introduces Hapa, links the node graph, and points readers into the wiki.",
+      "section": "Front door and operations",
+      "status": "Core",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Source Core Candidate",
+      "cardState": "core-candidate",
+      "truthLabels": [
+        "verified_node_map",
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "node-map",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/hapa",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.763Z",
+        "verifiedDocCount": 10,
+        "openDocs": [
+          "Hapa manifest missing"
+        ]
+      },
+      "repo": {
+        "isGitRepo": true,
+        "branch": "main",
+        "commit": "fb93bc3e3bca",
+        "dirtyCount": 28,
+        "dirtySample": [
+          "M README.md",
+          " M docs/OPERATING_MODEL.md",
+          " M docs/PROCESS_FLOW_CARDS.md",
+          " M site/astros-hapa.css"
+        ],
+        "hasReadme": true,
+        "hasAgents": true,
+        "hasManifest": false,
+        "hasPackage": true,
+        "packageName": "hapa-node-space",
+        "scriptCount": 8,
+        "roadmapHintCount": 8
+      },
+      "boardPressure": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 22,
+        "pressure": 11,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Quest Relay Carrier",
+        "nodeType": "Coordination / Logistics",
+        "palette": "amber-cyan",
+        "accentColors": [
+          "#6bd9ff",
+          "#f1d36d"
+        ],
+        "rooms": [
+          "Bridge",
+          "Dispatch",
+          "Review Gate",
+          "Comms"
+        ],
+        "rarity": "Legendary",
+        "stats": {
+          "mass": 10,
+          "energy": 10,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 7,
+          "dutyPressure": 6,
+          "complexity": 10
+        },
+        "candidateScore": 99,
+        "cardIntent": "Draft a Hapa ship card for hapa as a Quest Relay Carrier with amber-cyan Hapa/Astros accents."
+      },
+      "rankedCandidate": true,
+      "formation": {
+        "squadronId": "coordination-logistics",
+        "squadronName": "Coordination / Logistics",
+        "ring": "candidate",
+        "slot": 2,
+        "angle": -0.9425,
+        "radius": 39,
+        "x": 22.924,
+        "y": 0.8,
+        "z": -31.552,
+        "scale": 1.05
+      }
+    },
+    {
+      "id": "qwen-creative-writer-agent",
+      "displayName": "QwenCreativeWriterAgent",
+      "role": "Local Qwen creative writing and LoRA agent",
+      "meaning": "MLX-backed writing, roleplay memory, Hapa dataset mining, and LoRA training.",
+      "section": "Quest Keeper",
+      "status": "Core/prototype",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Source Core Candidate",
+      "cardState": "core-candidate",
+      "truthLabels": [
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "quest-extra",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Documents/Codex/2026-05-27/you-are-an-expert-hapa-protocol-4",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "qwen-creative-writer-agent",
+        "boardUrl": "http://127.0.0.1:5181/?project=qwen-creative-writer-agent",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.851Z",
+        "verifiedDocCount": 10,
+        "openDocs": []
+      },
+      "repo": {
+        "isGitRepo": false,
+        "branch": null,
+        "commit": null,
+        "dirtyCount": 0,
+        "dirtySample": [],
+        "hasReadme": true,
+        "hasAgents": true,
+        "hasManifest": false,
+        "hasPackage": true,
+        "packageName": "qwen-creative-writer-agent",
+        "scriptCount": 11,
+        "roadmapHintCount": 3
+      },
+      "boardPressure": {
+        "total": 12,
+        "active": 3,
+        "backlog": 2,
+        "ready": 1,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 9,
+        "progress": 75,
+        "pressure": 4,
+        "band": "low"
+      },
+      "shipPrototype": {
+        "shipClass": "Quest Relay Carrier",
+        "nodeType": "Coordination / Logistics",
+        "palette": "amber-cyan",
+        "accentColors": [
+          "#6bd9ff",
+          "#f1d36d"
+        ],
+        "rooms": [
+          "Bridge",
+          "Dispatch",
+          "Review Gate",
+          "Comms"
+        ],
+        "rarity": "Legendary",
+        "stats": {
+          "mass": 10,
+          "energy": 10,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 5,
+          "dutyPressure": 5,
+          "complexity": 10
+        },
+        "candidateScore": 96,
+        "cardIntent": "Draft a Hapa ship card for QwenCreativeWriterAgent as a Quest Relay Carrier with amber-cyan Hapa/Astros accents."
+      },
+      "rankedCandidate": true,
+      "formation": {
+        "squadronId": "coordination-logistics",
+        "squadronName": "Coordination / Logistics",
+        "ring": "candidate",
+        "slot": 3,
+        "angle": -0.8639,
+        "radius": 39,
+        "x": 25.328,
+        "y": 0.8,
+        "z": -29.656,
+        "scale": 1.05
+      }
+    },
+    {
+      "id": "hapa-wiki-growth-agent",
+      "displayName": "hapa-wiki-growth-agent",
+      "role": "Wiki expansion agent",
+      "meaning": "Bounded passes that draft wiki articles, card drafts, media hooks, and ledger entries.",
+      "section": "Front door and operations",
+      "status": "Core",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Source Core Candidate",
+      "cardState": "core-candidate",
+      "truthLabels": [
+        "verified_node_map",
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "node-map",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/hapa-wiki-growth-agent",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-wiki-growth-agent",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-wiki-growth-agent",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.822Z",
+        "verifiedDocCount": 6,
+        "openDocs": [
+          "Hapa manifest missing",
+          "No visible test/smoke command"
+        ]
+      },
+      "repo": {
+        "isGitRepo": true,
+        "branch": "main",
+        "commit": "2669bb7dc903",
+        "dirtyCount": 9,
+        "dirtySample": [
+          "M .gitignore",
+          " M README.md",
+          " M state/ledger.jsonl",
+          " M state/processed.json"
+        ],
+        "hasReadme": true,
+        "hasAgents": true,
+        "hasManifest": false,
+        "hasPackage": false,
+        "packageName": null,
+        "scriptCount": 0,
+        "roadmapHintCount": 8
+      },
+      "boardPressure": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 22,
+        "pressure": 11,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Quest Relay Carrier",
+        "nodeType": "Coordination / Logistics",
+        "palette": "amber-cyan",
+        "accentColors": [
+          "#6bd9ff",
+          "#f1d36d"
+        ],
+        "rooms": [
+          "Bridge",
+          "Dispatch",
+          "Review Gate",
+          "Comms"
+        ],
+        "rarity": "Legendary",
+        "stats": {
+          "mass": 10,
+          "energy": 10,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 7,
+          "dutyPressure": 6,
+          "complexity": 10
+        },
+        "candidateScore": 95,
+        "cardIntent": "Draft a Hapa ship card for hapa-wiki-growth-agent as a Quest Relay Carrier with amber-cyan Hapa/Astros accents."
+      },
+      "rankedCandidate": true,
+      "formation": {
+        "squadronId": "coordination-logistics",
+        "squadronName": "Coordination / Logistics",
+        "ring": "candidate",
+        "slot": 4,
+        "angle": -0.7854,
+        "radius": 39,
+        "x": 27.577,
+        "y": 0.8,
+        "z": -27.577,
+        "scale": 1.05
+      }
+    },
+    {
+      "id": "hapa-wiki-viewer",
+      "displayName": "hapa-wiki-viewer",
+      "role": "Wiki UI",
+      "meaning": "Local browser/desktop navigation for the wiki.",
+      "section": "Front door and operations",
+      "status": "Core",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Source Core Candidate",
+      "cardState": "core-candidate",
+      "truthLabels": [
+        "verified_node_map",
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "node-map",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/hapa-wiki-viewer",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-wiki-viewer",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-wiki-viewer",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.825Z",
+        "verifiedDocCount": 4,
+        "openDocs": [
+          "AGENTS.md missing",
+          "Hapa manifest missing"
+        ]
+      },
+      "repo": {
+        "isGitRepo": true,
+        "branch": "main",
+        "commit": "60049f7970f6",
+        "dirtyCount": 11,
+        "dirtySample": [
+          "M .gitignore",
+          " M package.json",
+          " M scripts/import-dev-proto-cards.js",
+          " M scripts/youtube-library.js"
+        ],
+        "hasReadme": true,
+        "hasAgents": false,
+        "hasManifest": false,
+        "hasPackage": true,
+        "packageName": "hapa-wiki-viewer",
+        "scriptCount": 34,
+        "roadmapHintCount": 3
+      },
+      "boardPressure": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 22,
+        "pressure": 11,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Quest Relay Carrier",
+        "nodeType": "Coordination / Logistics",
+        "palette": "amber-cyan",
+        "accentColors": [
+          "#6bd9ff",
+          "#f1d36d"
+        ],
+        "rooms": [
+          "Bridge",
+          "Dispatch",
+          "Review Gate",
+          "Comms"
+        ],
+        "rarity": "Legendary",
+        "stats": {
+          "mass": 10,
+          "energy": 10,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 6,
+          "dutyPressure": 5,
+          "complexity": 10
+        },
+        "candidateScore": 92,
+        "cardIntent": "Draft a Hapa ship card for hapa-wiki-viewer as a Quest Relay Carrier with amber-cyan Hapa/Astros accents."
+      },
+      "rankedCandidate": true,
+      "formation": {
+        "squadronId": "coordination-logistics",
+        "squadronName": "Coordination / Logistics",
+        "ring": "candidate",
+        "slot": 5,
+        "angle": -0.7069,
+        "radius": 39,
+        "x": 29.656,
+        "y": 0.8,
+        "z": -25.328,
+        "scale": 1.05
+      }
+    },
+    {
+      "id": "overwatch",
+      "displayName": ".Overwatch",
+      "role": "Operations knowledgebase",
+      "meaning": "Inventory, task inbox, reports, status board, source index, and cross-agent standards.",
+      "section": "Front door and operations",
+      "status": "Core",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Source Core Candidate",
+      "cardState": "core-candidate",
+      "truthLabels": [
+        "verified_node_map",
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "node-map",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/.Overwatch",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-overwatch",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-overwatch",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.847Z",
+        "verifiedDocCount": 10,
+        "openDocs": [
+          "AGENTS.md missing",
+          "Hapa manifest missing",
+          "No visible test/smoke command"
+        ]
+      },
+      "repo": {
+        "isGitRepo": true,
+        "branch": "main",
+        "commit": "25b7f4479a9a",
+        "dirtyCount": 74,
+        "dirtySample": [
+          "M .gitignore",
+          " M .overMind",
+          " M design-system-conversation-campfire.md",
+          " M ecosystem/BRIEFING_PROTOCOL.md"
+        ],
+        "hasReadme": true,
+        "hasAgents": false,
+        "hasManifest": false,
+        "hasPackage": false,
+        "packageName": null,
+        "scriptCount": 0,
+        "roadmapHintCount": 6
+      },
+      "boardPressure": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 22,
+        "pressure": 11,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Quest Relay Carrier",
+        "nodeType": "Coordination / Logistics",
+        "palette": "amber-cyan",
+        "accentColors": [
+          "#6bd9ff",
+          "#f1d36d"
+        ],
+        "rooms": [
+          "Bridge",
+          "Dispatch",
+          "Review Gate",
+          "Comms"
+        ],
+        "rarity": "Legendary",
+        "stats": {
+          "mass": 10,
+          "energy": 10,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 6,
+          "dutyPressure": 6,
+          "complexity": 10
+        },
+        "candidateScore": 91,
+        "cardIntent": "Draft a Hapa ship card for .Overwatch as a Quest Relay Carrier with amber-cyan Hapa/Astros accents."
+      },
+      "rankedCandidate": true,
+      "formation": {
+        "squadronId": "coordination-logistics",
+        "squadronName": "Coordination / Logistics",
+        "ring": "candidate",
+        "slot": 6,
+        "angle": -0.6283,
+        "radius": 39,
+        "x": 31.552,
+        "y": 0.8,
+        "z": -22.924,
+        "scale": 1.05
+      }
+    },
+    {
+      "id": "hapa-overwatch-kanban",
+      "displayName": "hapa-overwatch-kanban",
+      "role": "Reusable append-only Kanban app",
+      "meaning": "Owns project-specific Hapa Kanban event logs, board projections, and review gates.",
+      "section": "Quest Keeper",
+      "status": "Core",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Source Core Candidate",
+      "cardState": "core-candidate",
+      "truthLabels": [
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "quest-extra",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-overwatch-kanban",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-overwatch-kanban",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-overwatch-kanban",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.810Z",
+        "verifiedDocCount": 5,
+        "openDocs": [
+          "AGENTS.md missing",
+          "Hapa manifest missing"
+        ]
+      },
+      "repo": {
+        "isGitRepo": false,
+        "branch": null,
+        "commit": null,
+        "dirtyCount": 0,
+        "dirtySample": [],
+        "hasReadme": true,
+        "hasAgents": false,
+        "hasManifest": false,
+        "hasPackage": true,
+        "packageName": "hapa-overwatch-kanban",
+        "scriptCount": 3,
+        "roadmapHintCount": 8
+      },
+      "boardPressure": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 22,
+        "pressure": 11,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Quest Relay Carrier",
+        "nodeType": "Coordination / Logistics",
+        "palette": "amber-cyan",
+        "accentColors": [
+          "#6bd9ff",
+          "#f1d36d"
+        ],
+        "rooms": [
+          "Bridge",
+          "Dispatch",
+          "Review Gate",
+          "Comms"
+        ],
+        "rarity": "Legendary",
+        "stats": {
+          "mass": 10,
+          "energy": 10,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 6,
+          "dutyPressure": 6,
+          "complexity": 10
+        },
+        "candidateScore": 90,
+        "cardIntent": "Draft a Hapa ship card for hapa-overwatch-kanban as a Quest Relay Carrier with amber-cyan Hapa/Astros accents."
+      },
+      "rankedCandidate": true,
+      "formation": {
+        "squadronId": "coordination-logistics",
+        "squadronName": "Coordination / Logistics",
+        "ring": "candidate",
+        "slot": 7,
+        "angle": -0.5498,
+        "radius": 39,
+        "x": 33.253,
+        "y": 0.8,
+        "z": -20.377,
+        "scale": 1.05
+      }
+    },
+    {
+      "id": "hapa-agent-registry-node",
+      "displayName": "hapa-agent-registry-node",
+      "role": "Agent registry",
+      "meaning": "Agent profiles, avatar jobs, identity, onboarding metadata.",
+      "section": "Reliability, coordination, identity, and trust",
+      "status": "Core",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Source Core Candidate",
+      "cardState": "core-candidate",
+      "truthLabels": [
+        "verified_node_map",
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "node-map",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/hapa-agent-registry-node",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-agent-registry-node",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-agent-registry-node",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.768Z",
+        "verifiedDocCount": 4,
+        "openDocs": [
+          "AGENTS.md missing",
+          "Hapa manifest missing"
+        ]
+      },
+      "repo": {
+        "isGitRepo": true,
+        "branch": "main",
+        "commit": "2a57ffbf8a76",
+        "dirtyCount": 2,
+        "dirtySample": [
+          "M .gitignore",
+          "?? SECURITY.md"
+        ],
+        "hasReadme": true,
+        "hasAgents": false,
+        "hasManifest": false,
+        "hasPackage": true,
+        "packageName": "hapa-agent-registry-node",
+        "scriptCount": 2,
+        "roadmapHintCount": 2
+      },
+      "boardPressure": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 22,
+        "pressure": 11,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Agent Registry Tender",
+        "nodeType": "Agent Dispatch",
+        "palette": "cyan-green",
+        "accentColors": [
+          "#36e1ff",
+          "#54f6a5"
+        ],
+        "rooms": [
+          "Crew Registry",
+          "Dispatch Bay",
+          "Protocol Console",
+          "Recruitment"
+        ],
+        "rarity": "Epic",
+        "stats": {
+          "mass": 10,
+          "energy": 10,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 6,
+          "dutyPressure": 4,
+          "complexity": 10
+        },
+        "candidateScore": 89,
+        "cardIntent": "Draft a Hapa ship card for hapa-agent-registry-node as a Agent Registry Tender with cyan-green Hapa/Astros accents."
+      },
+      "rankedCandidate": true,
+      "formation": {
+        "squadronId": "agent-dispatch",
+        "squadronName": "Agent Dispatch",
+        "ring": "candidate",
+        "slot": 2,
+        "angle": 2.3562,
+        "radius": 39,
+        "x": -27.577,
+        "y": 0.8,
+        "z": 27.577,
+        "scale": 1.05
+      }
+    },
+    {
+      "id": "hapa-quest-keeper",
+      "displayName": "hapa-quest-keeper",
+      "role": "Consolidated quest and Kanban audit node",
+      "meaning": "Shows Hapa-wide work state, board coverage, metrics, and cross-board discussion context.",
+      "section": "Discovered local Hapa directories",
+      "status": "Core/prototype",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Source Core Candidate",
+      "cardState": "core-candidate",
+      "truthLabels": [
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "quest-extra",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/hapa-quest-keeper",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-quest-keeper",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-quest-keeper",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.812Z",
+        "verifiedDocCount": 7,
+        "openDocs": []
+      },
+      "repo": {
+        "isGitRepo": false,
+        "branch": null,
+        "commit": null,
+        "dirtyCount": 0,
+        "dirtySample": [],
+        "hasReadme": true,
+        "hasAgents": true,
+        "hasManifest": false,
+        "hasPackage": true,
+        "packageName": "hapa-quest-keeper",
+        "scriptCount": 10,
+        "roadmapHintCount": 1
+      },
+      "boardPressure": {
+        "total": 12,
+        "active": 5,
+        "backlog": 4,
+        "ready": 1,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 7,
+        "progress": 58,
+        "pressure": 6,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Quest Relay Carrier",
+        "nodeType": "Coordination / Logistics",
+        "palette": "amber-cyan",
+        "accentColors": [
+          "#6bd9ff",
+          "#f1d36d"
+        ],
+        "rooms": [
+          "Bridge",
+          "Dispatch",
+          "Review Gate",
+          "Comms"
+        ],
+        "rarity": "Epic",
+        "stats": {
+          "mass": 10,
+          "energy": 10,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 6,
+          "dutyPressure": 3,
+          "complexity": 10
+        },
+        "candidateScore": 89,
+        "cardIntent": "Draft a Hapa ship card for hapa-quest-keeper as a Quest Relay Carrier with amber-cyan Hapa/Astros accents."
+      },
+      "rankedCandidate": true,
+      "formation": {
+        "squadronId": "coordination-logistics",
+        "squadronName": "Coordination / Logistics",
+        "ring": "candidate",
+        "slot": 8,
+        "angle": -0.4712,
+        "radius": 39,
+        "x": 34.749,
+        "y": 0.8,
+        "z": -17.706,
+        "scale": 1.05
+      }
+    },
+    {
+      "id": "hapa-cultivation-suite",
+      "displayName": "hapa-cultivation-suite",
+      "role": "Protocol tooling",
+      "meaning": "Pulse/cultivation monorepo for capsule apps, workers, and growth mechanics.",
+      "section": "Cards, indexes, protocol, and world state",
+      "status": "Prototype",
+      "representationStatus": "node_map_candidate",
+      "representationLabel": "Node Map Candidate",
+      "cardState": "prototype",
+      "truthLabels": [
+        "verified_node_map",
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "node-map",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/pulse-node-proto-dev/hapa-cultivation-suite",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-cultivation-suite",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-cultivation-suite",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.869Z",
+        "verifiedDocCount": 4,
+        "openDocs": [
+          "AGENTS.md missing",
+          "Hapa manifest missing"
+        ]
+      },
+      "repo": {
+        "isGitRepo": true,
+        "branch": "main",
+        "commit": "60d039989f2c",
+        "dirtyCount": 2,
+        "dirtySample": [
+          "M .gitignore",
+          "?? SECURITY.md"
+        ],
+        "hasReadme": true,
+        "hasAgents": false,
+        "hasManifest": false,
+        "hasPackage": true,
+        "packageName": "hapa-cultivation-suite",
+        "scriptCount": 6,
+        "roadmapHintCount": 8
+      },
+      "boardPressure": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 22,
+        "pressure": 11,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Card Foundry Cruiser",
+        "nodeType": "Card / Index Forge",
+        "palette": "gold-cyan",
+        "accentColors": [
+          "#f4d46b",
+          "#40d8ff"
+        ],
+        "rooms": [
+          "Card Forge",
+          "Index Core",
+          "Evaluation Lab",
+          "Vault"
+        ],
+        "rarity": "Epic",
+        "stats": {
+          "mass": 10,
+          "energy": 10,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 6,
+          "dutyPressure": 6,
+          "complexity": 10
+        },
+        "candidateScore": 87,
+        "cardIntent": "Draft a Hapa ship card for hapa-cultivation-suite as a Card Foundry Cruiser with gold-cyan Hapa/Astros accents."
+      },
+      "rankedCandidate": true,
+      "formation": {
+        "squadronId": "card-index-forge",
+        "squadronName": "Card / Index Forge",
+        "ring": "candidate",
+        "slot": 3,
+        "angle": 0.8394,
+        "radius": 39,
+        "x": 26.049,
+        "y": 0.8,
+        "z": 29.025,
+        "scale": 1.05
+      }
+    },
+    {
+      "id": "hapa-living-comic",
+      "displayName": "hapa-living-comic",
+      "role": "Living comic app",
+      "meaning": "Narrative panels and media-backed story presentation.",
+      "section": "Primary app and work surfaces",
+      "status": "Prototype",
+      "representationStatus": "node_map_candidate",
+      "representationLabel": "Node Map Candidate",
+      "cardState": "prototype",
+      "truthLabels": [
+        "verified_node_map",
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "node-map",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/hapa-living-comic",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-living-comic",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-living-comic",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.872Z",
+        "verifiedDocCount": 8,
+        "openDocs": [
+          "Hapa manifest missing",
+          "No visible test/smoke command"
+        ]
+      },
+      "repo": {
+        "isGitRepo": true,
+        "branch": "main",
+        "commit": "c8301007a31f",
+        "dirtyCount": 9,
+        "dirtySample": [
+          "M .gitignore",
+          " M README.md",
+          " M backend/living_comic/api/server.py",
+          " M swiftui/LivingComicBook/LivingComicBook/main.swift"
+        ],
+        "hasReadme": true,
+        "hasAgents": true,
+        "hasManifest": false,
+        "hasPackage": false,
+        "packageName": null,
+        "scriptCount": 0,
+        "roadmapHintCount": 8
+      },
+      "boardPressure": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 22,
+        "pressure": 11,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Command App Cruiser",
+        "nodeType": "Operator App",
+        "palette": "cyan-white",
+        "accentColors": [
+          "#6bd9ff",
+          "#f1d36d"
+        ],
+        "rooms": [
+          "Operator Bridge",
+          "Workspace",
+          "Panel Bay",
+          "Comms"
+        ],
+        "rarity": "Epic",
+        "stats": {
+          "mass": 10,
+          "energy": 10,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 7,
+          "dutyPressure": 6,
+          "complexity": 10
+        },
+        "candidateScore": 87,
+        "cardIntent": "Draft a Hapa ship card for hapa-living-comic as a Command App Cruiser with cyan-white Hapa/Astros accents."
+      },
+      "rankedCandidate": true,
+      "formation": {
+        "squadronId": "operator-app",
+        "squadronName": "Operator App",
+        "ring": "candidate",
+        "slot": 2,
+        "angle": 1.5168,
+        "radius": 39,
+        "x": 2.105,
+        "y": 0.8,
+        "z": 38.943,
+        "scale": 1.05
+      }
+    },
+    {
+      "id": "hapa-spec-scaffold",
+      "displayName": "hapa-spec-scaffold",
+      "role": "Spec/test scaffold",
+      "meaning": "Append-only specs and deterministic tests for protocol concepts.",
+      "section": "Cards, indexes, protocol, and world state",
+      "status": "Prototype",
+      "representationStatus": "node_map_candidate",
+      "representationLabel": "Node Map Candidate",
+      "cardState": "prototype",
+      "truthLabels": [
+        "verified_node_map",
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "node-map",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/hapa-spec-scaffold",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-spec-scaffold",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-spec-scaffold",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.885Z",
+        "verifiedDocCount": 5,
+        "openDocs": [
+          "Hapa manifest missing"
+        ]
+      },
+      "repo": {
+        "isGitRepo": true,
+        "branch": "main",
+        "commit": "fde9369d85ef",
+        "dirtyCount": 5,
+        "dirtySample": [
+          "M .gitignore",
+          " M README.md",
+          "?? AGENTS.md",
+          "?? SECURITY.md"
+        ],
+        "hasReadme": true,
+        "hasAgents": true,
+        "hasManifest": false,
+        "hasPackage": false,
+        "packageName": null,
+        "scriptCount": 0,
+        "roadmapHintCount": 7
+      },
+      "boardPressure": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 22,
+        "pressure": 11,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Card Foundry Cruiser",
+        "nodeType": "Card / Index Forge",
+        "palette": "gold-cyan",
+        "accentColors": [
+          "#f4d46b",
+          "#40d8ff"
+        ],
+        "rooms": [
+          "Card Forge",
+          "Index Core",
+          "Evaluation Lab",
+          "Vault"
+        ],
+        "rarity": "Epic",
+        "stats": {
+          "mass": 10,
+          "energy": 10,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 7,
+          "dutyPressure": 6,
+          "complexity": 10
+        },
+        "candidateScore": 87,
+        "cardIntent": "Draft a Hapa ship card for hapa-spec-scaffold as a Card Foundry Cruiser with gold-cyan Hapa/Astros accents."
+      },
+      "rankedCandidate": true,
+      "formation": {
+        "squadronId": "card-index-forge",
+        "squadronName": "Card / Index Forge",
+        "ring": "candidate",
+        "slot": 4,
+        "angle": 0.9474,
+        "radius": 39,
+        "x": 22.768,
+        "y": 0.8,
+        "z": 31.664,
+        "scale": 1.05
+      }
+    },
+    {
+      "id": "hapa-song-registry",
+      "displayName": "hapa-song-registry",
+      "role": "Song registry",
+      "meaning": "Suno/imported audio, lyrics, prompts, timing analysis, and music metadata.",
+      "section": "AI, generation, music, and media",
+      "status": "Core",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Source Core Candidate",
+      "cardState": "core-candidate",
+      "truthLabels": [
+        "verified_node_map",
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "node-map",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/hapa-song-registry",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-song-registry",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-song-registry",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.817Z",
+        "verifiedDocCount": 8,
+        "openDocs": [
+          "AGENTS.md missing",
+          "Hapa manifest missing"
+        ]
+      },
+      "repo": {
+        "isGitRepo": true,
+        "branch": "main",
+        "commit": "28a99e7bff3f",
+        "dirtyCount": 17,
+        "dirtySample": [
+          "M .gitignore",
+          " M package.json",
+          " M scripts/ingest_suno.py",
+          " M src/index.html"
+        ],
+        "hasReadme": true,
+        "hasAgents": false,
+        "hasManifest": false,
+        "hasPackage": true,
+        "packageName": "hapa-song-registry",
+        "scriptCount": 14,
+        "roadmapHintCount": 1
+      },
+      "boardPressure": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 22,
+        "pressure": 11,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Agent Registry Tender",
+        "nodeType": "Agent Dispatch",
+        "palette": "cyan-green",
+        "accentColors": [
+          "#36e1ff",
+          "#54f6a5"
+        ],
+        "rooms": [
+          "Crew Registry",
+          "Dispatch Bay",
+          "Protocol Console",
+          "Recruitment"
+        ],
+        "rarity": "Epic",
+        "stats": {
+          "mass": 10,
+          "energy": 10,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 6,
+          "dutyPressure": 3,
+          "complexity": 10
+        },
+        "candidateScore": 86,
+        "cardIntent": "Draft a Hapa ship card for hapa-song-registry as a Agent Registry Tender with cyan-green Hapa/Astros accents."
+      },
+      "rankedCandidate": false,
+      "formation": {
+        "squadronId": "agent-dispatch",
+        "squadronName": "Agent Dispatch",
+        "ring": "outer-prototype",
+        "slot": 3,
+        "angle": 2.4687,
+        "radius": 58,
+        "x": -45.357,
+        "y": 0.25,
+        "z": 36.149,
+        "scale": 0.82
+      }
+    },
+    {
+      "id": "hapa-drama",
+      "displayName": "hapa-drama",
+      "role": "Discovered local Hapa directory",
+      "meaning": "Detected by Quest Keeper directory scan; verify README/source before treating as canonical.",
+      "section": "Discovered local Hapa directories",
+      "status": "Discovered",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Discovered Local Candidate",
+      "cardState": "discovered",
+      "truthLabels": [
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/hapa-drama",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-drama",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-drama",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.906Z",
+        "verifiedDocCount": 10,
+        "openDocs": [
+          "Hapa manifest missing"
+        ]
+      },
+      "repo": {
+        "isGitRepo": true,
+        "branch": null,
+        "commit": null,
+        "dirtyCount": 21,
+        "dirtySample": [
+          "?? .gitignore",
+          "?? AGENTS.md",
+          "?? Apps/",
+          "?? Config/"
+        ],
+        "hasReadme": true,
+        "hasAgents": true,
+        "hasManifest": false,
+        "hasPackage": true,
+        "packageName": "hapa-drama-desktop",
+        "scriptCount": 4,
+        "roadmapHintCount": 8
+      },
+      "boardPressure": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 22,
+        "pressure": 11,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Utility Scout",
+        "nodeType": "Utility / Discovered Node",
+        "palette": "steel-cyan",
+        "accentColors": [
+          "#8ba4ad",
+          "#39d9ff"
+        ],
+        "rooms": [
+          "Bridge",
+          "Utility Bay",
+          "Cargo Rack",
+          "Review Console"
+        ],
+        "rarity": "Epic",
+        "stats": {
+          "mass": 10,
+          "energy": 10,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 7,
+          "dutyPressure": 6,
+          "complexity": 10
+        },
+        "candidateScore": 85,
+        "cardIntent": "Draft a Hapa ship card for hapa-drama as a Utility Scout with steel-cyan Hapa/Astros accents."
+      },
+      "rankedCandidate": false,
+      "formation": {
+        "squadronId": "utility-discovered-node",
+        "squadronName": "Utility / Discovered Node",
+        "ring": "outer-prototype",
+        "slot": 0,
+        "angle": -0.3142,
+        "radius": 53.2,
+        "x": 50.596,
+        "y": 0.25,
+        "z": -16.44,
+        "scale": 0.82
+      }
+    },
+    {
+      "id": "consul-node-proto",
+      "displayName": "Consul Node Proto",
+      "role": "Proof harness",
+      "meaning": "Warden/Heap/River proof experiments and environment-up validation.",
+      "section": "Cards, indexes, protocol, and world state",
+      "status": "Prototype",
+      "representationStatus": "node_map_candidate",
+      "representationLabel": "Node Map Candidate",
+      "cardState": "prototype",
+      "truthLabels": [
+        "verified_node_map",
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "node-map",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/Consul Node Proto",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-consul-node-proto",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-consul-node-proto",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.856Z",
+        "verifiedDocCount": 10,
+        "openDocs": [
+          "AGENTS.md missing",
+          "Hapa manifest missing"
+        ]
+      },
+      "repo": {
+        "isGitRepo": true,
+        "branch": "main",
+        "commit": "84f1ab0baecb",
+        "dirtyCount": 2,
+        "dirtySample": [
+          "M .gitignore",
+          "?? SECURITY.md"
+        ],
+        "hasReadme": true,
+        "hasAgents": false,
+        "hasManifest": false,
+        "hasPackage": false,
+        "packageName": null,
+        "scriptCount": 0,
+        "roadmapHintCount": 4
+      },
+      "boardPressure": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 22,
+        "pressure": 11,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Card Foundry Cruiser",
+        "nodeType": "Card / Index Forge",
+        "palette": "gold-cyan",
+        "accentColors": [
+          "#f4d46b",
+          "#40d8ff"
+        ],
+        "rooms": [
+          "Card Forge",
+          "Index Core",
+          "Evaluation Lab",
+          "Vault"
+        ],
+        "rarity": "Epic",
+        "stats": {
+          "mass": 10,
+          "energy": 10,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 6,
+          "dutyPressure": 6,
+          "complexity": 10
+        },
+        "candidateScore": 83,
+        "cardIntent": "Draft a Hapa ship card for Consul Node Proto as a Card Foundry Cruiser with gold-cyan Hapa/Astros accents."
+      },
+      "rankedCandidate": false,
+      "formation": {
+        "squadronId": "card-index-forge",
+        "squadronName": "Card / Index Forge",
+        "ring": "outer-prototype",
+        "slot": 5,
+        "angle": 1.0554,
+        "radius": 54.8,
+        "x": 27.01,
+        "y": 0.25,
+        "z": 47.681,
+        "scale": 0.82
+      }
+    },
+    {
+      "id": "cymatica",
+      "displayName": "Cymatica",
+      "role": "Spatial audio/RealityKit",
+      "meaning": "Stems-to-3D and native macOS spatial media experimentation.",
+      "section": "AI, generation, music, and media",
+      "status": "Prototype",
+      "representationStatus": "node_map_candidate",
+      "representationLabel": "Node Map Candidate",
+      "cardState": "prototype",
+      "truthLabels": [
+        "verified_node_map",
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "node-map",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/Project Cymatica_Vision/cymatica",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-cymatica",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-cymatica",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.863Z",
+        "verifiedDocCount": 10,
+        "openDocs": [
+          "AGENTS.md missing",
+          "Hapa manifest missing"
+        ]
+      },
+      "repo": {
+        "isGitRepo": true,
+        "branch": "main",
+        "commit": "5502634afd8f",
+        "dirtyCount": 2,
+        "dirtySample": [
+          "M .gitignore",
+          "?? SECURITY.md"
+        ],
+        "hasReadme": true,
+        "hasAgents": false,
+        "hasManifest": false,
+        "hasPackage": false,
+        "packageName": null,
+        "scriptCount": 0,
+        "roadmapHintCount": 7
+      },
+      "boardPressure": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 22,
+        "pressure": 11,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Media Fabricator Carrier",
+        "nodeType": "Media Factory",
+        "palette": "magenta-cyan",
+        "accentColors": [
+          "#e849d5",
+          "#41d9ff"
+        ],
+        "rooms": [
+          "Render Deck",
+          "Avatar Bay",
+          "Review Theater",
+          "Cargo Bay"
+        ],
+        "rarity": "Epic",
+        "stats": {
+          "mass": 10,
+          "energy": 10,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 6,
+          "dutyPressure": 6,
+          "complexity": 10
+        },
+        "candidateScore": 83,
+        "cardIntent": "Draft a Hapa ship card for Cymatica as a Media Fabricator Carrier with magenta-cyan Hapa/Astros accents."
+      },
+      "rankedCandidate": false,
+      "formation": {
+        "squadronId": "media-factory",
+        "squadronName": "Media Factory",
+        "ring": "outer-prototype",
+        "slot": 1,
+        "angle": -1.8221,
+        "radius": 50,
+        "x": -12.434,
+        "y": 0.25,
+        "z": -48.429,
+        "scale": 0.82
+      }
+    },
+    {
+      "id": "hapa-avatar-node",
+      "displayName": "hapa-avatar-node",
+      "role": "Avatar/phamiliar generator",
+      "meaning": "Character/avatar variants, poses, metadata, and forge/export bridge.",
+      "section": "AI, generation, music, and media",
+      "status": "Prototype",
+      "representationStatus": "node_map_candidate",
+      "representationLabel": "Node Map Candidate",
+      "cardState": "prototype",
+      "truthLabels": [
+        "verified_node_map",
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "node-map",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/hapa-avatar-node",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-avatar-node",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-avatar-node",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.867Z",
+        "verifiedDocCount": 9,
+        "openDocs": [
+          "AGENTS.md missing",
+          "Hapa manifest missing",
+          "No visible test/smoke command"
+        ]
+      },
+      "repo": {
+        "isGitRepo": true,
+        "branch": "main",
+        "commit": "43865f155465",
+        "dirtyCount": 2,
+        "dirtySample": [
+          "M .gitignore",
+          "?? SECURITY.md"
+        ],
+        "hasReadme": true,
+        "hasAgents": false,
+        "hasManifest": false,
+        "hasPackage": false,
+        "packageName": null,
+        "scriptCount": 0,
+        "roadmapHintCount": 8
+      },
+      "boardPressure": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 22,
+        "pressure": 11,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Media Fabricator Carrier",
+        "nodeType": "Media Factory",
+        "palette": "magenta-cyan",
+        "accentColors": [
+          "#e849d5",
+          "#41d9ff"
+        ],
+        "rooms": [
+          "Render Deck",
+          "Avatar Bay",
+          "Review Theater",
+          "Cargo Bay"
+        ],
+        "rarity": "Epic",
+        "stats": {
+          "mass": 10,
+          "energy": 10,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 6,
+          "dutyPressure": 6,
+          "complexity": 10
+        },
+        "candidateScore": 83,
+        "cardIntent": "Draft a Hapa ship card for hapa-avatar-node as a Media Fabricator Carrier with magenta-cyan Hapa/Astros accents."
+      },
+      "rankedCandidate": false,
+      "formation": {
+        "squadronId": "media-factory",
+        "squadronName": "Media Factory",
+        "ring": "outer-prototype",
+        "slot": 2,
+        "angle": -1.7593,
+        "radius": 50,
+        "x": -9.369,
+        "y": 0.25,
+        "z": -49.114,
+        "scale": 0.82
+      }
+    },
+    {
+      "id": "hapa-crypto-node",
+      "displayName": "hapa-crypto-node",
+      "role": "Crypto/trust",
+      "meaning": "Encryption, signatures, identity proofs, and trust primitives.",
+      "section": "Reliability, coordination, identity, and trust",
+      "status": "Core",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Source Core Candidate",
+      "cardState": "core-candidate",
+      "truthLabels": [
+        "verified_node_map",
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "node-map",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/hapa-crypto-node",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-crypto-node",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-crypto-node",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.777Z",
+        "verifiedDocCount": 3,
+        "openDocs": [
+          "AGENTS.md missing",
+          "Hapa manifest missing",
+          "No visible test/smoke command"
+        ]
+      },
+      "repo": {
+        "isGitRepo": true,
+        "branch": "main",
+        "commit": "8880a88923ed",
+        "dirtyCount": 0,
+        "dirtySample": [],
+        "hasReadme": true,
+        "hasAgents": false,
+        "hasManifest": false,
+        "hasPackage": false,
+        "packageName": null,
+        "scriptCount": 0,
+        "roadmapHintCount": 1
+      },
+      "boardPressure": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 22,
+        "pressure": 11,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Agent Registry Tender",
+        "nodeType": "Agent Dispatch",
+        "palette": "cyan-green",
+        "accentColors": [
+          "#36e1ff",
+          "#54f6a5"
+        ],
+        "rooms": [
+          "Crew Registry",
+          "Dispatch Bay",
+          "Protocol Console",
+          "Recruitment"
+        ],
+        "rarity": "Epic",
+        "stats": {
+          "mass": 10,
+          "energy": 10,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 6,
+          "dutyPressure": 3,
+          "complexity": 10
+        },
+        "candidateScore": 82,
+        "cardIntent": "Draft a Hapa ship card for hapa-crypto-node as a Agent Registry Tender with cyan-green Hapa/Astros accents."
+      },
+      "rankedCandidate": false,
+      "formation": {
+        "squadronId": "agent-dispatch",
+        "squadronName": "Agent Dispatch",
+        "ring": "outer-prototype",
+        "slot": 4,
+        "angle": 2.5812,
+        "radius": 58,
+        "x": -49.129,
+        "y": 0.25,
+        "z": 30.828,
+        "scale": 0.82
+      }
+    },
+    {
+      "id": "hapa-llada-node",
+      "displayName": "hapa-llada-node",
+      "role": "Local LLM node",
+      "meaning": "Sovereign completions endpoint and UI for LLaDA/MLX experiments.",
+      "section": "AI, generation, music, and media",
+      "status": "Core",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Source Core Candidate",
+      "cardState": "core-candidate",
+      "truthLabels": [
+        "verified_node_map",
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "node-map",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/hapa-llada-node",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-llada-node",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-llada-node",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.800Z",
+        "verifiedDocCount": 6,
+        "openDocs": [
+          "AGENTS.md missing",
+          "Hapa manifest missing",
+          "No visible test/smoke command"
+        ]
+      },
+      "repo": {
+        "isGitRepo": true,
+        "branch": "main",
+        "commit": "adc2d733e64c",
+        "dirtyCount": 0,
+        "dirtySample": [],
+        "hasReadme": true,
+        "hasAgents": false,
+        "hasManifest": false,
+        "hasPackage": false,
+        "packageName": null,
+        "scriptCount": 0,
+        "roadmapHintCount": 1
+      },
+      "boardPressure": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 22,
+        "pressure": 11,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Media Fabricator Carrier",
+        "nodeType": "Media Factory",
+        "palette": "magenta-cyan",
+        "accentColors": [
+          "#e849d5",
+          "#41d9ff"
+        ],
+        "rooms": [
+          "Render Deck",
+          "Avatar Bay",
+          "Review Theater",
+          "Cargo Bay"
+        ],
+        "rarity": "Epic",
+        "stats": {
+          "mass": 10,
+          "energy": 10,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 6,
+          "dutyPressure": 3,
+          "complexity": 10
+        },
+        "candidateScore": 82,
+        "cardIntent": "Draft a Hapa ship card for hapa-llada-node as a Media Fabricator Carrier with magenta-cyan Hapa/Astros accents."
+      },
+      "rankedCandidate": false,
+      "formation": {
+        "squadronId": "media-factory",
+        "squadronName": "Media Factory",
+        "ring": "outer-prototype",
+        "slot": 3,
+        "angle": -1.6965,
+        "radius": 50,
+        "x": -6.267,
+        "y": 0.25,
+        "z": -49.606,
+        "scale": 0.82
+      }
+    },
+    {
+      "id": "hapa-lore-node",
+      "displayName": "hapa-lore-node",
+      "role": "Chronicle/search",
+      "meaning": "Daily progress, wisdom, and lore/operator history with searchable storage.",
+      "section": "Reliability, coordination, identity, and trust",
+      "status": "Core",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Source Core Candidate",
+      "cardState": "core-candidate",
+      "truthLabels": [
+        "verified_node_map",
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "node-map",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/hapa-lore-node",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-lore-node",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-lore-node",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.802Z",
+        "verifiedDocCount": 5,
+        "openDocs": [
+          "AGENTS.md missing",
+          "Hapa manifest missing"
+        ]
+      },
+      "repo": {
+        "isGitRepo": true,
+        "branch": "main",
+        "commit": "1f30c8175a0b",
+        "dirtyCount": 4,
+        "dirtySample": [
+          "M .gitignore",
+          "?? SECURITY.md",
+          "?? data/lore/entries/LORE-20260521T223559Z.md",
+          "?? data/lore/entries/LORE-20260525T073151Z.md"
+        ],
+        "hasReadme": true,
+        "hasAgents": false,
+        "hasManifest": false,
+        "hasPackage": false,
+        "packageName": null,
+        "scriptCount": 0,
+        "roadmapHintCount": 1
+      },
+      "boardPressure": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 22,
+        "pressure": 11,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Canon Archive Frigate",
+        "nodeType": "Archive / Lore",
+        "palette": "violet-gold",
+        "accentColors": [
+          "#9a76ff",
+          "#f1c96a"
+        ],
+        "rooms": [
+          "Archive",
+          "Index Hall",
+          "Lore Bridge",
+          "Review Alcove"
+        ],
+        "rarity": "Epic",
+        "stats": {
+          "mass": 10,
+          "energy": 10,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 6,
+          "dutyPressure": 3,
+          "complexity": 10
+        },
+        "candidateScore": 82,
+        "cardIntent": "Draft a Hapa ship card for hapa-lore-node as a Canon Archive Frigate with violet-gold Hapa/Astros accents."
+      },
+      "rankedCandidate": false,
+      "formation": {
+        "squadronId": "archive-lore",
+        "squadronName": "Archive / Lore",
+        "ring": "outer-prototype",
+        "slot": 0,
+        "angle": 2.9616,
+        "radius": 59.6,
+        "x": -58.637,
+        "y": 0.25,
+        "z": 10.67,
+        "scale": 0.82
+      }
+    },
+    {
+      "id": "hapa-spaceship-desktop-hijack",
+      "displayName": "hapa-spaceship-desktop-hijack",
+      "role": "Janus desktop surface",
+      "meaning": "Experiments with spaceship/native desktop metaphors and shared-memory interaction.",
+      "section": "Primary app and work surfaces",
+      "status": "Prototype",
+      "representationStatus": "node_map_candidate",
+      "representationLabel": "Node Map Candidate",
+      "cardState": "prototype",
+      "truthLabels": [
+        "verified_node_map",
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "node-map",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/hapa-spaceship-desktop-hijack",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-spaceship-desktop-hijack",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-spaceship-desktop-hijack",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.883Z",
+        "verifiedDocCount": 5,
+        "openDocs": [
+          "AGENTS.md missing",
+          "Hapa manifest missing",
+          "No visible test/smoke command"
+        ]
+      },
+      "repo": {
+        "isGitRepo": true,
+        "branch": "main",
+        "commit": "36a5b03d5742",
+        "dirtyCount": 0,
+        "dirtySample": [],
+        "hasReadme": true,
+        "hasAgents": false,
+        "hasManifest": false,
+        "hasPackage": true,
+        "packageName": "hapa-spaceship-desktop-hijack",
+        "scriptCount": 3,
+        "roadmapHintCount": 2
+      },
+      "boardPressure": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 22,
+        "pressure": 11,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Scene Carrier",
+        "nodeType": "Game / Spatial Runtime",
+        "palette": "cyan-violet",
+        "accentColors": [
+          "#40d8ff",
+          "#b45cff"
+        ],
+        "rooms": [
+          "Hangar",
+          "Bridge",
+          "Interior Lab",
+          "Capture Bay"
+        ],
+        "rarity": "Epic",
+        "stats": {
+          "mass": 10,
+          "energy": 10,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 6,
+          "dutyPressure": 4,
+          "complexity": 10
+        },
+        "candidateScore": 81,
+        "cardIntent": "Draft a Hapa ship card for hapa-spaceship-desktop-hijack as a Scene Carrier with cyan-violet Hapa/Astros accents."
+      },
+      "rankedCandidate": false,
+      "formation": {
+        "squadronId": "game-spatial-runtime",
+        "squadronName": "Game / Spatial Runtime",
+        "ring": "outer-prototype",
+        "slot": 1,
+        "angle": 3.927,
+        "radius": 61.2,
+        "x": -43.275,
+        "y": 0.25,
+        "z": -43.275,
+        "scale": 0.82
+      }
+    },
+    {
+      "id": "hapa-lito",
+      "displayName": "hapa-lito",
+      "role": "Discovered local Hapa directory",
+      "meaning": "Detected by Quest Keeper directory scan; verify README/source before treating as canonical.",
+      "section": "Discovered local Hapa directories",
+      "status": "Discovered",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Discovered Local Candidate",
+      "cardState": "discovered",
+      "truthLabels": [
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/hapa-lito",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-lito",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-lito",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.910Z",
+        "verifiedDocCount": 10,
+        "openDocs": []
+      },
+      "repo": {
+        "isGitRepo": true,
+        "branch": null,
+        "commit": null,
+        "dirtyCount": 17,
+        "dirtySample": [
+          "?? .gitignore",
+          "?? AGENTS.md",
+          "?? Apps/",
+          "?? HapaLiTo.xcodeproj/"
+        ],
+        "hasReadme": true,
+        "hasAgents": true,
+        "hasManifest": false,
+        "hasPackage": false,
+        "packageName": null,
+        "scriptCount": 0,
+        "roadmapHintCount": 7
+      },
+      "boardPressure": {
+        "total": 8,
+        "active": 6,
+        "backlog": 3,
+        "ready": 3,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 25,
+        "pressure": 9,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Utility Scout",
+        "nodeType": "Utility / Discovered Node",
+        "palette": "steel-cyan",
+        "accentColors": [
+          "#8ba4ad",
+          "#39d9ff"
+        ],
+        "rooms": [
+          "Bridge",
+          "Utility Bay",
+          "Cargo Rack",
+          "Review Console"
+        ],
+        "rarity": "Epic",
+        "stats": {
+          "mass": 10,
+          "energy": 10,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 7,
+          "dutyPressure": 6,
+          "complexity": 10
+        },
+        "candidateScore": 79,
+        "cardIntent": "Draft a Hapa ship card for hapa-lito as a Utility Scout with steel-cyan Hapa/Astros accents."
+      },
+      "rankedCandidate": false,
+      "formation": {
+        "squadronId": "utility-discovered-node",
+        "squadronName": "Utility / Discovered Node",
+        "ring": "outer-prototype",
+        "slot": 1,
+        "angle": -0.2244,
+        "radius": 53.2,
+        "x": 51.866,
+        "y": 0.25,
+        "z": -11.838,
+        "scale": 0.82
+      }
+    },
+    {
+      "id": "hapa-dash",
+      "displayName": "hapa-dash",
+      "role": "Discovered local Hapa directory",
+      "meaning": "Detected by Quest Keeper directory scan; verify README/source before treating as canonical.",
+      "section": "Discovered local Hapa directories",
+      "status": "Discovered",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Discovered Local Candidate",
+      "cardState": "discovered",
+      "truthLabels": [
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/hapa-dash",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-dash",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-dash",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.902Z",
+        "verifiedDocCount": 10,
+        "openDocs": []
+      },
+      "repo": {
+        "isGitRepo": false,
+        "branch": null,
+        "commit": null,
+        "dirtyCount": 0,
+        "dirtySample": [],
+        "hasReadme": true,
+        "hasAgents": true,
+        "hasManifest": false,
+        "hasPackage": true,
+        "packageName": "hapa-dash-desktop",
+        "scriptCount": 2,
+        "roadmapHintCount": 4
+      },
+      "boardPressure": {
+        "total": 8,
+        "active": 6,
+        "backlog": 3,
+        "ready": 3,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 25,
+        "pressure": 9,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Utility Scout",
+        "nodeType": "Utility / Discovered Node",
+        "palette": "steel-cyan",
+        "accentColors": [
+          "#8ba4ad",
+          "#39d9ff"
+        ],
+        "rooms": [
+          "Bridge",
+          "Utility Bay",
+          "Cargo Rack",
+          "Review Console"
+        ],
+        "rarity": "Epic",
+        "stats": {
+          "mass": 10,
+          "energy": 10,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 7,
+          "dutyPressure": 6,
+          "complexity": 10
+        },
+        "candidateScore": 78,
+        "cardIntent": "Draft a Hapa ship card for hapa-dash as a Utility Scout with steel-cyan Hapa/Astros accents."
+      },
+      "rankedCandidate": false,
+      "formation": {
+        "squadronId": "utility-discovered-node",
+        "squadronName": "Utility / Discovered Node",
+        "ring": "outer-prototype",
+        "slot": 2,
+        "angle": -0.1346,
+        "radius": 53.2,
+        "x": 52.719,
+        "y": 0.25,
+        "z": -7.141,
+        "scale": 0.82
+      }
+    },
+    {
+      "id": "hapa-og",
+      "displayName": "hapa-og",
+      "role": "Historical Hapa snapshot",
+      "meaning": "Older integrated implementation used for archaeology and comparison.",
+      "section": "Archives and capsules",
+      "status": "Archive/reference",
+      "representationStatus": "node_map_candidate",
+      "representationLabel": "Node Map Candidate",
+      "cardState": "prototype",
+      "truthLabels": [
+        "verified_node_map",
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "node-map",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/hapa-og",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-og",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-og",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.935Z",
+        "verifiedDocCount": 10,
+        "openDocs": [
+          "AGENTS.md missing",
+          "Hapa manifest missing"
+        ]
+      },
+      "repo": {
+        "isGitRepo": true,
+        "branch": "main",
+        "commit": "c8367626f084",
+        "dirtyCount": 2,
+        "dirtySample": [
+          "M .gitignore",
+          "?? SECURITY.md"
+        ],
+        "hasReadme": true,
+        "hasAgents": false,
+        "hasManifest": false,
+        "hasPackage": true,
+        "packageName": "hapa-ag",
+        "scriptCount": 10,
+        "roadmapHintCount": 8
+      },
+      "boardPressure": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 22,
+        "pressure": 11,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Canon Archive Frigate",
+        "nodeType": "Archive / Lore",
+        "palette": "violet-gold",
+        "accentColors": [
+          "#9a76ff",
+          "#f1c96a"
+        ],
+        "rooms": [
+          "Archive",
+          "Index Hall",
+          "Lore Bridge",
+          "Review Alcove"
+        ],
+        "rarity": "Epic",
+        "stats": {
+          "mass": 10,
+          "energy": 10,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 6,
+          "dutyPressure": 6,
+          "complexity": 10
+        },
+        "candidateScore": 78,
+        "cardIntent": "Draft a Hapa ship card for hapa-og as a Canon Archive Frigate with violet-gold Hapa/Astros accents."
+      },
+      "rankedCandidate": false,
+      "formation": {
+        "squadronId": "archive-lore",
+        "squadronName": "Archive / Lore",
+        "ring": "outer-prototype",
+        "slot": 1,
+        "angle": 3.0816,
+        "radius": 59.6,
+        "x": -59.493,
+        "y": 0.25,
+        "z": 3.574,
+        "scale": 0.82
+      }
+    },
+    {
+      "id": "help-fund-hapa-capsule",
+      "displayName": "Help Fund Hapa Capsule",
+      "role": "Funding/simulator capsule",
+      "meaning": "Funding/simulator UI artifact and TypeScript capsule source.",
+      "section": "Archives and capsules",
+      "status": "Prototype",
+      "representationStatus": "node_map_candidate",
+      "representationLabel": "Node Map Candidate",
+      "cardState": "prototype",
+      "truthLabels": [
+        "verified_node_map",
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "node-map",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/help-fun-d-hapa-plz/capsule",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-help-fund-hapa-capsule",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-help-fund-hapa-capsule",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.887Z",
+        "verifiedDocCount": 4,
+        "openDocs": [
+          "AGENTS.md missing",
+          "Hapa manifest missing",
+          "No visible test/smoke command"
+        ]
+      },
+      "repo": {
+        "isGitRepo": true,
+        "branch": "main",
+        "commit": "77b388d21561",
+        "dirtyCount": 2,
+        "dirtySample": [
+          "M .gitignore",
+          "?? SECURITY.md"
+        ],
+        "hasReadme": true,
+        "hasAgents": false,
+        "hasManifest": false,
+        "hasPackage": true,
+        "packageName": "help-fun-d-hapa-plz-capsule",
+        "scriptCount": 3,
+        "roadmapHintCount": 1
+      },
+      "boardPressure": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 22,
+        "pressure": 11,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Canon Archive Frigate",
+        "nodeType": "Archive / Lore",
+        "palette": "violet-gold",
+        "accentColors": [
+          "#9a76ff",
+          "#f1c96a"
+        ],
+        "rooms": [
+          "Archive",
+          "Index Hall",
+          "Lore Bridge",
+          "Review Alcove"
+        ],
+        "rarity": "Epic",
+        "stats": {
+          "mass": 10,
+          "energy": 10,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 6,
+          "dutyPressure": 3,
+          "complexity": 10
+        },
+        "candidateScore": 78,
+        "cardIntent": "Draft a Hapa ship card for Help Fund Hapa Capsule as a Canon Archive Frigate with violet-gold Hapa/Astros accents."
+      },
+      "rankedCandidate": false,
+      "formation": {
+        "squadronId": "archive-lore",
+        "squadronName": "Archive / Lore",
+        "ring": "outer-prototype",
+        "slot": 2,
+        "angle": 3.2016,
+        "radius": 59.6,
+        "x": -59.493,
+        "y": 0.25,
+        "z": -3.574,
+        "scale": 0.82
+      }
+    },
+    {
+      "id": "hapa-opportunity-node",
+      "displayName": "hapa-opportunity-node",
+      "role": "Discovered local Hapa directory",
+      "meaning": "Detected by Quest Keeper directory scan; verify README/source before treating as canonical.",
+      "section": "Discovered local Hapa directories",
+      "status": "Discovered",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Discovered Local Candidate",
+      "cardState": "discovered",
+      "truthLabels": [
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/hapa-opportunity-node",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-opportunity-node",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-opportunity-node",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.913Z",
+        "verifiedDocCount": 5,
+        "openDocs": [
+          "Hapa manifest missing"
+        ]
+      },
+      "repo": {
+        "isGitRepo": false,
+        "branch": null,
+        "commit": null,
+        "dirtyCount": 0,
+        "dirtySample": [],
+        "hasReadme": true,
+        "hasAgents": true,
+        "hasManifest": false,
+        "hasPackage": false,
+        "packageName": null,
+        "scriptCount": 0,
+        "roadmapHintCount": 5
+      },
+      "boardPressure": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 22,
+        "pressure": 11,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Scene Carrier",
+        "nodeType": "Game / Spatial Runtime",
+        "palette": "cyan-violet",
+        "accentColors": [
+          "#40d8ff",
+          "#b45cff"
+        ],
+        "rooms": [
+          "Hangar",
+          "Bridge",
+          "Interior Lab",
+          "Capture Bay"
+        ],
+        "rarity": "Epic",
+        "stats": {
+          "mass": 10,
+          "energy": 10,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 7,
+          "dutyPressure": 6,
+          "complexity": 10
+        },
+        "candidateScore": 76,
+        "cardIntent": "Draft a Hapa ship card for hapa-opportunity-node as a Scene Carrier with cyan-violet Hapa/Astros accents."
+      },
+      "rankedCandidate": false,
+      "formation": {
+        "squadronId": "game-spatial-runtime",
+        "squadronName": "Game / Spatial Runtime",
+        "ring": "outer-prototype",
+        "slot": 2,
+        "angle": 4.062,
+        "radius": 61.2,
+        "x": -37.057,
+        "y": 0.25,
+        "z": -48.706,
+        "scale": 0.82
+      }
+    },
+    {
+      "id": "hapa-skills-app",
+      "displayName": "hapa-skills-app",
+      "role": "Discovered local Hapa directory",
+      "meaning": "Detected by Quest Keeper directory scan; verify README/source before treating as canonical.",
+      "section": "Discovered local Hapa directories",
+      "status": "Discovered",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Discovered Local Candidate",
+      "cardState": "discovered",
+      "truthLabels": [
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/hapa-skills-app",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-skills-app",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-skills-app",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.916Z",
+        "verifiedDocCount": 4,
+        "openDocs": [
+          "AGENTS.md missing",
+          "Hapa manifest missing"
+        ]
+      },
+      "repo": {
+        "isGitRepo": false,
+        "branch": null,
+        "commit": null,
+        "dirtyCount": 0,
+        "dirtySample": [],
+        "hasReadme": true,
+        "hasAgents": false,
+        "hasManifest": false,
+        "hasPackage": true,
+        "packageName": "hapa-skills-app",
+        "scriptCount": 8,
+        "roadmapHintCount": 8
+      },
+      "boardPressure": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 22,
+        "pressure": 11,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Command App Cruiser",
+        "nodeType": "Operator App",
+        "palette": "cyan-white",
+        "accentColors": [
+          "#6bd9ff",
+          "#f1d36d"
+        ],
+        "rooms": [
+          "Operator Bridge",
+          "Workspace",
+          "Panel Bay",
+          "Comms"
+        ],
+        "rarity": "Epic",
+        "stats": {
+          "mass": 10,
+          "energy": 10,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 6,
+          "dutyPressure": 6,
+          "complexity": 10
+        },
+        "candidateScore": 76,
+        "cardIntent": "Draft a Hapa ship card for hapa-skills-app as a Command App Cruiser with cyan-white Hapa/Astros accents."
+      },
+      "rankedCandidate": false,
+      "formation": {
+        "squadronId": "operator-app",
+        "squadronName": "Operator App",
+        "ring": "outer-prototype",
+        "slot": 3,
+        "angle": 1.6248,
+        "radius": 56.4,
+        "x": -3.044,
+        "y": 0.25,
+        "z": 56.318,
+        "scale": 0.82
+      }
+    },
+    {
+      "id": "hapa-trellis",
+      "displayName": "hapa-trellis",
+      "role": "Discovered local Hapa directory",
+      "meaning": "Detected by Quest Keeper directory scan; verify README/source before treating as canonical.",
+      "section": "Discovered local Hapa directories",
+      "status": "Discovered",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Discovered Local Candidate",
+      "cardState": "discovered",
+      "truthLabels": [
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/hapa-trellis",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-trellis",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-trellis",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.921Z",
+        "verifiedDocCount": 5,
+        "openDocs": [
+          "AGENTS.md missing",
+          "Hapa manifest missing"
+        ]
+      },
+      "repo": {
+        "isGitRepo": false,
+        "branch": null,
+        "commit": null,
+        "dirtyCount": 0,
+        "dirtySample": [],
+        "hasReadme": true,
+        "hasAgents": false,
+        "hasManifest": false,
+        "hasPackage": true,
+        "packageName": "hapa-trellis-desktop",
+        "scriptCount": 2,
+        "roadmapHintCount": 6
+      },
+      "boardPressure": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 22,
+        "pressure": 11,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Media Fabricator Carrier",
+        "nodeType": "Media Factory",
+        "palette": "magenta-cyan",
+        "accentColors": [
+          "#e849d5",
+          "#41d9ff"
+        ],
+        "rooms": [
+          "Render Deck",
+          "Avatar Bay",
+          "Review Theater",
+          "Cargo Bay"
+        ],
+        "rarity": "Epic",
+        "stats": {
+          "mass": 10,
+          "energy": 10,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 6,
+          "dutyPressure": 6,
+          "complexity": 10
+        },
+        "candidateScore": 76,
+        "cardIntent": "Draft a Hapa ship card for hapa-trellis as a Media Fabricator Carrier with magenta-cyan Hapa/Astros accents."
+      },
+      "rankedCandidate": false,
+      "formation": {
+        "squadronId": "media-factory",
+        "squadronName": "Media Factory",
+        "ring": "outer-prototype",
+        "slot": 4,
+        "angle": -1.6336,
+        "radius": 50,
+        "x": -3.14,
+        "y": 0.25,
+        "z": -49.901,
+        "scale": 0.82
+      }
+    },
+    {
+      "id": "hapa-video",
+      "displayName": "hapa-video",
+      "role": "Discovered local Hapa directory",
+      "meaning": "Detected by Quest Keeper directory scan; verify README/source before treating as canonical.",
+      "section": "Discovered local Hapa directories",
+      "status": "Discovered",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Discovered Local Candidate",
+      "cardState": "discovered",
+      "truthLabels": [
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/hapa-video",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-video",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-video",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.923Z",
+        "verifiedDocCount": 5,
+        "openDocs": [
+          "AGENTS.md missing",
+          "Hapa manifest missing"
+        ]
+      },
+      "repo": {
+        "isGitRepo": false,
+        "branch": null,
+        "commit": null,
+        "dirtyCount": 0,
+        "dirtySample": [],
+        "hasReadme": true,
+        "hasAgents": false,
+        "hasManifest": false,
+        "hasPackage": true,
+        "packageName": "hapa-video-desktop",
+        "scriptCount": 3,
+        "roadmapHintCount": 6
+      },
+      "boardPressure": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 22,
+        "pressure": 11,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Media Fabricator Carrier",
+        "nodeType": "Media Factory",
+        "palette": "magenta-cyan",
+        "accentColors": [
+          "#e849d5",
+          "#41d9ff"
+        ],
+        "rooms": [
+          "Render Deck",
+          "Avatar Bay",
+          "Review Theater",
+          "Cargo Bay"
+        ],
+        "rarity": "Epic",
+        "stats": {
+          "mass": 10,
+          "energy": 10,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 6,
+          "dutyPressure": 6,
+          "complexity": 10
+        },
+        "candidateScore": 76,
+        "cardIntent": "Draft a Hapa ship card for hapa-video as a Media Fabricator Carrier with magenta-cyan Hapa/Astros accents."
+      },
+      "rankedCandidate": false,
+      "formation": {
+        "squadronId": "media-factory",
+        "squadronName": "Media Factory",
+        "ring": "outer-prototype",
+        "slot": 5,
+        "angle": -1.5708,
+        "radius": 50,
+        "x": 0,
+        "y": 0.25,
+        "z": -50,
+        "scale": 0.82
+      }
+    },
+    {
+      "id": "hapa-luminastem-station",
+      "displayName": "hapa-luminastem-station",
+      "role": "LuminaStem media station",
+      "meaning": "3D/audio stem visualization experiments and Gemini/Three-style media surfaces.",
+      "section": "AI, generation, music, and media",
+      "status": "Prototype",
+      "representationStatus": "node_map_candidate",
+      "representationLabel": "Node Map Candidate",
+      "cardState": "prototype",
+      "truthLabels": [
+        "verified_node_map",
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "node-map",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/hapa-luminastem-station",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-luminastem-station",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-luminastem-station",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.875Z",
+        "verifiedDocCount": 5,
+        "openDocs": [
+          "AGENTS.md missing",
+          "Hapa manifest missing",
+          "No visible test/smoke command"
+        ]
+      },
+      "repo": {
+        "isGitRepo": true,
+        "branch": "main",
+        "commit": "345534f7c0f0",
+        "dirtyCount": 2,
+        "dirtySample": [
+          "M .gitignore",
+          "?? SECURITY.md"
+        ],
+        "hasReadme": true,
+        "hasAgents": false,
+        "hasManifest": false,
+        "hasPackage": false,
+        "packageName": null,
+        "scriptCount": 0,
+        "roadmapHintCount": 1
+      },
+      "boardPressure": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 22,
+        "pressure": 11,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Media Fabricator Carrier",
+        "nodeType": "Media Factory",
+        "palette": "magenta-cyan",
+        "accentColors": [
+          "#e849d5",
+          "#41d9ff"
+        ],
+        "rooms": [
+          "Render Deck",
+          "Avatar Bay",
+          "Review Theater",
+          "Cargo Bay"
+        ],
+        "rarity": "Rare",
+        "stats": {
+          "mass": 10,
+          "energy": 10,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 6,
+          "dutyPressure": 3,
+          "complexity": 10
+        },
+        "candidateScore": 74,
+        "cardIntent": "Draft a Hapa ship card for hapa-luminastem-station as a Media Fabricator Carrier with magenta-cyan Hapa/Astros accents."
+      },
+      "rankedCandidate": false,
+      "formation": {
+        "squadronId": "media-factory",
+        "squadronName": "Media Factory",
+        "ring": "outer-prototype",
+        "slot": 6,
+        "angle": -1.508,
+        "radius": 50,
+        "x": 3.14,
+        "y": 0.25,
+        "z": -49.901,
+        "scale": 0.82
+      }
+    },
+    {
+      "id": "hapa-avatar-skill-cms",
+      "displayName": "hapa-avatar-skill-cms",
+      "role": "Discovered local Hapa directory",
+      "meaning": "Detected by Quest Keeper directory scan; verify README/source before treating as canonical.",
+      "section": "Discovered local Hapa directories",
+      "status": "Discovered",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Discovered Local Candidate",
+      "cardState": "discovered",
+      "truthLabels": [
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/hapa-avatar-skill-cms",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-avatar-skill-cms",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-avatar-skill-cms",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.896Z",
+        "verifiedDocCount": 4,
+        "openDocs": [
+          "Hapa manifest missing"
+        ]
+      },
+      "repo": {
+        "isGitRepo": false,
+        "branch": null,
+        "commit": null,
+        "dirtyCount": 0,
+        "dirtySample": [],
+        "hasReadme": true,
+        "hasAgents": true,
+        "hasManifest": false,
+        "hasPackage": false,
+        "packageName": null,
+        "scriptCount": 0,
+        "roadmapHintCount": 2
+      },
+      "boardPressure": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 22,
+        "pressure": 11,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Media Fabricator Carrier",
+        "nodeType": "Media Factory",
+        "palette": "magenta-cyan",
+        "accentColors": [
+          "#e849d5",
+          "#41d9ff"
+        ],
+        "rooms": [
+          "Render Deck",
+          "Avatar Bay",
+          "Review Theater",
+          "Cargo Bay"
+        ],
+        "rarity": "Rare",
+        "stats": {
+          "mass": 10,
+          "energy": 10,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 7,
+          "dutyPressure": 4,
+          "complexity": 10
+        },
+        "candidateScore": 70,
+        "cardIntent": "Draft a Hapa ship card for hapa-avatar-skill-cms as a Media Fabricator Carrier with magenta-cyan Hapa/Astros accents."
+      },
+      "rankedCandidate": false,
+      "formation": {
+        "squadronId": "media-factory",
+        "squadronName": "Media Factory",
+        "ring": "outer-prototype",
+        "slot": 7,
+        "angle": -1.4451,
+        "radius": 50,
+        "x": 6.267,
+        "y": 0.25,
+        "z": -49.606,
+        "scale": 0.82
+      }
+    },
+    {
+      "id": "hapa-avatars-pose-references",
+      "displayName": "Hapa_Avatars_Pose_References",
+      "role": "Discovered local Hapa directory",
+      "meaning": "Detected by Quest Keeper directory scan; verify README/source before treating as canonical.",
+      "section": "Discovered local Hapa directories",
+      "status": "Discovered",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Discovered Local Candidate",
+      "cardState": "discovered",
+      "truthLabels": [
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "inferred_roadmap_hints",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/Hapa_Avatars_Pose_References",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-avatars-pose-references",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-avatars-pose-references",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.897Z",
+        "verifiedDocCount": 1,
+        "openDocs": [
+          "AGENTS.md missing",
+          "Hapa manifest missing",
+          "No visible test/smoke command",
+          "No visible launch/run command"
+        ]
+      },
+      "repo": {
+        "isGitRepo": false,
+        "branch": null,
+        "commit": null,
+        "dirtyCount": 0,
+        "dirtySample": [],
+        "hasReadme": true,
+        "hasAgents": false,
+        "hasManifest": false,
+        "hasPackage": false,
+        "packageName": null,
+        "scriptCount": 0,
+        "roadmapHintCount": 3
+      },
+      "boardPressure": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 22,
+        "pressure": 11,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Media Fabricator Carrier",
+        "nodeType": "Media Factory",
+        "palette": "magenta-cyan",
+        "accentColors": [
+          "#e849d5",
+          "#41d9ff"
+        ],
+        "rooms": [
+          "Render Deck",
+          "Avatar Bay",
+          "Review Theater",
+          "Cargo Bay"
+        ],
+        "rarity": "Rare",
+        "stats": {
+          "mass": 9,
+          "energy": 9,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 6,
+          "dutyPressure": 5,
+          "complexity": 9
+        },
+        "candidateScore": 69,
+        "cardIntent": "Draft a Hapa ship card for Hapa_Avatars_Pose_References as a Media Fabricator Carrier with magenta-cyan Hapa/Astros accents."
+      },
+      "rankedCandidate": false,
+      "formation": {
+        "squadronId": "media-factory",
+        "squadronName": "Media Factory",
+        "ring": "outer-prototype",
+        "slot": 8,
+        "angle": -1.3823,
+        "radius": 50,
+        "x": 9.369,
+        "y": 0.25,
+        "z": -49.114,
+        "scale": 0.82
+      }
+    },
+    {
+      "id": "hapa-avatar-dashboard",
+      "displayName": "hapa-avatar-dashboard",
+      "role": "Discovered local Hapa directory",
+      "meaning": "Detected by Quest Keeper directory scan; verify README/source before treating as canonical.",
+      "section": "Discovered local Hapa directories",
+      "status": "Discovered",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Discovered Local Candidate",
+      "cardState": "discovered",
+      "truthLabels": [
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/hapa-avatar-dashboard",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-avatar-dashboard",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-avatar-dashboard",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.894Z",
+        "verifiedDocCount": 2,
+        "openDocs": [
+          "AGENTS.md missing",
+          "Hapa manifest missing"
+        ]
+      },
+      "repo": {
+        "isGitRepo": false,
+        "branch": null,
+        "commit": null,
+        "dirtyCount": 0,
+        "dirtySample": [],
+        "hasReadme": true,
+        "hasAgents": false,
+        "hasManifest": false,
+        "hasPackage": true,
+        "packageName": "hapa-avatar-dashboard",
+        "scriptCount": 5,
+        "roadmapHintCount": 0
+      },
+      "boardPressure": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 22,
+        "pressure": 11,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Media Fabricator Carrier",
+        "nodeType": "Media Factory",
+        "palette": "magenta-cyan",
+        "accentColors": [
+          "#e849d5",
+          "#41d9ff"
+        ],
+        "rooms": [
+          "Render Deck",
+          "Avatar Bay",
+          "Review Theater",
+          "Cargo Bay"
+        ],
+        "rarity": "Rare",
+        "stats": {
+          "mass": 9,
+          "energy": 10,
+          "armor": 5,
+          "sensors": 7,
+          "crewCapacity": 6,
+          "dutyPressure": 2,
+          "complexity": 9
+        },
+        "candidateScore": 64,
+        "cardIntent": "Draft a Hapa ship card for hapa-avatar-dashboard as a Media Fabricator Carrier with magenta-cyan Hapa/Astros accents."
+      },
+      "rankedCandidate": false,
+      "formation": {
+        "squadronId": "media-factory",
+        "squadronName": "Media Factory",
+        "ring": "outer-prototype",
+        "slot": 9,
+        "angle": -1.3195,
+        "radius": 50,
+        "x": 12.434,
+        "y": 0.25,
+        "z": -48.429,
+        "scale": 0.82
+      }
+    },
+    {
+      "id": "hapa-lore-intro-video",
+      "displayName": "Hapa_Lore_Intro_Video",
+      "role": "Discovered local Hapa directory",
+      "meaning": "Detected by Quest Keeper directory scan; verify README/source before treating as canonical.",
+      "section": "Discovered local Hapa directories",
+      "status": "Discovered",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Discovered Local Candidate",
+      "cardState": "discovered",
+      "truthLabels": [
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/Hapa_Lore_Intro_Video",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-lore-intro-video",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-lore-intro-video",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.911Z",
+        "verifiedDocCount": 1,
+        "openDocs": [
+          "README missing",
+          "AGENTS.md missing",
+          "Hapa manifest missing",
+          "No visible test/smoke command"
+        ]
+      },
+      "repo": {
+        "isGitRepo": false,
+        "branch": null,
+        "commit": null,
+        "dirtyCount": 0,
+        "dirtySample": [],
+        "hasReadme": false,
+        "hasAgents": false,
+        "hasManifest": false,
+        "hasPackage": false,
+        "packageName": null,
+        "scriptCount": 0,
+        "roadmapHintCount": 0
+      },
+      "boardPressure": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 22,
+        "pressure": 11,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Canon Archive Frigate",
+        "nodeType": "Archive / Lore",
+        "palette": "violet-gold",
+        "accentColors": [
+          "#9a76ff",
+          "#f1c96a"
+        ],
+        "rooms": [
+          "Archive",
+          "Index Hall",
+          "Lore Bridge",
+          "Review Alcove"
+        ],
+        "rarity": "Uncommon",
+        "stats": {
+          "mass": 8,
+          "energy": 8,
+          "armor": 5,
+          "sensors": 5,
+          "crewCapacity": 6,
+          "dutyPressure": 2,
+          "complexity": 8
+        },
+        "candidateScore": 54,
+        "cardIntent": "Draft a Hapa ship card for Hapa_Lore_Intro_Video as a Canon Archive Frigate with violet-gold Hapa/Astros accents."
+      },
+      "rankedCandidate": false,
+      "formation": {
+        "squadronId": "archive-lore",
+        "squadronName": "Archive / Lore",
+        "ring": "outer-prototype",
+        "slot": 3,
+        "angle": 3.3216,
+        "radius": 59.6,
+        "x": -58.637,
+        "y": 0.25,
+        "z": -10.67,
+        "scale": 0.82
+      }
+    },
+    {
+      "id": "hapa-proto-dev-alpha-oh-hi-m",
+      "displayName": "hapa-proto-dev-alpha-oh-hi-m",
+      "role": "Discovered local Hapa directory",
+      "meaning": "Detected by Quest Keeper directory scan; verify README/source before treating as canonical.",
+      "section": "Discovered local Hapa directories",
+      "status": "Discovered",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Discovered Local Candidate",
+      "cardState": "discovered",
+      "truthLabels": [
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/hapa-proto-dev-alpha-oh-hi-m",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-proto-dev-alpha-oh-hi-m",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-proto-dev-alpha-oh-hi-m",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.914Z",
+        "verifiedDocCount": 1,
+        "openDocs": [
+          "README missing",
+          "AGENTS.md missing",
+          "Hapa manifest missing",
+          "No visible test/smoke command"
+        ]
+      },
+      "repo": {
+        "isGitRepo": false,
+        "branch": null,
+        "commit": null,
+        "dirtyCount": 0,
+        "dirtySample": [],
+        "hasReadme": false,
+        "hasAgents": false,
+        "hasManifest": false,
+        "hasPackage": false,
+        "packageName": null,
+        "scriptCount": 0,
+        "roadmapHintCount": 0
+      },
+      "boardPressure": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 22,
+        "pressure": 11,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Command App Cruiser",
+        "nodeType": "Operator App",
+        "palette": "cyan-white",
+        "accentColors": [
+          "#6bd9ff",
+          "#f1d36d"
+        ],
+        "rooms": [
+          "Operator Bridge",
+          "Workspace",
+          "Panel Bay",
+          "Comms"
+        ],
+        "rarity": "Uncommon",
+        "stats": {
+          "mass": 8,
+          "energy": 8,
+          "armor": 5,
+          "sensors": 5,
+          "crewCapacity": 6,
+          "dutyPressure": 2,
+          "complexity": 8
+        },
+        "candidateScore": 54,
+        "cardIntent": "Draft a Hapa ship card for hapa-proto-dev-alpha-oh-hi-m as a Command App Cruiser with cyan-white Hapa/Astros accents."
+      },
+      "rankedCandidate": false,
+      "formation": {
+        "squadronId": "operator-app",
+        "squadronName": "Operator App",
+        "ring": "outer-prototype",
+        "slot": 4,
+        "angle": 1.7328,
+        "radius": 56.4,
+        "x": -9.097,
+        "y": 0.25,
+        "z": 55.662,
+        "scale": 0.82
+      }
+    },
+    {
+      "id": "hapa-sprite-development",
+      "displayName": "Hapa_Sprite_Development",
+      "role": "Discovered local Hapa directory",
+      "meaning": "Detected by Quest Keeper directory scan; verify README/source before treating as canonical.",
+      "section": "Discovered local Hapa directories",
+      "status": "Discovered",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Discovered Local Candidate",
+      "cardState": "discovered",
+      "truthLabels": [
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/Hapa_Sprite_Development",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-sprite-development",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-sprite-development",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.919Z",
+        "verifiedDocCount": 3,
+        "openDocs": [
+          "README missing",
+          "AGENTS.md missing",
+          "Hapa manifest missing",
+          "No visible test/smoke command"
+        ]
+      },
+      "repo": {
+        "isGitRepo": false,
+        "branch": null,
+        "commit": null,
+        "dirtyCount": 0,
+        "dirtySample": [],
+        "hasReadme": false,
+        "hasAgents": false,
+        "hasManifest": false,
+        "hasPackage": false,
+        "packageName": null,
+        "scriptCount": 0,
+        "roadmapHintCount": 0
+      },
+      "boardPressure": {
+        "total": 9,
+        "active": 7,
+        "backlog": 3,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 22,
+        "pressure": 11,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Command App Cruiser",
+        "nodeType": "Operator App",
+        "palette": "cyan-white",
+        "accentColors": [
+          "#6bd9ff",
+          "#f1d36d"
+        ],
+        "rooms": [
+          "Operator Bridge",
+          "Workspace",
+          "Panel Bay",
+          "Comms"
+        ],
+        "rarity": "Uncommon",
+        "stats": {
+          "mass": 8,
+          "energy": 8,
+          "armor": 5,
+          "sensors": 5,
+          "crewCapacity": 6,
+          "dutyPressure": 2,
+          "complexity": 8
+        },
+        "candidateScore": 54,
+        "cardIntent": "Draft a Hapa ship card for Hapa_Sprite_Development as a Command App Cruiser with cyan-white Hapa/Astros accents."
+      },
+      "rankedCandidate": false,
+      "formation": {
+        "squadronId": "operator-app",
+        "squadronName": "Operator App",
+        "ring": "outer-prototype",
+        "slot": 5,
+        "angle": 1.8408,
+        "radius": 56.4,
+        "x": -15.044,
+        "y": 0.25,
+        "z": 54.357,
+        "scale": 0.82
+      }
+    },
+    {
+      "id": "hapa-ac",
+      "displayName": "hapa-ac",
+      "role": "Discovered local Hapa directory",
+      "meaning": "Detected by Quest Keeper directory scan; verify README/source before treating as canonical.",
+      "section": "Discovered local Hapa directories",
+      "status": "Discovered",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Discovered Local Candidate",
+      "cardState": "discovered",
+      "truthLabels": [
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/hapa-ac",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-ac",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-ac",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.892Z",
+        "verifiedDocCount": 1,
+        "openDocs": [
+          "README missing",
+          "AGENTS.md missing",
+          "Hapa manifest missing",
+          "No visible test/smoke command"
+        ]
+      },
+      "repo": {
+        "isGitRepo": false,
+        "branch": null,
+        "commit": null,
+        "dirtyCount": 0,
+        "dirtySample": [],
+        "hasReadme": false,
+        "hasAgents": false,
+        "hasManifest": false,
+        "hasPackage": false,
+        "packageName": null,
+        "scriptCount": 0,
+        "roadmapHintCount": 0
+      },
+      "boardPressure": {
+        "total": 8,
+        "active": 6,
+        "backlog": 2,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 25,
+        "pressure": 10,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Utility Scout",
+        "nodeType": "Utility / Discovered Node",
+        "palette": "steel-cyan",
+        "accentColors": [
+          "#8ba4ad",
+          "#39d9ff"
+        ],
+        "rooms": [
+          "Bridge",
+          "Utility Bay",
+          "Cargo Rack",
+          "Review Console"
+        ],
+        "rarity": "Uncommon",
+        "stats": {
+          "mass": 8,
+          "energy": 8,
+          "armor": 5,
+          "sensors": 5,
+          "crewCapacity": 6,
+          "dutyPressure": 2,
+          "complexity": 8
+        },
+        "candidateScore": 52,
+        "cardIntent": "Draft a Hapa ship card for hapa-ac as a Utility Scout with steel-cyan Hapa/Astros accents."
+      },
+      "rankedCandidate": false,
+      "formation": {
+        "squadronId": "utility-discovered-node",
+        "squadronName": "Utility / Discovered Node",
+        "ring": "outer-prototype",
+        "slot": 3,
+        "angle": -0.0449,
+        "radius": 53.2,
+        "x": 53.146,
+        "y": 0.25,
+        "z": -2.387,
+        "scale": 0.82
+      }
+    },
+    {
+      "id": "hapa-artifacts",
+      "displayName": "hapa-artifacts",
+      "role": "Discovered local Hapa directory",
+      "meaning": "Detected by Quest Keeper directory scan; verify README/source before treating as canonical.",
+      "section": "Discovered local Hapa directories",
+      "status": "Discovered",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Discovered Local Candidate",
+      "cardState": "discovered",
+      "truthLabels": [
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/hapa-artifacts",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-artifacts",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-artifacts",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.893Z",
+        "verifiedDocCount": 1,
+        "openDocs": [
+          "README missing",
+          "AGENTS.md missing",
+          "Hapa manifest missing",
+          "No visible test/smoke command"
+        ]
+      },
+      "repo": {
+        "isGitRepo": false,
+        "branch": null,
+        "commit": null,
+        "dirtyCount": 0,
+        "dirtySample": [],
+        "hasReadme": false,
+        "hasAgents": false,
+        "hasManifest": false,
+        "hasPackage": false,
+        "packageName": null,
+        "scriptCount": 0,
+        "roadmapHintCount": 0
+      },
+      "boardPressure": {
+        "total": 8,
+        "active": 6,
+        "backlog": 2,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 25,
+        "pressure": 10,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Utility Scout",
+        "nodeType": "Utility / Discovered Node",
+        "palette": "steel-cyan",
+        "accentColors": [
+          "#8ba4ad",
+          "#39d9ff"
+        ],
+        "rooms": [
+          "Bridge",
+          "Utility Bay",
+          "Cargo Rack",
+          "Review Console"
+        ],
+        "rarity": "Uncommon",
+        "stats": {
+          "mass": 8,
+          "energy": 8,
+          "armor": 5,
+          "sensors": 5,
+          "crewCapacity": 6,
+          "dutyPressure": 2,
+          "complexity": 8
+        },
+        "candidateScore": 52,
+        "cardIntent": "Draft a Hapa ship card for hapa-artifacts as a Utility Scout with steel-cyan Hapa/Astros accents."
+      },
+      "rankedCandidate": false,
+      "formation": {
+        "squadronId": "utility-discovered-node",
+        "squadronName": "Utility / Discovered Node",
+        "ring": "outer-prototype",
+        "slot": 4,
+        "angle": 0.0449,
+        "radius": 53.2,
+        "x": 53.146,
+        "y": 0.25,
+        "z": 2.387,
+        "scale": 0.82
+      }
+    },
+    {
+      "id": "hapa-cu",
+      "displayName": "hapa-cu",
+      "role": "Discovered local Hapa directory",
+      "meaning": "Detected by Quest Keeper directory scan; verify README/source before treating as canonical.",
+      "section": "Discovered local Hapa directories",
+      "status": "Discovered",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Discovered Local Candidate",
+      "cardState": "discovered",
+      "truthLabels": [
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/hapa-cu",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-cu",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-cu",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.897Z",
+        "verifiedDocCount": 1,
+        "openDocs": [
+          "README missing",
+          "AGENTS.md missing",
+          "Hapa manifest missing",
+          "No visible test/smoke command"
+        ]
+      },
+      "repo": {
+        "isGitRepo": false,
+        "branch": null,
+        "commit": null,
+        "dirtyCount": 0,
+        "dirtySample": [],
+        "hasReadme": false,
+        "hasAgents": false,
+        "hasManifest": false,
+        "hasPackage": false,
+        "packageName": null,
+        "scriptCount": 0,
+        "roadmapHintCount": 0
+      },
+      "boardPressure": {
+        "total": 8,
+        "active": 6,
+        "backlog": 2,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 25,
+        "pressure": 10,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Utility Scout",
+        "nodeType": "Utility / Discovered Node",
+        "palette": "steel-cyan",
+        "accentColors": [
+          "#8ba4ad",
+          "#39d9ff"
+        ],
+        "rooms": [
+          "Bridge",
+          "Utility Bay",
+          "Cargo Rack",
+          "Review Console"
+        ],
+        "rarity": "Uncommon",
+        "stats": {
+          "mass": 8,
+          "energy": 8,
+          "armor": 5,
+          "sensors": 5,
+          "crewCapacity": 6,
+          "dutyPressure": 2,
+          "complexity": 8
+        },
+        "candidateScore": 52,
+        "cardIntent": "Draft a Hapa ship card for hapa-cu as a Utility Scout with steel-cyan Hapa/Astros accents."
+      },
+      "rankedCandidate": false,
+      "formation": {
+        "squadronId": "utility-discovered-node",
+        "squadronName": "Utility / Discovered Node",
+        "ring": "outer-prototype",
+        "slot": 5,
+        "angle": 0.1346,
+        "radius": 53.2,
+        "x": 52.719,
+        "y": 0.25,
+        "z": 7.141,
+        "scale": 0.82
+      }
+    },
+    {
+      "id": "hapa-engines",
+      "displayName": "hapa_engines",
+      "role": "Discovered local Hapa directory",
+      "meaning": "Detected by Quest Keeper directory scan; verify README/source before treating as canonical.",
+      "section": "Discovered local Hapa directories",
+      "status": "Discovered",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Discovered Local Candidate",
+      "cardState": "discovered",
+      "truthLabels": [
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/hapa_engines",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-engines",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-engines",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.907Z",
+        "verifiedDocCount": 1,
+        "openDocs": [
+          "README missing",
+          "AGENTS.md missing",
+          "Hapa manifest missing",
+          "No visible test/smoke command"
+        ]
+      },
+      "repo": {
+        "isGitRepo": false,
+        "branch": null,
+        "commit": null,
+        "dirtyCount": 0,
+        "dirtySample": [],
+        "hasReadme": false,
+        "hasAgents": false,
+        "hasManifest": false,
+        "hasPackage": false,
+        "packageName": null,
+        "scriptCount": 0,
+        "roadmapHintCount": 0
+      },
+      "boardPressure": {
+        "total": 8,
+        "active": 6,
+        "backlog": 2,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 25,
+        "pressure": 10,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Utility Scout",
+        "nodeType": "Utility / Discovered Node",
+        "palette": "steel-cyan",
+        "accentColors": [
+          "#8ba4ad",
+          "#39d9ff"
+        ],
+        "rooms": [
+          "Bridge",
+          "Utility Bay",
+          "Cargo Rack",
+          "Review Console"
+        ],
+        "rarity": "Uncommon",
+        "stats": {
+          "mass": 8,
+          "energy": 8,
+          "armor": 5,
+          "sensors": 5,
+          "crewCapacity": 6,
+          "dutyPressure": 2,
+          "complexity": 8
+        },
+        "candidateScore": 52,
+        "cardIntent": "Draft a Hapa ship card for hapa_engines as a Utility Scout with steel-cyan Hapa/Astros accents."
+      },
+      "rankedCandidate": false,
+      "formation": {
+        "squadronId": "utility-discovered-node",
+        "squadronName": "Utility / Discovered Node",
+        "ring": "outer-prototype",
+        "slot": 6,
+        "angle": 0.2244,
+        "radius": 53.2,
+        "x": 51.866,
+        "y": 0.25,
+        "z": 11.838,
+        "scale": 0.82
+      }
+    },
+    {
+      "id": "hapa-media-snapshot-12-25-2025",
+      "displayName": "hapa-media-snapshot-12-25-2025",
+      "role": "Discovered local Hapa directory",
+      "meaning": "Detected by Quest Keeper directory scan; verify README/source before treating as canonical.",
+      "section": "Discovered local Hapa directories",
+      "status": "Discovered",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Discovered Local Candidate",
+      "cardState": "discovered",
+      "truthLabels": [
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/hapa-media-snapshot-12-25-2025",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-media-snapshot-12-25-2025",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-media-snapshot-12-25-2025",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.911Z",
+        "verifiedDocCount": 1,
+        "openDocs": [
+          "README missing",
+          "AGENTS.md missing",
+          "Hapa manifest missing",
+          "No visible test/smoke command"
+        ]
+      },
+      "repo": {
+        "isGitRepo": false,
+        "branch": null,
+        "commit": null,
+        "dirtyCount": 0,
+        "dirtySample": [],
+        "hasReadme": false,
+        "hasAgents": false,
+        "hasManifest": false,
+        "hasPackage": false,
+        "packageName": null,
+        "scriptCount": 0,
+        "roadmapHintCount": 0
+      },
+      "boardPressure": {
+        "total": 8,
+        "active": 6,
+        "backlog": 2,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 25,
+        "pressure": 10,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Media Fabricator Carrier",
+        "nodeType": "Media Factory",
+        "palette": "magenta-cyan",
+        "accentColors": [
+          "#e849d5",
+          "#41d9ff"
+        ],
+        "rooms": [
+          "Render Deck",
+          "Avatar Bay",
+          "Review Theater",
+          "Cargo Bay"
+        ],
+        "rarity": "Uncommon",
+        "stats": {
+          "mass": 8,
+          "energy": 8,
+          "armor": 5,
+          "sensors": 5,
+          "crewCapacity": 6,
+          "dutyPressure": 2,
+          "complexity": 8
+        },
+        "candidateScore": 52,
+        "cardIntent": "Draft a Hapa ship card for hapa-media-snapshot-12-25-2025 as a Media Fabricator Carrier with magenta-cyan Hapa/Astros accents."
+      },
+      "rankedCandidate": false,
+      "formation": {
+        "squadronId": "media-factory",
+        "squadronName": "Media Factory",
+        "ring": "outer-prototype",
+        "slot": 10,
+        "angle": -1.2566,
+        "radius": 50,
+        "x": 15.451,
+        "y": 0.25,
+        "z": -47.553,
+        "scale": 0.82
+      }
+    },
+    {
+      "id": "hapa-production-runs",
+      "displayName": "hapa-production-runs",
+      "role": "Discovered local Hapa directory",
+      "meaning": "Detected by Quest Keeper directory scan; verify README/source before treating as canonical.",
+      "section": "Discovered local Hapa directories",
+      "status": "Discovered",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Discovered Local Candidate",
+      "cardState": "discovered",
+      "truthLabels": [
+        "verified_quest_keeper_board",
+        "verified_local_files",
+        "generated_ship_mapping"
+      ],
+      "sources": [
+        "directory-scan",
+        "quest-keeper"
+      ],
+      "sourcePath": "/Users/calderwong/Desktop/hapa-production-runs",
+      "sourceExists": true,
+      "questKeeper": {
+        "projectId": "hapa-app-hapa-production-runs",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-production-runs",
+        "coverage": "up_to_protocol",
+        "lastEventType": "checkpoint",
+        "lastEventTs": "2026-05-31T05:05:32.913Z",
+        "verifiedDocCount": 1,
+        "openDocs": [
+          "README missing",
+          "AGENTS.md missing",
+          "Hapa manifest missing",
+          "No visible test/smoke command"
+        ]
+      },
+      "repo": {
+        "isGitRepo": false,
+        "branch": null,
+        "commit": null,
+        "dirtyCount": 0,
+        "dirtySample": [],
+        "hasReadme": false,
+        "hasAgents": false,
+        "hasManifest": false,
+        "hasPackage": false,
+        "packageName": null,
+        "scriptCount": 0,
+        "roadmapHintCount": 0
+      },
+      "boardPressure": {
+        "total": 8,
+        "active": 6,
+        "backlog": 2,
+        "ready": 4,
+        "inProgress": 0,
+        "review": 0,
+        "blocked": 0,
+        "done": 2,
+        "progress": 25,
+        "pressure": 10,
+        "band": "medium"
+      },
+      "shipPrototype": {
+        "shipClass": "Utility Scout",
+        "nodeType": "Utility / Discovered Node",
+        "palette": "steel-cyan",
+        "accentColors": [
+          "#8ba4ad",
+          "#39d9ff"
+        ],
+        "rooms": [
+          "Bridge",
+          "Utility Bay",
+          "Cargo Rack",
+          "Review Console"
+        ],
+        "rarity": "Uncommon",
+        "stats": {
+          "mass": 8,
+          "energy": 8,
+          "armor": 5,
+          "sensors": 5,
+          "crewCapacity": 6,
+          "dutyPressure": 2,
+          "complexity": 8
+        },
+        "candidateScore": 52,
+        "cardIntent": "Draft a Hapa ship card for hapa-production-runs as a Utility Scout with steel-cyan Hapa/Astros accents."
+      },
+      "rankedCandidate": false,
+      "formation": {
+        "squadronId": "utility-discovered-node",
+        "squadronName": "Utility / Discovered Node",
+        "ring": "outer-prototype",
+        "slot": 7,
+        "angle": 0.3142,
+        "radius": 53.2,
+        "x": 50.596,
+        "y": 0.25,
+        "z": 16.44,
+        "scale": 0.82
+      }
+    }
+  ],
+  "safety": {
+    "fleetManifestReplaced": false,
+    "canonPromotionClaimed": false,
+    "unityRuntimeParityClaimed": false,
+    "physicalPhoneAcceptanceClaimed": false,
+    "note": "Non-core node ships are generated representations for prototype navigation until separately promoted."
+  }
+}

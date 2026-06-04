@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.phase13.promotion_wave2_shortlist.v0.1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "taskId",
+    "truthStatus",
+    "summary",
+    "recommendedBatch",
+    "rankedCandidates",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "0.1.0"
+    },
+    "taskId": {
+      "const": "phase13-promotion-wave-2-shortlist"
+    },
+    "truthStatus": {
+      "const": "promotion_shortlist_only_no_runtime_state_change"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "recommendedBatch": {
+      "type": "array"
+    },
+    "rankedCandidates": {
+      "type": "array"
+    },
+    "safety": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

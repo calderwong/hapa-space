@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.phase13.promotion_wave3_shortlist_contract.v0.1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "taskId",
+    "truthStatus",
+    "summary",
+    "recommendedBatch",
+    "selectedPilots",
+    "projectedPilots",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "0.1.0"
+    },
+    "taskId": {
+      "const": "phase13-promotion-wave-3-shortlist-contract"
+    },
+    "truthStatus": {
+      "const": "promotion_wave3_contract_preview_no_runtime_state_change"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "recommendedBatch": {
+      "type": "array"
+    },
+    "selectedPilots": {
+      "type": "array"
+    },
+    "projectedPilots": {
+      "type": "array"
+    },
+    "safety": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

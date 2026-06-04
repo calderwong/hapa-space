@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hapa.local/schemas/phase13_batch1_source_behavior_equivalence_gate.schema.json",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "taskId",
+    "phase",
+    "truthStatus",
+    "source",
+    "summary",
+    "nodes",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "string"
+    },
+    "generatedAt": {
+      "type": "string"
+    },
+    "taskId": {
+      "const": "phase13-batch1-source-behavior-equivalence-gate"
+    },
+    "phase": {
+      "type": "string"
+    },
+    "truthStatus": {
+      "const": "source_behavior_equivalence_gate_no_promotion"
+    },
+    "source": {
+      "type": "object"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "nodes": {
+      "type": "array"
+    },
+    "safety": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": false
+}

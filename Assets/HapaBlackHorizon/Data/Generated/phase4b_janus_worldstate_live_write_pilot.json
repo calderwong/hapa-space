@@ -19,14 +19,14 @@
   },
   "target": {
     "system": "hapa-janus-world-node",
-    "repoPath": "$HAPA_DESKTOP_ROOT/hapa-janus-world-node",
-    "databasePath": "$HAPA_DESKTOP_ROOT/hapa-janus-world-node/data/hapa_janus_world_node.sqlite3",
+    "repoPath": "/Users/calderwong/Desktop/hapa-janus-world-node",
+    "databasePath": "/Users/calderwong/Desktop/hapa-janus-world-node/data/hapa_janus_world_node.sqlite3",
     "writeSurface": "FastAPI TestClient against the local Janus app and local SQLite store.",
     "externalNetworkCalls": 0
   },
   "authority": {
     "grantId": "human-authorization-grant-2026-05-31",
-    "grantPath": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
+    "grantPath": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
     "credentialProfile": "janus-local-worldstate-writer",
     "credentialSource": "local Janus token file",
     "credentialSecretValueLoaded": true,
@@ -34,8 +34,8 @@
     "credentialFilePathStored": false,
     "rawCredentialValuesEmitted": 0,
     "authorizationHeaderValuesStored": false,
-    "operationLedgerPath": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_authority_operation_ledger.json",
-    "redactionHarnessPath": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_secret_profile_redaction_harness.json"
+    "operationLedgerPath": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase4b_authority_operation_ledger.json",
+    "redactionHarnessPath": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase4b_secret_profile_redaction_harness.json"
   },
   "command": {
     "command_id": "janus-live-write-proof-8c74604f4e3d75d6",
@@ -55,11 +55,11 @@
       "operationId": "authop-janus-live-write-eca997874f73a1c4",
       "grantId": "human-authorization-grant-2026-05-31",
       "pilot": "janus-worldstate-live-write-readback",
-      "rollbackManifest": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-janus-worldstate-live-write-pilot/rollback_manifest.json",
+      "rollbackManifest": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/rollback/phase4b-janus-worldstate-live-write-pilot/rollback_manifest.json",
       "sourceRefs": {
-        "janusBridge": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/janus_world_state_bridge.json",
-        "humanGrant": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
-        "authorityLedger": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_authority_operation_ledger.json"
+        "janusBridge": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/janus_world_state_bridge.json",
+        "humanGrant": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
+        "authorityLedger": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase4b_authority_operation_ledger.json"
       }
     }
   },
@@ -101,28 +101,28 @@
     "evidenceLinks": [
       {
         "label": "Pilot JSON",
-        "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_janus_worldstate_live_write_pilot.json"
+        "href": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase4b_janus_worldstate_live_write_pilot.json"
       },
       {
         "label": "Rollback manifest",
-        "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-janus-worldstate-live-write-pilot/rollback_manifest.json"
+        "href": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/rollback/phase4b-janus-worldstate-live-write-pilot/rollback_manifest.json"
       },
       {
         "label": "Human authorization grant",
-        "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md"
+        "href": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md"
       }
     ],
     "rollback": {
       "required": true,
       "status": "rollback_available",
-      "manifestPath": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-janus-worldstate-live-write-pilot/rollback_manifest.json",
-      "backupPath": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-janus-worldstate-live-write-pilot/janus-worldstate-before-authop-janus-live-write-eca997874f73a1c4.sqlite3"
+      "manifestPath": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/rollback/phase4b-janus-worldstate-live-write-pilot/rollback_manifest.json",
+      "backupPath": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/rollback/phase4b-janus-worldstate-live-write-pilot/janus-worldstate-before-authop-janus-live-write-eca997874f73a1c4.sqlite3"
     },
     "redactionProof": {
       "secretValuesStored": 0,
       "rawCredentialValuesEmitted": 0,
       "credentialProfileReferenceOnly": true,
-      "redactionHarnessPath": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_secret_profile_redaction_harness.json"
+      "redactionHarnessPath": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase4b_secret_profile_redaction_harness.json"
     },
     "authorityBoundary": {
       "credentialFilesRead": 1,
@@ -143,13 +143,13 @@
     "target": {
       "system": "hapa-janus-world-node",
       "dataset": "local_sqlite_world_state",
-      "databasePath": "$HAPA_DESKTOP_ROOT/hapa-janus-world-node/data/hapa_janus_world_node.sqlite3"
+      "databasePath": "/Users/calderwong/Desktop/hapa-janus-world-node/data/hapa_janus_world_node.sqlite3"
     },
     "backup": {
       "created": true,
       "createdAt": "2026-05-31T08:42:22Z",
-      "sourcePath": "$HAPA_DESKTOP_ROOT/hapa-janus-world-node/data/hapa_janus_world_node.sqlite3",
-      "backupPath": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-janus-worldstate-live-write-pilot/janus-worldstate-before-authop-janus-live-write-eca997874f73a1c4.sqlite3",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-janus-world-node/data/hapa_janus_world_node.sqlite3",
+      "backupPath": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/rollback/phase4b-janus-worldstate-live-write-pilot/janus-worldstate-before-authop-janus-live-write-eca997874f73a1c4.sqlite3",
       "backupSha256": "08abe9a79e97bd9ef1eccb557c0ec90fc34083c5f70db477bdb11b5c6bde6420",
       "sourceSha256BeforeWrite": "db290b0d7f1b4a78ae7e6c1ab2034bb66f68d4c605cf4676cac2540335f662bc"
     },
@@ -200,42 +200,42 @@
   "sourceAnchors": [
     {
       "label": "Human authorization grant",
-      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
+      "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
       "exists": true,
       "purpose": "Authorizes scoped live writes with audit, redaction, rollback, and verification.",
       "sha256": "569c076feb7634edfdde8e2b5bd51a8f4bdcec4382eab00a09f3cd104d59c325"
     },
     {
       "label": "Authority operation ledger",
-      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_authority_operation_ledger.json",
+      "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase4b_authority_operation_ledger.json",
       "exists": true,
       "purpose": "Defines required privileged operation fields.",
       "sha256": "0b9be7496cbfc8b0605a1435e4f5dcfb136edca1515c3814b6110667938dea31"
     },
     {
       "label": "Secret redaction harness",
-      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_secret_profile_redaction_harness.json",
+      "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase4b_secret_profile_redaction_harness.json",
       "exists": true,
       "purpose": "Provides redaction patterns and credential-profile conventions.",
       "sha256": "e8efcadb638ee948193019c839a6067823eb24014d1f6e83cd8cee39da850665"
     },
     {
       "label": "Janus world-state bridge",
-      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/janus_world_state_bridge.json",
+      "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/janus_world_state_bridge.json",
       "exists": true,
       "purpose": "Provides the generated proposal-world-state command vocabulary.",
       "sha256": "dfac521605d2106e93fa248c42142e6deb41e7f4773e894ffb58af4cf3869a13"
     },
     {
       "label": "Janus read-only handshake",
-      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/janus_readonly_handshake.json",
+      "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/janus_readonly_handshake.json",
       "exists": true,
       "purpose": "Provides Janus endpoint and temp TestClient proof.",
       "sha256": "d9eaf46405f6f14f45493e8e99603bc25b0248c202f023b11ab75b7145810285"
     },
     {
       "label": "Phase 4B authority architecture pass",
-      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4B_AUTHORITY_ARCHITECTURE_PASS_2026-05-31.md",
+      "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/PHASE4B_AUTHORITY_ARCHITECTURE_PASS_2026-05-31.md",
       "exists": true,
       "purpose": "Defines this authority-aware implementation pass.",
       "sha256": "6f2170795e780050586f7fa6646ed7d2d081df0fc9e67d9f3cb35d12bd77e54f"

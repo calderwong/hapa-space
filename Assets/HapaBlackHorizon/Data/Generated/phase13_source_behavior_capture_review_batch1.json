@@ -1,0 +1,2082 @@
+{
+  "schemaVersion": "0.1.0",
+  "generatedAt": "2026-06-04T05:31:37.491Z",
+  "taskId": "phase13-source-behavior-capture-review-batch1",
+  "phase": "Phase 13 / Source Behavior Equivalence",
+  "truthStatus": "browser_capture_review_contract_match_no_promotion",
+  "source": {
+    "comparisonArtifact": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase13_source_behavior_comparison_batch1.json",
+    "comparisonContractHash": "76082e3bf1341411883455cf6f95d8032e25fa66bc71a24708fecb13be58bf75",
+    "captureDir": "hapa-mvp-demo-notes/phase13_source_behavior_capture_review_batch1_screenshots",
+    "browserBaseUrl": "http://127.0.0.1:5177/web-demo.html"
+  },
+  "summary": {
+    "nodeCount": 10,
+    "screenshotCount": 10,
+    "roomReviewRowCount": 40,
+    "selectedNodeMatchCount": 10,
+    "allNodeSelectedMatchCount": 10,
+    "interiorWalkableCount": 10,
+    "workboardReadyCount": 10,
+    "runtimeSeedTierCount": 10,
+    "fullParityUnclaimedCount": 10,
+    "sourceBehaviorEquivalenceVerifiedCount": 0,
+    "physicalPhoneAcceptedCount": 0,
+    "unityBrowserPilotAcceptedCount": 0,
+    "fullParityClaims": 0,
+    "canonPromotedCount": 0,
+    "generatedAssetPromotedCount": 0,
+    "captureHash": "7ffb331bc364cc83899690ea8f2541e66db02a949949c51871d10d3ecbc9e192",
+    "roomCapturedContractMatchCount": 40,
+    "roomGapCount": 0,
+    "sourceBehaviorPromotionReadyCount": 0
+  },
+  "captures": [
+    {
+      "nodeId": "hapa-dev-proto",
+      "displayName": "hapa-dev-proto",
+      "url": "http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-dev-proto&v=phase13-capture-review-batch1",
+      "screenshotFileName": "hapa-dev-proto.png",
+      "screenshotHash": "709f98dd6730bc1c89843ca2bf37f7bab1327fc6e2cddfafe56a32fb9eda6a7d",
+      "state": {
+        "allNodeSelected": "hapa-dev-proto",
+        "allNodeSelectedBuildableTruth": "buildable runtime card",
+        "allNodeSelectedCanonTruth": "not canon-promoted",
+        "allNodeSelectedInteriorTruth": "walkable browser interior",
+        "allNodeSelectedPrimaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+        "allNodeSelectedWorkboardActive": "7",
+        "allNodeSelectedWorkboardBlocked": "0",
+        "allNodeSelectedWorkboardReview": "0",
+        "interiorExteriorHidden": "true",
+        "interiorPass": "phase7-walkable-interior-v1",
+        "interiorRoom": "Bridge",
+        "interiorWalkable": "true",
+        "phoneBridgeStatus": "linked",
+        "roomButtons": [
+          {
+            "filterColumn": "backlog",
+            "room": "Bridge",
+            "text": "Bridge"
+          },
+          {
+            "filterColumn": "ready",
+            "room": "Comms",
+            "text": "Comms"
+          },
+          {
+            "filterColumn": "in_progress",
+            "room": "Card Bay",
+            "text": "Card Bay"
+          },
+          {
+            "filterColumn": "review",
+            "room": "Archive",
+            "text": "Archive"
+          },
+          {
+            "filterColumn": "done",
+            "room": "Holo Table",
+            "text": "Holo Table"
+          },
+          {
+            "filterColumn": "blocked",
+            "room": "Med Bay",
+            "text": "Med Bay"
+          },
+          {
+            "filterColumn": "all",
+            "room": "all",
+            "text": "All Work"
+          }
+        ],
+        "roomState": "walkable",
+        "roomTitle": "Bridge",
+        "selectedNode": "hapa-dev-proto",
+        "shipParityFullVerified": "0",
+        "shipParityPass": "phase12-all-node-ship-functionality-parity-v1",
+        "shipParitySelectedScore": "72",
+        "shipParitySelectedTier": "runtime_walkable_reference_seed",
+        "shipParityUnityPending": "42",
+        "socketReadout": "phone bridge linked",
+        "terminalState": "online",
+        "title": "Hapa Black Horizon Web Demo",
+        "url": "http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-dev-proto&v=phase13-capture-review-batch1",
+        "viewMode": "interior",
+        "visualPass": "phase7-web-visual-parity-polish-v1",
+        "workboardActive": "107",
+        "workboardBlocked": "1",
+        "workboardCards": [
+          {
+            "column": "in_progress",
+            "text": "P0 / doing / GreenCapture and review source behavior Batch 1 runtime seed ships",
+            "title": "phase13-source-behavior-capture-review-batch1 / hapa-space / Phase 13 / Source Behavior Equivalence"
+          },
+          {
+            "column": "review",
+            "text": "P0 / review / BlueRun source behavior comparison Batch 1 for runtime seed ships",
+            "title": "phase13-source-behavior-comparison-batch1 / hapa-space / Phase 13 / Source Behavior Equivalence"
+          },
+          {
+            "column": "review",
+            "text": "P0 / review / BlueCreate source behavior equivalence review packets V1",
+            "title": "phase13-source-behavior-equivalence-review-packets-v1 / hapa-space / Phase 13 / Source Behavior Equivalence"
+          },
+          {
+            "column": "review",
+            "text": "P0 / review / RedImplement Unity presenter rows for missing browser pilots",
+            "title": "phase13-unity-browser-pilot-presenter-rows-batch1-plus-gaps / hapa-black-horizon-mvp / Phase 13 / Unity Acceptance Runtime Rows"
+          },
+          {
+            "column": "review",
+            "text": "P0 / review / BluePromote first Phase 13 browser/runtime pilot batch",
+            "title": "phase13-runtime-promotion-wave-1 / hapa,hapa-overwatch-kanban,hapa-quest-keeper / Phase 13 / Parity Promotion Wave 1"
+          }
+        ],
+        "workboardCounts": [
+          {
+            "column": "backlog",
+            "text": "backlog1"
+          },
+          {
+            "column": "ready",
+            "text": "ready0"
+          },
+          {
+            "column": "in_progress",
+            "text": "doing1"
+          },
+          {
+            "column": "review",
+            "text": "review104"
+          },
+          {
+            "column": "done",
+            "text": "done35"
+          },
+          {
+            "column": "blocked",
+            "text": "blocked1"
+          }
+        ],
+        "workboardLastRefresh": "2026-06-04T05:27:24.281Z",
+        "workboardNode": "hapa-dev-proto",
+        "workboardPass": "phase9-node-workboard-interiors-v1",
+        "workboardReady": "true",
+        "workboardReview": "104",
+        "workboardSource": "live",
+        "workboardSourceTasks": "240",
+        "workboardState": "107 active",
+        "workboardTitle": "Command Station / Integration Control",
+        "workboardTopCards": "6"
+      },
+      "captureChecks": {
+        "selectedNodeMatches": true,
+        "allNodeSelectedMatches": true,
+        "interiorMode": true,
+        "interiorWalkable": true,
+        "workboardReady": true,
+        "workboardNodePresent": true,
+        "fullParityUnclaimed": true,
+        "runtimeSeedTier": true
+      },
+      "roomReviewRows": [
+        {
+          "roomName": "Operator Bridge",
+          "sourceBehaviorTarget": "Main Hapa AG app / route workflow: Operator Bridge",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "browserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+          "workboardEvidenceState": "captured_in_browser_dataset_and_panel",
+          "telemetryEvidenceState": "captured_board_pressure_dataset",
+          "reviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          },
+          "reviewRationale": "Browser screenshot/state, workboard panel, and telemetry pressure were captured for this generated room contract. This is a capture-match against the generated room contract only; source behavior equivalence and full parity remain unverified.",
+          "evidenceGap": null
+        },
+        {
+          "roomName": "Workspace",
+          "sourceBehaviorTarget": "Main Hapa AG app / route workflow: Workspace",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "browserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+          "workboardEvidenceState": "captured_in_browser_dataset_and_panel",
+          "telemetryEvidenceState": "captured_board_pressure_dataset",
+          "reviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          },
+          "reviewRationale": "Browser screenshot/state, workboard panel, and telemetry pressure were captured for this generated room contract. This is a capture-match against the generated room contract only; source behavior equivalence and full parity remain unverified.",
+          "evidenceGap": null
+        },
+        {
+          "roomName": "Panel Bay",
+          "sourceBehaviorTarget": "Main Hapa AG app / route workflow: Panel Bay",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "browserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+          "workboardEvidenceState": "captured_in_browser_dataset_and_panel",
+          "telemetryEvidenceState": "captured_board_pressure_dataset",
+          "reviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          },
+          "reviewRationale": "Browser screenshot/state, workboard panel, and telemetry pressure were captured for this generated room contract. This is a capture-match against the generated room contract only; source behavior equivalence and full parity remain unverified.",
+          "evidenceGap": null
+        },
+        {
+          "roomName": "Comms",
+          "sourceBehaviorTarget": "Main Hapa AG app / route workflow: Comms",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "browserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+          "workboardEvidenceState": "captured_in_browser_dataset_and_panel",
+          "telemetryEvidenceState": "captured_board_pressure_dataset",
+          "reviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          },
+          "reviewRationale": "Browser screenshot/state, workboard panel, and telemetry pressure were captured for this generated room contract. This is a capture-match against the generated room contract only; source behavior equivalence and full parity remain unverified.",
+          "evidenceGap": null
+        }
+      ],
+      "truthBoundary": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "screenshotPath": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/phase13_source_behavior_capture_review_batch1_screenshots/hapa-dev-proto.png",
+      "screenshotRelativePath": "hapa-mvp-demo-notes/phase13_source_behavior_capture_review_batch1_screenshots/hapa-dev-proto.png"
+    },
+    {
+      "nodeId": "hapa-telemetry-node",
+      "displayName": "hapa-telemetry-node",
+      "url": "http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-telemetry-node&v=phase13-capture-review-batch1",
+      "screenshotFileName": "hapa-telemetry-node.png",
+      "screenshotHash": "303fbbdfde0589b228f8ddd6ec972d1c938fe59c533e7537e8d284be0f28b6e3",
+      "state": {
+        "allNodeSelected": "hapa-telemetry-node",
+        "allNodeSelectedBuildableTruth": "buildable runtime card",
+        "allNodeSelectedCanonTruth": "not canon-promoted",
+        "allNodeSelectedInteriorTruth": "walkable browser interior",
+        "allNodeSelectedPrimaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+        "allNodeSelectedWorkboardActive": "7",
+        "allNodeSelectedWorkboardBlocked": "0",
+        "allNodeSelectedWorkboardReview": "0",
+        "interiorExteriorHidden": "true",
+        "interiorPass": "phase7-walkable-interior-v1",
+        "interiorRoom": "Bridge",
+        "interiorWalkable": "true",
+        "phoneBridgeStatus": "linked",
+        "roomButtons": [
+          {
+            "filterColumn": "backlog",
+            "room": "Bridge",
+            "text": "Bridge"
+          },
+          {
+            "filterColumn": "ready",
+            "room": "Sensor Deck",
+            "text": "Sensor Deck"
+          },
+          {
+            "filterColumn": "in_progress",
+            "room": "Navigation",
+            "text": "Navigation"
+          },
+          {
+            "filterColumn": "review",
+            "room": "Med Bay",
+            "text": "Med Bay"
+          },
+          {
+            "filterColumn": "all",
+            "room": "all",
+            "text": "All Work"
+          }
+        ],
+        "roomState": "walkable",
+        "roomTitle": "Bridge",
+        "selectedNode": "hapa-telemetry-node",
+        "shipParityFullVerified": "0",
+        "shipParityPass": "phase12-all-node-ship-functionality-parity-v1",
+        "shipParitySelectedScore": "72",
+        "shipParitySelectedTier": "runtime_walkable_reference_seed",
+        "shipParityUnityPending": "42",
+        "socketReadout": "phone bridge linked",
+        "terminalState": "online",
+        "title": "Hapa Black Horizon Web Demo",
+        "url": "http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-telemetry-node&v=phase13-capture-review-batch1",
+        "viewMode": "interior",
+        "visualPass": "phase7-web-visual-parity-polish-v1",
+        "workboardActive": "0",
+        "workboardBlocked": "0",
+        "workboardCards": [
+          {
+            "column": "done",
+            "text": "P0 / done / BlueGenerated data runtime loader contract",
+            "title": "phase3b-generated-data-runtime-loader-contract / hapa-telemetry-node / Phase 3B / Generated Data"
+          },
+          {
+            "column": "done",
+            "text": "P0 / done / BlueReal node health and capability ingest",
+            "title": "phase2-real-node-capability-ingest / hapa-telemetry-node / Phase 2 / Live Truth"
+          },
+          {
+            "column": "done",
+            "text": "P0 / done / GreenFirst real read-only node duty",
+            "title": "first-real-readonly-node-duty / hapa-telemetry-node / Phase 1 / Live Ops"
+          },
+          {
+            "column": "done",
+            "text": "P0 / done / GreenFirst real read-only telemetry duty",
+            "title": "telemetry-readonly-duty / hapa-telemetry-node / Phase 1 / Live Truth"
+          },
+          {
+            "column": "done",
+            "text": "P1 / done / BlueCrew duty scheduler v1",
+            "title": "phase3b-crew-duty-scheduler-v1 / hapa-telemetry-node / Phase 3B / Crew Duties"
+          }
+        ],
+        "workboardCounts": [
+          {
+            "column": "backlog",
+            "text": "backlog0"
+          },
+          {
+            "column": "ready",
+            "text": "ready0"
+          },
+          {
+            "column": "in_progress",
+            "text": "doing0"
+          },
+          {
+            "column": "review",
+            "text": "review0"
+          },
+          {
+            "column": "done",
+            "text": "done6"
+          },
+          {
+            "column": "blocked",
+            "text": "blocked0"
+          }
+        ],
+        "workboardLastRefresh": "2026-06-04T05:27:26.170Z",
+        "workboardNode": "hapa-telemetry-node",
+        "workboardPass": "phase9-node-workboard-interiors-v1",
+        "workboardReady": "true",
+        "workboardReview": "0",
+        "workboardSource": "live",
+        "workboardSourceTasks": "240",
+        "workboardState": "0 active",
+        "workboardTitle": "Sensor Deck / Runtime Health",
+        "workboardTopCards": "6"
+      },
+      "captureChecks": {
+        "selectedNodeMatches": true,
+        "allNodeSelectedMatches": true,
+        "interiorMode": true,
+        "interiorWalkable": true,
+        "workboardReady": true,
+        "workboardNodePresent": true,
+        "fullParityUnclaimed": true,
+        "runtimeSeedTier": true
+      },
+      "roomReviewRows": [
+        {
+          "roomName": "Crew Registry",
+          "sourceBehaviorTarget": "Telemetry/discovery / dispatch crew: Crew Registry",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "browserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+          "workboardEvidenceState": "captured_in_browser_dataset_and_panel",
+          "telemetryEvidenceState": "captured_board_pressure_dataset",
+          "reviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          },
+          "reviewRationale": "Browser screenshot/state, workboard panel, and telemetry pressure were captured for this generated room contract. This is a capture-match against the generated room contract only; source behavior equivalence and full parity remain unverified.",
+          "evidenceGap": null
+        },
+        {
+          "roomName": "Dispatch Bay",
+          "sourceBehaviorTarget": "Telemetry/discovery / dispatch crew: Dispatch Bay",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "browserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+          "workboardEvidenceState": "captured_in_browser_dataset_and_panel",
+          "telemetryEvidenceState": "captured_board_pressure_dataset",
+          "reviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          },
+          "reviewRationale": "Browser screenshot/state, workboard panel, and telemetry pressure were captured for this generated room contract. This is a capture-match against the generated room contract only; source behavior equivalence and full parity remain unverified.",
+          "evidenceGap": null
+        },
+        {
+          "roomName": "Protocol Console",
+          "sourceBehaviorTarget": "Telemetry/discovery / dispatch crew: Protocol Console",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "browserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+          "workboardEvidenceState": "captured_in_browser_dataset_and_panel",
+          "telemetryEvidenceState": "captured_board_pressure_dataset",
+          "reviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          },
+          "reviewRationale": "Browser screenshot/state, workboard panel, and telemetry pressure were captured for this generated room contract. This is a capture-match against the generated room contract only; source behavior equivalence and full parity remain unverified.",
+          "evidenceGap": null
+        },
+        {
+          "roomName": "Recruitment",
+          "sourceBehaviorTarget": "Telemetry/discovery / dispatch crew: Recruitment",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "browserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+          "workboardEvidenceState": "captured_in_browser_dataset_and_panel",
+          "telemetryEvidenceState": "captured_board_pressure_dataset",
+          "reviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          },
+          "reviewRationale": "Browser screenshot/state, workboard panel, and telemetry pressure were captured for this generated room contract. This is a capture-match against the generated room contract only; source behavior equivalence and full parity remain unverified.",
+          "evidenceGap": null
+        }
+      ],
+      "truthBoundary": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "screenshotPath": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/phase13_source_behavior_capture_review_batch1_screenshots/hapa-telemetry-node.png",
+      "screenshotRelativePath": "hapa-mvp-demo-notes/phase13_source_behavior_capture_review_batch1_screenshots/hapa-telemetry-node.png"
+    },
+    {
+      "nodeId": "hapa-anvil-node",
+      "displayName": "hapa-anvil-node",
+      "url": "http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-anvil-node&v=phase13-capture-review-batch1",
+      "screenshotFileName": "hapa-anvil-node.png",
+      "screenshotHash": "9e2d57cdd1ea05835e1e0b09cc6ba0a34d6b891f276b48e81793b1c169a94c8e",
+      "state": {
+        "allNodeSelected": "hapa-anvil-node",
+        "allNodeSelectedBuildableTruth": "buildable runtime card",
+        "allNodeSelectedCanonTruth": "not canon-promoted",
+        "allNodeSelectedInteriorTruth": "walkable browser interior",
+        "allNodeSelectedPrimaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+        "allNodeSelectedWorkboardActive": "7",
+        "allNodeSelectedWorkboardBlocked": "0",
+        "allNodeSelectedWorkboardReview": "0",
+        "interiorExteriorHidden": "true",
+        "interiorPass": "phase7-walkable-interior-v1",
+        "interiorRoom": "Forge",
+        "interiorWalkable": "true",
+        "phoneBridgeStatus": "linked",
+        "roomButtons": [
+          {
+            "filterColumn": "backlog",
+            "room": "Forge",
+            "text": "Forge"
+          },
+          {
+            "filterColumn": "ready",
+            "room": "Inspection Table",
+            "text": "Inspection Table"
+          },
+          {
+            "filterColumn": "in_progress",
+            "room": "Cargo Bay",
+            "text": "Cargo Bay"
+          },
+          {
+            "filterColumn": "review",
+            "room": "Holo Table",
+            "text": "Holo Table"
+          },
+          {
+            "filterColumn": "all",
+            "room": "all",
+            "text": "All Work"
+          }
+        ],
+        "roomState": "walkable",
+        "roomTitle": "Forge",
+        "selectedNode": "hapa-anvil-node",
+        "shipParityFullVerified": "0",
+        "shipParityPass": "phase12-all-node-ship-functionality-parity-v1",
+        "shipParitySelectedScore": "72",
+        "shipParitySelectedTier": "runtime_walkable_reference_seed",
+        "shipParityUnityPending": "42",
+        "socketReadout": "phone bridge linked",
+        "terminalState": "online",
+        "title": "Hapa Black Horizon Web Demo",
+        "url": "http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-anvil-node&v=phase13-capture-review-batch1",
+        "viewMode": "interior",
+        "visualPass": "phase7-web-visual-parity-polish-v1",
+        "workboardActive": "13",
+        "workboardBlocked": "0",
+        "workboardCards": [
+          {
+            "column": "review",
+            "text": "P0 / review / BlueGenerate all-node representation contract",
+            "title": "phase10-all-node-representation-contract / hapa-fleet-compiler / Phase 10 / All Nodes Data Contract"
+          },
+          {
+            "column": "review",
+            "text": "P0 / review / BluePhase 5 live telemetry control plane alpha",
+            "title": "phase5-live-telemetry-control-plane-alpha / hapa-fleet-compiler / Runtime"
+          },
+          {
+            "column": "review",
+            "text": "P0 / review / BluePhase 4B live node service call pilot",
+            "title": "phase4b-live-node-service-call-pilot / hapa-fleet-compiler / Runtime"
+          },
+          {
+            "column": "review",
+            "text": "P0 / review / BluePhase 4B secret profile and redaction harness",
+            "title": "phase4b-secret-profile-redaction-harness / hapa-fleet-compiler / Security"
+          },
+          {
+            "column": "review",
+            "text": "P0 / review / BluePhase 4 end-to-end node duty loop",
+            "title": "phase4-end-to-end-node-duty-loop / hapa-fleet-compiler / Runtime"
+          }
+        ],
+        "workboardCounts": [
+          {
+            "column": "backlog",
+            "text": "backlog0"
+          },
+          {
+            "column": "ready",
+            "text": "ready0"
+          },
+          {
+            "column": "in_progress",
+            "text": "doing0"
+          },
+          {
+            "column": "review",
+            "text": "review13"
+          },
+          {
+            "column": "done",
+            "text": "done9"
+          },
+          {
+            "column": "blocked",
+            "text": "blocked0"
+          }
+        ],
+        "workboardLastRefresh": "2026-06-04T05:27:28.137Z",
+        "workboardNode": "hapa-anvil-node",
+        "workboardPass": "phase9-node-workboard-interiors-v1",
+        "workboardReady": "true",
+        "workboardReview": "13",
+        "workboardSource": "live",
+        "workboardSourceTasks": "240",
+        "workboardState": "13 active",
+        "workboardTitle": "Foundry / Build Contracts",
+        "workboardTopCards": "6"
+      },
+      "captureChecks": {
+        "selectedNodeMatches": true,
+        "allNodeSelectedMatches": true,
+        "interiorMode": true,
+        "interiorWalkable": true,
+        "workboardReady": true,
+        "workboardNodePresent": true,
+        "fullParityUnclaimed": true,
+        "runtimeSeedTier": true
+      },
+      "roomReviewRows": [
+        {
+          "roomName": "Card Forge",
+          "sourceBehaviorTarget": "Card forge/evaluator / forge card: Card Forge",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "browserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+          "workboardEvidenceState": "captured_in_browser_dataset_and_panel",
+          "telemetryEvidenceState": "captured_board_pressure_dataset",
+          "reviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          },
+          "reviewRationale": "Browser screenshot/state, workboard panel, and telemetry pressure were captured for this generated room contract. This is a capture-match against the generated room contract only; source behavior equivalence and full parity remain unverified.",
+          "evidenceGap": null
+        },
+        {
+          "roomName": "Index Core",
+          "sourceBehaviorTarget": "Card forge/evaluator / forge card: Index Core",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "browserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+          "workboardEvidenceState": "captured_in_browser_dataset_and_panel",
+          "telemetryEvidenceState": "captured_board_pressure_dataset",
+          "reviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          },
+          "reviewRationale": "Browser screenshot/state, workboard panel, and telemetry pressure were captured for this generated room contract. This is a capture-match against the generated room contract only; source behavior equivalence and full parity remain unverified.",
+          "evidenceGap": null
+        },
+        {
+          "roomName": "Evaluation Lab",
+          "sourceBehaviorTarget": "Card forge/evaluator / forge card: Evaluation Lab",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "browserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+          "workboardEvidenceState": "captured_in_browser_dataset_and_panel",
+          "telemetryEvidenceState": "captured_board_pressure_dataset",
+          "reviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          },
+          "reviewRationale": "Browser screenshot/state, workboard panel, and telemetry pressure were captured for this generated room contract. This is a capture-match against the generated room contract only; source behavior equivalence and full parity remain unverified.",
+          "evidenceGap": null
+        },
+        {
+          "roomName": "Vault",
+          "sourceBehaviorTarget": "Card forge/evaluator / forge card: Vault",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "browserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+          "workboardEvidenceState": "captured_in_browser_dataset_and_panel",
+          "telemetryEvidenceState": "captured_board_pressure_dataset",
+          "reviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          },
+          "reviewRationale": "Browser screenshot/state, workboard panel, and telemetry pressure were captured for this generated room contract. This is a capture-match against the generated room contract only; source behavior equivalence and full parity remain unverified.",
+          "evidenceGap": null
+        }
+      ],
+      "truthBoundary": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "screenshotPath": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/phase13_source_behavior_capture_review_batch1_screenshots/hapa-anvil-node.png",
+      "screenshotRelativePath": "hapa-mvp-demo-notes/phase13_source_behavior_capture_review_batch1_screenshots/hapa-anvil-node.png"
+    },
+    {
+      "nodeId": "hapa-lance-node",
+      "displayName": "hapa-lance-node",
+      "url": "http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-lance-node&v=phase13-capture-review-batch1",
+      "screenshotFileName": "hapa-lance-node.png",
+      "screenshotHash": "f84af63bef409c69eca3ee4257c4ad11374460b5a910cde73bd953d03ca04ad4",
+      "state": {
+        "allNodeSelected": "hapa-lance-node",
+        "allNodeSelectedBuildableTruth": "buildable runtime card",
+        "allNodeSelectedCanonTruth": "not canon-promoted",
+        "allNodeSelectedInteriorTruth": "walkable browser interior",
+        "allNodeSelectedPrimaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+        "allNodeSelectedWorkboardActive": "7",
+        "allNodeSelectedWorkboardBlocked": "0",
+        "allNodeSelectedWorkboardReview": "0",
+        "interiorExteriorHidden": "true",
+        "interiorPass": "phase7-walkable-interior-v1",
+        "interiorRoom": "Sensor Deck",
+        "interiorWalkable": "true",
+        "phoneBridgeStatus": "linked",
+        "roomButtons": [
+          {
+            "filterColumn": "backlog",
+            "room": "Sensor Deck",
+            "text": "Sensor Deck"
+          },
+          {
+            "filterColumn": "ready",
+            "room": "Archive",
+            "text": "Archive"
+          },
+          {
+            "filterColumn": "in_progress",
+            "room": "Projection Bay",
+            "text": "Projection Bay"
+          },
+          {
+            "filterColumn": "review",
+            "room": "Index Lab",
+            "text": "Index Lab"
+          },
+          {
+            "filterColumn": "all",
+            "room": "all",
+            "text": "All Work"
+          }
+        ],
+        "roomState": "walkable",
+        "roomTitle": "Sensor Deck",
+        "selectedNode": "hapa-lance-node",
+        "shipParityFullVerified": "0",
+        "shipParityPass": "phase12-all-node-ship-functionality-parity-v1",
+        "shipParitySelectedScore": "72",
+        "shipParitySelectedTier": "runtime_walkable_reference_seed",
+        "shipParityUnityPending": "42",
+        "socketReadout": "phone bridge linked",
+        "terminalState": "online",
+        "title": "Hapa Black Horizon Web Demo",
+        "url": "http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-lance-node&v=phase13-capture-review-batch1",
+        "viewMode": "interior",
+        "visualPass": "phase7-web-visual-parity-polish-v1",
+        "workboardActive": "0",
+        "workboardBlocked": "0",
+        "workboardCards": [
+          {
+            "column": "done",
+            "text": "clear / awaiting dutyNo active work assigned to this ship.",
+            "title": ""
+          }
+        ],
+        "workboardCounts": [
+          {
+            "column": "backlog",
+            "text": "backlog0"
+          },
+          {
+            "column": "ready",
+            "text": "ready0"
+          },
+          {
+            "column": "in_progress",
+            "text": "doing0"
+          },
+          {
+            "column": "review",
+            "text": "review0"
+          },
+          {
+            "column": "done",
+            "text": "done0"
+          },
+          {
+            "column": "blocked",
+            "text": "blocked0"
+          }
+        ],
+        "workboardLastRefresh": "2026-06-04T05:27:30.021Z",
+        "workboardNode": "hapa-lance-node",
+        "workboardPass": "phase9-node-workboard-interiors-v1",
+        "workboardReady": "true",
+        "workboardReview": "0",
+        "workboardSource": "live",
+        "workboardSourceTasks": "240",
+        "workboardState": "0 active",
+        "workboardTitle": "Ops Lance / Delivery and Export",
+        "workboardTopCards": "0"
+      },
+      "captureChecks": {
+        "selectedNodeMatches": true,
+        "allNodeSelectedMatches": true,
+        "interiorMode": true,
+        "interiorWalkable": true,
+        "workboardReady": true,
+        "workboardNodePresent": true,
+        "fullParityUnclaimed": true,
+        "runtimeSeedTier": true
+      },
+      "roomReviewRows": [
+        {
+          "roomName": "Card Forge",
+          "sourceBehaviorTarget": "Index/projection / forge card: Card Forge",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "browserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+          "workboardEvidenceState": "captured_in_browser_dataset_and_panel",
+          "telemetryEvidenceState": "captured_board_pressure_dataset",
+          "reviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          },
+          "reviewRationale": "Browser screenshot/state, workboard panel, and telemetry pressure were captured for this generated room contract. This is a capture-match against the generated room contract only; source behavior equivalence and full parity remain unverified.",
+          "evidenceGap": null
+        },
+        {
+          "roomName": "Index Core",
+          "sourceBehaviorTarget": "Index/projection / forge card: Index Core",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "browserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+          "workboardEvidenceState": "captured_in_browser_dataset_and_panel",
+          "telemetryEvidenceState": "captured_board_pressure_dataset",
+          "reviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          },
+          "reviewRationale": "Browser screenshot/state, workboard panel, and telemetry pressure were captured for this generated room contract. This is a capture-match against the generated room contract only; source behavior equivalence and full parity remain unverified.",
+          "evidenceGap": null
+        },
+        {
+          "roomName": "Evaluation Lab",
+          "sourceBehaviorTarget": "Index/projection / forge card: Evaluation Lab",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "browserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+          "workboardEvidenceState": "captured_in_browser_dataset_and_panel",
+          "telemetryEvidenceState": "captured_board_pressure_dataset",
+          "reviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          },
+          "reviewRationale": "Browser screenshot/state, workboard panel, and telemetry pressure were captured for this generated room contract. This is a capture-match against the generated room contract only; source behavior equivalence and full parity remain unverified.",
+          "evidenceGap": null
+        },
+        {
+          "roomName": "Vault",
+          "sourceBehaviorTarget": "Index/projection / forge card: Vault",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "browserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+          "workboardEvidenceState": "captured_in_browser_dataset_and_panel",
+          "telemetryEvidenceState": "captured_board_pressure_dataset",
+          "reviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          },
+          "reviewRationale": "Browser screenshot/state, workboard panel, and telemetry pressure were captured for this generated room contract. This is a capture-match against the generated room contract only; source behavior equivalence and full parity remain unverified.",
+          "evidenceGap": null
+        }
+      ],
+      "truthBoundary": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "screenshotPath": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/phase13_source_behavior_capture_review_batch1_screenshots/hapa-lance-node.png",
+      "screenshotRelativePath": "hapa-mvp-demo-notes/phase13_source_behavior_capture_review_batch1_screenshots/hapa-lance-node.png"
+    },
+    {
+      "nodeId": "hapa-worldbuilding-wiki",
+      "displayName": "Hapa Worldbuilding Wiki",
+      "url": "http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-worldbuilding-wiki&v=phase13-capture-review-batch1",
+      "screenshotFileName": "hapa-worldbuilding-wiki.png",
+      "screenshotHash": "1627a44c36255c2f6c206188d305c7c2dbdbd50df3e9ce039bfa4895534eb50b",
+      "state": {
+        "allNodeSelected": "hapa-worldbuilding-wiki",
+        "allNodeSelectedBuildableTruth": "buildable runtime card",
+        "allNodeSelectedCanonTruth": "not canon-promoted",
+        "allNodeSelectedInteriorTruth": "walkable browser interior",
+        "allNodeSelectedPrimaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+        "allNodeSelectedWorkboardActive": "7",
+        "allNodeSelectedWorkboardBlocked": "0",
+        "allNodeSelectedWorkboardReview": "0",
+        "interiorExteriorHidden": "true",
+        "interiorPass": "phase7-walkable-interior-v1",
+        "interiorRoom": "Archive",
+        "interiorWalkable": "true",
+        "phoneBridgeStatus": "linked",
+        "roomButtons": [
+          {
+            "filterColumn": "backlog",
+            "room": "Archive",
+            "text": "Archive"
+          },
+          {
+            "filterColumn": "ready",
+            "room": "Lore Bridge",
+            "text": "Lore Bridge"
+          },
+          {
+            "filterColumn": "in_progress",
+            "room": "Holo Table",
+            "text": "Holo Table"
+          },
+          {
+            "filterColumn": "review",
+            "room": "Cargo Bay",
+            "text": "Cargo Bay"
+          },
+          {
+            "filterColumn": "all",
+            "room": "all",
+            "text": "All Work"
+          }
+        ],
+        "roomState": "walkable",
+        "roomTitle": "Archive",
+        "selectedNode": "hapa-worldbuilding-wiki",
+        "shipParityFullVerified": "0",
+        "shipParityPass": "phase12-all-node-ship-functionality-parity-v1",
+        "shipParitySelectedScore": "72",
+        "shipParitySelectedTier": "runtime_walkable_reference_seed",
+        "shipParityUnityPending": "42",
+        "socketReadout": "phone bridge linked",
+        "terminalState": "online",
+        "title": "Hapa Black Horizon Web Demo",
+        "url": "http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-worldbuilding-wiki&v=phase13-capture-review-batch1",
+        "viewMode": "interior",
+        "visualPass": "phase7-web-visual-parity-polish-v1",
+        "workboardActive": "9",
+        "workboardBlocked": "0",
+        "workboardCards": [
+          {
+            "column": "review",
+            "text": "P1 / review / OverwatchCapture node workboard interior demo route",
+            "title": "phase9-content-capture-workboard-route / hapa-mvp-demo-notes / Phase 9 / Content Capture"
+          },
+          {
+            "column": "review",
+            "text": "P1 / review / GreenPhase 5 content capture pipeline alpha",
+            "title": "phase5-content-capture-pipeline-alpha / hapa-mvp-demo-notes / Content"
+          },
+          {
+            "column": "review",
+            "text": "P1 / review / OverwatchPhase 5 release rollback smoke suite",
+            "title": "phase5-release-rollback-smoke-suite / hapa-mvp-demo-notes / QA"
+          },
+          {
+            "column": "review",
+            "text": "P1 / review / OverwatchPhase 4B canon orbit artifact promotion pack",
+            "title": "phase4b-canon-orbit-artifact-promotion-pack / hapa-mvp-demo-notes / Canon"
+          },
+          {
+            "column": "review",
+            "text": "P2 / review / OverwatchCapture all-node atlas demo route",
+            "title": "phase10-content-capture-all-node-atlas / hapa-mvp-demo-notes / Phase 10 / Content Capture"
+          }
+        ],
+        "workboardCounts": [
+          {
+            "column": "backlog",
+            "text": "backlog0"
+          },
+          {
+            "column": "ready",
+            "text": "ready0"
+          },
+          {
+            "column": "in_progress",
+            "text": "doing0"
+          },
+          {
+            "column": "review",
+            "text": "review9"
+          },
+          {
+            "column": "done",
+            "text": "done3"
+          },
+          {
+            "column": "blocked",
+            "text": "blocked0"
+          }
+        ],
+        "workboardLastRefresh": "2026-06-04T05:27:31.936Z",
+        "workboardNode": "hapa-worldbuilding-wiki",
+        "workboardPass": "phase9-node-workboard-interiors-v1",
+        "workboardReady": "true",
+        "workboardReview": "9",
+        "workboardSource": "live",
+        "workboardSourceTasks": "240",
+        "workboardState": "9 active",
+        "workboardTitle": "Archive / Lore and Docs",
+        "workboardTopCards": "6"
+      },
+      "captureChecks": {
+        "selectedNodeMatches": true,
+        "allNodeSelectedMatches": true,
+        "interiorMode": true,
+        "interiorWalkable": true,
+        "workboardReady": true,
+        "workboardNodePresent": true,
+        "fullParityUnclaimed": true,
+        "runtimeSeedTier": true
+      },
+      "roomReviewRows": [
+        {
+          "roomName": "Bridge",
+          "sourceBehaviorTarget": "Canon/wiki vault / triage work: Bridge",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "browserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+          "workboardEvidenceState": "captured_in_browser_dataset_and_panel",
+          "telemetryEvidenceState": "captured_board_pressure_dataset",
+          "reviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          },
+          "reviewRationale": "Browser screenshot/state, workboard panel, and telemetry pressure were captured for this generated room contract. This is a capture-match against the generated room contract only; source behavior equivalence and full parity remain unverified.",
+          "evidenceGap": null
+        },
+        {
+          "roomName": "Dispatch",
+          "sourceBehaviorTarget": "Canon/wiki vault / triage work: Dispatch",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "browserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+          "workboardEvidenceState": "captured_in_browser_dataset_and_panel",
+          "telemetryEvidenceState": "captured_board_pressure_dataset",
+          "reviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          },
+          "reviewRationale": "Browser screenshot/state, workboard panel, and telemetry pressure were captured for this generated room contract. This is a capture-match against the generated room contract only; source behavior equivalence and full parity remain unverified.",
+          "evidenceGap": null
+        },
+        {
+          "roomName": "Review Gate",
+          "sourceBehaviorTarget": "Canon/wiki vault / triage work: Review Gate",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "browserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+          "workboardEvidenceState": "captured_in_browser_dataset_and_panel",
+          "telemetryEvidenceState": "captured_board_pressure_dataset",
+          "reviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          },
+          "reviewRationale": "Browser screenshot/state, workboard panel, and telemetry pressure were captured for this generated room contract. This is a capture-match against the generated room contract only; source behavior equivalence and full parity remain unverified.",
+          "evidenceGap": null
+        },
+        {
+          "roomName": "Comms",
+          "sourceBehaviorTarget": "Canon/wiki vault / triage work: Comms",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "browserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+          "workboardEvidenceState": "captured_in_browser_dataset_and_panel",
+          "telemetryEvidenceState": "captured_board_pressure_dataset",
+          "reviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          },
+          "reviewRationale": "Browser screenshot/state, workboard panel, and telemetry pressure were captured for this generated room contract. This is a capture-match against the generated room contract only; source behavior equivalence and full parity remain unverified.",
+          "evidenceGap": null
+        }
+      ],
+      "truthBoundary": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "screenshotPath": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/phase13_source_behavior_capture_review_batch1_screenshots/hapa-worldbuilding-wiki.png",
+      "screenshotRelativePath": "hapa-mvp-demo-notes/phase13_source_behavior_capture_review_batch1_screenshots/hapa-worldbuilding-wiki.png"
+    },
+    {
+      "nodeId": "hapa-open-tasks-node",
+      "displayName": "hapa-open-tasks-node",
+      "url": "http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-open-tasks-node&v=phase13-capture-review-batch1",
+      "screenshotFileName": "hapa-open-tasks-node.png",
+      "screenshotHash": "adf68b5069e0517cb75d1c3f2656394e02ff2637ff4cf7719c770d04ea47fe7c",
+      "state": {
+        "allNodeSelected": "hapa-open-tasks-node",
+        "allNodeSelectedBuildableTruth": "buildable runtime card",
+        "allNodeSelectedCanonTruth": "not canon-promoted",
+        "allNodeSelectedInteriorTruth": "walkable browser interior",
+        "allNodeSelectedPrimaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+        "allNodeSelectedWorkboardActive": "7",
+        "allNodeSelectedWorkboardBlocked": "0",
+        "allNodeSelectedWorkboardReview": "0",
+        "interiorExteriorHidden": "true",
+        "interiorPass": "phase7-walkable-interior-v1",
+        "interiorRoom": "Dispatch",
+        "interiorWalkable": "true",
+        "phoneBridgeStatus": "linked",
+        "roomButtons": [
+          {
+            "filterColumn": "backlog",
+            "room": "Dispatch",
+            "text": "Dispatch"
+          },
+          {
+            "filterColumn": "ready",
+            "room": "Cargo Bay",
+            "text": "Cargo Bay"
+          },
+          {
+            "filterColumn": "in_progress",
+            "room": "Holo Table",
+            "text": "Holo Table"
+          },
+          {
+            "filterColumn": "review",
+            "room": "Crew Desk",
+            "text": "Crew Desk"
+          },
+          {
+            "filterColumn": "all",
+            "room": "all",
+            "text": "All Work"
+          }
+        ],
+        "roomState": "walkable",
+        "roomTitle": "Dispatch",
+        "selectedNode": "hapa-open-tasks-node",
+        "shipParityFullVerified": "0",
+        "shipParityPass": "phase12-all-node-ship-functionality-parity-v1",
+        "shipParitySelectedScore": "72",
+        "shipParitySelectedTier": "runtime_walkable_reference_seed",
+        "shipParityUnityPending": "42",
+        "socketReadout": "phone bridge linked",
+        "terminalState": "online",
+        "title": "Hapa Black Horizon Web Demo",
+        "url": "http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-open-tasks-node&v=phase13-capture-review-batch1",
+        "viewMode": "interior",
+        "visualPass": "phase7-web-visual-parity-polish-v1",
+        "workboardActive": "27",
+        "workboardBlocked": "5",
+        "workboardCards": [
+          {
+            "column": "review",
+            "text": "P0 / review / BlueGenerate node workboard data contract",
+            "title": "phase9-node-workboard-data-contract / hapa-overwatch-kanban / Phase 9 / Data Contract"
+          },
+          {
+            "column": "review",
+            "text": "P0 / review / GreenEmbed phone bridge QR in 3D UI demo",
+            "title": "phase8-embedded-phone-qr-in-3d-ui / hapa-phone-deck-bridge / Phase 8 / Phone Interior Camera"
+          },
+          {
+            "column": "review",
+            "text": "P0 / review / GreenDrive browser interior camera from phone motion",
+            "title": "phase8-browser-phone-interior-camera / hapa-phone-deck-bridge / Phase 8 / Phone Interior Camera"
+          },
+          {
+            "column": "review",
+            "text": "P0 / review / BlueAdd phone Enter Cam / Stop Cam controls",
+            "title": "phase8-phone-enter-camera-ui / hapa-phone-deck-bridge / Phase 8 / Phone Interior Camera"
+          },
+          {
+            "column": "review",
+            "text": "P0 / review / OverwatchDefine phone interior camera command contract",
+            "title": "phase8-phone-interior-camera-command-contract / hapa-phone-deck-bridge / Phase 8 / Phone Interior Camera"
+          }
+        ],
+        "workboardCounts": [
+          {
+            "column": "backlog",
+            "text": "backlog0"
+          },
+          {
+            "column": "ready",
+            "text": "ready0"
+          },
+          {
+            "column": "in_progress",
+            "text": "doing1"
+          },
+          {
+            "column": "review",
+            "text": "review21"
+          },
+          {
+            "column": "done",
+            "text": "done17"
+          },
+          {
+            "column": "blocked",
+            "text": "blocked5"
+          }
+        ],
+        "workboardLastRefresh": "2026-06-04T05:27:33.788Z",
+        "workboardNode": "hapa-open-tasks-node",
+        "workboardPass": "phase9-node-workboard-interiors-v1",
+        "workboardReady": "true",
+        "workboardReview": "21",
+        "workboardSource": "live",
+        "workboardSourceTasks": "240",
+        "workboardState": "27 active",
+        "workboardTitle": "Dispatch / Work Queue and Phone Bridge",
+        "workboardTopCards": "6"
+      },
+      "captureChecks": {
+        "selectedNodeMatches": true,
+        "allNodeSelectedMatches": true,
+        "interiorMode": true,
+        "interiorWalkable": true,
+        "workboardReady": true,
+        "workboardNodePresent": true,
+        "fullParityUnclaimed": true,
+        "runtimeSeedTier": true
+      },
+      "roomReviewRows": [
+        {
+          "roomName": "Bridge",
+          "sourceBehaviorTarget": "Task/Kanban node / triage work: Bridge",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "browserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+          "workboardEvidenceState": "captured_in_browser_dataset_and_panel",
+          "telemetryEvidenceState": "captured_board_pressure_dataset",
+          "reviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          },
+          "reviewRationale": "Browser screenshot/state, workboard panel, and telemetry pressure were captured for this generated room contract. This is a capture-match against the generated room contract only; source behavior equivalence and full parity remain unverified.",
+          "evidenceGap": null
+        },
+        {
+          "roomName": "Dispatch",
+          "sourceBehaviorTarget": "Task/Kanban node / triage work: Dispatch",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "browserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+          "workboardEvidenceState": "captured_in_browser_dataset_and_panel",
+          "telemetryEvidenceState": "captured_board_pressure_dataset",
+          "reviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          },
+          "reviewRationale": "Browser screenshot/state, workboard panel, and telemetry pressure were captured for this generated room contract. This is a capture-match against the generated room contract only; source behavior equivalence and full parity remain unverified.",
+          "evidenceGap": null
+        },
+        {
+          "roomName": "Review Gate",
+          "sourceBehaviorTarget": "Task/Kanban node / triage work: Review Gate",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "browserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+          "workboardEvidenceState": "captured_in_browser_dataset_and_panel",
+          "telemetryEvidenceState": "captured_board_pressure_dataset",
+          "reviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          },
+          "reviewRationale": "Browser screenshot/state, workboard panel, and telemetry pressure were captured for this generated room contract. This is a capture-match against the generated room contract only; source behavior equivalence and full parity remain unverified.",
+          "evidenceGap": null
+        },
+        {
+          "roomName": "Comms",
+          "sourceBehaviorTarget": "Task/Kanban node / triage work: Comms",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "browserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+          "workboardEvidenceState": "captured_in_browser_dataset_and_panel",
+          "telemetryEvidenceState": "captured_board_pressure_dataset",
+          "reviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          },
+          "reviewRationale": "Browser screenshot/state, workboard panel, and telemetry pressure were captured for this generated room contract. This is a capture-match against the generated room contract only; source behavior equivalence and full parity remain unverified.",
+          "evidenceGap": null
+        }
+      ],
+      "truthBoundary": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "screenshotPath": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/phase13_source_behavior_capture_review_batch1_screenshots/hapa-open-tasks-node.png",
+      "screenshotRelativePath": "hapa-mvp-demo-notes/phase13_source_behavior_capture_review_batch1_screenshots/hapa-open-tasks-node.png"
+    },
+    {
+      "nodeId": "hapa-chat-app",
+      "displayName": "hapa-chat-app",
+      "url": "http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-chat-app&v=phase13-capture-review-batch1",
+      "screenshotFileName": "hapa-chat-app.png",
+      "screenshotHash": "d954a49720dcd4d75bb6122dd8ff238a478444282481bda5373b9de5d3996bc9",
+      "state": {
+        "allNodeSelected": "hapa-chat-app",
+        "allNodeSelectedBuildableTruth": "buildable runtime card",
+        "allNodeSelectedCanonTruth": "not canon-promoted",
+        "allNodeSelectedInteriorTruth": "walkable browser interior",
+        "allNodeSelectedPrimaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+        "allNodeSelectedWorkboardActive": "7",
+        "allNodeSelectedWorkboardBlocked": "0",
+        "allNodeSelectedWorkboardReview": "0",
+        "interiorExteriorHidden": "true",
+        "interiorPass": "phase7-walkable-interior-v1",
+        "interiorRoom": "Comms",
+        "interiorWalkable": "true",
+        "phoneBridgeStatus": "linked",
+        "roomButtons": [
+          {
+            "filterColumn": "backlog",
+            "room": "Comms",
+            "text": "Comms"
+          },
+          {
+            "filterColumn": "ready",
+            "room": "Crew Quarters",
+            "text": "Crew Quarters"
+          },
+          {
+            "filterColumn": "in_progress",
+            "room": "Asset Bay",
+            "text": "Asset Bay"
+          },
+          {
+            "filterColumn": "review",
+            "room": "Replay Room",
+            "text": "Replay Room"
+          },
+          {
+            "filterColumn": "all",
+            "room": "all",
+            "text": "All Work"
+          }
+        ],
+        "roomState": "walkable",
+        "roomTitle": "Comms",
+        "selectedNode": "hapa-chat-app",
+        "shipParityFullVerified": "0",
+        "shipParityPass": "phase12-all-node-ship-functionality-parity-v1",
+        "shipParitySelectedScore": "72",
+        "shipParitySelectedTier": "runtime_walkable_reference_seed",
+        "shipParityUnityPending": "42",
+        "socketReadout": "phone bridge linked",
+        "terminalState": "online",
+        "title": "Hapa Black Horizon Web Demo",
+        "url": "http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-chat-app&v=phase13-capture-review-batch1",
+        "viewMode": "interior",
+        "visualPass": "phase7-web-visual-parity-polish-v1",
+        "workboardActive": "0",
+        "workboardBlocked": "0",
+        "workboardCards": [
+          {
+            "column": "done",
+            "text": "clear / awaiting dutyNo active work assigned to this ship.",
+            "title": ""
+          }
+        ],
+        "workboardCounts": [
+          {
+            "column": "backlog",
+            "text": "backlog0"
+          },
+          {
+            "column": "ready",
+            "text": "ready0"
+          },
+          {
+            "column": "in_progress",
+            "text": "doing0"
+          },
+          {
+            "column": "review",
+            "text": "review0"
+          },
+          {
+            "column": "done",
+            "text": "done0"
+          },
+          {
+            "column": "blocked",
+            "text": "blocked0"
+          }
+        ],
+        "workboardLastRefresh": "2026-06-04T05:27:35.610Z",
+        "workboardNode": "hapa-chat-app",
+        "workboardPass": "phase9-node-workboard-interiors-v1",
+        "workboardReady": "true",
+        "workboardReview": "0",
+        "workboardSource": "live",
+        "workboardSourceTasks": "240",
+        "workboardState": "0 active",
+        "workboardTitle": "Comms / Human-Agent Collaboration",
+        "workboardTopCards": "0"
+      },
+      "captureChecks": {
+        "selectedNodeMatches": true,
+        "allNodeSelectedMatches": true,
+        "interiorMode": true,
+        "interiorWalkable": true,
+        "workboardReady": true,
+        "workboardNodePresent": true,
+        "fullParityUnclaimed": true,
+        "runtimeSeedTier": true
+      },
+      "roomReviewRows": [
+        {
+          "roomName": "Operator Bridge",
+          "sourceBehaviorTarget": "Chat/workroom / route workflow: Operator Bridge",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "browserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+          "workboardEvidenceState": "captured_in_browser_dataset_and_panel",
+          "telemetryEvidenceState": "captured_board_pressure_dataset",
+          "reviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          },
+          "reviewRationale": "Browser screenshot/state, workboard panel, and telemetry pressure were captured for this generated room contract. This is a capture-match against the generated room contract only; source behavior equivalence and full parity remain unverified.",
+          "evidenceGap": null
+        },
+        {
+          "roomName": "Workspace",
+          "sourceBehaviorTarget": "Chat/workroom / route workflow: Workspace",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "browserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+          "workboardEvidenceState": "captured_in_browser_dataset_and_panel",
+          "telemetryEvidenceState": "captured_board_pressure_dataset",
+          "reviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          },
+          "reviewRationale": "Browser screenshot/state, workboard panel, and telemetry pressure were captured for this generated room contract. This is a capture-match against the generated room contract only; source behavior equivalence and full parity remain unverified.",
+          "evidenceGap": null
+        },
+        {
+          "roomName": "Panel Bay",
+          "sourceBehaviorTarget": "Chat/workroom / route workflow: Panel Bay",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "browserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+          "workboardEvidenceState": "captured_in_browser_dataset_and_panel",
+          "telemetryEvidenceState": "captured_board_pressure_dataset",
+          "reviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          },
+          "reviewRationale": "Browser screenshot/state, workboard panel, and telemetry pressure were captured for this generated room contract. This is a capture-match against the generated room contract only; source behavior equivalence and full parity remain unverified.",
+          "evidenceGap": null
+        },
+        {
+          "roomName": "Comms",
+          "sourceBehaviorTarget": "Chat/workroom / route workflow: Comms",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "browserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+          "workboardEvidenceState": "captured_in_browser_dataset_and_panel",
+          "telemetryEvidenceState": "captured_board_pressure_dataset",
+          "reviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          },
+          "reviewRationale": "Browser screenshot/state, workboard panel, and telemetry pressure were captured for this generated room contract. This is a capture-match against the generated room contract only; source behavior equivalence and full parity remain unverified.",
+          "evidenceGap": null
+        }
+      ],
+      "truthBoundary": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "screenshotPath": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/phase13_source_behavior_capture_review_batch1_screenshots/hapa-chat-app.png",
+      "screenshotRelativePath": "hapa-mvp-demo-notes/phase13_source_behavior_capture_review_batch1_screenshots/hapa-chat-app.png"
+    },
+    {
+      "nodeId": "hapa-janus-world-node",
+      "displayName": "hapa-janus-world-node",
+      "url": "http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-janus-world-node&v=phase13-capture-review-batch1",
+      "screenshotFileName": "hapa-janus-world-node.png",
+      "screenshotHash": "507c9b671c082074ef536066b76084c02604aedf70a889f3c94228281dfa2c61",
+      "state": {
+        "allNodeSelected": "hapa-janus-world-node",
+        "allNodeSelectedBuildableTruth": "buildable runtime card",
+        "allNodeSelectedCanonTruth": "not canon-promoted",
+        "allNodeSelectedInteriorTruth": "walkable browser interior",
+        "allNodeSelectedPrimaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+        "allNodeSelectedWorkboardActive": "7",
+        "allNodeSelectedWorkboardBlocked": "0",
+        "allNodeSelectedWorkboardReview": "0",
+        "interiorExteriorHidden": "true",
+        "interiorPass": "phase7-walkable-interior-v1",
+        "interiorRoom": "Event Core",
+        "interiorWalkable": "true",
+        "phoneBridgeStatus": "linked",
+        "roomButtons": [
+          {
+            "filterColumn": "backlog",
+            "room": "Event Core",
+            "text": "Event Core"
+          },
+          {
+            "filterColumn": "ready",
+            "room": "Replay Room",
+            "text": "Replay Room"
+          },
+          {
+            "filterColumn": "in_progress",
+            "room": "Holo Table",
+            "text": "Holo Table"
+          },
+          {
+            "filterColumn": "review",
+            "room": "Fork Lab",
+            "text": "Fork Lab"
+          },
+          {
+            "filterColumn": "all",
+            "room": "all",
+            "text": "All Work"
+          }
+        ],
+        "roomState": "walkable",
+        "roomTitle": "Event Core",
+        "selectedNode": "hapa-janus-world-node",
+        "shipParityFullVerified": "0",
+        "shipParityPass": "phase12-all-node-ship-functionality-parity-v1",
+        "shipParitySelectedScore": "72",
+        "shipParitySelectedTier": "runtime_walkable_reference_seed",
+        "shipParityUnityPending": "42",
+        "socketReadout": "phone bridge linked",
+        "terminalState": "online",
+        "title": "Hapa Black Horizon Web Demo",
+        "url": "http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-janus-world-node&v=phase13-capture-review-batch1",
+        "viewMode": "interior",
+        "visualPass": "phase7-web-visual-parity-polish-v1",
+        "workboardActive": "0",
+        "workboardBlocked": "0",
+        "workboardCards": [
+          {
+            "column": "done",
+            "text": "P0 / done / BlueJanus world-state read-only handshake",
+            "title": "phase3-janus-world-state-readonly-handshake / hapa-janus-world-node / Phase 3 / World State"
+          },
+          {
+            "column": "done",
+            "text": "P0 / done / BlueJanus world-state bridge for ships and matches",
+            "title": "phase2-janus-world-state-bridge / hapa-janus-world-node / Phase 2 / World State"
+          },
+          {
+            "column": "done",
+            "text": "P1 / done / GreenBlack Horizon match loop v2 playability pass",
+            "title": "phase3-match-loop-v2-playability-pass / hapa-janus-world-node / Phase 3 / Match Play"
+          },
+          {
+            "column": "done",
+            "text": "P1 / done / GreenBlack Horizon playable match loop v1",
+            "title": "phase2-black-horizon-match-loop-v1 / hapa-janus-world-node / Phase 2 / Game Loop"
+          },
+          {
+            "column": "done",
+            "text": "P1 / done / RedCanon scene alpha upgrade",
+            "title": "canon-scene-alpha-upgrade / hapa-janus-world-node / Phase 1 / Canon Scene"
+          }
+        ],
+        "workboardCounts": [
+          {
+            "column": "backlog",
+            "text": "backlog0"
+          },
+          {
+            "column": "ready",
+            "text": "ready0"
+          },
+          {
+            "column": "in_progress",
+            "text": "doing0"
+          },
+          {
+            "column": "review",
+            "text": "review0"
+          },
+          {
+            "column": "done",
+            "text": "done13"
+          },
+          {
+            "column": "blocked",
+            "text": "blocked0"
+          }
+        ],
+        "workboardLastRefresh": "2026-06-04T05:27:37.471Z",
+        "workboardNode": "hapa-janus-world-node",
+        "workboardPass": "phase9-node-workboard-interiors-v1",
+        "workboardReady": "true",
+        "workboardReview": "0",
+        "workboardSource": "live",
+        "workboardSourceTasks": "240",
+        "workboardState": "0 active",
+        "workboardTitle": "World State / Match Reality",
+        "workboardTopCards": "6"
+      },
+      "captureChecks": {
+        "selectedNodeMatches": true,
+        "allNodeSelectedMatches": true,
+        "interiorMode": true,
+        "interiorWalkable": true,
+        "workboardReady": true,
+        "workboardNodePresent": true,
+        "fullParityUnclaimed": true,
+        "runtimeSeedTier": true
+      },
+      "roomReviewRows": [
+        {
+          "roomName": "Card Forge",
+          "sourceBehaviorTarget": "World truth kernel / forge card: Card Forge",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "browserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+          "workboardEvidenceState": "captured_in_browser_dataset_and_panel",
+          "telemetryEvidenceState": "captured_board_pressure_dataset",
+          "reviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          },
+          "reviewRationale": "Browser screenshot/state, workboard panel, and telemetry pressure were captured for this generated room contract. This is a capture-match against the generated room contract only; source behavior equivalence and full parity remain unverified.",
+          "evidenceGap": null
+        },
+        {
+          "roomName": "Index Core",
+          "sourceBehaviorTarget": "World truth kernel / forge card: Index Core",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "browserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+          "workboardEvidenceState": "captured_in_browser_dataset_and_panel",
+          "telemetryEvidenceState": "captured_board_pressure_dataset",
+          "reviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          },
+          "reviewRationale": "Browser screenshot/state, workboard panel, and telemetry pressure were captured for this generated room contract. This is a capture-match against the generated room contract only; source behavior equivalence and full parity remain unverified.",
+          "evidenceGap": null
+        },
+        {
+          "roomName": "Evaluation Lab",
+          "sourceBehaviorTarget": "World truth kernel / forge card: Evaluation Lab",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "browserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+          "workboardEvidenceState": "captured_in_browser_dataset_and_panel",
+          "telemetryEvidenceState": "captured_board_pressure_dataset",
+          "reviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          },
+          "reviewRationale": "Browser screenshot/state, workboard panel, and telemetry pressure were captured for this generated room contract. This is a capture-match against the generated room contract only; source behavior equivalence and full parity remain unverified.",
+          "evidenceGap": null
+        },
+        {
+          "roomName": "Vault",
+          "sourceBehaviorTarget": "World truth kernel / forge card: Vault",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "browserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+          "workboardEvidenceState": "captured_in_browser_dataset_and_panel",
+          "telemetryEvidenceState": "captured_board_pressure_dataset",
+          "reviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          },
+          "reviewRationale": "Browser screenshot/state, workboard panel, and telemetry pressure were captured for this generated room contract. This is a capture-match against the generated room contract only; source behavior equivalence and full parity remain unverified.",
+          "evidenceGap": null
+        }
+      ],
+      "truthBoundary": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "screenshotPath": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/phase13_source_behavior_capture_review_batch1_screenshots/hapa-janus-world-node.png",
+      "screenshotRelativePath": "hapa-mvp-demo-notes/phase13_source_behavior_capture_review_batch1_screenshots/hapa-janus-world-node.png"
+    },
+    {
+      "nodeId": "hapa-keys-node",
+      "displayName": "hapa-keys-node",
+      "url": "http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-keys-node&v=phase13-capture-review-batch1",
+      "screenshotFileName": "hapa-keys-node.png",
+      "screenshotHash": "4dd85730afaa7dfc2c3174289fe947b8d19c7663166c7a2d7ae10d17da44d9cd",
+      "state": {
+        "allNodeSelected": "hapa-keys-node",
+        "allNodeSelectedBuildableTruth": "buildable runtime card",
+        "allNodeSelectedCanonTruth": "not canon-promoted",
+        "allNodeSelectedInteriorTruth": "walkable browser interior",
+        "allNodeSelectedPrimaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+        "allNodeSelectedWorkboardActive": "7",
+        "allNodeSelectedWorkboardBlocked": "0",
+        "allNodeSelectedWorkboardReview": "0",
+        "interiorExteriorHidden": "true",
+        "interiorPass": "phase7-walkable-interior-v1",
+        "interiorRoom": "Shield Core",
+        "interiorWalkable": "true",
+        "phoneBridgeStatus": "linked",
+        "roomButtons": [
+          {
+            "filterColumn": "backlog",
+            "room": "Shield Core",
+            "text": "Shield Core"
+          },
+          {
+            "filterColumn": "ready",
+            "room": "Vault",
+            "text": "Vault"
+          },
+          {
+            "filterColumn": "in_progress",
+            "room": "Bridge",
+            "text": "Bridge"
+          },
+          {
+            "filterColumn": "review",
+            "room": "Proof Console",
+            "text": "Proof Console"
+          },
+          {
+            "filterColumn": "all",
+            "room": "all",
+            "text": "All Work"
+          }
+        ],
+        "roomState": "walkable",
+        "roomTitle": "Shield Core",
+        "selectedNode": "hapa-keys-node",
+        "shipParityFullVerified": "0",
+        "shipParityPass": "phase12-all-node-ship-functionality-parity-v1",
+        "shipParitySelectedScore": "72",
+        "shipParitySelectedTier": "runtime_walkable_reference_seed",
+        "shipParityUnityPending": "42",
+        "socketReadout": "phone bridge linked",
+        "terminalState": "online",
+        "title": "Hapa Black Horizon Web Demo",
+        "url": "http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-keys-node&v=phase13-capture-review-batch1",
+        "viewMode": "interior",
+        "visualPass": "phase7-web-visual-parity-polish-v1",
+        "workboardActive": "0",
+        "workboardBlocked": "0",
+        "workboardCards": [
+          {
+            "column": "done",
+            "text": "clear / awaiting dutyNo active work assigned to this ship.",
+            "title": ""
+          }
+        ],
+        "workboardCounts": [
+          {
+            "column": "backlog",
+            "text": "backlog0"
+          },
+          {
+            "column": "ready",
+            "text": "ready0"
+          },
+          {
+            "column": "in_progress",
+            "text": "doing0"
+          },
+          {
+            "column": "review",
+            "text": "review0"
+          },
+          {
+            "column": "done",
+            "text": "done0"
+          },
+          {
+            "column": "blocked",
+            "text": "blocked0"
+          }
+        ],
+        "workboardLastRefresh": "2026-06-04T05:27:39.343Z",
+        "workboardNode": "hapa-keys-node",
+        "workboardPass": "phase9-node-workboard-interiors-v1",
+        "workboardReady": "true",
+        "workboardReview": "0",
+        "workboardSource": "live",
+        "workboardSourceTasks": "240",
+        "workboardState": "0 active",
+        "workboardTitle": "Vault / Trust and Secrets",
+        "workboardTopCards": "0"
+      },
+      "captureChecks": {
+        "selectedNodeMatches": true,
+        "allNodeSelectedMatches": true,
+        "interiorMode": true,
+        "interiorWalkable": true,
+        "workboardReady": true,
+        "workboardNodePresent": true,
+        "fullParityUnclaimed": true,
+        "runtimeSeedTier": true
+      },
+      "roomReviewRows": [
+        {
+          "roomName": "Crew Registry",
+          "sourceBehaviorTarget": "Key vault / dispatch crew: Crew Registry",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "browserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+          "workboardEvidenceState": "captured_in_browser_dataset_and_panel",
+          "telemetryEvidenceState": "captured_board_pressure_dataset",
+          "reviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          },
+          "reviewRationale": "Browser screenshot/state, workboard panel, and telemetry pressure were captured for this generated room contract. This is a capture-match against the generated room contract only; source behavior equivalence and full parity remain unverified.",
+          "evidenceGap": null
+        },
+        {
+          "roomName": "Dispatch Bay",
+          "sourceBehaviorTarget": "Key vault / dispatch crew: Dispatch Bay",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "browserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+          "workboardEvidenceState": "captured_in_browser_dataset_and_panel",
+          "telemetryEvidenceState": "captured_board_pressure_dataset",
+          "reviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          },
+          "reviewRationale": "Browser screenshot/state, workboard panel, and telemetry pressure were captured for this generated room contract. This is a capture-match against the generated room contract only; source behavior equivalence and full parity remain unverified.",
+          "evidenceGap": null
+        },
+        {
+          "roomName": "Protocol Console",
+          "sourceBehaviorTarget": "Key vault / dispatch crew: Protocol Console",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "browserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+          "workboardEvidenceState": "captured_in_browser_dataset_and_panel",
+          "telemetryEvidenceState": "captured_board_pressure_dataset",
+          "reviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          },
+          "reviewRationale": "Browser screenshot/state, workboard panel, and telemetry pressure were captured for this generated room contract. This is a capture-match against the generated room contract only; source behavior equivalence and full parity remain unverified.",
+          "evidenceGap": null
+        },
+        {
+          "roomName": "Recruitment",
+          "sourceBehaviorTarget": "Key vault / dispatch crew: Recruitment",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "browserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+          "workboardEvidenceState": "captured_in_browser_dataset_and_panel",
+          "telemetryEvidenceState": "captured_board_pressure_dataset",
+          "reviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          },
+          "reviewRationale": "Browser screenshot/state, workboard panel, and telemetry pressure were captured for this generated room contract. This is a capture-match against the generated room contract only; source behavior equivalence and full parity remain unverified.",
+          "evidenceGap": null
+        }
+      ],
+      "truthBoundary": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "screenshotPath": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/phase13_source_behavior_capture_review_batch1_screenshots/hapa-keys-node.png",
+      "screenshotRelativePath": "hapa-mvp-demo-notes/phase13_source_behavior_capture_review_batch1_screenshots/hapa-keys-node.png"
+    },
+    {
+      "nodeId": "hapa-mlx-station",
+      "displayName": "hapa-mlx-station",
+      "url": "http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-mlx-station&v=phase13-capture-review-batch1",
+      "screenshotFileName": "hapa-mlx-station.png",
+      "screenshotHash": "eb29c376ceb702d754778d38788245f5e557621fade0d2852a85f6d0d22bac31",
+      "state": {
+        "allNodeSelected": "hapa-mlx-station",
+        "allNodeSelectedBuildableTruth": "buildable runtime card",
+        "allNodeSelectedCanonTruth": "not canon-promoted",
+        "allNodeSelectedInteriorTruth": "walkable browser interior",
+        "allNodeSelectedPrimaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+        "allNodeSelectedWorkboardActive": "7",
+        "allNodeSelectedWorkboardBlocked": "0",
+        "allNodeSelectedWorkboardReview": "0",
+        "interiorExteriorHidden": "true",
+        "interiorPass": "phase7-walkable-interior-v1",
+        "interiorRoom": "Reactor",
+        "interiorWalkable": "true",
+        "phoneBridgeStatus": "linked",
+        "roomButtons": [
+          {
+            "filterColumn": "backlog",
+            "room": "Reactor",
+            "text": "Reactor"
+          },
+          {
+            "filterColumn": "ready",
+            "room": "Launch Bay",
+            "text": "Launch Bay"
+          },
+          {
+            "filterColumn": "in_progress",
+            "room": "Cargo Bay",
+            "text": "Cargo Bay"
+          },
+          {
+            "filterColumn": "review",
+            "room": "Armory",
+            "text": "Armory"
+          },
+          {
+            "filterColumn": "done",
+            "room": "Med Bay",
+            "text": "Med Bay"
+          },
+          {
+            "filterColumn": "all",
+            "room": "all",
+            "text": "All Work"
+          }
+        ],
+        "roomState": "walkable",
+        "roomTitle": "Reactor",
+        "selectedNode": "hapa-mlx-station",
+        "shipParityFullVerified": "0",
+        "shipParityPass": "phase12-all-node-ship-functionality-parity-v1",
+        "shipParitySelectedScore": "72",
+        "shipParitySelectedTier": "runtime_walkable_reference_seed",
+        "shipParityUnityPending": "42",
+        "socketReadout": "phone bridge linked",
+        "terminalState": "online",
+        "title": "Hapa Black Horizon Web Demo",
+        "url": "http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-mlx-station&v=phase13-capture-review-batch1",
+        "viewMode": "interior",
+        "visualPass": "phase7-web-visual-parity-polish-v1",
+        "workboardActive": "0",
+        "workboardBlocked": "0",
+        "workboardCards": [
+          {
+            "column": "done",
+            "text": "clear / awaiting dutyNo active work assigned to this ship.",
+            "title": ""
+          }
+        ],
+        "workboardCounts": [
+          {
+            "column": "backlog",
+            "text": "backlog0"
+          },
+          {
+            "column": "ready",
+            "text": "ready0"
+          },
+          {
+            "column": "in_progress",
+            "text": "doing0"
+          },
+          {
+            "column": "review",
+            "text": "review0"
+          },
+          {
+            "column": "done",
+            "text": "done0"
+          },
+          {
+            "column": "blocked",
+            "text": "blocked0"
+          }
+        ],
+        "workboardLastRefresh": "2026-06-04T05:27:41.194Z",
+        "workboardNode": "hapa-mlx-station",
+        "workboardPass": "phase9-node-workboard-interiors-v1",
+        "workboardReady": "true",
+        "workboardReview": "0",
+        "workboardSource": "live",
+        "workboardSourceTasks": "240",
+        "workboardState": "0 active",
+        "workboardTitle": "Carrier / Media and Model Production",
+        "workboardTopCards": "0"
+      },
+      "captureChecks": {
+        "selectedNodeMatches": true,
+        "allNodeSelectedMatches": true,
+        "interiorMode": true,
+        "interiorWalkable": true,
+        "workboardReady": true,
+        "workboardNodePresent": true,
+        "fullParityUnclaimed": true,
+        "runtimeSeedTier": true
+      },
+      "roomReviewRows": [
+        {
+          "roomName": "Render Deck",
+          "sourceBehaviorTarget": "Media generation station / stage media: Render Deck",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "browserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+          "workboardEvidenceState": "captured_in_browser_dataset_and_panel",
+          "telemetryEvidenceState": "captured_board_pressure_dataset",
+          "reviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          },
+          "reviewRationale": "Browser screenshot/state, workboard panel, and telemetry pressure were captured for this generated room contract. This is a capture-match against the generated room contract only; source behavior equivalence and full parity remain unverified.",
+          "evidenceGap": null
+        },
+        {
+          "roomName": "Avatar Bay",
+          "sourceBehaviorTarget": "Media generation station / stage media: Avatar Bay",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "browserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+          "workboardEvidenceState": "captured_in_browser_dataset_and_panel",
+          "telemetryEvidenceState": "captured_board_pressure_dataset",
+          "reviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          },
+          "reviewRationale": "Browser screenshot/state, workboard panel, and telemetry pressure were captured for this generated room contract. This is a capture-match against the generated room contract only; source behavior equivalence and full parity remain unverified.",
+          "evidenceGap": null
+        },
+        {
+          "roomName": "Review Theater",
+          "sourceBehaviorTarget": "Media generation station / stage media: Review Theater",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "browserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+          "workboardEvidenceState": "captured_in_browser_dataset_and_panel",
+          "telemetryEvidenceState": "captured_board_pressure_dataset",
+          "reviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          },
+          "reviewRationale": "Browser screenshot/state, workboard panel, and telemetry pressure were captured for this generated room contract. This is a capture-match against the generated room contract only; source behavior equivalence and full parity remain unverified.",
+          "evidenceGap": null
+        },
+        {
+          "roomName": "Cargo Bay",
+          "sourceBehaviorTarget": "Media generation station / stage media: Cargo Bay",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "browserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+          "workboardEvidenceState": "captured_in_browser_dataset_and_panel",
+          "telemetryEvidenceState": "captured_board_pressure_dataset",
+          "reviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          },
+          "reviewRationale": "Browser screenshot/state, workboard panel, and telemetry pressure were captured for this generated room contract. This is a capture-match against the generated room contract only; source behavior equivalence and full parity remain unverified.",
+          "evidenceGap": null
+        }
+      ],
+      "truthBoundary": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "screenshotPath": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/phase13_source_behavior_capture_review_batch1_screenshots/hapa-mlx-station.png",
+      "screenshotRelativePath": "hapa-mvp-demo-notes/phase13_source_behavior_capture_review_batch1_screenshots/hapa-mlx-station.png"
+    }
+  ],
+  "safety": {
+    "credentialAccessRequired": false,
+    "liveServiceCalls": false,
+    "datasetWrites": false,
+    "repoMutation": false,
+    "serviceMutation": false,
+    "prefabWrites": false,
+    "persistentSceneWrites": false,
+    "generatedAssetPromotion": false,
+    "canonPromotion": false
+  }
+}

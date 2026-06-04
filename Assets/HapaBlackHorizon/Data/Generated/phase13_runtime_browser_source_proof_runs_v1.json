@@ -1,0 +1,691 @@
+{
+  "schemaVersion": "0.1.0",
+  "generatedAt": "2026-06-03T22:05:56.929Z",
+  "taskId": "phase13-runtime-browser-source-proof-runs-v1",
+  "phase": "Phase 13 / Runtime Browser Source Proof Runs",
+  "truthStatus": "read_only_source_proof_run_no_equivalence_claim",
+  "source": {
+    "sourcePack": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase13_runtime_browser_pilot_source_equivalence_pack_v5.json",
+    "sourcePackHash": "781f8c3331b4736674f6ba814859b5f2d61cede378472d6063ec4a4a5630431e",
+    "proofBatch": [
+      {
+        "nodeId": "hapa-open-tasks-node",
+        "command": "npm test",
+        "reason": "Unity seed with local node test surface and small dirty count."
+      },
+      {
+        "nodeId": "hapa-quest-keeper",
+        "command": "npm test",
+        "reason": "Browser pilot with board/Quest protocol tests and no dirty repo pressure in the source pack."
+      },
+      {
+        "nodeId": "hapa-agent-registry-node",
+        "command": "npm test",
+        "reason": "Browser pilot with agent registry runtime tests and local node_modules present."
+      },
+      {
+        "nodeId": "hapa-overwatch-kanban",
+        "command": "npm run smoke -- hapa-black-horizon-mvp",
+        "reason": "Browser pilot whose source behavior is the board projection used by the ship workboards."
+      }
+    ]
+  },
+  "summary": {
+    "proofBatchCount": 4,
+    "commandPassCount": 4,
+    "commandFailCount": 0,
+    "runtimeSeedNodeCount": 1,
+    "browserPilotNodeCount": 3,
+    "roomProofRowsTouched": 16,
+    "sourceBehaviorEquivalenceVerifiedCount": 0,
+    "physicalPhoneAcceptedCount": 0,
+    "fullParityClaims": 0,
+    "canonPromotedCount": 0,
+    "generatedAssetPromotedCount": 0,
+    "prefabWrites": false,
+    "persistentSceneWrites": false,
+    "readyForReviewGate": true,
+    "contractHash": "cf70364b4694c3d221692a7c8abcc5ad629118522457af81309778a900d2415b"
+  },
+  "nodes": [
+    {
+      "nodeId": "hapa-open-tasks-node",
+      "displayName": "hapa-open-tasks-node",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-open-tasks-node",
+      "parityTier": "runtime_walkable_reference_seed",
+      "proofLane": "unity_seed_plus_browser_runtime_requirements",
+      "releaseLane": "operator_demo_runtime_seed",
+      "shipClass": "Quest Relay Carrier",
+      "selectedReason": "Unity seed with local node test surface and small dirty count.",
+      "behaviorHypothesis": {
+        "nodeRole": "Task/Kanban node",
+        "nodeMeaning": "Cross-agent and human operational task tracking.",
+        "packageName": "hapa-open-tasks-node",
+        "packageScripts": [
+          "start",
+          "test"
+        ],
+        "shipClass": "Quest Relay Carrier",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "sourceAnchors": [
+        {
+          "id": "source-root",
+          "kind": "source_path",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-open-tasks-node",
+          "summary": "/Users/calderwong/Desktop/hapa-open-tasks-node"
+        },
+        {
+          "id": "readme",
+          "kind": "documentation",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-open-tasks-node/README.md",
+          "summary": "Hapa Open Tasks Node"
+        },
+        {
+          "id": "agents",
+          "kind": "agent_protocol",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-open-tasks-node/AGENTS.md",
+          "summary": "Hapa Open Tasks Node Agent Guide"
+        },
+        {
+          "id": "package-scripts",
+          "kind": "runtime_commands",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-open-tasks-node/package.json",
+          "summary": "start, test"
+        },
+        {
+          "id": "python-entrypoint",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "Python entrypoint not detected"
+        },
+        {
+          "id": "source-tree",
+          "kind": "source_surface",
+          "status": "observed_source",
+          "href": "/Users/calderwong/Desktop/hapa-open-tasks-node/src",
+          "summary": "src directory detected"
+        },
+        {
+          "id": "manifest",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "manifest not detected"
+        }
+      ],
+      "sourceExcerpts": {
+        "packageJson": "{\n  \"name\": \"hapa-open-tasks-node\",\n  \"private\": true,\n  \"version\": \"0.1.0\",\n  \"license\": \"MIT\",\n  \"type\": \"module\",\n  \"scripts\": {\n    \"start\": \"node src/server.js\",\n    \"test\": \"node --test\"\n  },\n  \"bin\": {\n    \"hapa-open-tasks\": \"./hapa-open-tasks\"\n  },\n  \"dependencies\": {\n    \"@fastify/static\": \"^7.0.4\",\n    \"better-sqlite3\": \"^12.5.0\",\n    \"fastify\": \"^4.28.1\",\n    \"hypercore\": \"^11.20.1\",\n    \"uuid\": \"^11.1.0\"\n  }\n}\n",
+        "readmeExcerpt": "# Hapa Open Tasks Node\n\nHapa Open Tasks Node is a local-first task coordination node for the Hapa.ai workspace. It provides a Fastify HTTP API, a browser Kanban UI, a small CLI, a Hypercore append-only event log, and a SQLite projection for queryable task state.\n\nThis README distinguishes verified repository facts from inferred ecosystem role. The runtime claims below are based on source review plus the smoke test listed in Verification; do not treat this node as production-deployed unless a current runtime file or launcher proves it is running.\n\n## Verified repository facts\n\n- Package name: `hapa-open-tasks-node` (`package.json`).\n- Language/runtime: Node.js ESM, Node 18+ recommended.\n- Entrypoints:\n  - `npm start` -> `node src/server.js`\n  - `npm test` -> `node --test`\n  - `./hapa-open-tasks` -> imports `src/cli.js`\n- HTTP server: Fastify in `src/server.js`.\n- Web UI: `web/index.html`, served from `/`.\n- Event log: Hypercore under `storage/hypercore` by default.\n- Projection: SQLite database at `storage/open_tasks.db` by default.\n- Runtime discovery file: `artifacts/runtime/open_tasks_node_runtime.json` by default.\n- Self-test: `test/self_test.test.js`; writes JSON reports under `artifacts/self_test/`.\n- Project-local coordination notes: `.mind/Comms/PROTOCOL.md` and `.mind/Comms/NOTES_2026-01-03_CASCADE.md`.\n\n## Inferred Hapa ecosystem role\n\nThis node is the Hapa task-truth surface: it turns agent/human work into visible task state, status definitions, references, and append-only events. In the broader Hapa node ecosystem it is most closely related to:\n\n- [[Nodes/Existing/hapa-open-tasks-node|Hapa wiki node profile]] in the global wiki.\n- `${HAPA_SYSTEM_ROOT}/ops/overwatch/overwatch/SOURCE` as the documented default markdown root and operational status/index surface.",
+        "agentsExcerpt": "# Hapa Open Tasks Node Agent Guide\n\n## Node Role\n\n`hapa-open-tasks-node` is a local task-truth node for Hapa work. It stores append-only task events in Hypercore, projects queryable task state into SQLite, and exposes a local Kanban API/UI.\n\n## Source Of Truth\n\n- `README.md` defines the verified API, CLI, storage, auth, and known verification risk.\n- `src/` owns the Fastify server, config, auth, event log, projection DB, Markdown preview, and CLI behavior.\n- `web/index.html` is the local Kanban UI.\n- `test/self_test.test.js` is the self-test harness.\n- `SECURITY.md` defines publication secret checks.\n- `.mind/Comms/` contains coordination notes for multi-agent work.\n\n## Safe Edit Boundaries\n\n- Keep write routes bearer-token [REDACTED] and loopback-first.\n- Do not commit `.node_token`, `.env`, Hypercore storage, SQLite projections, runtime files, self-test artifacts, or local task snapshots.\n- Preserve append-only event semantics; task projection changes should be replayable from the log.\n- Treat Markdown preview roots as a security boundary and keep path canonicalization strict.\n- Preserve current known-risk notes until a current test proves them resolved.\n\n## Hapa Connectivity\n\n- Reads task JSON, status definitions, refs, configured Markdown roots, and local auth tokens.\n- Produces task events, projected task state, runtime metadata, Kanban UI state, and self-test evidence.\n- Related nodes: `.Overwatch`, `hapa-quest-keeper`, `hapa-overwatch-kanban`, `hapa-telemetry-node`, `hapa-agent-registry-node`, and Hapa wiki.\n- Event/store snapshots belong in vault manifests before transfer; Git should hold source, docs, tests, and tiny fixtures.\n\n## Verification\n\n```bash\nnpm test\n./hapa-open-tasks self-test\n```\n\nIf the Markdown preview test fails, keep the repo in warning state an"
+      },
+      "commandResult": {
+        "command": "npm test",
+        "cwd": "/Users/calderwong/Desktop/hapa-open-tasks-node",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 8833,
+        "stdoutTail": "\n> hapa-open-tasks-node@0.1.0 test\n> node --test\n\n✔ hapa-open-tasks-node self test (653.462458ms)\nℹ tests 1\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 8710.145791\n",
+        "stderrTail": "",
+        "outputHash": "1f9f232bab0ee9869f43386a5da5f6ec488bacbeb3b3c8f976e3d4828dff138f",
+        "passed": true
+      },
+      "roomProofRows": [
+        {
+          "roomName": "Bridge",
+          "panel": "Bridge Work Queue Relay Panel",
+          "socket": "bridge-hapa-open-tasks-node-card-socket",
+          "duty": "triage work: Bridge",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier acceptance before source equivalence is claimed"
+          ]
+        },
+        {
+          "roomName": "Dispatch",
+          "panel": "Dispatch Work Queue Relay Panel",
+          "socket": "dispatch-hapa-open-tasks-node-card-socket",
+          "duty": "triage work: Dispatch",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier acceptance before source equivalence is claimed"
+          ]
+        },
+        {
+          "roomName": "Review Gate",
+          "panel": "Review Gate Work Queue Relay Panel",
+          "socket": "review-gate-hapa-open-tasks-node-card-socket",
+          "duty": "triage work: Review Gate",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier acceptance before source equivalence is claimed"
+          ]
+        },
+        {
+          "roomName": "Comms",
+          "panel": "Comms Work Queue Relay Panel",
+          "socket": "comms-hapa-open-tasks-node-card-socket",
+          "duty": "triage work: Comms",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier acceptance before source equivalence is claimed"
+          ]
+        }
+      ],
+      "proofState": "read_only_source_command_passed_not_equivalent",
+      "remainingGates": [
+        "map command output to each generated room behavior",
+        "capture browser room/panel/socket proof",
+        "compare generated ship behavior against source behavior",
+        "record human/verifier review before source behavior equivalence promotion"
+      ],
+      "noGoClaims": [
+        "Do not claim source behavior equivalence until read-only source checks are run and attached.",
+        "Do not claim Unity behavior parity from this source-equivalence pack alone.",
+        "Do not claim physical phone acceptance from this source-equivalence pack.",
+        "Do not claim full parity until source, Unity, browser, workboard, telemetry, and phone gates are all proven."
+      ]
+    },
+    {
+      "nodeId": "hapa-quest-keeper",
+      "displayName": "hapa-quest-keeper",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-quest-keeper",
+      "parityTier": "browser_walkable_pilot",
+      "proofLane": "browser_pilot_source_requirements",
+      "releaseLane": "operator_demo_browser_pilot",
+      "shipClass": "Quest Relay Carrier",
+      "selectedReason": "Browser pilot with board/Quest protocol tests and no dirty repo pressure in the source pack.",
+      "behaviorHypothesis": {
+        "nodeRole": "Consolidated quest and Kanban audit node",
+        "nodeMeaning": "Shows Hapa-wide work state, board coverage, metrics, and cross-board discussion context.",
+        "packageName": "hapa-quest-keeper",
+        "packageScripts": [
+          "start",
+          "api",
+          "cli",
+          "audit:boards",
+          "enrich:boards",
+          "refresh:boards",
+          "self-test",
+          "test"
+        ],
+        "shipClass": "Quest Relay Carrier",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "sourceAnchors": [
+        {
+          "id": "source-root",
+          "kind": "source_path",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-quest-keeper",
+          "summary": "/Users/calderwong/Desktop/hapa-quest-keeper"
+        },
+        {
+          "id": "readme",
+          "kind": "documentation",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-quest-keeper/README.md",
+          "summary": "Hapa Quest Keeper"
+        },
+        {
+          "id": "agents",
+          "kind": "agent_protocol",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-quest-keeper/AGENTS.md",
+          "summary": "Agent Notes"
+        },
+        {
+          "id": "package-scripts",
+          "kind": "runtime_commands",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-quest-keeper/package.json",
+          "summary": "start, api, cli, audit:boards, enrich:boards, refresh:boards, self-test, test, desktop, desktop:smoke"
+        },
+        {
+          "id": "python-entrypoint",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "Python entrypoint not detected"
+        },
+        {
+          "id": "source-tree",
+          "kind": "source_surface",
+          "status": "observed_source",
+          "href": "/Users/calderwong/Desktop/hapa-quest-keeper/src",
+          "summary": "src directory detected"
+        },
+        {
+          "id": "manifest",
+          "kind": "node_manifest",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-quest-keeper/hapa-node.json",
+          "summary": "hapa-node.json"
+        }
+      ],
+      "sourceExcerpts": {
+        "packageJson": "{\n  \"name\": \"hapa-quest-keeper\",\n  \"version\": \"0.1.0\",\n  \"private\": true,\n  \"type\": \"module\",\n  \"description\": \"Consolidated Hapa quest board, app-state, and Kanban protocol audit node.\",\n  \"bin\": {\n    \"hapa-quest-keeper\": \"./bin/hapa-quest-keeper.mjs\"\n  },\n  \"scripts\": {\n    \"start\": \"node src/server.mjs\",\n    \"api\": \"node src/server.mjs\",\n    \"cli\": \"node bin/hapa-quest-keeper.mjs\",\n    \"audit:boards\": \"node scripts/audit-and-seed-boards.mjs\",\n    \"enrich:boards\": \"node scripts/enrich-boards-from-docs.mjs\",\n    \"refresh:boards\": \"npm run audit:boards && npm run enrich:boards && npm run self-test && node bin/hapa-quest-keeper.mjs summary\",\n    \"self-test\": \"node --test\",\n    \"test\": \"node --test\",\n    \"desktop\": \"electron electron/main.cjs\",\n    \"desktop:smoke\": \"HAPA_QUEST_KEEPER_DESKTOP_SMOKE=1 electron electron/main.cjs\"\n  },\n  \"engines\": {\n    \"node\": \">=20.11\"\n  },\n  \"devDependencies\": {\n    \"electron\": \"^42.3.0\"\n  }\n}\n",
+        "readmeExcerpt": "# Hapa Quest Keeper\n\nHapa Quest Keeper is the consolidated quest board for local Hapa work. It reads every project registered in the reusable Overwatch Kanban app, audits local Hapa apps/nodes for board coverage, shows app states and board metrics, and links humans and AIs back to each app-specific Kanban board.\n\n## Role\n\n- **Per-app board owner:** `hapa-overwatch-kanban`\n- **Ecosystem overview owner:** `hapa-quest-keeper`\n- **Source truth:** app repos, live endpoints, Kanban event logs, Hapa wiki/Overwatch docs\n\n## Run\n\n```bash\nnpm install\nnpm run audit:boards\nnpm run enrich:boards\nnpm run refresh:boards\nnpm run start\n```\n\nDefault URL:\n\n```text\nhttp://127.0.0.1:8768\n```\n\nDesktop:\n\n```bash\nnpm run desktop\n```\n\n## CLI\n\n```bash\nnpm run cli -- summary\nnpm run cli -- apps\nnpm run cli -- projects\nnpm run cli -- audit\nnpm run cli -- ensure-boards\n```\n\n## API\n\n- `GET /health`\n- `GET /v1/capabilities`\n- `GET /v1/summary`\n- `GET /v1/apps`\n- `GET /v1/projects`\n- `GET /v1/audit`\n- `POST /v1/audit/ensure-boards` with `Authorization: [REDACTED]\n\nThe token [REDACTED] stored in `.node_token` unless `HAPA_QUEST_KEEPER_TOKEN` is set.\n\n## Kanban Standard\n\nEvery Hapa app/node should have a project in:\n\n```text\n/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-overwatch-kanban\n```\n\nQuest Keeper audits for project config, event log, source-truth hierarchy, seeded tasks, and cross-links back to the app and to the consolidated overview.\n\n`npm run audit:boards` creates missing app boards, repairs missing Quest Keeper metadata in existing board configs, writes seed logs when absent, and copies baseline events into missing or empty per-project event logs. Existing task history is preserved.\n\n`npm run enrich:boards` scans each app/node's local docs and manifests, the",
+        "agentsExcerpt": "# Agent Notes\n\nThis repository implements `hapa-quest-keeper`, the consolidated Hapa quest board and Kanban protocol audit node.\n\n- The existing `hapa-overwatch-kanban` app owns per-project append-only event logs.\n- Quest Keeper owns ecosystem-wide inventory, metrics, audit reports, and cross-board discussion context.\n- Do not rewrite existing board event logs. Append events through the Kanban protocol when status changes.\n- Generated audit reports belong under `artifacts/audit/`.\n- Keep `/health` public. Read-only `/v1/*` routes are public by design so humans and agents can see the shared quest state; write routes require bearer [REDACTED]\n\nUseful commands:\n\n```bash\nnpm install\nnpm run refresh:boards\nnpm run self-test\nnpm run audit:boards\nnpm run enrich:boards\nnpm run start\nnpm run desktop\n```\n\nCanonical Kanban root:\n\n```text\n/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-overwatch-kanban\n```\n\n## Registered Board Keeper Skill\n\nUse `$hapa-board-keeper` whenever a human or agent asks to refresh board states, audit all Hapa app boards, fill board backlog from docs, update Quest Keeper metrics, or reconcile Overwatch Kanban history.\n\nCanonical runner:\n\n```bash\n/Users/calderwong/.codex/skills/hapa-board-keeper/scripts/refresh_hapa_boards.sh\n```\n\nThe skill may run `npm run refresh:boards`, append Kanban events, and regenerate audit artifacts. It must preserve existing event history and avoid mutating app source files unless the user asks for implementation work.\n"
+      },
+      "commandResult": {
+        "command": "npm test",
+        "cwd": "/Users/calderwong/Desktop/hapa-quest-keeper",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 238,
+        "stdoutTail": "\n> hapa-quest-keeper@0.1.0 test\n> node --test\n\n✔ slugify creates stable protocol ids (0.395ms)\n✔ buildQuestSummary reads Kanban event logs and audits node coverage (11.885542ms)\n✔ ensureBoardsForInventory creates protocol boards for supplied inventory (3.71325ms)\n✔ API serves health and consolidated summary (16.050708ms)\nℹ tests 4\nℹ suites 0\nℹ pass 4\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 115.286792\n",
+        "stderrTail": "",
+        "outputHash": "c11b8ef0546be24d497b8dae0f84e892e68336dcddee6dec4a6078ca60d2e1d0",
+        "passed": true
+      },
+      "roomProofRows": [
+        {
+          "roomName": "Bridge",
+          "panel": "Bridge Work Queue Relay Panel",
+          "socket": "bridge-hapa-quest-keeper-card-socket",
+          "duty": "triage work: Bridge",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier acceptance before source equivalence is claimed"
+          ]
+        },
+        {
+          "roomName": "Dispatch",
+          "panel": "Dispatch Work Queue Relay Panel",
+          "socket": "dispatch-hapa-quest-keeper-card-socket",
+          "duty": "triage work: Dispatch",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier acceptance before source equivalence is claimed"
+          ]
+        },
+        {
+          "roomName": "Review Gate",
+          "panel": "Review Gate Work Queue Relay Panel",
+          "socket": "review-gate-hapa-quest-keeper-card-socket",
+          "duty": "triage work: Review Gate",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier acceptance before source equivalence is claimed"
+          ]
+        },
+        {
+          "roomName": "Comms",
+          "panel": "Comms Work Queue Relay Panel",
+          "socket": "comms-hapa-quest-keeper-card-socket",
+          "duty": "triage work: Comms",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier acceptance before source equivalence is claimed"
+          ]
+        }
+      ],
+      "proofState": "read_only_source_command_passed_not_equivalent",
+      "remainingGates": [
+        "map command output to each generated room behavior",
+        "capture browser room/panel/socket proof",
+        "compare generated ship behavior against source behavior",
+        "record human/verifier review before source behavior equivalence promotion"
+      ],
+      "noGoClaims": [
+        "Do not claim source behavior equivalence until read-only source checks are run and attached.",
+        "Do not claim Unity behavior parity from this source-equivalence pack alone.",
+        "Do not claim physical phone acceptance from this source-equivalence pack.",
+        "Do not claim full parity until source, Unity, browser, workboard, telemetry, and phone gates are all proven."
+      ]
+    },
+    {
+      "nodeId": "hapa-agent-registry-node",
+      "displayName": "hapa-agent-registry-node",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-agent-registry-node",
+      "parityTier": "browser_walkable_pilot",
+      "proofLane": "browser_pilot_source_requirements",
+      "releaseLane": "operator_demo_browser_pilot",
+      "shipClass": "Agent Registry Tender",
+      "selectedReason": "Browser pilot with agent registry runtime tests and local node_modules present.",
+      "behaviorHypothesis": {
+        "nodeRole": "Agent registry",
+        "nodeMeaning": "Agent profiles, avatar jobs, identity, onboarding metadata.",
+        "packageName": "hapa-agent-registry-node",
+        "packageScripts": [
+          "start",
+          "test"
+        ],
+        "shipClass": "Agent Registry Tender",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "sourceAnchors": [
+        {
+          "id": "source-root",
+          "kind": "source_path",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-agent-registry-node",
+          "summary": "/Users/calderwong/Desktop/hapa-agent-registry-node"
+        },
+        {
+          "id": "readme",
+          "kind": "documentation",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-agent-registry-node/README.md",
+          "summary": "Hapa Agent Registry Node"
+        },
+        {
+          "id": "agents",
+          "kind": "agent_protocol",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-agent-registry-node/AGENTS.md",
+          "summary": "Hapa Agent Registry Node Agent Guide"
+        },
+        {
+          "id": "package-scripts",
+          "kind": "runtime_commands",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-agent-registry-node/package.json",
+          "summary": "start, test"
+        },
+        {
+          "id": "python-entrypoint",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "Python entrypoint not detected"
+        },
+        {
+          "id": "source-tree",
+          "kind": "source_surface",
+          "status": "observed_source",
+          "href": "/Users/calderwong/Desktop/hapa-agent-registry-node/src",
+          "summary": "src directory detected"
+        },
+        {
+          "id": "manifest",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "manifest not detected"
+        }
+      ],
+      "sourceExcerpts": {
+        "packageJson": "{\n  \"name\": \"hapa-agent-registry-node\",\n  \"private\": true,\n  \"version\": \"0.1.0\",\n  \"description\": \"Local-first Hapa agent registry and avatar coordination service.\",\n  \"license\": \"MIT\",\n  \"type\": \"module\",\n  \"scripts\": {\n    \"start\": \"node src/server.js\",\n    \"test\": \"node --test\"\n  },\n  \"bin\": {\n    \"hapa-agent-registry\": \"./hapa-agent-registry\"\n  },\n  \"dependencies\": {\n    \"@fastify/static\": \"^7.0.4\",\n    \"better-sqlite3\": \"^12.5.0\",\n    \"fastify\": \"^4.28.1\",\n    \"hypercore\": \"^11.20.1\",\n    \"uuid\": \"^11.1.0\"\n  }\n}\n",
+        "readmeExcerpt": "# Hapa Agent Registry Node\n\nHapa Agent Registry Node is a local-first Node.js service for registering Hapa agents, exposing their runtime state through a small Fastify API, and projecting an append-only Hypercore event log into SQLite. In the Hapa node ecosystem, it is the coordination surface for \"which agents exist here right now?\" and a bridge between operational agent records and future Phamiliar identity/capability discovery.\n\nVerified in this repository: Fastify server, browser UI, CLI wrapper, bearer-token [REDACTED], Hypercore event log, SQLite projection, cooperative port leasing, and optional Avatar Node integration. Capability matching/service-discovery language is an intended ecosystem role unless/until richer capability fields and search routes are added.\n\n## Hapa ecosystem role\n\n- Node layer: Coordination / Trust / Operations.\n- Current role: local agent registry and avatar job broker.\n- Upstream/downstream fit: other Hapa nodes can use this service to discover registered agents, read event/projection state, and coordinate runtime ports without hard-coding process state.\n- Global wiki note: `../Hapa_Worldbuilding_Wiki/Nodes/Existing/hapa-agent-registry-node.md` from this repo's Desktop workspace.\n- Related wiki concepts: [[Nodes/Existing/hapa-agent-registry-node]], [[Nodes/Node Capability Matrix]], [[Systems/Phamiliars Field Guide]].\n\n## What is implemented\n\n- `src/server.js` runs a Fastify HTTP service.\n- `web/index.html` serves a browser UI at `/` for local registry management.\n- `src/config.js` loads local host/port/storage/auth/avatar settings.\n- `src/portLease.js` leases ports under the shared Hapa runtime directory.\n- `src/eventLog.js` opens a Hypercore event log.\n- `src/db.js` and `src/projector.js` maintain SQLite projections.\n- `src/cli.js` powers `./ha",
+        "agentsExcerpt": "# Hapa Agent Registry Node Agent Guide\n\n## Node Role\n\n`hapa-agent-registry-node` is the local registry for Hapa agent identity, runtime state, avatar-job status, and Hypercore-backed event projection. It answers \"which agents exist here right now?\" for nearby Hapa services.\n\n## Source Of Truth\n\n- `README.md` defines the verified API, CLI, storage, and auth behavior.\n- `src/` owns the Fastify server, config, event log, projection database, port leasing, avatar client, and CLI.\n- `web/index.html` is the local registry UI.\n- `test/` covers isolated self-test behavior.\n- `SECURITY.md` defines publication secret checks.\n- `package.json` defines the runnable scripts.\n\n## Safe Edit Boundaries\n\n- Keep the server loopback-first and bearer-token [REDACTED] for `/v1/*`.\n- Do not commit `.node_token`, `.env`, runtime files, Hypercore storage, SQLite projections, self-test artifacts, or local agent secrets.\n- Preserve append-only event semantics when changing registry/projection logic.\n- Keep avatar integration optional and explicit; do not require a remote Avatar Node for the base registry to boot.\n- Do not overclaim full capability matching until schema and search routes exist.\n\n## Hapa Connectivity\n\n- Reads agent records, avatar job requests, local runtime leases, and optional Avatar Node responses.\n- Produces registry records, Hypercore events, SQLite projections, avatar status, and runtime metadata.\n- Related nodes: `hapa-avatar-node`, `hapa-telemetry-node`, `hapa-quest-keeper`, `hapa-overwatch-kanban`, Hapa wiki, and Overwatch operations.\n- Durable registry/event snapshots should be vault-manifested before transfer; this repo should publish code, docs, tests, and tiny fixtures only.\n\n## Verification\n\n```bash\nnpm test\n./hapa-agent-registry self-test\n```\n\nBefore public release, run t"
+      },
+      "commandResult": {
+        "command": "npm test",
+        "cwd": "/Users/calderwong/Desktop/hapa-agent-registry-node",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 8839,
+        "stdoutTail": "\n> hapa-agent-registry-node@0.1.0 test\n> node --test\n\n✔ hapa-agent-registry-node self test (668.748417ms)\nℹ tests 1\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 8722.337833\n",
+        "stderrTail": "",
+        "outputHash": "2da8b9fa19234cc1fb588028fd8a2468d9106c16f82e7f3304774308fed11c3e",
+        "passed": true
+      },
+      "roomProofRows": [
+        {
+          "roomName": "Crew Registry",
+          "panel": "Crew Registry Crew Dispatch Panel",
+          "socket": "crew-registry-hapa-agent-registry-node-card-socket",
+          "duty": "dispatch crew: Crew Registry",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier acceptance before source equivalence is claimed"
+          ]
+        },
+        {
+          "roomName": "Dispatch Bay",
+          "panel": "Dispatch Bay Crew Dispatch Panel",
+          "socket": "dispatch-bay-hapa-agent-registry-node-card-socket",
+          "duty": "dispatch crew: Dispatch Bay",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier acceptance before source equivalence is claimed"
+          ]
+        },
+        {
+          "roomName": "Protocol Console",
+          "panel": "Protocol Console Crew Dispatch Panel",
+          "socket": "protocol-console-hapa-agent-registry-node-card-socket",
+          "duty": "dispatch crew: Protocol Console",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier acceptance before source equivalence is claimed"
+          ]
+        },
+        {
+          "roomName": "Recruitment",
+          "panel": "Recruitment Crew Dispatch Panel",
+          "socket": "recruitment-hapa-agent-registry-node-card-socket",
+          "duty": "dispatch crew: Recruitment",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier acceptance before source equivalence is claimed"
+          ]
+        }
+      ],
+      "proofState": "read_only_source_command_passed_not_equivalent",
+      "remainingGates": [
+        "map command output to each generated room behavior",
+        "capture browser room/panel/socket proof",
+        "compare generated ship behavior against source behavior",
+        "record human/verifier review before source behavior equivalence promotion"
+      ],
+      "noGoClaims": [
+        "Do not claim source behavior equivalence until read-only source checks are run and attached.",
+        "Do not claim Unity behavior parity from this source-equivalence pack alone.",
+        "Do not claim physical phone acceptance from this source-equivalence pack.",
+        "Do not claim full parity until source, Unity, browser, workboard, telemetry, and phone gates are all proven."
+      ]
+    },
+    {
+      "nodeId": "hapa-overwatch-kanban",
+      "displayName": "hapa-overwatch-kanban",
+      "sourcePath": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-overwatch-kanban",
+      "parityTier": "browser_walkable_pilot",
+      "proofLane": "browser_pilot_source_requirements",
+      "releaseLane": "operator_demo_browser_pilot",
+      "shipClass": "Quest Relay Carrier",
+      "selectedReason": "Browser pilot whose source behavior is the board projection used by the ship workboards.",
+      "behaviorHypothesis": {
+        "nodeRole": "Reusable append-only Kanban app",
+        "nodeMeaning": "Owns project-specific Hapa Kanban event logs, board projections, and review gates.",
+        "packageName": "hapa-overwatch-kanban",
+        "packageScripts": [
+          "start",
+          "cli",
+          "smoke"
+        ],
+        "shipClass": "Quest Relay Carrier",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "sourceAnchors": [
+        {
+          "id": "source-root",
+          "kind": "source_path",
+          "status": "verified",
+          "href": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-overwatch-kanban",
+          "summary": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-overwatch-kanban"
+        },
+        {
+          "id": "readme",
+          "kind": "documentation",
+          "status": "verified",
+          "href": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-overwatch-kanban/README.md",
+          "summary": "Hapa Overwatch Kanban"
+        },
+        {
+          "id": "agents",
+          "kind": "agent_protocol",
+          "status": "verified",
+          "href": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-overwatch-kanban/AGENTS.md",
+          "summary": "AGENTS.md"
+        },
+        {
+          "id": "package-scripts",
+          "kind": "runtime_commands",
+          "status": "verified",
+          "href": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-overwatch-kanban/package.json",
+          "summary": "start, cli, smoke"
+        },
+        {
+          "id": "python-entrypoint",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "Python entrypoint not detected"
+        },
+        {
+          "id": "source-tree",
+          "kind": "source_surface",
+          "status": "observed_source",
+          "href": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-overwatch-kanban/src",
+          "summary": "src directory detected"
+        },
+        {
+          "id": "manifest",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "manifest not detected"
+        }
+      ],
+      "sourceExcerpts": {
+        "packageJson": "{\n  \"name\": \"hapa-overwatch-kanban\",\n  \"version\": \"0.1.0\",\n  \"private\": true,\n  \"type\": \"module\",\n  \"description\": \"Append-only Hapa Overwatch Kanban, communication, and telemetry tracker.\",\n  \"scripts\": {\n    \"start\": \"node server.mjs\",\n    \"cli\": \"node bin/overwatch-kanban.mjs\",\n    \"smoke\": \"node bin/overwatch-kanban.mjs smoke\"\n  },\n  \"engines\": {\n    \"node\": \">=18\"\n  }\n}\n",
+        "readmeExcerpt": "# Hapa Overwatch Kanban\n\nAppend-only coordination tracker for Hapa project work.\n\nThis app is a reusable scaffold for:\n\n- Kanban work tracking.\n- Blue/Red/Green/Overwatch agent coordination.\n- Project-scoped communication.\n- Protocol telemetry.\n- UI/API/CLI parity checks.\n\nThe board is not the source of truth. The event log is.\n\n## Hapa App Build Rule\n\nEvery Hapa app build should get an Overwatch Kanban project before implementation work spreads across agents. The project must include:\n\n- `config/projects/<project-id>.json` with actors, columns, source-truth hierarchy, and safe-action policy.\n- `seed/<project-id>.events.ndjson` with the initial backlog, protocol note, and checkpoint.\n- Agent writeback instructions in the owning app's `AGENTS.md`.\n\nAgents should append progress, blockers, handoffs, verification notes, and review evidence to the project event log. The UI/API/CLI board is a projection of those events.\n\n## Run\n\n```bash\nnpm start\n```\n\nDefault URL:\n\n```text\nhttp://127.0.0.1:5181\n```\n\n## CLI\n\n```bash\nnpm run smoke\nnpm run cli -- state\nnpm run cli -- telemetry\nnpm run cli -- message Overwatch \"Integration note\"\nnpm run cli -- move blue-fleet-manifest in_progress Blue\n```\n\n## API\n\n- `GET /health`\n- `GET /capabilities`\n- `GET /v1/projects`\n- `GET /v1/projects/hapa-black-horizon-mvp/state`\n- `GET /v1/projects/qwen-creative-writer-agent/state`\n- `GET /v1/projects/hapa-black-horizon-mvp/events`\n- `POST /v1/projects/hapa-black-horizon-mvp/events`\n- `GET /v1/projects/hapa-black-horizon-mvp/smoke`\n\n## Record Rule\n\nEvery board change, communication, block, checkpoint, and telemetry observation is appended as an event in:\n\n```text\ndata/hapa-black-horizon-mvp/events.ndjson\n```\n\nThe Kanban board, project log, and telemetry panels are projections from that event log.\n\n## Re",
+        "agentsExcerpt": "# AGENTS.md\n\n## Repo Role\n\n`hapa-overwatch-kanban` owns reusable append-only Kanban boards for Hapa projects. It is the per-project coordination/event-log layer used by Quest Keeper and individual Hapa app boards.\n\n## Source Of Truth\n\n- `config/projects/*.json` defines project metadata, actors, columns, source-truth hierarchy, and safe-action policy.\n- `seed/*.events.ndjson` contains initial board events.\n- `data/<project-id>/events.ndjson` is the append-only event log. Do not rewrite it.\n- `src/overwatch-core.mjs`, `server.mjs`, and `bin/overwatch-kanban.mjs` define the projection/API/CLI behavior.\n- `docs/OVERWATCH_KANBAN_PROTOCOL.md` and `docs/QA_CHECKLIST.md` document expected behavior.\n\n## Safe Edit Boundaries\n\n- Append events; do not hand-edit historical event lines except for explicit repair work authorized by the human.\n- Keep event payloads free of raw secrets, bearer [REDACTED], private keys, and unredacted credentials.\n- Do not use board operations to mutate app source repos, generated assets, live databases, or vault contents.\n- Preserve project IDs and event IDs once published; downstream dashboards and reports may link to them.\n\n## Verification\n\n```bash\nnpm run smoke\nnpm run cli -- projects\nnpm run cli -- smoke hapa-ecosystem-packaging-quest\n```\n\nFor server checks:\n\n```bash\nnpm start\ncurl -fsS http://127.0.0.1:5181/health\ncurl -fsS http://127.0.0.1:5181/v1/projects\n```\n\n## Related Hapa Nodes\n\n- `/Users/calderwong/Desktop/hapa-quest-keeper` reads all project boards and summarizes ecosystem work state.\n- `/Users/calderwong/Desktop/hapa` is the Hapa front door and node map.\n- `/Users/calderwong/Desktop/.Overwatch` is the operations knowledgebase.\n- `/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki` stores protocol and operations documentation.\n"
+      },
+      "commandResult": {
+        "command": "npm run smoke -- hapa-black-horizon-mvp",
+        "cwd": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-overwatch-kanban",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 143,
+        "stdoutTail": "ss\",\n      \"title\": \"Runtime interior cockpit pass\",\n      \"column\": \"done\",\n      \"owner\": \"Red\"\n    },\n    {\n      \"id\": \"phase3-asset-kit-promotion-protocol\",\n      \"title\": \"Unity asset kit promotion protocol\",\n      \"column\": \"done\",\n      \"owner\": \"Red\"\n    },\n    {\n      \"id\": \"phase3-onboarding-content-pack-v2\",\n      \"title\": \"Operator onboarding content pack v2\",\n      \"column\": \"done\",\n      \"owner\": \"Green\"\n    },\n    {\n      \"id\": \"phase3-operator-telemetry-dashboard-v1\",\n      \"title\": \"Operator telemetry dashboard v1\",\n      \"column\": \"done\",\n      \"owner\": \"Blue\"\n    },\n    {\n      \"id\": \"phase3-architecture-decision-record-pack\",\n      \"title\": \"Black Horizon architecture decision record pack\",\n      \"column\": \"done\",\n      \"owner\": \"Overwatch\"\n    },\n    {\n      \"id\": \"bug-demo-focus-interior-readability\",\n      \"title\": \"Fix demo focus/interior readability\",\n      \"column\": \"done\",\n      \"owner\": \"Red\"\n    },\n    {\n      \"id\": \"bug-phone-deck-control-wiring-audit\",\n      \"title\": \"Phone deck control wiring audit\",\n      \"column\": \"done\",\n      \"owner\": \"Green\"\n    },\n    {\n      \"id\": \"phase3b-demo-route-visual-qa-v2\",\n      \"title\": \"Demo route visual QA v2\",\n      \"column\": \"done\",\n      \"owner\": \"Green\"\n    },\n    {\n      \"id\": \"phase3b-unity-scene-contract-smoke-v2\",\n      \"title\": \"Unity scene contract smoke v2\",\n      \"column\": \"done\",\n      \"owner\": \"Red\"\n    },\n    {\n      \"id\": \"phase3b-phone-physical-acceptance-pack\",\n      \"title\": \"Physical phone acceptance evidence pack\",\n      \"column\": \"done\",\n      \"owner\": \"Green\"\n    },\n    {\n      \"id\": \"phase3b-generated-data-runtime-loader-contract\",\n      \"title\": \"Generated data runtime loader contract\",\n      \"column\": \"done\",\n      \"owner\": \"Blue\"\n    },\n    {\n      \"id\": \"phase3b-review-gate-operator-console-v2\",\n      \"title\": \"Review Gate operator console v2\",\n      \"column\": \"done\",\n      \"owner\": \"Overwatch\"\n    },\n    {\n      \"id\": \"phase3b-fleet-scale-expansion-questkeeper-slice\",\n      \"title\": \"Fleet scale expansion Quest Keeper slice\",\n      \"column\": \"done\",\n      \"owner\": \"Blue\"\n    },\n    {\n      \"id\": \"phase3b-ship-interior-capability-panels-v2\",\n      \"title\": \"Ship interior capability panels v2\",\n      \"column\": \"done\",\n      \"owner\": \"Red\"\n    },\n    {\n      \"id\": \"phase3b-crew-duty-scheduler-v1\",\n      \"title\": \"Crew duty scheduler v1\",\n      \"column\": \"done\",\n      \"owner\": \"Blue\"\n    },\n    {\n      \"id\": \"phase3b-orbit-epic-progress-binding-v2\",\n      \"title\": \"Orbit epic progress binding v2\",\n      \"column\": \"done\",\n      \"owner\": \"Green\"\n    },\n    {\n      \"id\": \"phase3b-cross-device-replay-capture-protocol\",\n      \"title\": \"Cross-device replay capture protocol\",\n      \"column\": \"done\",\n      \"owner\": \"Green\"\n    },\n    {\n      \"id\": \"phase3b-janus-anvil-lance-live-readiness-gates\",\n      \"title\": \"Janus Anvil Lance live readiness gates\",\n      \"column\": \"done\",\n      \"owner\": \"Blue\"\n    },\n    {\n      \"id\": \"phase3b-promotion-workbench-v2-authority-dry-run\",\n      \"title\": \"Promotion workbench v2 authority dry-run\",\n      \"column\": \"done\",\n      \"owner\": \"Red\"\n    },\n    {\n      \"id\": \"hapa-black-horizon-mvp-docs-pass\",\n      \"title\": \"Review local docs and source-truth entry points\",\n      \"column\": \"done\",\n      \"owner\": \"QuestKeeper\"\n    }\n  ],\n  \"downloads\": [],\n  \"provenance\": {\n    \"project_id\": \"hapa-black-horizon-mvp\",\n    \"record_owner\": \"hapa-overwatch-kanban\",\n    \"event_log\": \"/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson\"\n  }\n}\n",
+        "stderrTail": "",
+        "outputHash": "aa6518b7a052ee8242e2d5b399a47ae205c15a0f6dc5052b7a40c7cd4d38a675",
+        "passed": true
+      },
+      "roomProofRows": [
+        {
+          "roomName": "Bridge",
+          "panel": "Bridge Work Queue Relay Panel",
+          "socket": "bridge-hapa-overwatch-kanban-card-socket",
+          "duty": "triage work: Bridge",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier acceptance before source equivalence is claimed"
+          ]
+        },
+        {
+          "roomName": "Dispatch",
+          "panel": "Dispatch Work Queue Relay Panel",
+          "socket": "dispatch-hapa-overwatch-kanban-card-socket",
+          "duty": "triage work: Dispatch",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier acceptance before source equivalence is claimed"
+          ]
+        },
+        {
+          "roomName": "Review Gate",
+          "panel": "Review Gate Work Queue Relay Panel",
+          "socket": "review-gate-hapa-overwatch-kanban-card-socket",
+          "duty": "triage work: Review Gate",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier acceptance before source equivalence is claimed"
+          ]
+        },
+        {
+          "roomName": "Comms",
+          "panel": "Comms Work Queue Relay Panel",
+          "socket": "comms-hapa-overwatch-kanban-card-socket",
+          "duty": "triage work: Comms",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier acceptance before source equivalence is claimed"
+          ]
+        }
+      ],
+      "proofState": "read_only_source_command_passed_not_equivalent",
+      "remainingGates": [
+        "map command output to each generated room behavior",
+        "capture browser room/panel/socket proof",
+        "compare generated ship behavior against source behavior",
+        "record human/verifier review before source behavior equivalence promotion"
+      ],
+      "noGoClaims": [
+        "Do not claim source behavior equivalence until read-only source checks are run and attached.",
+        "Do not claim Unity behavior parity from this source-equivalence pack alone.",
+        "Do not claim physical phone acceptance from this source-equivalence pack.",
+        "Do not claim full parity until source, Unity, browser, workboard, telemetry, and phone gates are all proven."
+      ]
+    }
+  ],
+  "safety": {
+    "readOnlyCommandsOnly": true,
+    "credentialAccess": false,
+    "authorizationHeadersSent": 0,
+    "liveServiceCalls": false,
+    "datasetWrites": false,
+    "repoMutation": false,
+    "serviceStart": false,
+    "prefabWrites": false,
+    "persistentSceneWrites": false,
+    "sourceBehaviorEquivalenceClaimed": false,
+    "physicalPhoneAcceptanceClaimed": false,
+    "fullParityClaimed": false,
+    "rawSecretsStored": false
+  },
+  "validationFailures": []
+}

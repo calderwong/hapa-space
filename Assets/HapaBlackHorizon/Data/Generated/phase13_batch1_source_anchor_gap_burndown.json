@@ -1,0 +1,2125 @@
+{
+  "schemaVersion": "0.1.0",
+  "generatedAt": "2026-06-04T05:41:43.918Z",
+  "taskId": "phase13-batch1-source-anchor-gap-burndown",
+  "phase": "Phase 13 / Source Behavior Equivalence",
+  "truthStatus": "source_anchor_gap_burndown_no_equivalence_promotion",
+  "source": {
+    "reviewPackets": "hapa-fleet-compiler/phase13_source_behavior_equivalence_review_packets_v1.json",
+    "sourceMatchReview": "hapa-fleet-compiler/phase13_source_match_decision_review_batch1.json",
+    "sourceMatchDecisionHash": "02702b455fdcaef17415f8c44b3504be51a085b2d910c5bc0d0c65b7762268ac"
+  },
+  "summary": {
+    "nodeCount": 10,
+    "originalMissingAnchorCount": 53,
+    "resolvedAnchorCount": 17,
+    "waivedAnchorCount": 36,
+    "unresolvedAnchorCount": 0,
+    "resolutionCounts": {
+      "resolved_found_channel_or_comms_surface": 4,
+      "waived_not_applicable_python_runtime": 6,
+      "resolved_alternative_source_surface": 7,
+      "waived_manifest_absent_readme_agents_protocol": 8,
+      "waived_metadata_absent_docs_protocol": 9,
+      "waived_channel_file_absent_not_required_for_batch1_source_match": 6,
+      "waived_config_file_absent_documented_or_conventional_defaults": 4,
+      "resolved_found_config": 5,
+      "waived_not_applicable_content_repository": 1,
+      "resolved_from_command_proof_entrypoint": 1,
+      "waived_not_applicable_node_runtime": 2
+    },
+    "sourceBehaviorEquivalenceVerifiedCount": 0,
+    "physicalPhoneAcceptedCount": 0,
+    "unityBrowserPilotAcceptedCount": 0,
+    "fullParityClaims": 0,
+    "canonPromotedCount": 0,
+    "generatedAssetPromotedCount": 0,
+    "burnDownHash": "5e6b49376826142e36fdc32920384d1d294f81748d8b4992df1824be8974a6c9"
+  },
+  "nodes": [
+    {
+      "nodeId": "hapa-dev-proto",
+      "displayName": "hapa-dev-proto",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-dev-proto",
+      "parityTier": "runtime_walkable_reference_seed",
+      "shipClass": "Command App Cruiser",
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v2.json",
+        "proofTaskId": "phase13-runtime-browser-source-proof-runs-v2",
+        "generatedAt": "2026-06-03T22:45:16.928Z",
+        "command": "npm test",
+        "cwd": "/Users/calderwong/Desktop/hapa-dev-proto",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 663,
+        "stdoutTail": "minate this warning, add \"type\": \"module\" to /Users/calderwong/Desktop/hapa-dev-proto/package.json.\n(Use `node --trace-warnings ...` to show where the warning was created)\n﹣ AtlasStore indexes cards, assets, relationships, search, and context history (36.412667ms) # better-sqlite3 native module is built for a different Node ABI in this runner\n(node:17174) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/calderwong/Desktop/hapa-dev-proto/electron/atlas-store.ts is not specified and it doesn't parse as CommonJS.\nReparsing as ES module because module syntax was detected. This incurs a performance overhead.\nTo eliminate this warning, add \"type\": \"module\" to /Users/calderwong/Desktop/hapa-dev-proto/package.json.\n(Use `node --trace-warnings ...` to show where the warning was created)\n✔ makeAvatarCardIndexRecord creates deterministic card-library records from dashboard avatar data (2.716917ms)\n﹣ AtlasStore indexes avatar cards, source assets, OCR, roles, and provenance context (3.154208ms) # better-sqlite3 native module is built for a different Node ABI in this runner\n✔ syncAvatarCardsToHypercore writes card-library and per-avatar card cores without duplicate appends (244.660875ms)\n(node:17175) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/calderwong/Desktop/hapa-dev-proto/src/hapa-game/simulation/state.ts is not specified and it doesn't parse as CommonJS.\nReparsing as ES module because module syntax was detected. This incurs a performance overhead.\nTo eliminate this warning, add \"type\": \"module\" to /Users/calderwong/Desktop/hapa-dev-proto/package.json.\n(Use `node --trace-warnings ...` to show where the warning was created)\n✔ Hapa Card Quest card stats stay positive and duel can transfer a prize card (1.007375ms)\n(node:17176) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/calderwong/Desktop/hapa-dev-proto/electron/overwatch-flows.ts is not specified and it doesn't parse as CommonJS.\nReparsing as ES module because module syntax was detected. This incurs a performance overhead.\nTo eliminate this warning, add \"type\": \"module\" to /Users/calderwong/Desktop/hapa-dev-proto/package.json.\n(Use `node --trace-warnings ...` to show where the warning was created)\n✔ extractFirstMermaidBlock returns mermaid body when present (0.409708ms)\n✔ extractFirstMermaidBlock returns null when no mermaid fences exist (0.08725ms)\n✔ listOverwatchFlows + getOverwatchFlow work on a minimal Overwatch root (4.130708ms)\n✔ mapCapabilityToChatSelection returns null when capability is missing provider/modelId (0.3965ms)\n✔ mapCapabilityToChatSelection maps known providers correctly (0.371542ms)\n✔ mapCapabilityToChatSelection defaults unknown providers to gemini (0.054167ms)\n(node:17178) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/calderwong/Desktop/hapa-dev-proto/electron/wiki-projection.ts is not specified and it doesn't parse as CommonJS.\nReparsing as ES module because module syntax was detected. This incurs a performance overhead.\nTo eliminate this warning, add \"type\": \"module\" to /Users/calderwong/Desktop/hapa-dev-proto/package.json.\n(Use `node --trace-warnings ...` to show where the warning was created)\n✔ normalizeWikiRecordToEvent returns null for non-object / invalid shapes (1.246375ms)\n✔ normalizeWikiRecordToEvent maps wiki-entry -> WIKI_NODE_CREATED (0.170375ms)\n✔ normalizeWikiRecordToEvent maps wiki-term-meta -> WIKI_NODE_CREATED w/ related nodes + replaceRelatedEdges (0.422292ms)\nℹ tests 14\nℹ suites 0\nℹ pass 12\nℹ fail 0\nℹ cancelled 0\nℹ skipped 2\nℹ todo 0\nℹ duration_ms 539.236459\n",
+        "stderrTail": "",
+        "outputHash": "7e5fc28deea1b0ee7fe98d76cf22be0c8cd0d89fbd7dff1454deabfdfc6d8e76",
+        "proofState": "read_only_source_command_passed_not_equivalent"
+      },
+      "sourceShapeEvidence": {
+        "directories": [
+          ".vibes",
+          "APPLES",
+          "data",
+          "docs",
+          "electron",
+          "hapa-forge-studio",
+          "nodes",
+          "public",
+          "python",
+          "scripts",
+          "src",
+          "tests",
+          "undefined"
+        ],
+        "packagePath": "/Users/calderwong/Desktop/hapa-dev-proto/package.json",
+        "packageScripts": [
+          "dev",
+          "electron",
+          "stress:memory",
+          "build",
+          "lint",
+          "preview",
+          "typecheck",
+          "test",
+          "atlas",
+          "test:openai",
+          "test:gemini",
+          "card-rates:export",
+          "rebuild:native",
+          "postinstall"
+        ],
+        "readmePath": "/Users/calderwong/Desktop/hapa-dev-proto/README.md",
+        "agentsPath": "/Users/calderwong/Desktop/hapa-dev-proto/AGENTS.md",
+        "moduleDirs": [],
+        "appFiles": [
+          "/Users/calderwong/Desktop/hapa-dev-proto/nodes/hapa-avatar-3d-node/hapa_avatar_3d_node/app.py",
+          "/Users/calderwong/Desktop/hapa-dev-proto/nodes/hapa-avatar-node/hapa_avatar_node/app.py",
+          "/Users/calderwong/Desktop/hapa-dev-proto/nodes/hapa-keys-node/hapa_keys_node/app.py",
+          "/Users/calderwong/Desktop/hapa-dev-proto/nodes/hapa-llada-node/src/server.py",
+          "/Users/calderwong/Desktop/hapa-dev-proto/nodes/hapa-lore-node/hapa_lore_node/app.py",
+          "/Users/calderwong/Desktop/hapa-dev-proto/nodes/hapa-luminastem-station/hapa_luminastem_node/server.py",
+          "/Users/calderwong/Desktop/hapa-dev-proto/nodes/hapa-mlx-station/hapa_media_node/app.py",
+          "/Users/calderwong/Desktop/hapa-dev-proto/nodes/hapa-telemetry-node/hapa_telemetry_node/app.py",
+          "/Users/calderwong/Desktop/hapa-dev-proto/python/server.py"
+        ],
+        "configFiles": [
+          "/Users/calderwong/Desktop/hapa-dev-proto/nodes/hapa-avatar-3d-node/hapa_avatar_3d_node/config.py",
+          "/Users/calderwong/Desktop/hapa-dev-proto/nodes/hapa-avatar-node/hapa_avatar_node/config.py",
+          "/Users/calderwong/Desktop/hapa-dev-proto/nodes/hapa-keys-node/hapa_keys_node/config.py",
+          "/Users/calderwong/Desktop/hapa-dev-proto/nodes/hapa-llada-node/models/LLaDA2.0-mini-4bit/config.json",
+          "/Users/calderwong/Desktop/hapa-dev-proto/nodes/hapa-lore-node/hapa_lore_node/config.py",
+          "/Users/calderwong/Desktop/hapa-dev-proto/nodes/hapa-luminastem-station/hapa_luminastem_node/config.py",
+          "/Users/calderwong/Desktop/hapa-dev-proto/nodes/hapa-mlx-station/hapa_media_node/config.py"
+        ],
+        "manifestPath": "/Users/calderwong/Desktop/hapa-dev-proto/nodes/hapa-avatar-3d-node/hapa-node.json",
+        "metadataFiles": [
+          "/Users/calderwong/Desktop/hapa-dev-proto/nodes/hapa-luminastem-station/luminastem-3d/metadata.json",
+          "/Users/calderwong/Desktop/hapa-dev-proto/nodes/hapa-luminastem-station/web/metadata.json"
+        ],
+        "channelFiles": [],
+        "commsDirs": [
+          "/Users/calderwong/Desktop/hapa-dev-proto/docs/.mind/Comms",
+          "/Users/calderwong/Desktop/hapa-dev-proto/nodes/hapa-luminastem-station/.mind/Comms",
+          "/Users/calderwong/Desktop/hapa-dev-proto/nodes/hapa-open-tasks-node/.mind/Comms"
+        ],
+        "webExists": false,
+        "testsExists": true,
+        "docsExists": true
+      },
+      "originalMissingAnchorCount": 1,
+      "resolvedAnchorCount": 1,
+      "waivedAnchorCount": 0,
+      "unresolvedAnchorCount": 0,
+      "anchorDecisions": [
+        {
+          "anchorId": "channels",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "channel definition not detected",
+          "resolution": "resolved_found_channel_or_comms_surface",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "channel/comms surface",
+              "href": "/Users/calderwong/Desktop/hapa-dev-proto/docs/.mind/Comms",
+              "summary": "Comms"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        }
+      ],
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    },
+    {
+      "nodeId": "hapa-telemetry-node",
+      "displayName": "hapa-telemetry-node",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-telemetry-node",
+      "parityTier": "runtime_walkable_reference_seed",
+      "shipClass": "Agent Registry Tender",
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v7.json",
+        "proofTaskId": "phase13-runtime-browser-source-proof-runs-v7",
+        "generatedAt": "2026-06-03T23:52:18.018Z",
+        "command": "python3 -m py_compile hapa_telemetry_node/app.py",
+        "cwd": "/Users/calderwong/Desktop/hapa-telemetry-node",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 40,
+        "stdoutTail": "",
+        "stderrTail": "",
+        "outputHash": "6ec8c2b32e040388a7af59ab51b8004b88e0b5fd7963a52c373ce3476afa949b",
+        "proofState": "source_command_observed_not_equivalent"
+      },
+      "sourceShapeEvidence": {
+        "directories": [
+          "artifacts",
+          "docs",
+          "hapa_telemetry_node",
+          "tests",
+          "web"
+        ],
+        "packagePath": null,
+        "packageScripts": [],
+        "readmePath": "/Users/calderwong/Desktop/hapa-telemetry-node/README.md",
+        "agentsPath": "/Users/calderwong/Desktop/hapa-telemetry-node/AGENTS.md",
+        "moduleDirs": [
+          "hapa_telemetry_node"
+        ],
+        "appFiles": [
+          "/Users/calderwong/Desktop/hapa-telemetry-node/hapa_telemetry_node/app.py"
+        ],
+        "configFiles": [],
+        "manifestPath": null,
+        "metadataFiles": [],
+        "channelFiles": [],
+        "commsDirs": [],
+        "webExists": true,
+        "testsExists": true,
+        "docsExists": true
+      },
+      "originalMissingAnchorCount": 6,
+      "resolvedAnchorCount": 1,
+      "waivedAnchorCount": 5,
+      "unresolvedAnchorCount": 0,
+      "anchorDecisions": [
+        {
+          "anchorId": "package-scripts",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "package scripts not detected",
+          "resolution": "waived_not_applicable_python_runtime",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "latest command proof",
+              "href": "phase13_runtime_browser_source_proof_runs_v7.json",
+              "summary": "python3 -m py_compile hapa_telemetry_node/app.py"
+            },
+            {
+              "label": "python source surface",
+              "href": "/Users/calderwong/Desktop/hapa-telemetry-node/hapa_telemetry_node/app.py",
+              "summary": "hapa_telemetry_node"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "source-tree",
+          "kind": "source_surface",
+          "originalStatus": "missing",
+          "originalSummary": "src directory not detected",
+          "resolution": "resolved_alternative_source_surface",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "alternative source directories",
+              "href": "/Users/calderwong/Desktop/hapa-telemetry-node/hapa_telemetry_node",
+              "summary": "hapa_telemetry_node"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "manifest",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "manifest not detected",
+          "resolution": "waived_manifest_absent_readme_agents_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "/Users/calderwong/Desktop/hapa-telemetry-node/README.md",
+              "summary": "README describes node purpose"
+            },
+            {
+              "label": "AGENTS",
+              "href": "/Users/calderwong/Desktop/hapa-telemetry-node/AGENTS.md",
+              "summary": "AGENTS protocol is present"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "metadata",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "metadata manifest not detected",
+          "resolution": "waived_metadata_absent_docs_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "/Users/calderwong/Desktop/hapa-telemetry-node/README.md",
+              "summary": "README present"
+            },
+            {
+              "label": "docs/protocol surface",
+              "href": "/Users/calderwong/Desktop/hapa-telemetry-node/AGENTS.md",
+              "summary": "docs/Operations surface present"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "channels",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "channel definition not detected",
+          "resolution": "waived_channel_file_absent_not_required_for_batch1_source_match",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "source protocol",
+              "href": "/Users/calderwong/Desktop/hapa-telemetry-node/AGENTS.md",
+              "summary": "No explicit channel file; source behavior is covered by docs/commands for this gate"
+            },
+            {
+              "label": "runtime proof",
+              "href": "phase13_runtime_browser_source_proof_runs_v7.json",
+              "summary": "python3 -m py_compile hapa_telemetry_node/app.py"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "config",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "config source not detected",
+          "resolution": "waived_config_file_absent_documented_or_conventional_defaults",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "source protocol",
+              "href": "/Users/calderwong/Desktop/hapa-telemetry-node/AGENTS.md",
+              "summary": "No explicit config file required for Batch 1 source-match gate"
+            },
+            {
+              "label": "runtime source surface",
+              "href": "/Users/calderwong/Desktop/hapa-telemetry-node/hapa_telemetry_node/app.py",
+              "summary": "hapa_telemetry_node"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        }
+      ],
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    },
+    {
+      "nodeId": "hapa-anvil-node",
+      "displayName": "hapa-anvil-node",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-anvil-node",
+      "parityTier": "runtime_walkable_reference_seed",
+      "shipClass": "Card Foundry Cruiser",
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v6.json",
+        "proofTaskId": "phase13-runtime-browser-source-proof-runs-v6",
+        "generatedAt": "2026-06-03T23:50:47.130Z",
+        "command": "python3 -m py_compile hapa_anvil_node/app.py",
+        "cwd": "/Users/calderwong/Desktop/hapa-anvil-node",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 37,
+        "stdoutTail": "",
+        "stderrTail": "",
+        "outputHash": "6ec8c2b32e040388a7af59ab51b8004b88e0b5fd7963a52c373ce3476afa949b",
+        "proofState": "source_command_observed_not_equivalent"
+      },
+      "sourceShapeEvidence": {
+        "directories": [
+          "data",
+          "docs",
+          "hapa_anvil_node",
+          "tests",
+          "web"
+        ],
+        "packagePath": null,
+        "packageScripts": [],
+        "readmePath": "/Users/calderwong/Desktop/hapa-anvil-node/README.md",
+        "agentsPath": "/Users/calderwong/Desktop/hapa-anvil-node/AGENTS.md",
+        "moduleDirs": [
+          "hapa_anvil_node"
+        ],
+        "appFiles": [
+          "/Users/calderwong/Desktop/hapa-anvil-node/hapa_anvil_node/app.py"
+        ],
+        "configFiles": [
+          "/Users/calderwong/Desktop/hapa-anvil-node/hapa_anvil_node/config.py"
+        ],
+        "manifestPath": null,
+        "metadataFiles": [],
+        "channelFiles": [],
+        "commsDirs": [],
+        "webExists": true,
+        "testsExists": true,
+        "docsExists": true
+      },
+      "originalMissingAnchorCount": 6,
+      "resolvedAnchorCount": 2,
+      "waivedAnchorCount": 4,
+      "unresolvedAnchorCount": 0,
+      "anchorDecisions": [
+        {
+          "anchorId": "package-scripts",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "package scripts not detected",
+          "resolution": "waived_not_applicable_python_runtime",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "latest command proof",
+              "href": "phase13_runtime_browser_source_proof_runs_v6.json",
+              "summary": "python3 -m py_compile hapa_anvil_node/app.py"
+            },
+            {
+              "label": "python source surface",
+              "href": "/Users/calderwong/Desktop/hapa-anvil-node/hapa_anvil_node/app.py",
+              "summary": "hapa_anvil_node"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "source-tree",
+          "kind": "source_surface",
+          "originalStatus": "missing",
+          "originalSummary": "src directory not detected",
+          "resolution": "resolved_alternative_source_surface",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "alternative source directories",
+              "href": "/Users/calderwong/Desktop/hapa-anvil-node/hapa_anvil_node",
+              "summary": "hapa_anvil_node"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "manifest",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "manifest not detected",
+          "resolution": "waived_manifest_absent_readme_agents_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "/Users/calderwong/Desktop/hapa-anvil-node/README.md",
+              "summary": "README describes node purpose"
+            },
+            {
+              "label": "AGENTS",
+              "href": "/Users/calderwong/Desktop/hapa-anvil-node/AGENTS.md",
+              "summary": "AGENTS protocol is present"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "metadata",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "metadata manifest not detected",
+          "resolution": "waived_metadata_absent_docs_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "/Users/calderwong/Desktop/hapa-anvil-node/README.md",
+              "summary": "README present"
+            },
+            {
+              "label": "docs/protocol surface",
+              "href": "/Users/calderwong/Desktop/hapa-anvil-node/AGENTS.md",
+              "summary": "docs/Operations surface present"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "channels",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "channel definition not detected",
+          "resolution": "waived_channel_file_absent_not_required_for_batch1_source_match",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "source protocol",
+              "href": "/Users/calderwong/Desktop/hapa-anvil-node/AGENTS.md",
+              "summary": "No explicit channel file; source behavior is covered by docs/commands for this gate"
+            },
+            {
+              "label": "runtime proof",
+              "href": "phase13_runtime_browser_source_proof_runs_v6.json",
+              "summary": "python3 -m py_compile hapa_anvil_node/app.py"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "config",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "config source not detected",
+          "resolution": "resolved_found_config",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "config source",
+              "href": "/Users/calderwong/Desktop/hapa-anvil-node/hapa_anvil_node/config.py",
+              "summary": "config.py"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        }
+      ],
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    },
+    {
+      "nodeId": "hapa-lance-node",
+      "displayName": "hapa-lance-node",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-lance-node",
+      "parityTier": "runtime_walkable_reference_seed",
+      "shipClass": "Card Foundry Cruiser",
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v6.json",
+        "proofTaskId": "phase13-runtime-browser-source-proof-runs-v6",
+        "generatedAt": "2026-06-03T23:50:47.130Z",
+        "command": "python3 -m py_compile hapa_lance_node/app.py",
+        "cwd": "/Users/calderwong/Desktop/hapa-lance-node",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 35,
+        "stdoutTail": "",
+        "stderrTail": "",
+        "outputHash": "6ec8c2b32e040388a7af59ab51b8004b88e0b5fd7963a52c373ce3476afa949b",
+        "proofState": "source_command_observed_not_equivalent"
+      },
+      "sourceShapeEvidence": {
+        "directories": [
+          "artifacts",
+          "data",
+          "docs",
+          "hapa_lance_node",
+          "tests",
+          "web"
+        ],
+        "packagePath": null,
+        "packageScripts": [],
+        "readmePath": "/Users/calderwong/Desktop/hapa-lance-node/README.md",
+        "agentsPath": "/Users/calderwong/Desktop/hapa-lance-node/AGENTS.md",
+        "moduleDirs": [
+          "hapa_lance_node"
+        ],
+        "appFiles": [
+          "/Users/calderwong/Desktop/hapa-lance-node/hapa_lance_node/app.py"
+        ],
+        "configFiles": [
+          "/Users/calderwong/Desktop/hapa-lance-node/hapa_lance_node/config.py"
+        ],
+        "manifestPath": null,
+        "metadataFiles": [],
+        "channelFiles": [],
+        "commsDirs": [],
+        "webExists": true,
+        "testsExists": true,
+        "docsExists": true
+      },
+      "originalMissingAnchorCount": 6,
+      "resolvedAnchorCount": 2,
+      "waivedAnchorCount": 4,
+      "unresolvedAnchorCount": 0,
+      "anchorDecisions": [
+        {
+          "anchorId": "package-scripts",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "package scripts not detected",
+          "resolution": "waived_not_applicable_python_runtime",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "latest command proof",
+              "href": "phase13_runtime_browser_source_proof_runs_v6.json",
+              "summary": "python3 -m py_compile hapa_lance_node/app.py"
+            },
+            {
+              "label": "python source surface",
+              "href": "/Users/calderwong/Desktop/hapa-lance-node/hapa_lance_node/app.py",
+              "summary": "hapa_lance_node"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "source-tree",
+          "kind": "source_surface",
+          "originalStatus": "missing",
+          "originalSummary": "src directory not detected",
+          "resolution": "resolved_alternative_source_surface",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "alternative source directories",
+              "href": "/Users/calderwong/Desktop/hapa-lance-node/hapa_lance_node",
+              "summary": "hapa_lance_node"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "manifest",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "manifest not detected",
+          "resolution": "waived_manifest_absent_readme_agents_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "/Users/calderwong/Desktop/hapa-lance-node/README.md",
+              "summary": "README describes node purpose"
+            },
+            {
+              "label": "AGENTS",
+              "href": "/Users/calderwong/Desktop/hapa-lance-node/AGENTS.md",
+              "summary": "AGENTS protocol is present"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "metadata",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "metadata manifest not detected",
+          "resolution": "waived_metadata_absent_docs_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "/Users/calderwong/Desktop/hapa-lance-node/README.md",
+              "summary": "README present"
+            },
+            {
+              "label": "docs/protocol surface",
+              "href": "/Users/calderwong/Desktop/hapa-lance-node/AGENTS.md",
+              "summary": "docs/Operations surface present"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "channels",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "channel definition not detected",
+          "resolution": "waived_channel_file_absent_not_required_for_batch1_source_match",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "source protocol",
+              "href": "/Users/calderwong/Desktop/hapa-lance-node/AGENTS.md",
+              "summary": "No explicit channel file; source behavior is covered by docs/commands for this gate"
+            },
+            {
+              "label": "runtime proof",
+              "href": "phase13_runtime_browser_source_proof_runs_v6.json",
+              "summary": "python3 -m py_compile hapa_lance_node/app.py"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "config",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "config source not detected",
+          "resolution": "resolved_found_config",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "config source",
+              "href": "/Users/calderwong/Desktop/hapa-lance-node/hapa_lance_node/config.py",
+              "summary": "config.py"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        }
+      ],
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    },
+    {
+      "nodeId": "hapa-worldbuilding-wiki",
+      "displayName": "Hapa Worldbuilding Wiki",
+      "sourcePath": "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki",
+      "parityTier": "runtime_walkable_reference_seed",
+      "shipClass": "Quest Relay Carrier",
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v9.json",
+        "proofTaskId": "phase13-runtime-browser-source-proof-runs-v9",
+        "generatedAt": "2026-06-03T23:54:42.489Z",
+        "command": "python3 -m py_compile Raw/hapa-dev-proto-card-snapshot/build_card_wiki_vector.py",
+        "cwd": "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 36,
+        "stdoutTail": "",
+        "stderrTail": "",
+        "outputHash": "6ec8c2b32e040388a7af59ab51b8004b88e0b5fd7963a52c373ce3476afa949b",
+        "proofState": "source_command_observed_not_equivalent"
+      },
+      "sourceShapeEvidence": {
+        "directories": [
+          "Artifacts",
+          "Assets",
+          "Avatar Skill CMS",
+          "Avatars",
+          "Canon",
+          "Capabilities",
+          "Cards",
+          "Character Sheets",
+          "Development",
+          "Lore",
+          "MassiveHistory",
+          "Music",
+          "Names",
+          "Nodes",
+          "Notebook Reviews",
+          "Operations",
+          "Opportunities",
+          "Protocols",
+          "Raw",
+          "Skills",
+          "Systems",
+          "Templates",
+          "YouTube",
+          "docs",
+          "manifests"
+        ],
+        "packagePath": null,
+        "packageScripts": [],
+        "readmePath": "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/README.md",
+        "agentsPath": "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/AGENTS.md",
+        "moduleDirs": [
+          "Canon",
+          "Capabilities",
+          "Nodes",
+          "Operations",
+          "Raw"
+        ],
+        "appFiles": [],
+        "configFiles": [],
+        "manifestPath": "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Raw/hapa-og-card-migration/manifest.json",
+        "metadataFiles": [],
+        "channelFiles": [
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Artifacts/ChatGPT Export b14b73f/Conversations/channel-list-creation-69161ca4.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Artifacts/NotebookLM Notes/aethel_s-breath_-function-rabbit-holes-and-jerem/yt-watch-channelstxt-25a1ab7d.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Artifacts/NotebookLM Notes/calder-wong_-strategic-technology-leadership-profi/yt-watch-channelstxt-981dc517.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Artifacts/NotebookLM Notes/protocol-design-for-therapeutic-and-digital-sovere/yt-watch-channelstxt-199d6ecd.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Artifacts/NotebookLM Notes/the-hapa-protocol-ai-and-the-union/comparing-layer-2-solutions-rollups-state-channels-and-plasma-sdlc-corp-c83b45f4.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Artifacts/NotebookLM Notes/the-hapa-protocol-ai-and-the-union/do-we-still-need-state-channels-d7fd3652.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Artifacts/NotebookLM Notes/the-hapa-protocol-ai-and-the-union/origami-a-flexible-state-channels-design-for-public-arxiv-da2d3a70.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Artifacts/NotebookLM Notes/the-hapa-protocol-ai-and-the-union/ready-to-scale-heres-your-guide-to-state-channels-in-ethereum-dev-community-17fbb3e5.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Artifacts/NotebookLM Notes/the-hapa-protocol-ai-and-the-union/state-channels-ethhub-84a5bb09.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Artifacts/NotebookLM Notes/the-hapa-protocol-ai-and-the-union/state-channels-for-micropayments-unlocking-scalability-and-efficiency-in-blockchain-transa-68e24f13.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Artifacts/NotebookLM Notes/the-hapa-protocol-ai-and-the-union/state-channels-meaning-ledger-7ba43c27.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Artifacts/NotebookLM Notes/the-hapa-protocol-ai-and-the-union/state-channels-use-cases-and-applications-talenticacom-ccb7fbe0.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Assets/Generated/Avatar Skill CMS/images/active-companion-channeling-c940ba05--chessy.png",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Assets/Generated/Avatar Skill CMS/prompts/active-companion-channeling-c940ba05--chessy.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Assets/Generated/Avatar Skill CMS/prompts/aetheric-microphone-channeling-c5b4a4e9--chessy.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Assets/Generated/Avatar Skill CMS/prompts/alpha-channel-persistence-5701a703--chessy.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Assets/Generated/Avatar Skill CMS/prompts/alpha-channel-preservation-8ab94752--chessy.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Assets/Generated/Avatar Skill CMS/prompts/canonical-comms-convention-mirroring-249be158--chessy.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Assets/Generated/Avatar Skill CMS/prompts/canonical-comms-surface-enforcement-32004ee1--chessy.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Assets/Generated/Avatar Skill CMS/prompts/channel-duplication-prevention-ea37548f--chessy.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Assets/Generated/Avatar Skill CMS/prompts/comms-discipline-imprint-5da30d0c--chessy.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Assets/Generated/Avatar Skill CMS/prompts/comms-integrity-protocol-enforcement-b6fc0a30--chessy.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Assets/Generated/Avatar Skill CMS/prompts/comms-protocol-gap-analysis-8af0596d--chessy.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Assets/Generated/Avatar Skill CMS/prompts/comms-record-standardization-5b737df1--chessy.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Assets/Generated/Avatar Skill CMS/prompts/comms-surface-seeding-ddeca2a8--chessy.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Assets/Generated/Avatar Skill CMS/prompts/contextual-comms-channeling-af0d5986--chessy.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Assets/Generated/Avatar Skill CMS/prompts/contextual-comms-stream-segregation-9a69c706--chessy.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Assets/Generated/Avatar Skill CMS/prompts/direct-channel-replication-5f58b46f--chessy.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Assets/Generated/Avatar Skill CMS/prompts/encrypted-duplex-channeling-94432c1f--chessy.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Assets/Generated/Avatar Skill CMS/prompts/feedback-channel-harmonization-889fbde1--chessy.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Assets/Generated/Avatar Skill CMS/prompts/flux-channel-stabilization-c45487b4--chessy.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Assets/Generated/Avatar Skill CMS/prompts/hypercore-comms-replay-manifestation-30f6cf05--chessy.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Assets/Generated/Avatar Skill CMS/prompts/integrated-release-channel-management-6aaa751b--chessy.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Assets/Generated/Avatar Skill CMS/prompts/ipc-channel-routing-synthesis-0e5d3905--chessy.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Assets/Generated/Avatar Skill CMS/prompts/ipc-channeling-protocol-ff5109f3--chessy.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Assets/Generated/Avatar Skill CMS/prompts/multiplexed-core-channeling-bc31319a--chessy.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Assets/Generated/Avatar Skill CMS/prompts/performative-accusation-channel-e9b3a31f--chessy.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Assets/Generated/Avatar Skill CMS/prompts/process-feedback-channeling-183ee010--chessy.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Assets/Generated/Avatar Skill CMS/prompts/seed-input-channeling-f9eb8044--chessy.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Assets/Generated/Avatar Skill CMS/prompts/unencrypted-channel-alert-339dcac0--chessy.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Capabilities/By Node/bard-node-rtfd/developer-workbench-agent-comms.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Capabilities/By Node/gemy-hapa-project-dragon/developer-workbench-agent-comms.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Capabilities/By Node/hapa-ac/developer-workbench-agent-comms.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Capabilities/By Node/hapa-cu/developer-workbench-agent-comms.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Capabilities/By Node/hapa-dev-proto/developer-workbench-agent-comms.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Capabilities/By Node/hapa-og/developer-workbench-agent-comms.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Capabilities/By Node/hapa-proto-dev-alpha-oh-hi-m/developer-workbench-agent-comms.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Capabilities/By Node/hapa-spec-scaffold/developer-workbench-agent-comms.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Capabilities/By Node/help-fun-d-hapa-plz/developer-workbench-agent-comms.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Capabilities/By Node/hermes/developer-workbench-agent-comms.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Capabilities/By Node/pulse-node-proto-dev/developer-workbench-agent-comms.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Capabilities/Capability Pages/developer-workbench-agent-comms.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Cards/Hapa Dev Proto Cards/Cards/comms-integrity-protocol-card-1767694797695-jyesti.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Cards/Hapa Dev Proto Cards/Cards/cymatica-comms-protocol-forge-card-1767694817220-h2pnz3.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Cards/Hapa Dev Proto Cards/Cards/overwatch-comms-protocol-card-1767694844062-5v1xln.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Cards/Hapa Dev Proto Cards/Cards/overwatch-comms-protocol-ocp-envelope-card-1767694847793-ussv4c.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Cards/Hapa Dev Proto Cards/Cards/silent-channel-blocker-card-1767694840966-9cqx8y.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Cards/Hapa Dev Proto Cards/Media/comms-integrity-protocol-image-1-img-1779363686457-hcggplo31.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Cards/Hapa Dev Proto Cards/Media/cymatica-comms-protocol-forge-image-1-img-1779355696561-o5k17wr8e.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Cards/Hapa Dev Proto Cards/Media/overwatch-comms-protocol-image-1-img-1779345009341-bbe6ka54d.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Cards/Hapa Dev Proto Cards/Media/overwatch-comms-protocol-ocp-envelope-image-1-img-1779343502863-xbt4w40xi.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Cards/Hapa Dev Proto Cards/Media/silent-channel-blocker-image-1-img-1779346220771-wq592t7rw.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Cards/Skill Cards/active-companion-channeling-c940ba05.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Cards/Skill Cards/aetheric-microphone-channeling-c5b4a4e9.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Cards/Skill Cards/alpha-channel-persistence-5701a703.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Cards/Skill Cards/alpha-channel-preservation-8ab94752.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Cards/Skill Cards/canonical-comms-convention-mirroring-249be158.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Cards/Skill Cards/canonical-comms-surface-enforcement-32004ee1.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Cards/Skill Cards/channel-duplication-prevention-ea37548f.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Cards/Skill Cards/comms-discipline-imprint-5da30d0c.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Cards/Skill Cards/comms-integrity-protocol-enforcement-b6fc0a30.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Cards/Skill Cards/comms-protocol-gap-analysis-8af0596d.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Cards/Skill Cards/comms-record-standardization-5b737df1.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Cards/Skill Cards/comms-surface-seeding-ddeca2a8.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Cards/Skill Cards/contextual-comms-channeling-af0d5986.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Cards/Skill Cards/contextual-comms-stream-segregation-9a69c706.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Cards/Skill Cards/direct-channel-replication-5f58b46f.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Cards/Skill Cards/encrypted-duplex-channeling-94432c1f.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Cards/Skill Cards/feedback-channel-harmonization-889fbde1.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Cards/Skill Cards/flux-channel-stabilization-c45487b4.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Cards/Skill Cards/hypercore-comms-replay-manifestation-30f6cf05.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Cards/Skill Cards/integrated-release-channel-management-6aaa751b.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Cards/Skill Cards/ipc-channel-routing-synthesis-0e5d3905.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Cards/Skill Cards/ipc-channeling-protocol-ff5109f3.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Cards/Skill Cards/multiplexed-core-channeling-bc31319a.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Cards/Skill Cards/performative-accusation-channel-e9b3a31f.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Cards/Skill Cards/process-feedback-channeling-183ee010.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Cards/Skill Cards/seed-input-channeling-f9eb8044.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Cards/Skill Cards/unencrypted-channel-alert-339dcac0.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Raw/Overwatch Source Mirror/ecosystem/COMMS_PROTOCOL__CYMATICA_SURFACES_TO_PARITY.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Raw/Overwatch Source Mirror/reference/HAPA_AG_COMMS_PROTOCOL.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Raw/Overwatch Source Mirror/reference/HAPA_AG_COMMS_WORKSTREAMS.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Raw/YouTube/reports/YouTube Channel Content Buckets.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Raw/YouTube/reports/youtube-channel-content-buckets-summary.json",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Creators/4minute-official-youtube-channel-4377c1.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Creators/american-heroes-channel-3b5805.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Creators/billschannel-444e6e.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Creators/channel-4-news-d4150c.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Creators/channel-positivity-813c62.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Creators/combat-arms-channel-af3d0a.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Creators/dominicwatersbackupchannel-497f28.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Creators/fashion-channel-c2d6ca.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Creators/hasanabi-industries-fan-channel-e0402d.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Creators/heroes-and-legends-documentary-channel-2dcb7d.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Creators/jacob-barnetts-channel-10f11e.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Creators/jessicaalba-fanchannel-522262.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Creators/kahos-channel-05a2b6.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Creators/katvchannel7-1f76f0.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Creators/mywifequitherjob-ecommerce-channel-f73001.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Creators/official-channel-c16e73.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Creators/randomandyschannel-c14b9e.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Creators/ride-channel-af4826.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Creators/science-channel-3b8ffd.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Creators/sharapov-music-channel-158daf.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Creators/smithsonian-channel-aviation-nation-7d9f7a.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Creators/southcentralchannel-8a70c2.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Creators/tech-history-channel-00ade1.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Creators/the-investor-channel-dd4d6d.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Creators/the-official-pokemon-youtube-channel-e2a68c.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Creators/the-world-history-channel-d53940.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Creators/theplayboychannel-08b47a.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Creators/uiy-channel-cfc8a3.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Creators/usa-military-channel-47a6df.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Creators/vibe-channel-djmo-music-598c71.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Creators/war-of-the-visions-ffbe-official-channel-468967.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Creators/wcvb-channel-5-boston-13e2fd.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Creators/wtvc-newschannel-9-97412d.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Transcript Reviews/andrew-callaghan-channel-5-gonzo-qanon-o-block-politics-alex-jones-lex-fridman-podcast-425-yEou104m_P0-review.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Transcript Reviews/destiny-calls-out-last-night-on-destiny-channel-declares-war-yJQuVAmLR3s-review.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Transcript Reviews/how-the-philippines-makes-the-invasion-of-taiwan-so-difficult-the-bashi-channel-WRK2NuzVtH8-review.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Transcript Reviews/how-to-build-a-profitable-faceless-youtube-channel-in-72-hours-tImfZMhBb_k-review.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Transcript Reviews/how-to-start-a-faceless-youtube-channel-free-course-7eXEzpM91H0-review.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Transcript Reviews/i-copied-a-youtube-channel-with-ai-3d-animation-tools-fvcprVyzcvg-review.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Transcript Reviews/mussolini-s-iron-tooth-defense-vallo-alpino-mysteries-of-the-abandoned-science-channel-3JsKfdpn1Vc-review.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Transcript Reviews/swu-channel-update-and-interview-september-2023-H23kzIWK2Y0-review.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Transcript Reviews/the-future-of-this-channel-uhq-e7_6xSg-review.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Videos/13-youtube-myths-that-destroy-small-channels-a2QjwNCe6to.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Videos/aircraft-deicer-for-children-truck-tunes-for-kids-twenty-trucks-channel-ObW-I9q1GmI.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Videos/andrew-callaghan-channel-5-gonzo-qanon-o-block-politics-alex-jones-lex-fridman-podcast-425-yEou104m_P0.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Videos/beach-bunny-paraiso-swimwear-2022-miami-fashion-channel-wBHYLnH0VEY.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Videos/channel-targeting-drumroll-16x9-15-ZC1WoMBAlqs.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Videos/channel-targeting-drumroll-16x9-30-SjIzqt10ScE.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Videos/channel-targeting-evidence-wall-16x9-30-OEy0lT76r_w.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Videos/destiny-calls-out-last-night-on-destiny-channel-declares-war-yJQuVAmLR3s.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Videos/duck-boat-for-children-truck-tunes-for-kids-twenty-trucks-channel-amphibious-transport-xrxmlBEhHSU.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Videos/firewood-rice-oil-salt-soy-sauce-vinegar-and-tealiziqi-channel-u-xS-dkz3a0.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Videos/how-coffeezilla-destroyed-youtubes-worst-tech-channel-6g_2dIPJNog.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Videos/how-mrbeast-grew-his-channel-_Qq6sCvz4Z0.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Videos/how-the-philippines-makes-the-invasion-of-taiwan-so-difficult-the-bashi-channel-WRK2NuzVtH8.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Videos/how-to-build-a-profitable-faceless-youtube-channel-in-72-hours-tImfZMhBb_k.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Videos/how-to-start-a-faceless-youtube-channel-free-course-7eXEzpM91H0.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Videos/i-bought-a-1500-youtube-channel-and-earned-15000-447Dy8AMYu4.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Videos/i-copied-a-youtube-channel-with-ai-3d-animation-tools-fvcprVyzcvg.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Videos/ice-cream-truck-for-children-truck-tunes-for-kids-twenty-trucks-channel-osIjXAIkQmk.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Videos/monster-truck-for-children-truck-tunes-for-kids-twenty-trucks-channel-uLbBx_25y3U.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Videos/mussolinis-iron-tooth-defense-vallo-alpino-mysteries-of-the-abandoned-science-channel-3JsKfdpn1Vc.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Videos/navy-seal-violates-cqb-tactics-and-nobody-cares-new-channel-kinetic_concepts-_9LrR1CFsmg.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Videos/road-zipper-for-children-truck-tunes-for-kids-twenty-trucks-channel-zipper-truck-hyRaZ02IHSs.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Videos/snow-plow-truck-tunes-for-kids-twenty-trucks-channel-snowplow-5oa8P3HJhYw.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Videos/swu-channel-update-and-interview-september-2023-H23kzIWK2Y0.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Videos/tears-of-steel-4k-version-in-hd-blender-foundation-channel-41hv2tW5Lc4.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Videos/the-f-15-air-warriors-full-episode-smithsonian-channel-07e4PPASM1M.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Videos/the-future-of-this-channel-uhq-e7_6xSg.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Videos/this-is-the-only-video-you-need-to-watch-to-start-your-youtube-channel-QPhUkrONwvQ.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Videos/what-youtubers-dont-tell-you-about-starting-a-channel-using-fiverr-yAIr5g1tQwE.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Videos/wwii-rescue-buoys-secret-floating-hotels-of-the-english-channel-9fDnSQoneiE.md",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/YouTube/Videos/your-favorite-youtube-channel-is-probably-owned-by-private-equity-hJ-rRXWhElI.md"
+        ],
+        "commsDirs": [
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Raw/Hapa Dev Proto Docs/docs/.mind/Comms",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Raw/Hapa Dev Proto Docs/nodes/hapa-luminastem-station/.mind/Comms",
+          "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Raw/Hapa Dev Proto Docs/nodes/hapa-open-tasks-node/.mind/Comms"
+        ],
+        "webExists": false,
+        "testsExists": false,
+        "docsExists": true
+      },
+      "originalMissingAnchorCount": 6,
+      "resolvedAnchorCount": 3,
+      "waivedAnchorCount": 3,
+      "unresolvedAnchorCount": 0,
+      "anchorDecisions": [
+        {
+          "anchorId": "package-scripts",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "package scripts not detected",
+          "resolution": "waived_not_applicable_content_repository",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "content source surface",
+              "href": "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Canon",
+              "summary": "Canon, Capabilities, Nodes, Operations, Raw"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "python-entrypoint",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "Python entrypoint not detected",
+          "resolution": "resolved_from_command_proof_entrypoint",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "python command proof target",
+              "href": "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Raw/hapa-dev-proto-card-snapshot/build_card_wiki_vector.py",
+              "summary": "python3 -m py_compile Raw/hapa-dev-proto-card-snapshot/build_card_wiki_vector.py"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "source-tree",
+          "kind": "source_surface",
+          "originalStatus": "missing",
+          "originalSummary": "src directory not detected",
+          "resolution": "resolved_alternative_source_surface",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "alternative source directories",
+              "href": "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Canon",
+              "summary": "Canon, Capabilities, Nodes, Operations, Raw"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "metadata",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "metadata manifest not detected",
+          "resolution": "waived_metadata_absent_docs_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/README.md",
+              "summary": "README present"
+            },
+            {
+              "label": "docs/protocol surface",
+              "href": "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/AGENTS.md",
+              "summary": "docs/Operations surface present"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "channels",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "channel definition not detected",
+          "resolution": "resolved_found_channel_or_comms_surface",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "channel/comms surface",
+              "href": "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Artifacts/ChatGPT Export b14b73f/Conversations/channel-list-creation-69161ca4.md",
+              "summary": "channel-list-creation-69161ca4.md"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "config",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "config source not detected",
+          "resolution": "waived_config_file_absent_documented_or_conventional_defaults",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "source protocol",
+              "href": "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/AGENTS.md",
+              "summary": "No explicit config file required for Batch 1 source-match gate"
+            },
+            {
+              "label": "runtime source surface",
+              "href": "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Canon",
+              "summary": "Canon, Capabilities, Nodes, Operations, Raw"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        }
+      ],
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    },
+    {
+      "nodeId": "hapa-open-tasks-node",
+      "displayName": "hapa-open-tasks-node",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-open-tasks-node",
+      "parityTier": "runtime_walkable_reference_seed",
+      "shipClass": "Quest Relay Carrier",
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v3.json",
+        "proofTaskId": "phase13-runtime-browser-source-proof-runs-v3",
+        "generatedAt": "2026-06-03T23:45:02.911Z",
+        "command": "npm test",
+        "cwd": "/Users/calderwong/Desktop/hapa-open-tasks-node",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 8531,
+        "stdoutTail": "\n> hapa-open-tasks-node@0.1.0 test\n> node --test\n\n✔ hapa-open-tasks-node self test (351.085209ms)\nℹ tests 1\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 8402.168917\n",
+        "stderrTail": "",
+        "outputHash": "b5e30ff35d8f8d590eee86cd141caf0e8e80fecb4f7b79c4b0e2e87b46806310",
+        "proofState": "read_only_source_command_passed_not_equivalent"
+      },
+      "sourceShapeEvidence": {
+        "directories": [
+          ".mind",
+          "artifacts",
+          "docs",
+          "src",
+          "storage",
+          "test",
+          "web"
+        ],
+        "packagePath": "/Users/calderwong/Desktop/hapa-open-tasks-node/package.json",
+        "packageScripts": [
+          "start",
+          "test"
+        ],
+        "readmePath": "/Users/calderwong/Desktop/hapa-open-tasks-node/README.md",
+        "agentsPath": "/Users/calderwong/Desktop/hapa-open-tasks-node/AGENTS.md",
+        "moduleDirs": [],
+        "appFiles": [],
+        "configFiles": [],
+        "manifestPath": null,
+        "metadataFiles": [],
+        "channelFiles": [],
+        "commsDirs": [
+          "/Users/calderwong/Desktop/hapa-open-tasks-node/.mind/Comms"
+        ],
+        "webExists": true,
+        "testsExists": true,
+        "docsExists": true
+      },
+      "originalMissingAnchorCount": 5,
+      "resolvedAnchorCount": 1,
+      "waivedAnchorCount": 4,
+      "unresolvedAnchorCount": 0,
+      "anchorDecisions": [
+        {
+          "anchorId": "python-entrypoint",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "Python entrypoint not detected",
+          "resolution": "waived_not_applicable_node_runtime",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "node package scripts",
+              "href": "/Users/calderwong/Desktop/hapa-open-tasks-node/package.json",
+              "summary": "start, test"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "manifest",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "manifest not detected",
+          "resolution": "waived_manifest_absent_readme_agents_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "/Users/calderwong/Desktop/hapa-open-tasks-node/README.md",
+              "summary": "README describes node purpose"
+            },
+            {
+              "label": "AGENTS",
+              "href": "/Users/calderwong/Desktop/hapa-open-tasks-node/AGENTS.md",
+              "summary": "AGENTS protocol is present"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "metadata",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "metadata manifest not detected",
+          "resolution": "waived_metadata_absent_docs_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "/Users/calderwong/Desktop/hapa-open-tasks-node/README.md",
+              "summary": "README present"
+            },
+            {
+              "label": "docs/protocol surface",
+              "href": "/Users/calderwong/Desktop/hapa-open-tasks-node/AGENTS.md",
+              "summary": "docs/Operations surface present"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "channels",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "channel definition not detected",
+          "resolution": "resolved_found_channel_or_comms_surface",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "channel/comms surface",
+              "href": "/Users/calderwong/Desktop/hapa-open-tasks-node/.mind/Comms",
+              "summary": "Comms"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "config",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "config source not detected",
+          "resolution": "waived_config_file_absent_documented_or_conventional_defaults",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "source protocol",
+              "href": "/Users/calderwong/Desktop/hapa-open-tasks-node/AGENTS.md",
+              "summary": "No explicit config file required for Batch 1 source-match gate"
+            },
+            {
+              "label": "runtime source surface",
+              "href": "/Users/calderwong/Desktop/hapa-open-tasks-node",
+              "summary": "runtime source detected"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        }
+      ],
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    },
+    {
+      "nodeId": "hapa-chat-app",
+      "displayName": "hapa-chat-app",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-chat-app",
+      "parityTier": "runtime_walkable_reference_seed",
+      "shipClass": "Command App Cruiser",
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v2.json",
+        "proofTaskId": "phase13-runtime-browser-source-proof-runs-v2",
+        "generatedAt": "2026-06-03T22:45:16.928Z",
+        "command": "npm test",
+        "cwd": "/Users/calderwong/Desktop/hapa-chat-app",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 731,
+        "stdoutTail": "message through Love, Truth, Conviction, and Bruce logs sub-agent compression (8.719958ms)\n✔ REST API supports state, posting messages with agents, upload, and logs (51.918541ms)\n✔ bootstrap creates global agent room with local user and four Hermes profile agents (1.27725ms)\n✔ messages, assets, comments, and agent logs are persisted and visible by room (2.243125ms)\n✔ v0.2 store supports room membership, asset threads, and visit records (6.338834ms)\n✔ v0.2 REST API supports SSE, room membership, asset threads, and agent visit endpoint (51.03975ms)\n✔ v0.3 store persists agent job lifecycle and worker status (4.240375ms)\n✔ v0.3 REST API queues async visit jobs and exposes status (45.127625ms)\n✔ v0.4 cancelling a running agent job aborts invocation and does not persist a visit (14.636542ms)\n✔ v0.4 store exports and imports a portable room bundle with messages/assets/comments/logs (4.1155ms)\n✔ v0.4 REST API exports and imports room bundles (33.529666ms)\n✔ v0.5 importRoomBundle can duplicate a room with remapped ids and restored asset bytes (6.746667ms)\n✔ v0.5 REST import supports duplicate room option (28.597875ms)\n✔ v0.6 exports JSON state to a queryable SQLite snapshot (113.552792ms)\n✔ v0.6 imports a SQLite snapshot into a fresh JSON data dir and restores asset bytes (54.145416ms)\n✔ v0.7 SQLiteChatStore is a live primary store with queryable tables and no db.json dependency (133.8165ms)\n✔ v0.7 AgentWorkerPool keeps persistent per-agent lanes and serializes queued tasks (32.352125ms)\n✔ v0.7 AgentWorkerPool cancellation aborts queued/running work through AbortSignal (0.654541ms)\n✔ v0.8 SQLite files carry schema metadata and pragma user_version (120.696875ms)\n✔ v0.8 worker-pool API reports processed async jobs from server lane (250.369417ms)\n✔ v0.9 migrates legacy SQLite metadata in place while preserving snapshot data (235.880542ms)\n✔ v0.9 /api/sqlite/status reports schema version, metadata, and table counts (192.051667ms)\n✔ v0.9 getSqliteStatus also works directly on snapshot files (134.814417ms)\n✔ v1.0 SQLite primary saves are non-destructive and preserve extension tables (117.584792ms)\n✔ v1.0 SQLite primary saves preserve migrations and update status to current schema (207.300375ms)\n✔ v1.0 SQLite asset writes preserve extension tables and asset blobs (47.300166ms)\n✔ v1.1 SQLite addMessage uses an incremental upsert and does not delete existing message rows (143.525458ms)\n✔ v1.1 SQLite job updates and asset comments are incremental upserts without table refresh deletes (124.213083ms)\n✔ v1.1 SQLite status UI hooks are present in HTML and renderer (9.892167ms)\n✔ v1.1 schema version follows current SQLite schema constant (147.907708ms)\n✔ v1.2 room and participant changes are incremental upserts without deleting existing rows (168.691375ms)\n✔ v1.2 agent logs and visits are incremental upserts and queryable (99.266583ms)\n✔ v1.2 /api/sqlite/query exposes read-only table search (62.309584ms)\n✔ v1.2 SQLite query UI hooks and current schema version are present (0.406916ms)\n✔ v1.3 importRoomBundle uses bulk upserts without deleting existing app-owned rows (168.911917ms)\n✔ v1.3 querySqlite supports room/date filters, csv export, and schema listing (199.929375ms)\n✔ v1.3 /api/sqlite/query supports filters/export and /api/sqlite/schema lists app tables (183.082084ms)\n✔ v1.3 SQLite Query UI exposes room/date/export/schema/click navigation hooks (0.275709ms)\n✔ v1.4 chat composer stays pinned at the bottom while messages scroll independently (1.361458ms)\nℹ tests 39\nℹ suites 0\nℹ pass 39\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 618.198625\n",
+        "stderrTail": "",
+        "outputHash": "9574f89696f4ab3bd8044b61081e374c0dd16e9d10e32254f261e8c2f9af758d",
+        "proofState": "read_only_source_command_passed_not_equivalent"
+      },
+      "sourceShapeEvidence": {
+        "directories": [
+          "bin",
+          "docs",
+          "scripts",
+          "src",
+          "test",
+          "tmp"
+        ],
+        "packagePath": "/Users/calderwong/Desktop/hapa-chat-app/package.json",
+        "packageScripts": [
+          "start",
+          "server",
+          "cli",
+          "test"
+        ],
+        "readmePath": "/Users/calderwong/Desktop/hapa-chat-app/README.md",
+        "agentsPath": "/Users/calderwong/Desktop/hapa-chat-app/AGENTS.md",
+        "moduleDirs": [],
+        "appFiles": [],
+        "configFiles": [],
+        "manifestPath": null,
+        "metadataFiles": [],
+        "channelFiles": [],
+        "commsDirs": [],
+        "webExists": false,
+        "testsExists": true,
+        "docsExists": true
+      },
+      "originalMissingAnchorCount": 5,
+      "resolvedAnchorCount": 0,
+      "waivedAnchorCount": 5,
+      "unresolvedAnchorCount": 0,
+      "anchorDecisions": [
+        {
+          "anchorId": "python-entrypoint",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "Python entrypoint not detected",
+          "resolution": "waived_not_applicable_node_runtime",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "node package scripts",
+              "href": "/Users/calderwong/Desktop/hapa-chat-app/package.json",
+              "summary": "start, server, cli, test"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "manifest",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "manifest not detected",
+          "resolution": "waived_manifest_absent_readme_agents_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "/Users/calderwong/Desktop/hapa-chat-app/README.md",
+              "summary": "README describes node purpose"
+            },
+            {
+              "label": "AGENTS",
+              "href": "/Users/calderwong/Desktop/hapa-chat-app/AGENTS.md",
+              "summary": "AGENTS protocol is present"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "metadata",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "metadata manifest not detected",
+          "resolution": "waived_metadata_absent_docs_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "/Users/calderwong/Desktop/hapa-chat-app/README.md",
+              "summary": "README present"
+            },
+            {
+              "label": "docs/protocol surface",
+              "href": "/Users/calderwong/Desktop/hapa-chat-app/AGENTS.md",
+              "summary": "docs/Operations surface present"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "channels",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "channel definition not detected",
+          "resolution": "waived_channel_file_absent_not_required_for_batch1_source_match",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "source protocol",
+              "href": "/Users/calderwong/Desktop/hapa-chat-app/AGENTS.md",
+              "summary": "No explicit channel file; source behavior is covered by docs/commands for this gate"
+            },
+            {
+              "label": "runtime proof",
+              "href": "phase13_runtime_browser_source_proof_runs_v2.json",
+              "summary": "npm test"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "config",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "config source not detected",
+          "resolution": "waived_config_file_absent_documented_or_conventional_defaults",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "source protocol",
+              "href": "/Users/calderwong/Desktop/hapa-chat-app/AGENTS.md",
+              "summary": "No explicit config file required for Batch 1 source-match gate"
+            },
+            {
+              "label": "runtime source surface",
+              "href": "/Users/calderwong/Desktop/hapa-chat-app",
+              "summary": "runtime source detected"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        }
+      ],
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    },
+    {
+      "nodeId": "hapa-janus-world-node",
+      "displayName": "hapa-janus-world-node",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-janus-world-node",
+      "parityTier": "runtime_walkable_reference_seed",
+      "shipClass": "Card Foundry Cruiser",
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v6.json",
+        "proofTaskId": "phase13-runtime-browser-source-proof-runs-v6",
+        "generatedAt": "2026-06-03T23:50:47.130Z",
+        "command": "python3 -m py_compile hapa_janus_world_node/app.py",
+        "cwd": "/Users/calderwong/Desktop/hapa-janus-world-node",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 35,
+        "stdoutTail": "",
+        "stderrTail": "",
+        "outputHash": "6ec8c2b32e040388a7af59ab51b8004b88e0b5fd7963a52c373ce3476afa949b",
+        "proofState": "source_command_observed_not_equivalent"
+      },
+      "sourceShapeEvidence": {
+        "directories": [
+          "data",
+          "docs",
+          "hapa_janus_world_node",
+          "tests",
+          "web"
+        ],
+        "packagePath": null,
+        "packageScripts": [],
+        "readmePath": "/Users/calderwong/Desktop/hapa-janus-world-node/README.md",
+        "agentsPath": "/Users/calderwong/Desktop/hapa-janus-world-node/AGENTS.md",
+        "moduleDirs": [
+          "hapa_janus_world_node"
+        ],
+        "appFiles": [
+          "/Users/calderwong/Desktop/hapa-janus-world-node/hapa_janus_world_node/app.py"
+        ],
+        "configFiles": [
+          "/Users/calderwong/Desktop/hapa-janus-world-node/hapa_janus_world_node/config.py"
+        ],
+        "manifestPath": null,
+        "metadataFiles": [],
+        "channelFiles": [],
+        "commsDirs": [],
+        "webExists": true,
+        "testsExists": true,
+        "docsExists": true
+      },
+      "originalMissingAnchorCount": 6,
+      "resolvedAnchorCount": 2,
+      "waivedAnchorCount": 4,
+      "unresolvedAnchorCount": 0,
+      "anchorDecisions": [
+        {
+          "anchorId": "package-scripts",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "package scripts not detected",
+          "resolution": "waived_not_applicable_python_runtime",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "latest command proof",
+              "href": "phase13_runtime_browser_source_proof_runs_v6.json",
+              "summary": "python3 -m py_compile hapa_janus_world_node/app.py"
+            },
+            {
+              "label": "python source surface",
+              "href": "/Users/calderwong/Desktop/hapa-janus-world-node/hapa_janus_world_node/app.py",
+              "summary": "hapa_janus_world_node"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "source-tree",
+          "kind": "source_surface",
+          "originalStatus": "missing",
+          "originalSummary": "src directory not detected",
+          "resolution": "resolved_alternative_source_surface",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "alternative source directories",
+              "href": "/Users/calderwong/Desktop/hapa-janus-world-node/hapa_janus_world_node",
+              "summary": "hapa_janus_world_node"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "manifest",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "manifest not detected",
+          "resolution": "waived_manifest_absent_readme_agents_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "/Users/calderwong/Desktop/hapa-janus-world-node/README.md",
+              "summary": "README describes node purpose"
+            },
+            {
+              "label": "AGENTS",
+              "href": "/Users/calderwong/Desktop/hapa-janus-world-node/AGENTS.md",
+              "summary": "AGENTS protocol is present"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "metadata",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "metadata manifest not detected",
+          "resolution": "waived_metadata_absent_docs_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "/Users/calderwong/Desktop/hapa-janus-world-node/README.md",
+              "summary": "README present"
+            },
+            {
+              "label": "docs/protocol surface",
+              "href": "/Users/calderwong/Desktop/hapa-janus-world-node/AGENTS.md",
+              "summary": "docs/Operations surface present"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "channels",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "channel definition not detected",
+          "resolution": "waived_channel_file_absent_not_required_for_batch1_source_match",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "source protocol",
+              "href": "/Users/calderwong/Desktop/hapa-janus-world-node/AGENTS.md",
+              "summary": "No explicit channel file; source behavior is covered by docs/commands for this gate"
+            },
+            {
+              "label": "runtime proof",
+              "href": "phase13_runtime_browser_source_proof_runs_v6.json",
+              "summary": "python3 -m py_compile hapa_janus_world_node/app.py"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "config",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "config source not detected",
+          "resolution": "resolved_found_config",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "config source",
+              "href": "/Users/calderwong/Desktop/hapa-janus-world-node/hapa_janus_world_node/config.py",
+              "summary": "config.py"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        }
+      ],
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    },
+    {
+      "nodeId": "hapa-keys-node",
+      "displayName": "hapa-keys-node",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-keys-node",
+      "parityTier": "runtime_walkable_reference_seed",
+      "shipClass": "Agent Registry Tender",
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v6.json",
+        "proofTaskId": "phase13-runtime-browser-source-proof-runs-v6",
+        "generatedAt": "2026-06-03T23:50:47.130Z",
+        "command": "python3 -m py_compile hapa_keys_node/app.py",
+        "cwd": "/Users/calderwong/Desktop/hapa-keys-node",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 35,
+        "stdoutTail": "",
+        "stderrTail": "",
+        "outputHash": "6ec8c2b32e040388a7af59ab51b8004b88e0b5fd7963a52c373ce3476afa949b",
+        "proofState": "source_command_observed_not_equivalent"
+      },
+      "sourceShapeEvidence": {
+        "directories": [
+          "data",
+          "docs",
+          "hapa_keys_node",
+          "tests",
+          "web"
+        ],
+        "packagePath": null,
+        "packageScripts": [],
+        "readmePath": "/Users/calderwong/Desktop/hapa-keys-node/README.md",
+        "agentsPath": "/Users/calderwong/Desktop/hapa-keys-node/AGENTS.md",
+        "moduleDirs": [
+          "hapa_keys_node"
+        ],
+        "appFiles": [
+          "/Users/calderwong/Desktop/hapa-keys-node/hapa_keys_node/app.py"
+        ],
+        "configFiles": [
+          "/Users/calderwong/Desktop/hapa-keys-node/hapa_keys_node/config.py"
+        ],
+        "manifestPath": null,
+        "metadataFiles": [],
+        "channelFiles": [],
+        "commsDirs": [],
+        "webExists": true,
+        "testsExists": true,
+        "docsExists": true
+      },
+      "originalMissingAnchorCount": 6,
+      "resolvedAnchorCount": 2,
+      "waivedAnchorCount": 4,
+      "unresolvedAnchorCount": 0,
+      "anchorDecisions": [
+        {
+          "anchorId": "package-scripts",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "package scripts not detected",
+          "resolution": "waived_not_applicable_python_runtime",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "latest command proof",
+              "href": "phase13_runtime_browser_source_proof_runs_v6.json",
+              "summary": "python3 -m py_compile hapa_keys_node/app.py"
+            },
+            {
+              "label": "python source surface",
+              "href": "/Users/calderwong/Desktop/hapa-keys-node/hapa_keys_node/app.py",
+              "summary": "hapa_keys_node"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "source-tree",
+          "kind": "source_surface",
+          "originalStatus": "missing",
+          "originalSummary": "src directory not detected",
+          "resolution": "resolved_alternative_source_surface",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "alternative source directories",
+              "href": "/Users/calderwong/Desktop/hapa-keys-node/hapa_keys_node",
+              "summary": "hapa_keys_node"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "manifest",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "manifest not detected",
+          "resolution": "waived_manifest_absent_readme_agents_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "/Users/calderwong/Desktop/hapa-keys-node/README.md",
+              "summary": "README describes node purpose"
+            },
+            {
+              "label": "AGENTS",
+              "href": "/Users/calderwong/Desktop/hapa-keys-node/AGENTS.md",
+              "summary": "AGENTS protocol is present"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "metadata",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "metadata manifest not detected",
+          "resolution": "waived_metadata_absent_docs_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "/Users/calderwong/Desktop/hapa-keys-node/README.md",
+              "summary": "README present"
+            },
+            {
+              "label": "docs/protocol surface",
+              "href": "/Users/calderwong/Desktop/hapa-keys-node/AGENTS.md",
+              "summary": "docs/Operations surface present"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "channels",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "channel definition not detected",
+          "resolution": "waived_channel_file_absent_not_required_for_batch1_source_match",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "source protocol",
+              "href": "/Users/calderwong/Desktop/hapa-keys-node/AGENTS.md",
+              "summary": "No explicit channel file; source behavior is covered by docs/commands for this gate"
+            },
+            {
+              "label": "runtime proof",
+              "href": "phase13_runtime_browser_source_proof_runs_v6.json",
+              "summary": "python3 -m py_compile hapa_keys_node/app.py"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "config",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "config source not detected",
+          "resolution": "resolved_found_config",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "config source",
+              "href": "/Users/calderwong/Desktop/hapa-keys-node/hapa_keys_node/config.py",
+              "summary": "config.py"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        }
+      ],
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    },
+    {
+      "nodeId": "hapa-mlx-station",
+      "displayName": "hapa-mlx-station",
+      "sourcePath": "/Users/calderwong/hapa-mlx-station",
+      "parityTier": "runtime_walkable_reference_seed",
+      "shipClass": "Media Foundry Carrier",
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v10.json",
+        "proofTaskId": "phase13-runtime-browser-source-proof-runs-v10",
+        "generatedAt": "2026-06-03T23:55:38.536Z",
+        "command": "python3 -m py_compile hapa_keys_node/server.py",
+        "cwd": "/Users/calderwong/hapa-mlx-station",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 34,
+        "stdoutTail": "",
+        "stderrTail": "",
+        "outputHash": "6ec8c2b32e040388a7af59ab51b8004b88e0b5fd7963a52c373ce3476afa949b",
+        "proofState": "source_command_observed_not_equivalent"
+      },
+      "sourceShapeEvidence": {
+        "directories": [
+          ".github",
+          "data",
+          "data_node2",
+          "data_node4",
+          "data_node5",
+          "data_node_b",
+          "data_selftest-14be6276-1",
+          "data_selftest-288f03f5-1",
+          "data_selftest-4202a898-1",
+          "data_selftest-b868c4ed-1",
+          "data_selftest-ef6c6a33-1",
+          "docs",
+          "hapa_keys_node",
+          "hapa_media_node",
+          "reference",
+          "scripts",
+          "tests"
+        ],
+        "packagePath": null,
+        "packageScripts": [],
+        "readmePath": "/Users/calderwong/hapa-mlx-station/README.md",
+        "agentsPath": "/Users/calderwong/hapa-mlx-station/AGENTS.md",
+        "moduleDirs": [
+          "hapa_keys_node",
+          "hapa_media_node"
+        ],
+        "appFiles": [
+          "/Users/calderwong/hapa-mlx-station/hapa_keys_node/server.py",
+          "/Users/calderwong/hapa-mlx-station/hapa_media_node/app.py"
+        ],
+        "configFiles": [
+          "/Users/calderwong/hapa-mlx-station/hapa_keys_node/config.py",
+          "/Users/calderwong/hapa-mlx-station/hapa_media_node/config.py"
+        ],
+        "manifestPath": null,
+        "metadataFiles": [],
+        "channelFiles": [],
+        "commsDirs": [
+          "/Users/calderwong/hapa-mlx-station/reference/comms"
+        ],
+        "webExists": false,
+        "testsExists": true,
+        "docsExists": true
+      },
+      "originalMissingAnchorCount": 6,
+      "resolvedAnchorCount": 3,
+      "waivedAnchorCount": 3,
+      "unresolvedAnchorCount": 0,
+      "anchorDecisions": [
+        {
+          "anchorId": "package-scripts",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "package scripts not detected",
+          "resolution": "waived_not_applicable_python_runtime",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "latest command proof",
+              "href": "phase13_runtime_browser_source_proof_runs_v10.json",
+              "summary": "python3 -m py_compile hapa_keys_node/server.py"
+            },
+            {
+              "label": "python source surface",
+              "href": "/Users/calderwong/hapa-mlx-station/hapa_keys_node/server.py",
+              "summary": "hapa_keys_node, hapa_media_node"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "source-tree",
+          "kind": "source_surface",
+          "originalStatus": "missing",
+          "originalSummary": "src directory not detected",
+          "resolution": "resolved_alternative_source_surface",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "alternative source directories",
+              "href": "/Users/calderwong/hapa-mlx-station/hapa_keys_node",
+              "summary": "hapa_keys_node, hapa_media_node"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "manifest",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "manifest not detected",
+          "resolution": "waived_manifest_absent_readme_agents_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "/Users/calderwong/hapa-mlx-station/README.md",
+              "summary": "README describes node purpose"
+            },
+            {
+              "label": "AGENTS",
+              "href": "/Users/calderwong/hapa-mlx-station/AGENTS.md",
+              "summary": "AGENTS protocol is present"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "metadata",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "metadata manifest not detected",
+          "resolution": "waived_metadata_absent_docs_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "/Users/calderwong/hapa-mlx-station/README.md",
+              "summary": "README present"
+            },
+            {
+              "label": "docs/protocol surface",
+              "href": "/Users/calderwong/hapa-mlx-station/AGENTS.md",
+              "summary": "docs/Operations surface present"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "channels",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "channel definition not detected",
+          "resolution": "resolved_found_channel_or_comms_surface",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "channel/comms surface",
+              "href": "/Users/calderwong/hapa-mlx-station/reference/comms",
+              "summary": "comms"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "config",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "config source not detected",
+          "resolution": "resolved_found_config",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "config source",
+              "href": "/Users/calderwong/hapa-mlx-station/hapa_keys_node/config.py",
+              "summary": "config.py"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        }
+      ],
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    }
+  ],
+  "safety": {
+    "credentialAccessRequired": false,
+    "liveServiceCalls": false,
+    "datasetWrites": false,
+    "repoMutation": false,
+    "serviceMutation": false,
+    "prefabWrites": false,
+    "persistentSceneWrites": false,
+    "generatedAssetPromotion": false,
+    "canonPromotion": false
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hapa.local/schemas/phase13_source_behavior_capture_review_batch2.schema.json",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "taskId",
+    "phase",
+    "truthStatus",
+    "summary",
+    "captures",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "0.1.0"
+    },
+    "generatedAt": {
+      "type": "string"
+    },
+    "taskId": {
+      "const": "phase13-source-behavior-capture-review-batch2"
+    },
+    "phase": {
+      "type": "string"
+    },
+    "truthStatus": {
+      "const": "browser_capture_review_contract_match_no_promotion"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "captures": {
+      "type": "array"
+    },
+    "safety": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": false
+}

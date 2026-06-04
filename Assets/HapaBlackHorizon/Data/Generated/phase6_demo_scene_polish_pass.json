@@ -7,15 +7,15 @@
   "truthStatus": "verified_runtime_demo_polish",
   "producer": "hapa-fleet-compiler/generate_phase6_demo_scene_polish_pass.py",
   "sourceReports": {
-    "phase6Architecture": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE6_ARCHITECTURE_PASS_AND_BACKLOG_REFILL_2026-06-01.md",
-    "humanAuthorizationGrant": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
-    "beforeUnityProof": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase6_unity_play_mode_proof_refresh.json",
+    "phase6Architecture": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/PHASE6_ARCHITECTURE_PASS_AND_BACKLOG_REFILL_2026-06-01.md",
+    "humanAuthorizationGrant": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
+    "beforeUnityProof": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase6_unity_play_mode_proof_refresh.json",
     "unityBatchReport": "/tmp/hapa_red_green_scene_wiring_report.json",
     "unityBatchLog": "/tmp/hapa_phase6_demo_polish_unity_batch.log",
     "editModeResults": "/tmp/hapa_phase6_demo_polish_editmode_tests.xml",
     "editModeLog": "/tmp/hapa_phase6_demo_polish_editmode_tests.log",
-    "dataHub": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/unity_generated_data_hub.json",
-    "overwatchEventLog": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson"
+    "dataHub": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/unity_generated_data_hub.json",
+    "overwatchEventLog": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson"
   },
   "summary": {
     "boardEventCount": 1111,
@@ -58,23 +58,23 @@
   "polishChanges": [
     {
       "kind": "runtime_scene_script",
-      "path": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Scripts/Runtime/HapaDemoScenePolishController.cs",
+      "path": "/Users/calderwong/hapa-space/Assets/HapaBlackHorizon/Scripts/Runtime/HapaDemoScenePolishController.cs",
       "summary": "Adds a runtime-only RC polish rig with four readability lights, three route markers, three camera waypoints, and three status anchors under the generated staging root."
     },
     {
       "kind": "runtime_bootstrap_wiring",
-      "path": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Scripts/Runtime/FleetBootstrap.cs",
+      "path": "/Users/calderwong/hapa-space/Assets/HapaBlackHorizon/Scripts/Runtime/FleetBootstrap.cs",
       "summary": "Auto-attaches and configures the polish controller during fleet build without requiring persistent scene or prefab writes."
     },
     {
       "kind": "batch_verifier_contract",
-      "path": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Scripts/Editor/HapaBlackHorizonBatchVerifier.cs",
+      "path": "/Users/calderwong/hapa-space/Assets/HapaBlackHorizon/Scripts/Editor/HapaBlackHorizonBatchVerifier.cs",
       "summary": "Adds smoke fields that fail if the demo polish rig is absent or not limited to the RC route."
     }
   ],
   "beforeAfter": {
     "before": {
-      "source": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase6_unity_play_mode_proof_refresh.json",
+      "source": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase6_unity_play_mode_proof_refresh.json",
       "spawnedShips": 10,
       "walkableInteriors": 10,
       "focusReadable": true,
@@ -135,9 +135,9 @@
   },
   "safety": {
     "sourceCodeFilesChanged": [
-      "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Scripts/Runtime/HapaDemoScenePolishController.cs",
-      "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Scripts/Runtime/FleetBootstrap.cs",
-      "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Scripts/Editor/HapaBlackHorizonBatchVerifier.cs"
+      "/Users/calderwong/hapa-space/Assets/HapaBlackHorizon/Scripts/Runtime/HapaDemoScenePolishController.cs",
+      "/Users/calderwong/hapa-space/Assets/HapaBlackHorizon/Scripts/Runtime/FleetBootstrap.cs",
+      "/Users/calderwong/hapa-space/Assets/HapaBlackHorizon/Scripts/Editor/HapaBlackHorizonBatchVerifier.cs"
     ],
     "credentialFilesRead": 0,
     "authorizationHeadersSent": 0,
@@ -156,7 +156,7 @@
   "sourceAnchors": [
     {
       "label": "Demo polish controller",
-      "path": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Scripts/Runtime/HapaDemoScenePolishController.cs",
+      "path": "/Users/calderwong/hapa-space/Assets/HapaBlackHorizon/Scripts/Runtime/HapaDemoScenePolishController.cs",
       "purpose": "Runtime-only RC polish rig implementation.",
       "exists": true,
       "mtime": "2026-06-01T11:03:03Z",
@@ -164,7 +164,7 @@
     },
     {
       "label": "Fleet bootstrap wiring",
-      "path": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Scripts/Runtime/FleetBootstrap.cs",
+      "path": "/Users/calderwong/hapa-space/Assets/HapaBlackHorizon/Scripts/Runtime/FleetBootstrap.cs",
       "purpose": "Auto-attachment and configuration point.",
       "exists": true,
       "mtime": "2026-06-01T11:03:29Z",
@@ -172,7 +172,7 @@
     },
     {
       "label": "Batch verifier",
-      "path": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Scripts/Editor/HapaBlackHorizonBatchVerifier.cs",
+      "path": "/Users/calderwong/hapa-space/Assets/HapaBlackHorizon/Scripts/Editor/HapaBlackHorizonBatchVerifier.cs",
       "purpose": "Smoke contract for demo polish fields.",
       "exists": true,
       "mtime": "2026-06-01T11:04:23Z",
@@ -204,7 +204,7 @@
     },
     {
       "label": "Before proof",
-      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase6_unity_play_mode_proof_refresh.json",
+      "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase6_unity_play_mode_proof_refresh.json",
       "purpose": "Previous P6 Unity proof used as before/stability baseline.",
       "exists": true,
       "mtime": "2026-06-01T10:38:33Z",
@@ -212,7 +212,7 @@
     },
     {
       "label": "Data hub",
-      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/unity_generated_data_hub.json",
+      "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/unity_generated_data_hub.json",
       "purpose": "Generated-data index and Unity copy integrity.",
       "exists": true,
       "mtime": "2026-06-01T11:10:09Z",

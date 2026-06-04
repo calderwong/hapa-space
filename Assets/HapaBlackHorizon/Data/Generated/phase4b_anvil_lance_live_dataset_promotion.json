@@ -32,7 +32,7 @@
   },
   "authority": {
     "grantId": "human-authorization-grant-2026-05-31",
-    "grantPath": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
+    "grantPath": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
     "credentialProfile": "anvil-lance-dataset-promoter",
     "targetClass": "dataset_write",
     "mode": "live_write",
@@ -66,25 +66,25 @@
     "evidenceLinks": [
       {
         "label": "Promotion report",
-        "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4B_ANVIL_LANCE_LIVE_DATASET_PROMOTION_REPORT.md"
+        "href": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/PHASE4B_ANVIL_LANCE_LIVE_DATASET_PROMOTION_REPORT.md"
       },
       {
         "label": "Rollback manifest",
-        "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-anvil-lance-live-dataset-promotion/rollback_manifest.json"
+        "href": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/rollback/phase4b-anvil-lance-live-dataset-promotion/rollback_manifest.json"
       },
       {
         "label": "Export manifest",
-        "href": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/anvil_lance_card_export/manifest.json"
+        "href": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/anvil_lance_card_export/manifest.json"
       },
       {
         "label": "Human authorization grant",
-        "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md"
+        "href": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md"
       }
     ],
     "rollback": {
       "required": true,
       "status": "rollback_available",
-      "manifestPath": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-anvil-lance-live-dataset-promotion/rollback_manifest.json"
+      "manifestPath": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/rollback/phase4b-anvil-lance-live-dataset-promotion/rollback_manifest.json"
     },
     "redactionProof": {
       "secretValuesStored": 0,
@@ -105,8 +105,8 @@
   },
   "targets": {
     "anvil": {
-      "repoPath": "$HAPA_DESKTOP_ROOT/hapa-anvil-node",
-      "databasePath": "$HAPA_DESKTOP_ROOT/hapa-anvil-node/data/hapa_anvil_node.sqlite3",
+      "repoPath": "/Users/calderwong/Desktop/hapa-anvil-node",
+      "databasePath": "/Users/calderwong/Desktop/hapa-anvil-node/data/hapa_anvil_node.sqlite3",
       "result": {
         "authorizationHeadersSent": 15,
         "capabilityStatus": 200,
@@ -160,8 +160,8 @@
       }
     },
     "lance": {
-      "repoPath": "$HAPA_DESKTOP_ROOT/hapa-lance-node",
-      "datasetPath": "$HAPA_DESKTOP_ROOT/hapa-lance-node/data/datasets/black-horizon-ship-cards-draft.lance",
+      "repoPath": "/Users/calderwong/Desktop/hapa-lance-node",
+      "datasetPath": "/Users/calderwong/Desktop/hapa-lance-node/data/datasets/black-horizon-ship-cards-draft.lance",
       "result": {
         "authorizationHeadersSent": 4,
         "capabilityStatus": 200,
@@ -221,12 +221,12 @@
     "targets": {
       "anvil": {
         "system": "hapa-anvil-node",
-        "databasePath": "$HAPA_DESKTOP_ROOT/hapa-anvil-node/data/hapa_anvil_node.sqlite3",
+        "databasePath": "/Users/calderwong/Desktop/hapa-anvil-node/data/hapa_anvil_node.sqlite3",
         "backup": {
           "created": true,
           "createdAt": "2026-05-31T09:14:15Z",
-          "sourcePath": "$HAPA_DESKTOP_ROOT/hapa-anvil-node/data/hapa_anvil_node.sqlite3",
-          "backupPath": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-anvil-lance-live-dataset-promotion/anvil-before-8923fb753d77e140.sqlite3",
+          "sourcePath": "/Users/calderwong/Desktop/hapa-anvil-node/data/hapa_anvil_node.sqlite3",
+          "backupPath": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/rollback/phase4b-anvil-lance-live-dataset-promotion/anvil-before-8923fb753d77e140.sqlite3",
           "backupSha256": "ba7ec9ace23aaeb49dafd0cf761c33bfdec38d3ec4eab8d247da82b8408c7fc8",
           "sourceSha256BeforeWrite": "b7d245ea414f747e220e7bfa80a8b44ea0b9736388549c1ed4f8514fe821ab5e"
         }
@@ -234,12 +234,12 @@
       "lance": {
         "system": "hapa-lance-node",
         "dataset": "black-horizon-ship-cards-draft",
-        "datasetPath": "$HAPA_DESKTOP_ROOT/hapa-lance-node/data/datasets/black-horizon-ship-cards-draft.lance",
+        "datasetPath": "/Users/calderwong/Desktop/hapa-lance-node/data/datasets/black-horizon-ship-cards-draft.lance",
         "backup": {
           "created": false,
           "reason": "dataset did not exist before write",
-          "sourcePath": "$HAPA_DESKTOP_ROOT/hapa-lance-node/data/datasets/black-horizon-ship-cards-draft.lance",
-          "backupPath": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-anvil-lance-live-dataset-promotion/lance-before-8923fb753d77e140.lance",
+          "sourcePath": "/Users/calderwong/Desktop/hapa-lance-node/data/datasets/black-horizon-ship-cards-draft.lance",
+          "backupPath": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/rollback/phase4b-anvil-lance-live-dataset-promotion/lance-before-8923fb753d77e140.lance",
           "sourceHashBeforeWrite": null,
           "backupHash": null
         }
@@ -302,84 +302,84 @@
     "sources": [
       {
         "label": "Anvil/Lance export manifest",
-        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/anvil_lance_card_export/manifest.json",
+        "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/anvil_lance_card_export/manifest.json",
         "exists": true,
         "purpose": "Promotion package manifest.",
         "sha256": "8b09d796606b73eaae43f1220af89321b3293e2f129f0f26178c314317508e48"
       },
       {
         "label": "Anvil draft card standard",
-        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/anvil_lance_card_export/anvil/black_horizon_draft_ship_card_standard.json",
+        "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/anvil_lance_card_export/anvil/black_horizon_draft_ship_card_standard.json",
         "exists": true,
         "purpose": "Standard upsert payload.",
         "sha256": "dc7b2140953c074733ec9f2a453c7797e02dd48cbdd2f2b6fd26670814273562"
       },
       {
         "label": "Anvil draft cards",
-        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/anvil_lance_card_export/anvil/cards.json",
+        "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/anvil_lance_card_export/anvil/cards.json",
         "exists": true,
         "purpose": "Card upsert payloads.",
         "sha256": "1cc40a27b6f852fd623d8aff1f6d63b7bab45307059b241bea0a2b92bcfd8552"
       },
       {
         "label": "Anvil evaluation preview",
-        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/anvil_lance_card_export/anvil/evaluation_preview.json",
+        "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/anvil_lance_card_export/anvil/evaluation_preview.json",
         "exists": true,
         "purpose": "Prior dry-run evaluation reference.",
         "sha256": "16643c6eebf8da579583fdf396945225644678cb34c36c257fdbedda07c7ffce"
       },
       {
         "label": "Lance dataset manifest",
-        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/anvil_lance_card_export/lance/dataset_manifest.json",
+        "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/anvil_lance_card_export/lance/dataset_manifest.json",
         "exists": true,
         "purpose": "Dataset ingest parameters.",
         "sha256": "779caba1f5d735d372c35ace00359f666b3a60a9fba849be9c7b043f2cdfbf39"
       },
       {
         "label": "Lance JSONL records",
-        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/anvil_lance_card_export/lance/black_horizon_ship_cards_draft.jsonl",
+        "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/anvil_lance_card_export/lance/black_horizon_ship_cards_draft.jsonl",
         "exists": true,
         "purpose": "Dataset ingest source.",
         "sha256": "af8c8775aaf12ee62c7bad60278300ccf80bc39e5d8ec749b336d4e741f1f2f1"
       },
       {
         "label": "Import plan",
-        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/anvil_lance_card_review_import_plan.json",
+        "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/anvil_lance_card_review_import_plan.json",
         "exists": true,
         "purpose": "Previous review-only import plan.",
         "sha256": "065d4c648c3409bf138442b345662d3243d9c35187f8e0f79d36052b1d2814aa"
       },
       {
         "label": "Readiness gates",
-        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase3b_janus_anvil_lance_live_readiness_gates.json",
+        "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase3b_janus_anvil_lance_live_readiness_gates.json",
         "exists": true,
         "purpose": "Prior authority gate map.",
         "sha256": "e27c62a6c85bb74489197bbbef081b543ba25ff677f1aeeb775cef057403689d"
       },
       {
         "label": "Human authorization grant",
-        "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
+        "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
         "exists": true,
         "purpose": "Authority source.",
         "sha256": "569c076feb7634edfdde8e2b5bd51a8f4bdcec4382eab00a09f3cd104d59c325"
       },
       {
         "label": "Authority operation ledger",
-        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_authority_operation_ledger.json",
+        "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase4b_authority_operation_ledger.json",
         "exists": true,
         "purpose": "Authority operation shape.",
         "sha256": "0b9be7496cbfc8b0605a1435e4f5dcfb136edca1515c3814b6110667938dea31"
       },
       {
         "label": "Secret redaction harness",
-        "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_secret_profile_redaction_harness.json",
+        "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase4b_secret_profile_redaction_harness.json",
         "exists": true,
         "purpose": "Credential profile and redaction policy.",
         "sha256": "e8efcadb638ee948193019c839a6067823eb24014d1f6e83cd8cee39da850665"
       },
       {
         "label": "Phase 4B architecture pass",
-        "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4B_AUTHORITY_ARCHITECTURE_PASS_2026-05-31.md",
+        "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/PHASE4B_AUTHORITY_ARCHITECTURE_PASS_2026-05-31.md",
         "exists": true,
         "purpose": "Authority pass context.",
         "sha256": "6f2170795e780050586f7fa6646ed7d2d081df0fc9e67d9f3cb35d12bd77e54f"

@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.phase11_node_buildout_profiles.v0.1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "truthStatus",
+    "summary",
+    "profiles"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "0.1.0"
+    },
+    "generatedAt": {
+      "type": "string"
+    },
+    "truthStatus": {
+      "const": "generated_all_node_buildout_profiles"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "profiles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "profileId",
+          "nodeId",
+          "buildoutStage",
+          "hull",
+          "rooms",
+          "crew",
+          "duties",
+          "gameplay",
+          "provenance"
+        ]
+      }
+    }
+  },
+  "additionalProperties": true
+}

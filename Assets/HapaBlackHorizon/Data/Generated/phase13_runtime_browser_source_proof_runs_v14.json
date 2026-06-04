@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "0.1.0",
+  "generatedAt": "2026-06-04T04:48:09.740Z",
+  "taskId": "phase13-hapa-spaceship-desktop-hijack-command-proof-repair",
+  "phase": "Phase 13 / Source Behavior Equivalence Repair",
+  "truthStatus": "read_only_source_proof_run_no_equivalence_claim",
+  "source": {
+    "requirementsPack": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase13_runtime_browser_pilot_source_equivalence_pack_v7.json",
+    "repairedProofFile": "phase13_runtime_browser_source_proof_runs_v14.json"
+  },
+  "summary": {
+    "proofBatchCount": 1,
+    "commandPassCount": 1,
+    "commandFailCount": 0,
+    "runtimeSeedNodeCount": 0,
+    "browserPilotNodeCount": 1,
+    "roomProofRowsTouched": 4,
+    "sourceAnchorCount": 10,
+    "verifiedOrObservedAnchorCount": 4,
+    "repairedFailedProofCount": 1,
+    "sourceBehaviorEquivalenceVerifiedCount": 0,
+    "physicalPhoneAcceptedCount": 0,
+    "fullParityClaims": 0,
+    "canonPromotedCount": 0,
+    "generatedAssetPromotedCount": 0,
+    "contractHash": "872e486666ecc3822e116a38a9b6cf625f9e4d7c3c8a4b5ecd127bc389421ad3"
+  },
+  "nodes": [
+    {
+      "nodeId": "hapa-spaceship-desktop-hijack",
+      "displayName": "hapa-spaceship-desktop-hijack",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-spaceship-desktop-hijack",
+      "parityTier": "browser_walkable_pilot",
+      "proofLane": "browser_pilot_source_requirements",
+      "releaseLane": "operator_demo_browser_pilot",
+      "commandReason": "Repairs the failed V5 root build proof by using the nested web lint script that matches the verified README source surface without writing build output.",
+      "priorFailedProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v5.json",
+        "command": "npm run build",
+        "failureSummary": "Vite ran at repo root and could not resolve index.html; README documents the Vite app under web/."
+      },
+      "commandResult": {
+        "command": "npm --prefix /Users/calderwong/Desktop/hapa-spaceship-desktop-hijack/web run lint",
+        "cwd": "/Users/calderwong/Desktop/hapa-spaceship-desktop-hijack",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 835,
+        "stdoutTail": "\n> web@0.0.0 lint\n> eslint .\n\n",
+        "stderrTail": "",
+        "outputHash": "e0f34b26c77d13c8da16bc62b72be72228f9f22adb3ec6543d18cdaf22ba5bf7",
+        "passed": true
+      },
+      "sourceAnchors": [
+        {
+          "id": "source-root",
+          "kind": "source_path",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-spaceship-desktop-hijack",
+          "summary": "/Users/calderwong/Desktop/hapa-spaceship-desktop-hijack"
+        },
+        {
+          "id": "readme",
+          "kind": "documentation",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-spaceship-desktop-hijack/README.md",
+          "summary": "Hapa Spaceship Desktop Hijack (Project Janus)"
+        },
+        {
+          "id": "agents",
+          "kind": "agent_protocol",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-spaceship-desktop-hijack/AGENTS.md",
+          "summary": "Hapa Spaceship Desktop Hijack Agent Guide"
+        },
+        {
+          "id": "package-scripts",
+          "kind": "runtime_commands",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-spaceship-desktop-hijack/package.json",
+          "summary": "start, dev, build"
+        },
+        {
+          "id": "python-entrypoint",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "Python entrypoint not detected"
+        },
+        {
+          "id": "source-tree",
+          "kind": "source_surface",
+          "status": "missing",
+          "href": null,
+          "summary": "src directory not detected"
+        },
+        {
+          "id": "manifest",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "manifest not detected"
+        },
+        {
+          "id": "metadata",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "metadata manifest not detected"
+        },
+        {
+          "id": "channels",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "channel definition not detected"
+        },
+        {
+          "id": "config",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "config source not detected"
+        }
+      ],
+      "readOnlyChecks": [
+        {
+          "id": "source-doc-contract",
+          "type": "source_inspection",
+          "command": "inspect README/AGENTS/manifest without mutation",
+          "expectedEvidence": "Source purpose, supported commands, and operating boundaries are quoted or summarized with file links.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "board-projection-check",
+          "type": "board_read",
+          "command": "read Overwatch/Quest Keeper projection for this node",
+          "expectedEvidence": "Ship workboard counts match append-only board projection.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-room-route-check",
+          "type": "browser_read",
+          "command": "open browser interior for hapa-spaceship-desktop-hijack and verify room/panel/socket labels",
+          "expectedEvidence": "Browser route shows the expected ship rooms and source-behavior panel labels.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "telemetry-refresh-check",
+          "type": "telemetry_read",
+          "command": "run/read safe telemetry snapshot",
+          "expectedEvidence": "Telemetry panel reports repo/runtime signal from the same source path.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-truth-boundary-check",
+          "type": "contract_read",
+          "command": "compare hapa-spaceship-desktop-hijack generated ship state against current parity contract",
+          "expectedEvidence": "Parity tier remains browser_walkable_pilot; no source/full parity claim is made by generated representation alone.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "source-entrypoint-gap",
+          "type": "gap",
+          "command": "define a read-only source behavior check before equivalence can be claimed",
+          "expectedEvidence": "A source-specific command/API/CLI/doc check is selected and added to the adapter.",
+          "mutationAllowed": false
+        }
+      ],
+      "roomProofRows": [
+        {
+          "roomName": "Hangar",
+          "panel": "Hangar Simulation Runtime Panel",
+          "socket": "hangar-hapa-spaceship-desktop-hijack-card-socket",
+          "duty": "simulate route: Hangar",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Bridge",
+          "panel": "Bridge Simulation Runtime Panel",
+          "socket": "bridge-hapa-spaceship-desktop-hijack-card-socket",
+          "duty": "simulate route: Bridge",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Interior Lab",
+          "panel": "Interior Lab Simulation Runtime Panel",
+          "socket": "interior-lab-hapa-spaceship-desktop-hijack-card-socket",
+          "duty": "simulate route: Interior Lab",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Capture Bay",
+          "panel": "Capture Bay Simulation Runtime Panel",
+          "socket": "capture-bay-hapa-spaceship-desktop-hijack-card-socket",
+          "duty": "simulate route: Capture Bay",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        }
+      ],
+      "proofState": "source_command_observed_not_equivalent",
+      "sourceBehaviorEquivalenceVerified": false,
+      "fullParityVerified": false,
+      "remainingGate": "Compare nested web command proof and source behavior against generated ship rooms before source-equivalence promotion."
+    }
+  ],
+  "safety": {
+    "credentialAccessRequired": false,
+    "liveServiceCalls": false,
+    "datasetWrites": false,
+    "repoMutation": false,
+    "serviceMutation": false,
+    "prefabWrites": false,
+    "persistentSceneWrites": false,
+    "generatedAssetPromotion": false,
+    "canonPromotion": false
+  }
+}

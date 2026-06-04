@@ -1,0 +1,180 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hapa.local/schemas/phase13_source_behavior_capture_review_batch1.schema.json",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "taskId",
+    "phase",
+    "truthStatus",
+    "summary",
+    "captures",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "string"
+    },
+    "generatedAt": {
+      "type": "string"
+    },
+    "taskId": {
+      "const": "phase13-source-behavior-capture-review-batch1"
+    },
+    "phase": {
+      "type": "string"
+    },
+    "truthStatus": {
+      "const": "browser_capture_review_contract_match_no_promotion"
+    },
+    "summary": {
+      "type": "object",
+      "required": [
+        "nodeCount",
+        "screenshotCount",
+        "roomReviewRowCount",
+        "roomCapturedContractMatchCount",
+        "roomGapCount",
+        "sourceBehaviorEquivalenceVerifiedCount",
+        "physicalPhoneAcceptedCount",
+        "unityBrowserPilotAcceptedCount",
+        "fullParityClaims",
+        "captureHash"
+      ],
+      "properties": {
+        "nodeCount": {
+          "type": "integer"
+        },
+        "screenshotCount": {
+          "type": "integer"
+        },
+        "roomReviewRowCount": {
+          "type": "integer"
+        },
+        "selectedNodeMatchCount": {
+          "type": "integer"
+        },
+        "allNodeSelectedMatchCount": {
+          "type": "integer"
+        },
+        "interiorWalkableCount": {
+          "type": "integer"
+        },
+        "workboardReadyCount": {
+          "type": "integer"
+        },
+        "runtimeSeedTierCount": {
+          "type": "integer"
+        },
+        "fullParityUnclaimedCount": {
+          "type": "integer"
+        },
+        "roomCapturedContractMatchCount": {
+          "type": "integer"
+        },
+        "roomGapCount": {
+          "type": "integer"
+        },
+        "sourceBehaviorPromotionReadyCount": {
+          "type": "integer"
+        },
+        "sourceBehaviorEquivalenceVerifiedCount": {
+          "type": "integer"
+        },
+        "physicalPhoneAcceptedCount": {
+          "type": "integer"
+        },
+        "unityBrowserPilotAcceptedCount": {
+          "type": "integer"
+        },
+        "fullParityClaims": {
+          "type": "integer"
+        },
+        "canonPromotedCount": {
+          "type": "integer"
+        },
+        "generatedAssetPromotedCount": {
+          "type": "integer"
+        },
+        "captureHash": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "captures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "nodeId",
+          "url",
+          "screenshotFileName",
+          "screenshotHash",
+          "state",
+          "captureChecks",
+          "roomReviewRows"
+        ],
+        "properties": {
+          "nodeId": {
+            "type": "string"
+          },
+          "displayName": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          },
+          "screenshotFileName": {
+            "type": "string"
+          },
+          "screenshotHash": {
+            "type": "string"
+          },
+          "state": {
+            "type": "object"
+          },
+          "captureChecks": {
+            "type": "object"
+          },
+          "roomReviewRows": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "roomName",
+                "sourceBehaviorTarget",
+                "reviewDecision",
+                "promotionClaims"
+              ],
+              "properties": {
+                "roomName": {
+                  "type": "string"
+                },
+                "sourceBehaviorTarget": {
+                  "type": "string"
+                },
+                "reviewDecision": {
+                  "type": "string"
+                },
+                "reviewRationale": {
+                  "type": "string"
+                },
+                "promotionClaims": {
+                  "type": "object"
+                }
+              },
+              "additionalProperties": true
+            }
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "safety": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": false
+}

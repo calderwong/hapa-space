@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.phase13.unity_browser_pilot_presenter_plan.v0.1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "taskId",
+    "truthStatus",
+    "summary",
+    "browserPilots",
+    "modulePlan",
+    "sceneObjectContracts",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "0.1.0"
+    },
+    "taskId": {
+      "const": "phase13-unity-browser-pilot-presenter-plan"
+    },
+    "truthStatus": {
+      "const": "generated_unity_presenter_plan_not_runtime_proof"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "browserPilots": {
+      "type": "array"
+    },
+    "modulePlan": {
+      "type": "array"
+    },
+    "sceneObjectContracts": {
+      "type": "array"
+    },
+    "safety": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,931 @@
+{
+  "schemaVersion": "0.1.0",
+  "generatedAt": "2026-06-03T23:52:18.018Z",
+  "taskId": "phase13-runtime-browser-source-proof-runs-v7",
+  "phase": "Phase 13 / Runtime Browser Source Proof Runs",
+  "truthStatus": "read_only_source_proof_run_no_equivalence_claim",
+  "source": {
+    "sourcePack": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase13_runtime_browser_pilot_source_equivalence_pack_v7.json",
+    "sourcePackHash": "36f0195ec641ed538645047b5dd36a2b287e47457c485687d51994ee35fed900",
+    "proofBatch": [
+      {
+        "nodeId": "hapa-telemetry-node",
+        "command": "python3 -m py_compile hapa_telemetry_node/app.py",
+        "reason": "Python syntax check validates the detected app entrypoint for the telemetry service."
+      },
+      {
+        "nodeId": "hapa-avatar-node",
+        "command": "python3 -m py_compile hapa_avatar_node/app.py",
+        "reason": "Python syntax check validates the detected app entrypoint for the avatar orchestration service."
+      },
+      {
+        "nodeId": "hapa-llada-node",
+        "command": "python3 -m py_compile src/server.py",
+        "reason": "Python syntax check validates the detected LLADA server entrypoint."
+      },
+      {
+        "nodeId": "hapa-lore-node",
+        "command": "python3 -m py_compile hapa_lore_node/app.py",
+        "reason": "Python syntax check validates the detected lore engine app entrypoint."
+      }
+    ]
+  },
+  "summary": {
+    "proofBatchCount": 4,
+    "commandPassCount": 4,
+    "commandFailCount": 0,
+    "runtimeSeedNodeCount": 1,
+    "browserPilotNodeCount": 3,
+    "roomProofRowsTouched": 16,
+    "sourceBehaviorEquivalenceVerifiedCount": 0,
+    "physicalPhoneAcceptedCount": 0,
+    "fullParityClaims": 0,
+    "canonPromotedCount": 0,
+    "generatedAssetPromotedCount": 0,
+    "prefabWrites": false,
+    "persistentSceneWrites": false,
+    "readyForReviewGate": true,
+    "contractHash": "4bdf4a37387c4f5bbe2d9716b7bdfb48351d9adafc06e1750c3bc4d22269004f"
+  },
+  "nodes": [
+    {
+      "nodeId": "hapa-telemetry-node",
+      "displayName": "hapa-telemetry-node",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-telemetry-node",
+      "parityTier": "runtime_walkable_reference_seed",
+      "proofLane": "unity_seed_plus_browser_runtime_requirements",
+      "releaseLane": "operator_demo_runtime_seed",
+      "shipClass": "Agent Registry Tender",
+      "selectedReason": "Python syntax check validates the detected app entrypoint for the telemetry service.",
+      "behaviorHypothesis": {
+        "nodeRole": "Telemetry/discovery",
+        "nodeMeaning": "Health, metrics, launcher system, node registry, and service discovery.",
+        "packageName": null,
+        "packageScripts": [],
+        "shipClass": "Agent Registry Tender",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "readOnlyChecks": [
+        {
+          "id": "source-doc-contract",
+          "type": "source_inspection",
+          "command": "inspect README/AGENTS/manifest without mutation",
+          "expectedEvidence": "Source purpose, supported commands, and operating boundaries are quoted or summarized with file links.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "board-projection-check",
+          "type": "board_read",
+          "command": "read Overwatch/Quest Keeper projection for this node",
+          "expectedEvidence": "Ship workboard counts match append-only board projection.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-room-route-check",
+          "type": "browser_read",
+          "command": "open browser interior for hapa-telemetry-node and verify room/panel/socket labels",
+          "expectedEvidence": "Browser route shows the expected ship rooms and source-behavior panel labels.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "telemetry-refresh-check",
+          "type": "telemetry_read",
+          "command": "run/read safe telemetry snapshot",
+          "expectedEvidence": "Telemetry panel reports repo/runtime signal from the same source path.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-truth-boundary-check",
+          "type": "contract_read",
+          "command": "compare hapa-telemetry-node generated ship state against current parity contract",
+          "expectedEvidence": "Parity tier remains runtime_walkable_reference_seed; no source/full parity claim is made by generated representation alone.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "source-entrypoint-gap",
+          "type": "gap",
+          "command": "define a read-only source behavior check before equivalence can be claimed",
+          "expectedEvidence": "A source-specific command/API/CLI/doc check is selected and added to the adapter.",
+          "mutationAllowed": false
+        }
+      ],
+      "sourceAnchors": [
+        {
+          "id": "source-root",
+          "kind": "source_path",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-telemetry-node",
+          "summary": "/Users/calderwong/Desktop/hapa-telemetry-node"
+        },
+        {
+          "id": "readme",
+          "kind": "documentation",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-telemetry-node/README.md",
+          "summary": "Hapa Telemetry Node"
+        },
+        {
+          "id": "agents",
+          "kind": "agent_protocol",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-telemetry-node/AGENTS.md",
+          "summary": "AGENTS.md — Hapa Telemetry Node"
+        },
+        {
+          "id": "package-scripts",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "package scripts not detected"
+        },
+        {
+          "id": "python-entrypoint",
+          "kind": "runtime_commands",
+          "status": "observed_source",
+          "href": "/Users/calderwong/Desktop/hapa-telemetry-node/hapa_telemetry_node/app.py",
+          "summary": "app.py"
+        },
+        {
+          "id": "source-tree",
+          "kind": "source_surface",
+          "status": "missing",
+          "href": null,
+          "summary": "src directory not detected"
+        },
+        {
+          "id": "manifest",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "manifest not detected"
+        },
+        {
+          "id": "metadata",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "metadata manifest not detected"
+        },
+        {
+          "id": "channels",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "channel definition not detected"
+        },
+        {
+          "id": "config",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "config source not detected"
+        }
+      ],
+      "sourceExcerpts": {
+        "packageJson": null,
+        "readmeExcerpt": "# Hapa Telemetry Node\n\nHapa Telemetry Node is the local-first observability, discovery, and Overwatch bridge service for the Hapa.ai node ecosystem.\n\nVerified from this repository: it is a Python/FastAPI service with a small HTML dashboard, SQLite-backed node/telemetry state, a Click CLI, self-test harness, and pytest coverage for the Overwatch API surface. Its default local URL is `http://127.0.0.1:8730`.\n\nInferred ecosystem role: this node is the \"lighthouse\" or shared situational-awareness layer for Hapa nodes. It helps humans and agents see which local services exist, how to reach them, what they claim they can do, and where operational documentation lives.\n\n## Hapa context\n\n- Global wiki node page: `${HAPA_SYSTEM_ROOT}/canon/wiki/hapa-worldbuilding-wiki/SOURCE/Nodes/Existing/hapa-telemetry-node.md`\n- Overwatch protocol reference: `${HAPA_SYSTEM_ROOT}[REDACTED_LONG_SECRET]_PROTOCOL.md`\n- Overwatch root used by default: `${HAPA_SYSTEM_ROOT}/ops/overwatch/overwatch/SOURCE`\n- Project path: `${HAPA_NODE_ROOT}`\n\nConnection opportunity: telemetry turns scattered local services into a shared map. That map increases trust because agents and humans can point at the same node list, health state, capability claims, and runbooks instead of relying on memory or folklore.\n\nPain signal addressed: without a telemetry hub, every integration repeats discovery, authentication, and \"what is running?\" questions. This node is the scaffold that converts that friction into queryable shared context.\n\n## What it does\n\nVerified capabilities in `hapa_telemetry_node/app.py`, `collector.py`, `discovery.py`, `registry.py`, and `overwatch_bridge.py`:\n\n- Serves a dashboard at `/`.\n- Exposes a public health check at `/health`.\n- Requires bearer [REDACTED] for most `/v1/*` endpoints.\n- Registers itself as `telemetry-node` on startup.\n- Discovers nodes using mDNS, port scanning, registry/manual registration paths.\n- Polls known nodes for `/health`, `/v1/capabilities` or `/ca",
+        "agentsExcerpt": "# AGENTS.md — Hapa Telemetry Node\n\n## Node identity\n\nHapa Telemetry Node is the local-first observability, discovery, registry, launcher, Overwatch bridge, and Janus snapshot bridge service for the Hapa.ai node ecosystem.\n\nDefault local service URL: `http://127.0.0.1:8730`.\n\n## Protocol standard\n\nKeep API, CLI, UI, tests, and docs in parity for every operator-facing capability.\n\nFor a new or changed capability, update these surfaces together unless an exception is explicitly documented:\n\n- API: FastAPI route in `hapa_telemetry_node/app.py`.\n- CLI: Click command in `hapa_telemetry_node/cli.py` and Makefile target when useful.\n- UI: dashboard surface in `web/index.html` when operator-facing.\n- Tests: app/contract tests under `tests/`.\n- Docs: `README.md` and `docs/FEATURE_PARITY.md`.\n\n## Current Janus bridge contract\n\nTelemetry can push node snapshots into Janus World Node as context, not canonical truth.\n\nSurfaces:\n\n- API: `POST /v1/bridges/janus/push`.\n- CLI: `python -m hapa_telemetry_node janus-push --janus-url http://127.0.0.1:8741 --janus-token [REDACTED]\n- Make: `HAPA_JANUS_WORLD_NODE_TOKEN=[REDACTED] make janus-push`.\n- UI: dashboard `Janus Snapshot Bridge` panel.\n- Background loop: opt-in only with `HAPA_TELEMETRY_JANUS_BRIDGE_ENABLED=1`.\n\nRequired auth:\n\n- Telemetry bearer [REDACTED] for the Telemetry API/CLI call.\n- Janus bearer [REDACTED] for the receiving Janus node.\n\nDo not persist Janus bearer [REDACTED] in the browser. Localhost dashboard persistence may remember only non-secret values like the Janus base URL.\n\n## Verification commands\n\nUse these before claiming protocol parity:\n\n```bash\n.venv/bin/python -m pytest -q tests\n.venv/bin/python -m py_compile hapa_telemetry_node/app.py hapa_telemetry_node/cli.py hapa_telemetry_node/janus_bridge.py tests/test_janus_bridge.py\n.venv/bin/python -m hapa_telemetry_node janus-push --help\n```\n\nFor live bridge verification, run Janus and Telemetry locally with test tokens, invoke `janus-push`, and verify Janus state contains `node_snapshots.te"
+      },
+      "commandResult": {
+        "command": "python3 -m py_compile hapa_telemetry_node/app.py",
+        "cwd": "/Users/calderwong/Desktop/hapa-telemetry-node",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 40,
+        "stdoutTail": "",
+        "stderrTail": "",
+        "outputHash": "6ec8c2b32e040388a7af59ab51b8004b88e0b5fd7963a52c373ce3476afa949b",
+        "passed": true
+      },
+      "roomProofRows": [
+        {
+          "roomName": "Crew Registry",
+          "panel": "Crew Registry Crew Dispatch Panel",
+          "socket": "crew-registry-hapa-telemetry-node-card-socket",
+          "duty": "dispatch crew: Crew Registry",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Dispatch Bay",
+          "panel": "Dispatch Bay Crew Dispatch Panel",
+          "socket": "dispatch-bay-hapa-telemetry-node-card-socket",
+          "duty": "dispatch crew: Dispatch Bay",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Protocol Console",
+          "panel": "Protocol Console Crew Dispatch Panel",
+          "socket": "protocol-console-hapa-telemetry-node-card-socket",
+          "duty": "dispatch crew: Protocol Console",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Recruitment",
+          "panel": "Recruitment Crew Dispatch Panel",
+          "socket": "recruitment-hapa-telemetry-node-card-socket",
+          "duty": "dispatch crew: Recruitment",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        }
+      ],
+      "proofState": "source_command_observed_not_equivalent",
+      "remainingGates": [
+        "map command output to each generated room behavior",
+        "capture browser room/panel/socket proof",
+        "compare generated ship behavior against source behavior",
+        "record human or verifier review before source behavior equivalence promotion"
+      ],
+      "noGoClaims": [
+        "Do not claim source behavior equivalence until read-only source checks are run and attached.",
+        "Do not claim Unity behavior parity from this source-equivalence pack alone.",
+        "Do not claim physical phone acceptance from this source-equivalence pack.",
+        "Do not claim full parity until source, Unity, browser, workboard, telemetry, and phone gates are all proven."
+      ]
+    },
+    {
+      "nodeId": "hapa-avatar-node",
+      "displayName": "hapa-avatar-node",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-avatar-node",
+      "parityTier": "browser_walkable_pilot",
+      "proofLane": "browser_pilot_source_requirements",
+      "releaseLane": "operator_demo_browser_pilot",
+      "shipClass": "Media Foundry Carrier",
+      "selectedReason": "Python syntax check validates the detected app entrypoint for the avatar orchestration service.",
+      "behaviorHypothesis": {
+        "nodeRole": "Avatar/phamiliar generator",
+        "nodeMeaning": "Character/avatar variants, poses, metadata, and forge/export bridge.",
+        "packageName": null,
+        "packageScripts": [],
+        "shipClass": "Media Foundry Carrier",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "readOnlyChecks": [
+        {
+          "id": "source-doc-contract",
+          "type": "source_inspection",
+          "command": "inspect README/AGENTS/manifest without mutation",
+          "expectedEvidence": "Source purpose, supported commands, and operating boundaries are quoted or summarized with file links.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "board-projection-check",
+          "type": "board_read",
+          "command": "read Overwatch/Quest Keeper projection for this node",
+          "expectedEvidence": "Ship workboard counts match append-only board projection.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-room-route-check",
+          "type": "browser_read",
+          "command": "open browser interior for hapa-avatar-node and verify room/panel/socket labels",
+          "expectedEvidence": "Browser route shows the expected ship rooms and source-behavior panel labels.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "telemetry-refresh-check",
+          "type": "telemetry_read",
+          "command": "run/read safe telemetry snapshot",
+          "expectedEvidence": "Telemetry panel reports repo/runtime signal from the same source path.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-truth-boundary-check",
+          "type": "contract_read",
+          "command": "compare hapa-avatar-node generated ship state against current parity contract",
+          "expectedEvidence": "Parity tier remains browser_walkable_pilot; no source/full parity claim is made by generated representation alone.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "source-entrypoint-gap",
+          "type": "gap",
+          "command": "define a read-only source behavior check before equivalence can be claimed",
+          "expectedEvidence": "A source-specific command/API/CLI/doc check is selected and added to the adapter.",
+          "mutationAllowed": false
+        }
+      ],
+      "sourceAnchors": [
+        {
+          "id": "source-root",
+          "kind": "source_path",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-avatar-node",
+          "summary": "/Users/calderwong/Desktop/hapa-avatar-node"
+        },
+        {
+          "id": "readme",
+          "kind": "documentation",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-avatar-node/README.md",
+          "summary": "Hapa Avatar Node"
+        },
+        {
+          "id": "agents",
+          "kind": "agent_protocol",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-avatar-node/AGENTS.md",
+          "summary": "Hapa Avatar Node Agent Guide"
+        },
+        {
+          "id": "package-scripts",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "package scripts not detected"
+        },
+        {
+          "id": "python-entrypoint",
+          "kind": "runtime_commands",
+          "status": "observed_source",
+          "href": "/Users/calderwong/Desktop/hapa-avatar-node/hapa_avatar_node/app.py",
+          "summary": "app.py"
+        },
+        {
+          "id": "source-tree",
+          "kind": "source_surface",
+          "status": "missing",
+          "href": null,
+          "summary": "src directory not detected"
+        },
+        {
+          "id": "manifest",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "manifest not detected"
+        },
+        {
+          "id": "metadata",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "metadata manifest not detected"
+        },
+        {
+          "id": "channels",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "channel definition not detected"
+        },
+        {
+          "id": "config",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "config source not detected"
+        }
+      ],
+      "sourceExcerpts": {
+        "packageJson": null,
+        "readmeExcerpt": "# Hapa Avatar Node\n\nHapa Avatar Node is a local-first Python/FastAPI service for expanding a single avatar seed into a Hapa avatar/phamiliar lineage: a base image, visual variants, pose derivatives, lineage metadata, and index-card bundle data.\n\nTruth status: this README separates verified repository facts from inferred ecosystem role. The code was inspected on 2026-05-21. Runtime health was not claimed until a smoke command is run in the local environment.\n\n## Verified repository facts\n\n- Language/runtime: Python package under `hapa_avatar_node/`.\n- Web/API framework: FastAPI plus Uvicorn (`requirements.txt`).\n- Default bind address: `127.0.0.1` via `HAPA_AVATAR_NODE_HOST`.\n- Default port in code: `8732` via `HAPA_AVATAR_NODE_PORT`.\n- Default upstream Z-Image/media endpoint: `http://127.0.0.1:8726`.\n- Local auth: bearer [REDACTED] generated or read from `.node_token`; `/health` is public, capability and `/v1/*` endpoints require bearer [REDACTED]\n- Runtime marker: `artifacts/runtime/hapa_avatar_node_runtime.json` is written when the FastAPI lifespan starts.\n- Output root: `media/avatars/<avatar_name>/`.\n- Primary generated artifacts: image files, `lineage.json`, and `index.card.yaml`.\n- Cheap verification command: `python -m compileall hapa_avatar_node`.\n- Self-test command exists, but full generation requires an upstream media/Z-Image token [REDACTED] reachable upstream service.\n\n## Inferred Hapa ecosystem role\n\nInside the Hapa node ecosystem, this repo is the Avatar / Phamiliar embodiment node. It sits between the media-generation layer and the Hapa card/identity layers:\n\n- accepts avatar seed data and prompt intent;\n- delegates image generation to the upstream Hapa Media/Z-Image node;\n- records lineage/provenance for generated avatar assets;\n- emits card-compatible metadata for downstream library, registry, forge, or wiki surfaces.\n\nRelated wiki anchors:\n\n- `../Hapa_Worldbuilding_Wiki/Nodes/Existing/hapa-avatar-node.md`\n- `../Hapa_Worldbuilding_Wiki/Nodes/Proposed/Media-Generati",
+        "agentsExcerpt": "# Hapa Avatar Node Agent Guide\n\n## Node Role\n\n`hapa-avatar-node` is the local Avatar / Phamiliar lineage node. It expands avatar seed prompts or images into generated avatar variants, pose derivatives, lineage metadata, and card-compatible export records.\n\n## Source Of Truth\n\n- `README.md` defines the verified API, CLI, upstream media dependency, output layout, and security notes.\n- `hapa_avatar_node/` owns the FastAPI service, CLI, config, auth, jobs, upstream client, lineage, and export behavior.\n- Local protocol docs such as `avatar_lineage_node_surface_spec.md`, `zimage_lineage_pipeline.md`, and `hapa_card_prompting_protocol.md` preserve design intent.\n- `SECURITY.md` defines publication secret checks.\n\n## Safe Edit Boundaries\n\n- Keep the service loopback-first and bearer-token [REDACTED] for capability and generation routes.\n- Do not commit `.node_token`, upstream media tokens, generated avatar media, runtime JSON, self-test artifacts, or private seed images.\n- Preserve lineage metadata and prompt provenance when moving generated assets to the vault.\n- Keep upstream media-node failures explicit; do not silently mark generation as successful when the upstream call failed.\n- Treat `media/avatars/` as runtime/vault content unless a sanitized tiny fixture is intentionally added.\n\n## Hapa Connectivity\n\n- Reads avatar names, seed prompts/images, generation parameters, and upstream media-node responses.\n- Produces base images, variants, pose images, `lineage.json`, and card bundle metadata.\n- Related nodes: `hapa-mlx-station`, `hapa-agent-registry-node`, `hapa-anvil-node`, `hapa-lance-node`, Hapa wiki, and Hapa avatar/Phamiliar docs.\n- Generated media belongs in `hapa-vault` or Hypercore transfer batches with manifest pointers retained in source docs.\n\n## Verification\n\n```bash\npython -m compileall hapa_avatar_node\npython -m hapa_avatar_node self-test\n```\n\nThe cheap compile check is safe. Full generation self-test requires a reachable upstream media node and token.\n"
+      },
+      "commandResult": {
+        "command": "python3 -m py_compile hapa_avatar_node/app.py",
+        "cwd": "/Users/calderwong/Desktop/hapa-avatar-node",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 36,
+        "stdoutTail": "",
+        "stderrTail": "",
+        "outputHash": "6ec8c2b32e040388a7af59ab51b8004b88e0b5fd7963a52c373ce3476afa949b",
+        "passed": true
+      },
+      "roomProofRows": [
+        {
+          "roomName": "Render Deck",
+          "panel": "Render Deck Media Production Carrier Panel",
+          "socket": "render-deck-hapa-avatar-node-card-socket",
+          "duty": "stage media: Render Deck",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Avatar Bay",
+          "panel": "Avatar Bay Media Production Carrier Panel",
+          "socket": "avatar-bay-hapa-avatar-node-card-socket",
+          "duty": "stage media: Avatar Bay",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Review Theater",
+          "panel": "Review Theater Media Production Carrier Panel",
+          "socket": "review-theater-hapa-avatar-node-card-socket",
+          "duty": "stage media: Review Theater",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Cargo Bay",
+          "panel": "Cargo Bay Media Production Carrier Panel",
+          "socket": "cargo-bay-hapa-avatar-node-card-socket",
+          "duty": "stage media: Cargo Bay",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        }
+      ],
+      "proofState": "source_command_observed_not_equivalent",
+      "remainingGates": [
+        "map command output to each generated room behavior",
+        "capture browser room/panel/socket proof",
+        "compare generated ship behavior against source behavior",
+        "record human or verifier review before source behavior equivalence promotion"
+      ],
+      "noGoClaims": [
+        "Do not claim source behavior equivalence until read-only source checks are run and attached.",
+        "Do not claim Unity behavior parity from this source-equivalence pack alone.",
+        "Do not claim physical phone acceptance from this source-equivalence pack.",
+        "Do not claim full parity until source, Unity, browser, workboard, telemetry, and phone gates are all proven."
+      ]
+    },
+    {
+      "nodeId": "hapa-llada-node",
+      "displayName": "hapa-llada-node",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-llada-node",
+      "parityTier": "browser_walkable_pilot",
+      "proofLane": "browser_pilot_source_requirements",
+      "releaseLane": "operator_demo_browser_pilot",
+      "shipClass": "Media Foundry Carrier",
+      "selectedReason": "Python syntax check validates the detected LLADA server entrypoint.",
+      "behaviorHypothesis": {
+        "nodeRole": "Local LLM node",
+        "nodeMeaning": "Sovereign completions endpoint and UI for LLaDA/MLX experiments.",
+        "packageName": null,
+        "packageScripts": [],
+        "shipClass": "Media Foundry Carrier",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "readOnlyChecks": [
+        {
+          "id": "source-doc-contract",
+          "type": "source_inspection",
+          "command": "inspect README/AGENTS/manifest without mutation",
+          "expectedEvidence": "Source purpose, supported commands, and operating boundaries are quoted or summarized with file links.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "board-projection-check",
+          "type": "board_read",
+          "command": "read Overwatch/Quest Keeper projection for this node",
+          "expectedEvidence": "Ship workboard counts match append-only board projection.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-room-route-check",
+          "type": "browser_read",
+          "command": "open browser interior for hapa-llada-node and verify room/panel/socket labels",
+          "expectedEvidence": "Browser route shows the expected ship rooms and source-behavior panel labels.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "telemetry-refresh-check",
+          "type": "telemetry_read",
+          "command": "run/read safe telemetry snapshot",
+          "expectedEvidence": "Telemetry panel reports repo/runtime signal from the same source path.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-truth-boundary-check",
+          "type": "contract_read",
+          "command": "compare hapa-llada-node generated ship state against current parity contract",
+          "expectedEvidence": "Parity tier remains browser_walkable_pilot; no source/full parity claim is made by generated representation alone.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "source-entrypoint-gap",
+          "type": "gap",
+          "command": "define a read-only source behavior check before equivalence can be claimed",
+          "expectedEvidence": "A source-specific command/API/CLI/doc check is selected and added to the adapter.",
+          "mutationAllowed": false
+        }
+      ],
+      "sourceAnchors": [
+        {
+          "id": "source-root",
+          "kind": "source_path",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-llada-node",
+          "summary": "/Users/calderwong/Desktop/hapa-llada-node"
+        },
+        {
+          "id": "readme",
+          "kind": "documentation",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-llada-node/README.md",
+          "summary": "Hapa LLaDA Node"
+        },
+        {
+          "id": "agents",
+          "kind": "agent_protocol",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-llada-node/AGENTS.md",
+          "summary": "Hapa LLaDA Node Agent Guide"
+        },
+        {
+          "id": "package-scripts",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "package scripts not detected"
+        },
+        {
+          "id": "python-entrypoint",
+          "kind": "runtime_commands",
+          "status": "observed_source",
+          "href": "/Users/calderwong/Desktop/hapa-llada-node/src/server.py",
+          "summary": "server.py"
+        },
+        {
+          "id": "source-tree",
+          "kind": "source_surface",
+          "status": "observed_source",
+          "href": "/Users/calderwong/Desktop/hapa-llada-node/src",
+          "summary": "src directory detected"
+        },
+        {
+          "id": "manifest",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "manifest not detected"
+        },
+        {
+          "id": "metadata",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "metadata manifest not detected"
+        },
+        {
+          "id": "channels",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "channel definition not detected"
+        },
+        {
+          "id": "config",
+          "kind": "runtime_commands",
+          "status": "observed_source",
+          "href": "/Users/calderwong/Desktop/hapa-llada-node/models/LLaDA2.0-mini-4bit/config.json",
+          "summary": "config.json"
+        }
+      ],
+      "sourceExcerpts": {
+        "packageJson": null,
+        "readmeExcerpt": "# Hapa LLaDA Node\n\nLocal-first LLaDA 2.0 inference service for the Hapa node ecosystem.\n\n## Verified role\n\nHapa LLaDA Node is a Python/FastAPI node that wraps a local Apple Silicon MLX implementation of LLaDA 2.0 and exposes it through:\n\n- a browser UI served from `static/`\n- unauthenticated health and UI generation endpoints\n- bearer-token [REDACTED] node/API endpoints\n- a local CLI entrypoint: `./hapa-llada-node`\n\nThis repository is intended to act as Hapa's sovereign/local inference surface for LLaDA-class diffusion language models. That ecosystem role is verified from repository code and docs, not from a live runtime guarantee in this commit.\n\n## Inferred Hapa role\n\nWithin Hapa, this node should be treated as a Local Compute / Inference node: a capability provider that other Hapa tools, Phamiliars, Overwatch processes, or UI surfaces can call when they need local text generation without sending prompts to a hosted model provider.\n\nRelated global wiki note:\n\n- `../Hapa_Worldbuilding_Wiki/Nodes/Existing/hapa-llada-node.md`\n- Obsidian link: `[[Nodes/Existing/hapa-llada-node|hapa-llada-node]]`\n\n## What it runs\n\nDefault model:\n\n- `MODEL_PATH=mlx-community/LLaDA2.0-mini-4bit`\n\nKey implementation files:\n\n- `src/server.py` — FastAPI app, static UI, health, capabilities, completions, screenshot endpoint\n- `src/engine.py` — MLX/Hugging Face snapshot loading and LLaDA diffusion generation loop\n- `src/llada_mlx.py` — local MLX model architecture implementation\n- `src/cli.py` — lifecycle, status, config, health, capabilities, completion, screenshot, and self-test commands\n- `src/node_common.py` — runtime and token [REDACTED] helpers\n- `src/auth.py` — bearer/query-token [REDACTED] helper\n- `scripts/test_api.py` — simple HTTP API test client\n\n## Installation\n\nRecommended local setup:\n\n```bash\npython3 -m venv .venv\nsource .venv/bin/activate\npip install -r requirements.txt\n```\n\nApple Silicon with MLX support is expected. The model snapshot is downloaded under `models/` on first load if i",
+        "agentsExcerpt": "# Hapa LLaDA Node Agent Guide\n\n## Node Role\n\n`hapa-llada-node` is Hapa's local LLaDA/MLX inference surface. It provides a browser UI, CLI, and FastAPI endpoints for local text generation while keeping model-backed execution under operator control.\n\n## Source Of Truth\n\n- `README.md` defines verified runtime behavior, auth, model paths, API, and cheap checks.\n- `src/server.py` owns the FastAPI app and static UI routes.\n- `src/engine.py` and `src/llada_mlx.py` own model loading and generation behavior.\n- `src/cli.py` owns lifecycle, health, capabilities, completions, screenshots, and self-test commands.\n- `scripts/` contains supporting API test clients.\n- `SECURITY.md` defines publication secret checks.\n\n## Safe Edit Boundaries\n\n- Keep the default host local and treat `/generate` as unsafe for public exposure because it is unauthenticated for the UI.\n- Do not commit `.env`, `.node_token`, downloaded model snapshots, runtime files, screenshots with private prompts, generated prompt logs, or model caches.\n- Do not trigger model downloads or long-running inference during doc-only work.\n- Preserve token [REDACTED] in config/status output.\n- Keep hosted-provider assumptions out of this repo; it is a local inference node.\n\n## Hapa Connectivity\n\n- Reads prompt text, model config, local MLX/Hugging Face model files, and bearer [REDACTED]\n- Produces completion responses, screenshots, capability data, and runtime metadata.\n- Related nodes: `hapa-chat-app`, `hapa_second_brain`, `hapa-lance-node`, `hapa-telemetry-node`, Hapa wiki, and Overwatch operations.\n- Model files and generated outputs belong in `hapa-vault` or local model caches, not Git.\n\n## Verification\n\n```bash\npython3 -m compileall src scripts\n./hapa-llada-node config\n```\n\nRun full smoke/self-test only when Apple Silicon MLX support, model availability, RAM, and download time are acceptable.\n"
+      },
+      "commandResult": {
+        "command": "python3 -m py_compile src/server.py",
+        "cwd": "/Users/calderwong/Desktop/hapa-llada-node",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 34,
+        "stdoutTail": "",
+        "stderrTail": "",
+        "outputHash": "6ec8c2b32e040388a7af59ab51b8004b88e0b5fd7963a52c373ce3476afa949b",
+        "passed": true
+      },
+      "roomProofRows": [
+        {
+          "roomName": "Render Deck",
+          "panel": "Render Deck Media Production Carrier Panel",
+          "socket": "render-deck-hapa-llada-node-card-socket",
+          "duty": "stage media: Render Deck",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Avatar Bay",
+          "panel": "Avatar Bay Media Production Carrier Panel",
+          "socket": "avatar-bay-hapa-llada-node-card-socket",
+          "duty": "stage media: Avatar Bay",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Review Theater",
+          "panel": "Review Theater Media Production Carrier Panel",
+          "socket": "review-theater-hapa-llada-node-card-socket",
+          "duty": "stage media: Review Theater",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Cargo Bay",
+          "panel": "Cargo Bay Media Production Carrier Panel",
+          "socket": "cargo-bay-hapa-llada-node-card-socket",
+          "duty": "stage media: Cargo Bay",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        }
+      ],
+      "proofState": "source_command_observed_not_equivalent",
+      "remainingGates": [
+        "map command output to each generated room behavior",
+        "capture browser room/panel/socket proof",
+        "compare generated ship behavior against source behavior",
+        "record human or verifier review before source behavior equivalence promotion"
+      ],
+      "noGoClaims": [
+        "Do not claim source behavior equivalence until read-only source checks are run and attached.",
+        "Do not claim Unity behavior parity from this source-equivalence pack alone.",
+        "Do not claim physical phone acceptance from this source-equivalence pack.",
+        "Do not claim full parity until source, Unity, browser, workboard, telemetry, and phone gates are all proven."
+      ]
+    },
+    {
+      "nodeId": "hapa-lore-node",
+      "displayName": "hapa-lore-node",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-lore-node",
+      "parityTier": "browser_walkable_pilot",
+      "proofLane": "browser_pilot_source_requirements",
+      "releaseLane": "operator_demo_browser_pilot",
+      "shipClass": "Lore Archive Ark",
+      "selectedReason": "Python syntax check validates the detected lore engine app entrypoint.",
+      "behaviorHypothesis": {
+        "nodeRole": "Chronicle/search",
+        "nodeMeaning": "Daily progress, wisdom, and lore/operator history with searchable storage.",
+        "packageName": null,
+        "packageScripts": [],
+        "shipClass": "Lore Archive Ark",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "readOnlyChecks": [
+        {
+          "id": "source-doc-contract",
+          "type": "source_inspection",
+          "command": "inspect README/AGENTS/manifest without mutation",
+          "expectedEvidence": "Source purpose, supported commands, and operating boundaries are quoted or summarized with file links.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "board-projection-check",
+          "type": "board_read",
+          "command": "read Overwatch/Quest Keeper projection for this node",
+          "expectedEvidence": "Ship workboard counts match append-only board projection.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-room-route-check",
+          "type": "browser_read",
+          "command": "open browser interior for hapa-lore-node and verify room/panel/socket labels",
+          "expectedEvidence": "Browser route shows the expected ship rooms and source-behavior panel labels.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "telemetry-refresh-check",
+          "type": "telemetry_read",
+          "command": "run/read safe telemetry snapshot",
+          "expectedEvidence": "Telemetry panel reports repo/runtime signal from the same source path.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-truth-boundary-check",
+          "type": "contract_read",
+          "command": "compare hapa-lore-node generated ship state against current parity contract",
+          "expectedEvidence": "Parity tier remains browser_walkable_pilot; no source/full parity claim is made by generated representation alone.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "source-entrypoint-gap",
+          "type": "gap",
+          "command": "define a read-only source behavior check before equivalence can be claimed",
+          "expectedEvidence": "A source-specific command/API/CLI/doc check is selected and added to the adapter.",
+          "mutationAllowed": false
+        }
+      ],
+      "sourceAnchors": [
+        {
+          "id": "source-root",
+          "kind": "source_path",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-lore-node",
+          "summary": "/Users/calderwong/Desktop/hapa-lore-node"
+        },
+        {
+          "id": "readme",
+          "kind": "documentation",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-lore-node/README.md",
+          "summary": "Hapa Lore Node"
+        },
+        {
+          "id": "agents",
+          "kind": "agent_protocol",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-lore-node/AGENTS.md",
+          "summary": "Hapa Lore Node Agent Guide"
+        },
+        {
+          "id": "package-scripts",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "package scripts not detected"
+        },
+        {
+          "id": "python-entrypoint",
+          "kind": "runtime_commands",
+          "status": "observed_source",
+          "href": "/Users/calderwong/Desktop/hapa-lore-node/hapa_lore_node/app.py",
+          "summary": "app.py"
+        },
+        {
+          "id": "source-tree",
+          "kind": "source_surface",
+          "status": "missing",
+          "href": null,
+          "summary": "src directory not detected"
+        },
+        {
+          "id": "manifest",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "manifest not detected"
+        },
+        {
+          "id": "metadata",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "metadata manifest not detected"
+        },
+        {
+          "id": "channels",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "channel definition not detected"
+        },
+        {
+          "id": "config",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "config source not detected"
+        }
+      ],
+      "sourceExcerpts": {
+        "packageJson": null,
+        "readmeExcerpt": "# Hapa Lore Node\n\nHapa Lore Node is a local-first lore, canon, and memory service for the Hapa.ai ecosystem. It stores human-readable Markdown lore files and mirrors them into a SQLite-backed FastAPI API for search, retrieval, and new lore capture.\n\nThis repository is part of the local Hapa node workspace at `${HAPA_WORKSPACE_ROOT:-~/Desktop}/hapa-lore-node`. The global wiki page for this node is `[[Nodes/Existing/hapa-lore-node]]` in `${HAPA_WORKSPACE_ROOT:-~/Desktop}/Hapa_Worldbuilding_Wiki`.\n\n## Verified repository facts\n\nVerified by source inspection on 2026-05-21:\n\n- Runtime: Python FastAPI service in `hapa_lore_node/app.py`.\n- CLI: HTTP client in `hapa_lore_node/cli.py`.\n- Web UI: static HTML/JS at `web/index.html`, served by `GET /` when present.\n- Data inputs: Markdown lore under `data/lore/daily/*.md` and `data/lore/entries/*.md` with YAML frontmatter.\n- Data outputs: new lore entries are written back to Markdown under `data/lore/daily/` or `data/lore/entries/` and saved in SQLite.\n- Database path default: `./data/lore/lore.db`.\n- Default bind: `127.0.0.1:8734`.\n- Auth: bearer [REDACTED] for `/v1/*` endpoints. Token [REDACTED] is `HAPA_LORE_NODE_TOKEN`, then `.node_token`, then generated `.node_token` with mode `600`.\n- Public endpoints: `GET /`, `GET /health`.\n- Authenticated endpoints: `GET /v1/capabilities`, `POST /v1/lore`, `GET /v1/lore/search`, `GET /v1/lore/{entry_id}`.\n- Dependencies listed in `requirements.txt`: FastAPI, Uvicorn, Pydantic, pydantic-settings, PyYAML, httpx, and python-multipart. SQLite support comes from Python's standard library.\n\n## Inferred Hapa role\n\nHapa Lore Node is the Bardic Record: the node that turns Hapa's development history, agent reflections, pilot quotes, canon decisions, and wisdom nuggets into queryable memory. It should not be treated as the only source of truth for the wider ecosystem; it is a local service and archive that cross-links with Overwatch and the global Obsidian wiki.\n\nUse it when a change, decision, or narra",
+        "agentsExcerpt": "# Hapa Lore Node Agent Guide\n\n## Node Role\n\n`hapa-lore-node` is the local Bardic Record for Hapa lore, canon, daily progress, agent reflections, and searchable operator memory. Markdown files remain the human-readable archive; SQLite is the local query projection.\n\n## Source Of Truth\n\n- `README.md` defines the node role, API, CLI, storage, and verification commands.\n- `hapa_lore_node/` owns the FastAPI service, CLI, auth, config, database, models, and self-test.\n- `data/lore/daily/` and `data/lore/entries/` hold Markdown lore records.\n- `web/index.html` is the browser Lore Forge UI.\n- `SECURITY.md` defines publication secret checks.\n\n## Safe Edit Boundaries\n\n- Keep the service loopback-first and bearer-token [REDACTED] for `/v1/*`.\n- Do not commit `.node_token`, `.env`, generated SQLite databases, WAL/SHM sidecars, private lore drafts, or accidental local logs.\n- Preserve YAML frontmatter, entry IDs, timestamps, authors, tags, and source links in lore Markdown.\n- The live self-test creates a lore entry; run it only when that side effect is intended.\n- Significant canon-affecting edits should link back to the Hapa wiki and/or Overwatch evidence.\n\n## Hapa Connectivity\n\n- Reads Markdown lore records, API writes, tags, and search queries.\n- Produces Markdown entries, SQLite/FTS projections, timeline/search responses, and lore provenance.\n- Related nodes: Hapa wiki, `hapa_second_brain`, `hapa-anvil-node`, `hapa-lance-node`, `hapa-quest-keeper`, and Overwatch operations.\n- Canon source belongs in curated Markdown and wiki references; runtime DB projections belong in local data or vault snapshots.\n\n## Verification\n\n```bash\npython -m compileall hapa_lore_node\npython -m hapa_lore_node.cli --help\n```\n\nRun `python -m hapa_lore_node.self_test` only when creating a real test lore entry is acceptable.\n"
+      },
+      "commandResult": {
+        "command": "python3 -m py_compile hapa_lore_node/app.py",
+        "cwd": "/Users/calderwong/Desktop/hapa-lore-node",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 34,
+        "stdoutTail": "",
+        "stderrTail": "",
+        "outputHash": "6ec8c2b32e040388a7af59ab51b8004b88e0b5fd7963a52c373ce3476afa949b",
+        "passed": true
+      },
+      "roomProofRows": [
+        {
+          "roomName": "Archive",
+          "panel": "Archive Canon And Memory Archive Panel",
+          "socket": "archive-hapa-lore-node-card-socket",
+          "duty": "archive context: Archive",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Index Hall",
+          "panel": "Index Hall Canon And Memory Archive Panel",
+          "socket": "index-hall-hapa-lore-node-card-socket",
+          "duty": "archive context: Index Hall",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Lore Bridge",
+          "panel": "Lore Bridge Canon And Memory Archive Panel",
+          "socket": "lore-bridge-hapa-lore-node-card-socket",
+          "duty": "archive context: Lore Bridge",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Review Alcove",
+          "panel": "Review Alcove Canon And Memory Archive Panel",
+          "socket": "review-alcove-hapa-lore-node-card-socket",
+          "duty": "archive context: Review Alcove",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        }
+      ],
+      "proofState": "source_command_observed_not_equivalent",
+      "remainingGates": [
+        "map command output to each generated room behavior",
+        "capture browser room/panel/socket proof",
+        "compare generated ship behavior against source behavior",
+        "record human or verifier review before source behavior equivalence promotion"
+      ],
+      "noGoClaims": [
+        "Do not claim source behavior equivalence until read-only source checks are run and attached.",
+        "Do not claim Unity behavior parity from this source-equivalence pack alone.",
+        "Do not claim physical phone acceptance from this source-equivalence pack.",
+        "Do not claim full parity until source, Unity, browser, workboard, telemetry, and phone gates are all proven."
+      ]
+    }
+  ],
+  "safety": {
+    "readOnlyCommandsOnly": true,
+    "credentialAccessRequired": false,
+    "authorizationHeadersSent": 0,
+    "liveServiceCalls": false,
+    "datasetWrites": false,
+    "repoMutation": false,
+    "serviceStart": false,
+    "prefabWrites": false,
+    "persistentSceneWrites": false,
+    "sourceBehaviorEquivalenceClaimed": false,
+    "physicalPhoneAcceptanceClaimed": false,
+    "fullParityClaimed": false,
+    "rawSecretsStored": false
+  }
+}

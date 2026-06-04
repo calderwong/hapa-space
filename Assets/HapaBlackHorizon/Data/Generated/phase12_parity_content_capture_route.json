@@ -1,0 +1,167 @@
+{
+  "schemaVersion": "0.1.0",
+  "generatedAt": "2026-06-03T23:25:11.046Z",
+  "truthStatus": "generated_parity_content_capture_route",
+  "phase": "Phase 12 / Parity Content Capture Route",
+  "taskId": "phase12-parity-content-capture-route",
+  "source": {
+    "parity": "phase12_all_node_ship_functionality_parity.json",
+    "sourceAdapter": "phase12_source_behavior_adapter_audit.json",
+    "phonePack": "phase12_phone_per_node_acceptance_pack.json",
+    "buildout": "phase11_node_buildout_profiles.json",
+    "sourceHashes": {
+      "parity": "e1fddacd8adb24c08166a6c8de61370a475eed40371d89a04c5718cb33cfeeb5",
+      "sourceAdapter": "3b446529acfa6559f8cf2586ba1c77524ba450b525798755c42f8d5f28ca23ab",
+      "phonePack": "30ddf039989dd74481619a3f74abcbf54acb9d586c96e60b89981d968690103a",
+      "buildout": "dc02e77385e7cb70181edc1861af1c1c65fc9e61bb3fb83ca5371b32ec0c4a51"
+    }
+  },
+  "summary": {
+    "beatCount": 5,
+    "runtimeSeedBeats": 1,
+    "browserPilotBeats": 1,
+    "prototypeSpecBeats": 1,
+    "supportingArtifactCount": 2,
+    "nodeCount": 52,
+    "runtimeShipCount": 49,
+    "prototypeShipCount": 3,
+    "fullParityVerifiedCount": 0,
+    "sourceBehaviorEquivalenceVerifiedCount": 0,
+    "physicalPhoneAcceptedCount": 0,
+    "buildoutProfiles": 52,
+    "contractHash": "1e1d203ee613cdd905ff79ca1b07c0f105115f49dafdaec3569d8310ede527b6"
+  },
+  "beats": [
+    {
+      "id": "runtime-seed-interior",
+      "title": "Unity Runtime Seed Ship",
+      "nodeId": "hapa-mlx-station",
+      "mode": "interior",
+      "url": "http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-mlx-station&atlasFilter=interiors&v=phase12-capture-runtime-seed",
+      "narration": "Show a current runtime seed ship with walkable browser interior and Unity runtime verified status.",
+      "captureIntent": "Establish the reference seed lane before showing the pilot.",
+      "expectedState": {
+        "data-all-node-selected": "hapa-mlx-station",
+        "data-ship-parity-selected-tier": "runtime_walkable_reference_seed",
+        "data-ship-parity-selected-unity": "verified",
+        "data-ship-parity-runtime-ships": "49",
+        "data-ship-parity-prototype-ships": "3",
+        "data-ship-parity-full-verified": "0",
+        "data-interior-walkable": "true",
+        "data-prototype-interior-active": "false"
+      },
+      "noGoClaims": [
+        "Do not claim source behavior equivalence or physical phone acceptance from this beat."
+      ]
+    },
+    {
+      "id": "browser-pilot-interior",
+      "title": "First Browser Runtime Pilot",
+      "nodeId": "hapa-drama",
+      "mode": "interior",
+      "url": "http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-drama&atlasFilter=interiors&v=phase12-capture-browser-pilot",
+      "narration": "Show hapa-drama as the first non-core browser-runtime walkable pilot: buildable and walkable, but Unity acceptance pending.",
+      "captureIntent": "Show progress toward all-node parity without overclaiming.",
+      "expectedState": {
+        "data-all-node-selected": "hapa-drama",
+        "data-ship-parity-selected-tier": "browser_walkable_pilot",
+        "data-ship-parity-selected-unity": "acceptance_pending",
+        "data-ship-parity-runtime-ships": "49",
+        "data-ship-parity-prototype-ships": "3",
+        "data-ship-parity-full-verified": "0",
+        "data-all-node-selected-runtime": "true",
+        "data-all-node-selected-card-buildable": "true",
+        "data-all-node-selected-interior-truth": "walkable browser interior",
+        "data-interior-walkable": "true",
+        "data-prototype-interior-active": "false"
+      },
+      "noGoClaims": [
+        "Do not claim Unity runtime parity, source behavior parity, physical phone acceptance, or full parity for hapa-drama."
+      ]
+    },
+    {
+      "id": "prototype-spec-preview",
+      "title": "Prototype Spec Lane",
+      "nodeId": "hapa-space",
+      "mode": "interior",
+      "url": "http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-space&atlasFilter=prototype&v=phase12-capture-prototype-spec",
+      "narration": "Show a node that is represented and room-specified but still preview-only, not runtime walkable.",
+      "captureIntent": "Make the remaining prototype/spec lane visually honest.",
+      "expectedState": {
+        "data-all-node-selected": "hapa-space",
+        "data-ship-parity-selected-tier": "browser_walkable_pilot",
+        "data-ship-parity-selected-unity": "acceptance_pending",
+        "data-ship-parity-runtime-ships": "49",
+        "data-ship-parity-prototype-ships": "3",
+        "data-ship-parity-full-verified": "0",
+        "data-all-node-selected-runtime": "false",
+        "data-all-node-selected-card-buildable": "false",
+        "data-prototype-interior-active": "true"
+      },
+      "noGoClaims": [
+        "Do not claim production walkability for prototype/spec nodes."
+      ]
+    },
+    {
+      "id": "source-behavior-audit",
+      "title": "Source Behavior Adapter Audit",
+      "nodeId": "hapa-drama",
+      "mode": "focus",
+      "url": "http://127.0.0.1:5177/web-demo.html?mode=focus&node=hapa-drama&atlasFilter=discovered&v=phase12-capture-source-audit",
+      "narration": "Explain that source behavior is now mapped into adapter gates, but equivalence remains unverified.",
+      "captureIntent": "Show the next missing proof layer after runtime visuals.",
+      "expectedState": {
+        "data-all-node-selected": "hapa-drama",
+        "data-ship-parity-selected-tier": "browser_walkable_pilot",
+        "data-ship-parity-selected-unity": "acceptance_pending",
+        "data-ship-parity-runtime-ships": "49",
+        "data-ship-parity-prototype-ships": "3",
+        "data-ship-parity-full-verified": "0"
+      },
+      "supportingArtifact": "phase12_source_behavior_adapter_audit.json",
+      "supportingSummary": {
+        "sourceAdapterNodes": 52,
+        "roomAdapters": 208,
+        "sourceBehaviorEquivalenceVerified": 0
+      },
+      "noGoClaims": [
+        "Do not claim source behavior equivalence from generated adapters alone."
+      ]
+    },
+    {
+      "id": "phone-acceptance-gates",
+      "title": "Phone Acceptance Gates",
+      "nodeId": "hapa-telemetry-node",
+      "mode": "interior",
+      "url": "http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-telemetry-node&atlasFilter=interiors&v=phase12-capture-phone-gates",
+      "narration": "Show the embedded QR and phone-control gate story: local bridge proof is ready, physical phone acceptance still needs human artifacts.",
+      "captureIntent": "Make phone readiness visible without claiming real-device acceptance.",
+      "expectedState": {
+        "data-all-node-selected": "hapa-telemetry-node",
+        "data-ship-parity-selected-tier": "runtime_walkable_reference_seed",
+        "data-ship-parity-selected-unity": "verified",
+        "data-ship-parity-runtime-ships": "49",
+        "data-ship-parity-prototype-ships": "3",
+        "data-ship-parity-full-verified": "0",
+        "data-phone-pairing-pass": "phase8-embedded-phone-qr-v1"
+      },
+      "supportingArtifact": "phase12_phone_per_node_acceptance_pack.json",
+      "supportingSummary": {
+        "phoneAcceptanceNodes": 52,
+        "perNodeCommandRows": 624,
+        "agentLocalReady": 49,
+        "physicalPhoneAccepted": 0
+      },
+      "noGoClaims": [
+        "Do not claim physical phone acceptance without attached real-device artifacts."
+      ]
+    }
+  ],
+  "safety": {
+    "fullParityClaimed": false,
+    "sourceBehaviorEquivalenceClaimed": false,
+    "physicalPhoneAcceptanceClaimed": false,
+    "canonPromotionClaimed": false,
+    "generatedAssetPromotionClaimed": false
+  }
+}

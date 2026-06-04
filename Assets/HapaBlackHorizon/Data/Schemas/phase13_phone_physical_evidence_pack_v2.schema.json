@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hapa.black_horizon.phase13.phone_physical_evidence_pack_v2.v0.1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "taskId",
+    "truthStatus",
+    "summary",
+    "localBridgeProof",
+    "nodes",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "0.1.0"
+    },
+    "taskId": {
+      "const": "phase13-phone-physical-evidence-pack-v2"
+    },
+    "truthStatus": {
+      "const": "agent_local_bridge_verified_physical_phone_pending"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "localBridgeProof": {
+      "type": "object"
+    },
+    "nodes": {
+      "type": "array"
+    },
+    "safety": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

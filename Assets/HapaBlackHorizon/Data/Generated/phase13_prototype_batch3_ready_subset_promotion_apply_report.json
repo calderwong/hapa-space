@@ -1,0 +1,326 @@
+{
+  "schemaVersion": "0.1.0",
+  "generatedAt": "2026-06-03T23:00:31.910Z",
+  "taskId": "phase13-prototype-batch3-ready-subset-promotion-apply",
+  "truthStatus": "prototype_batch3_ready_subset_runtime_promotion_applied_downstream_regeneration_required",
+  "source": {
+    "behaviorSourcePack": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase13_prototype_batch3_behavior_source_anchor_pack.json",
+    "workContract": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase13_prototype_source_runtime_work_contract.json",
+    "promotionPilots": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase12_runtime_promotion_pilots.json",
+    "inputHashes": {
+      "behaviorSourcePack": "159e2f0c5b7aacbc4d764c6dc413d366e00af8b603cad090a6af250e383d95ff",
+      "workContract": "f94384af074a1d6e938a10459cbd423b4c49aa85d81511e31f1d05e96bed92e4",
+      "previousPromotionPilots": "3f7f084e51865b73bb481a573208c80689392113600ea1ea033497e34fc9075c",
+      "appliedPromotionPilots": "3a3094a5066e15e083ea82faa44cd1d871f0444e48b0436ad54a379d6875373e"
+    }
+  },
+  "summary": {
+    "previousPilotCount": 33,
+    "selectedReadyBatch3Count": 4,
+    "excludedBatch3Count": 1,
+    "behaviorReadyForPromotionReviewCount": 4,
+    "behaviorGapCount": 1,
+    "addedPilotCount": 4,
+    "alreadyPresentCount": 0,
+    "pilotCount": 37,
+    "projectedRuntimeShipCount": 47,
+    "projectedPrototypeShipCount": 5,
+    "previousPrototypeShipCount": 9,
+    "previousRuntimeOrBrowserShipCount": 43,
+    "unityRuntimeVerifiedCount": 0,
+    "sourceBehaviorEquivalenceVerifiedCount": 0,
+    "physicalPhoneAcceptedCount": 0,
+    "fullParityVerifiedCount": 0,
+    "promotionApplied": true,
+    "downstreamRegenerationRequired": true,
+    "prefabWrites": false,
+    "persistentSceneWrites": false,
+    "readyForReviewGate": true
+  },
+  "addedPilots": [
+    {
+      "nodeId": "hapa-sprite-development",
+      "displayName": "Hapa_Sprite_Development",
+      "promotionStage": "browser_runtime_walkable_pilot",
+      "promotionWave": 8,
+      "promotionBatch": "prototype_batch_3_ready_subset",
+      "promotionAppliedFrom": "phase13_prototype_batch3_behavior_source_anchor_pack.json",
+      "sourceWorkContract": "phase13_prototype_source_runtime_work_contract.json",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "rarity": "Uncommon",
+      "shipClass": "Command App Cruiser",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "sourceBehaviorEquivalenceVerified": false,
+      "physicalPhoneAccepted": false,
+      "fullParityVerified": false,
+      "canonPromoted": false,
+      "generatedAssetPromoted": false,
+      "frame": {
+        "border": "pilot-runtime-gold",
+        "glow": "walkable-cyan",
+        "buildable": true
+      },
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Behavior Anchored",
+        "Not Full Parity"
+      ],
+      "sourceAnchorProof": {
+        "proofState": "behavior_anchor_ready_for_runtime_promotion_review",
+        "sourcePath": "/Users/calderwong/Desktop/Hapa_Sprite_Development",
+        "verifiedOrObservedAnchorCount": 3,
+        "missingAnchorIds": [
+          "nested-package-scripts",
+          "python-or-tool-entrypoint"
+        ],
+        "boardStatus": "verified"
+      },
+      "evidence": [
+        "nested-documentation: 4 Markdown/README document(s) found",
+        "behavior-source-tree: Generated_Sprites, Hapa_Sprite_Viewer",
+        "asset-or-workspace-corpus: 2 top-level directorie(s), 0 media/archive file(s)",
+        "Phase 13 Prototype Batch 3 behavior-source pack marked this node ready for browser/runtime promotion review.",
+        "Phase 13 Prototype Batch 3 ready-subset apply promoted this node into browser/runtime walkable pilot state only.",
+        "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+      ],
+      "noGoClaims": [
+        "Do not claim Unity runtime verification from this Batch 3 browser promotion.",
+        "Do not claim original/reference source behavior equivalence from behavior anchors alone.",
+        "Do not claim physical phone acceptance without a real phone artifact.",
+        "Do not claim generated asset promotion or canon promotion from this apply.",
+        "Do not claim full all-node ship parity from this Batch 3 ready-subset promotion."
+      ]
+    },
+    {
+      "nodeId": "hapa-artifacts",
+      "displayName": "hapa-artifacts",
+      "promotionStage": "browser_runtime_walkable_pilot",
+      "promotionWave": 8,
+      "promotionBatch": "prototype_batch_3_ready_subset",
+      "promotionAppliedFrom": "phase13_prototype_batch3_behavior_source_anchor_pack.json",
+      "sourceWorkContract": "phase13_prototype_source_runtime_work_contract.json",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "rarity": "Uncommon",
+      "shipClass": "Utility Scout",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "sourceBehaviorEquivalenceVerified": false,
+      "physicalPhoneAccepted": false,
+      "fullParityVerified": false,
+      "canonPromoted": false,
+      "generatedAssetPromoted": false,
+      "frame": {
+        "border": "pilot-runtime-gold",
+        "glow": "walkable-cyan",
+        "buildable": true
+      },
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Behavior Anchored",
+        "Not Full Parity"
+      ],
+      "sourceAnchorProof": {
+        "proofState": "behavior_anchor_ready_for_runtime_promotion_review",
+        "sourcePath": "/Users/calderwong/Desktop/hapa-artifacts",
+        "verifiedOrObservedAnchorCount": 3,
+        "missingAnchorIds": [
+          "nested-package-scripts",
+          "python-or-tool-entrypoint"
+        ],
+        "boardStatus": "verified"
+      },
+      "evidence": [
+        "nested-documentation: 40 Markdown/README document(s) found",
+        "behavior-source-tree: Takeout, Takeout 2, codex-assets, grok-exports, hapa-narrative-refs, windsurf-exports",
+        "asset-or-workspace-corpus: 7 top-level directorie(s), 5 media/archive file(s)",
+        "Phase 13 Prototype Batch 3 behavior-source pack marked this node ready for browser/runtime promotion review.",
+        "Phase 13 Prototype Batch 3 ready-subset apply promoted this node into browser/runtime walkable pilot state only.",
+        "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+      ],
+      "noGoClaims": [
+        "Do not claim Unity runtime verification from this Batch 3 browser promotion.",
+        "Do not claim original/reference source behavior equivalence from behavior anchors alone.",
+        "Do not claim physical phone acceptance without a real phone artifact.",
+        "Do not claim generated asset promotion or canon promotion from this apply.",
+        "Do not claim full all-node ship parity from this Batch 3 ready-subset promotion."
+      ]
+    },
+    {
+      "nodeId": "hapa-cu",
+      "displayName": "hapa-cu",
+      "promotionStage": "browser_runtime_walkable_pilot",
+      "promotionWave": 8,
+      "promotionBatch": "prototype_batch_3_ready_subset",
+      "promotionAppliedFrom": "phase13_prototype_batch3_behavior_source_anchor_pack.json",
+      "sourceWorkContract": "phase13_prototype_source_runtime_work_contract.json",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "rarity": "Uncommon",
+      "shipClass": "Utility Scout",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "sourceBehaviorEquivalenceVerified": false,
+      "physicalPhoneAccepted": false,
+      "fullParityVerified": false,
+      "canonPromoted": false,
+      "generatedAssetPromoted": false,
+      "frame": {
+        "border": "pilot-runtime-gold",
+        "glow": "walkable-cyan",
+        "buildable": true
+      },
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Behavior Anchored",
+        "Not Full Parity"
+      ],
+      "sourceAnchorProof": {
+        "proofState": "behavior_anchor_ready_for_runtime_promotion_review",
+        "sourcePath": "/Users/calderwong/Desktop/hapa-cu",
+        "verifiedOrObservedAnchorCount": 2,
+        "missingAnchorIds": [
+          "nested-documentation",
+          "nested-package-scripts",
+          "python-or-tool-entrypoint"
+        ],
+        "boardStatus": "verified"
+      },
+      "evidence": [
+        "behavior-source-tree: custom_nodes, input, models, output, user",
+        "asset-or-workspace-corpus: 6 top-level directorie(s), 0 media/archive file(s)",
+        "Phase 13 Prototype Batch 3 behavior-source pack marked this node ready for browser/runtime promotion review.",
+        "Phase 13 Prototype Batch 3 ready-subset apply promoted this node into browser/runtime walkable pilot state only.",
+        "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+      ],
+      "noGoClaims": [
+        "Do not claim Unity runtime verification from this Batch 3 browser promotion.",
+        "Do not claim original/reference source behavior equivalence from behavior anchors alone.",
+        "Do not claim physical phone acceptance without a real phone artifact.",
+        "Do not claim generated asset promotion or canon promotion from this apply.",
+        "Do not claim full all-node ship parity from this Batch 3 ready-subset promotion."
+      ]
+    },
+    {
+      "nodeId": "hapa-engines",
+      "displayName": "hapa_engines",
+      "promotionStage": "browser_runtime_walkable_pilot",
+      "promotionWave": 8,
+      "promotionBatch": "prototype_batch_3_ready_subset",
+      "promotionAppliedFrom": "phase13_prototype_batch3_behavior_source_anchor_pack.json",
+      "sourceWorkContract": "phase13_prototype_source_runtime_work_contract.json",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "rarity": "Uncommon",
+      "shipClass": "Utility Scout",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "sourceBehaviorEquivalenceVerified": false,
+      "physicalPhoneAccepted": false,
+      "fullParityVerified": false,
+      "canonPromoted": false,
+      "generatedAssetPromoted": false,
+      "frame": {
+        "border": "pilot-runtime-gold",
+        "glow": "walkable-cyan",
+        "buildable": true
+      },
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Behavior Anchored",
+        "Not Full Parity"
+      ],
+      "sourceAnchorProof": {
+        "proofState": "behavior_anchor_ready_for_runtime_promotion_review",
+        "sourcePath": "/Users/calderwong/hapa_engines",
+        "verifiedOrObservedAnchorCount": 4,
+        "missingAnchorIds": [
+          "nested-package-scripts"
+        ],
+        "boardStatus": "verified"
+      },
+      "evidence": [
+        "nested-documentation: 2 Markdown/README document(s) found",
+        "python-or-tool-entrypoint: 1 Python/tool entrypoint(s) found",
+        "behavior-source-tree: mugen",
+        "asset-or-workspace-corpus: 1 top-level directorie(s), 0 media/archive file(s)",
+        "Phase 13 Prototype Batch 3 behavior-source pack marked this node ready for browser/runtime promotion review.",
+        "Phase 13 Prototype Batch 3 ready-subset apply promoted this node into browser/runtime walkable pilot state only.",
+        "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+      ],
+      "noGoClaims": [
+        "Do not claim Unity runtime verification from this Batch 3 browser promotion.",
+        "Do not claim original/reference source behavior equivalence from behavior anchors alone.",
+        "Do not claim physical phone acceptance without a real phone artifact.",
+        "Do not claim generated asset promotion or canon promotion from this apply.",
+        "Do not claim full all-node ship parity from this Batch 3 ready-subset promotion."
+      ]
+    }
+  ],
+  "selectedReadyNodes": [
+    "hapa-sprite-development",
+    "hapa-artifacts",
+    "hapa-cu",
+    "hapa-engines"
+  ],
+  "excludedNodes": [
+    {
+      "nodeId": "hapa-ac",
+      "reason": "No behavior-source anchor evidence sufficient for runtime promotion review."
+    }
+  ],
+  "downstreamRegenerationPlan": [
+    "Regenerate Phase 10 expanded card deck and truth labels.",
+    "Regenerate Phase 11 buildout profiles.",
+    "Regenerate Phase 12 parity, source adapter, phone, capture route, and release matrix.",
+    "Regenerate Phase 13 phone evidence, Unity presenter plan, source-equivalence requirements, and Batch 3 Unity acceptance plan.",
+    "Regenerate Unity generated data hub and verify all source/Unity copies."
+  ],
+  "noGoClaims": [
+    "Do not promote hapa-ac from this ready-subset apply.",
+    "Do not claim Batch 3 ready-subset browser pilots are Unity-runtime verified from this apply.",
+    "Do not claim Batch 3 ready-subset browser pilots have original/reference source behavior equivalence.",
+    "Do not claim Batch 3 ready-subset browser pilots have physical phone acceptance.",
+    "Do not claim Batch 3 ready-subset browser pilots are canon-promoted or generated-asset-promoted.",
+    "Do not claim full all-node ship parity."
+  ],
+  "safety": {
+    "promotionApplied": true,
+    "browserPromotionApplied": true,
+    "runtimeStateChanged": true,
+    "downstreamRegenerationRequired": true,
+    "unityRuntimeVerified": false,
+    "sourceBehaviorEquivalenceClaimed": false,
+    "physicalPhoneAcceptanceClaimed": false,
+    "fullParityClaimed": false,
+    "prefabWrites": false,
+    "persistentSceneWrites": false,
+    "generatedAssetPromotion": false,
+    "canonPromotion": false,
+    "secretsAccessed": false,
+    "paidExternalActions": false
+  },
+  "validationFailures": []
+}

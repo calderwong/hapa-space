@@ -1,0 +1,863 @@
+{
+  "schemaVersion": "0.1.0",
+  "generatedAt": "2026-06-03T23:49:28.555Z",
+  "taskId": "phase13-runtime-browser-source-proof-runs-v5",
+  "phase": "Phase 13 / Runtime Browser Source Proof Runs",
+  "truthStatus": "read_only_source_proof_run_no_equivalence_claim",
+  "source": {
+    "sourcePack": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase13_runtime_browser_pilot_source_equivalence_pack_v6.json",
+    "sourcePackHash": "d6356b415286a95adb3341f0a61fb735796d50db666a285ec6548d3d950159e7",
+    "proofBatch": [
+      {
+        "nodeId": "hapa-drama",
+        "command": "node --check electron/main.cjs",
+        "reason": "Node has direct Electron shell entrypoint; syntax check verifies source contract shape without service startup."
+      },
+      {
+        "nodeId": "hapa-trellis",
+        "command": "node --check electron/main.cjs",
+        "reason": "Node has an Electron shell entrypoint; syntax check is a low-risk proof for source runtime shape."
+      },
+      {
+        "nodeId": "hapa-spaceship-desktop-hijack",
+        "command": "npm run build",
+        "reason": "Build command is documented and validates web bundle entrypoints before prototype parity promotion."
+      },
+      {
+        "nodeId": "help-fund-hapa-capsule",
+        "command": "npm run build",
+        "reason": "Build command validates browser entry and generated assets without mutation, suitable for read-only source proof evidence."
+      }
+    ]
+  },
+  "summary": {
+    "proofBatchCount": 4,
+    "commandPassCount": 3,
+    "commandFailCount": 1,
+    "runtimeSeedNodeCount": 0,
+    "browserPilotNodeCount": 4,
+    "roomProofRowsTouched": 16,
+    "sourceBehaviorEquivalenceVerifiedCount": 0,
+    "physicalPhoneAcceptedCount": 0,
+    "fullParityClaims": 0,
+    "canonPromotedCount": 0,
+    "generatedAssetPromotedCount": 0,
+    "prefabWrites": false,
+    "persistentSceneWrites": false,
+    "readyForReviewGate": false,
+    "contractHash": "7fc18b1635a30ddd1d5224a91607ce77c15d745a290baf382c694cb6e382e63f"
+  },
+  "nodes": [
+    {
+      "nodeId": "hapa-drama",
+      "displayName": "hapa-drama",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-drama",
+      "parityTier": "browser_walkable_pilot",
+      "proofLane": "browser_pilot_source_requirements",
+      "releaseLane": "operator_demo_browser_pilot",
+      "shipClass": "Utility Scout",
+      "selectedReason": "Node has direct Electron shell entrypoint; syntax check verifies source contract shape without service startup.",
+      "behaviorHypothesis": {
+        "nodeRole": "Discovered local Hapa directory",
+        "nodeMeaning": "Detected by Quest Keeper directory scan; verify README/source before treating as canonical.",
+        "packageName": "hapa-drama-desktop",
+        "packageScripts": [
+          "electron",
+          "desktop",
+          "watch",
+          "check:electron"
+        ],
+        "shipClass": "Utility Scout",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "readOnlyChecks": [
+        {
+          "id": "source-doc-contract",
+          "type": "source_inspection",
+          "command": "inspect README/AGENTS/manifest without mutation",
+          "expectedEvidence": "Source purpose, supported commands, and operating boundaries are quoted or summarized with file links.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "board-projection-check",
+          "type": "board_read",
+          "command": "read Overwatch/Quest Keeper projection for this node",
+          "expectedEvidence": "Ship workboard counts match append-only board projection.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-room-route-check",
+          "type": "browser_read",
+          "command": "open browser interior for hapa-drama and verify room/panel/socket labels",
+          "expectedEvidence": "Browser route shows the expected ship rooms and source-behavior panel labels.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "telemetry-refresh-check",
+          "type": "telemetry_read",
+          "command": "run/read safe telemetry snapshot",
+          "expectedEvidence": "Telemetry panel reports repo/runtime signal from the same source path.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-truth-boundary-check",
+          "type": "contract_read",
+          "command": "compare hapa-drama generated ship state against current parity contract",
+          "expectedEvidence": "Parity tier remains browser_walkable_pilot; no source/full parity claim is made by generated representation alone.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "source-entrypoint-gap",
+          "type": "gap",
+          "command": "define a read-only source behavior check before equivalence can be claimed",
+          "expectedEvidence": "A source-specific command/API/CLI/doc check is selected and added to the adapter.",
+          "mutationAllowed": false
+        }
+      ],
+      "sourceAnchors": [
+        {
+          "id": "source-root",
+          "kind": "source_path",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-drama",
+          "summary": "/Users/calderwong/Desktop/hapa-drama"
+        },
+        {
+          "id": "readme",
+          "kind": "documentation",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-drama/README.md",
+          "summary": "Hapa Drama"
+        },
+        {
+          "id": "agents",
+          "kind": "agent_protocol",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-drama/AGENTS.md",
+          "summary": "AGENTS.md — Hapa Drama"
+        },
+        {
+          "id": "package-scripts",
+          "kind": "runtime_commands",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-drama/package.json",
+          "summary": "electron, desktop, watch, check:electron"
+        },
+        {
+          "id": "python-entrypoint",
+          "kind": "runtime_commands",
+          "status": "observed_source",
+          "href": "/Users/calderwong/Desktop/hapa-drama/pyproject.toml",
+          "summary": "pyproject.toml"
+        },
+        {
+          "id": "source-tree",
+          "kind": "source_surface",
+          "status": "missing",
+          "href": null,
+          "summary": "src directory not detected"
+        },
+        {
+          "id": "manifest",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "manifest not detected"
+        }
+      ],
+      "sourceExcerpts": {
+        "packageJson": "{\n  \"name\": \"hapa-drama-desktop\",\n  \"version\": \"0.1.0\",\n  \"private\": true,\n  \"description\": \"Electron desktop shell for the Hapa Drama loopback node.\",\n  \"main\": \"electron/main.cjs\",\n  \"scripts\": {\n    \"electron\": \"electron .\",\n    \"desktop\": \"electron .\",\n    \"watch\": \"HAPA_DRAMA_ELECTRON_DEV=1 electron .\",\n    \"check:electron\": \"node --check electron/main.cjs\"\n  },\n  \"devDependencies\": {\n    \"electron\": \"^42.2.0\"\n  }\n}\n",
+        "readmeExcerpt": "# Hapa Drama\n\n`hapa-drama` is a Mac-first Hapa voice synthesis node for expressive narration, fast local TTS, and Cymatica voice-stem layering.\n\nCurrent scaffold (`v0.1.0`):\n\n- FastAPI loopback service with bearer [REDACTED]\n- Standard `/health`, `/capabilities`, `/v1/commands`, `/v1/events`, `/v1/voices`, `/v1/generations`, `/v1/peers`, and `/v1/telemetry` endpoints.\n- CLI binary: `hapa-drama`.\n- macOS speech backend that writes audible spoken-script `.wav` files, with deterministic stub fallback.\n- Optional Chatterbox, DramaBox, and MLX-Audio adapters selectable per request with `payload.tts_engine`.\n- Voice Cultivator persistence with XP/entanglement.\n- Card JSON minting scaffold for generated audio.\n- Cymatica bundle scaffold with timing manifest.\n- Hapa telemetry UI with process badges, generation timeline, assets, and outcome state.\n- Electron desktop wrapper around the same loopback web UI.\n- SwiftUI/SwiftPM app skeleton.\n\n## Quick start\n\n```bash\ncd <hapa-drama repo>\npython3.11 -m venv .venv\nsource .venv/bin/activate\npip install -e .\n\nhapa-drama serve\n```\n\nIn another shell:\n\n```bash\ncd <hapa-drama repo>\nsource .venv/bin/activate\nTOKEN=\"[REDACTED] .node_token)\"\nhapa-drama health\nhapa-drama capabilities --token \"[REDACTED]\nhapa-drama synthesize --token \"[REDACTED] --mode flow --text \"Hapa Drama is online.\" --save-audio artifacts/manual/hapa-drama.wav\n```\n\n## Hapa interfaces\n\n- Browser UI: `http://127.0.0.1:8758/` when launched through `scripts/launch_hapa_drama.sh`\n- Desktop UI: `scripts/launch_hapa_drama.sh --electron`\n- CLI: `hapa-drama ...`\n- CLI docs: `hapa-drama docs`\n- API: `POST /v1/commands`\n- Docs viewer: UI **Docs / README / Protocol / Help** panel, backed by `GET /docs/readme`\n\nAll surfaces use the same command envelope documented in `docs/COMMAND_SCHEMA.md`.\n\n## Hapa operating contract\n\nHapa Drama is an active Hapa node app, not a passive library or archived production record. Its core feature spine is `python/hapa_drama_node/router.py`; API, CLI, web UI, Electron,",
+        "agentsExcerpt": "# AGENTS.md — Hapa Drama\n\n## Node identity\n\n- Repo: this repository root\n- Node id: `.hapaDrama`\n- Package/API service: `hapa-drama`\n- Status: active Hapa node app, Mac-first loopback voice synthesis service with CLI, API, web UI, Electron wrapper, and SwiftUI skeleton.\n\n## Source of truth\n\n- Human overview: `README.md`\n- Surface parity: `docs/FEATURE_PARITY.md`\n- API contract: `docs/API.md`\n- Command envelope: `docs/COMMAND_SCHEMA.md`\n- Desktop protocol: `docs/DESKTOP_ELECTRON.md`\n- Verification protocol: `docs/TESTING_PROTOCOL.md`\n- Main FastAPI app: `python/hapa_drama_node/app.py`\n- CLI: `python/hapa_drama_node/cli.py`\n- Router/core feature spine: `python/hapa_drama_node/router.py`\n- Web UI: `web/index.html`, `web/app.js`, `web/app.css`\n\n## Safe edit boundaries\n\n- Safe to edit application source, tests, docs, and launch scripts in this repo.\n- Do not commit or publish `.node_token`, SQLite data, generated audio, model weights, local reference clips, or runtime artifacts.\n- Treat `data/`, `artifacts/`, `upstream/`, `.venv/`, and `node_modules/` as local/runtime dependency state unless a task explicitly targets them.\n- Keep loopback bearer-token [REDACTED] intact for non-public endpoints.\n\n## Hapa node-app standard checklist\n\nWhen changing a core capability, update all applicable surfaces or mark the gap truthfully in `docs/FEATURE_PARITY.md`:\n\n1. API: `/health`, `/capabilities`, or `/v1/*` route.\n2. CLI: `hapa-drama ...` command or documented absent/partial state.\n3. UI: web/Electron operator control or documented absent/partial state.\n4. Docs: README and protocol docs describe the capability.\n5. Verification: add or update a syntax/unit/smoke check.\n\nThe UI must keep a Docs / README / Protocol / Help surface that renders repo `README.md` through `/docs/readme` with provenance and safe Markdown behavior.\n\n## Verification gates\n\nUse the smallest repo-appropriate check that validates your change:\n\n```bash\nPYTHONPATH=python python -m pytest tests -q\npython -m compileal"
+      },
+      "commandResult": {
+        "command": "node --check electron/main.cjs",
+        "cwd": "/Users/calderwong/Desktop/hapa-drama",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 29,
+        "stdoutTail": "",
+        "stderrTail": "",
+        "outputHash": "6ec8c2b32e040388a7af59ab51b8004b88e0b5fd7963a52c373ce3476afa949b",
+        "passed": true
+      },
+      "roomProofRows": [
+        {
+          "roomName": "Bridge",
+          "panel": "Bridge Source Scout Panel",
+          "socket": "bridge-hapa-drama-card-socket",
+          "duty": "survey node: Bridge",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Utility Bay",
+          "panel": "Utility Bay Source Scout Panel",
+          "socket": "utility-bay-hapa-drama-card-socket",
+          "duty": "survey node: Utility Bay",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Cargo Rack",
+          "panel": "Cargo Rack Source Scout Panel",
+          "socket": "cargo-rack-hapa-drama-card-socket",
+          "duty": "survey node: Cargo Rack",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Review Console",
+          "panel": "Review Console Source Scout Panel",
+          "socket": "review-console-hapa-drama-card-socket",
+          "duty": "survey node: Review Console",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        }
+      ],
+      "proofState": "read_only_source_command_passed_not_equivalent",
+      "remainingGates": [
+        "map command output to each generated room behavior",
+        "capture browser room/panel/socket proof",
+        "compare generated ship behavior against source behavior",
+        "record human or verifier review before source behavior equivalence promotion"
+      ],
+      "noGoClaims": [
+        "Do not claim source behavior equivalence until read-only source checks are run and attached.",
+        "Do not claim Unity behavior parity from this source-equivalence pack alone.",
+        "Do not claim physical phone acceptance from this source-equivalence pack.",
+        "Do not claim full parity until source, Unity, browser, workboard, telemetry, and phone gates are all proven."
+      ]
+    },
+    {
+      "nodeId": "hapa-trellis",
+      "displayName": "hapa-trellis",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-trellis",
+      "parityTier": "browser_walkable_pilot",
+      "proofLane": "browser_pilot_source_requirements",
+      "releaseLane": "operator_demo_browser_pilot",
+      "shipClass": "Media Foundry Carrier",
+      "selectedReason": "Node has an Electron shell entrypoint; syntax check is a low-risk proof for source runtime shape.",
+      "behaviorHypothesis": {
+        "nodeRole": "Discovered local Hapa directory",
+        "nodeMeaning": "Detected by Quest Keeper directory scan; verify README/source before treating as canonical.",
+        "packageName": "hapa-trellis-desktop",
+        "packageScripts": [
+          "electron",
+          "desktop"
+        ],
+        "shipClass": "Media Foundry Carrier",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "readOnlyChecks": [
+        {
+          "id": "source-doc-contract",
+          "type": "source_inspection",
+          "command": "inspect README/AGENTS/manifest without mutation",
+          "expectedEvidence": "Source purpose, supported commands, and operating boundaries are quoted or summarized with file links.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "board-projection-check",
+          "type": "board_read",
+          "command": "read Overwatch/Quest Keeper projection for this node",
+          "expectedEvidence": "Ship workboard counts match append-only board projection.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-room-route-check",
+          "type": "browser_read",
+          "command": "open browser interior for hapa-trellis and verify room/panel/socket labels",
+          "expectedEvidence": "Browser route shows the expected ship rooms and source-behavior panel labels.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "telemetry-refresh-check",
+          "type": "telemetry_read",
+          "command": "run/read safe telemetry snapshot",
+          "expectedEvidence": "Telemetry panel reports repo/runtime signal from the same source path.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-truth-boundary-check",
+          "type": "contract_read",
+          "command": "compare hapa-trellis generated ship state against current parity contract",
+          "expectedEvidence": "Parity tier remains browser_walkable_pilot; no source/full parity claim is made by generated representation alone.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "source-entrypoint-gap",
+          "type": "gap",
+          "command": "define a read-only source behavior check before equivalence can be claimed",
+          "expectedEvidence": "A source-specific command/API/CLI/doc check is selected and added to the adapter.",
+          "mutationAllowed": false
+        }
+      ],
+      "sourceAnchors": [
+        {
+          "id": "source-root",
+          "kind": "source_path",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-trellis",
+          "summary": "/Users/calderwong/Desktop/hapa-trellis"
+        },
+        {
+          "id": "readme",
+          "kind": "documentation",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-trellis/README.md",
+          "summary": "hapa-trellis"
+        },
+        {
+          "id": "agents",
+          "kind": "agent_protocol",
+          "status": "missing",
+          "href": null,
+          "summary": "AGENTS.md not detected"
+        },
+        {
+          "id": "package-scripts",
+          "kind": "runtime_commands",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-trellis/package.json",
+          "summary": "electron, desktop"
+        },
+        {
+          "id": "python-entrypoint",
+          "kind": "runtime_commands",
+          "status": "observed_source",
+          "href": "/Users/calderwong/Desktop/hapa-trellis/pyproject.toml",
+          "summary": "pyproject.toml"
+        },
+        {
+          "id": "source-tree",
+          "kind": "source_surface",
+          "status": "missing",
+          "href": null,
+          "summary": "src directory not detected"
+        },
+        {
+          "id": "manifest",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "manifest not detected"
+        }
+      ],
+      "sourceExcerpts": {
+        "packageJson": "{\n  \"name\": \"hapa-trellis-desktop\",\n  \"version\": \"0.1.0\",\n  \"private\": true,\n  \"description\": \"Electron desktop shell for the Hapa Trellis node\",\n  \"main\": \"electron/main.cjs\",\n  \"scripts\": {\n    \"electron\": \"electron .\",\n    \"desktop\": \"electron .\"\n  },\n  \"devDependencies\": {\n    \"electron\": \"^42.2.0\"\n  }\n}\n",
+        "readmeExcerpt": "# hapa-trellis\n\n`.hapaTrellis` is a Mac-first Hapa node for image-to-3D asset generation. It exposes one truthful command contract across UI, CLI, and API, uses a local authenticated FastAPI service for long-running generation, and mints generated 3D assets as provenance-bearing Hapa Cards.\n\n## Current phase\n\nThis scaffold implements the Phase 0/1 truth spine:\n\n- Local FastAPI node with bearer [REDACTED]\n- `.node_token` discovery\n- SQLite task, asset, and event projection\n- Async queue and worker lifecycle\n- Deterministic stub engine for tests\n- Trellis Mac adapter seam\n- CLI/API command parity\n- SwiftUI package shell with Mode Gravity surfaces\n- Electron desktop shell and double-click launcher\n\nThe real Trellis Mac engine is integrated behind `HAPA_TRELLIS_ENGINE=trellis-mac` and `HAPA_TRELLIS_ENGINE_DIR=/path/to/trellis-mac`.\nIf `HAPA_TRELLIS_ENGINE_DIR` is not set, the node attempts to auto-detect a local checkout at:\n\n```text\n/Users/calderwong/Desktop/Project Cymatica_Vision/cymatica/hapa-trellis-mac-3d-generation/upstream/trellis-mac\n```\n\n## Quick start\n\n```bash\npython3.11 -m venv .venv\n. .venv/bin/activate\npython -m pip install -e .\nhapa-trellis serve\n```\n\nIn another terminal:\n\n```bash\nTOKEN=[REDACTED] .node_token)\ncurl -H \"Authorization: [REDACTED]\n```\n\n## Generate with the stub engine\n\n```bash\nhapa-trellis generate --image-path /path/to/input.png --output-format glb --quality standard\n```\n\nThe stub engine creates deterministic local assets and Cards without downloading Trellis weights. It is for parity, queue, and provenance tests only.\n\n## Real Trellis Mac engine\n\nSet:\n\n```bash\nexport HAPA_TRELLIS_ENGINE=trellis-mac\nexport HAPA_TRELLIS_ENGINE_DIR=/path/to/trellis-mac\n```\n\nThe adapter expects a Trellis Mac checkout with a usable Python environment and `generate.py`. Model downloads, Hugging Face authentication, and gated model access must be handled explicitly by the operator.\n\nCheck readiness:\n\n```bash\n.venv/bin/hapa-trellis doct",
+        "agentsExcerpt": null
+      },
+      "commandResult": {
+        "command": "node --check electron/main.cjs",
+        "cwd": "/Users/calderwong/Desktop/hapa-trellis",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 29,
+        "stdoutTail": "",
+        "stderrTail": "",
+        "outputHash": "6ec8c2b32e040388a7af59ab51b8004b88e0b5fd7963a52c373ce3476afa949b",
+        "passed": true
+      },
+      "roomProofRows": [
+        {
+          "roomName": "Render Deck",
+          "panel": "Render Deck Media Production Carrier Panel",
+          "socket": "render-deck-hapa-trellis-card-socket",
+          "duty": "stage media: Render Deck",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Avatar Bay",
+          "panel": "Avatar Bay Media Production Carrier Panel",
+          "socket": "avatar-bay-hapa-trellis-card-socket",
+          "duty": "stage media: Avatar Bay",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Review Theater",
+          "panel": "Review Theater Media Production Carrier Panel",
+          "socket": "review-theater-hapa-trellis-card-socket",
+          "duty": "stage media: Review Theater",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Cargo Bay",
+          "panel": "Cargo Bay Media Production Carrier Panel",
+          "socket": "cargo-bay-hapa-trellis-card-socket",
+          "duty": "stage media: Cargo Bay",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        }
+      ],
+      "proofState": "read_only_source_command_passed_not_equivalent",
+      "remainingGates": [
+        "map command output to each generated room behavior",
+        "capture browser room/panel/socket proof",
+        "compare generated ship behavior against source behavior",
+        "record human or verifier review before source behavior equivalence promotion"
+      ],
+      "noGoClaims": [
+        "Do not claim source behavior equivalence until read-only source checks are run and attached.",
+        "Do not claim Unity behavior parity from this source-equivalence pack alone.",
+        "Do not claim physical phone acceptance from this source-equivalence pack.",
+        "Do not claim full parity until source, Unity, browser, workboard, telemetry, and phone gates are all proven."
+      ]
+    },
+    {
+      "nodeId": "hapa-spaceship-desktop-hijack",
+      "displayName": "hapa-spaceship-desktop-hijack",
+      "sourcePath": "/Users/calderwong/Desktop/hapa-spaceship-desktop-hijack",
+      "parityTier": "browser_walkable_pilot",
+      "proofLane": "browser_pilot_source_requirements",
+      "releaseLane": "operator_demo_browser_pilot",
+      "shipClass": "Scene Runtime Station",
+      "selectedReason": "Build command is documented and validates web bundle entrypoints before prototype parity promotion.",
+      "behaviorHypothesis": {
+        "nodeRole": "Janus desktop surface",
+        "nodeMeaning": "Experiments with spaceship/native desktop metaphors and shared-memory interaction.",
+        "packageName": "hapa-spaceship-desktop-hijack",
+        "packageScripts": [
+          "start",
+          "dev",
+          "build"
+        ],
+        "shipClass": "Scene Runtime Station",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "readOnlyChecks": [
+        {
+          "id": "source-doc-contract",
+          "type": "source_inspection",
+          "command": "inspect README/AGENTS/manifest without mutation",
+          "expectedEvidence": "Source purpose, supported commands, and operating boundaries are quoted or summarized with file links.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "board-projection-check",
+          "type": "board_read",
+          "command": "read Overwatch/Quest Keeper projection for this node",
+          "expectedEvidence": "Ship workboard counts match append-only board projection.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-room-route-check",
+          "type": "browser_read",
+          "command": "open browser interior for hapa-spaceship-desktop-hijack and verify room/panel/socket labels",
+          "expectedEvidence": "Browser route shows the expected ship rooms and source-behavior panel labels.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "telemetry-refresh-check",
+          "type": "telemetry_read",
+          "command": "run/read safe telemetry snapshot",
+          "expectedEvidence": "Telemetry panel reports repo/runtime signal from the same source path.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-truth-boundary-check",
+          "type": "contract_read",
+          "command": "compare hapa-spaceship-desktop-hijack generated ship state against current parity contract",
+          "expectedEvidence": "Parity tier remains browser_walkable_pilot; no source/full parity claim is made by generated representation alone.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "source-entrypoint-gap",
+          "type": "gap",
+          "command": "define a read-only source behavior check before equivalence can be claimed",
+          "expectedEvidence": "A source-specific command/API/CLI/doc check is selected and added to the adapter.",
+          "mutationAllowed": false
+        }
+      ],
+      "sourceAnchors": [
+        {
+          "id": "source-root",
+          "kind": "source_path",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-spaceship-desktop-hijack",
+          "summary": "/Users/calderwong/Desktop/hapa-spaceship-desktop-hijack"
+        },
+        {
+          "id": "readme",
+          "kind": "documentation",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-spaceship-desktop-hijack/README.md",
+          "summary": "Hapa Spaceship Desktop Hijack (Project Janus)"
+        },
+        {
+          "id": "agents",
+          "kind": "agent_protocol",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-spaceship-desktop-hijack/AGENTS.md",
+          "summary": "Hapa Spaceship Desktop Hijack Agent Guide"
+        },
+        {
+          "id": "package-scripts",
+          "kind": "runtime_commands",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/hapa-spaceship-desktop-hijack/package.json",
+          "summary": "start, dev, build"
+        },
+        {
+          "id": "python-entrypoint",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "Python entrypoint not detected"
+        },
+        {
+          "id": "source-tree",
+          "kind": "source_surface",
+          "status": "missing",
+          "href": null,
+          "summary": "src directory not detected"
+        },
+        {
+          "id": "manifest",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "manifest not detected"
+        }
+      ],
+      "sourceExcerpts": {
+        "packageJson": "{\n  \"name\": \"hapa-spaceship-desktop-hijack\",\n  \"version\": \"0.0.1\",\n  \"description\": \"PROJECT: JANUS // Desktop Hijack Node\",\n  \"license\": \"MIT\",\n  \"main\": \"electron/main.js\",\n  \"scripts\": {\n    \"start\": \"electron .\",\n    \"dev\": \"vite\",\n    \"build\": \"vite build && electron-builder\"\n  },\n  \"dependencies\": {\n    \"electron\": \"^28.0.0\"\n  },\n  \"devDependencies\": {\n    \"node-addon-api\": \"^8.5.0\",\n    \"typescript\": \"^5.2.2\",\n    \"vite\": \"^5.0.0\"\n  }\n}\n",
+        "readmeExcerpt": "# Hapa Spaceship Desktop Hijack (Project Janus)\n\nProject Janus is a Hapa desktop-interface experiment for turning the local macOS desktop into a transparent, Metal-backed Hapa operator surface. In the Hapa node ecosystem this repository is the “desktop hijack” / spaceship bridge surface: a native Swift/Metal process owns screen capture, shared memory, and rendering, while an Electron + React/Vite UI presents a Gravity UI compose layer over the desktop.\n\nThis README separates facts observed in this repository from goals and lore preserved in `campfire-readme.md` and `CAMPFIRE.md`.\n\n## Verified repository facts\n\n- Root package: `hapa-spaceship-desktop-hijack` (`package.json`), Electron entry at `electron/main.js`.\n- Web UI: `web/`, a React + TypeScript + Vite app with `dev`, `build`, `lint`, and `preview` scripts.\n- Native macOS host: `Apps/JanusDesktop`, a Swift package executable named `JanusDesktop`.\n- Swift/Metal engine: `Packages/JanusEngine`, a Swift package library named `JanusEngine`.\n- Native Electron addon: `electron/native/janus_heap.cpp`, built by `binding.gyp` into `build/Release/janus_heap.node` when node-gyp succeeds.\n- Benchmark script: `scripts/anvil_benchmark.py`; currently a lightweight/mock Anvil validator, not a hardware trace.\n- Existing topology note: `ecosystem/TOPOLOGY.md` declares a debug API intent on port `8740`, loopback binding, and `.node_token` bearer [REDACTED], but the current code inspected here does not implement an HTTP debug server.\n\n## Inferred / intended Hapa role\n\nProject Janus is intended to be a local-first Hapa interface node:\n\n- It gives Hapa agents and operators a spatial desktop surface rather than a normal app window.\n- It explores a shared “Monolith” heap between Swift/Metal and Electron so UI and native rendering can coordinate with minimal copying.\n- It preserves the Hapa spaceship metaphor: the user’s desktop becomes the bridge/viewscreen, while the compose UI acts as an operator console.\n- It links to the global wiki node",
+        "agentsExcerpt": "# Hapa Spaceship Desktop Hijack Agent Guide\n\n## Node Role\n\n`hapa-spaceship-desktop-hijack` is the Project Janus desktop-surface prototype. It combines Electron, React/Vite, Swift, Metal, ScreenCaptureKit, and shared-memory experiments to explore a local operator bridge over the macOS desktop.\n\n## Source Of Truth\n\n- `README.md` distinguishes verified repository facts from intended topology.\n- `package.json`, `electron/`, and `web/` define the Electron and React/Vite shell.\n- `Apps/JanusDesktop/` contains the native macOS host.\n- `Packages/JanusEngine/` contains Swift/Metal capture, heap, and renderer scaffolding.\n- `ecosystem/TOPOLOGY.md` records intended node topology and ports.\n- `CAMPFIRE.md` and `campfire-readme.md` preserve lore, intent, and handoff context.\n\n## Safe Edit Boundaries\n\n- Keep desktop capture, Accessibility, and overlay behavior local and explicitly operator-initiated.\n- Do not document or imply a production HTTP control API until it exists and is smoke-tested.\n- Do not commit `.node_token`, `.env`, native build outputs, app bundles, `node_modules`, ScreenCaptureKit recordings, logs, or private desktop captures.\n- Treat screenshots and recordings as vault assets unless they are deliberately sanitized docs fixtures.\n- Preserve the Swift/Electron boundary: native capture/rendering belongs in Swift/Metal; operator UI belongs in Electron/web.\n\n## Hapa Connectivity\n\n- Reads local desktop/surface state, shared-memory state, and operator UI input.\n- Produces desktop overlay visuals, compose-surface interactions, benchmark evidence, and Janus integration notes.\n- Related nodes: `hapa-janus-world-node`, `hapa-telemetry-node`, `hapa-anvil-node`, `hapa-lance-node`, Hapa wiki, and Overwatch operations.\n- Heavy media, capture traces, generated app bundles, and benchmark artifacts should be registered in `hapa-vault`, not committed here.\n\n## Verification\n\n```bash\nnpm install\ncd web && npm install && npm run build\ncd ..\nnpx node-gyp configure\nnpx node-gyp build\ns"
+      },
+      "commandResult": {
+        "command": "npm run build",
+        "cwd": "/Users/calderwong/Desktop/hapa-spaceship-desktop-hijack",
+        "exitCode": 1,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 235,
+        "stdoutTail": "\n> hapa-spaceship-desktop-hijack@0.0.1 build\n> vite build && electron-builder\n\nvite v5.4.21 building for production...\n✓ 0 modules transformed.\n",
+        "stderrTail": "x Build failed in 5ms\nerror during build:\nCould not resolve entry module \"index.html\".\n    at getRollupError (file:///Users/calderwong/Desktop/hapa-spaceship-desktop-hijack/node_modules/rollup/dist/es/shared/parseAst.js:401:41)\n    at error (file:///Users/calderwong/Desktop/hapa-spaceship-desktop-hijack/node_modules/rollup/dist/es/shared/parseAst.js:397:42)\n    at ModuleLoader.loadEntryModule (file:///Users/calderwong/Desktop/hapa-spaceship-desktop-hijack/node_modules/rollup/dist/es/shared/node-entry.js:21731:20)\n    at async Promise.all (index 0)\n",
+        "outputHash": "58937b84f24366eab65324c68950574175133a8c1e229703409d43ec6bc7d045",
+        "passed": false
+      },
+      "roomProofRows": [
+        {
+          "roomName": "Hangar",
+          "panel": "Hangar Simulation Runtime Panel",
+          "socket": "hangar-hapa-spaceship-desktop-hijack-card-socket",
+          "duty": "simulate route: Hangar",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Bridge",
+          "panel": "Bridge Simulation Runtime Panel",
+          "socket": "bridge-hapa-spaceship-desktop-hijack-card-socket",
+          "duty": "simulate route: Bridge",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Interior Lab",
+          "panel": "Interior Lab Simulation Runtime Panel",
+          "socket": "interior-lab-hapa-spaceship-desktop-hijack-card-socket",
+          "duty": "simulate route: Interior Lab",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Capture Bay",
+          "panel": "Capture Bay Simulation Runtime Panel",
+          "socket": "capture-bay-hapa-spaceship-desktop-hijack-card-socket",
+          "duty": "simulate route: Capture Bay",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        }
+      ],
+      "proofState": "read_only_source_command_failed_or_not_run",
+      "remainingGates": [
+        "map command output to each generated room behavior",
+        "capture browser room/panel/socket proof",
+        "compare generated ship behavior against source behavior",
+        "record human or verifier review before source behavior equivalence promotion"
+      ],
+      "noGoClaims": [
+        "Do not claim source behavior equivalence until read-only source checks are run and attached.",
+        "Do not claim Unity behavior parity from this source-equivalence pack alone.",
+        "Do not claim physical phone acceptance from this source-equivalence pack.",
+        "Do not claim full parity until source, Unity, browser, workboard, telemetry, and phone gates are all proven."
+      ]
+    },
+    {
+      "nodeId": "help-fund-hapa-capsule",
+      "displayName": "Help Fund Hapa Capsule",
+      "sourcePath": "/Users/calderwong/Desktop/help-fun-d-hapa-plz/capsule",
+      "parityTier": "browser_walkable_pilot",
+      "proofLane": "browser_pilot_source_requirements",
+      "releaseLane": "operator_demo_browser_pilot",
+      "shipClass": "Lore Archive Ark",
+      "selectedReason": "Build command validates browser entry and generated assets without mutation, suitable for read-only source proof evidence.",
+      "behaviorHypothesis": {
+        "nodeRole": "Funding/simulator capsule",
+        "nodeMeaning": "Funding/simulator UI artifact and TypeScript capsule source.",
+        "packageName": "help-fun-d-hapa-plz-capsule",
+        "packageScripts": [
+          "dev",
+          "build",
+          "preview"
+        ],
+        "shipClass": "Lore Archive Ark",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "readOnlyChecks": [
+        {
+          "id": "source-doc-contract",
+          "type": "source_inspection",
+          "command": "inspect README/AGENTS/manifest without mutation",
+          "expectedEvidence": "Source purpose, supported commands, and operating boundaries are quoted or summarized with file links.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "board-projection-check",
+          "type": "board_read",
+          "command": "read Overwatch/Quest Keeper projection for this node",
+          "expectedEvidence": "Ship workboard counts match append-only board projection.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-room-route-check",
+          "type": "browser_read",
+          "command": "open browser interior for help-fund-hapa-capsule and verify room/panel/socket labels",
+          "expectedEvidence": "Browser route shows the expected ship rooms and source-behavior panel labels.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "telemetry-refresh-check",
+          "type": "telemetry_read",
+          "command": "run/read safe telemetry snapshot",
+          "expectedEvidence": "Telemetry panel reports repo/runtime signal from the same source path.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "ship-truth-boundary-check",
+          "type": "contract_read",
+          "command": "compare help-fund-hapa-capsule generated ship state against current parity contract",
+          "expectedEvidence": "Parity tier remains browser_walkable_pilot; no source/full parity claim is made by generated representation alone.",
+          "mutationAllowed": false
+        },
+        {
+          "id": "source-entrypoint-gap",
+          "type": "gap",
+          "command": "define a read-only source behavior check before equivalence can be claimed",
+          "expectedEvidence": "A source-specific command/API/CLI/doc check is selected and added to the adapter.",
+          "mutationAllowed": false
+        }
+      ],
+      "sourceAnchors": [
+        {
+          "id": "source-root",
+          "kind": "source_path",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/help-fun-d-hapa-plz/capsule",
+          "summary": "/Users/calderwong/Desktop/help-fun-d-hapa-plz/capsule"
+        },
+        {
+          "id": "readme",
+          "kind": "documentation",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/help-fun-d-hapa-plz/capsule/README.md",
+          "summary": "Help Fund Hapa Capsule"
+        },
+        {
+          "id": "agents",
+          "kind": "agent_protocol",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/help-fun-d-hapa-plz/capsule/AGENTS.md",
+          "summary": "Help Fund Hapa Capsule Agent Guide"
+        },
+        {
+          "id": "package-scripts",
+          "kind": "runtime_commands",
+          "status": "verified",
+          "href": "/Users/calderwong/Desktop/help-fun-d-hapa-plz/capsule/package.json",
+          "summary": "dev, build, preview"
+        },
+        {
+          "id": "python-entrypoint",
+          "kind": "runtime_commands",
+          "status": "missing",
+          "href": null,
+          "summary": "Python entrypoint not detected"
+        },
+        {
+          "id": "source-tree",
+          "kind": "source_surface",
+          "status": "observed_source",
+          "href": "/Users/calderwong/Desktop/help-fun-d-hapa-plz/capsule/src",
+          "summary": "src directory detected"
+        },
+        {
+          "id": "manifest",
+          "kind": "node_manifest",
+          "status": "missing",
+          "href": null,
+          "summary": "manifest not detected"
+        }
+      ],
+      "sourceExcerpts": {
+        "packageJson": "{\n  \"name\": \"help-fun-d-hapa-plz-capsule\",\n  \"private\": true,\n  \"version\": \"0.1.0\",\n  \"type\": \"module\",\n  \"scripts\": {\n    \"dev\": \"vite\",\n    \"build\": \"vite build\",\n    \"preview\": \"vite preview\"\n  },\n  \"dependencies\": {\n    \"react\": \"^18.2.0\",\n    \"react-dom\": \"^18.2.0\"\n  },\n  \"devDependencies\": {\n    \"@types/node\": \"^22.14.0\",\n    \"@types/react\": \"^18.2.55\",\n    \"@types/react-dom\": \"^18.2.19\",\n    \"@vitejs/plugin-react\": \"^4.2.1\",\n    \"autoprefixer\": \"^10.4.17\",\n    \"postcss\": \"^8.4.33\",\n    \"tailwindcss\": \"^3.4.1\",\n    \"typescript\": \"^5.3.3\",\n    \"vite\": \"^5.0.12\"\n  }\n}\n",
+        "readmeExcerpt": "# Help Fund Hapa Capsule\n\nVite/TypeScript capsule UI and supporting code for the help-fun-d-hapa-plz funding artifact bundle.\n\n## Status\n\nSource workspace normalized for local Hapa development on 2026-05-22.\n\n## Setup\n\n```bash\nnpm install\n```\n\n## Run\n\n```bash\nnpm run dev\n```\n\n## Test / verification\n\n```bash\nnpm test where configured\n```\n\n## Project structure\n\n- Source, tests, scripts, and app files live in this repository root unless noted otherwise.\n- Generated artifacts, databases, dependency folders, build outputs, and secrets are intentionally ignored by `.gitignore`.\n\n## Screenshots\n\nNo README screenshot has been captured yet for this source workspace. If a UI is promoted as canonical, store screenshots under `docs/assets/screenshots/` and embed them here.\n\n## License\n\nMIT License under Hapa.ai / Calder Wong. See `LICENSE`.\n\n\n<!-- HAPA-README-QUALITY-PASS-2026-05-22 -->\n\n## Hapa ecosystem context\n\n### Purpose\n\nFunding/simulator capsule UI and supporting TypeScript source for the help-fun-d-hapa-plz artifact bundle.\n\n### Current status\n\n- Status: **prototype capsule**.\n- Local source root: `${HAPA_NODE_ROOT}`.\n- This README is intended to be useful to both human operators and future agents: it should explain what the node is for, what it consumes, what it emits, how it connects to other Hapa nodes, and what should stay out of git.\n\n### Inputs\n\n- Funding narrative/spec data, simulator controls, bundled artifact context\n\n### Outputs\n\n- Capsule UI/build artifacts, simulator state, shareable funding artifact outputs\n\n### Interfaces\n\n- Vite/TypeScript capsule app\n- Schema/spec files in parent bundle\n- README/build scripts\n\n### Related Hapa nodes\n\n- [Hapa AG / Dev Proto](hapa://node/hapa-dev-proto) — Primary local-first app; many nodes feed it cards, assets, chat, debug, or projection data.\n- [Hapa Worldbuilding Wiki](hapa://node/hapa-worldbuilding-wiki) — Canonical Markdown graph for lore, nodes, names, cards, systems, and provenance.\n- [Overwatch](hapa://node/overwa",
+        "agentsExcerpt": "# Help Fund Hapa Capsule Agent Guide\n\n## Node Role\n\n`capsule` is the Vite/TypeScript funding/simulator capsule inside the `help-fun-d-hapa-plz` artifact bundle. It presents a shareable Hapa funding and simulation surface, not a core service node.\n\n## Source Of Truth\n\n- `README.md` defines current status, setup, run, and Hapa ecosystem context.\n- `package.json` defines the available Vite/TypeScript scripts.\n- `index.html` and source files define the capsule UI.\n- `SECURITY.md` defines publication secret checks.\n- Parent bundle files may provide the broader funding narrative/spec context.\n\n## Safe Edit Boundaries\n\n- Do not commit `.env`, private funding data, analytics credentials, local build outputs, generated media, or private simulator exports.\n- Keep external links, asks, and claims reviewable and source-backed.\n- Treat generated capsule builds and share bundles as output artifacts unless explicitly intended for Git.\n- Preserve any parent-bundle schema or handoff contract when changing simulator data.\n\n## Hapa Connectivity\n\n- Reads funding narrative/spec data, simulator controls, and parent artifact context.\n- Produces capsule UI state, build outputs, simulator artifacts, and shareable funding materials.\n- Related nodes: Hapa wiki, `hapa-dev-proto`, `hapa-cultivation-suite`, `hapa-lore-node`, and Overwatch operations.\n- Git can carry source/docs; campaign exports, media, and analytics data belong in `hapa-vault` or private release assets.\n\n## Verification\n\n```bash\nnpm install\nnpm run dev\n```\n\nUse the package scripts actually configured in `package.json` for any build/test claim.\n"
+      },
+      "commandResult": {
+        "command": "npm run build",
+        "cwd": "/Users/calderwong/Desktop/help-fun-d-hapa-plz/capsule",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 752,
+        "stdoutTail": "\n> help-fun-d-hapa-plz-capsule@0.1.0 build\n> vite build\n\nvite v5.4.21 building for production...\ntransforming...\n✓ 35 modules transformed.\nrendering chunks...\ncomputing gzip size...\ndist/index.html                   2.18 kB │ gzip:  1.06 kB\ndist/assets/index-DPtTwQ2O.css    8.34 kB │ gzip:  2.34 kB\ndist/assets/index-Dz1oJfCh.js   158.45 kB │ gzip: 50.76 kB\n✓ built in 502ms\n",
+        "stderrTail": "Browserslist: browsers data (caniuse-lite) is 6 months old. Please run:\n  npx update-browserslist-db@latest\n  Why you should do it regularly: https://github.com/browserslist/update-db#readme\n",
+        "outputHash": "c5a5df1a22f682307958c57b01f2b6a389f2b6927421464852295b91cd4273e8",
+        "passed": true
+      },
+      "roomProofRows": [
+        {
+          "roomName": "Archive",
+          "panel": "Archive Canon And Memory Archive Panel",
+          "socket": "archive-help-fund-hapa-capsule-card-socket",
+          "duty": "archive context: Archive",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Index Hall",
+          "panel": "Index Hall Canon And Memory Archive Panel",
+          "socket": "index-hall-help-fund-hapa-capsule-card-socket",
+          "duty": "archive context: Index Hall",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Lore Bridge",
+          "panel": "Lore Bridge Canon And Memory Archive Panel",
+          "socket": "lore-bridge-help-fund-hapa-capsule-card-socket",
+          "duty": "archive context: Lore Bridge",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        },
+        {
+          "roomName": "Review Alcove",
+          "panel": "Review Alcove Canon And Memory Archive Panel",
+          "socket": "review-alcove-help-fund-hapa-capsule-card-socket",
+          "duty": "archive context: Review Alcove",
+          "proofState": "source_command_observed_not_equivalent",
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "comparison note explaining match or gap against source behavior",
+            "human or verifier review before source behavior equivalence promotion"
+          ]
+        }
+      ],
+      "proofState": "read_only_source_command_passed_not_equivalent",
+      "remainingGates": [
+        "map command output to each generated room behavior",
+        "capture browser room/panel/socket proof",
+        "compare generated ship behavior against source behavior",
+        "record human or verifier review before source behavior equivalence promotion"
+      ],
+      "noGoClaims": [
+        "Do not claim source behavior equivalence until read-only source checks are run and attached.",
+        "Do not claim Unity behavior parity from this source-equivalence pack alone.",
+        "Do not claim physical phone acceptance from this source-equivalence pack.",
+        "Do not claim full parity until source, Unity, browser, workboard, telemetry, and phone gates are all proven."
+      ]
+    }
+  ],
+  "safety": {
+    "readOnlyCommandsOnly": true,
+    "credentialAccess": false,
+    "authorizationHeadersSent": 0,
+    "liveServiceCalls": false,
+    "datasetWrites": false,
+    "repoMutation": false,
+    "serviceStart": false,
+    "prefabWrites": false,
+    "persistentSceneWrites": false,
+    "sourceBehaviorEquivalenceClaimed": false,
+    "physicalPhoneAcceptanceClaimed": false,
+    "fullParityClaimed": false,
+    "rawSecretsStored": false
+  }
+}

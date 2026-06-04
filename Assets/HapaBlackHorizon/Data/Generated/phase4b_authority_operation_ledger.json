@@ -5,8 +5,8 @@
   "truthStatus": "authority_operation_ledger_contract",
   "humanGrant": {
     "grantId": "human-authorization-grant-2026-05-31",
-    "grantPath": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
-    "grantJsonPath": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/human_authorization_grant_2026_05_31.json",
+    "grantPath": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
+    "grantJsonPath": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/human_authorization_grant_2026_05_31.json",
     "scope": [
       "credential_access",
       "live_service_calls",
@@ -27,7 +27,7 @@
   },
   "operationContract": {
     "appendOnly": true,
-    "sourceOfTruth": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson",
+    "sourceOfTruth": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson",
     "storageRule": "Each privileged action appends start, checkpoint, result, and rollback events to Overwatch; generated ledger snapshots summarize without replacing the event log.",
     "requiredFields": [
       {
@@ -196,11 +196,11 @@
       "evidenceLinks": [
         {
           "label": "Phase 4B authority architecture pass",
-          "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4B_AUTHORITY_ARCHITECTURE_PASS_2026-05-31.md"
+          "href": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/PHASE4B_AUTHORITY_ARCHITECTURE_PASS_2026-05-31.md"
         },
         {
           "label": "Human authorization grant",
-          "href": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md"
+          "href": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md"
         }
       ],
       "rollback": {
@@ -244,25 +244,25 @@
   "sourceAnchors": [
     {
       "label": "Human authorization grant",
-      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
+      "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/HUMAN_AUTHORIZATION_GRANT_2026-05-31.md",
       "exists": true,
       "purpose": "Defines current authority scope."
     },
     {
       "label": "Human authorization grant JSON",
-      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/human_authorization_grant_2026_05_31.json",
+      "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/human_authorization_grant_2026_05_31.json",
       "exists": true,
       "purpose": "Machine-readable authority evidence."
     },
     {
       "label": "Phase 4B authority architecture pass",
-      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/PHASE4B_AUTHORITY_ARCHITECTURE_PASS_2026-05-31.md",
+      "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/PHASE4B_AUTHORITY_ARCHITECTURE_PASS_2026-05-31.md",
       "exists": true,
       "purpose": "Defines module and backlog strategy."
     },
     {
       "label": "Overwatch protocol",
-      "path": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/docs/OVERWATCH_KANBAN_PROTOCOL.md",
+      "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-overwatch-kanban/docs/OVERWATCH_KANBAN_PROTOCOL.md",
       "exists": true,
       "purpose": "Defines append-only board/event rules."
     }

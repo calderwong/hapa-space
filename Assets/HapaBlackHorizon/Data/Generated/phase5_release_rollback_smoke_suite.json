@@ -57,9 +57,9 @@
         "Confirm rollback manifest exists before write or includes an equivalent created-before-write proof."
       ],
       "evidence": [
-        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_authority_operation_ledger.json",
-        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_secret_profile_redaction_harness.json",
-        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_release_branch_rollback_runbook.json"
+        "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase4b_authority_operation_ledger.json",
+        "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase4b_secret_profile_redaction_harness.json",
+        "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase4b_release_branch_rollback_runbook.json"
       ],
       "status": "pass"
     },
@@ -78,12 +78,12 @@
         "Current target paths are visible or explicitly warned as unavailable."
       ],
       "evidence": [
-        "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-anvil-lance-live-dataset-promotion/rollback_manifest.json",
-        "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-asset-kit-prefab-library-promotion/rollback_manifest.json",
-        "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-canon-orbit-artifact-promotion-pack/rollback_manifest.json",
-        "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-generated-ship-prefab-promotion-pipeline/rollback_manifest.json",
-        "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-janus-worldstate-live-write-pilot/rollback_manifest.json",
-        "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-unity-persistence-promotion-pilot/rollback_manifest.json"
+        "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/rollback/phase4b-anvil-lance-live-dataset-promotion/rollback_manifest.json",
+        "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/rollback/phase4b-asset-kit-prefab-library-promotion/rollback_manifest.json",
+        "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/rollback/phase4b-canon-orbit-artifact-promotion-pack/rollback_manifest.json",
+        "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/rollback/phase4b-generated-ship-prefab-promotion-pipeline/rollback_manifest.json",
+        "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/rollback/phase4b-janus-worldstate-live-write-pilot/rollback_manifest.json",
+        "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/rollback/phase4b-unity-persistence-promotion-pilot/rollback_manifest.json"
       ],
       "status": "pass"
     },
@@ -100,9 +100,9 @@
         "Run `node hapa-overwatch-kanban/bin/overwatch-kanban.mjs smoke hapa-black-horizon-mvp`."
       ],
       "evidence": [
-        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/unity_generated_data_hub.json",
-        "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/operator_telemetry_dashboard_v1.json",
-        "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson"
+        "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/unity_generated_data_hub.json",
+        "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/operator_telemetry_dashboard_v1.json",
+        "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson"
       ],
       "status": "pass"
     },
@@ -130,7 +130,7 @@
       "id": "phase4b-anvil-lance-live-dataset-promotion-rollback-smoke",
       "taskId": "phase4b-anvil-lance-live-dataset-promotion",
       "category": "dataset",
-      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-anvil-lance-live-dataset-promotion/rollback_manifest.json",
+      "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/rollback/phase4b-anvil-lance-live-dataset-promotion/rollback_manifest.json",
       "exists": true,
       "sha256": "40038bb9ade1fcff2a9142a0d559f142faeb8083e32010740019e8d8646298f5",
       "checks": {
@@ -147,7 +147,7 @@
       },
       "backupChecks": [
         {
-          "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-anvil-lance-live-dataset-promotion/anvil-before-8923fb753d77e140.sqlite3",
+          "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/rollback/phase4b-anvil-lance-live-dataset-promotion/anvil-before-8923fb753d77e140.sqlite3",
           "expectedExists": true,
           "reason": "target backup object",
           "exists": true,
@@ -155,7 +155,7 @@
           "status": "pass"
         },
         {
-          "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-anvil-lance-live-dataset-promotion/lance-before-8923fb753d77e140.lance",
+          "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/rollback/phase4b-anvil-lance-live-dataset-promotion/lance-before-8923fb753d77e140.lance",
           "expectedExists": false,
           "reason": "dataset did not exist before write",
           "exists": false,
@@ -165,14 +165,14 @@
       ],
       "targetChecks": [
         {
-          "path": "$HAPA_DESKTOP_ROOT/hapa-anvil-node/data/hapa_anvil_node.sqlite3",
+          "path": "/Users/calderwong/Desktop/hapa-anvil-node/data/hapa_anvil_node.sqlite3",
           "kind": "target",
           "exists": true,
           "sha256": "a2a5ef66719adfc558fd244e95fb721c090327c3ab488e5fc6ba960b66aac355",
           "status": "pass"
         },
         {
-          "path": "$HAPA_DESKTOP_ROOT/hapa-lance-node/data/datasets/black-horizon-ship-cards-draft.lance",
+          "path": "/Users/calderwong/Desktop/hapa-lance-node/data/datasets/black-horizon-ship-cards-draft.lance",
           "kind": "target",
           "exists": true,
           "sha256": null,
@@ -194,7 +194,7 @@
       "id": "phase4b-asset-kit-prefab-library-promotion-rollback-smoke",
       "taskId": "phase4b-asset-kit-prefab-library-promotion",
       "category": "unity_asset",
-      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-asset-kit-prefab-library-promotion/rollback_manifest.json",
+      "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/rollback/phase4b-asset-kit-prefab-library-promotion/rollback_manifest.json",
       "exists": true,
       "sha256": "c4a13040f18f569c4da3b2718068ff44fbc59575dae1587b41e11debb94fc8d3",
       "checks": {
@@ -212,7 +212,7 @@
       "backupChecks": [],
       "targetChecks": [
         {
-          "path": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Prefabs/KitLibrary",
+          "path": "/Users/calderwong/hapa-space/Assets/HapaBlackHorizon/Prefabs/KitLibrary",
           "kind": "target",
           "exists": true,
           "sha256": null,
@@ -234,7 +234,7 @@
       "id": "phase4b-canon-orbit-artifact-promotion-pack-rollback-smoke",
       "taskId": "phase4b-canon-orbit-artifact-promotion-pack",
       "category": "canon_wiki",
-      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-canon-orbit-artifact-promotion-pack/rollback_manifest.json",
+      "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/rollback/phase4b-canon-orbit-artifact-promotion-pack/rollback_manifest.json",
       "exists": true,
       "sha256": "8143b8812754390532ea5bdea5289403145870d9eef87cd539efacaa2155ae38",
       "checks": {
@@ -251,7 +251,7 @@
       },
       "backupChecks": [
         {
-          "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-canon-orbit-artifact-promotion-pack/Index.md",
+          "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/rollback/phase4b-canon-orbit-artifact-promotion-pack/Index.md",
           "expectedExists": true,
           "reason": "backupFiles entry",
           "exists": true,
@@ -261,28 +261,28 @@
       ],
       "targetChecks": [
         {
-          "path": "$HAPA_DESKTOP_ROOT/Hapa_Worldbuilding_Wiki/Canon/Black Horizon Orbit Artifact Loop.md",
+          "path": "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Canon/Black Horizon Orbit Artifact Loop.md",
           "kind": "target",
           "exists": true,
           "sha256": "5e0249440c32a37b2fa23a210e3e4587afa57791863e1f8a94569cf537cd6ab5",
           "status": "pass"
         },
         {
-          "path": "$HAPA_DESKTOP_ROOT/Hapa_Worldbuilding_Wiki/Operations/Black Horizon Orbit Artifact Game Rules.md",
+          "path": "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Operations/Black Horizon Orbit Artifact Game Rules.md",
           "kind": "target",
           "exists": true,
           "sha256": "f94e1b8a99653cd2ed2aa5d49761eaf3a687d1c8645a696f1f825af73d5baa6b",
           "status": "pass"
         },
         {
-          "path": "$HAPA_DESKTOP_ROOT/Hapa_Worldbuilding_Wiki/Operations/Black Horizon Phase 4B Canon Orbit Artifact Promotion Pack.md",
+          "path": "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Operations/Black Horizon Phase 4B Canon Orbit Artifact Promotion Pack.md",
           "kind": "target",
           "exists": true,
           "sha256": "96217f0f17d6f2da9e70c4a03fe109a62f4b71dc64a8c9a02cc20775bc89885a",
           "status": "pass"
         },
         {
-          "path": "$HAPA_DESKTOP_ROOT/Hapa_Worldbuilding_Wiki/Canon/Index.md",
+          "path": "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki/Canon/Index.md",
           "kind": "target",
           "exists": true,
           "sha256": "97926a5aa585c074226ff466ce930a829d625f7840ce929f068f0b135074c2a8",
@@ -305,7 +305,7 @@
       "id": "phase4b-generated-ship-prefab-promotion-pipeline-rollback-smoke",
       "taskId": "phase4b-generated-ship-prefab-promotion-pipeline",
       "category": "unity_asset",
-      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-generated-ship-prefab-promotion-pipeline/rollback_manifest.json",
+      "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/rollback/phase4b-generated-ship-prefab-promotion-pipeline/rollback_manifest.json",
       "exists": true,
       "sha256": "9de784671dbf6cbbeedee06e92e2593848e397a039482f429b7f6479511f078c",
       "checks": {
@@ -323,7 +323,7 @@
       "backupChecks": [],
       "targetChecks": [
         {
-          "path": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Prefabs/Generated/BH_GeneratedShip_hapa_telemetry_node_AWACS.prefab",
+          "path": "/Users/calderwong/hapa-space/Assets/HapaBlackHorizon/Prefabs/Generated/BH_GeneratedShip_hapa_telemetry_node_AWACS.prefab",
           "kind": "target",
           "exists": true,
           "sha256": "6a5b74429625feff0feda84f7fe30f4c5c4f89342600c781e1ed622126e8941b",
@@ -345,7 +345,7 @@
       "id": "phase4b-janus-worldstate-live-write-pilot-rollback-smoke",
       "taskId": "phase4b-janus-worldstate-live-write-pilot",
       "category": "dataset",
-      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-janus-worldstate-live-write-pilot/rollback_manifest.json",
+      "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/rollback/phase4b-janus-worldstate-live-write-pilot/rollback_manifest.json",
       "exists": true,
       "sha256": "9bd5fca0347d9fe302c139469b5eb762e3dc8c93bb774d270161fcf9a99aa20d",
       "checks": {
@@ -362,7 +362,7 @@
       },
       "backupChecks": [
         {
-          "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-janus-worldstate-live-write-pilot/janus-worldstate-before-authop-janus-live-write-eca997874f73a1c4.sqlite3",
+          "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/rollback/phase4b-janus-worldstate-live-write-pilot/janus-worldstate-before-authop-janus-live-write-eca997874f73a1c4.sqlite3",
           "expectedExists": true,
           "reason": "manifest backup object",
           "exists": true,
@@ -372,7 +372,7 @@
       ],
       "targetChecks": [
         {
-          "path": "$HAPA_DESKTOP_ROOT/hapa-janus-world-node/data/hapa_janus_world_node.sqlite3",
+          "path": "/Users/calderwong/Desktop/hapa-janus-world-node/data/hapa_janus_world_node.sqlite3",
           "kind": "target",
           "exists": true,
           "sha256": "ac55eb1b842021291873e1b54cc5fd35fc589309de994b1b7a074446ba5d969e",
@@ -395,7 +395,7 @@
       "id": "phase4b-unity-persistence-promotion-pilot-rollback-smoke",
       "taskId": "phase4b-unity-persistence-promotion-pilot",
       "category": "unity_asset",
-      "path": "$HAPA_COMPILER_WORKSPACE/hapa-mvp-demo-notes/rollback/phase4b-unity-persistence-promotion-pilot/rollback_manifest.json",
+      "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-mvp-demo-notes/rollback/phase4b-unity-persistence-promotion-pilot/rollback_manifest.json",
       "exists": true,
       "sha256": "ea0559f9eecce5a5fff4ec19d718364d24b0de1c127821145eabd8fc6e8ab680",
       "checks": {
@@ -413,7 +413,7 @@
       "backupChecks": [],
       "targetChecks": [
         {
-          "path": "$HAPA_SPACE_ROOT/Assets/HapaBlackHorizon/Prefabs/Generated/BH_AuthorityLedgerBeacon.prefab",
+          "path": "/Users/calderwong/hapa-space/Assets/HapaBlackHorizon/Prefabs/Generated/BH_AuthorityLedgerBeacon.prefab",
           "kind": "target",
           "exists": true,
           "sha256": "023e83ad794a15e6ef1f1f923912b49d22461bfd4767b2509c56866d129cef9c",
@@ -437,7 +437,7 @@
   "p5ArtifactChecks": [
     {
       "id": "phase5_review_to_release_candidate_burn_down",
-      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_review_to_release_candidate_burn_down.json",
+      "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase5_review_to_release_candidate_burn_down.json",
       "exists": true,
       "sha256": "1f1e072f2dfabb7def7dabfea88c5008d7a3c51597a6433d090e6272bd0f26ef",
       "truthStatus": "release_candidate_burn_down",
@@ -445,7 +445,7 @@
     },
     {
       "id": "phase5_operator_alpha_demo_route",
-      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_operator_alpha_demo_route.json",
+      "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase5_operator_alpha_demo_route.json",
       "exists": true,
       "sha256": "294311cf4d18528984c45f469c399e52cc8e0dc2b8b69f9dc4c0255af924718d",
       "truthStatus": "operator_alpha_demo_route",
@@ -453,7 +453,7 @@
     },
     {
       "id": "phase5_unity_operator_alpha_scene_hardening",
-      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_unity_operator_alpha_scene_hardening.json",
+      "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase5_unity_operator_alpha_scene_hardening.json",
       "exists": true,
       "sha256": "7233894fa6d58c0ef74857da2cc2f52ef821084dbe31a731878dd6215cc5e476",
       "truthStatus": "verified_runtime_scene_hardening_contract",
@@ -461,7 +461,7 @@
     },
     {
       "id": "phase5_live_telemetry_control_plane_alpha",
-      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_live_telemetry_control_plane_alpha.json",
+      "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase5_live_telemetry_control_plane_alpha.json",
       "exists": true,
       "sha256": "ad26a166b4e5420487a49c6647a4bf2d22ac3def276c621ca63f4d48ef69054a",
       "truthStatus": "operator_alpha_control_plane",
@@ -469,7 +469,7 @@
     },
     {
       "id": "phase5_ship_card_deck_builder_alpha",
-      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_ship_card_deck_builder_alpha.json",
+      "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase5_ship_card_deck_builder_alpha.json",
       "exists": true,
       "sha256": "19b82442d45a67b6486f522375a51f7851341d54cde4d6bc66c3baf80d15ed4b",
       "truthStatus": "operator_alpha_deck_builder_contract",
@@ -477,7 +477,7 @@
     },
     {
       "id": "phase5_agent_crew_ops_console_alpha",
-      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_agent_crew_ops_console_alpha.json",
+      "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase5_agent_crew_ops_console_alpha.json",
       "exists": true,
       "sha256": "be23e4698bed29735ca97c09a2d1cdc860bbd4086bf05b689171b452d641b03d",
       "truthStatus": "operator_alpha_agent_crew_ops_console_contract",
@@ -514,35 +514,35 @@
   "sourceAnchors": [
     {
       "label": "rollback runbook",
-      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_release_branch_rollback_runbook.json",
+      "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase4b_release_branch_rollback_runbook.json",
       "purpose": "source rollback rules and required fields",
       "exists": true,
       "sha256": "c86b6014a295b47fae6bd5ecfc4aec91891e3bc11f30fbc7c2bf1d8a5aa7b052"
     },
     {
       "label": "authority ledger",
-      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_authority_operation_ledger.json",
+      "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase4b_authority_operation_ledger.json",
       "purpose": "authority operation record source",
       "exists": true,
       "sha256": "0b9be7496cbfc8b0605a1435e4f5dcfb136edca1515c3814b6110667938dea31"
     },
     {
       "label": "secret redaction harness",
-      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase4b_secret_profile_redaction_harness.json",
+      "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase4b_secret_profile_redaction_harness.json",
       "purpose": "secret boundary source",
       "exists": true,
       "sha256": "e8efcadb638ee948193019c839a6067823eb24014d1f6e83cd8cee39da850665"
     },
     {
       "label": "live telemetry control plane",
-      "path": "$HAPA_COMPILER_WORKSPACE/hapa-fleet-compiler/phase5_live_telemetry_control_plane_alpha.json",
+      "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase5_live_telemetry_control_plane_alpha.json",
       "purpose": "authorized outcomes and failure states",
       "exists": true,
       "sha256": "ad26a166b4e5420487a49c6647a4bf2d22ac3def276c621ca63f4d48ef69054a"
     },
     {
       "label": "Overwatch event log",
-      "path": "$HAPA_COMPILER_WORKSPACE/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson",
+      "path": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson",
       "purpose": "append-only board state source",
       "exists": true,
       "sha256": "cf17faaa2962f27fc4d345906a7bf8f71fb224e841008de26707a1d0ff7641bf"

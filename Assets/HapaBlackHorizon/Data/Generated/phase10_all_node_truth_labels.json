@@ -1,0 +1,3492 @@
+{
+  "schemaVersion": "0.1.0",
+  "generatedAt": "2026-06-03T23:25:10.789Z",
+  "truthStatus": "phase10_truth_label_contract",
+  "source": {
+    "representationContract": "phase10_all_node_representation.json",
+    "representationHash": "11a0f98877216b0d9b0101e5c23a94e9eb55ba65c01f50b0bb8a8eb6dc70af46",
+    "cardDeck": "phase10_expanded_node_card_deck.json",
+    "cardDeckHash": "8317988389321166621e571b08b5562e302e78fd021e2fbc2cef8b1cef0d2796",
+    "workboardLinkage": "phase10_all_node_workboard_linkage.json",
+    "workboardLinkageHash": "d77e59a6c5627a9473a9ba6514b7e4b5bca16bb55f38836eb9067dafbefa1b1c",
+    "promotionPilots": "phase12_runtime_promotion_pilots.json",
+    "promotionPilotsHash": "1d73ad7f5c711de583116dcf9b18f8d60219a1febfbf6b654c2ecc4a31853d59"
+  },
+  "summary": {
+    "nodeCount": 52,
+    "runtimeBackedCount": 49,
+    "buildableCount": 49,
+    "walkableInteriorCount": 49,
+    "previewOnlyCount": 3,
+    "prototypePreviewCount": 3,
+    "boardLinkedCount": 52,
+    "canonPromotedCount": 0,
+    "generatedAssetPromotedCount": 0,
+    "representationStatusCounts": {
+      "core_fleet_ship": 10,
+      "prototype_candidate": 1,
+      "source_core_candidate": 12,
+      "node_map_candidate": 10,
+      "discovered_local_candidate": 19
+    },
+    "primaryTruthCounts": {
+      "runtime-backed / buildable / walkable / not canon-promoted": 49,
+      "represented-only / preview-only / not-walkable / not canon-promoted": 3
+    }
+  },
+  "labels": [
+    {
+      "nodeId": "hapa-dev-proto",
+      "displayName": "hapa-dev-proto",
+      "representationStatus": "core_fleet_ship",
+      "representationLabel": "Core Fleet Ship",
+      "cardState": "built",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "runtime-backed core fleet ship",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime",
+        "Buildable",
+        "Walkable",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": true,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/hapa-dev-proto",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-dev-proto",
+        "cardId": "hapa-ship-card-hapa-dev-proto",
+        "promotionStage": null,
+        "promotionEvidence": [],
+        "sourceTruthLabels": [
+          "verified_node_map",
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-telemetry-node",
+      "displayName": "hapa-telemetry-node",
+      "representationStatus": "core_fleet_ship",
+      "representationLabel": "Core Fleet Ship",
+      "cardState": "built",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "runtime-backed core fleet ship",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime",
+        "Buildable",
+        "Walkable",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": true,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/hapa-telemetry-node",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-telemetry-node",
+        "cardId": "hapa-ship-card-hapa-telemetry-node",
+        "promotionStage": null,
+        "promotionEvidence": [],
+        "sourceTruthLabels": [
+          "verified_node_map",
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-anvil-node",
+      "displayName": "hapa-anvil-node",
+      "representationStatus": "core_fleet_ship",
+      "representationLabel": "Core Fleet Ship",
+      "cardState": "built",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "runtime-backed core fleet ship",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime",
+        "Buildable",
+        "Walkable",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": true,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/hapa-anvil-node",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-anvil-node",
+        "cardId": "hapa-ship-card-hapa-anvil-node",
+        "promotionStage": null,
+        "promotionEvidence": [],
+        "sourceTruthLabels": [
+          "verified_node_map",
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-lance-node",
+      "displayName": "hapa-lance-node",
+      "representationStatus": "core_fleet_ship",
+      "representationLabel": "Core Fleet Ship",
+      "cardState": "built",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "runtime-backed core fleet ship",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime",
+        "Buildable",
+        "Walkable",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": true,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/hapa-lance-node",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-lance-node",
+        "cardId": "hapa-ship-card-hapa-lance-node",
+        "promotionStage": null,
+        "promotionEvidence": [],
+        "sourceTruthLabels": [
+          "verified_node_map",
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-worldbuilding-wiki",
+      "displayName": "Hapa Worldbuilding Wiki",
+      "representationStatus": "core_fleet_ship",
+      "representationLabel": "Core Fleet Ship",
+      "cardState": "built",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "runtime-backed core fleet ship",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime",
+        "Buildable",
+        "Walkable",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": true,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-worldbuilding-wiki",
+        "cardId": "hapa-ship-card-hapa-worldbuilding-wiki",
+        "promotionStage": null,
+        "promotionEvidence": [],
+        "sourceTruthLabels": [
+          "verified_node_map",
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-open-tasks-node",
+      "displayName": "hapa-open-tasks-node",
+      "representationStatus": "core_fleet_ship",
+      "representationLabel": "Core Fleet Ship",
+      "cardState": "built",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "runtime-backed core fleet ship",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime",
+        "Buildable",
+        "Walkable",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": true,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/hapa-open-tasks-node",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-open-tasks-node",
+        "cardId": "hapa-ship-card-hapa-open-tasks-node",
+        "promotionStage": null,
+        "promotionEvidence": [],
+        "sourceTruthLabels": [
+          "verified_node_map",
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-chat-app",
+      "displayName": "hapa-chat-app",
+      "representationStatus": "core_fleet_ship",
+      "representationLabel": "Core Fleet Ship",
+      "cardState": "built",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "runtime-backed core fleet ship",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime",
+        "Buildable",
+        "Walkable",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": true,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/hapa-chat-app",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-chat-app",
+        "cardId": "hapa-ship-card-hapa-chat-app",
+        "promotionStage": null,
+        "promotionEvidence": [],
+        "sourceTruthLabels": [
+          "verified_node_map",
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-janus-world-node",
+      "displayName": "hapa-janus-world-node",
+      "representationStatus": "core_fleet_ship",
+      "representationLabel": "Core Fleet Ship",
+      "cardState": "built",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "runtime-backed core fleet ship",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime",
+        "Buildable",
+        "Walkable",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": true,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/hapa-janus-world-node",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-janus-world-node",
+        "cardId": "hapa-ship-card-hapa-janus-world-node",
+        "promotionStage": null,
+        "promotionEvidence": [],
+        "sourceTruthLabels": [
+          "verified_node_map",
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-keys-node",
+      "displayName": "hapa-keys-node",
+      "representationStatus": "core_fleet_ship",
+      "representationLabel": "Core Fleet Ship",
+      "cardState": "built",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "runtime-backed core fleet ship",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime",
+        "Buildable",
+        "Walkable",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": true,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/hapa-keys-node",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-keys-node",
+        "cardId": "hapa-ship-card-hapa-keys-node",
+        "promotionStage": null,
+        "promotionEvidence": [],
+        "sourceTruthLabels": [
+          "verified_node_map",
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-mlx-station",
+      "displayName": "hapa-mlx-station",
+      "representationStatus": "core_fleet_ship",
+      "representationLabel": "Core Fleet Ship",
+      "cardState": "built",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "runtime-backed core fleet ship",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime",
+        "Buildable",
+        "Walkable",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": true,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/hapa-mlx-station",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-mlx-station",
+        "cardId": "hapa-ship-card-hapa-mlx-station",
+        "promotionStage": null,
+        "promotionEvidence": [],
+        "sourceTruthLabels": [
+          "verified_node_map",
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-space",
+      "displayName": "hapa-space",
+      "representationStatus": "prototype_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "boardState": "blocked_attention",
+      "pressureBand": "high",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "Prototype Candidate promoted browser runtime pilot",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "blocked_attention Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Source Anchored",
+        "Not Full Parity",
+        "blocked attention"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not claim Unity runtime verification from this Batch 1 browser promotion.",
+        "Do not claim original/reference source behavior equivalence from generated source anchors alone.",
+        "Do not claim physical phone acceptance without a real phone artifact.",
+        "Do not claim generated asset promotion or canon promotion from this apply.",
+        "Do not claim full all-node ship parity from this Batch 1 promotion."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/hapa-space",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-black-horizon-mvp",
+        "cardId": "hapa-ship-card-hapa-space",
+        "promotionStage": "browser_runtime_walkable_pilot",
+        "promotionEvidence": [
+          "source-root: /Users/calderwong/hapa-space",
+          "readme: Hapa Black Horizon Fleet MVP",
+          "agents: Hapa Space Agent Protocol",
+          "manifest: hapa.manifest.json",
+          "Phase 13 Prototype Batch 1 source-anchor pack marked this node source-anchor ready for browser/runtime promotion.",
+          "Phase 13 Prototype Batch 1 apply promoted this node into browser/runtime walkable pilot state only.",
+          "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+        ],
+        "sourceTruthLabels": [
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa",
+      "displayName": "hapa",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "Source-Core Candidate promoted browser runtime pilot",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not claim Unity prefab/runtime parity for this pilot yet.",
+        "Do not claim original/reference behavior parity for this pilot yet.",
+        "Do not claim physical phone acceptance for this pilot yet.",
+        "Do not claim full all-node parity from this pilot.",
+        "Do not claim canon or generated asset promotion from this pilot."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/hapa",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa",
+        "cardId": "hapa-ship-card-hapa",
+        "promotionStage": "browser_runtime_walkable_pilot",
+        "promotionEvidence": [
+          "verified local source path /Users/calderwong/Desktop/hapa",
+          "Quest Keeper board linked at http://127.0.0.1:5181/?project=hapa-app-hapa",
+          "Phase 11 generated Bridge, Dispatch, Review Gate, and Comms rooms exist",
+          "Phase 13 promotion wave 1 selected this node as ecosystem command/reference root"
+        ],
+        "sourceTruthLabels": [
+          "verified_node_map",
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "qwen-creative-writer-agent",
+      "displayName": "QwenCreativeWriterAgent",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "boardState": "ready",
+      "pressureBand": "low",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "Source-Core Candidate promoted browser runtime pilot",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not claim Unity prefab/runtime parity for this Wave 2 pilot yet.",
+        "Do not claim original/reference source behavior equivalence for this Wave 2 pilot yet.",
+        "Do not claim physical phone acceptance for this Wave 2 pilot yet.",
+        "Do not claim full all-node parity from this Wave 2 pilot.",
+        "Do not claim canon or generated asset promotion from this Wave 2 pilot."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Documents/Codex/2026-05-27/you-are-an-expert-hapa-protocol-4",
+        "boardUrl": "http://127.0.0.1:5181/?project=qwen-creative-writer-agent",
+        "cardId": "hapa-ship-card-qwen-creative-writer-agent",
+        "promotionStage": "browser_runtime_walkable_pilot",
+        "promotionEvidence": [
+          "Wave 2 shortlist rank 5 with score 112.",
+          "Current release lane: prototype_spec_ready_for_promotion_review.",
+          "Generated buildout hull: Quest Relay Carrier with 4 rooms.",
+          "Card deck state before promotion: core-candidate / rarity Legendary.",
+          "Source path: /Users/calderwong/Documents/Codex/2026-05-27/you-are-an-expert-hapa-protocol-4.",
+          "Phase 13 Wave 2 apply promoted this node into browser/runtime walkable pilot state.",
+          "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+        ],
+        "sourceTruthLabels": [
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-wiki-growth-agent",
+      "displayName": "hapa-wiki-growth-agent",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "Source-Core Candidate promoted browser runtime pilot",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Source Anchored",
+        "Not Full Parity",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not claim Unity runtime verification from this Batch 1 browser promotion.",
+        "Do not claim original/reference source behavior equivalence from generated source anchors alone.",
+        "Do not claim physical phone acceptance without a real phone artifact.",
+        "Do not claim generated asset promotion or canon promotion from this apply.",
+        "Do not claim full all-node ship parity from this Batch 1 promotion."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/hapa-wiki-growth-agent",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-wiki-growth-agent",
+        "cardId": "hapa-ship-card-hapa-wiki-growth-agent",
+        "promotionStage": "browser_runtime_walkable_pilot",
+        "promotionEvidence": [
+          "source-root: /Users/calderwong/Desktop/hapa-wiki-growth-agent",
+          "readme: Hapa Wiki Growth Agent",
+          "agents: Hapa Wiki Growth Agent — AI Operating Context",
+          "Phase 13 Prototype Batch 1 source-anchor pack marked this node source-anchor ready for browser/runtime promotion.",
+          "Phase 13 Prototype Batch 1 apply promoted this node into browser/runtime walkable pilot state only.",
+          "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+        ],
+        "sourceTruthLabels": [
+          "verified_node_map",
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-wiki-viewer",
+      "displayName": "hapa-wiki-viewer",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "Source-Core Candidate promoted browser runtime pilot",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not claim Unity prefab/runtime parity for this Wave 2 pilot yet.",
+        "Do not claim original/reference source behavior equivalence for this Wave 2 pilot yet.",
+        "Do not claim physical phone acceptance for this Wave 2 pilot yet.",
+        "Do not claim full all-node parity from this Wave 2 pilot.",
+        "Do not claim canon or generated asset promotion from this Wave 2 pilot."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/hapa-wiki-viewer",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-wiki-viewer",
+        "cardId": "hapa-ship-card-hapa-wiki-viewer",
+        "promotionStage": "browser_runtime_walkable_pilot",
+        "promotionEvidence": [
+          "Wave 2 shortlist rank 2 with score 116.",
+          "Current release lane: prototype_spec_ready_for_promotion_review.",
+          "Generated buildout hull: Quest Relay Carrier with 4 rooms.",
+          "Card deck state before promotion: core-candidate / rarity Legendary.",
+          "Source path: /Users/calderwong/Desktop/hapa-wiki-viewer.",
+          "Phase 13 Wave 2 apply promoted this node into browser/runtime walkable pilot state.",
+          "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+        ],
+        "sourceTruthLabels": [
+          "verified_node_map",
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "overwatch",
+      "displayName": ".Overwatch",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "Source-Core Candidate promoted browser runtime pilot",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Source Anchored",
+        "Not Full Parity",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not claim Unity runtime verification from this Batch 1 browser promotion.",
+        "Do not claim original/reference source behavior equivalence from generated source anchors alone.",
+        "Do not claim physical phone acceptance without a real phone artifact.",
+        "Do not claim generated asset promotion or canon promotion from this apply.",
+        "Do not claim full all-node ship parity from this Batch 1 promotion."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/.Overwatch",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-overwatch",
+        "cardId": "hapa-ship-card-overwatch",
+        "promotionStage": "browser_runtime_walkable_pilot",
+        "promotionEvidence": [
+          "source-root: /Users/calderwong/Desktop/.Overwatch",
+          "readme: Overwatch — Hapa.ai Node Ecosystem Knowledgebase",
+          "agents: AGENTS.md",
+          "Phase 13 Prototype Batch 1 source-anchor pack marked this node source-anchor ready for browser/runtime promotion.",
+          "Phase 13 Prototype Batch 1 apply promoted this node into browser/runtime walkable pilot state only.",
+          "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+        ],
+        "sourceTruthLabels": [
+          "verified_node_map",
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-overwatch-kanban",
+      "displayName": "hapa-overwatch-kanban",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "Source-Core Candidate promoted browser runtime pilot",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not claim Unity prefab/runtime parity for this pilot yet.",
+        "Do not claim original/reference behavior parity for this pilot yet.",
+        "Do not claim physical phone acceptance for this pilot yet.",
+        "Do not claim full all-node parity from this pilot.",
+        "Do not claim canon or generated asset promotion from this pilot."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-overwatch-kanban",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-overwatch-kanban",
+        "cardId": "hapa-ship-card-hapa-overwatch-kanban",
+        "promotionStage": "browser_runtime_walkable_pilot",
+        "promotionEvidence": [
+          "verified local source path /Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-overwatch-kanban",
+          "Quest Keeper board linked at http://127.0.0.1:5181/?project=hapa-app-hapa-overwatch-kanban",
+          "Phase 11 generated Bridge, Dispatch, Review Gate, and Comms rooms exist",
+          "Phase 13 promotion wave 1 selected this node as append-only coordination and telemetry ship"
+        ],
+        "sourceTruthLabels": [
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-agent-registry-node",
+      "displayName": "hapa-agent-registry-node",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "Source-Core Candidate promoted browser runtime pilot",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not claim Unity prefab/runtime parity for this Wave 2 pilot yet.",
+        "Do not claim original/reference source behavior equivalence for this Wave 2 pilot yet.",
+        "Do not claim physical phone acceptance for this Wave 2 pilot yet.",
+        "Do not claim full all-node parity from this Wave 2 pilot.",
+        "Do not claim canon or generated asset promotion from this Wave 2 pilot."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/hapa-agent-registry-node",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-agent-registry-node",
+        "cardId": "hapa-ship-card-hapa-agent-registry-node",
+        "promotionStage": "browser_runtime_walkable_pilot",
+        "promotionEvidence": [
+          "Wave 2 shortlist rank 4 with score 113.",
+          "Current release lane: prototype_spec_ready_for_promotion_review.",
+          "Generated buildout hull: Agent Registry Tender with 4 rooms.",
+          "Card deck state before promotion: core-candidate / rarity Epic.",
+          "Source path: /Users/calderwong/Desktop/hapa-agent-registry-node.",
+          "Phase 13 Wave 2 apply promoted this node into browser/runtime walkable pilot state.",
+          "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+        ],
+        "sourceTruthLabels": [
+          "verified_node_map",
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-quest-keeper",
+      "displayName": "hapa-quest-keeper",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "Source-Core Candidate promoted browser runtime pilot",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not claim Unity prefab/runtime parity for this pilot yet.",
+        "Do not claim original/reference behavior parity for this pilot yet.",
+        "Do not claim physical phone acceptance for this pilot yet.",
+        "Do not claim full all-node parity from this pilot.",
+        "Do not claim canon or generated asset promotion from this pilot."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/hapa-quest-keeper",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-quest-keeper",
+        "cardId": "hapa-ship-card-hapa-quest-keeper",
+        "promotionStage": "browser_runtime_walkable_pilot",
+        "promotionEvidence": [
+          "verified local source path /Users/calderwong/Desktop/hapa-quest-keeper",
+          "Quest Keeper board linked at http://127.0.0.1:5181/?project=hapa-quest-keeper",
+          "Phase 11 generated Bridge, Dispatch, Review Gate, and Comms rooms exist",
+          "Phase 13 promotion wave 1 selected this node as quest/board audit and task surface ship"
+        ],
+        "sourceTruthLabels": [
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-cultivation-suite",
+      "displayName": "hapa-cultivation-suite",
+      "representationStatus": "node_map_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "Node-Map Candidate promoted browser runtime pilot",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not claim Unity prefab/runtime parity for this Wave 2 pilot yet.",
+        "Do not claim original/reference source behavior equivalence for this Wave 2 pilot yet.",
+        "Do not claim physical phone acceptance for this Wave 2 pilot yet.",
+        "Do not claim full all-node parity from this Wave 2 pilot.",
+        "Do not claim canon or generated asset promotion from this Wave 2 pilot."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/pulse-node-proto-dev/hapa-cultivation-suite",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-cultivation-suite",
+        "cardId": "hapa-ship-card-hapa-cultivation-suite",
+        "promotionStage": "browser_runtime_walkable_pilot",
+        "promotionEvidence": [
+          "Wave 2 shortlist rank 3 with score 115.",
+          "Current release lane: prototype_spec_ready_for_promotion_review.",
+          "Generated buildout hull: Card Foundry Cruiser with 4 rooms.",
+          "Card deck state before promotion: prototype / rarity Epic.",
+          "Source path: /Users/calderwong/Desktop/pulse-node-proto-dev/hapa-cultivation-suite.",
+          "Phase 13 Wave 2 apply promoted this node into browser/runtime walkable pilot state.",
+          "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+        ],
+        "sourceTruthLabels": [
+          "verified_node_map",
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-living-comic",
+      "displayName": "hapa-living-comic",
+      "representationStatus": "node_map_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "Node-Map Candidate promoted browser runtime pilot",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not promote this shortlist/contract by itself.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/hapa-living-comic",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-living-comic",
+        "cardId": "hapa-ship-card-hapa-living-comic",
+        "promotionStage": "browser_runtime_walkable_pilot",
+        "promotionEvidence": [
+          "Wave 4 shortlist rank 4 with score 103.",
+          "Current release lane: prototype_spec_ready_for_promotion_review.",
+          "Generated buildout hull: Command App Cruiser with 4 rooms.",
+          "Card deck state before promotion: prototype / rarity Epic.",
+          "Source path: /Users/calderwong/Desktop/hapa-living-comic.",
+          "Phase 13 Wave 4 apply promoted this node into browser/runtime walkable pilot state.",
+          "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+        ],
+        "sourceTruthLabels": [
+          "verified_node_map",
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-spec-scaffold",
+      "displayName": "hapa-spec-scaffold",
+      "representationStatus": "node_map_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "Node-Map Candidate promoted browser runtime pilot",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Source Anchored",
+        "Not Full Parity",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not claim Unity runtime verification from this Batch 2 browser promotion.",
+        "Do not claim original/reference source behavior equivalence from generated source anchors alone.",
+        "Do not claim physical phone acceptance without a real phone artifact.",
+        "Do not claim generated asset promotion or canon promotion from this apply.",
+        "Do not claim full all-node ship parity from this Batch 2 promotion."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/hapa-spec-scaffold",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-spec-scaffold",
+        "cardId": "hapa-ship-card-hapa-spec-scaffold",
+        "promotionStage": "browser_runtime_walkable_pilot",
+        "promotionEvidence": [
+          "source-root: /Users/calderwong/Desktop/hapa-spec-scaffold",
+          "readme: Hapa Spec Scaffold",
+          "agents: AGENTS.md — Hapa Spec Scaffold",
+          "Phase 13 Prototype Batch 2 source-anchor pack marked this node source-anchor ready for browser/runtime promotion.",
+          "Phase 13 Prototype Batch 2 apply promoted this node into browser/runtime walkable pilot state only.",
+          "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+        ],
+        "sourceTruthLabels": [
+          "verified_node_map",
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-song-registry",
+      "displayName": "hapa-song-registry",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "Source-Core Candidate promoted browser runtime pilot",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not claim Unity prefab/runtime parity for this Wave 2 pilot yet.",
+        "Do not claim original/reference source behavior equivalence for this Wave 2 pilot yet.",
+        "Do not claim physical phone acceptance for this Wave 2 pilot yet.",
+        "Do not claim full all-node parity from this Wave 2 pilot.",
+        "Do not claim canon or generated asset promotion from this Wave 2 pilot."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/hapa-song-registry",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-song-registry",
+        "cardId": "hapa-ship-card-hapa-song-registry",
+        "promotionStage": "browser_runtime_walkable_pilot",
+        "promotionEvidence": [
+          "Wave 2 shortlist rank 1 with score 121.",
+          "Current release lane: prototype_spec_ready_for_promotion_review.",
+          "Generated buildout hull: Agent Registry Tender with 4 rooms.",
+          "Card deck state before promotion: core-candidate / rarity Epic.",
+          "Source path: /Users/calderwong/Desktop/hapa-song-registry.",
+          "Phase 13 Wave 2 apply promoted this node into browser/runtime walkable pilot state.",
+          "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+        ],
+        "sourceTruthLabels": [
+          "verified_node_map",
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-drama",
+      "displayName": "hapa-drama",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "Discovered Local Candidate promoted browser runtime pilot",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not claim Unity prefab/runtime parity for this pilot yet.",
+        "Do not claim original/reference behavior parity for this pilot yet.",
+        "Do not claim physical phone acceptance for this pilot yet.",
+        "Do not claim full all-node parity from this pilot.",
+        "Do not claim canon or generated asset promotion from this pilot."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/hapa-drama",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-drama",
+        "cardId": "hapa-ship-card-hapa-drama",
+        "promotionStage": "browser_runtime_walkable_pilot",
+        "promotionEvidence": [
+          "verified local source path /Users/calderwong/Desktop/hapa-drama",
+          "Quest Keeper board linked at http://127.0.0.1:5181/?project=hapa-app-hapa-drama",
+          "Phase 11 generated rooms, panels, sockets, crew, and duties exist",
+          "Phase 12 human-authorized pilot for first non-core walkable browser runtime lane"
+        ],
+        "sourceTruthLabels": [
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "consul-node-proto",
+      "displayName": "Consul Node Proto",
+      "representationStatus": "node_map_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "Node-Map Candidate promoted browser runtime pilot",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Source Anchored",
+        "Not Full Parity",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not claim Unity runtime verification from this Batch 1 browser promotion.",
+        "Do not claim original/reference source behavior equivalence from generated source anchors alone.",
+        "Do not claim physical phone acceptance without a real phone artifact.",
+        "Do not claim generated asset promotion or canon promotion from this apply.",
+        "Do not claim full all-node ship parity from this Batch 1 promotion."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/Consul Node Proto",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-consul-node-proto",
+        "cardId": "hapa-ship-card-consul-node-proto",
+        "promotionStage": "browser_runtime_walkable_pilot",
+        "promotionEvidence": [
+          "source-root: /Users/calderwong/Desktop/Consul Node Proto",
+          "readme: Consul Node Proto",
+          "agents: Consul Node Proto Agent Guide",
+          "Phase 13 Prototype Batch 1 source-anchor pack marked this node source-anchor ready for browser/runtime promotion.",
+          "Phase 13 Prototype Batch 1 apply promoted this node into browser/runtime walkable pilot state only.",
+          "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+        ],
+        "sourceTruthLabels": [
+          "verified_node_map",
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "cymatica",
+      "displayName": "Cymatica",
+      "representationStatus": "node_map_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "Node-Map Candidate promoted browser runtime pilot",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not promote this shortlist/contract by itself.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/Project Cymatica_Vision/cymatica",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-cymatica",
+        "cardId": "hapa-ship-card-cymatica",
+        "promotionStage": "browser_runtime_walkable_pilot",
+        "promotionEvidence": [
+          "Wave 4 shortlist rank 5 with score 102.",
+          "Current release lane: prototype_spec_ready_for_promotion_review.",
+          "Generated buildout hull: Media Fabricator Carrier with 4 rooms.",
+          "Card deck state before promotion: prototype / rarity Epic.",
+          "Source path: /Users/calderwong/Desktop/Project Cymatica_Vision/cymatica.",
+          "Phase 13 Wave 4 apply promoted this node into browser/runtime walkable pilot state.",
+          "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+        ],
+        "sourceTruthLabels": [
+          "verified_node_map",
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-avatar-node",
+      "displayName": "hapa-avatar-node",
+      "representationStatus": "node_map_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "Node-Map Candidate promoted browser runtime pilot",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Source Anchored",
+        "Not Full Parity",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not claim Unity runtime verification from this Batch 1 browser promotion.",
+        "Do not claim original/reference source behavior equivalence from generated source anchors alone.",
+        "Do not claim physical phone acceptance without a real phone artifact.",
+        "Do not claim generated asset promotion or canon promotion from this apply.",
+        "Do not claim full all-node ship parity from this Batch 1 promotion."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/hapa-avatar-node",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-avatar-node",
+        "cardId": "hapa-ship-card-hapa-avatar-node",
+        "promotionStage": "browser_runtime_walkable_pilot",
+        "promotionEvidence": [
+          "source-root: /Users/calderwong/Desktop/hapa-avatar-node",
+          "readme: Hapa Avatar Node",
+          "agents: Hapa Avatar Node Agent Guide",
+          "Phase 13 Prototype Batch 1 source-anchor pack marked this node source-anchor ready for browser/runtime promotion.",
+          "Phase 13 Prototype Batch 1 apply promoted this node into browser/runtime walkable pilot state only.",
+          "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+        ],
+        "sourceTruthLabels": [
+          "verified_node_map",
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-crypto-node",
+      "displayName": "hapa-crypto-node",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "Source-Core Candidate promoted browser runtime pilot",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Source Anchored",
+        "Not Full Parity",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not claim Unity runtime verification from this Batch 2 browser promotion.",
+        "Do not claim original/reference source behavior equivalence from generated source anchors alone.",
+        "Do not claim physical phone acceptance without a real phone artifact.",
+        "Do not claim generated asset promotion or canon promotion from this apply.",
+        "Do not claim full all-node ship parity from this Batch 2 promotion."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/hapa-crypto-node",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-crypto-node",
+        "cardId": "hapa-ship-card-hapa-crypto-node",
+        "promotionStage": "browser_runtime_walkable_pilot",
+        "promotionEvidence": [
+          "source-root: /Users/calderwong/Desktop/hapa-crypto-node",
+          "readme: Hapa Crypto Node",
+          "agents: Hapa Crypto Node Agent Guide",
+          "Phase 13 Prototype Batch 2 source-anchor pack marked this node source-anchor ready for browser/runtime promotion.",
+          "Phase 13 Prototype Batch 2 apply promoted this node into browser/runtime walkable pilot state only.",
+          "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+        ],
+        "sourceTruthLabels": [
+          "verified_node_map",
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-llada-node",
+      "displayName": "hapa-llada-node",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "Source-Core Candidate promoted browser runtime pilot",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not claim Wave 5 promotion is applied from this contract.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/hapa-llada-node",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-llada-node",
+        "cardId": "hapa-ship-card-hapa-llada-node",
+        "promotionStage": "browser_runtime_walkable_pilot",
+        "promotionEvidence": [
+          "Phase 13 Wave 5 apply promoted this node into browser/runtime walkable pilot state.",
+          "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+        ],
+        "sourceTruthLabels": [
+          "verified_node_map",
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-lore-node",
+      "displayName": "hapa-lore-node",
+      "representationStatus": "source_core_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "Source-Core Candidate promoted browser runtime pilot",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Source Anchored",
+        "Not Full Parity",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not claim Unity runtime verification from this Batch 2 browser promotion.",
+        "Do not claim original/reference source behavior equivalence from generated source anchors alone.",
+        "Do not claim physical phone acceptance without a real phone artifact.",
+        "Do not claim generated asset promotion or canon promotion from this apply.",
+        "Do not claim full all-node ship parity from this Batch 2 promotion."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/hapa-lore-node",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-lore-node",
+        "cardId": "hapa-ship-card-hapa-lore-node",
+        "promotionStage": "browser_runtime_walkable_pilot",
+        "promotionEvidence": [
+          "source-root: /Users/calderwong/Desktop/hapa-lore-node",
+          "readme: Hapa Lore Node",
+          "agents: Hapa Lore Node Agent Guide",
+          "Phase 13 Prototype Batch 2 source-anchor pack marked this node source-anchor ready for browser/runtime promotion.",
+          "Phase 13 Prototype Batch 2 apply promoted this node into browser/runtime walkable pilot state only.",
+          "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+        ],
+        "sourceTruthLabels": [
+          "verified_node_map",
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-spaceship-desktop-hijack",
+      "displayName": "hapa-spaceship-desktop-hijack",
+      "representationStatus": "node_map_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "Node-Map Candidate promoted browser runtime pilot",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not promote this shortlist/contract by itself.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/hapa-spaceship-desktop-hijack",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-spaceship-desktop-hijack",
+        "cardId": "hapa-ship-card-hapa-spaceship-desktop-hijack",
+        "promotionStage": "browser_runtime_walkable_pilot",
+        "promotionEvidence": [
+          "Wave 3 shortlist rank 4 with score 113.",
+          "Current release lane: prototype_spec_ready_for_promotion_review.",
+          "Generated buildout hull: Scene Carrier with 4 rooms.",
+          "Card deck state before promotion: prototype / rarity Epic.",
+          "Source path: /Users/calderwong/Desktop/hapa-spaceship-desktop-hijack.",
+          "Phase 13 Wave 3 apply promoted this node into browser/runtime walkable pilot state.",
+          "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+        ],
+        "sourceTruthLabels": [
+          "verified_node_map",
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-lito",
+      "displayName": "hapa-lito",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "Discovered Local Candidate promoted browser runtime pilot",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not claim Wave 5 promotion is applied from this contract.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/hapa-lito",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-lito",
+        "cardId": "hapa-ship-card-hapa-lito",
+        "promotionStage": "browser_runtime_walkable_pilot",
+        "promotionEvidence": [
+          "Phase 13 Wave 5 apply promoted this node into browser/runtime walkable pilot state.",
+          "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+        ],
+        "sourceTruthLabels": [
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-dash",
+      "displayName": "hapa-dash",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "Discovered Local Candidate promoted browser runtime pilot",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not promote this shortlist/contract by itself.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/hapa-dash",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-dash",
+        "cardId": "hapa-ship-card-hapa-dash",
+        "promotionStage": "browser_runtime_walkable_pilot",
+        "promotionEvidence": [
+          "Wave 4 shortlist rank 2 with score 111.",
+          "Current release lane: prototype_spec_ready_for_promotion_review.",
+          "Generated buildout hull: Utility Scout with 4 rooms.",
+          "Card deck state before promotion: discovered / rarity Epic.",
+          "Source path: /Users/calderwong/Desktop/hapa-dash.",
+          "Phase 13 Wave 4 apply promoted this node into browser/runtime walkable pilot state.",
+          "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+        ],
+        "sourceTruthLabels": [
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-og",
+      "displayName": "hapa-og",
+      "representationStatus": "node_map_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "Node-Map Candidate promoted browser runtime pilot",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not promote this shortlist/contract by itself.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/hapa-og",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-og",
+        "cardId": "hapa-ship-card-hapa-og",
+        "promotionStage": "browser_runtime_walkable_pilot",
+        "promotionEvidence": [
+          "Wave 3 shortlist rank 1 with score 121.",
+          "Current release lane: prototype_spec_ready_for_promotion_review.",
+          "Generated buildout hull: Canon Archive Frigate with 4 rooms.",
+          "Card deck state before promotion: prototype / rarity Epic.",
+          "Source path: /Users/calderwong/Desktop/hapa-og.",
+          "Phase 13 Wave 3 apply promoted this node into browser/runtime walkable pilot state.",
+          "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+        ],
+        "sourceTruthLabels": [
+          "verified_node_map",
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "help-fund-hapa-capsule",
+      "displayName": "Help Fund Hapa Capsule",
+      "representationStatus": "node_map_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "Node-Map Candidate promoted browser runtime pilot",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not promote this shortlist/contract by itself.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/help-fun-d-hapa-plz/capsule",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-help-fund-hapa-capsule",
+        "cardId": "hapa-ship-card-help-fund-hapa-capsule",
+        "promotionStage": "browser_runtime_walkable_pilot",
+        "promotionEvidence": [
+          "Wave 4 shortlist rank 1 with score 114.",
+          "Current release lane: prototype_spec_ready_for_promotion_review.",
+          "Generated buildout hull: Canon Archive Frigate with 4 rooms.",
+          "Card deck state before promotion: prototype / rarity Epic.",
+          "Source path: /Users/calderwong/Desktop/help-fun-d-hapa-plz/capsule.",
+          "Phase 13 Wave 4 apply promoted this node into browser/runtime walkable pilot state.",
+          "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+        ],
+        "sourceTruthLabels": [
+          "verified_node_map",
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-opportunity-node",
+      "displayName": "hapa-opportunity-node",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "Discovered Local Candidate promoted browser runtime pilot",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not claim Wave 5 promotion is applied from this contract.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/hapa-opportunity-node",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-opportunity-node",
+        "cardId": "hapa-ship-card-hapa-opportunity-node",
+        "promotionStage": "browser_runtime_walkable_pilot",
+        "promotionEvidence": [
+          "Phase 13 Wave 5 apply promoted this node into browser/runtime walkable pilot state.",
+          "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+        ],
+        "sourceTruthLabels": [
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-skills-app",
+      "displayName": "hapa-skills-app",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "Discovered Local Candidate promoted browser runtime pilot",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not promote this shortlist/contract by itself.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/hapa-skills-app",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-skills-app",
+        "cardId": "hapa-ship-card-hapa-skills-app",
+        "promotionStage": "browser_runtime_walkable_pilot",
+        "promotionEvidence": [
+          "Wave 3 shortlist rank 2 with score 121.",
+          "Current release lane: prototype_spec_ready_for_promotion_review.",
+          "Generated buildout hull: Command App Cruiser with 4 rooms.",
+          "Card deck state before promotion: discovered / rarity Epic.",
+          "Source path: /Users/calderwong/Desktop/hapa-skills-app.",
+          "Phase 13 Wave 3 apply promoted this node into browser/runtime walkable pilot state.",
+          "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+        ],
+        "sourceTruthLabels": [
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-trellis",
+      "displayName": "hapa-trellis",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "Discovered Local Candidate promoted browser runtime pilot",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not promote this shortlist/contract by itself.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/hapa-trellis",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-trellis",
+        "cardId": "hapa-ship-card-hapa-trellis",
+        "promotionStage": "browser_runtime_walkable_pilot",
+        "promotionEvidence": [
+          "Wave 4 shortlist rank 3 with score 108.",
+          "Current release lane: prototype_spec_ready_for_promotion_review.",
+          "Generated buildout hull: Media Fabricator Carrier with 4 rooms.",
+          "Card deck state before promotion: discovered / rarity Epic.",
+          "Source path: /Users/calderwong/Desktop/hapa-trellis.",
+          "Phase 13 Wave 4 apply promoted this node into browser/runtime walkable pilot state.",
+          "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+        ],
+        "sourceTruthLabels": [
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-video",
+      "displayName": "hapa-video",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "Discovered Local Candidate promoted browser runtime pilot",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not promote this shortlist/contract by itself.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/hapa-video",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-video",
+        "cardId": "hapa-ship-card-hapa-video",
+        "promotionStage": "browser_runtime_walkable_pilot",
+        "promotionEvidence": [
+          "Wave 3 shortlist rank 5 with score 110.",
+          "Current release lane: prototype_spec_ready_for_promotion_review.",
+          "Generated buildout hull: Media Fabricator Carrier with 4 rooms.",
+          "Card deck state before promotion: discovered / rarity Epic.",
+          "Source path: /Users/calderwong/Desktop/hapa-video.",
+          "Phase 13 Wave 3 apply promoted this node into browser/runtime walkable pilot state.",
+          "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+        ],
+        "sourceTruthLabels": [
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-luminastem-station",
+      "displayName": "hapa-luminastem-station",
+      "representationStatus": "node_map_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "Node-Map Candidate promoted browser runtime pilot",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Source Anchored",
+        "Not Full Parity",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not claim Unity runtime verification from this Batch 2 browser promotion.",
+        "Do not claim original/reference source behavior equivalence from generated source anchors alone.",
+        "Do not claim physical phone acceptance without a real phone artifact.",
+        "Do not claim generated asset promotion or canon promotion from this apply.",
+        "Do not claim full all-node ship parity from this Batch 2 promotion."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/hapa-luminastem-station",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-luminastem-station",
+        "cardId": "hapa-ship-card-hapa-luminastem-station",
+        "promotionStage": "browser_runtime_walkable_pilot",
+        "promotionEvidence": [
+          "source-root: /Users/calderwong/Desktop/hapa-luminastem-station",
+          "readme: Hapa LuminaStem Station",
+          "agents: Hapa LuminaStem Station Agent Guide",
+          "Phase 13 Prototype Batch 2 source-anchor pack marked this node source-anchor ready for browser/runtime promotion.",
+          "Phase 13 Prototype Batch 2 apply promoted this node into browser/runtime walkable pilot state only.",
+          "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+        ],
+        "sourceTruthLabels": [
+          "verified_node_map",
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-avatar-skill-cms",
+      "displayName": "hapa-avatar-skill-cms",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "Discovered Local Candidate promoted browser runtime pilot",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not claim Wave 5 promotion is applied from this contract.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/hapa-avatar-skill-cms",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-avatar-skill-cms",
+        "cardId": "hapa-ship-card-hapa-avatar-skill-cms",
+        "promotionStage": "browser_runtime_walkable_pilot",
+        "promotionEvidence": [
+          "Phase 13 Wave 5 apply promoted this node into browser/runtime walkable pilot state.",
+          "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+        ],
+        "sourceTruthLabels": [
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-avatars-pose-references",
+      "displayName": "Hapa_Avatars_Pose_References",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "Discovered Local Candidate promoted browser runtime pilot",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Source Anchored",
+        "Not Full Parity",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not claim Unity runtime verification from this Batch 2 browser promotion.",
+        "Do not claim original/reference source behavior equivalence from generated source anchors alone.",
+        "Do not claim physical phone acceptance without a real phone artifact.",
+        "Do not claim generated asset promotion or canon promotion from this apply.",
+        "Do not claim full all-node ship parity from this Batch 2 promotion."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/Hapa_Avatars_Pose_References",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-avatars-pose-references",
+        "cardId": "hapa-ship-card-hapa-avatars-pose-references",
+        "promotionStage": "browser_runtime_walkable_pilot",
+        "promotionEvidence": [
+          "source-root: /Users/calderwong/Desktop/Hapa_Avatars_Pose_References",
+          "readme: Hapa Avatars - Pose Reference Sheets for 3D Generative AI",
+          "Phase 13 Prototype Batch 2 source-anchor pack marked this node source-anchor ready for browser/runtime promotion.",
+          "Phase 13 Prototype Batch 2 apply promoted this node into browser/runtime walkable pilot state only.",
+          "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+        ],
+        "sourceTruthLabels": [
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "inferred_roadmap_hints",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-avatar-dashboard",
+      "displayName": "hapa-avatar-dashboard",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "Discovered Local Candidate promoted browser runtime pilot",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Not Full Parity",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not promote this shortlist/contract by itself.",
+        "Do not claim Unity runtime verification.",
+        "Do not claim source behavior equivalence.",
+        "Do not claim physical phone acceptance.",
+        "Do not claim full parity."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/hapa-avatar-dashboard",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-avatar-dashboard",
+        "cardId": "hapa-ship-card-hapa-avatar-dashboard",
+        "promotionStage": "browser_runtime_walkable_pilot",
+        "promotionEvidence": [
+          "Wave 3 shortlist rank 3 with score 119.",
+          "Current release lane: prototype_spec_ready_for_promotion_review.",
+          "Generated buildout hull: Media Fabricator Carrier with 4 rooms.",
+          "Card deck state before promotion: discovered / rarity Rare.",
+          "Source path: /Users/calderwong/Desktop/hapa-avatar-dashboard.",
+          "Phase 13 Wave 3 apply promoted this node into browser/runtime walkable pilot state.",
+          "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+        ],
+        "sourceTruthLabels": [
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-lore-intro-video",
+      "displayName": "Hapa_Lore_Intro_Video",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "Discovered Local Candidate promoted browser runtime pilot",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Behavior Anchored",
+        "Not Full Parity",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not claim Unity runtime verification from this Batch 4 browser promotion.",
+        "Do not claim original/reference source behavior equivalence from behavior anchors alone.",
+        "Do not claim physical phone acceptance without a real phone artifact.",
+        "Do not claim generated asset promotion or canon promotion from this apply.",
+        "Do not claim full all-node ship parity from this Batch 4 ready-subset promotion."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/Hapa_Lore_Intro_Video",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-lore-intro-video",
+        "cardId": "hapa-ship-card-hapa-lore-intro-video",
+        "promotionStage": "browser_runtime_walkable_pilot",
+        "promotionEvidence": [
+          "nested-documentation: 1 Markdown/README document(s) found",
+          "asset-or-workspace-corpus: 2 top-level directorie(s), 0 media/archive file(s)",
+          "Phase 13 Prototype Batch 4 behavior-source pack marked this node ready for browser/runtime promotion review.",
+          "Phase 13 Prototype Batch 4 ready-subset apply promoted this node into browser/runtime walkable pilot state only.",
+          "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+        ],
+        "sourceTruthLabels": [
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-proto-dev-alpha-oh-hi-m",
+      "displayName": "hapa-proto-dev-alpha-oh-hi-m",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Discovered Local Candidate",
+      "cardState": "discovered",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "represented-only / preview-only / not-walkable / not canon-promoted",
+      "representationTruth": "Discovered Local Candidate representation",
+      "cardTruth": "preview-only generated card",
+      "interiorTruth": "planned prototype rooms only",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Representation",
+        "Preview Only",
+        "Planned Rooms",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": false,
+        "buildable": false,
+        "walkableInterior": false,
+        "prototypePreview": true,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not claim this node has a runtime-backed ship.",
+        "Do not claim this card can build a ship.",
+        "Do not claim this node has a production-ready walkable interior."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/hapa-proto-dev-alpha-oh-hi-m",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-proto-dev-alpha-oh-hi-m",
+        "cardId": "hapa-ship-card-hapa-proto-dev-alpha-oh-hi-m",
+        "promotionStage": null,
+        "promotionEvidence": [],
+        "sourceTruthLabels": [
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-sprite-development",
+      "displayName": "Hapa_Sprite_Development",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "Discovered Local Candidate promoted browser runtime pilot",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Behavior Anchored",
+        "Not Full Parity",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not claim Unity runtime verification from this Batch 3 browser promotion.",
+        "Do not claim original/reference source behavior equivalence from behavior anchors alone.",
+        "Do not claim physical phone acceptance without a real phone artifact.",
+        "Do not claim generated asset promotion or canon promotion from this apply.",
+        "Do not claim full all-node ship parity from this Batch 3 ready-subset promotion."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/Hapa_Sprite_Development",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-sprite-development",
+        "cardId": "hapa-ship-card-hapa-sprite-development",
+        "promotionStage": "browser_runtime_walkable_pilot",
+        "promotionEvidence": [
+          "nested-documentation: 4 Markdown/README document(s) found",
+          "behavior-source-tree: Generated_Sprites, Hapa_Sprite_Viewer",
+          "asset-or-workspace-corpus: 2 top-level directorie(s), 0 media/archive file(s)",
+          "Phase 13 Prototype Batch 3 behavior-source pack marked this node ready for browser/runtime promotion review.",
+          "Phase 13 Prototype Batch 3 ready-subset apply promoted this node into browser/runtime walkable pilot state only.",
+          "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+        ],
+        "sourceTruthLabels": [
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-ac",
+      "displayName": "hapa-ac",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Discovered Local Candidate",
+      "cardState": "discovered",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "represented-only / preview-only / not-walkable / not canon-promoted",
+      "representationTruth": "Discovered Local Candidate representation",
+      "cardTruth": "preview-only generated card",
+      "interiorTruth": "planned prototype rooms only",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Representation",
+        "Preview Only",
+        "Planned Rooms",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": false,
+        "buildable": false,
+        "walkableInterior": false,
+        "prototypePreview": true,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not claim this node has a runtime-backed ship.",
+        "Do not claim this card can build a ship.",
+        "Do not claim this node has a production-ready walkable interior."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/hapa-ac",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-ac",
+        "cardId": "hapa-ship-card-hapa-ac",
+        "promotionStage": null,
+        "promotionEvidence": [],
+        "sourceTruthLabels": [
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-artifacts",
+      "displayName": "hapa-artifacts",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "Discovered Local Candidate promoted browser runtime pilot",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Behavior Anchored",
+        "Not Full Parity",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not claim Unity runtime verification from this Batch 3 browser promotion.",
+        "Do not claim original/reference source behavior equivalence from behavior anchors alone.",
+        "Do not claim physical phone acceptance without a real phone artifact.",
+        "Do not claim generated asset promotion or canon promotion from this apply.",
+        "Do not claim full all-node ship parity from this Batch 3 ready-subset promotion."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/hapa-artifacts",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-artifacts",
+        "cardId": "hapa-ship-card-hapa-artifacts",
+        "promotionStage": "browser_runtime_walkable_pilot",
+        "promotionEvidence": [
+          "nested-documentation: 40 Markdown/README document(s) found",
+          "behavior-source-tree: Takeout, Takeout 2, codex-assets, grok-exports, hapa-narrative-refs, windsurf-exports",
+          "asset-or-workspace-corpus: 7 top-level directorie(s), 5 media/archive file(s)",
+          "Phase 13 Prototype Batch 3 behavior-source pack marked this node ready for browser/runtime promotion review.",
+          "Phase 13 Prototype Batch 3 ready-subset apply promoted this node into browser/runtime walkable pilot state only.",
+          "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+        ],
+        "sourceTruthLabels": [
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-cu",
+      "displayName": "hapa-cu",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "Discovered Local Candidate promoted browser runtime pilot",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Behavior Anchored",
+        "Not Full Parity",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not claim Unity runtime verification from this Batch 3 browser promotion.",
+        "Do not claim original/reference source behavior equivalence from behavior anchors alone.",
+        "Do not claim physical phone acceptance without a real phone artifact.",
+        "Do not claim generated asset promotion or canon promotion from this apply.",
+        "Do not claim full all-node ship parity from this Batch 3 ready-subset promotion."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/hapa-cu",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-cu",
+        "cardId": "hapa-ship-card-hapa-cu",
+        "promotionStage": "browser_runtime_walkable_pilot",
+        "promotionEvidence": [
+          "behavior-source-tree: custom_nodes, input, models, output, user",
+          "asset-or-workspace-corpus: 6 top-level directorie(s), 0 media/archive file(s)",
+          "Phase 13 Prototype Batch 3 behavior-source pack marked this node ready for browser/runtime promotion review.",
+          "Phase 13 Prototype Batch 3 ready-subset apply promoted this node into browser/runtime walkable pilot state only.",
+          "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+        ],
+        "sourceTruthLabels": [
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-engines",
+      "displayName": "hapa_engines",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "Discovered Local Candidate promoted browser runtime pilot",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Behavior Anchored",
+        "Not Full Parity",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not claim Unity runtime verification from this Batch 3 browser promotion.",
+        "Do not claim original/reference source behavior equivalence from behavior anchors alone.",
+        "Do not claim physical phone acceptance without a real phone artifact.",
+        "Do not claim generated asset promotion or canon promotion from this apply.",
+        "Do not claim full all-node ship parity from this Batch 3 ready-subset promotion."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/hapa_engines",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-engines",
+        "cardId": "hapa-ship-card-hapa-engines",
+        "promotionStage": "browser_runtime_walkable_pilot",
+        "promotionEvidence": [
+          "nested-documentation: 2 Markdown/README document(s) found",
+          "python-or-tool-entrypoint: 1 Python/tool entrypoint(s) found",
+          "behavior-source-tree: mugen",
+          "asset-or-workspace-corpus: 1 top-level directorie(s), 0 media/archive file(s)",
+          "Phase 13 Prototype Batch 3 behavior-source pack marked this node ready for browser/runtime promotion review.",
+          "Phase 13 Prototype Batch 3 ready-subset apply promoted this node into browser/runtime walkable pilot state only.",
+          "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+        ],
+        "sourceTruthLabels": [
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-media-snapshot-12-25-2025",
+      "displayName": "hapa-media-snapshot-12-25-2025",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Discovered Local Candidate",
+      "cardState": "discovered",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "represented-only / preview-only / not-walkable / not canon-promoted",
+      "representationTruth": "Discovered Local Candidate representation",
+      "cardTruth": "preview-only generated card",
+      "interiorTruth": "planned prototype rooms only",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Representation",
+        "Preview Only",
+        "Planned Rooms",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": false,
+        "buildable": false,
+        "walkableInterior": false,
+        "prototypePreview": true,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not claim this node has a runtime-backed ship.",
+        "Do not claim this card can build a ship.",
+        "Do not claim this node has a production-ready walkable interior."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/hapa-media-snapshot-12-25-2025",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-media-snapshot-12-25-2025",
+        "cardId": "hapa-ship-card-hapa-media-snapshot-12-25-2025",
+        "promotionStage": null,
+        "promotionEvidence": [],
+        "sourceTruthLabels": [
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    },
+    {
+      "nodeId": "hapa-production-runs",
+      "displayName": "hapa-production-runs",
+      "representationStatus": "discovered_local_candidate",
+      "representationLabel": "Walkable Pilot Ship",
+      "cardState": "runtime-pilot",
+      "boardState": "ready",
+      "pressureBand": "medium",
+      "primaryTruth": "runtime-backed / buildable / walkable / not canon-promoted",
+      "representationTruth": "Discovered Local Candidate promoted browser runtime pilot",
+      "cardTruth": "buildable runtime card",
+      "interiorTruth": "walkable browser interior",
+      "boardTruth": "ready Quest Keeper board",
+      "sourceTruth": "local/source evidence present",
+      "canonTruth": "not canon-promoted",
+      "visibleBadges": [
+        "Runtime Pilot",
+        "Buildable",
+        "Walkable",
+        "Behavior Anchored",
+        "Not Full Parity",
+        "ready"
+      ],
+      "flags": {
+        "runtimeBacked": true,
+        "buildable": true,
+        "walkableInterior": true,
+        "prototypePreview": false,
+        "boardLinked": true,
+        "sourceVerified": true,
+        "unityRuntimeVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      },
+      "noGoClaims": [
+        "Do not claim canon promotion.",
+        "Do not claim generated asset promotion.",
+        "Do not claim live service authority from this card.",
+        "Do not claim Unity runtime verification from this Batch 4 browser promotion.",
+        "Do not claim original/reference source behavior equivalence from behavior anchors alone.",
+        "Do not claim physical phone acceptance without a real phone artifact.",
+        "Do not claim generated asset promotion or canon promotion from this apply.",
+        "Do not claim full all-node ship parity from this Batch 4 ready-subset promotion."
+      ],
+      "evidence": {
+        "sourcePath": "/Users/calderwong/Desktop/hapa-production-runs",
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-production-runs",
+        "cardId": "hapa-ship-card-hapa-production-runs",
+        "promotionStage": "browser_runtime_walkable_pilot",
+        "promotionEvidence": [
+          "nested-documentation: 11 Markdown/README document(s) found",
+          "python-or-tool-entrypoint: 1 Python source file(s) found",
+          "asset-or-workspace-corpus: 1 top-level directorie(s), 0 media/archive file(s)",
+          "Phase 13 Prototype Batch 4 behavior-source pack marked this node ready for browser/runtime promotion review.",
+          "Phase 13 Prototype Batch 4 ready-subset apply promoted this node into browser/runtime walkable pilot state only.",
+          "Promotion is browser/runtime only; Unity/source/phone/full parity remain gated."
+        ],
+        "sourceTruthLabels": [
+          "verified_quest_keeper_board",
+          "verified_local_files",
+          "generated_ship_mapping"
+        ],
+        "workboardTruthLabels": [
+          "append_only_projection",
+          "quest_keeper_board_linked",
+          "board_metrics_projected"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,670 @@
+{
+  "schemaVersion": "0.1.0",
+  "generatedAt": "2026-06-03T22:38:24.661Z",
+  "phase": "Phase 13 / Prototype Batch 2 Unity Acceptance Planning",
+  "taskId": "phase13-prototype-batch2-unity-acceptance-plan-pack",
+  "boardTaskIds": [
+    "phase13-prototype-batch2-unity-acceptance-plan-pack"
+  ],
+  "truthStatus": "generated_prototype_batch2_unity_acceptance_plan_not_runtime_proof",
+  "source": {
+    "promotionPilots": "phase12_runtime_promotion_pilots.json",
+    "releaseMatrix": "phase12_parity_release_matrix.json",
+    "parity": "phase12_all_node_ship_functionality_parity.json",
+    "buildout": "phase11_node_buildout_profiles.json",
+    "datahub": "unity_generated_data_hub.json",
+    "presenterVerifier": "/Users/calderwong/hapa-space/Assets/HapaBlackHorizon/Data/Generated/phase13_unity_browser_pilot_presenter_verifier.json",
+    "sourceHashes": {
+      "promotionPilots": "3f7f084e51865b73bb481a573208c80689392113600ea1ea033497e34fc9075c",
+      "releaseMatrix": "13eed62b44abddc89732226d2f04cb39325528abaa4fd5b67b1f1a999b85c9b8",
+      "parity": "ca326a20c46310f09e0b00de2fd2781f02c68ca94725a53625f5f795ac35af70",
+      "buildout": "7f66517232258f0b8ba157e77f456ab734549c1c53554089e4e1c53eb5ca7b57",
+      "datahub": "1862aea610974fca83512b1d908ab19f07923ee115e953f2bf465aff56816a3a",
+      "presenterVerifier": "908e33bbf564397b5e31273d4a5e0f940a66cb4ba53353350dfecd7270364100"
+    }
+  },
+  "summary": {
+    "nodeCount": 5,
+    "prototypeBatch2NodeCount": 5,
+    "otherBatchNodeCount": 0,
+    "presenterProbePresentCount": 5,
+    "presenterProbeMissingCount": 0,
+    "requiredRoomMarkerCount": 20,
+    "acceptanceGateCount": 30,
+    "moduleCount": 6,
+    "sceneObjectContractCount": 4,
+    "verifierRequirementCount": 9,
+    "unityRuntimeAcceptedCount": 0,
+    "sourceBehaviorEquivalenceVerifiedCount": 0,
+    "physicalPhoneAcceptedCount": 0,
+    "fullParityClaims": 0,
+    "prefabWrites": false,
+    "persistentSceneWrites": false,
+    "nodeCountsByBatch": {
+      "prototype_batch_2": 5
+    },
+    "unityRuntimeStatusCounts": {
+      "acceptance_pending": 5
+    }
+  },
+  "architecture": {
+    "projectTier": "prototype-to-small-game",
+    "projectScout": {
+      "projectRoot": "/Users/calderwong/hapa-space",
+      "unityVersion": "6000.4.9f1",
+      "renderPipeline": "URP",
+      "packages": {
+        "unitySkills": "https://github.com/Besty0728/Unity-Skills.git?path=/SkillsForUnity",
+        "inputSystem": "1.19.0",
+        "aiNavigation": "2.0.12",
+        "testFramework": "1.6.0"
+      },
+      "datahubArtifacts": 122,
+      "presenterVerifierRows": 35
+    },
+    "recommendedModules": [
+      {
+        "id": "BrowserPilotAcceptanceDataSource",
+        "layer": "data/config",
+        "responsibility": "Normalize Prototype Batch 2 browser-pilot acceptance rows from generated contracts.",
+        "acceptance": [
+          "Returns exactly 5 Prototype Batch 2 rows.",
+          "Preserves Unity acceptance_pending state."
+        ]
+      },
+      {
+        "id": "BrowserPilotPresenterRuntimeRoot",
+        "layer": "scene/bootstrap",
+        "responsibility": "Create or resolve runtime-only presenter root after existing FleetBootstrap data load.",
+        "acceptance": [
+          "No prefab or persistent scene write from this plan.",
+          "Root can be disabled without touching seed ships."
+        ]
+      },
+      {
+        "id": "BrowserPilotRoomMarkerPresenter",
+        "layer": "view/presentation",
+        "responsibility": "Render four generated room/panel/socket/duty markers for each Prototype Batch 2 pilot.",
+        "acceptance": [
+          "Renders 20 Prototype Batch 2 room markers."
+        ]
+      },
+      {
+        "id": "BrowserPilotHudTruthRows",
+        "layer": "view/presentation",
+        "responsibility": "Show browser pilot status and Unity acceptance gate in HUD without upgrading parity.",
+        "acceptance": [
+          "Rows display browser_walkable_pilot and acceptance_pending."
+        ]
+      },
+      {
+        "id": "BrowserPilotSafeCommandTargetAdapter",
+        "layer": "commands/input",
+        "responsibility": "Route safe focus/interior/room-cycle commands by node id.",
+        "acceptance": [
+          "Unsupported and authority-crossing commands reject without mutation."
+        ]
+      },
+      {
+        "id": "Phase13WaveAcceptanceVerifier",
+        "layer": "tests/verification",
+        "responsibility": "Batch-verify Prototype Batch 2 presenter rows, room markers, HUD rows, command targets, and no-go truth boundaries.",
+        "acceptance": [
+          "Writes a verifier artifact before any Unity runtime parity upgrade."
+        ]
+      }
+    ],
+    "sceneObjectContracts": [
+      {
+        "name": "BH_Runtime_FleetBootstrap",
+        "requiredComponents": [
+          "FleetBootstrap",
+          "UnityGeneratedDataHubLoader",
+          "Phase12ShipParityLoader",
+          "HapaInputRouter"
+        ],
+        "wiringRule": "Bootstrap remains the composition root and passes explicit references into acceptance presenters."
+      },
+      {
+        "name": "BH_Phase13_BrowserPilotPresenters",
+        "requiredComponents": [
+          "BrowserPilotPresenterRoot",
+          "BrowserPilotAcceptanceDataSource",
+          "BrowserPilotSafeCommandTargetAdapter"
+        ],
+        "wiringRule": "Runtime-only root for Prototype Batch 2 acceptance targets; no persistent promotion from this plan."
+      },
+      {
+        "name": "BH_Phase13_BrowserPilot_<nodeId>",
+        "requiredComponents": [
+          "BrowserPilotShipPresenter",
+          "NodeShipView-compatible selection target",
+          "HapaNodeControlTelemetry-compatible read-only surface"
+        ],
+        "wiringRule": "Spawn one presenter each for hapa-lore-node, hapa-crypto-node, hapa-luminastem-station, hapa-spec-scaffold, hapa-avatars-pose-references."
+      },
+      {
+        "name": "BH_Phase13_BrowserPilotRooms_<nodeId>",
+        "requiredComponents": [
+          "BrowserPilotRoomMarkerPresenter",
+          "Generated room markers",
+          "Generated panel/socket labels"
+        ],
+        "wiringRule": "Every Prototype Batch 2 pilot exposes exactly four generated room markers."
+      }
+    ],
+    "communicationRules": [
+      "Use explicit Configure(...) references from FleetBootstrap where possible.",
+      "Phone/input commands should carry targetId and reject unsupported operations.",
+      "HUDs should read generated data through loaders, not hardcoded claims."
+    ],
+    "performanceRisks": [
+      "Avoid per-frame JSON reads; load generated data once and cache normalized rows.",
+      "Keep acceptance presenters lightweight until a later asset/prefab promotion slice exists."
+    ],
+    "doNow": [
+      "Regenerate this Prototype Batch 2 plan pack after the browser-pilot presenter verifier.",
+      "Use it as evidence that presenter rows are now probed while Unity runtime acceptance remains gated."
+    ],
+    "skipNow": [
+      "Do not promote prefab, persistent scene, canon, or generated asset state from this plan alone.",
+      "Do not merge browser-pilot acceptance_pending into Unity verified status."
+    ]
+  },
+  "nodes": [
+    {
+      "nodeId": "hapa-lore-node",
+      "displayName": "hapa-lore-node",
+      "promotionWave": 7,
+      "promotionBatch": "prototype_batch_2",
+      "promotionAppliedFrom": "phase13_prototype_batch2_source_anchor_pack.json",
+      "parityTier": "browser_walkable_pilot",
+      "releaseLane": "operator_demo_browser_pilot",
+      "unityRuntimeStatus": "acceptance_pending",
+      "browserRuntimeStatus": "browser_runtime_pilot",
+      "phoneAcceptanceStatus": "agent_local_acceptance_ready",
+      "presenterRowPresent": true,
+      "currentPresenterProofState": "runtime_presenter_probe_present_not_unity_parity",
+      "shipClass": "Lore Archive Ark",
+      "cardId": "hapa-ship-card-hapa-lore-node",
+      "profileId": "phase11-buildout-hapa-lore-node",
+      "roomCount": 4,
+      "requiredRoomMarkers": [
+        {
+          "roomName": "Archive",
+          "panel": "Archive Canon And Memory Archive Panel",
+          "socket": "archive-hapa-lore-node-card-socket",
+          "duty": "archive context: Archive",
+          "acceptanceStatus": "marker_required_before_unity_runtime_acceptance"
+        },
+        {
+          "roomName": "Index Hall",
+          "panel": "Index Hall Canon And Memory Archive Panel",
+          "socket": "index-hall-hapa-lore-node-card-socket",
+          "duty": "archive context: Index Hall",
+          "acceptanceStatus": "marker_required_before_unity_runtime_acceptance"
+        },
+        {
+          "roomName": "Lore Bridge",
+          "panel": "Lore Bridge Canon And Memory Archive Panel",
+          "socket": "lore-bridge-hapa-lore-node-card-socket",
+          "duty": "archive context: Lore Bridge",
+          "acceptanceStatus": "marker_required_before_unity_runtime_acceptance"
+        },
+        {
+          "roomName": "Review Alcove",
+          "panel": "Review Alcove Canon And Memory Archive Panel",
+          "socket": "review-alcove-hapa-lore-node-card-socket",
+          "duty": "archive context: Review Alcove",
+          "acceptanceStatus": "marker_required_before_unity_runtime_acceptance"
+        }
+      ],
+      "shipSystems": {
+        "interiorRooms": "web_functional",
+        "workboard": "web_functional",
+        "telemetry": "web_functional",
+        "phoneControls": "acceptance_pending",
+        "unityRuntime": "acceptance_pending"
+      },
+      "acceptanceGates": [
+        {
+          "id": "presenter-row",
+          "status": "probe_present",
+          "requiredProof": "Unity verifier row exists for this browser pilot and displays browser_walkable_pilot plus acceptance_pending."
+        },
+        {
+          "id": "runtime-presenter-object",
+          "status": "pending_runtime_proof",
+          "requiredProof": "Runtime-only presenter object exists under BH_Phase13_BrowserPilotPresenters and exposes node id, card id, profile id, ship class, and hull family."
+        },
+        {
+          "id": "room-marker-set",
+          "status": "requirements_ready",
+          "requiredProof": "Four room markers match Phase 11 buildout profile panels, sockets, and duties."
+        },
+        {
+          "id": "hud-truth-state",
+          "status": "pending_runtime_proof",
+          "requiredProof": "Selected-node HUD shows browser_walkable_pilot, Unity acceptance_pending, and first blocking Unity gap."
+        },
+        {
+          "id": "safe-command-target",
+          "status": "pending_runtime_proof",
+          "requiredProof": "Focus, Recenter, EnterInterior, ExitInterior, and RoomCycle target this node without authority-crossing mutation."
+        },
+        {
+          "id": "no-false-parity",
+          "status": "must_remain_false",
+          "requiredProof": "sourceBehaviorEquivalenceVerified=false, physicalPhoneAccepted=false, fullParityVerified=false."
+        }
+      ],
+      "nextImplementationSlice": "Implement or verify runtime-only presenter object, room markers, selected-node HUD row, and safe command target without prefab or persistent scene promotion.",
+      "noGoClaims": [
+        "Do not claim hapa-lore-node is Unity-runtime verified from this plan.",
+        "Do not claim hapa-lore-node has original/reference source behavior parity.",
+        "Do not claim hapa-lore-node has physical phone acceptance.",
+        "Do not claim hapa-lore-node has full parity."
+      ]
+    },
+    {
+      "nodeId": "hapa-crypto-node",
+      "displayName": "hapa-crypto-node",
+      "promotionWave": 7,
+      "promotionBatch": "prototype_batch_2",
+      "promotionAppliedFrom": "phase13_prototype_batch2_source_anchor_pack.json",
+      "parityTier": "browser_walkable_pilot",
+      "releaseLane": "operator_demo_browser_pilot",
+      "unityRuntimeStatus": "acceptance_pending",
+      "browserRuntimeStatus": "browser_runtime_pilot",
+      "phoneAcceptanceStatus": "agent_local_acceptance_ready",
+      "presenterRowPresent": true,
+      "currentPresenterProofState": "runtime_presenter_probe_present_not_unity_parity",
+      "shipClass": "Agent Registry Tender",
+      "cardId": "hapa-ship-card-hapa-crypto-node",
+      "profileId": "phase11-buildout-hapa-crypto-node",
+      "roomCount": 4,
+      "requiredRoomMarkers": [
+        {
+          "roomName": "Crew Registry",
+          "panel": "Crew Registry Crew Dispatch Panel",
+          "socket": "crew-registry-hapa-crypto-node-card-socket",
+          "duty": "dispatch crew: Crew Registry",
+          "acceptanceStatus": "marker_required_before_unity_runtime_acceptance"
+        },
+        {
+          "roomName": "Dispatch Bay",
+          "panel": "Dispatch Bay Crew Dispatch Panel",
+          "socket": "dispatch-bay-hapa-crypto-node-card-socket",
+          "duty": "dispatch crew: Dispatch Bay",
+          "acceptanceStatus": "marker_required_before_unity_runtime_acceptance"
+        },
+        {
+          "roomName": "Protocol Console",
+          "panel": "Protocol Console Crew Dispatch Panel",
+          "socket": "protocol-console-hapa-crypto-node-card-socket",
+          "duty": "dispatch crew: Protocol Console",
+          "acceptanceStatus": "marker_required_before_unity_runtime_acceptance"
+        },
+        {
+          "roomName": "Recruitment",
+          "panel": "Recruitment Crew Dispatch Panel",
+          "socket": "recruitment-hapa-crypto-node-card-socket",
+          "duty": "dispatch crew: Recruitment",
+          "acceptanceStatus": "marker_required_before_unity_runtime_acceptance"
+        }
+      ],
+      "shipSystems": {
+        "interiorRooms": "web_functional",
+        "workboard": "web_functional",
+        "telemetry": "web_functional",
+        "phoneControls": "acceptance_pending",
+        "unityRuntime": "acceptance_pending"
+      },
+      "acceptanceGates": [
+        {
+          "id": "presenter-row",
+          "status": "probe_present",
+          "requiredProof": "Unity verifier row exists for this browser pilot and displays browser_walkable_pilot plus acceptance_pending."
+        },
+        {
+          "id": "runtime-presenter-object",
+          "status": "pending_runtime_proof",
+          "requiredProof": "Runtime-only presenter object exists under BH_Phase13_BrowserPilotPresenters and exposes node id, card id, profile id, ship class, and hull family."
+        },
+        {
+          "id": "room-marker-set",
+          "status": "requirements_ready",
+          "requiredProof": "Four room markers match Phase 11 buildout profile panels, sockets, and duties."
+        },
+        {
+          "id": "hud-truth-state",
+          "status": "pending_runtime_proof",
+          "requiredProof": "Selected-node HUD shows browser_walkable_pilot, Unity acceptance_pending, and first blocking Unity gap."
+        },
+        {
+          "id": "safe-command-target",
+          "status": "pending_runtime_proof",
+          "requiredProof": "Focus, Recenter, EnterInterior, ExitInterior, and RoomCycle target this node without authority-crossing mutation."
+        },
+        {
+          "id": "no-false-parity",
+          "status": "must_remain_false",
+          "requiredProof": "sourceBehaviorEquivalenceVerified=false, physicalPhoneAccepted=false, fullParityVerified=false."
+        }
+      ],
+      "nextImplementationSlice": "Implement or verify runtime-only presenter object, room markers, selected-node HUD row, and safe command target without prefab or persistent scene promotion.",
+      "noGoClaims": [
+        "Do not claim hapa-crypto-node is Unity-runtime verified from this plan.",
+        "Do not claim hapa-crypto-node has original/reference source behavior parity.",
+        "Do not claim hapa-crypto-node has physical phone acceptance.",
+        "Do not claim hapa-crypto-node has full parity."
+      ]
+    },
+    {
+      "nodeId": "hapa-luminastem-station",
+      "displayName": "hapa-luminastem-station",
+      "promotionWave": 7,
+      "promotionBatch": "prototype_batch_2",
+      "promotionAppliedFrom": "phase13_prototype_batch2_source_anchor_pack.json",
+      "parityTier": "browser_walkable_pilot",
+      "releaseLane": "operator_demo_browser_pilot",
+      "unityRuntimeStatus": "acceptance_pending",
+      "browserRuntimeStatus": "browser_runtime_pilot",
+      "phoneAcceptanceStatus": "agent_local_acceptance_ready",
+      "presenterRowPresent": true,
+      "currentPresenterProofState": "runtime_presenter_probe_present_not_unity_parity",
+      "shipClass": "Media Foundry Carrier",
+      "cardId": "hapa-ship-card-hapa-luminastem-station",
+      "profileId": "phase11-buildout-hapa-luminastem-station",
+      "roomCount": 4,
+      "requiredRoomMarkers": [
+        {
+          "roomName": "Render Deck",
+          "panel": "Render Deck Media Production Carrier Panel",
+          "socket": "render-deck-hapa-luminastem-station-card-socket",
+          "duty": "stage media: Render Deck",
+          "acceptanceStatus": "marker_required_before_unity_runtime_acceptance"
+        },
+        {
+          "roomName": "Avatar Bay",
+          "panel": "Avatar Bay Media Production Carrier Panel",
+          "socket": "avatar-bay-hapa-luminastem-station-card-socket",
+          "duty": "stage media: Avatar Bay",
+          "acceptanceStatus": "marker_required_before_unity_runtime_acceptance"
+        },
+        {
+          "roomName": "Review Theater",
+          "panel": "Review Theater Media Production Carrier Panel",
+          "socket": "review-theater-hapa-luminastem-station-card-socket",
+          "duty": "stage media: Review Theater",
+          "acceptanceStatus": "marker_required_before_unity_runtime_acceptance"
+        },
+        {
+          "roomName": "Cargo Bay",
+          "panel": "Cargo Bay Media Production Carrier Panel",
+          "socket": "cargo-bay-hapa-luminastem-station-card-socket",
+          "duty": "stage media: Cargo Bay",
+          "acceptanceStatus": "marker_required_before_unity_runtime_acceptance"
+        }
+      ],
+      "shipSystems": {
+        "interiorRooms": "web_functional",
+        "workboard": "web_functional",
+        "telemetry": "web_functional",
+        "phoneControls": "acceptance_pending",
+        "unityRuntime": "acceptance_pending"
+      },
+      "acceptanceGates": [
+        {
+          "id": "presenter-row",
+          "status": "probe_present",
+          "requiredProof": "Unity verifier row exists for this browser pilot and displays browser_walkable_pilot plus acceptance_pending."
+        },
+        {
+          "id": "runtime-presenter-object",
+          "status": "pending_runtime_proof",
+          "requiredProof": "Runtime-only presenter object exists under BH_Phase13_BrowserPilotPresenters and exposes node id, card id, profile id, ship class, and hull family."
+        },
+        {
+          "id": "room-marker-set",
+          "status": "requirements_ready",
+          "requiredProof": "Four room markers match Phase 11 buildout profile panels, sockets, and duties."
+        },
+        {
+          "id": "hud-truth-state",
+          "status": "pending_runtime_proof",
+          "requiredProof": "Selected-node HUD shows browser_walkable_pilot, Unity acceptance_pending, and first blocking Unity gap."
+        },
+        {
+          "id": "safe-command-target",
+          "status": "pending_runtime_proof",
+          "requiredProof": "Focus, Recenter, EnterInterior, ExitInterior, and RoomCycle target this node without authority-crossing mutation."
+        },
+        {
+          "id": "no-false-parity",
+          "status": "must_remain_false",
+          "requiredProof": "sourceBehaviorEquivalenceVerified=false, physicalPhoneAccepted=false, fullParityVerified=false."
+        }
+      ],
+      "nextImplementationSlice": "Implement or verify runtime-only presenter object, room markers, selected-node HUD row, and safe command target without prefab or persistent scene promotion.",
+      "noGoClaims": [
+        "Do not claim hapa-luminastem-station is Unity-runtime verified from this plan.",
+        "Do not claim hapa-luminastem-station has original/reference source behavior parity.",
+        "Do not claim hapa-luminastem-station has physical phone acceptance.",
+        "Do not claim hapa-luminastem-station has full parity."
+      ]
+    },
+    {
+      "nodeId": "hapa-spec-scaffold",
+      "displayName": "hapa-spec-scaffold",
+      "promotionWave": 7,
+      "promotionBatch": "prototype_batch_2",
+      "promotionAppliedFrom": "phase13_prototype_batch2_source_anchor_pack.json",
+      "parityTier": "browser_walkable_pilot",
+      "releaseLane": "operator_demo_browser_pilot",
+      "unityRuntimeStatus": "acceptance_pending",
+      "browserRuntimeStatus": "browser_runtime_pilot",
+      "phoneAcceptanceStatus": "agent_local_acceptance_ready",
+      "presenterRowPresent": true,
+      "currentPresenterProofState": "runtime_presenter_probe_present_not_unity_parity",
+      "shipClass": "Card Foundry Cruiser",
+      "cardId": "hapa-ship-card-hapa-spec-scaffold",
+      "profileId": "phase11-buildout-hapa-spec-scaffold",
+      "roomCount": 4,
+      "requiredRoomMarkers": [
+        {
+          "roomName": "Card Forge",
+          "panel": "Card Forge Card Forge Panel",
+          "socket": "card-forge-hapa-spec-scaffold-card-socket",
+          "duty": "forge card: Card Forge",
+          "acceptanceStatus": "marker_required_before_unity_runtime_acceptance"
+        },
+        {
+          "roomName": "Index Core",
+          "panel": "Index Core Card Forge Panel",
+          "socket": "index-core-hapa-spec-scaffold-card-socket",
+          "duty": "forge card: Index Core",
+          "acceptanceStatus": "marker_required_before_unity_runtime_acceptance"
+        },
+        {
+          "roomName": "Evaluation Lab",
+          "panel": "Evaluation Lab Card Forge Panel",
+          "socket": "evaluation-lab-hapa-spec-scaffold-card-socket",
+          "duty": "forge card: Evaluation Lab",
+          "acceptanceStatus": "marker_required_before_unity_runtime_acceptance"
+        },
+        {
+          "roomName": "Vault",
+          "panel": "Vault Card Forge Panel",
+          "socket": "vault-hapa-spec-scaffold-card-socket",
+          "duty": "forge card: Vault",
+          "acceptanceStatus": "marker_required_before_unity_runtime_acceptance"
+        }
+      ],
+      "shipSystems": {
+        "interiorRooms": "web_functional",
+        "workboard": "web_functional",
+        "telemetry": "web_functional",
+        "phoneControls": "acceptance_pending",
+        "unityRuntime": "acceptance_pending"
+      },
+      "acceptanceGates": [
+        {
+          "id": "presenter-row",
+          "status": "probe_present",
+          "requiredProof": "Unity verifier row exists for this browser pilot and displays browser_walkable_pilot plus acceptance_pending."
+        },
+        {
+          "id": "runtime-presenter-object",
+          "status": "pending_runtime_proof",
+          "requiredProof": "Runtime-only presenter object exists under BH_Phase13_BrowserPilotPresenters and exposes node id, card id, profile id, ship class, and hull family."
+        },
+        {
+          "id": "room-marker-set",
+          "status": "requirements_ready",
+          "requiredProof": "Four room markers match Phase 11 buildout profile panels, sockets, and duties."
+        },
+        {
+          "id": "hud-truth-state",
+          "status": "pending_runtime_proof",
+          "requiredProof": "Selected-node HUD shows browser_walkable_pilot, Unity acceptance_pending, and first blocking Unity gap."
+        },
+        {
+          "id": "safe-command-target",
+          "status": "pending_runtime_proof",
+          "requiredProof": "Focus, Recenter, EnterInterior, ExitInterior, and RoomCycle target this node without authority-crossing mutation."
+        },
+        {
+          "id": "no-false-parity",
+          "status": "must_remain_false",
+          "requiredProof": "sourceBehaviorEquivalenceVerified=false, physicalPhoneAccepted=false, fullParityVerified=false."
+        }
+      ],
+      "nextImplementationSlice": "Implement or verify runtime-only presenter object, room markers, selected-node HUD row, and safe command target without prefab or persistent scene promotion.",
+      "noGoClaims": [
+        "Do not claim hapa-spec-scaffold is Unity-runtime verified from this plan.",
+        "Do not claim hapa-spec-scaffold has original/reference source behavior parity.",
+        "Do not claim hapa-spec-scaffold has physical phone acceptance.",
+        "Do not claim hapa-spec-scaffold has full parity."
+      ]
+    },
+    {
+      "nodeId": "hapa-avatars-pose-references",
+      "displayName": "Hapa_Avatars_Pose_References",
+      "promotionWave": 7,
+      "promotionBatch": "prototype_batch_2",
+      "promotionAppliedFrom": "phase13_prototype_batch2_source_anchor_pack.json",
+      "parityTier": "browser_walkable_pilot",
+      "releaseLane": "operator_demo_browser_pilot",
+      "unityRuntimeStatus": "acceptance_pending",
+      "browserRuntimeStatus": "browser_runtime_pilot",
+      "phoneAcceptanceStatus": "agent_local_acceptance_ready",
+      "presenterRowPresent": true,
+      "currentPresenterProofState": "runtime_presenter_probe_present_not_unity_parity",
+      "shipClass": "Media Foundry Carrier",
+      "cardId": "hapa-ship-card-hapa-avatars-pose-references",
+      "profileId": "phase11-buildout-hapa-avatars-pose-references",
+      "roomCount": 4,
+      "requiredRoomMarkers": [
+        {
+          "roomName": "Render Deck",
+          "panel": "Render Deck Media Production Carrier Panel",
+          "socket": "render-deck-hapa-avatars-pose-references-card-socket",
+          "duty": "stage media: Render Deck",
+          "acceptanceStatus": "marker_required_before_unity_runtime_acceptance"
+        },
+        {
+          "roomName": "Avatar Bay",
+          "panel": "Avatar Bay Media Production Carrier Panel",
+          "socket": "avatar-bay-hapa-avatars-pose-references-card-socket",
+          "duty": "stage media: Avatar Bay",
+          "acceptanceStatus": "marker_required_before_unity_runtime_acceptance"
+        },
+        {
+          "roomName": "Review Theater",
+          "panel": "Review Theater Media Production Carrier Panel",
+          "socket": "review-theater-hapa-avatars-pose-references-card-socket",
+          "duty": "stage media: Review Theater",
+          "acceptanceStatus": "marker_required_before_unity_runtime_acceptance"
+        },
+        {
+          "roomName": "Cargo Bay",
+          "panel": "Cargo Bay Media Production Carrier Panel",
+          "socket": "cargo-bay-hapa-avatars-pose-references-card-socket",
+          "duty": "stage media: Cargo Bay",
+          "acceptanceStatus": "marker_required_before_unity_runtime_acceptance"
+        }
+      ],
+      "shipSystems": {
+        "interiorRooms": "web_functional",
+        "workboard": "web_functional",
+        "telemetry": "web_functional",
+        "phoneControls": "acceptance_pending",
+        "unityRuntime": "acceptance_pending"
+      },
+      "acceptanceGates": [
+        {
+          "id": "presenter-row",
+          "status": "probe_present",
+          "requiredProof": "Unity verifier row exists for this browser pilot and displays browser_walkable_pilot plus acceptance_pending."
+        },
+        {
+          "id": "runtime-presenter-object",
+          "status": "pending_runtime_proof",
+          "requiredProof": "Runtime-only presenter object exists under BH_Phase13_BrowserPilotPresenters and exposes node id, card id, profile id, ship class, and hull family."
+        },
+        {
+          "id": "room-marker-set",
+          "status": "requirements_ready",
+          "requiredProof": "Four room markers match Phase 11 buildout profile panels, sockets, and duties."
+        },
+        {
+          "id": "hud-truth-state",
+          "status": "pending_runtime_proof",
+          "requiredProof": "Selected-node HUD shows browser_walkable_pilot, Unity acceptance_pending, and first blocking Unity gap."
+        },
+        {
+          "id": "safe-command-target",
+          "status": "pending_runtime_proof",
+          "requiredProof": "Focus, Recenter, EnterInterior, ExitInterior, and RoomCycle target this node without authority-crossing mutation."
+        },
+        {
+          "id": "no-false-parity",
+          "status": "must_remain_false",
+          "requiredProof": "sourceBehaviorEquivalenceVerified=false, physicalPhoneAccepted=false, fullParityVerified=false."
+        }
+      ],
+      "nextImplementationSlice": "Implement or verify runtime-only presenter object, room markers, selected-node HUD row, and safe command target without prefab or persistent scene promotion.",
+      "noGoClaims": [
+        "Do not claim hapa-avatars-pose-references is Unity-runtime verified from this plan.",
+        "Do not claim hapa-avatars-pose-references has original/reference source behavior parity.",
+        "Do not claim hapa-avatars-pose-references has physical phone acceptance.",
+        "Do not claim hapa-avatars-pose-references has full parity."
+      ]
+    }
+  ],
+  "batchVerifierRequirements": [
+    "Datahub indexes this plan and Unity copy hash matches source.",
+    "Exactly 5 Prototype Batch 2 pilots are selected from phase12_runtime_promotion_pilots.",
+    "Every selected pilot has browser_walkable_pilot parity tier.",
+    "Every selected pilot has Unity acceptance_pending status before runtime proof.",
+    "Every selected pilot has a presenter probe row recorded by the Unity verifier before Unity acceptance can be considered.",
+    "Every selected pilot exposes 4 generated room marker requirements.",
+    "Safe command target requirements exist for each selected pilot.",
+    "Prefab writes and persistent scene writes remain false.",
+    "Source behavior equivalence, physical phone acceptance, and full parity remain zero/false."
+  ],
+  "rollbackNotes": [
+    "This plan writes generated JSON only. Remove generated plan/hub entries to roll back the planning surface.",
+    "A later runtime presenter implementation should be removable by disabling BH_Phase13_BrowserPilotPresenters.",
+    "Do not delete Phase 12/13 source contracts during rollback."
+  ],
+  "noGoClaims": [
+    "Do not claim Prototype Batch 2 browser pilots are Unity-runtime verified from this plan.",
+    "Do not claim original/reference behavior parity.",
+    "Do not claim physical phone acceptance.",
+    "Do not claim generated asset promotion or canon promotion.",
+    "Do not claim full all-node ship parity."
+  ],
+  "contractHash": "673b3402a4aa56192e7d04d1af1a08eab73610fbfb6ed3f586c4227013272f43"
+}
