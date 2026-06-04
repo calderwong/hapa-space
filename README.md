@@ -134,6 +134,15 @@ First-party Unity EditMode tests can be run with:
 4. Phone and WebSocket commands route through `HapaInputRouter`.
 5. The Overwatch board records tasks, evidence, review gates, authority boundaries, and next work.
 
+## Related Hapa nodes
+
+- [Hapa](https://github.com/calderwong/hapa) — Front-door map of the Hapa repos and node families represented as the Black Horizon fleet.
+- [Overwatch](https://github.com/calderwong/overwatch) — Operations source for inventory, runbooks, task state, and review evidence shown in the MVP loop.
+- [Hapa Overwatch Kanban](https://github.com/calderwong/hapa-overwatch-kanban) — Per-project board engine backing Black Horizon task panels and evidence flows.
+- [Hapa Telemetry Node](https://github.com/calderwong/hapa-telemetry-node) — Runtime discovery and health source for node ship status.
+- [Hapa Worldbuilding Wiki](https://github.com/calderwong/hapa-worldbuilding-wiki) — Canon/source context for ships, rooms, cards, and generated proposal data.
+- [Hapa AG / Dev Proto](https://github.com/calderwong/hapa-dev-proto-private) — Primary app lineage and source of cards, projections, and local-first interaction patterns.
+
 ## Safety And Authority
 
 The project owner has granted scoped authority for Black Horizon work, including credentials, live service calls, dataset writes, prefab/scene writes, canon promotion, and generated asset promotion. Even with that grant:
