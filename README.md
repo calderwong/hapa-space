@@ -176,3 +176,13 @@ The project owner has granted scoped authority for Black Horizon work, including
 - `docs/FEATURE_PARITY.md` maps API, CLI, Unity UI, data, auth, verification, and status surfaces.
 - `ProjectSettings/ProjectVersion.txt` records the Unity editor version.
 - `Packages/manifest.json` records installed Unity packages.
+
+<!-- HAPA_NODE_ATLAS_DEMO:START -->
+## See It In Action
+
+<a href="https://calderwong.github.io/hapa-node-atlas/">
+  <img src="https://calderwong.github.io/hapa-node-atlas/assets/atalas-hero-loop-poster.jpg" alt="Hapa Node Atlas live demo" width="360">
+</a>
+
+[Open the Hapa Node Atlas demo](https://calderwong.github.io/hapa-node-atlas/)
+<!-- HAPA_NODE_ATLAS_DEMO:END -->
