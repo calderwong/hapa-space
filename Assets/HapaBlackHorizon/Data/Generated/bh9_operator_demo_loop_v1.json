@@ -1,0 +1,239 @@
+{
+  "schema": "hapa.black-horizon.bh9.operator-demo-loop.v1",
+  "generatedAtUtc": "2026-06-24T01:05:00Z",
+  "project": "hapa-black-horizon-mvp",
+  "targetRuntime": {
+    "builtApp": "$HOME/Documents/Codex/2026-06-23/can-3/outputs/HapaBlackHorizon.app",
+    "phoneBridge": "http://127.0.0.1:5192/",
+    "board": "http://127.0.0.1:5181/?project=hapa-black-horizon-mvp"
+  },
+  "acceptanceCoverage": {
+    "shipHops": [
+      "Janus Gate -> Overwatch Ark",
+      "Overwatch Ark -> Media Beacon",
+      "Media Beacon -> Lore Archive",
+      "Lore Archive -> Janus Gate reset"
+    ],
+    "interiors": [
+      "Overwatch Ark",
+      "Media Beacon",
+      "Lore Archive"
+    ],
+    "panelInteractions": [
+      "Janus Gate route reset / bridge health panel",
+      "Overwatch Ark left and right interior panel look",
+      "Media Beacon left and right interior panel look",
+      "Lore Archive centered canon/source panel look"
+    ],
+    "controlModes": [
+      "real phone on local network using the bridge URL",
+      "local browser phone view at http://127.0.0.1:5192/",
+      "desktop-only fallback through built Unity app controls and API commands"
+    ],
+    "cleanSecondTake": "Run the reset steps at the end: ExitInterior, SelectShip Janus Gate, Recenter."
+  },
+  "runtimeTruth": [
+    "The demo uses visual/runtime commands only; phone commands do not grant repo, credential, prefab, scene, canon, dataset, or service mutation authority.",
+    "Ship names and interiors are product presentation over source-backed node truths recorded in bh9_source_lore_truth_snapshot.json.",
+    "Media Beacon and Luminastem Station include documented inference labels where source truth is thinner than the visual role."
+  ],
+  "timedRoute": [
+    {
+      "time": "0:00-0:20",
+      "title": "Preflight",
+      "operatorLine": "This is the BH9 fleet build: nine Hapa nodes as ships, phone linked locally, desktop fallback ready.",
+      "visual": "Built app open on fleet view; phone bridge health shows one Unity client when connected.",
+      "commands": [
+        {
+          "command": "SelectShip",
+          "targetId": "hapa-spaceship-desktop-hijack"
+        },
+        {
+          "command": "Recenter",
+          "targetId": "hapa-spaceship-desktop-hijack"
+        }
+      ]
+    },
+    {
+      "time": "0:20-0:55",
+      "title": "Janus Gate: command desk",
+      "operatorLine": "Janus is the spatial command surface. It makes the local Hapa stack navigable instead of invisible.",
+      "truthLabel": "Verified node page and game-spatial capability; Janus Gate ship role is presentation interpretation.",
+      "panelInteraction": "Recenter route-map/bridge-health panel, then focus selected ship.",
+      "commands": [
+        {
+          "command": "FocusSelectedShip",
+          "targetId": "hapa-spaceship-desktop-hijack"
+        }
+      ]
+    },
+    {
+      "time": "0:55-1:45",
+      "title": "Hop 1: Overwatch Ark interior",
+      "operatorLine": "Overwatch is the board brain: active work, evidence, review gates, and the BH9 drain order.",
+      "truthLabel": "Verified local Kanban artifact; Ark naming is presentation interpretation.",
+      "panelInteraction": "Look left for lane counts, look right for event/review panels.",
+      "commands": [
+        {
+          "command": "SelectShip",
+          "targetId": "hapa-overwatch-kanban"
+        },
+        {
+          "command": "EnterInterior",
+          "targetId": "hapa-overwatch-kanban"
+        },
+        {
+          "command": "SetInteriorCameraPose",
+          "targetId": "hapa-overwatch-kanban",
+          "motion": {
+            "source": "simulated",
+            "permission": "scripted-demo",
+            "sensorActive": false,
+            "yaw": -34,
+            "pitch": 0,
+            "roll": 0,
+            "x": 0,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "command": "SetInteriorCameraPose",
+          "targetId": "hapa-overwatch-kanban",
+          "motion": {
+            "source": "simulated",
+            "permission": "scripted-demo",
+            "sensorActive": false,
+            "yaw": 34,
+            "pitch": 0,
+            "roll": 0,
+            "x": 0,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "command": "ExitInterior",
+          "targetId": "hapa-overwatch-kanban"
+        }
+      ]
+    },
+    {
+      "time": "1:45-2:35",
+      "title": "Hop 2: Media Beacon interior",
+      "operatorLine": "Media Beacon shows the weakest truth label honestly: source-informed media generation, not a live-generation claim.",
+      "truthLabel": "Verified lore entry plus proposed media-generation page; Beacon role remains presentation.",
+      "panelInteraction": "Look across capture route, stem state, clip queue, and publication status.",
+      "commands": [
+        {
+          "command": "SelectShip",
+          "targetId": "hapa-media-node"
+        },
+        {
+          "command": "EnterInterior",
+          "targetId": "hapa-media-node"
+        },
+        {
+          "command": "SetInteriorCameraPose",
+          "targetId": "hapa-media-node",
+          "motion": {
+            "source": "simulated",
+            "permission": "scripted-demo",
+            "sensorActive": false,
+            "yaw": -30,
+            "pitch": 0,
+            "roll": 0,
+            "x": 0,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "command": "SetInteriorCameraPose",
+          "targetId": "hapa-media-node",
+          "motion": {
+            "source": "simulated",
+            "permission": "scripted-demo",
+            "sensorActive": false,
+            "yaw": 30,
+            "pitch": 0,
+            "roll": 0,
+            "x": 0,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "command": "ExitInterior",
+          "targetId": "hapa-media-node"
+        }
+      ]
+    },
+    {
+      "time": "2:35-3:20",
+      "title": "Hop 3: Lore Archive interior",
+      "operatorLine": "Lore Archive is the source-truth layer: canon, inference, timeline, and source links stay visible.",
+      "truthLabel": "Verified node page and Memory/Lore/Provenance capability.",
+      "panelInteraction": "Center on the canon/source panel bank.",
+      "commands": [
+        {
+          "command": "SelectShip",
+          "targetId": "hapa-lore-node"
+        },
+        {
+          "command": "EnterInterior",
+          "targetId": "hapa-lore-node"
+        },
+        {
+          "command": "SetInteriorCameraPose",
+          "targetId": "hapa-lore-node",
+          "motion": {
+            "source": "simulated",
+            "permission": "scripted-demo",
+            "sensorActive": false,
+            "yaw": 0,
+            "pitch": 0,
+            "roll": 0,
+            "x": 0,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "command": "ExitInterior",
+          "targetId": "hapa-lore-node"
+        }
+      ]
+    },
+    {
+      "time": "3:20-3:55",
+      "title": "Close and reset",
+      "operatorLine": "The point is not that the story replaces proof. The point is that proof becomes easier to operate.",
+      "visual": "Return to Janus Gate exterior, phone linked / desktop ready.",
+      "commands": [
+        {
+          "command": "SelectShip",
+          "targetId": "hapa-spaceship-desktop-hijack"
+        },
+        {
+          "command": "Recenter",
+          "targetId": "hapa-spaceship-desktop-hijack"
+        }
+      ]
+    }
+  ],
+  "secondTakeReset": [
+    {
+      "command": "ExitInterior",
+      "targetId": "hapa-spaceship-desktop-hijack"
+    },
+    {
+      "command": "SelectShip",
+      "targetId": "hapa-spaceship-desktop-hijack"
+    },
+    {
+      "command": "Recenter",
+      "targetId": "hapa-spaceship-desktop-hijack"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "taskId": "bh9-ship-06-aholo-bridge-actions",
+  "title": "Wire Aholo Observatory bridge actions",
+  "acceptedAtUtc": "2026-06-24T05:07:30Z",
+  "node": "hapa-aholo-viewer",
+  "location": "Aholo Observatory",
+  "build": {
+    "number": 60,
+    "unity": "6000.4.9f1",
+    "result": "Succeeded",
+    "errors": 0,
+    "warnings": 5,
+    "buildPath": "$HOME/Documents/Codex/2026-06-23/can-3/outputs/HapaBlackHorizon.app",
+    "reportPath": "/tmp/hapa_black_horizon_standalone_build_report.json",
+    "logPath": "$HOME/Documents/Codex/2026-06-23/can-3/work/unity-bh9-app-only-audio-mute-build-60.log"
+  },
+  "commands": {
+    "phoneBridge": [
+      "aholo-source",
+      "aholo-viewer",
+      "aholo-lod",
+      "aholo-publication",
+      "next-aholo-panel",
+      "previous-aholo-panel",
+      "clear-aholo-focus",
+      "return-aholo-room"
+    ],
+    "desktopFallback": [
+      "Source",
+      "Viewer",
+      "LOD",
+      "Publish",
+      "Next",
+      "Prev",
+      "Clear",
+      "Room"
+    ],
+    "defaults": {
+      "targetId": "hapa-aholo-viewer",
+      "taskId": "bh9-ship-06-aholo-interior-panels",
+      "socketId": "node-control-aholo-command",
+      "filterKind": "task"
+    }
+  },
+  "implementation": {
+    "unityRouter": "$HOME/hapa-space/Assets/HapaBlackHorizon/Scripts/Input/HapaInputRouter.cs",
+    "desktopPanel": "$HOME/hapa-space/Assets/HapaBlackHorizon/Scripts/UI/HapaDesktopCommandPanel.cs",
+    "phoneServer": "$HOME/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-phone-deck-bridge/server.mjs",
+    "phoneClient": "$HOME/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-phone-deck-bridge/public/app.js",
+    "summary": "Aholo-specific phone commands, desktop fallback controls, and Unity parser defaults now route to the same safe visual target, socket, and interior-panel task."
+  },
+  "verification": {
+    "build60Sequence": {
+      "commandResultsPath": "$HOME/Documents/Codex/2026-06-23/can-3/work/bh9_aholo_bridge_actions_build60_command_results.jsonl",
+      "playerLogPath": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_player_app_only_mute_build60.log",
+      "screenshotPath": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_aholo_bridge_actions_build60_window.png",
+      "commands": [
+        "SelectShip",
+        "EnterInterior",
+        "aholo-source",
+        "aholo-viewer",
+        "aholo-lod",
+        "aholo-publication",
+        "next-aholo-panel",
+        "previous-aholo-panel",
+        "clear-aholo-focus",
+        "return-aholo-room"
+      ],
+      "broadcastCountPerCommand": 1,
+      "lastUnityCommandId": "bh9_build60_aholo_bridge_room_1782277602210",
+      "bridgeHealth": "ok with one Unity client connected",
+      "macSystemAudio": "output muted:false, output volume:82"
+    },
+    "runtimeLogLines": [
+      "Runtime audio muted in-app; 0 AudioSource component(s) silenced. System output volume is untouched.",
+      "Using kit exterior 'P_Spaceship_Walkyrie_Mark_1' for hapa-aholo-viewer; promoted accents: 6; renderers kept 80/130.",
+      "Using kit interior for hapa-aholo-viewer with 4 rooms and 10 kit prefabs.",
+      "Entered walkable Hapa interior for hapa-aholo-viewer. Press O or Esc to exit.",
+      "Hapa node control telemetry received ApplyOverwatchFilter for 'hapa-aholo-viewer'. Card 'aholo-publication-gate', socket 'node-control-aholo-command'.",
+      "Hapa node control telemetry received CycleOverwatchFilter for 'hapa-aholo-viewer'. Card 'aholo-viewer-controls', socket 'node-control-aholo-command'.",
+      "Hapa node control telemetry received ClearOverwatchFilter for 'hapa-aholo-viewer'. Card 'aholo-clear-focus', socket 'node-control-aholo-command'."
+    ]
+  },
+  "acceptance": {
+    "phoneCanDriveAholoPanels": true,
+    "desktopControlsMirrorPhoneActions": true,
+    "worksWithoutPhysicalPhone": true,
+    "standaloneBuildVerified": true,
+    "interiorExteriorSwapVerified": true,
+    "appOnlyAudioMuteVerified": true,
+    "runtimeMutation": false
+  },
+  "review": "Accepted for bridge-action parity. Build 60 launches standalone, keeps Unity audio muted in-app while system output remains unmuted, accepts all Aholo phone and desktop panel commands, and displays the Aholo interior with source, viewer, LOD, and publication panels. The desktop overlay is functional but still visually heavy over the room; that should be tightened in the next UI polish pass."
+}

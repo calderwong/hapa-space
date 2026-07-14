@@ -1,0 +1,83 @@
+{
+  "taskId": "bh9-ship-05-avatar-interior-texture-upgrade",
+  "title": "Use better kit textures and assets for Avatar Foundry interior",
+  "acceptedAtUtc": "2026-06-24T04:36:00Z",
+  "node": "hapa-avatar-node",
+  "location": "Avatar Foundry",
+  "build": {
+    "number": 54,
+    "unity": "6000.4.9f1",
+    "result": "Succeeded",
+    "errors": 0,
+    "warnings": 3,
+    "buildPath": "$HOME/Documents/Codex/2026-06-23/can-3/outputs/HapaBlackHorizon.app",
+    "reportPath": "/tmp/hapa_black_horizon_standalone_build_report.json",
+    "logPath": "$HOME/Documents/Codex/2026-06-23/can-3/work/unity-bh9-avatar-interior-texture-build-54.log"
+  },
+  "assetUpgrade": {
+    "runtimePrefabsBound": 91,
+    "runtimeMaterialsBound": 30,
+    "directKitMaterials": [
+      "Floor.mat",
+      "Wall_Atlas_03_ID_LightBlue.mat",
+      "Wall_Atlas_13_ID_LightRed.mat",
+      "Wall_Atlas_20_ID.mat",
+      "Glass_Blue.mat",
+      "ForceField_01.mat",
+      "ForceField_02.mat",
+      "HUD_Visor_01.mat",
+      "Rectangular_Screen_A.mat",
+      "Rectangular_Screen_B.mat",
+      "Computer_03.mat"
+    ],
+    "visibleInteriorAssets": [
+      "P_Tube_Glass_01.prefab",
+      "P_Tube_Pod_01.prefab",
+      "P_Cryo_Pod_01.prefab",
+      "P_Cryo_Pod_02.prefab",
+      "P_Cryo_Pod_03.prefab",
+      "P_Cryo_Pod_Base_01.prefab",
+      "P_Health_Pod_01.prefab",
+      "P_Holo_Circle_01.prefab",
+      "P_Holo_Window_01.prefab",
+      "P_Holo_Table_03.prefab",
+      "P_Interior_Wall_Case_01.prefab",
+      "P_Interior_Wall_Pipes_02.prefab",
+      "P_Panel_Rectangular_Screen_03.prefab",
+      "P_Panel_Circular_Screen_02.prefab",
+      "P_Desktop_Computer_01.prefab"
+    ]
+  },
+  "implementation": {
+    "runtimeLibrary": "HapaShipKitRuntimeLibrary now binds selected kit material assets into standalone builds in addition to the existing prefab library.",
+    "shellTreatment": "Generated floors, walls, trims, corridors, panel plates, and Avatar foundry accents prefer direct kit material assets before falling back to source prefab materials.",
+    "avatarFoundryTreatment": "The center foundry no longer relies on a single large slab; it uses a smaller display tube/core kit prop, split textured scan rails, a pedestal core, a textured backplane, identity/rig strips, floor atlas, tinted glass, and screen materials.",
+    "transparencyTreatment": "Glass, force-field, HUD, and stargate materials preserve transparent render settings during runtime tinting."
+  },
+  "verification": {
+    "bridgeCommands": [
+      "bh9_build54_select_avatar",
+      "bh9_build54_enter_avatar",
+      "bh9_build54_avatar_identity",
+      "bh9_build54_avatar_portrait"
+    ],
+    "broadcastCounts": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "playerLogPath": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_player_avatar_interior_texture_build54.log",
+    "commandResultsPath": "$HOME/Documents/Codex/2026-06-23/can-3/work/bh9_avatar_interior_texture_build54_command_results.jsonl",
+    "screenshotPath": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_avatar_interior_texture_build54_window.png",
+    "runtimeLogLine": "Using kit interior for hapa-avatar-node with 4 rooms and 11 kit prefabs.",
+    "visualReview": "Window capture shows wall/ceiling atlases, GUI texture panels, imported Avatar kit props, and a split framed display tube replacing the previous solid cyan placeholder block."
+  },
+  "acceptance": {
+    "standaloneBuildVerified": true,
+    "phoneBridgeVerified": true,
+    "directKitMaterialsBound": true,
+    "avatarInteriorUsesBetterTextures": true,
+    "runtimeMutation": false
+  }
+}

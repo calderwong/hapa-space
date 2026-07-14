@@ -1,0 +1,130 @@
+{
+  "id": "bh9-ship-03-quest-bridge-actions",
+  "project": "hapa-black-horizon-mvp",
+  "nodeId": "hapa-open-tasks-node",
+  "displayName": "Quest Relay",
+  "implementedActions": [
+    {
+      "command": "ready-tasks",
+      "targetId": "hapa-open-tasks-node",
+      "cardId": "quest-ready-tasks",
+      "socketId": "node-control-open-tasks-command",
+      "filterKind": "state",
+      "filterValue": "backlog",
+      "authority": "visual read-only"
+    },
+    {
+      "command": "blocked-tasks",
+      "targetId": "hapa-open-tasks-node",
+      "cardId": "quest-blocker-rack",
+      "socketId": "node-control-open-tasks-command",
+      "filterKind": "state",
+      "filterValue": "blocked",
+      "authority": "visual read-only"
+    },
+    {
+      "command": "next-task",
+      "targetId": "hapa-open-tasks-node",
+      "cardId": "quest-selected-task",
+      "socketId": "node-control-open-tasks-command",
+      "filterKind": "task",
+      "fallback": "cached in-progress/offline task focus",
+      "authority": "visual read-only"
+    },
+    {
+      "command": "previous-task",
+      "targetId": "hapa-open-tasks-node",
+      "cardId": "quest-selected-task",
+      "socketId": "node-control-open-tasks-command",
+      "filterKind": "task",
+      "fallback": "cached in-progress/offline task focus",
+      "authority": "visual read-only"
+    },
+    {
+      "command": "clear-task-focus",
+      "targetId": "hapa-open-tasks-node",
+      "cardId": "quest-ready-tasks",
+      "socketId": "node-control-open-tasks-command",
+      "authority": "visual read-only"
+    },
+    {
+      "command": "return-task-bay",
+      "targetId": "hapa-open-tasks-node",
+      "cardId": "quest-task-bay-room",
+      "socketId": "node-control-open-tasks-command",
+      "authority": "visual camera reset only"
+    }
+  ],
+  "desktopParity": {
+    "normalPanel": [
+      "Ready",
+      "Blocked",
+      "Next Task",
+      "Prev Task",
+      "Clear",
+      "Room"
+    ],
+    "interiorCompactPanel": [
+      "Ready",
+      "Blocked",
+      "Next Task",
+      "Prev Task",
+      "Clear",
+      "Room"
+    ],
+    "phoneFallbackAssumption": "If no physical phone is present, the Unity desktop panel exposes the same Quest task controls."
+  },
+  "phoneBridge": {
+    "url": "http://127.0.0.1:5192/",
+    "listenerPidAtProof": 34027,
+    "uiProof": "Phone HTML contains QUEST TASKS buttons for ready-tasks, blocked-tasks, next-task, clear-task-focus, and return-task-bay.",
+    "supportedCommandsVerified": [
+      "ready-tasks",
+      "blocked-tasks",
+      "next-task",
+      "previous-task",
+      "clear-task-focus",
+      "return-task-bay"
+    ]
+  },
+  "interiorAssetPass": {
+    "requestedByUser": true,
+    "build": 41,
+    "changes": [
+      "Sampled materials from kit prefabs for procedural interior walls, floor, ceiling, trim, and workbench surfaces.",
+      "Preferred textured non-emissive kit materials before emissive materials to avoid washed-out rooms.",
+      "Forced cloned shell materials opaque and dimmed their base/emission colors for panel readability.",
+      "Added non-blocking showcase side-wall kit set dressing: console groups, holo dispatch screen, and angled ready terminal."
+    ],
+    "sourceAssets": [
+      "P_Command_Center_01",
+      "P_Infinity_interior_01 / P_Interior_Module_02/03",
+      "P_Console_Group_01",
+      "P_Holo_Screen_01",
+      "P_Panel_Screen_Angle_01"
+    ]
+  },
+  "proof": {
+    "build": 41,
+    "buildReport": "/tmp/hapa_black_horizon_standalone_build_report.json",
+    "buildLog": "$HOME/Documents/Codex/2026-06-23/can-3/work/unity-bh9-standalone-build-41.log",
+    "playerLog": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_player_quest_bridge_assets_build41.log",
+    "commandProof": "$HOME/Documents/Codex/2026-06-23/can-3/work/bh9_quest_bridge_assets_build41_command_results.json",
+    "screenshot": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_quest_bridge_assets_build41_window.png",
+    "commandsAccepted": 6,
+    "commandsSent": 6,
+    "result": "Succeeded",
+    "errors": 0,
+    "warnings": 3
+  },
+  "review": {
+    "status": "accepted_for_card",
+    "notes": [
+      "Quest task controls are available from phone and desktop.",
+      "The Quest Keeper API is treated as unavailable; next-task falls back to a cached in-progress visual focus and logs that no task mutation occurred.",
+      "The interior now uses real kit texture/material language and non-blocking kit props, while preserving readable panel sightlines."
+    ],
+    "residual": "Global interior art pass should continue tuning brightness and material richness per node after the nine-location route is complete."
+  },
+  "generatedAtUtc": "2026-06-24T03:13:05Z"
+}

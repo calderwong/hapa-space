@@ -1,0 +1,47 @@
+{
+  "id": "bh9-ship-01-janus-exterior-location",
+  "title": "Build Janus Gate flagship exterior and navigation role",
+  "generatedAtUtc": "2026-06-24T01:54:30Z",
+  "status": "accepted",
+  "nodeId": "hapa-spaceship-desktop-hijack",
+  "displayName": "Janus Gate",
+  "role": "Command Carrier / Game Spatial Interface",
+  "build": {
+    "app": "$HOME/Documents/Codex/2026-06-23/can-3/outputs/HapaBlackHorizon.app",
+    "buildLog": "$HOME/Documents/Codex/2026-06-23/can-3/work/unity-bh9-standalone-build-22.log",
+    "playerLog": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_player_janus_exterior_build22.log",
+    "result": "Succeeded",
+    "errors": 0,
+    "warnings": 3
+  },
+  "runtimeProof": {
+    "manifest": "Assets/HapaBlackHorizon/Data/Generated/bh9_lovable_demo_manifest.json",
+    "nodeCount": 9,
+    "asset": "P_Spaceship_Infinity_Mark_1_FlyMode",
+    "promotedAccentCount": 3,
+    "renderersKept": 128,
+    "renderersTotal": 3035,
+    "phoneBridgeCommandId": "bh9_janus_focus_build22_1782266017675",
+    "phoneBridgeBroadcastCount": 1,
+    "unityClients": 1,
+    "focusCamera": "snapped to hapa-spaceship-desktop-hijack at distance 22.0",
+    "screenshot": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_janus_exterior_build22_focus.png"
+  },
+  "changes": [
+    "Matched Janus by hapa-spaceship-desktop-hijack wherever the old Janus-only condition missed the flagship.",
+    "Raised Janus exterior renderer budget from the default 80 path to 128 kept renderers.",
+    "Added a cyan/gold procedural gateway crown around the Infinity flagship and kept Stargate/HoloWindow promoted accents.",
+    "Moved the Janus exterior world label away from the central beam and shortened it to a two-line flagship callout.",
+    "Lowered the dockyard staging floor and pad/orbit underlay so the hero ship is not visually bisected.",
+    "Added a Janus-specific focus camera height for a cleaner phone/desktop focus route.",
+    "Suppressed the legacy Telemetry Patrol standby label when the old telemetry target is absent from the focused BH9 manifest."
+  ],
+  "acceptance": {
+    "exteriorSilhouetteReadsAsGatewayFlagship": true,
+    "locationLabelReadableWithoutBeamCollision": true,
+    "phoneFocusCommandAccepted": true,
+    "desktopFallbackVisible": true,
+    "detailPanelPopulated": true,
+    "knownResidual": "The dockyard floor remains a broad translucent lower-third staging underlay in the focus camera. It no longer covers the Janus label or stale telemetry text, and the ship body remains readable between the desktop and detail panels."
+  }
+}

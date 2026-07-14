@@ -1,0 +1,56 @@
+{
+  "cardId": "bh9-ship-01-janus-bridge-actions",
+  "title": "Wire Janus Gate bridge actions",
+  "status": "accepted",
+  "build": {
+    "buildNumber": 28,
+    "result": "Succeeded",
+    "errors": 0,
+    "warnings": 3,
+    "appPath": "$HOME/Documents/Codex/2026-06-23/can-3/outputs/HapaBlackHorizon.app",
+    "playerLog": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_player_janus_bridge_actions_build28.log"
+  },
+  "bridge": {
+    "url": "http://127.0.0.1:5192/",
+    "server": "$HOME/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-phone-deck-bridge/server.mjs",
+    "proof": "$HOME/Documents/Codex/2026-06-23/can-3/work/bh9_janus_bridge_actions_build28_command_results.json",
+    "unityClients": 1,
+    "supportedRouteCommands": [
+      "select-ship",
+      "next-ship",
+      "previous-ship",
+      "prev-ship",
+      "focus-panel",
+      "reset-route",
+      "open-map",
+      "route-map",
+      "enter-interior",
+      "exit-interior"
+    ]
+  },
+  "routeProof": {
+    "targetId": "hapa-spaceship-desktop-hijack",
+    "acceptedCommands": 8,
+    "totalCommands": 8,
+    "commands": [
+      "select-ship",
+      "reset-route",
+      "open-map",
+      "focus-panel",
+      "exit-interior",
+      "next-ship",
+      "previous-ship",
+      "enter-interior"
+    ],
+    "duplicateHandling": "WebSocket command accepted first; file-poll copy with matching command id skipped by HapaInputRouter.",
+    "finalState": "Janus interior visible after final enter-interior command."
+  },
+  "screenshots": [
+    "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_janus_bridge_actions_build28_window.png"
+  ],
+  "notes": [
+    "Phone-friendly lower-case aliases are accepted by the bridge and Unity parser.",
+    "The desktop UI retains matching controls for exit, center, look left, and look right.",
+    "Janus panel visual polish can continue under later interior-readability cards, but this action card meets its bridge-routing acceptance gates."
+  ]
+}

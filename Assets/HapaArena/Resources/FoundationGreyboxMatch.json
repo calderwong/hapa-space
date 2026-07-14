@@ -1,0 +1,1871 @@
+{
+  "schemaVersion": "hapa.arena-unity-greybox-fixture.v1",
+  "truthStatus": "verified_events_with_synthetic_presentation_projection",
+  "projectionAuthority": "hapa-arena-node",
+  "matchId": "match:m1-headless-proof",
+  "contentHash": "sha256:f4e8bc534ab61b865828e774e6ece3572121e7514db4772e340add43bc6fbd9f",
+  "rulesetId": "ruleset:stem-fleet-arena:foundation-v0",
+  "seed": "4242",
+  "expectedHeadHash": "sha256:1b51e92158f4ab5d9b435c65930e05edf79dac637f84bae14db5a450eb38bcc4",
+  "expectedFinalStateHash": "sha256:26af8df750c8db5a89247542692285104ee5e8f173baaeb1101bb3d0c1b45295",
+  "sourceReplayHash": "sha256:086514f3820a3fe429808453336a38d3d4963a2e8827924426a8d3458c0235b6",
+  "events": [
+    {
+      "schemaVersion": "hapa.arena-event.v1",
+      "matchId": "match:m1-headless-proof",
+      "sequence": "0",
+      "contentHash": "sha256:f4e8bc534ab61b865828e774e6ece3572121e7514db4772e340add43bc6fbd9f",
+      "previousEventHash": "GENESIS",
+      "eventHash": "sha256:019bd8e95cc6d99f8602d4148009a00231d257727805ef8ad733744df5b75aec",
+      "eventType": "MATCH_CREATED",
+      "payloadJson": "{\"contentHash\":\"sha256:f4e8bc534ab61b865828e774e6ece3572121e7514db4772e340add43bc6fbd9f\"}"
+    },
+    {
+      "schemaVersion": "hapa.arena-event.v1",
+      "matchId": "match:m1-headless-proof",
+      "sequence": "1",
+      "contentHash": "sha256:f4e8bc534ab61b865828e774e6ece3572121e7514db4772e340add43bc6fbd9f",
+      "previousEventHash": "sha256:019bd8e95cc6d99f8602d4148009a00231d257727805ef8ad733744df5b75aec",
+      "eventHash": "sha256:fa61ea13173201e21cfdf08fa604c8c58bb717da47eb91488e81045365fe445c",
+      "eventType": "ORDERS_SUBMITTED",
+      "payloadJson": "{\"ordersJson\":\"{\\\"seed\\\":\\\"4242\\\",\\\"pulse\\\":0,\\\"intent\\\":\\\"PRESSURE\\\"}\",\"seatId\":\"seat-a\"}"
+    },
+    {
+      "schemaVersion": "hapa.arena-event.v1",
+      "matchId": "match:m1-headless-proof",
+      "sequence": "2",
+      "contentHash": "sha256:f4e8bc534ab61b865828e774e6ece3572121e7514db4772e340add43bc6fbd9f",
+      "previousEventHash": "sha256:fa61ea13173201e21cfdf08fa604c8c58bb717da47eb91488e81045365fe445c",
+      "eventHash": "sha256:965a19371082d40cf0c7c83db8daed7e173302c56d1470a927e4d97003242f74",
+      "eventType": "ORDERS_SUBMITTED",
+      "payloadJson": "{\"ordersJson\":\"{\\\"seed\\\":\\\"4242\\\",\\\"pulse\\\":0,\\\"intent\\\":\\\"GUARD\\\"}\",\"seatId\":\"seat-b\"}"
+    },
+    {
+      "schemaVersion": "hapa.arena-event.v1",
+      "matchId": "match:m1-headless-proof",
+      "sequence": "3",
+      "contentHash": "sha256:f4e8bc534ab61b865828e774e6ece3572121e7514db4772e340add43bc6fbd9f",
+      "previousEventHash": "sha256:965a19371082d40cf0c7c83db8daed7e173302c56d1470a927e4d97003242f74",
+      "eventHash": "sha256:11c796b50ff81911c3228cda01ffbef550a65b0a1fe25dcd7cfda811d9df5866",
+      "eventType": "ORDERS_LOCKED",
+      "payloadJson": "{\"draftSeats\":[\"seat-a\",\"seat-b\"]}"
+    },
+    {
+      "schemaVersion": "hapa.arena-event.v1",
+      "matchId": "match:m1-headless-proof",
+      "sequence": "4",
+      "contentHash": "sha256:f4e8bc534ab61b865828e774e6ece3572121e7514db4772e340add43bc6fbd9f",
+      "previousEventHash": "sha256:11c796b50ff81911c3228cda01ffbef550a65b0a1fe25dcd7cfda811d9df5866",
+      "eventHash": "sha256:c28df99faf15a3e185d2f29069bc577bf8608f23156e99429aae3d43d0119ec2",
+      "eventType": "PULSE_ADVANCED",
+      "payloadJson": "{\"pulse\":1}"
+    },
+    {
+      "schemaVersion": "hapa.arena-event.v1",
+      "matchId": "match:m1-headless-proof",
+      "sequence": "5",
+      "contentHash": "sha256:f4e8bc534ab61b865828e774e6ece3572121e7514db4772e340add43bc6fbd9f",
+      "previousEventHash": "sha256:c28df99faf15a3e185d2f29069bc577bf8608f23156e99429aae3d43d0119ec2",
+      "eventHash": "sha256:5f02ff32cdde7a4ba32c09dd640aee834424355e676b9735472c112c31c4871f",
+      "eventType": "ORDERS_SUBMITTED",
+      "payloadJson": "{\"ordersJson\":\"{\\\"seed\\\":\\\"4242\\\",\\\"pulse\\\":1,\\\"intent\\\":\\\"PRESSURE\\\"}\",\"seatId\":\"seat-a\"}"
+    },
+    {
+      "schemaVersion": "hapa.arena-event.v1",
+      "matchId": "match:m1-headless-proof",
+      "sequence": "6",
+      "contentHash": "sha256:f4e8bc534ab61b865828e774e6ece3572121e7514db4772e340add43bc6fbd9f",
+      "previousEventHash": "sha256:5f02ff32cdde7a4ba32c09dd640aee834424355e676b9735472c112c31c4871f",
+      "eventHash": "sha256:2fe59664d6062b9b29a207026b08688d9a5592b79a040a6c69cb327b817dcccf",
+      "eventType": "ORDERS_SUBMITTED",
+      "payloadJson": "{\"ordersJson\":\"{\\\"seed\\\":\\\"4242\\\",\\\"pulse\\\":1,\\\"intent\\\":\\\"GUARD\\\"}\",\"seatId\":\"seat-b\"}"
+    },
+    {
+      "schemaVersion": "hapa.arena-event.v1",
+      "matchId": "match:m1-headless-proof",
+      "sequence": "7",
+      "contentHash": "sha256:f4e8bc534ab61b865828e774e6ece3572121e7514db4772e340add43bc6fbd9f",
+      "previousEventHash": "sha256:2fe59664d6062b9b29a207026b08688d9a5592b79a040a6c69cb327b817dcccf",
+      "eventHash": "sha256:214b61e77aa9e27020f525995e06fe7ab9eeb1c7e499b4c0906f2330b1198407",
+      "eventType": "ORDERS_LOCKED",
+      "payloadJson": "{\"draftSeats\":[\"seat-a\",\"seat-b\"]}"
+    },
+    {
+      "schemaVersion": "hapa.arena-event.v1",
+      "matchId": "match:m1-headless-proof",
+      "sequence": "8",
+      "contentHash": "sha256:f4e8bc534ab61b865828e774e6ece3572121e7514db4772e340add43bc6fbd9f",
+      "previousEventHash": "sha256:214b61e77aa9e27020f525995e06fe7ab9eeb1c7e499b4c0906f2330b1198407",
+      "eventHash": "sha256:e1bd36cbed6084f547829eddce4b0f4d8306ba89b235fe0c09a0af2f924ce310",
+      "eventType": "PULSE_ADVANCED",
+      "payloadJson": "{\"pulse\":2}"
+    },
+    {
+      "schemaVersion": "hapa.arena-event.v1",
+      "matchId": "match:m1-headless-proof",
+      "sequence": "9",
+      "contentHash": "sha256:f4e8bc534ab61b865828e774e6ece3572121e7514db4772e340add43bc6fbd9f",
+      "previousEventHash": "sha256:e1bd36cbed6084f547829eddce4b0f4d8306ba89b235fe0c09a0af2f924ce310",
+      "eventHash": "sha256:3133235d69c35729cd2a9ec2d89db13969f407538e47bfccff46e85e79e2cd0c",
+      "eventType": "ORDERS_SUBMITTED",
+      "payloadJson": "{\"ordersJson\":\"{\\\"seed\\\":\\\"4242\\\",\\\"pulse\\\":2,\\\"intent\\\":\\\"PRESSURE\\\"}\",\"seatId\":\"seat-a\"}"
+    },
+    {
+      "schemaVersion": "hapa.arena-event.v1",
+      "matchId": "match:m1-headless-proof",
+      "sequence": "10",
+      "contentHash": "sha256:f4e8bc534ab61b865828e774e6ece3572121e7514db4772e340add43bc6fbd9f",
+      "previousEventHash": "sha256:3133235d69c35729cd2a9ec2d89db13969f407538e47bfccff46e85e79e2cd0c",
+      "eventHash": "sha256:c718390c8d160de1b68aaa1000477659909a2d99cddff340b5d7bf588d8e6ccf",
+      "eventType": "ORDERS_SUBMITTED",
+      "payloadJson": "{\"ordersJson\":\"{\\\"seed\\\":\\\"4242\\\",\\\"pulse\\\":2,\\\"intent\\\":\\\"GUARD\\\"}\",\"seatId\":\"seat-b\"}"
+    },
+    {
+      "schemaVersion": "hapa.arena-event.v1",
+      "matchId": "match:m1-headless-proof",
+      "sequence": "11",
+      "contentHash": "sha256:f4e8bc534ab61b865828e774e6ece3572121e7514db4772e340add43bc6fbd9f",
+      "previousEventHash": "sha256:c718390c8d160de1b68aaa1000477659909a2d99cddff340b5d7bf588d8e6ccf",
+      "eventHash": "sha256:254454e0127aeb0fcd903309242f6a0624f977d744d493253d4935a03eda430a",
+      "eventType": "ORDERS_LOCKED",
+      "payloadJson": "{\"draftSeats\":[\"seat-a\",\"seat-b\"]}"
+    },
+    {
+      "schemaVersion": "hapa.arena-event.v1",
+      "matchId": "match:m1-headless-proof",
+      "sequence": "12",
+      "contentHash": "sha256:f4e8bc534ab61b865828e774e6ece3572121e7514db4772e340add43bc6fbd9f",
+      "previousEventHash": "sha256:254454e0127aeb0fcd903309242f6a0624f977d744d493253d4935a03eda430a",
+      "eventHash": "sha256:0ed8acc5d5fa2a1f76b257562bca4509ba94524a331ae90a873c0022765ec8e3",
+      "eventType": "PULSE_ADVANCED",
+      "payloadJson": "{\"pulse\":3}"
+    },
+    {
+      "schemaVersion": "hapa.arena-event.v1",
+      "matchId": "match:m1-headless-proof",
+      "sequence": "13",
+      "contentHash": "sha256:f4e8bc534ab61b865828e774e6ece3572121e7514db4772e340add43bc6fbd9f",
+      "previousEventHash": "sha256:0ed8acc5d5fa2a1f76b257562bca4509ba94524a331ae90a873c0022765ec8e3",
+      "eventHash": "sha256:85a9cb91c143e72766becb4f126016946f9aa8337004d2dcbe1c2afb264a78ff",
+      "eventType": "ORDERS_SUBMITTED",
+      "payloadJson": "{\"ordersJson\":\"{\\\"seed\\\":\\\"4242\\\",\\\"pulse\\\":3,\\\"intent\\\":\\\"PRESSURE\\\"}\",\"seatId\":\"seat-a\"}"
+    },
+    {
+      "schemaVersion": "hapa.arena-event.v1",
+      "matchId": "match:m1-headless-proof",
+      "sequence": "14",
+      "contentHash": "sha256:f4e8bc534ab61b865828e774e6ece3572121e7514db4772e340add43bc6fbd9f",
+      "previousEventHash": "sha256:85a9cb91c143e72766becb4f126016946f9aa8337004d2dcbe1c2afb264a78ff",
+      "eventHash": "sha256:e276e68cc1135b7ec7bc9c1a5460a985031e92ddcff8a690d00ca08f0e513ab4",
+      "eventType": "ORDERS_SUBMITTED",
+      "payloadJson": "{\"ordersJson\":\"{\\\"seed\\\":\\\"4242\\\",\\\"pulse\\\":3,\\\"intent\\\":\\\"GUARD\\\"}\",\"seatId\":\"seat-b\"}"
+    },
+    {
+      "schemaVersion": "hapa.arena-event.v1",
+      "matchId": "match:m1-headless-proof",
+      "sequence": "15",
+      "contentHash": "sha256:f4e8bc534ab61b865828e774e6ece3572121e7514db4772e340add43bc6fbd9f",
+      "previousEventHash": "sha256:e276e68cc1135b7ec7bc9c1a5460a985031e92ddcff8a690d00ca08f0e513ab4",
+      "eventHash": "sha256:3f195f734cf743c35be224eb4664744f734865f91d117fe6f15f891841658c35",
+      "eventType": "ORDERS_LOCKED",
+      "payloadJson": "{\"draftSeats\":[\"seat-a\",\"seat-b\"]}"
+    },
+    {
+      "schemaVersion": "hapa.arena-event.v1",
+      "matchId": "match:m1-headless-proof",
+      "sequence": "16",
+      "contentHash": "sha256:f4e8bc534ab61b865828e774e6ece3572121e7514db4772e340add43bc6fbd9f",
+      "previousEventHash": "sha256:3f195f734cf743c35be224eb4664744f734865f91d117fe6f15f891841658c35",
+      "eventHash": "sha256:12b513542739d880733ad4d9578ee4108f4d0b3e7c93d4ec14288125b125a5f8",
+      "eventType": "PULSE_ADVANCED",
+      "payloadJson": "{\"pulse\":4}"
+    },
+    {
+      "schemaVersion": "hapa.arena-event.v1",
+      "matchId": "match:m1-headless-proof",
+      "sequence": "17",
+      "contentHash": "sha256:f4e8bc534ab61b865828e774e6ece3572121e7514db4772e340add43bc6fbd9f",
+      "previousEventHash": "sha256:12b513542739d880733ad4d9578ee4108f4d0b3e7c93d4ec14288125b125a5f8",
+      "eventHash": "sha256:35f76fb7acdabb59b7794986320471cebb0b8b617fa8311e327ad04604ce8982",
+      "eventType": "ORDERS_SUBMITTED",
+      "payloadJson": "{\"ordersJson\":\"{\\\"seed\\\":\\\"4242\\\",\\\"pulse\\\":4,\\\"intent\\\":\\\"PRESSURE\\\"}\",\"seatId\":\"seat-a\"}"
+    },
+    {
+      "schemaVersion": "hapa.arena-event.v1",
+      "matchId": "match:m1-headless-proof",
+      "sequence": "18",
+      "contentHash": "sha256:f4e8bc534ab61b865828e774e6ece3572121e7514db4772e340add43bc6fbd9f",
+      "previousEventHash": "sha256:35f76fb7acdabb59b7794986320471cebb0b8b617fa8311e327ad04604ce8982",
+      "eventHash": "sha256:96c3aafe507ee47ced8b6d0e8a8e3f3648dff3f56942989503b106686e6cbc32",
+      "eventType": "ORDERS_SUBMITTED",
+      "payloadJson": "{\"ordersJson\":\"{\\\"seed\\\":\\\"4242\\\",\\\"pulse\\\":4,\\\"intent\\\":\\\"GUARD\\\"}\",\"seatId\":\"seat-b\"}"
+    },
+    {
+      "schemaVersion": "hapa.arena-event.v1",
+      "matchId": "match:m1-headless-proof",
+      "sequence": "19",
+      "contentHash": "sha256:f4e8bc534ab61b865828e774e6ece3572121e7514db4772e340add43bc6fbd9f",
+      "previousEventHash": "sha256:96c3aafe507ee47ced8b6d0e8a8e3f3648dff3f56942989503b106686e6cbc32",
+      "eventHash": "sha256:75533a21004242f3ed92502d98fb2ad88143aaf33037f6476b0c3017d47d0554",
+      "eventType": "ORDERS_LOCKED",
+      "payloadJson": "{\"draftSeats\":[\"seat-a\",\"seat-b\"]}"
+    },
+    {
+      "schemaVersion": "hapa.arena-event.v1",
+      "matchId": "match:m1-headless-proof",
+      "sequence": "20",
+      "contentHash": "sha256:f4e8bc534ab61b865828e774e6ece3572121e7514db4772e340add43bc6fbd9f",
+      "previousEventHash": "sha256:75533a21004242f3ed92502d98fb2ad88143aaf33037f6476b0c3017d47d0554",
+      "eventHash": "sha256:37d030fdb25f9d2e45096b1a3dda921619e5d6feb93a3d59ddcf7e1bf869ed7c",
+      "eventType": "PULSE_ADVANCED",
+      "payloadJson": "{\"pulse\":5}"
+    },
+    {
+      "schemaVersion": "hapa.arena-event.v1",
+      "matchId": "match:m1-headless-proof",
+      "sequence": "21",
+      "contentHash": "sha256:f4e8bc534ab61b865828e774e6ece3572121e7514db4772e340add43bc6fbd9f",
+      "previousEventHash": "sha256:37d030fdb25f9d2e45096b1a3dda921619e5d6feb93a3d59ddcf7e1bf869ed7c",
+      "eventHash": "sha256:5ed3601cec644e4160972d702195d2203508a9f889b1a8480bcc4a2b05b1199e",
+      "eventType": "ORDERS_SUBMITTED",
+      "payloadJson": "{\"ordersJson\":\"{\\\"seed\\\":\\\"4242\\\",\\\"pulse\\\":5,\\\"intent\\\":\\\"PRESSURE\\\"}\",\"seatId\":\"seat-a\"}"
+    },
+    {
+      "schemaVersion": "hapa.arena-event.v1",
+      "matchId": "match:m1-headless-proof",
+      "sequence": "22",
+      "contentHash": "sha256:f4e8bc534ab61b865828e774e6ece3572121e7514db4772e340add43bc6fbd9f",
+      "previousEventHash": "sha256:5ed3601cec644e4160972d702195d2203508a9f889b1a8480bcc4a2b05b1199e",
+      "eventHash": "sha256:4c9ea25f3d571b9fe9d717a26f80d3263c5790a4fb819f3180ae740bc5946746",
+      "eventType": "ORDERS_SUBMITTED",
+      "payloadJson": "{\"ordersJson\":\"{\\\"seed\\\":\\\"4242\\\",\\\"pulse\\\":5,\\\"intent\\\":\\\"GUARD\\\"}\",\"seatId\":\"seat-b\"}"
+    },
+    {
+      "schemaVersion": "hapa.arena-event.v1",
+      "matchId": "match:m1-headless-proof",
+      "sequence": "23",
+      "contentHash": "sha256:f4e8bc534ab61b865828e774e6ece3572121e7514db4772e340add43bc6fbd9f",
+      "previousEventHash": "sha256:4c9ea25f3d571b9fe9d717a26f80d3263c5790a4fb819f3180ae740bc5946746",
+      "eventHash": "sha256:642c693a786dfd94f5a7f23dc02a76537ec8da1c91f99987174347d21a7031d6",
+      "eventType": "ORDERS_LOCKED",
+      "payloadJson": "{\"draftSeats\":[\"seat-a\",\"seat-b\"]}"
+    },
+    {
+      "schemaVersion": "hapa.arena-event.v1",
+      "matchId": "match:m1-headless-proof",
+      "sequence": "24",
+      "contentHash": "sha256:f4e8bc534ab61b865828e774e6ece3572121e7514db4772e340add43bc6fbd9f",
+      "previousEventHash": "sha256:642c693a786dfd94f5a7f23dc02a76537ec8da1c91f99987174347d21a7031d6",
+      "eventHash": "sha256:1b51e92158f4ab5d9b435c65930e05edf79dac637f84bae14db5a450eb38bcc4",
+      "eventType": "PULSE_ADVANCED",
+      "payloadJson": "{\"pulse\":6}"
+    }
+  ],
+  "frames": [
+    {
+      "pulse": 0,
+      "orbit": 0,
+      "stateHash": "GENESIS",
+      "resources": {
+        "compute": "4/8",
+        "storage": "5/10",
+        "energy": "8/10",
+        "bandwidth": "6/6"
+      },
+      "actors": [
+        {
+          "actorId": "avatar:a:1",
+          "teamId": "A",
+          "roleLabel": "Vanguard",
+          "frontId": "forge",
+          "x": -8,
+          "z": 6.55,
+          "targetX": -6.95,
+          "targetZ": 6.55,
+          "integrity": "10",
+          "shipId": "ship:a:1",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:a:2",
+          "teamId": "A",
+          "roleLabel": "Controller",
+          "frontId": "artifact",
+          "x": -7.78,
+          "z": -0.55,
+          "targetX": -6.73,
+          "targetZ": -0.55,
+          "integrity": "10",
+          "shipId": "ship:a:2",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:a:3",
+          "teamId": "A",
+          "roleLabel": "Carry",
+          "frontId": "archive",
+          "x": -7.56,
+          "z": -5.45,
+          "targetX": -6.51,
+          "targetZ": -5.45,
+          "integrity": "10",
+          "shipId": "ship:a:3",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:a:4",
+          "teamId": "A",
+          "roleLabel": "Support",
+          "frontId": "archive",
+          "x": -7.34,
+          "z": -6.55,
+          "targetX": -6.29,
+          "targetZ": -6.55,
+          "integrity": "10",
+          "shipId": "ship:a:4",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:a:5",
+          "teamId": "A",
+          "roleLabel": "Roamer",
+          "frontId": "artifact",
+          "x": -7.12,
+          "z": 0.55,
+          "targetX": -6.07,
+          "targetZ": 6.55,
+          "integrity": "9",
+          "shipId": "ship:a:5",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:b:1",
+          "teamId": "B",
+          "roleLabel": "Vanguard",
+          "frontId": "forge",
+          "x": 8,
+          "z": 6.55,
+          "targetX": 6.95,
+          "targetZ": 6.55,
+          "integrity": "10",
+          "shipId": "ship:b:1",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:b:2",
+          "teamId": "B",
+          "roleLabel": "Controller",
+          "frontId": "artifact",
+          "x": 7.78,
+          "z": -0.55,
+          "targetX": 6.73,
+          "targetZ": -0.55,
+          "integrity": "10",
+          "shipId": "ship:b:2",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:b:3",
+          "teamId": "B",
+          "roleLabel": "Carry",
+          "frontId": "archive",
+          "x": 7.56,
+          "z": -5.45,
+          "targetX": 6.51,
+          "targetZ": -5.45,
+          "integrity": "10",
+          "shipId": "ship:b:3",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:b:4",
+          "teamId": "B",
+          "roleLabel": "Support",
+          "frontId": "archive",
+          "x": 7.34,
+          "z": -6.55,
+          "targetX": 6.29,
+          "targetZ": -6.55,
+          "integrity": "10",
+          "shipId": "ship:b:4",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:b:5",
+          "teamId": "B",
+          "roleLabel": "Roamer",
+          "frontId": "artifact",
+          "x": 7.12,
+          "z": 0.55,
+          "targetX": 6.07,
+          "targetZ": -5.45,
+          "integrity": "9",
+          "shipId": "ship:b:5",
+          "wingState": "ADVANCE"
+        }
+      ],
+      "orders": [
+        {
+          "seatId": "seat-a",
+          "intent": "PRESSURE",
+          "sourceSequence": "1"
+        },
+        {
+          "seatId": "seat-b",
+          "intent": "GUARD",
+          "sourceSequence": "2"
+        }
+      ],
+      "fronts": [
+        {
+          "frontId": "forge",
+          "teamAScore": "1",
+          "teamBScore": "1",
+          "status": "FORECAST",
+          "teamA": {
+            "avatarControl": "1",
+            "fleetPressure": "0",
+            "objectiveControl": "0",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "teamB": {
+            "avatarControl": "1",
+            "fleetPressure": "0",
+            "objectiveControl": "0",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "winner": "TIE",
+          "whyPrimary": "forge is tied 1-1.",
+          "whyDetail": "Score = Avatar Control + Fleet Pressure + Objective Control + Structure State + Card Modifier.",
+          "sourceStatus": "SYNTHETIC_PRESENTATION_PROJECTION"
+        },
+        {
+          "frontId": "artifact",
+          "teamAScore": "1",
+          "teamBScore": "1",
+          "status": "FORECAST",
+          "teamA": {
+            "avatarControl": "1",
+            "fleetPressure": "0",
+            "objectiveControl": "0",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "teamB": {
+            "avatarControl": "1",
+            "fleetPressure": "0",
+            "objectiveControl": "0",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "winner": "TIE",
+          "whyPrimary": "artifact is tied 1-1.",
+          "whyDetail": "Score = Avatar Control + Fleet Pressure + Objective Control + Structure State + Card Modifier.",
+          "sourceStatus": "SYNTHETIC_PRESENTATION_PROJECTION"
+        },
+        {
+          "frontId": "archive",
+          "teamAScore": "1",
+          "teamBScore": "1",
+          "status": "FORECAST",
+          "teamA": {
+            "avatarControl": "1",
+            "fleetPressure": "0",
+            "objectiveControl": "0",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "teamB": {
+            "avatarControl": "1",
+            "fleetPressure": "0",
+            "objectiveControl": "0",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "winner": "TIE",
+          "whyPrimary": "archive is tied 1-1.",
+          "whyDetail": "Score = Avatar Control + Fleet Pressure + Objective Control + Structure State + Card Modifier.",
+          "sourceStatus": "SYNTHETIC_PRESENTATION_PROJECTION"
+        }
+      ]
+    },
+    {
+      "pulse": 1,
+      "orbit": 1,
+      "stateHash": "sha256:061249c7465b8f3835da4fabe4e6bb3142953dd4523626bc383bcb3ed731afec",
+      "resources": {
+        "compute": "5/8",
+        "storage": "5/10",
+        "energy": "7/10",
+        "bandwidth": "2/6"
+      },
+      "actors": [
+        {
+          "actorId": "avatar:a:1",
+          "teamId": "A",
+          "roleLabel": "Vanguard",
+          "frontId": "forge",
+          "x": -6.95,
+          "z": 6.55,
+          "targetX": -5.9,
+          "targetZ": 6.55,
+          "integrity": "9",
+          "shipId": "ship:a:1",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:a:2",
+          "teamId": "A",
+          "roleLabel": "Controller",
+          "frontId": "artifact",
+          "x": -6.73,
+          "z": -0.55,
+          "targetX": -5.68,
+          "targetZ": -0.55,
+          "integrity": "9",
+          "shipId": "ship:a:2",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:a:3",
+          "teamId": "A",
+          "roleLabel": "Carry",
+          "frontId": "archive",
+          "x": -6.51,
+          "z": -5.45,
+          "targetX": -5.46,
+          "targetZ": -5.45,
+          "integrity": "9",
+          "shipId": "ship:a:3",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:a:4",
+          "teamId": "A",
+          "roleLabel": "Support",
+          "frontId": "archive",
+          "x": -6.29,
+          "z": -6.55,
+          "targetX": -5.24,
+          "targetZ": -6.55,
+          "integrity": "9",
+          "shipId": "ship:a:4",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:a:5",
+          "teamId": "A",
+          "roleLabel": "Roamer",
+          "frontId": "forge",
+          "x": -6.07,
+          "z": 6.55,
+          "targetX": -5.02,
+          "targetZ": 6.55,
+          "integrity": "8",
+          "shipId": "ship:a:5",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:b:1",
+          "teamId": "B",
+          "roleLabel": "Vanguard",
+          "frontId": "forge",
+          "x": 6.95,
+          "z": 6.55,
+          "targetX": 5.9,
+          "targetZ": 6.55,
+          "integrity": "9",
+          "shipId": "ship:b:1",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:b:2",
+          "teamId": "B",
+          "roleLabel": "Controller",
+          "frontId": "artifact",
+          "x": 6.73,
+          "z": -0.55,
+          "targetX": 5.68,
+          "targetZ": -0.55,
+          "integrity": "9",
+          "shipId": "ship:b:2",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:b:3",
+          "teamId": "B",
+          "roleLabel": "Carry",
+          "frontId": "archive",
+          "x": 6.51,
+          "z": -5.45,
+          "targetX": 5.46,
+          "targetZ": -5.45,
+          "integrity": "9",
+          "shipId": "ship:b:3",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:b:4",
+          "teamId": "B",
+          "roleLabel": "Support",
+          "frontId": "archive",
+          "x": 6.29,
+          "z": -6.55,
+          "targetX": 5.24,
+          "targetZ": -6.55,
+          "integrity": "9",
+          "shipId": "ship:b:4",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:b:5",
+          "teamId": "B",
+          "roleLabel": "Roamer",
+          "frontId": "archive",
+          "x": 6.07,
+          "z": -5.45,
+          "targetX": 5.02,
+          "targetZ": -5.45,
+          "integrity": "8",
+          "shipId": "ship:b:5",
+          "wingState": "ADVANCE"
+        }
+      ],
+      "orders": [
+        {
+          "seatId": "seat-a",
+          "intent": "PRESSURE",
+          "sourceSequence": "1"
+        },
+        {
+          "seatId": "seat-b",
+          "intent": "GUARD",
+          "sourceSequence": "2"
+        }
+      ],
+      "fronts": [
+        {
+          "frontId": "forge",
+          "teamAScore": "2",
+          "teamBScore": "1",
+          "status": "LIVE",
+          "teamA": {
+            "avatarControl": "2",
+            "fleetPressure": "0",
+            "objectiveControl": "0",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "teamB": {
+            "avatarControl": "1",
+            "fleetPressure": "0",
+            "objectiveControl": "0",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "winner": "A",
+          "whyPrimary": "Team A leads forge 2-1.",
+          "whyDetail": "Score = Avatar Control + Fleet Pressure + Objective Control + Structure State + Card Modifier.",
+          "sourceStatus": "SYNTHETIC_PRESENTATION_PROJECTION"
+        },
+        {
+          "frontId": "artifact",
+          "teamAScore": "1",
+          "teamBScore": "2",
+          "status": "LIVE",
+          "teamA": {
+            "avatarControl": "1",
+            "fleetPressure": "0",
+            "objectiveControl": "0",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "teamB": {
+            "avatarControl": "2",
+            "fleetPressure": "0",
+            "objectiveControl": "0",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "winner": "B",
+          "whyPrimary": "Team B leads artifact 1-2.",
+          "whyDetail": "Score = Avatar Control + Fleet Pressure + Objective Control + Structure State + Card Modifier.",
+          "sourceStatus": "SYNTHETIC_PRESENTATION_PROJECTION"
+        },
+        {
+          "frontId": "archive",
+          "teamAScore": "1",
+          "teamBScore": "1",
+          "status": "LIVE",
+          "teamA": {
+            "avatarControl": "1",
+            "fleetPressure": "0",
+            "objectiveControl": "0",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "teamB": {
+            "avatarControl": "1",
+            "fleetPressure": "0",
+            "objectiveControl": "0",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "winner": "TIE",
+          "whyPrimary": "archive is tied 1-1.",
+          "whyDetail": "Score = Avatar Control + Fleet Pressure + Objective Control + Structure State + Card Modifier.",
+          "sourceStatus": "SYNTHETIC_PRESENTATION_PROJECTION"
+        }
+      ]
+    },
+    {
+      "pulse": 2,
+      "orbit": 1,
+      "stateHash": "sha256:4fd5b21f4a8015325311e455e00e35fa053046a8a90c8f1cb78f21151a2a3299",
+      "resources": {
+        "compute": "6/8",
+        "storage": "6/10",
+        "energy": "8/10",
+        "bandwidth": "6/6"
+      },
+      "actors": [
+        {
+          "actorId": "avatar:a:1",
+          "teamId": "A",
+          "roleLabel": "Vanguard",
+          "frontId": "forge",
+          "x": -5.9,
+          "z": 6.55,
+          "targetX": -4.85,
+          "targetZ": 6.55,
+          "integrity": "8",
+          "shipId": "ship:a:1",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:a:2",
+          "teamId": "A",
+          "roleLabel": "Controller",
+          "frontId": "artifact",
+          "x": -5.68,
+          "z": -0.55,
+          "targetX": -4.629999999999999,
+          "targetZ": -0.55,
+          "integrity": "8",
+          "shipId": "ship:a:2",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:a:3",
+          "teamId": "A",
+          "roleLabel": "Carry",
+          "frontId": "archive",
+          "x": -5.46,
+          "z": -5.45,
+          "targetX": -4.41,
+          "targetZ": -5.45,
+          "integrity": "8",
+          "shipId": "ship:a:3",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:a:4",
+          "teamId": "A",
+          "roleLabel": "Support",
+          "frontId": "archive",
+          "x": -5.24,
+          "z": -6.55,
+          "targetX": -4.1899999999999995,
+          "targetZ": -6.55,
+          "integrity": "8",
+          "shipId": "ship:a:4",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:a:5",
+          "teamId": "A",
+          "roleLabel": "Roamer",
+          "frontId": "forge",
+          "x": -5.02,
+          "z": 6.55,
+          "targetX": -3.9699999999999998,
+          "targetZ": 0.55,
+          "integrity": "7",
+          "shipId": "ship:a:5",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:b:1",
+          "teamId": "B",
+          "roleLabel": "Vanguard",
+          "frontId": "forge",
+          "x": 5.9,
+          "z": 6.55,
+          "targetX": 4.85,
+          "targetZ": 6.55,
+          "integrity": "8",
+          "shipId": "ship:b:1",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:b:2",
+          "teamId": "B",
+          "roleLabel": "Controller",
+          "frontId": "artifact",
+          "x": 5.68,
+          "z": -0.55,
+          "targetX": 4.629999999999999,
+          "targetZ": -0.55,
+          "integrity": "8",
+          "shipId": "ship:b:2",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:b:3",
+          "teamId": "B",
+          "roleLabel": "Carry",
+          "frontId": "archive",
+          "x": 5.46,
+          "z": -5.45,
+          "targetX": 4.41,
+          "targetZ": -5.45,
+          "integrity": "8",
+          "shipId": "ship:b:3",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:b:4",
+          "teamId": "B",
+          "roleLabel": "Support",
+          "frontId": "archive",
+          "x": 5.24,
+          "z": -6.55,
+          "targetX": 4.1899999999999995,
+          "targetZ": -6.55,
+          "integrity": "8",
+          "shipId": "ship:b:4",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:b:5",
+          "teamId": "B",
+          "roleLabel": "Roamer",
+          "frontId": "archive",
+          "x": 5.02,
+          "z": -5.45,
+          "targetX": 3.9699999999999998,
+          "targetZ": 0.55,
+          "integrity": "7",
+          "shipId": "ship:b:5",
+          "wingState": "ADVANCE"
+        }
+      ],
+      "orders": [
+        {
+          "seatId": "seat-a",
+          "intent": "PRESSURE",
+          "sourceSequence": "5"
+        },
+        {
+          "seatId": "seat-b",
+          "intent": "GUARD",
+          "sourceSequence": "6"
+        }
+      ],
+      "fronts": [
+        {
+          "frontId": "forge",
+          "teamAScore": "2",
+          "teamBScore": "2",
+          "status": "ORBIT_SCORE",
+          "teamA": {
+            "avatarControl": "2",
+            "fleetPressure": "0",
+            "objectiveControl": "0",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "teamB": {
+            "avatarControl": "2",
+            "fleetPressure": "0",
+            "objectiveControl": "0",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "winner": "TIE",
+          "whyPrimary": "forge is tied 2-2.",
+          "whyDetail": "Score = Avatar Control + Fleet Pressure + Objective Control + Structure State + Card Modifier.",
+          "sourceStatus": "SYNTHETIC_PRESENTATION_PROJECTION"
+        },
+        {
+          "frontId": "artifact",
+          "teamAScore": "2",
+          "teamBScore": "2",
+          "status": "ORBIT_SCORE",
+          "teamA": {
+            "avatarControl": "2",
+            "fleetPressure": "0",
+            "objectiveControl": "0",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "teamB": {
+            "avatarControl": "2",
+            "fleetPressure": "0",
+            "objectiveControl": "0",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "winner": "TIE",
+          "whyPrimary": "artifact is tied 2-2.",
+          "whyDetail": "Score = Avatar Control + Fleet Pressure + Objective Control + Structure State + Card Modifier.",
+          "sourceStatus": "SYNTHETIC_PRESENTATION_PROJECTION"
+        },
+        {
+          "frontId": "archive",
+          "teamAScore": "2",
+          "teamBScore": "1",
+          "status": "ORBIT_SCORE",
+          "teamA": {
+            "avatarControl": "2",
+            "fleetPressure": "0",
+            "objectiveControl": "0",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "teamB": {
+            "avatarControl": "1",
+            "fleetPressure": "0",
+            "objectiveControl": "0",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "winner": "A",
+          "whyPrimary": "Team A leads archive 2-1.",
+          "whyDetail": "Score = Avatar Control + Fleet Pressure + Objective Control + Structure State + Card Modifier.",
+          "sourceStatus": "SYNTHETIC_PRESENTATION_PROJECTION"
+        }
+      ]
+    },
+    {
+      "pulse": 3,
+      "orbit": 2,
+      "stateHash": "sha256:ed57d8265ca1f90923abb3f4fa2a44fa061d03bca9a60a464f1f60f6d7ec4344",
+      "resources": {
+        "compute": "8/8",
+        "storage": "6/10",
+        "energy": "5/10",
+        "bandwidth": "1/6"
+      },
+      "actors": [
+        {
+          "actorId": "avatar:a:1",
+          "teamId": "A",
+          "roleLabel": "Vanguard",
+          "frontId": "forge",
+          "x": -4.85,
+          "z": 6.55,
+          "targetX": -3.8,
+          "targetZ": 6.55,
+          "integrity": "7",
+          "shipId": "ship:a:1",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:a:2",
+          "teamId": "A",
+          "roleLabel": "Controller",
+          "frontId": "artifact",
+          "x": -4.629999999999999,
+          "z": -0.55,
+          "targetX": -3.58,
+          "targetZ": -0.55,
+          "integrity": "7",
+          "shipId": "ship:a:2",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:a:3",
+          "teamId": "A",
+          "roleLabel": "Carry",
+          "frontId": "archive",
+          "x": -4.41,
+          "z": -5.45,
+          "targetX": -3.3599999999999994,
+          "targetZ": -5.45,
+          "integrity": "7",
+          "shipId": "ship:a:3",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:a:4",
+          "teamId": "A",
+          "roleLabel": "Support",
+          "frontId": "archive",
+          "x": -4.1899999999999995,
+          "z": -6.55,
+          "targetX": -3.1399999999999997,
+          "targetZ": -6.55,
+          "integrity": "7",
+          "shipId": "ship:a:4",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:a:5",
+          "teamId": "A",
+          "roleLabel": "Roamer",
+          "frontId": "artifact",
+          "x": -3.9699999999999998,
+          "z": 0.55,
+          "targetX": -2.92,
+          "targetZ": -5.45,
+          "integrity": "6",
+          "shipId": "ship:a:5",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:b:1",
+          "teamId": "B",
+          "roleLabel": "Vanguard",
+          "frontId": "forge",
+          "x": 4.85,
+          "z": 6.55,
+          "targetX": 3.8,
+          "targetZ": 6.55,
+          "integrity": "7",
+          "shipId": "ship:b:1",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:b:2",
+          "teamId": "B",
+          "roleLabel": "Controller",
+          "frontId": "artifact",
+          "x": 4.629999999999999,
+          "z": -0.55,
+          "targetX": 3.58,
+          "targetZ": -0.55,
+          "integrity": "7",
+          "shipId": "ship:b:2",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:b:3",
+          "teamId": "B",
+          "roleLabel": "Carry",
+          "frontId": "archive",
+          "x": 4.41,
+          "z": -5.45,
+          "targetX": 3.3599999999999994,
+          "targetZ": -5.45,
+          "integrity": "7",
+          "shipId": "ship:b:3",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:b:4",
+          "teamId": "B",
+          "roleLabel": "Support",
+          "frontId": "archive",
+          "x": 4.1899999999999995,
+          "z": -6.55,
+          "targetX": 3.1399999999999997,
+          "targetZ": -6.55,
+          "integrity": "7",
+          "shipId": "ship:b:4",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:b:5",
+          "teamId": "B",
+          "roleLabel": "Roamer",
+          "frontId": "artifact",
+          "x": 3.9699999999999998,
+          "z": 0.55,
+          "targetX": 2.92,
+          "targetZ": 6.55,
+          "integrity": "6",
+          "shipId": "ship:b:5",
+          "wingState": "ADVANCE"
+        }
+      ],
+      "orders": [
+        {
+          "seatId": "seat-a",
+          "intent": "PRESSURE",
+          "sourceSequence": "9"
+        },
+        {
+          "seatId": "seat-b",
+          "intent": "GUARD",
+          "sourceSequence": "10"
+        }
+      ],
+      "fronts": [
+        {
+          "frontId": "forge",
+          "teamAScore": "3",
+          "teamBScore": "2",
+          "status": "LIVE",
+          "teamA": {
+            "avatarControl": "2",
+            "fleetPressure": "1",
+            "objectiveControl": "0",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "teamB": {
+            "avatarControl": "2",
+            "fleetPressure": "0",
+            "objectiveControl": "0",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "winner": "A",
+          "whyPrimary": "Team A leads forge 3-2.",
+          "whyDetail": "Score = Avatar Control + Fleet Pressure + Objective Control + Structure State + Card Modifier.",
+          "sourceStatus": "SYNTHETIC_PRESENTATION_PROJECTION"
+        },
+        {
+          "frontId": "artifact",
+          "teamAScore": "2",
+          "teamBScore": "3",
+          "status": "LIVE",
+          "teamA": {
+            "avatarControl": "2",
+            "fleetPressure": "0",
+            "objectiveControl": "0",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "teamB": {
+            "avatarControl": "2",
+            "fleetPressure": "1",
+            "objectiveControl": "0",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "winner": "B",
+          "whyPrimary": "Team B leads artifact 2-3.",
+          "whyDetail": "Score = Avatar Control + Fleet Pressure + Objective Control + Structure State + Card Modifier.",
+          "sourceStatus": "SYNTHETIC_PRESENTATION_PROJECTION"
+        },
+        {
+          "frontId": "archive",
+          "teamAScore": "2",
+          "teamBScore": "2",
+          "status": "LIVE",
+          "teamA": {
+            "avatarControl": "2",
+            "fleetPressure": "0",
+            "objectiveControl": "0",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "teamB": {
+            "avatarControl": "2",
+            "fleetPressure": "0",
+            "objectiveControl": "0",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "winner": "TIE",
+          "whyPrimary": "archive is tied 2-2.",
+          "whyDetail": "Score = Avatar Control + Fleet Pressure + Objective Control + Structure State + Card Modifier.",
+          "sourceStatus": "SYNTHETIC_PRESENTATION_PROJECTION"
+        }
+      ]
+    },
+    {
+      "pulse": 4,
+      "orbit": 2,
+      "stateHash": "sha256:4855c6bc1400fa68a2f36699899ee8c9600164cc6f3eda6d24f41e9dcf15f7b9",
+      "resources": {
+        "compute": "7/8",
+        "storage": "8/10",
+        "energy": "7/10",
+        "bandwidth": "6/6"
+      },
+      "actors": [
+        {
+          "actorId": "avatar:a:1",
+          "teamId": "A",
+          "roleLabel": "Vanguard",
+          "frontId": "forge",
+          "x": -3.8,
+          "z": 6.55,
+          "targetX": -2.75,
+          "targetZ": 6.55,
+          "integrity": "6",
+          "shipId": "ship:a:1",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:a:2",
+          "teamId": "A",
+          "roleLabel": "Controller",
+          "frontId": "artifact",
+          "x": -3.58,
+          "z": -0.55,
+          "targetX": -2.5300000000000002,
+          "targetZ": -0.55,
+          "integrity": "6",
+          "shipId": "ship:a:2",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:a:3",
+          "teamId": "A",
+          "roleLabel": "Carry",
+          "frontId": "archive",
+          "x": -3.3599999999999994,
+          "z": -5.45,
+          "targetX": -2.3099999999999996,
+          "targetZ": -5.45,
+          "integrity": "6",
+          "shipId": "ship:a:3",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:a:4",
+          "teamId": "A",
+          "roleLabel": "Support",
+          "frontId": "archive",
+          "x": -3.1399999999999997,
+          "z": -6.55,
+          "targetX": -2.09,
+          "targetZ": -6.55,
+          "integrity": "6",
+          "shipId": "ship:a:4",
+          "wingState": "SCREEN"
+        },
+        {
+          "actorId": "avatar:a:5",
+          "teamId": "A",
+          "roleLabel": "Roamer",
+          "frontId": "archive",
+          "x": -2.92,
+          "z": -5.45,
+          "targetX": -1.87,
+          "targetZ": -5.45,
+          "integrity": "5",
+          "shipId": "ship:a:5",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:b:1",
+          "teamId": "B",
+          "roleLabel": "Vanguard",
+          "frontId": "forge",
+          "x": 3.8,
+          "z": 6.55,
+          "targetX": 2.75,
+          "targetZ": 6.55,
+          "integrity": "6",
+          "shipId": "ship:b:1",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:b:2",
+          "teamId": "B",
+          "roleLabel": "Controller",
+          "frontId": "artifact",
+          "x": 3.58,
+          "z": -0.55,
+          "targetX": 2.5300000000000002,
+          "targetZ": -0.55,
+          "integrity": "6",
+          "shipId": "ship:b:2",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:b:3",
+          "teamId": "B",
+          "roleLabel": "Carry",
+          "frontId": "archive",
+          "x": 3.3599999999999994,
+          "z": -5.45,
+          "targetX": 2.3099999999999996,
+          "targetZ": -5.45,
+          "integrity": "6",
+          "shipId": "ship:b:3",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:b:4",
+          "teamId": "B",
+          "roleLabel": "Support",
+          "frontId": "archive",
+          "x": 3.1399999999999997,
+          "z": -6.55,
+          "targetX": 2.09,
+          "targetZ": -6.55,
+          "integrity": "6",
+          "shipId": "ship:b:4",
+          "wingState": "SCREEN"
+        },
+        {
+          "actorId": "avatar:b:5",
+          "teamId": "B",
+          "roleLabel": "Roamer",
+          "frontId": "forge",
+          "x": 2.92,
+          "z": 6.55,
+          "targetX": 1.87,
+          "targetZ": 6.55,
+          "integrity": "5",
+          "shipId": "ship:b:5",
+          "wingState": "ADVANCE"
+        }
+      ],
+      "orders": [
+        {
+          "seatId": "seat-a",
+          "intent": "PRESSURE",
+          "sourceSequence": "13"
+        },
+        {
+          "seatId": "seat-b",
+          "intent": "GUARD",
+          "sourceSequence": "14"
+        }
+      ],
+      "fronts": [
+        {
+          "frontId": "forge",
+          "teamAScore": "4",
+          "teamBScore": "2",
+          "status": "ORBIT_SCORE",
+          "teamA": {
+            "avatarControl": "2",
+            "fleetPressure": "1",
+            "objectiveControl": "1",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "teamB": {
+            "avatarControl": "2",
+            "fleetPressure": "0",
+            "objectiveControl": "0",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "winner": "A",
+          "whyPrimary": "Team A leads forge 4-2.",
+          "whyDetail": "Score = Avatar Control + Fleet Pressure + Objective Control + Structure State + Card Modifier.",
+          "sourceStatus": "SYNTHETIC_PRESENTATION_PROJECTION"
+        },
+        {
+          "frontId": "artifact",
+          "teamAScore": "1",
+          "teamBScore": "4",
+          "status": "ORBIT_SCORE",
+          "teamA": {
+            "avatarControl": "1",
+            "fleetPressure": "0",
+            "objectiveControl": "0",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "teamB": {
+            "avatarControl": "2",
+            "fleetPressure": "1",
+            "objectiveControl": "1",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "winner": "B",
+          "whyPrimary": "Team B leads artifact 1-4.",
+          "whyDetail": "Score = Avatar Control + Fleet Pressure + Objective Control + Structure State + Card Modifier.",
+          "sourceStatus": "SYNTHETIC_PRESENTATION_PROJECTION"
+        },
+        {
+          "frontId": "archive",
+          "teamAScore": "3",
+          "teamBScore": "2",
+          "status": "ORBIT_SCORE",
+          "teamA": {
+            "avatarControl": "2",
+            "fleetPressure": "1",
+            "objectiveControl": "0",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "teamB": {
+            "avatarControl": "2",
+            "fleetPressure": "0",
+            "objectiveControl": "0",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "winner": "A",
+          "whyPrimary": "Team A leads archive 3-2.",
+          "whyDetail": "Score = Avatar Control + Fleet Pressure + Objective Control + Structure State + Card Modifier.",
+          "sourceStatus": "SYNTHETIC_PRESENTATION_PROJECTION"
+        }
+      ]
+    },
+    {
+      "pulse": 5,
+      "orbit": 3,
+      "stateHash": "sha256:1b95db439ee2b40fee6369a240b3b1f06adc5ef187702e5399d1913add7ad351",
+      "resources": {
+        "compute": "8/8",
+        "storage": "9/10",
+        "energy": "4/10",
+        "bandwidth": "2/6"
+      },
+      "actors": [
+        {
+          "actorId": "avatar:a:1",
+          "teamId": "A",
+          "roleLabel": "Vanguard",
+          "frontId": "forge",
+          "x": -2.75,
+          "z": 6.55,
+          "targetX": -1.6999999999999993,
+          "targetZ": 6.55,
+          "integrity": "5",
+          "shipId": "ship:a:1",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:a:2",
+          "teamId": "A",
+          "roleLabel": "Controller",
+          "frontId": "artifact",
+          "x": -2.5300000000000002,
+          "z": -0.55,
+          "targetX": -1.4799999999999995,
+          "targetZ": -0.55,
+          "integrity": "5",
+          "shipId": "ship:a:2",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:a:3",
+          "teamId": "A",
+          "roleLabel": "Carry",
+          "frontId": "archive",
+          "x": -2.3099999999999996,
+          "z": -5.45,
+          "targetX": -1.259999999999999,
+          "targetZ": -5.45,
+          "integrity": "5",
+          "shipId": "ship:a:3",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:a:4",
+          "teamId": "A",
+          "roleLabel": "Support",
+          "frontId": "archive",
+          "x": -2.09,
+          "z": -6.55,
+          "targetX": -1.0399999999999991,
+          "targetZ": -6.55,
+          "integrity": "5",
+          "shipId": "ship:a:4",
+          "wingState": "SCREEN"
+        },
+        {
+          "actorId": "avatar:a:5",
+          "teamId": "A",
+          "roleLabel": "Roamer",
+          "frontId": "archive",
+          "x": -1.87,
+          "z": -5.45,
+          "targetX": -0.8199999999999994,
+          "targetZ": 0.55,
+          "integrity": "4",
+          "shipId": "ship:a:5",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:b:1",
+          "teamId": "B",
+          "roleLabel": "Vanguard",
+          "frontId": "forge",
+          "x": 2.75,
+          "z": 6.55,
+          "targetX": 1.6999999999999993,
+          "targetZ": 6.55,
+          "integrity": "5",
+          "shipId": "ship:b:1",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:b:2",
+          "teamId": "B",
+          "roleLabel": "Controller",
+          "frontId": "artifact",
+          "x": 2.5300000000000002,
+          "z": -0.55,
+          "targetX": 1.4799999999999995,
+          "targetZ": -0.55,
+          "integrity": "5",
+          "shipId": "ship:b:2",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:b:3",
+          "teamId": "B",
+          "roleLabel": "Carry",
+          "frontId": "archive",
+          "x": 2.3099999999999996,
+          "z": -5.45,
+          "targetX": 1.259999999999999,
+          "targetZ": -5.45,
+          "integrity": "5",
+          "shipId": "ship:b:3",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:b:4",
+          "teamId": "B",
+          "roleLabel": "Support",
+          "frontId": "archive",
+          "x": 2.09,
+          "z": -6.55,
+          "targetX": 1.0399999999999991,
+          "targetZ": -6.55,
+          "integrity": "5",
+          "shipId": "ship:b:4",
+          "wingState": "SCREEN"
+        },
+        {
+          "actorId": "avatar:b:5",
+          "teamId": "B",
+          "roleLabel": "Roamer",
+          "frontId": "forge",
+          "x": 1.87,
+          "z": 6.55,
+          "targetX": 0.8199999999999994,
+          "targetZ": 0.55,
+          "integrity": "4",
+          "shipId": "ship:b:5",
+          "wingState": "ADVANCE"
+        }
+      ],
+      "orders": [
+        {
+          "seatId": "seat-a",
+          "intent": "PRESSURE",
+          "sourceSequence": "17"
+        },
+        {
+          "seatId": "seat-b",
+          "intent": "GUARD",
+          "sourceSequence": "18"
+        }
+      ],
+      "fronts": [
+        {
+          "frontId": "forge",
+          "teamAScore": "4",
+          "teamBScore": "2",
+          "status": "LIVE",
+          "teamA": {
+            "avatarControl": "2",
+            "fleetPressure": "1",
+            "objectiveControl": "1",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "teamB": {
+            "avatarControl": "2",
+            "fleetPressure": "0",
+            "objectiveControl": "0",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "winner": "A",
+          "whyPrimary": "Team A leads forge 4-2.",
+          "whyDetail": "Score = Avatar Control + Fleet Pressure + Objective Control + Structure State + Card Modifier.",
+          "sourceStatus": "SYNTHETIC_PRESENTATION_PROJECTION"
+        },
+        {
+          "frontId": "artifact",
+          "teamAScore": "1",
+          "teamBScore": "5",
+          "status": "LIVE",
+          "teamA": {
+            "avatarControl": "1",
+            "fleetPressure": "0",
+            "objectiveControl": "0",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "teamB": {
+            "avatarControl": "2",
+            "fleetPressure": "1",
+            "objectiveControl": "2",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "winner": "B",
+          "whyPrimary": "Team B leads artifact 1-5.",
+          "whyDetail": "Score = Avatar Control + Fleet Pressure + Objective Control + Structure State + Card Modifier.",
+          "sourceStatus": "SYNTHETIC_PRESENTATION_PROJECTION"
+        },
+        {
+          "frontId": "archive",
+          "teamAScore": "4",
+          "teamBScore": "2",
+          "status": "LIVE",
+          "teamA": {
+            "avatarControl": "2",
+            "fleetPressure": "1",
+            "objectiveControl": "1",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "teamB": {
+            "avatarControl": "2",
+            "fleetPressure": "0",
+            "objectiveControl": "0",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "winner": "A",
+          "whyPrimary": "Team A leads archive 4-2.",
+          "whyDetail": "Score = Avatar Control + Fleet Pressure + Objective Control + Structure State + Card Modifier.",
+          "sourceStatus": "SYNTHETIC_PRESENTATION_PROJECTION"
+        }
+      ]
+    },
+    {
+      "pulse": 6,
+      "orbit": 3,
+      "stateHash": "sha256:26af8df750c8db5a89247542692285104ee5e8f173baaeb1101bb3d0c1b45295",
+      "resources": {
+        "compute": "6/8",
+        "storage": "9/10",
+        "energy": "6/10",
+        "bandwidth": "4/6"
+      },
+      "actors": [
+        {
+          "actorId": "avatar:a:1",
+          "teamId": "A",
+          "roleLabel": "Vanguard",
+          "frontId": "forge",
+          "x": -1.6999999999999993,
+          "z": 6.55,
+          "targetX": -1.6999999999999993,
+          "targetZ": 6.55,
+          "integrity": "4",
+          "shipId": "ship:a:1",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:a:2",
+          "teamId": "A",
+          "roleLabel": "Controller",
+          "frontId": "artifact",
+          "x": -1.4799999999999995,
+          "z": -0.55,
+          "targetX": -1.4799999999999995,
+          "targetZ": -0.55,
+          "integrity": "4",
+          "shipId": "ship:a:2",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:a:3",
+          "teamId": "A",
+          "roleLabel": "Carry",
+          "frontId": "archive",
+          "x": -1.259999999999999,
+          "z": -5.45,
+          "targetX": -1.259999999999999,
+          "targetZ": -5.45,
+          "integrity": "4",
+          "shipId": "ship:a:3",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:a:4",
+          "teamId": "A",
+          "roleLabel": "Support",
+          "frontId": "archive",
+          "x": -1.0399999999999991,
+          "z": -6.55,
+          "targetX": -1.0399999999999991,
+          "targetZ": -6.55,
+          "integrity": "4",
+          "shipId": "ship:a:4",
+          "wingState": "SCREEN"
+        },
+        {
+          "actorId": "avatar:a:5",
+          "teamId": "A",
+          "roleLabel": "Roamer",
+          "frontId": "artifact",
+          "x": -0.8199999999999994,
+          "z": 0.55,
+          "targetX": -0.8199999999999994,
+          "targetZ": 0.55,
+          "integrity": "3",
+          "shipId": "ship:a:5",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:b:1",
+          "teamId": "B",
+          "roleLabel": "Vanguard",
+          "frontId": "forge",
+          "x": 1.6999999999999993,
+          "z": 6.55,
+          "targetX": 1.6999999999999993,
+          "targetZ": 6.55,
+          "integrity": "4",
+          "shipId": "ship:b:1",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:b:2",
+          "teamId": "B",
+          "roleLabel": "Controller",
+          "frontId": "artifact",
+          "x": 1.4799999999999995,
+          "z": -0.55,
+          "targetX": 1.4799999999999995,
+          "targetZ": -0.55,
+          "integrity": "4",
+          "shipId": "ship:b:2",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:b:3",
+          "teamId": "B",
+          "roleLabel": "Carry",
+          "frontId": "archive",
+          "x": 1.259999999999999,
+          "z": -5.45,
+          "targetX": 1.259999999999999,
+          "targetZ": -5.45,
+          "integrity": "4",
+          "shipId": "ship:b:3",
+          "wingState": "ADVANCE"
+        },
+        {
+          "actorId": "avatar:b:4",
+          "teamId": "B",
+          "roleLabel": "Support",
+          "frontId": "archive",
+          "x": 1.0399999999999991,
+          "z": -6.55,
+          "targetX": 1.0399999999999991,
+          "targetZ": -6.55,
+          "integrity": "4",
+          "shipId": "ship:b:4",
+          "wingState": "SCREEN"
+        },
+        {
+          "actorId": "avatar:b:5",
+          "teamId": "B",
+          "roleLabel": "Roamer",
+          "frontId": "artifact",
+          "x": 0.8199999999999994,
+          "z": 0.55,
+          "targetX": 0.8199999999999994,
+          "targetZ": 0.55,
+          "integrity": "3",
+          "shipId": "ship:b:5",
+          "wingState": "ADVANCE"
+        }
+      ],
+      "orders": [
+        {
+          "seatId": "seat-a",
+          "intent": "PRESSURE",
+          "sourceSequence": "21"
+        },
+        {
+          "seatId": "seat-b",
+          "intent": "GUARD",
+          "sourceSequence": "22"
+        }
+      ],
+      "fronts": [
+        {
+          "frontId": "forge",
+          "teamAScore": "5",
+          "teamBScore": "2",
+          "status": "ORBIT_SCORE",
+          "teamA": {
+            "avatarControl": "2",
+            "fleetPressure": "1",
+            "objectiveControl": "2",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "teamB": {
+            "avatarControl": "1",
+            "fleetPressure": "1",
+            "objectiveControl": "0",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "winner": "A",
+          "whyPrimary": "Team A leads forge 5-2.",
+          "whyDetail": "Score = Avatar Control + Fleet Pressure + Objective Control + Structure State + Card Modifier.",
+          "sourceStatus": "AUTHORITATIVE_FINAL_SCORE"
+        },
+        {
+          "frontId": "artifact",
+          "teamAScore": "0",
+          "teamBScore": "5",
+          "status": "ORBIT_SCORE",
+          "teamA": {
+            "avatarControl": "0",
+            "fleetPressure": "0",
+            "objectiveControl": "0",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "teamB": {
+            "avatarControl": "2",
+            "fleetPressure": "1",
+            "objectiveControl": "2",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "winner": "B",
+          "whyPrimary": "Team B leads artifact 0-5.",
+          "whyDetail": "Score = Avatar Control + Fleet Pressure + Objective Control + Structure State + Card Modifier.",
+          "sourceStatus": "AUTHORITATIVE_FINAL_SCORE"
+        },
+        {
+          "frontId": "archive",
+          "teamAScore": "4",
+          "teamBScore": "1",
+          "status": "ORBIT_SCORE",
+          "teamA": {
+            "avatarControl": "1",
+            "fleetPressure": "1",
+            "objectiveControl": "2",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "teamB": {
+            "avatarControl": "1",
+            "fleetPressure": "0",
+            "objectiveControl": "0",
+            "structureState": "0",
+            "cardModifier": "0"
+          },
+          "winner": "A",
+          "whyPrimary": "Team A leads archive 4-1.",
+          "whyDetail": "Score = Avatar Control + Fleet Pressure + Objective Control + Structure State + Card Modifier.",
+          "sourceStatus": "AUTHORITATIVE_FINAL_SCORE"
+        }
+      ]
+    }
+  ],
+  "projectionHash": "sha256:4c0fa5806eb3cb8d15f935ef3c3c15bc1e30956a0c0750d48db48c51edb5115a",
+  "fixtureHash": "sha256:a1eba95fcb6e08793801eef7cd40f525fab2bb1162267262f9a0fb7a5dff7416"
+}

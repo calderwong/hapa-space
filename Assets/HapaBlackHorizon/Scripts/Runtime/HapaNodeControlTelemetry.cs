@@ -41,6 +41,7 @@ namespace HapaBlackHorizon.Runtime
         private readonly StringBuilder textBuilder = new StringBuilder(1024);
 
         private Transform surfaceRoot;
+        private Transform exteriorSurfaceRoot;
         private Transform exteriorLabelRoot;
         private TextMesh exteriorLabel;
         private string lastCommandSummary = StandbySummary;
@@ -50,6 +51,7 @@ namespace HapaBlackHorizon.Runtime
         private float pulseRemaining;
         private bool subscribedToRouter;
         private bool exteriorLabelSuppressed;
+        private bool exteriorSurfaceSuppressed;
         private int roomPanelCount;
 
         public NodeShipView ShipView => shipView;
@@ -339,6 +341,13 @@ namespace HapaBlackHorizon.Runtime
             ApplyExteriorLabelVisibility();
         }
 
+        public void SetExteriorSurfaceSuppressed(bool suppressed)
+        {
+            exteriorSurfaceSuppressed = suppressed;
+            ApplyExteriorSurfaceVisibility();
+            ApplyExteriorLabelVisibility();
+        }
+
         public void SetRoomPanelPreset(RoomPanelPreset panelPreset)
         {
             roomPanelPreset = panelPreset;
@@ -522,9 +531,13 @@ namespace HapaBlackHorizon.Runtime
 
         private void BuildExteriorBeacon(Color accent)
         {
+            exteriorSurfaceRoot = new GameObject("BH_NodeTelemetryExterior").transform;
+            exteriorSurfaceRoot.SetParent(surfaceRoot, false);
+            exteriorSurfaceRoot.localPosition = Vector3.zero;
+
             var beacon = GameObject.CreatePrimitive(PrimitiveType.Sphere);
             beacon.name = "BH_NodeTelemetryBeacon";
-            beacon.transform.SetParent(surfaceRoot, false);
+            beacon.transform.SetParent(exteriorSurfaceRoot, false);
             beacon.transform.localPosition = new Vector3(0f, 4.3f, 0f);
             beacon.transform.localScale = new Vector3(0.42f, 0.42f, 0.42f);
             AssignMaterial(beacon, CreateMaterial("Node Telemetry Beacon", accent * 0.85f, accent));
@@ -536,7 +549,7 @@ namespace HapaBlackHorizon.Runtime
             }
 
             var ringObject = new GameObject("BH_NodeTelemetryRing");
-            ringObject.transform.SetParent(surfaceRoot, false);
+            ringObject.transform.SetParent(exteriorSurfaceRoot, false);
             ringObject.transform.localPosition = new Vector3(0f, 4.3f, 0f);
 
             var ring = ringObject.AddComponent<LineRenderer>();
@@ -552,7 +565,7 @@ namespace HapaBlackHorizon.Runtime
             }
 
             exteriorLabelRoot = new GameObject("BH_NodeTelemetryLabel").transform;
-            exteriorLabelRoot.SetParent(surfaceRoot, false);
+            exteriorLabelRoot.SetParent(exteriorSurfaceRoot, false);
             exteriorLabelRoot.localPosition = new Vector3(0f, 5f, 0f);
 
             exteriorLabel = exteriorLabelRoot.gameObject.AddComponent<TextMesh>();
@@ -561,6 +574,7 @@ namespace HapaBlackHorizon.Runtime
             exteriorLabel.fontSize = 34;
             exteriorLabel.characterSize = ExteriorLabelCharacterSize;
             exteriorLabel.color = accent;
+            ApplyExteriorSurfaceVisibility();
             ApplyExteriorLabelVisibility();
         }
 
@@ -1173,7 +1187,15 @@ namespace HapaBlackHorizon.Runtime
         {
             if (exteriorLabelRoot != null)
             {
-                exteriorLabelRoot.gameObject.SetActive(!exteriorLabelSuppressed);
+                exteriorLabelRoot.gameObject.SetActive(!exteriorLabelSuppressed && !exteriorSurfaceSuppressed);
+            }
+        }
+
+        private void ApplyExteriorSurfaceVisibility()
+        {
+            if (exteriorSurfaceRoot != null)
+            {
+                exteriorSurfaceRoot.gameObject.SetActive(!exteriorSurfaceSuppressed);
             }
         }
 
@@ -1490,6 +1512,7 @@ namespace HapaBlackHorizon.Runtime
             roomWayfindingMarkers.Clear();
             crewDutyReplayPanels.Clear();
             roomPanelCount = 0;
+            exteriorSurfaceRoot = null;
             exteriorLabelRoot = null;
             exteriorLabel = null;
 

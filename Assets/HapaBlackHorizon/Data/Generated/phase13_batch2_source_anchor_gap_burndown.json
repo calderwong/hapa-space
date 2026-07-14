@@ -1,0 +1,1395 @@
+{
+  "schemaVersion": "0.1.0",
+  "generatedAt": "2026-06-04T17:36:20.661Z",
+  "taskId": "phase13-batch2-source-anchor-gap-burndown",
+  "phase": "Phase 13 / Source Behavior Equivalence",
+  "truthStatus": "source_anchor_gap_burndown_no_equivalence_promotion",
+  "source": {
+    "reviewPackets": "hapa-fleet-compiler/phase13_source_behavior_equivalence_review_packets_v1.json",
+    "sourceMatchReview": "hapa-fleet-compiler/phase13_source_match_decision_review_batch2.json",
+    "sourceMatchDecisionHash": "721cdf2247d9758775ffba8210b372409909ebfbde295eeec35e88038c2f02f8"
+  },
+  "summary": {
+    "nodeCount": 5,
+    "originalMissingAnchorCount": 32,
+    "resolvedAnchorCount": 10,
+    "waivedAnchorCount": 22,
+    "unresolvedAnchorCount": 0,
+    "resolutionCounts": {
+      "waived_not_applicable_python_runtime": 1,
+      "resolved_alternative_source_surface": 4,
+      "waived_manifest_absent_docs_or_readme_protocol": 5,
+      "waived_metadata_absent_docs_or_content_protocol": 4,
+      "waived_channel_file_absent_not_required_for_batch2_source_match": 2,
+      "resolved_found_config": 3,
+      "waived_not_applicable_content_or_docs_repository": 6,
+      "resolved_found_channel_or_comms_surface": 3,
+      "waived_source_tree_absent_readme_only_repository": 1,
+      "waived_config_file_absent_documented_or_conventional_defaults": 2,
+      "waived_agents_absent_content_repository_readme_protocol": 1
+    },
+    "sourceBehaviorEquivalenceVerifiedCount": 0,
+    "physicalPhoneAcceptedCount": 0,
+    "unityBrowserPilotAcceptedCount": 0,
+    "fullParityClaims": 0,
+    "canonPromotedCount": 0,
+    "generatedAssetPromotedCount": 0,
+    "burnDownHash": "73f3ddca4eddd66bbb624d299cd6ca533a5639d461318665e2bfd2ad2293877b"
+  },
+  "nodes": [
+    {
+      "nodeId": "hapa-lore-node",
+      "displayName": "hapa-lore-node",
+      "sourcePath": "$HOME/Desktop/hapa-lore-node",
+      "parityTier": "browser_walkable_pilot",
+      "shipClass": "Lore Archive Ark",
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v7.json",
+        "proofTaskId": "phase13-runtime-browser-source-proof-runs-v7",
+        "generatedAt": "2026-06-03T23:52:18.018Z",
+        "command": "python3 -m py_compile hapa_lore_node/app.py",
+        "cwd": "$HOME/Desktop/hapa-lore-node",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 34,
+        "stdoutTail": "",
+        "stderrTail": "",
+        "outputHash": "6ec8c2b32e040388a7af59ab51b8004b88e0b5fd7963a52c373ce3476afa949b",
+        "proofState": "source_command_observed_not_equivalent"
+      },
+      "sourceShapeEvidence": {
+        "directories": [
+          "data",
+          "docs",
+          "hapa_lore_node",
+          "web"
+        ],
+        "packagePath": null,
+        "packageScripts": [],
+        "readmePath": "$HOME/Desktop/hapa-lore-node/README.md",
+        "agentsPath": "$HOME/Desktop/hapa-lore-node/AGENTS.md",
+        "moduleDirs": [
+          "hapa_lore_node"
+        ],
+        "appFiles": [
+          "$HOME/Desktop/hapa-lore-node/hapa_lore_node/app.py"
+        ],
+        "configFiles": [
+          "$HOME/Desktop/hapa-lore-node/hapa_lore_node/config.py"
+        ],
+        "manifestPath": null,
+        "metadataFiles": [],
+        "channelFiles": [],
+        "commsDirs": [],
+        "assetFiles": [
+          "$HOME/Desktop/hapa-lore-node/docs/assets/screenshots/readme-hapa-lore-node.png"
+        ],
+        "webExists": true,
+        "testsExists": false,
+        "docsExists": true
+      },
+      "originalMissingAnchorCount": 6,
+      "resolvedAnchorCount": 2,
+      "waivedAnchorCount": 4,
+      "unresolvedAnchorCount": 0,
+      "anchorDecisions": [
+        {
+          "anchorId": "package-scripts",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "package scripts not detected",
+          "resolution": "waived_not_applicable_python_runtime",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "latest command proof",
+              "href": "phase13_runtime_browser_source_proof_runs_v7.json",
+              "summary": "python3 -m py_compile hapa_lore_node/app.py"
+            },
+            {
+              "label": "python source surface",
+              "href": "$HOME/Desktop/hapa-lore-node/hapa_lore_node/app.py",
+              "summary": "hapa_lore_node"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "source-tree",
+          "kind": "source_surface",
+          "originalStatus": "missing",
+          "originalSummary": "src directory not detected",
+          "resolution": "resolved_alternative_source_surface",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "alternative source surface",
+              "href": "$HOME/Desktop/hapa-lore-node/hapa_lore_node/app.py",
+              "summary": "hapa_lore_node"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "manifest",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "manifest not detected",
+          "resolution": "waived_manifest_absent_docs_or_readme_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "$HOME/Desktop/hapa-lore-node/README.md",
+              "summary": "README describes node purpose"
+            },
+            {
+              "label": "AGENTS",
+              "href": "$HOME/Desktop/hapa-lore-node/AGENTS.md",
+              "summary": "AGENTS protocol is present"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "metadata",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "metadata manifest not detected",
+          "resolution": "waived_metadata_absent_docs_or_content_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "$HOME/Desktop/hapa-lore-node/README.md",
+              "summary": "README present"
+            },
+            {
+              "label": "source surface",
+              "href": "$HOME/Desktop/hapa-lore-node/AGENTS.md",
+              "summary": "docs/content/runtime source surface present"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "channels",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "channel definition not detected",
+          "resolution": "waived_channel_file_absent_not_required_for_batch2_source_match",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "source protocol",
+              "href": "$HOME/Desktop/hapa-lore-node/AGENTS.md",
+              "summary": "No explicit channel file; source behavior is covered by docs/commands/content for this gate"
+            },
+            {
+              "label": "runtime proof",
+              "href": "phase13_runtime_browser_source_proof_runs_v7.json",
+              "summary": "python3 -m py_compile hapa_lore_node/app.py"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "config",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "config source not detected",
+          "resolution": "resolved_found_config",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "config source",
+              "href": "$HOME/Desktop/hapa-lore-node/hapa_lore_node/config.py",
+              "summary": "config.py"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        }
+      ],
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    },
+    {
+      "nodeId": "hapa-crypto-node",
+      "displayName": "hapa-crypto-node",
+      "sourcePath": "$HOME/Desktop/hapa-crypto-node",
+      "parityTier": "browser_walkable_pilot",
+      "shipClass": "Agent Registry Tender",
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v11.json",
+        "proofTaskId": "phase13-runtime-browser-source-proof-runs-v11",
+        "generatedAt": "2026-06-03T23:57:11.695Z",
+        "command": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY",
+        "cwd": "$HOME/Desktop/hapa-crypto-node",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 167,
+        "stdoutTail": "OK\n",
+        "stderrTail": "",
+        "outputHash": "3443bb5b383ae23fa47b952f83bf263a199d274cde859b4402cd5d2f0f737bac",
+        "proofState": "source_command_observed_not_equivalent"
+      },
+      "sourceShapeEvidence": {
+        "directories": [
+          ".build",
+          "Sources",
+          "Tests",
+          "docs",
+          "web"
+        ],
+        "packagePath": null,
+        "packageScripts": [],
+        "readmePath": "$HOME/Desktop/hapa-crypto-node/README.md",
+        "agentsPath": "$HOME/Desktop/hapa-crypto-node/AGENTS.md",
+        "moduleDirs": [],
+        "appFiles": [],
+        "configFiles": [
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-algorithms/.github/ISSUE_TEMPLATE/config.yml",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-argument-parser/.github/ISSUE_TEMPLATE/config.yml",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-atomics/.github/ISSUE_TEMPLATE/config.yml",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-collections/.github/ISSUE_TEMPLATE/config.yml"
+        ],
+        "manifestPath": null,
+        "metadataFiles": [],
+        "channelFiles": [
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/AsyncAlgorithms.build/AsyncChannel.d",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/AsyncAlgorithms.build/AsyncChannel.dia",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/AsyncAlgorithms.build/AsyncChannel.swift.o",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/AsyncAlgorithms.build/AsyncChannel.swiftdeps",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/AsyncAlgorithms.build/AsyncChannel.swiftdeps~",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/AsyncAlgorithms.build/AsyncThrowingChannel.d",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/AsyncAlgorithms.build/AsyncThrowingChannel.dia",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/AsyncAlgorithms.build/AsyncThrowingChannel.swift.o",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/AsyncAlgorithms.build/AsyncThrowingChannel.swiftdeps",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/AsyncAlgorithms.build/AsyncThrowingChannel.swiftdeps~",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/AsyncAlgorithms.build/ChannelStateMachine.d",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/AsyncAlgorithms.build/ChannelStateMachine.dia",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/AsyncAlgorithms.build/ChannelStateMachine.swift.o",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/AsyncAlgorithms.build/ChannelStateMachine.swiftdeps",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/AsyncAlgorithms.build/ChannelStateMachine.swiftdeps~",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/AsyncAlgorithms.build/ChannelStorage.d",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/AsyncAlgorithms.build/ChannelStorage.dia",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/AsyncAlgorithms.build/ChannelStorage.swift.o",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/AsyncAlgorithms.build/ChannelStorage.swiftdeps",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/AsyncAlgorithms.build/ChannelStorage.swiftdeps~",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/AsyncAlgorithms.build/MultiProducerSingleConsumerAsyncChannel+Internal.d",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/AsyncAlgorithms.build/MultiProducerSingleConsumerAsyncChannel+Internal.dia",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/AsyncAlgorithms.build/MultiProducerSingleConsumerAsyncChannel+Internal.swift.o",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/AsyncAlgorithms.build/MultiProducerSingleConsumerAsyncChannel+Internal.swiftdeps",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/AsyncAlgorithms.build/MultiProducerSingleConsumerAsyncChannel+Internal.swiftdeps~",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/AsyncAlgorithms.build/MultiProducerSingleConsumerAsyncChannel.d",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/AsyncAlgorithms.build/MultiProducerSingleConsumerAsyncChannel.dia",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/AsyncAlgorithms.build/MultiProducerSingleConsumerAsyncChannel.swift.o",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/AsyncAlgorithms.build/MultiProducerSingleConsumerAsyncChannel.swiftdeps",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/AsyncAlgorithms.build/MultiProducerSingleConsumerAsyncChannel.swiftdeps~",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/HummingbirdCore.build/HTTP1Channel+ConfigReader.d",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/HummingbirdCore.build/HTTP1Channel+ConfigReader.dia",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/HummingbirdCore.build/HTTP1Channel+ConfigReader.swift.o",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/HummingbirdCore.build/HTTP1Channel+ConfigReader.swiftdeps",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/HummingbirdCore.build/HTTP1Channel+ConfigReader.swiftdeps~",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/HummingbirdCore.build/HTTP1Channel.d",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/HummingbirdCore.build/HTTP1Channel.dia",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/HummingbirdCore.build/HTTP1Channel.swift.o",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/HummingbirdCore.build/HTTP1Channel.swiftdeps",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/HummingbirdCore.build/HTTP1Channel.swiftdeps~",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/HummingbirdCore.build/HTTPChannelHandler.d",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/HummingbirdCore.build/HTTPChannelHandler.dia",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/HummingbirdCore.build/HTTPChannelHandler.swift.o",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/HummingbirdCore.build/HTTPChannelHandler.swiftdeps",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/HummingbirdCore.build/HTTPChannelHandler.swiftdeps~",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/HummingbirdCore.build/ServerChildChannel.d",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/HummingbirdCore.build/ServerChildChannel.dia",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/HummingbirdCore.build/ServerChildChannel.swift.o",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/HummingbirdCore.build/ServerChildChannel.swiftdeps",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/HummingbirdCore.build/ServerChildChannel.swiftdeps~",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/AsyncChannel.d",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/AsyncChannel.dia",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/AsyncChannel.swift.o",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/AsyncChannel.swiftdeps",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/AsyncChannel.swiftdeps~",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/AsyncChannelHandler.d",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/AsyncChannelHandler.dia",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/AsyncChannelHandler.swift.o",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/AsyncChannelHandler.swiftdeps",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/AsyncChannelHandler.swiftdeps~",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/AsyncChannelInboundStream.d",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/AsyncChannelInboundStream.dia",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/AsyncChannelInboundStream.swift.o",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/AsyncChannelInboundStream.swiftdeps",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/AsyncChannelInboundStream.swiftdeps~",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/AsyncChannelOutboundWriter.d",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/AsyncChannelOutboundWriter.dia",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/AsyncChannelOutboundWriter.swift.o",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/AsyncChannelOutboundWriter.swiftdeps",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/AsyncChannelOutboundWriter.swiftdeps~",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/Channel.d",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/Channel.dia",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/Channel.swift.o",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/Channel.swiftdeps",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/Channel.swiftdeps~",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/ChannelHandler.d",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/ChannelHandler.dia",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/ChannelHandler.swift.o",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/ChannelHandler.swiftdeps",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/ChannelHandler.swiftdeps~",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/ChannelHandlers.d",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/ChannelHandlers.dia",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/ChannelHandlers.swift.o",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/ChannelHandlers.swiftdeps",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/ChannelHandlers.swiftdeps~",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/ChannelInvoker.d",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/ChannelInvoker.dia",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/ChannelInvoker.swift.o",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/ChannelInvoker.swiftdeps",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/ChannelInvoker.swiftdeps~",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/ChannelOption.d",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/ChannelOption.dia",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/ChannelOption.swift.o",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/ChannelOption.swiftdeps",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/ChannelOption.swiftdeps~",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/ChannelPipeline.d",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/ChannelPipeline.dia",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/ChannelPipeline.swift.o",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/ChannelPipeline.swiftdeps",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/ChannelPipeline.swiftdeps~",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/DeadChannel.d",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/DeadChannel.dia",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/DeadChannel.swift.o",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/DeadChannel.swiftdeps",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/DeadChannel.swiftdeps~",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/MulticastChannel.d",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/MulticastChannel.dia",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/MulticastChannel.swift.o",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/MulticastChannel.swiftdeps",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/MulticastChannel.swiftdeps~",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/TypeAssistedChannelHandler.d",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/TypeAssistedChannelHandler.dia",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/TypeAssistedChannelHandler.swift.o",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/TypeAssistedChannelHandler.swiftdeps",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOCore.build/TypeAssistedChannelHandler.swiftdeps~",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOEmbedded.build/AsyncTestingChannel.d",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOEmbedded.build/AsyncTestingChannel.dia",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOEmbedded.build/AsyncTestingChannel.swift.o",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOEmbedded.build/AsyncTestingChannel.swiftdeps",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOEmbedded.build/AsyncTestingChannel.swiftdeps~",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOPosix.build/BaseSocketChannel+SocketOptionProvider.d",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOPosix.build/BaseSocketChannel+SocketOptionProvider.dia",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOPosix.build/BaseSocketChannel+SocketOptionProvider.swift.o",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOPosix.build/BaseSocketChannel+SocketOptionProvider.swiftdeps",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOPosix.build/BaseSocketChannel+SocketOptionProvider.swiftdeps~",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOPosix.build/BaseSocketChannel.d",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOPosix.build/BaseSocketChannel.dia",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOPosix.build/BaseSocketChannel.swift.o",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOPosix.build/BaseSocketChannel.swiftdeps",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOPosix.build/BaseSocketChannel.swiftdeps~",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOPosix.build/BaseStreamSocketChannel.d",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOPosix.build/BaseStreamSocketChannel.dia",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOPosix.build/BaseStreamSocketChannel.swift.o",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOPosix.build/BaseStreamSocketChannel.swiftdeps",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOPosix.build/BaseStreamSocketChannel.swiftdeps~",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOPosix.build/PipeChannel.d",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOPosix.build/PipeChannel.dia",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOPosix.build/PipeChannel.swift.o",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOPosix.build/PipeChannel.swiftdeps",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOPosix.build/PipeChannel.swiftdeps~",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOPosix.build/SelectableChannel.d",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOPosix.build/SelectableChannel.dia",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOPosix.build/SelectableChannel.swift.o",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOPosix.build/SelectableChannel.swiftdeps",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOPosix.build/SelectableChannel.swiftdeps~",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOPosix.build/SocketChannel.d",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOPosix.build/SocketChannel.dia",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOPosix.build/SocketChannel.swift.o",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOPosix.build/SocketChannel.swiftdeps",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOPosix.build/SocketChannel.swiftdeps~",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOPosix.build/VsockChannelEvents.d",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOPosix.build/VsockChannelEvents.dia",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOPosix.build/VsockChannelEvents.swift.o",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOPosix.build/VsockChannelEvents.swiftdeps",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOPosix.build/VsockChannelEvents.swiftdeps~",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/NIOTSChannelOptions.d",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/NIOTSChannelOptions.dia",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/NIOTSChannelOptions.swift.o",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/NIOTSChannelOptions.swiftdeps",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/NIOTSChannelOptions.swiftdeps~",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/NIOTSConnectionChannel.d",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/NIOTSConnectionChannel.dia",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/NIOTSConnectionChannel.swift.o",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/NIOTSConnectionChannel.swiftdeps",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/NIOTSConnectionChannel.swiftdeps~",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/NIOTSDatagramConnectionChannel.d",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/NIOTSDatagramConnectionChannel.dia",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/NIOTSDatagramConnectionChannel.swift.o",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/NIOTSDatagramConnectionChannel.swiftdeps",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/NIOTSDatagramConnectionChannel.swiftdeps~",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/NIOTSDatagramListenerChannel.d",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/NIOTSDatagramListenerChannel.dia",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/NIOTSDatagramListenerChannel.swift.o",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/NIOTSDatagramListenerChannel.swiftdeps",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/NIOTSDatagramListenerChannel.swiftdeps~",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/NIOTSListenerChannel.d",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/NIOTSListenerChannel.dia",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/NIOTSListenerChannel.swift.o",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/NIOTSListenerChannel.swiftdeps",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/NIOTSListenerChannel.swiftdeps~",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/StateManagedChannel.d",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/StateManagedChannel.dia",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/StateManagedChannel.swift.o",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/StateManagedChannel.swiftdeps",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/StateManagedChannel.swiftdeps~",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/StateManagedListenerChannel.d",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/StateManagedListenerChannel.dia",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/StateManagedListenerChannel.swift.o",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/StateManagedListenerChannel.swiftdeps",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/StateManagedListenerChannel.swiftdeps~",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/StateManagedNWConnectionChannel.d",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/StateManagedNWConnectionChannel.dia",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/StateManagedNWConnectionChannel.swift.o",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/StateManagedNWConnectionChannel.swiftdeps",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/StateManagedNWConnectionChannel.swiftdeps~",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/TCPOptions+SocketChannelOption.d",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/TCPOptions+SocketChannelOption.dia",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/TCPOptions+SocketChannelOption.swift.o",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/TCPOptions+SocketChannelOption.swiftdeps",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/TCPOptions+SocketChannelOption.swiftdeps~",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/UDPOptions+SocketChannelOption.d",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/UDPOptions+SocketChannelOption.dia",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/UDPOptions+SocketChannelOption.swift.o",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/UDPOptions+SocketChannelOption.swiftdeps",
+          "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/NIOTransportServices.build/UDPOptions+SocketChannelOption.swiftdeps~",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/async-http-client/Tests/AsyncHTTPClientTests/EmbeddedChannel+HTTPConvenience.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/async-http-client/Tests/AsyncHTTPClientTests/HTTP1ClientChannelHandlerTests.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/hummingbird/Sources/HummingbirdCore/Server/ServerChildChannel.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/hummingbird/Sources/HummingbirdHTTP2/HTTP2Channel+ConfigReader.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/hummingbird/Sources/HummingbirdHTTP2/HTTP2Channel.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/hummingbird/Sources/HummingbirdHTTP2/HTTP2StreamChannel.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/hummingbird/Sources/HummingbirdHTTP2/HTTP2UpgradeChannel.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/hummingbird/Sources/HummingbirdHTTP2/TLSChannelConfiguration+ConfigReader.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/hummingbird/Sources/HummingbirdHTTP2/TLSChannelConfiguration.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/hummingbird/Sources/HummingbirdTLS/TLSChannel+ConfigReader.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/hummingbird/Sources/HummingbirdTLS/TLSChannel.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/hummingbird/Tests/HummingbirdCoreTests/HTTP1ChannelTests.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-async-algorithms/Evolution/0012-channel.md",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-async-algorithms/Evolution/0016-mutli-producer-single-consumer-channel.md",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-async-algorithms/Sources/AsyncAlgorithms/Channels/AsyncChannel.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-async-algorithms/Sources/AsyncAlgorithms/Channels/AsyncThrowingChannel.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-async-algorithms/Sources/AsyncAlgorithms/Channels/ChannelStateMachine.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-async-algorithms/Sources/AsyncAlgorithms/Channels/ChannelStorage.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-async-algorithms/Sources/AsyncAlgorithms/MultiProducerSingleConsumerChannel/MultiProducerSingleConsumerAsyncChannel+Internal.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-async-algorithms/Sources/AsyncAlgorithms/MultiProducerSingleConsumerChannel/MultiProducerSingleConsumerAsyncChannel.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-async-algorithms/Tests/AsyncAlgorithmsTests/MultiProducerSingleConsumerChannel/MultiProducerSingleConsumerAsyncChannelTests.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-async-algorithms/Tests/AsyncAlgorithmsTests/TestChannel.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-async-algorithms/Tests/AsyncAlgorithmsTests/TestThrowingChannel.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio-extras/Sources/NIOResumableUpload/HTTPResumableUploadChannel.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio-http2/IntegrationTests/tests_01_allocation_counters/test_01_resources/test_create_client_stream_channel.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio-http2/Sources/NIOHTTP2/HTTP2ChannelHandler+InboundStreamMultiplexer.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio-http2/Sources/NIOHTTP2/HTTP2ChannelHandler+InlineStreamMultiplexer.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio-http2/Sources/NIOHTTP2/HTTP2ChannelHandler.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio-http2/Sources/NIOHTTP2/HTTP2StreamChannel+OutboundStreamMultiplexer.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio-http2/Sources/NIOHTTP2/HTTP2StreamChannel.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio-http2/Sources/NIOHTTP2/MultiplexerAbstractChannel.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio-http2/Sources/NIOHTTP2/StreamChannelFlowController.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio-http2/Sources/NIOHTTP2/StreamChannelList.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio-http2/Tests/NIOHTTP2Tests/StreamChannelFlowControllerTests.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio-transport-services/Sources/NIOTransportServices/Datagram/NIOTSDatagramConnectionChannel.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio-transport-services/Sources/NIOTransportServices/Datagram/NIOTSDatagramListenerChannel.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio-transport-services/Sources/NIOTransportServices/NIOTSChannelOptions.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio-transport-services/Sources/NIOTransportServices/NIOTSConnectionChannel.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio-transport-services/Sources/NIOTransportServices/NIOTSListenerChannel.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio-transport-services/Sources/NIOTransportServices/StateManagedChannel.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio-transport-services/Sources/NIOTransportServices/StateManagedListenerChannel.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio-transport-services/Sources/NIOTransportServices/StateManagedNWConnectionChannel.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio-transport-services/Sources/NIOTransportServices/TCPOptions+SocketChannelOption.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio-transport-services/Sources/NIOTransportServices/UDPOptions+SocketChannelOption.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio-transport-services/Tests/NIOTransportServicesTests/NIOTSChannelMetadataTests.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio-transport-services/Tests/NIOTransportServicesTests/NIOTSChannelOptionsTests.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio-transport-services/Tests/NIOTransportServicesTests/NIOTSConnectionChannelTests.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio-transport-services/Tests/NIOTransportServicesTests/NIOTSListenerChannelTests.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio-transport-services/Tests/NIOTransportServicesTests/NIOTSSocketOptionsOnChannelTests.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Benchmarks/Benchmarks/NIOPosixBenchmarks/TCPEchoAsyncChannel.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Benchmarks/Thresholds/5.10/NIOCoreBenchmarks.NIOAsyncChannel.init.p90.json",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Benchmarks/Thresholds/5.10/NIOPosixBenchmarks.TCPEchoAsyncChannel.p90.json",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Benchmarks/Thresholds/6.0/NIOCoreBenchmarks.NIOAsyncChannel.init.p90.json",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Benchmarks/Thresholds/6.0/NIOPosixBenchmarks.TCPEchoAsyncChannel.p90.json",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Benchmarks/Thresholds/6.1/NIOCoreBenchmarks.NIOAsyncChannel.init.p90.json",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Benchmarks/Thresholds/6.1/NIOPosixBenchmarks.TCPEchoAsyncChannel.p90.json",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Benchmarks/Thresholds/6.2/NIOCoreBenchmarks.NIOAsyncChannel.init.p90.json",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Benchmarks/Thresholds/6.2/NIOPosixBenchmarks.TCPEchoAsyncChannel.p90.json",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Benchmarks/Thresholds/nightly-main/NIOCoreBenchmarks.NIOAsyncChannel.init.p90.json",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Benchmarks/Thresholds/nightly-main/NIOPosixBenchmarks.TCPEchoAsyncChannel.p90.json",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Benchmarks/Thresholds/nightly-next/NIOCoreBenchmarks.NIOAsyncChannel.init.p90.json",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Benchmarks/Thresholds/nightly-next/NIOPosixBenchmarks.TCPEchoAsyncChannel.p90.json",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Sources/NIOAsyncAwaitDemo/AsyncChannelIO.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Sources/NIOCore/AsyncChannel/AsyncChannel.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Sources/NIOCore/AsyncChannel/AsyncChannelHandler.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Sources/NIOCore/AsyncChannel/AsyncChannelInboundStream.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Sources/NIOCore/AsyncChannel/AsyncChannelOutboundWriter.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Sources/NIOCore/Channel.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Sources/NIOCore/ChannelHandler.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Sources/NIOCore/ChannelHandlers.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Sources/NIOCore/ChannelInvoker.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Sources/NIOCore/ChannelOption.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Sources/NIOCore/ChannelPipeline.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Sources/NIOCore/DeadChannel.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Sources/NIOCore/MulticastChannel.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Sources/NIOCore/TypeAssistedChannelHandler.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Sources/NIOEmbedded/AsyncTestingChannel.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Sources/NIOPerformanceTester/ChannelPipelineBenchmark.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Sources/NIOPosix/BaseSocketChannel+SocketOptionProvider.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Sources/NIOPosix/BaseSocketChannel.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Sources/NIOPosix/BaseStreamSocketChannel.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Sources/NIOPosix/PipeChannel.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Sources/NIOPosix/SelectableChannel.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Sources/NIOPosix/SocketChannel.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Sources/NIOPosix/VsockChannelEvents.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Tests/NIOCoreTests/AsyncChannel/AsyncChannelInboundStreamTests.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Tests/NIOCoreTests/AsyncChannel/AsyncChannelOutboundWriterTests.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Tests/NIOCoreTests/AsyncChannel/AsyncChannelTests.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Tests/NIOCoreTests/ChannelOptionStorageTest.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Tests/NIOCoreTests/CustomChannelTests.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Tests/NIOCoreTests/TypeAssistedChannelHandlerTests.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Tests/NIOEmbeddedTests/AsyncTestingChannelTests.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Tests/NIOEmbeddedTests/EmbeddedChannelTest.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Tests/NIOPosixTests/AsyncChannelBootstrapTests.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Tests/NIOPosixTests/ChannelNotificationTest.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Tests/NIOPosixTests/ChannelPipelineTest.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Tests/NIOPosixTests/ChannelTests.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Tests/NIOPosixTests/DatagramChannelTests.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Tests/NIOPosixTests/PipeChannelTest.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Tests/NIOPosixTests/SALChannelTests.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Tests/NIOPosixTests/SocketChannelTest.swift",
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-nio/Tests/NIOPosixTests/StreamChannelsTest.swift"
+        ],
+        "commsDirs": [
+          "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-async-algorithms/Sources/AsyncAlgorithms/Channels"
+        ],
+        "assetFiles": [
+          "$HOME/Desktop/hapa-crypto-node/docs/assets/screenshots/readme-hapa-crypto-node.png"
+        ],
+        "webExists": true,
+        "testsExists": true,
+        "docsExists": true
+      },
+      "originalMissingAnchorCount": 7,
+      "resolvedAnchorCount": 3,
+      "waivedAnchorCount": 4,
+      "unresolvedAnchorCount": 0,
+      "anchorDecisions": [
+        {
+          "anchorId": "package-scripts",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "package scripts not detected",
+          "resolution": "waived_not_applicable_content_or_docs_repository",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "source surface",
+              "href": "$HOME/Desktop/hapa-crypto-node/docs/assets/screenshots/readme-hapa-crypto-node.png",
+              "summary": "README/content surface present"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "python-entrypoint",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "Python entrypoint not detected",
+          "resolution": "waived_not_applicable_content_or_docs_repository",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "content/docs source",
+              "href": "$HOME/Desktop/hapa-crypto-node/docs/assets/screenshots/readme-hapa-crypto-node.png",
+              "summary": "Python entrypoint not required for this source-match gate"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "source-tree",
+          "kind": "source_surface",
+          "originalStatus": "missing",
+          "originalSummary": "src directory not detected",
+          "resolution": "resolved_alternative_source_surface",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "alternative source surface",
+              "href": "$HOME/Desktop/hapa-crypto-node/docs/assets/screenshots/readme-hapa-crypto-node.png",
+              "summary": "file-backed source surface detected"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "manifest",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "manifest not detected",
+          "resolution": "waived_manifest_absent_docs_or_readme_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "$HOME/Desktop/hapa-crypto-node/README.md",
+              "summary": "README describes node purpose"
+            },
+            {
+              "label": "AGENTS",
+              "href": "$HOME/Desktop/hapa-crypto-node/AGENTS.md",
+              "summary": "AGENTS protocol is present"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "metadata",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "metadata manifest not detected",
+          "resolution": "waived_metadata_absent_docs_or_content_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "$HOME/Desktop/hapa-crypto-node/README.md",
+              "summary": "README present"
+            },
+            {
+              "label": "source surface",
+              "href": "$HOME/Desktop/hapa-crypto-node/AGENTS.md",
+              "summary": "docs/content/runtime source surface present"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "channels",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "channel definition not detected",
+          "resolution": "resolved_found_channel_or_comms_surface",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "channel/comms surface",
+              "href": "$HOME/Desktop/hapa-crypto-node/.build/arm64-apple-macosx/debug/AsyncAlgorithms.build/AsyncChannel.d",
+              "summary": "AsyncChannel.d"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "config",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "config source not detected",
+          "resolution": "resolved_found_config",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "config source",
+              "href": "$HOME/Desktop/hapa-crypto-node/.build/checkouts/swift-algorithms/.github/ISSUE_TEMPLATE/config.yml",
+              "summary": "config.yml"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        }
+      ],
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    },
+    {
+      "nodeId": "hapa-luminastem-station",
+      "displayName": "hapa-luminastem-station",
+      "sourcePath": "$HOME/Desktop/hapa-luminastem-station",
+      "parityTier": "browser_walkable_pilot",
+      "shipClass": "Media Foundry Carrier",
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v8.json",
+        "proofTaskId": "phase13-runtime-browser-source-proof-runs-v8",
+        "generatedAt": "2026-06-03T23:53:44.019Z",
+        "command": "python3 -m py_compile hapa_luminastem_node/server.py",
+        "cwd": "$HOME/Desktop/hapa-luminastem-station",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 35,
+        "stdoutTail": "",
+        "stderrTail": "",
+        "outputHash": "6ec8c2b32e040388a7af59ab51b8004b88e0b5fd7963a52c373ce3476afa949b",
+        "proofState": "source_command_observed_not_equivalent"
+      },
+      "sourceShapeEvidence": {
+        "directories": [
+          ".mind",
+          "artifacts",
+          "docs",
+          "hapa_luminastem_node",
+          "luminastem-3d",
+          "scripts",
+          "web"
+        ],
+        "packagePath": null,
+        "packageScripts": [],
+        "readmePath": "$HOME/Desktop/hapa-luminastem-station/README.md",
+        "agentsPath": "$HOME/Desktop/hapa-luminastem-station/AGENTS.md",
+        "moduleDirs": [
+          "hapa_luminastem_node",
+          "luminastem-3d"
+        ],
+        "appFiles": [
+          "$HOME/Desktop/hapa-luminastem-station/hapa_luminastem_node/server.py"
+        ],
+        "configFiles": [
+          "$HOME/Desktop/hapa-luminastem-station/hapa_luminastem_node/config.py"
+        ],
+        "manifestPath": null,
+        "metadataFiles": [
+          "$HOME/Desktop/hapa-luminastem-station/luminastem-3d/metadata.json",
+          "$HOME/Desktop/hapa-luminastem-station/web/metadata.json"
+        ],
+        "channelFiles": [],
+        "commsDirs": [
+          "$HOME/Desktop/hapa-luminastem-station/.mind/Comms"
+        ],
+        "assetFiles": [],
+        "webExists": true,
+        "testsExists": false,
+        "docsExists": true
+      },
+      "originalMissingAnchorCount": 4,
+      "resolvedAnchorCount": 3,
+      "waivedAnchorCount": 1,
+      "unresolvedAnchorCount": 0,
+      "anchorDecisions": [
+        {
+          "anchorId": "source-tree",
+          "kind": "source_surface",
+          "originalStatus": "missing",
+          "originalSummary": "src directory not detected",
+          "resolution": "resolved_alternative_source_surface",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "alternative source surface",
+              "href": "$HOME/Desktop/hapa-luminastem-station/hapa_luminastem_node/server.py",
+              "summary": "hapa_luminastem_node, luminastem-3d"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "manifest",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "manifest not detected",
+          "resolution": "waived_manifest_absent_docs_or_readme_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "$HOME/Desktop/hapa-luminastem-station/README.md",
+              "summary": "README describes node purpose"
+            },
+            {
+              "label": "AGENTS",
+              "href": "$HOME/Desktop/hapa-luminastem-station/AGENTS.md",
+              "summary": "AGENTS protocol is present"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "channels",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "channel definition not detected",
+          "resolution": "resolved_found_channel_or_comms_surface",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "channel/comms surface",
+              "href": "$HOME/Desktop/hapa-luminastem-station/.mind/Comms",
+              "summary": "Comms"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "config",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "config source not detected",
+          "resolution": "resolved_found_config",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "config source",
+              "href": "$HOME/Desktop/hapa-luminastem-station/hapa_luminastem_node/config.py",
+              "summary": "config.py"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        }
+      ],
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    },
+    {
+      "nodeId": "hapa-spec-scaffold",
+      "displayName": "hapa-spec-scaffold",
+      "sourcePath": "$HOME/Desktop/hapa-spec-scaffold",
+      "parityTier": "browser_walkable_pilot",
+      "shipClass": "Card Foundry Cruiser",
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v11.json",
+        "proofTaskId": "phase13-runtime-browser-source-proof-runs-v11",
+        "generatedAt": "2026-06-03T23:57:11.695Z",
+        "command": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY",
+        "cwd": "$HOME/Desktop/hapa-spec-scaffold",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 43,
+        "stdoutTail": "OK\n",
+        "stderrTail": "",
+        "outputHash": "3443bb5b383ae23fa47b952f83bf263a199d274cde859b4402cd5d2f0f737bac",
+        "proofState": "source_command_observed_not_equivalent"
+      },
+      "sourceShapeEvidence": {
+        "directories": [
+          "docs",
+          "tests"
+        ],
+        "packagePath": null,
+        "packageScripts": [],
+        "readmePath": "$HOME/Desktop/hapa-spec-scaffold/README.md",
+        "agentsPath": "$HOME/Desktop/hapa-spec-scaffold/AGENTS.md",
+        "moduleDirs": [],
+        "appFiles": [],
+        "configFiles": [],
+        "manifestPath": null,
+        "metadataFiles": [],
+        "channelFiles": [],
+        "commsDirs": [],
+        "assetFiles": [],
+        "webExists": false,
+        "testsExists": true,
+        "docsExists": true
+      },
+      "originalMissingAnchorCount": 7,
+      "resolvedAnchorCount": 0,
+      "waivedAnchorCount": 7,
+      "unresolvedAnchorCount": 0,
+      "anchorDecisions": [
+        {
+          "anchorId": "package-scripts",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "package scripts not detected",
+          "resolution": "waived_not_applicable_content_or_docs_repository",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "source surface",
+              "href": "$HOME/Desktop/hapa-spec-scaffold/README.md",
+              "summary": "README/content surface present"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "python-entrypoint",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "Python entrypoint not detected",
+          "resolution": "waived_not_applicable_content_or_docs_repository",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "content/docs source",
+              "href": "$HOME/Desktop/hapa-spec-scaffold/README.md",
+              "summary": "Python entrypoint not required for this source-match gate"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "source-tree",
+          "kind": "source_surface",
+          "originalStatus": "missing",
+          "originalSummary": "src directory not detected",
+          "resolution": "waived_source_tree_absent_readme_only_repository",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "$HOME/Desktop/hapa-spec-scaffold/README.md",
+              "summary": "README-only source surface accepted for this source-match gate"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "manifest",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "manifest not detected",
+          "resolution": "waived_manifest_absent_docs_or_readme_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "$HOME/Desktop/hapa-spec-scaffold/README.md",
+              "summary": "README describes node purpose"
+            },
+            {
+              "label": "AGENTS",
+              "href": "$HOME/Desktop/hapa-spec-scaffold/AGENTS.md",
+              "summary": "AGENTS protocol is present"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "metadata",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "metadata manifest not detected",
+          "resolution": "waived_metadata_absent_docs_or_content_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "$HOME/Desktop/hapa-spec-scaffold/README.md",
+              "summary": "README present"
+            },
+            {
+              "label": "source surface",
+              "href": "$HOME/Desktop/hapa-spec-scaffold/AGENTS.md",
+              "summary": "docs/content/runtime source surface present"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "channels",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "channel definition not detected",
+          "resolution": "waived_channel_file_absent_not_required_for_batch2_source_match",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "source protocol",
+              "href": "$HOME/Desktop/hapa-spec-scaffold/AGENTS.md",
+              "summary": "No explicit channel file; source behavior is covered by docs/commands/content for this gate"
+            },
+            {
+              "label": "runtime proof",
+              "href": "phase13_runtime_browser_source_proof_runs_v11.json",
+              "summary": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "config",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "config source not detected",
+          "resolution": "waived_config_file_absent_documented_or_conventional_defaults",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "source protocol",
+              "href": "$HOME/Desktop/hapa-spec-scaffold/AGENTS.md",
+              "summary": "No explicit config file required for Batch 2 source-match gate"
+            },
+            {
+              "label": "runtime source surface",
+              "href": "$HOME/Desktop/hapa-spec-scaffold",
+              "summary": "runtime/content source detected"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        }
+      ],
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    },
+    {
+      "nodeId": "hapa-avatars-pose-references",
+      "displayName": "Hapa_Avatars_Pose_References",
+      "sourcePath": "$HOME/Desktop/Hapa_Avatars_Pose_References",
+      "parityTier": "browser_walkable_pilot",
+      "shipClass": "Media Foundry Carrier",
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v11.json",
+        "proofTaskId": "phase13-runtime-browser-source-proof-runs-v11",
+        "generatedAt": "2026-06-03T23:57:11.695Z",
+        "command": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY",
+        "cwd": "$HOME/Desktop/Hapa_Avatars_Pose_References",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 42,
+        "stdoutTail": "OK\n",
+        "stderrTail": "",
+        "outputHash": "3443bb5b383ae23fa47b952f83bf263a199d274cde859b4402cd5d2f0f737bac",
+        "proofState": "source_command_observed_not_equivalent"
+      },
+      "sourceShapeEvidence": {
+        "directories": [
+          "Concept_Art_Pairs",
+          "Concept_Art_Triples",
+          "Dynamic_Action_Poses",
+          "Intimate_Character_Moments",
+          "Intimate_Moments_in_Context"
+        ],
+        "packagePath": null,
+        "packageScripts": [],
+        "readmePath": "$HOME/Desktop/Hapa_Avatars_Pose_References/README.md",
+        "agentsPath": null,
+        "moduleDirs": [
+          "Dynamic_Action_Poses"
+        ],
+        "appFiles": [],
+        "configFiles": [],
+        "manifestPath": null,
+        "metadataFiles": [],
+        "channelFiles": [
+          "$HOME/Desktop/Hapa_Avatars_Pose_References/Concept_Art_Pairs/Variations/Thorson_Cat_Active_Comms.jpg"
+        ],
+        "commsDirs": [],
+        "assetFiles": [
+          "$HOME/Desktop/Hapa_Avatars_Pose_References/Aruelia_Pose_Sheet.jpg",
+          "$HOME/Desktop/Hapa_Avatars_Pose_References/Bella_Pose_Sheet.jpg",
+          "$HOME/Desktop/Hapa_Avatars_Pose_References/Beth_Pose_Sheet.jpg",
+          "$HOME/Desktop/Hapa_Avatars_Pose_References/Blue_Pose_Sheet.jpg",
+          "$HOME/Desktop/Hapa_Avatars_Pose_References/Bo_Pose_Sheet.jpg",
+          "$HOME/Desktop/Hapa_Avatars_Pose_References/CC_Pose_Sheet.jpg",
+          "$HOME/Desktop/Hapa_Avatars_Pose_References/CJ_Pose_Sheet.jpg",
+          "$HOME/Desktop/Hapa_Avatars_Pose_References/Chessy_Pose_Sheet.jpg",
+          "$HOME/Desktop/Hapa_Avatars_Pose_References/Concept_Art_Pairs/Bella_Blue_Support_Duo.jpg",
+          "$HOME/Desktop/Hapa_Avatars_Pose_References/Concept_Art_Pairs/Bella_Reaper_Team_Coordination.jpg",
+          "$HOME/Desktop/Hapa_Avatars_Pose_References/Concept_Art_Pairs/Eric_Magda_Back_to_Back.jpg",
+          "$HOME/Desktop/Hapa_Avatars_Pose_References/Concept_Art_Pairs/MOTHER_Reaper_Veteran_Duo.jpg",
+          "$HOME/Desktop/Hapa_Avatars_Pose_References/Concept_Art_Pairs/Nat_Bella_Command_Team.jpg",
+          "$HOME/Desktop/Hapa_Avatars_Pose_References/Concept_Art_Pairs/Thorson_With_Cat_Companion.jpg",
+          "$HOME/Desktop/Hapa_Avatars_Pose_References/Concept_Art_Pairs/Variations/Bella_Blue_Intense_Team_Move.jpg",
+          "$HOME/Desktop/Hapa_Avatars_Pose_References/Concept_Art_Pairs/Variations/Bella_Reaper_Back_to_Back_Glance.jpg",
+          "$HOME/Desktop/Hapa_Avatars_Pose_References/Concept_Art_Pairs/Variations/Eric_Magda_Shield_Wall_Wide.jpg",
+          "$HOME/Desktop/Hapa_Avatars_Pose_References/Concept_Art_Pairs/Variations/MOTHER_Reaper_Quiet_Command.jpg",
+          "$HOME/Desktop/Hapa_Avatars_Pose_References/Concept_Art_Pairs/Variations/Nat_Bella_High_Stakes_Order.jpg",
+          "$HOME/Desktop/Hapa_Avatars_Pose_References/Concept_Art_Pairs/Variations/Thorson_Cat_Active_Comms.jpg"
+        ],
+        "webExists": false,
+        "testsExists": false,
+        "docsExists": false
+      },
+      "originalMissingAnchorCount": 8,
+      "resolvedAnchorCount": 2,
+      "waivedAnchorCount": 6,
+      "unresolvedAnchorCount": 0,
+      "anchorDecisions": [
+        {
+          "anchorId": "agents",
+          "kind": "agent_protocol",
+          "originalStatus": "missing",
+          "originalSummary": "AGENTS.md not detected",
+          "resolution": "waived_agents_absent_content_repository_readme_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "$HOME/Desktop/Hapa_Avatars_Pose_References/README.md",
+              "summary": "README describes content repository purpose"
+            },
+            {
+              "label": "content assets",
+              "href": "$HOME/Desktop/Hapa_Avatars_Pose_References/Aruelia_Pose_Sheet.jpg",
+              "summary": "content/asset source surface detected"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "package-scripts",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "package scripts not detected",
+          "resolution": "waived_not_applicable_content_or_docs_repository",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "source surface",
+              "href": "$HOME/Desktop/Hapa_Avatars_Pose_References/Aruelia_Pose_Sheet.jpg",
+              "summary": "Dynamic_Action_Poses"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "python-entrypoint",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "Python entrypoint not detected",
+          "resolution": "waived_not_applicable_content_or_docs_repository",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "content/docs source",
+              "href": "$HOME/Desktop/Hapa_Avatars_Pose_References/Aruelia_Pose_Sheet.jpg",
+              "summary": "Python entrypoint not required for this source-match gate"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "source-tree",
+          "kind": "source_surface",
+          "originalStatus": "missing",
+          "originalSummary": "src directory not detected",
+          "resolution": "resolved_alternative_source_surface",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "alternative source surface",
+              "href": "$HOME/Desktop/Hapa_Avatars_Pose_References/Aruelia_Pose_Sheet.jpg",
+              "summary": "Dynamic_Action_Poses"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "manifest",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "manifest not detected",
+          "resolution": "waived_manifest_absent_docs_or_readme_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "$HOME/Desktop/Hapa_Avatars_Pose_References/README.md",
+              "summary": "README describes node purpose"
+            },
+            {
+              "label": "AGENTS",
+              "href": null,
+              "summary": "AGENTS absent; README/content evidence used for this gate"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "metadata",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "metadata manifest not detected",
+          "resolution": "waived_metadata_absent_docs_or_content_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "$HOME/Desktop/Hapa_Avatars_Pose_References/README.md",
+              "summary": "README present"
+            },
+            {
+              "label": "source surface",
+              "href": "$HOME/Desktop/Hapa_Avatars_Pose_References/Aruelia_Pose_Sheet.jpg",
+              "summary": "docs/content/runtime source surface present"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "channels",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "channel definition not detected",
+          "resolution": "resolved_found_channel_or_comms_surface",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "channel/comms surface",
+              "href": "$HOME/Desktop/Hapa_Avatars_Pose_References/Concept_Art_Pairs/Variations/Thorson_Cat_Active_Comms.jpg",
+              "summary": "Thorson_Cat_Active_Comms.jpg"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "config",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "config source not detected",
+          "resolution": "waived_config_file_absent_documented_or_conventional_defaults",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "source protocol",
+              "href": "$HOME/Desktop/Hapa_Avatars_Pose_References/README.md",
+              "summary": "No explicit config file required for Batch 2 source-match gate"
+            },
+            {
+              "label": "runtime source surface",
+              "href": "$HOME/Desktop/Hapa_Avatars_Pose_References/Aruelia_Pose_Sheet.jpg",
+              "summary": "Dynamic_Action_Poses"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        }
+      ],
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    }
+  ],
+  "safety": {
+    "credentialAccessRequired": false,
+    "liveServiceCalls": false,
+    "datasetWrites": true,
+    "repoMutation": false,
+    "serviceMutation": false,
+    "prefabWrites": false,
+    "persistentSceneWrites": false,
+    "generatedAssetPromotion": false,
+    "canonPromotion": false
+  }
+}

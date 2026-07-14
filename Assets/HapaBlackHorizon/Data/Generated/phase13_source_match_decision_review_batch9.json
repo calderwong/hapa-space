@@ -1,0 +1,1382 @@
+{
+  "schemaVersion": "0.1.0",
+  "generatedAt": "2026-06-05T00:14:49.620Z",
+  "taskId": "phase13-source-match-decision-review-batch9",
+  "phase": "Phase 13 / Source Behavior Equivalence",
+  "truthStatus": "source_match_candidate_review_no_promotion",
+  "source": {
+    "comparisonPath": "hapa-fleet-compiler/phase13_source_behavior_comparison_batch9.json",
+    "comparisonContractHash": "52f110e618bb388e6ce203777340226b680dff8f29de7b329f27e1c243985b85",
+    "capturePath": "hapa-fleet-compiler/phase13_source_behavior_capture_review_batch9.json",
+    "captureHash": "a455fcc1d6fc586fb959f200c58957d9a8ba062b878e9fc4e4237b98aec10c0f"
+  },
+  "summary": {
+    "nodeCount": 5,
+    "roomDecisionCount": 20,
+    "candidateSourceMatchRoomCount": 20,
+    "sourceMatchGapRoomCount": 0,
+    "candidateSourceMatchNodeCount": 5,
+    "partialAnchorNodeCount": 5,
+    "missingSourceAnchorCount": 36,
+    "sourceBehaviorEquivalenceVerifiedCount": 0,
+    "physicalPhoneAcceptedCount": 0,
+    "unityBrowserPilotAcceptedCount": 0,
+    "fullParityClaims": 0,
+    "canonPromotedCount": 0,
+    "generatedAssetPromotedCount": 0,
+    "nodeDecisionCounts": {
+      "candidate_source_match_node_partial_anchors_pending_equivalence_gate": 5
+    },
+    "roomDecisionCounts": {
+      "candidate_source_match_partial_anchors_pending_equivalence_gate": 20
+    },
+    "decisionHash": "dbbef443d618780a88c9d5b6df74be3180b49affb1c3aa1edc6f378f50465c80"
+  },
+  "nodes": [
+    {
+      "nodeId": "hapa-sprite-development",
+      "displayName": "Hapa_Sprite_Development",
+      "sourcePath": "$HOME/Desktop/Hapa_Sprite_Development",
+      "parityTier": "browser_walkable_pilot",
+      "shipClass": "Command App Cruiser",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "behaviorHypothesis": {
+        "nodeRole": "Discovered local Hapa directory",
+        "nodeMeaning": "Detected by Quest Keeper directory scan; verify README/source before treating as canonical.",
+        "packageName": null,
+        "packageScripts": [],
+        "shipClass": "Command App Cruiser",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v12.json",
+        "proofTaskId": "phase13-runtime-browser-source-proof-runs-v12",
+        "generatedAt": "2026-06-03T23:58:04.527Z",
+        "command": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git', 'dist', 'build'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY",
+        "cwd": "$HOME/Desktop/Hapa_Sprite_Development",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 44,
+        "stdoutTail": "OK\n",
+        "stderrTail": "",
+        "outputHash": "3443bb5b383ae23fa47b952f83bf263a199d274cde859b4402cd5d2f0f737bac",
+        "proofState": "source_command_observed_not_equivalent"
+      },
+      "sourceAnchorCoverage": {
+        "total": 10,
+        "verifiedOrObserved": 2,
+        "missing": 8,
+        "statusCounts": {
+          "verified": 2,
+          "missing": 8
+        }
+      },
+      "captureEvidence": {
+        "url": "http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-sprite-development&v=phase13-batch9-capture-json-string",
+        "screenshotFileName": "hapa-sprite-development.png",
+        "screenshotHash": "9130c27429de1b9f861dfa7f8e140811144f888826173bdab63439738ee0a5c8",
+        "captureChecks": {
+          "selectedNodeMatches": true,
+          "allNodeSelectedMatches": true,
+          "interiorMode": true,
+          "interiorWalkable": true,
+          "workboardReady": true,
+          "workboardNodePresent": true,
+          "workboardPanelVisible": true,
+          "telemetryDatasetPresent": true,
+          "browserCanvasPresent": true,
+          "screenshotCaptured": true,
+          "fullParityUnclaimed": true,
+          "browserPilotTier": true,
+          "routeMatches": true
+        },
+        "roomRowsCaptured": 4
+      },
+      "roomDecisions": [
+        {
+          "nodeId": "hapa-sprite-development",
+          "roomIndex": 0,
+          "roomName": "Operator Bridge",
+          "panel": "Operator Bridge Command And Control Panel",
+          "socket": "operator-bridge-hapa-sprite-development-card-socket",
+          "duty": "route workflow: Operator Bridge",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / route workflow: Operator Bridge",
+          "comparisonStates": {
+            "sourceCommandProofState": "passed_command_available_for_comparison",
+            "generatedRoomProofState": "requirements_ready_not_verified",
+            "commandProofState": "source_command_observed_not_equivalent",
+            "previousComparisonState": "comparison_ready_needs_capture_and_review",
+            "captureReviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review"
+          },
+          "evidenceChecks": {
+            "sourceTargetMatches": true,
+            "generatedContractMatches": true,
+            "commandProofPassed": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "captureDecisionMatches": true,
+            "hasPartialSourceAnchors": true,
+            "hasMissingSourceAnchors": true,
+            "sourceAnchorCoverage": {
+              "total": 10,
+              "verifiedOrObserved": 2,
+              "missing": 8,
+              "statusCounts": {
+                "verified": 2,
+                "missing": 8
+              }
+            },
+            "screenshotFileName": "hapa-sprite-development.png",
+            "screenshotHash": "9130c27429de1b9f861dfa7f8e140811144f888826173bdab63439738ee0a5c8"
+          },
+          "matchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+          "sourceMatchCandidate": true,
+          "sourceBehaviorEquivalenceVerified": false,
+          "physicalPhoneAccepted": false,
+          "unityBrowserPilotAccepted": false,
+          "fullParityVerified": false,
+          "gaps": [],
+          "rationale": "Generated room contract, live browser capture, workboard panel, telemetry/parity state, command proof, and source target label line up. This is a candidate source match only; missing source anchors and equivalence gates still prevent promotion."
+        },
+        {
+          "nodeId": "hapa-sprite-development",
+          "roomIndex": 1,
+          "roomName": "Workspace",
+          "panel": "Workspace Command And Control Panel",
+          "socket": "workspace-hapa-sprite-development-card-socket",
+          "duty": "route workflow: Workspace",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / route workflow: Workspace",
+          "comparisonStates": {
+            "sourceCommandProofState": "passed_command_available_for_comparison",
+            "generatedRoomProofState": "requirements_ready_not_verified",
+            "commandProofState": "source_command_observed_not_equivalent",
+            "previousComparisonState": "comparison_ready_needs_capture_and_review",
+            "captureReviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review"
+          },
+          "evidenceChecks": {
+            "sourceTargetMatches": true,
+            "generatedContractMatches": true,
+            "commandProofPassed": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "captureDecisionMatches": true,
+            "hasPartialSourceAnchors": true,
+            "hasMissingSourceAnchors": true,
+            "sourceAnchorCoverage": {
+              "total": 10,
+              "verifiedOrObserved": 2,
+              "missing": 8,
+              "statusCounts": {
+                "verified": 2,
+                "missing": 8
+              }
+            },
+            "screenshotFileName": "hapa-sprite-development.png",
+            "screenshotHash": "9130c27429de1b9f861dfa7f8e140811144f888826173bdab63439738ee0a5c8"
+          },
+          "matchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+          "sourceMatchCandidate": true,
+          "sourceBehaviorEquivalenceVerified": false,
+          "physicalPhoneAccepted": false,
+          "unityBrowserPilotAccepted": false,
+          "fullParityVerified": false,
+          "gaps": [],
+          "rationale": "Generated room contract, live browser capture, workboard panel, telemetry/parity state, command proof, and source target label line up. This is a candidate source match only; missing source anchors and equivalence gates still prevent promotion."
+        },
+        {
+          "nodeId": "hapa-sprite-development",
+          "roomIndex": 2,
+          "roomName": "Panel Bay",
+          "panel": "Panel Bay Command And Control Panel",
+          "socket": "panel-bay-hapa-sprite-development-card-socket",
+          "duty": "route workflow: Panel Bay",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / route workflow: Panel Bay",
+          "comparisonStates": {
+            "sourceCommandProofState": "passed_command_available_for_comparison",
+            "generatedRoomProofState": "requirements_ready_not_verified",
+            "commandProofState": "source_command_observed_not_equivalent",
+            "previousComparisonState": "comparison_ready_needs_capture_and_review",
+            "captureReviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review"
+          },
+          "evidenceChecks": {
+            "sourceTargetMatches": true,
+            "generatedContractMatches": true,
+            "commandProofPassed": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "captureDecisionMatches": true,
+            "hasPartialSourceAnchors": true,
+            "hasMissingSourceAnchors": true,
+            "sourceAnchorCoverage": {
+              "total": 10,
+              "verifiedOrObserved": 2,
+              "missing": 8,
+              "statusCounts": {
+                "verified": 2,
+                "missing": 8
+              }
+            },
+            "screenshotFileName": "hapa-sprite-development.png",
+            "screenshotHash": "9130c27429de1b9f861dfa7f8e140811144f888826173bdab63439738ee0a5c8"
+          },
+          "matchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+          "sourceMatchCandidate": true,
+          "sourceBehaviorEquivalenceVerified": false,
+          "physicalPhoneAccepted": false,
+          "unityBrowserPilotAccepted": false,
+          "fullParityVerified": false,
+          "gaps": [],
+          "rationale": "Generated room contract, live browser capture, workboard panel, telemetry/parity state, command proof, and source target label line up. This is a candidate source match only; missing source anchors and equivalence gates still prevent promotion."
+        },
+        {
+          "nodeId": "hapa-sprite-development",
+          "roomIndex": 3,
+          "roomName": "Comms",
+          "panel": "Comms Command And Control Panel",
+          "socket": "comms-hapa-sprite-development-card-socket",
+          "duty": "route workflow: Comms",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / route workflow: Comms",
+          "comparisonStates": {
+            "sourceCommandProofState": "passed_command_available_for_comparison",
+            "generatedRoomProofState": "requirements_ready_not_verified",
+            "commandProofState": "source_command_observed_not_equivalent",
+            "previousComparisonState": "comparison_ready_needs_capture_and_review",
+            "captureReviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review"
+          },
+          "evidenceChecks": {
+            "sourceTargetMatches": true,
+            "generatedContractMatches": true,
+            "commandProofPassed": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "captureDecisionMatches": true,
+            "hasPartialSourceAnchors": true,
+            "hasMissingSourceAnchors": true,
+            "sourceAnchorCoverage": {
+              "total": 10,
+              "verifiedOrObserved": 2,
+              "missing": 8,
+              "statusCounts": {
+                "verified": 2,
+                "missing": 8
+              }
+            },
+            "screenshotFileName": "hapa-sprite-development.png",
+            "screenshotHash": "9130c27429de1b9f861dfa7f8e140811144f888826173bdab63439738ee0a5c8"
+          },
+          "matchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+          "sourceMatchCandidate": true,
+          "sourceBehaviorEquivalenceVerified": false,
+          "physicalPhoneAccepted": false,
+          "unityBrowserPilotAccepted": false,
+          "fullParityVerified": false,
+          "gaps": [],
+          "rationale": "Generated room contract, live browser capture, workboard panel, telemetry/parity state, command proof, and source target label line up. This is a candidate source match only; missing source anchors and equivalence gates still prevent promotion."
+        }
+      ],
+      "nodeDecision": "candidate_source_match_node_partial_anchors_pending_equivalence_gate",
+      "sourceMatchCandidateRoomCount": 4,
+      "sourceMatchGapRoomCount": 0,
+      "sourceAnchorGapCount": 8,
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    },
+    {
+      "nodeId": "hapa-ac",
+      "displayName": "hapa-ac",
+      "sourcePath": "$HOME/Desktop/hapa-ac",
+      "parityTier": "browser_walkable_pilot",
+      "shipClass": "Utility Scout",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "behaviorHypothesis": {
+        "nodeRole": "Discovered local Hapa directory",
+        "nodeMeaning": "Detected by Quest Keeper directory scan; verify README/source before treating as canonical.",
+        "packageName": null,
+        "packageScripts": [
+          "start",
+          "health",
+          "smoke"
+        ],
+        "shipClass": "Utility Scout",
+        "runtimeBacked": false,
+        "buildableCard": false,
+        "walkableInterior": false
+      },
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v13.json",
+        "proofTaskId": "phase13-runtime-browser-source-proof-runs-v13",
+        "generatedAt": "2026-06-04T04:38:00.914Z",
+        "command": "npm --silent run smoke",
+        "cwd": "$HOME/Desktop/hapa-ac",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 125,
+        "stdoutTail": "hapa-ac smoke ok\n",
+        "stderrTail": "",
+        "outputHash": "3464e897184b7da27939edc2d3d0796b478d70e1a05af673d9c546ac22a1db64",
+        "proofState": "source_command_observed_not_equivalent"
+      },
+      "sourceAnchorCoverage": {
+        "total": 10,
+        "verifiedOrObserved": 6,
+        "missing": 4,
+        "statusCounts": {
+          "verified": 5,
+          "observed_source": 1,
+          "missing": 4
+        }
+      },
+      "captureEvidence": {
+        "url": "http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-ac&v=phase13-batch9-capture-json-string",
+        "screenshotFileName": "hapa-ac.png",
+        "screenshotHash": "47ef22fa65e2938ceed946e3e4f6dc59450d13ef7f1d73532cfbcc9e8859c4ab",
+        "captureChecks": {
+          "selectedNodeMatches": true,
+          "allNodeSelectedMatches": true,
+          "interiorMode": true,
+          "interiorWalkable": true,
+          "workboardReady": true,
+          "workboardNodePresent": true,
+          "workboardPanelVisible": true,
+          "telemetryDatasetPresent": true,
+          "browserCanvasPresent": true,
+          "screenshotCaptured": true,
+          "fullParityUnclaimed": true,
+          "browserPilotTier": true,
+          "routeMatches": true
+        },
+        "roomRowsCaptured": 4
+      },
+      "roomDecisions": [
+        {
+          "nodeId": "hapa-ac",
+          "roomIndex": 0,
+          "roomName": "Bridge",
+          "panel": "Bridge Source Scout Panel",
+          "socket": "bridge-hapa-ac-card-socket",
+          "duty": "survey node: Bridge",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / survey node: Bridge",
+          "comparisonStates": {
+            "sourceCommandProofState": "passed_command_available_for_comparison",
+            "generatedRoomProofState": "requirements_ready_not_verified",
+            "commandProofState": "source_command_observed_not_equivalent",
+            "previousComparisonState": "comparison_ready_needs_capture_and_review",
+            "captureReviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review"
+          },
+          "evidenceChecks": {
+            "sourceTargetMatches": true,
+            "generatedContractMatches": true,
+            "commandProofPassed": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "captureDecisionMatches": true,
+            "hasPartialSourceAnchors": true,
+            "hasMissingSourceAnchors": true,
+            "sourceAnchorCoverage": {
+              "total": 10,
+              "verifiedOrObserved": 6,
+              "missing": 4,
+              "statusCounts": {
+                "verified": 5,
+                "observed_source": 1,
+                "missing": 4
+              }
+            },
+            "screenshotFileName": "hapa-ac.png",
+            "screenshotHash": "47ef22fa65e2938ceed946e3e4f6dc59450d13ef7f1d73532cfbcc9e8859c4ab"
+          },
+          "matchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+          "sourceMatchCandidate": true,
+          "sourceBehaviorEquivalenceVerified": false,
+          "physicalPhoneAccepted": false,
+          "unityBrowserPilotAccepted": false,
+          "fullParityVerified": false,
+          "gaps": [],
+          "rationale": "Generated room contract, live browser capture, workboard panel, telemetry/parity state, command proof, and source target label line up. This is a candidate source match only; missing source anchors and equivalence gates still prevent promotion."
+        },
+        {
+          "nodeId": "hapa-ac",
+          "roomIndex": 1,
+          "roomName": "Utility Bay",
+          "panel": "Utility Bay Source Scout Panel",
+          "socket": "utility-bay-hapa-ac-card-socket",
+          "duty": "survey node: Utility Bay",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / survey node: Utility Bay",
+          "comparisonStates": {
+            "sourceCommandProofState": "passed_command_available_for_comparison",
+            "generatedRoomProofState": "requirements_ready_not_verified",
+            "commandProofState": "source_command_observed_not_equivalent",
+            "previousComparisonState": "comparison_ready_needs_capture_and_review",
+            "captureReviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review"
+          },
+          "evidenceChecks": {
+            "sourceTargetMatches": true,
+            "generatedContractMatches": true,
+            "commandProofPassed": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "captureDecisionMatches": true,
+            "hasPartialSourceAnchors": true,
+            "hasMissingSourceAnchors": true,
+            "sourceAnchorCoverage": {
+              "total": 10,
+              "verifiedOrObserved": 6,
+              "missing": 4,
+              "statusCounts": {
+                "verified": 5,
+                "observed_source": 1,
+                "missing": 4
+              }
+            },
+            "screenshotFileName": "hapa-ac.png",
+            "screenshotHash": "47ef22fa65e2938ceed946e3e4f6dc59450d13ef7f1d73532cfbcc9e8859c4ab"
+          },
+          "matchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+          "sourceMatchCandidate": true,
+          "sourceBehaviorEquivalenceVerified": false,
+          "physicalPhoneAccepted": false,
+          "unityBrowserPilotAccepted": false,
+          "fullParityVerified": false,
+          "gaps": [],
+          "rationale": "Generated room contract, live browser capture, workboard panel, telemetry/parity state, command proof, and source target label line up. This is a candidate source match only; missing source anchors and equivalence gates still prevent promotion."
+        },
+        {
+          "nodeId": "hapa-ac",
+          "roomIndex": 2,
+          "roomName": "Cargo Rack",
+          "panel": "Cargo Rack Source Scout Panel",
+          "socket": "cargo-rack-hapa-ac-card-socket",
+          "duty": "survey node: Cargo Rack",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / survey node: Cargo Rack",
+          "comparisonStates": {
+            "sourceCommandProofState": "passed_command_available_for_comparison",
+            "generatedRoomProofState": "requirements_ready_not_verified",
+            "commandProofState": "source_command_observed_not_equivalent",
+            "previousComparisonState": "comparison_ready_needs_capture_and_review",
+            "captureReviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review"
+          },
+          "evidenceChecks": {
+            "sourceTargetMatches": true,
+            "generatedContractMatches": true,
+            "commandProofPassed": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "captureDecisionMatches": true,
+            "hasPartialSourceAnchors": true,
+            "hasMissingSourceAnchors": true,
+            "sourceAnchorCoverage": {
+              "total": 10,
+              "verifiedOrObserved": 6,
+              "missing": 4,
+              "statusCounts": {
+                "verified": 5,
+                "observed_source": 1,
+                "missing": 4
+              }
+            },
+            "screenshotFileName": "hapa-ac.png",
+            "screenshotHash": "47ef22fa65e2938ceed946e3e4f6dc59450d13ef7f1d73532cfbcc9e8859c4ab"
+          },
+          "matchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+          "sourceMatchCandidate": true,
+          "sourceBehaviorEquivalenceVerified": false,
+          "physicalPhoneAccepted": false,
+          "unityBrowserPilotAccepted": false,
+          "fullParityVerified": false,
+          "gaps": [],
+          "rationale": "Generated room contract, live browser capture, workboard panel, telemetry/parity state, command proof, and source target label line up. This is a candidate source match only; missing source anchors and equivalence gates still prevent promotion."
+        },
+        {
+          "nodeId": "hapa-ac",
+          "roomIndex": 3,
+          "roomName": "Review Console",
+          "panel": "Review Console Source Scout Panel",
+          "socket": "review-console-hapa-ac-card-socket",
+          "duty": "survey node: Review Console",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / survey node: Review Console",
+          "comparisonStates": {
+            "sourceCommandProofState": "passed_command_available_for_comparison",
+            "generatedRoomProofState": "requirements_ready_not_verified",
+            "commandProofState": "source_command_observed_not_equivalent",
+            "previousComparisonState": "comparison_ready_needs_capture_and_review",
+            "captureReviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review"
+          },
+          "evidenceChecks": {
+            "sourceTargetMatches": true,
+            "generatedContractMatches": true,
+            "commandProofPassed": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "captureDecisionMatches": true,
+            "hasPartialSourceAnchors": true,
+            "hasMissingSourceAnchors": true,
+            "sourceAnchorCoverage": {
+              "total": 10,
+              "verifiedOrObserved": 6,
+              "missing": 4,
+              "statusCounts": {
+                "verified": 5,
+                "observed_source": 1,
+                "missing": 4
+              }
+            },
+            "screenshotFileName": "hapa-ac.png",
+            "screenshotHash": "47ef22fa65e2938ceed946e3e4f6dc59450d13ef7f1d73532cfbcc9e8859c4ab"
+          },
+          "matchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+          "sourceMatchCandidate": true,
+          "sourceBehaviorEquivalenceVerified": false,
+          "physicalPhoneAccepted": false,
+          "unityBrowserPilotAccepted": false,
+          "fullParityVerified": false,
+          "gaps": [],
+          "rationale": "Generated room contract, live browser capture, workboard panel, telemetry/parity state, command proof, and source target label line up. This is a candidate source match only; missing source anchors and equivalence gates still prevent promotion."
+        }
+      ],
+      "nodeDecision": "candidate_source_match_node_partial_anchors_pending_equivalence_gate",
+      "sourceMatchCandidateRoomCount": 4,
+      "sourceMatchGapRoomCount": 0,
+      "sourceAnchorGapCount": 4,
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    },
+    {
+      "nodeId": "hapa-artifacts",
+      "displayName": "hapa-artifacts",
+      "sourcePath": "$HOME/Desktop/hapa-artifacts",
+      "parityTier": "browser_walkable_pilot",
+      "shipClass": "Utility Scout",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "behaviorHypothesis": {
+        "nodeRole": "Discovered local Hapa directory",
+        "nodeMeaning": "Detected by Quest Keeper directory scan; verify README/source before treating as canonical.",
+        "packageName": null,
+        "packageScripts": [],
+        "shipClass": "Utility Scout",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v12.json",
+        "proofTaskId": "phase13-runtime-browser-source-proof-runs-v12",
+        "generatedAt": "2026-06-03T23:58:04.527Z",
+        "command": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY",
+        "cwd": "$HOME/Desktop/hapa-artifacts",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 50,
+        "stdoutTail": "OK\n",
+        "stderrTail": "",
+        "outputHash": "3443bb5b383ae23fa47b952f83bf263a199d274cde859b4402cd5d2f0f737bac",
+        "proofState": "source_command_observed_not_equivalent"
+      },
+      "sourceAnchorCoverage": {
+        "total": 10,
+        "verifiedOrObserved": 1,
+        "missing": 9,
+        "statusCounts": {
+          "verified": 1,
+          "missing": 9
+        }
+      },
+      "captureEvidence": {
+        "url": "http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-artifacts&v=phase13-batch9-capture-json-string",
+        "screenshotFileName": "hapa-artifacts.png",
+        "screenshotHash": "44bc6adfbbd8323197b059014285ee8ebdf170088c21c58ba422c90f575d28a8",
+        "captureChecks": {
+          "selectedNodeMatches": true,
+          "allNodeSelectedMatches": true,
+          "interiorMode": true,
+          "interiorWalkable": true,
+          "workboardReady": true,
+          "workboardNodePresent": true,
+          "workboardPanelVisible": true,
+          "telemetryDatasetPresent": true,
+          "browserCanvasPresent": true,
+          "screenshotCaptured": true,
+          "fullParityUnclaimed": true,
+          "browserPilotTier": true,
+          "routeMatches": true
+        },
+        "roomRowsCaptured": 4
+      },
+      "roomDecisions": [
+        {
+          "nodeId": "hapa-artifacts",
+          "roomIndex": 0,
+          "roomName": "Bridge",
+          "panel": "Bridge Source Scout Panel",
+          "socket": "bridge-hapa-artifacts-card-socket",
+          "duty": "survey node: Bridge",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / survey node: Bridge",
+          "comparisonStates": {
+            "sourceCommandProofState": "passed_command_available_for_comparison",
+            "generatedRoomProofState": "requirements_ready_not_verified",
+            "commandProofState": "source_command_observed_not_equivalent",
+            "previousComparisonState": "comparison_ready_needs_capture_and_review",
+            "captureReviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review"
+          },
+          "evidenceChecks": {
+            "sourceTargetMatches": true,
+            "generatedContractMatches": true,
+            "commandProofPassed": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "captureDecisionMatches": true,
+            "hasPartialSourceAnchors": true,
+            "hasMissingSourceAnchors": true,
+            "sourceAnchorCoverage": {
+              "total": 10,
+              "verifiedOrObserved": 1,
+              "missing": 9,
+              "statusCounts": {
+                "verified": 1,
+                "missing": 9
+              }
+            },
+            "screenshotFileName": "hapa-artifacts.png",
+            "screenshotHash": "44bc6adfbbd8323197b059014285ee8ebdf170088c21c58ba422c90f575d28a8"
+          },
+          "matchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+          "sourceMatchCandidate": true,
+          "sourceBehaviorEquivalenceVerified": false,
+          "physicalPhoneAccepted": false,
+          "unityBrowserPilotAccepted": false,
+          "fullParityVerified": false,
+          "gaps": [],
+          "rationale": "Generated room contract, live browser capture, workboard panel, telemetry/parity state, command proof, and source target label line up. This is a candidate source match only; missing source anchors and equivalence gates still prevent promotion."
+        },
+        {
+          "nodeId": "hapa-artifacts",
+          "roomIndex": 1,
+          "roomName": "Utility Bay",
+          "panel": "Utility Bay Source Scout Panel",
+          "socket": "utility-bay-hapa-artifacts-card-socket",
+          "duty": "survey node: Utility Bay",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / survey node: Utility Bay",
+          "comparisonStates": {
+            "sourceCommandProofState": "passed_command_available_for_comparison",
+            "generatedRoomProofState": "requirements_ready_not_verified",
+            "commandProofState": "source_command_observed_not_equivalent",
+            "previousComparisonState": "comparison_ready_needs_capture_and_review",
+            "captureReviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review"
+          },
+          "evidenceChecks": {
+            "sourceTargetMatches": true,
+            "generatedContractMatches": true,
+            "commandProofPassed": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "captureDecisionMatches": true,
+            "hasPartialSourceAnchors": true,
+            "hasMissingSourceAnchors": true,
+            "sourceAnchorCoverage": {
+              "total": 10,
+              "verifiedOrObserved": 1,
+              "missing": 9,
+              "statusCounts": {
+                "verified": 1,
+                "missing": 9
+              }
+            },
+            "screenshotFileName": "hapa-artifacts.png",
+            "screenshotHash": "44bc6adfbbd8323197b059014285ee8ebdf170088c21c58ba422c90f575d28a8"
+          },
+          "matchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+          "sourceMatchCandidate": true,
+          "sourceBehaviorEquivalenceVerified": false,
+          "physicalPhoneAccepted": false,
+          "unityBrowserPilotAccepted": false,
+          "fullParityVerified": false,
+          "gaps": [],
+          "rationale": "Generated room contract, live browser capture, workboard panel, telemetry/parity state, command proof, and source target label line up. This is a candidate source match only; missing source anchors and equivalence gates still prevent promotion."
+        },
+        {
+          "nodeId": "hapa-artifacts",
+          "roomIndex": 2,
+          "roomName": "Cargo Rack",
+          "panel": "Cargo Rack Source Scout Panel",
+          "socket": "cargo-rack-hapa-artifacts-card-socket",
+          "duty": "survey node: Cargo Rack",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / survey node: Cargo Rack",
+          "comparisonStates": {
+            "sourceCommandProofState": "passed_command_available_for_comparison",
+            "generatedRoomProofState": "requirements_ready_not_verified",
+            "commandProofState": "source_command_observed_not_equivalent",
+            "previousComparisonState": "comparison_ready_needs_capture_and_review",
+            "captureReviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review"
+          },
+          "evidenceChecks": {
+            "sourceTargetMatches": true,
+            "generatedContractMatches": true,
+            "commandProofPassed": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "captureDecisionMatches": true,
+            "hasPartialSourceAnchors": true,
+            "hasMissingSourceAnchors": true,
+            "sourceAnchorCoverage": {
+              "total": 10,
+              "verifiedOrObserved": 1,
+              "missing": 9,
+              "statusCounts": {
+                "verified": 1,
+                "missing": 9
+              }
+            },
+            "screenshotFileName": "hapa-artifacts.png",
+            "screenshotHash": "44bc6adfbbd8323197b059014285ee8ebdf170088c21c58ba422c90f575d28a8"
+          },
+          "matchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+          "sourceMatchCandidate": true,
+          "sourceBehaviorEquivalenceVerified": false,
+          "physicalPhoneAccepted": false,
+          "unityBrowserPilotAccepted": false,
+          "fullParityVerified": false,
+          "gaps": [],
+          "rationale": "Generated room contract, live browser capture, workboard panel, telemetry/parity state, command proof, and source target label line up. This is a candidate source match only; missing source anchors and equivalence gates still prevent promotion."
+        },
+        {
+          "nodeId": "hapa-artifacts",
+          "roomIndex": 3,
+          "roomName": "Review Console",
+          "panel": "Review Console Source Scout Panel",
+          "socket": "review-console-hapa-artifacts-card-socket",
+          "duty": "survey node: Review Console",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / survey node: Review Console",
+          "comparisonStates": {
+            "sourceCommandProofState": "passed_command_available_for_comparison",
+            "generatedRoomProofState": "requirements_ready_not_verified",
+            "commandProofState": "source_command_observed_not_equivalent",
+            "previousComparisonState": "comparison_ready_needs_capture_and_review",
+            "captureReviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review"
+          },
+          "evidenceChecks": {
+            "sourceTargetMatches": true,
+            "generatedContractMatches": true,
+            "commandProofPassed": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "captureDecisionMatches": true,
+            "hasPartialSourceAnchors": true,
+            "hasMissingSourceAnchors": true,
+            "sourceAnchorCoverage": {
+              "total": 10,
+              "verifiedOrObserved": 1,
+              "missing": 9,
+              "statusCounts": {
+                "verified": 1,
+                "missing": 9
+              }
+            },
+            "screenshotFileName": "hapa-artifacts.png",
+            "screenshotHash": "44bc6adfbbd8323197b059014285ee8ebdf170088c21c58ba422c90f575d28a8"
+          },
+          "matchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+          "sourceMatchCandidate": true,
+          "sourceBehaviorEquivalenceVerified": false,
+          "physicalPhoneAccepted": false,
+          "unityBrowserPilotAccepted": false,
+          "fullParityVerified": false,
+          "gaps": [],
+          "rationale": "Generated room contract, live browser capture, workboard panel, telemetry/parity state, command proof, and source target label line up. This is a candidate source match only; missing source anchors and equivalence gates still prevent promotion."
+        }
+      ],
+      "nodeDecision": "candidate_source_match_node_partial_anchors_pending_equivalence_gate",
+      "sourceMatchCandidateRoomCount": 4,
+      "sourceMatchGapRoomCount": 0,
+      "sourceAnchorGapCount": 9,
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    },
+    {
+      "nodeId": "hapa-cu",
+      "displayName": "hapa-cu",
+      "sourcePath": "$HOME/Desktop/hapa-cu",
+      "parityTier": "browser_walkable_pilot",
+      "shipClass": "Utility Scout",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "behaviorHypothesis": {
+        "nodeRole": "Discovered local Hapa directory",
+        "nodeMeaning": "Detected by Quest Keeper directory scan; verify README/source before treating as canonical.",
+        "packageName": null,
+        "packageScripts": [],
+        "shipClass": "Utility Scout",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v12.json",
+        "proofTaskId": "phase13-runtime-browser-source-proof-runs-v12",
+        "generatedAt": "2026-06-03T23:58:04.527Z",
+        "command": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY",
+        "cwd": "$HOME/Desktop/hapa-cu",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 42,
+        "stdoutTail": "OK\n",
+        "stderrTail": "",
+        "outputHash": "3443bb5b383ae23fa47b952f83bf263a199d274cde859b4402cd5d2f0f737bac",
+        "proofState": "source_command_observed_not_equivalent"
+      },
+      "sourceAnchorCoverage": {
+        "total": 10,
+        "verifiedOrObserved": 3,
+        "missing": 7,
+        "statusCounts": {
+          "verified": 1,
+          "missing": 7,
+          "observed_source": 2
+        }
+      },
+      "captureEvidence": {
+        "url": "http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-cu&v=phase13-batch9-capture-json-string",
+        "screenshotFileName": "hapa-cu.png",
+        "screenshotHash": "43cea5fc4399b9bb441af6eac03b2be3912d68387f1cb2c7ebf3c59c1540af8e",
+        "captureChecks": {
+          "selectedNodeMatches": true,
+          "allNodeSelectedMatches": true,
+          "interiorMode": true,
+          "interiorWalkable": true,
+          "workboardReady": true,
+          "workboardNodePresent": true,
+          "workboardPanelVisible": true,
+          "telemetryDatasetPresent": true,
+          "browserCanvasPresent": true,
+          "screenshotCaptured": true,
+          "fullParityUnclaimed": true,
+          "browserPilotTier": true,
+          "routeMatches": true
+        },
+        "roomRowsCaptured": 4
+      },
+      "roomDecisions": [
+        {
+          "nodeId": "hapa-cu",
+          "roomIndex": 0,
+          "roomName": "Bridge",
+          "panel": "Bridge Source Scout Panel",
+          "socket": "bridge-hapa-cu-card-socket",
+          "duty": "survey node: Bridge",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / survey node: Bridge",
+          "comparisonStates": {
+            "sourceCommandProofState": "passed_command_available_for_comparison",
+            "generatedRoomProofState": "requirements_ready_not_verified",
+            "commandProofState": "source_command_observed_not_equivalent",
+            "previousComparisonState": "comparison_ready_needs_capture_and_review",
+            "captureReviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review"
+          },
+          "evidenceChecks": {
+            "sourceTargetMatches": true,
+            "generatedContractMatches": true,
+            "commandProofPassed": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "captureDecisionMatches": true,
+            "hasPartialSourceAnchors": true,
+            "hasMissingSourceAnchors": true,
+            "sourceAnchorCoverage": {
+              "total": 10,
+              "verifiedOrObserved": 3,
+              "missing": 7,
+              "statusCounts": {
+                "verified": 1,
+                "missing": 7,
+                "observed_source": 2
+              }
+            },
+            "screenshotFileName": "hapa-cu.png",
+            "screenshotHash": "43cea5fc4399b9bb441af6eac03b2be3912d68387f1cb2c7ebf3c59c1540af8e"
+          },
+          "matchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+          "sourceMatchCandidate": true,
+          "sourceBehaviorEquivalenceVerified": false,
+          "physicalPhoneAccepted": false,
+          "unityBrowserPilotAccepted": false,
+          "fullParityVerified": false,
+          "gaps": [],
+          "rationale": "Generated room contract, live browser capture, workboard panel, telemetry/parity state, command proof, and source target label line up. This is a candidate source match only; missing source anchors and equivalence gates still prevent promotion."
+        },
+        {
+          "nodeId": "hapa-cu",
+          "roomIndex": 1,
+          "roomName": "Utility Bay",
+          "panel": "Utility Bay Source Scout Panel",
+          "socket": "utility-bay-hapa-cu-card-socket",
+          "duty": "survey node: Utility Bay",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / survey node: Utility Bay",
+          "comparisonStates": {
+            "sourceCommandProofState": "passed_command_available_for_comparison",
+            "generatedRoomProofState": "requirements_ready_not_verified",
+            "commandProofState": "source_command_observed_not_equivalent",
+            "previousComparisonState": "comparison_ready_needs_capture_and_review",
+            "captureReviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review"
+          },
+          "evidenceChecks": {
+            "sourceTargetMatches": true,
+            "generatedContractMatches": true,
+            "commandProofPassed": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "captureDecisionMatches": true,
+            "hasPartialSourceAnchors": true,
+            "hasMissingSourceAnchors": true,
+            "sourceAnchorCoverage": {
+              "total": 10,
+              "verifiedOrObserved": 3,
+              "missing": 7,
+              "statusCounts": {
+                "verified": 1,
+                "missing": 7,
+                "observed_source": 2
+              }
+            },
+            "screenshotFileName": "hapa-cu.png",
+            "screenshotHash": "43cea5fc4399b9bb441af6eac03b2be3912d68387f1cb2c7ebf3c59c1540af8e"
+          },
+          "matchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+          "sourceMatchCandidate": true,
+          "sourceBehaviorEquivalenceVerified": false,
+          "physicalPhoneAccepted": false,
+          "unityBrowserPilotAccepted": false,
+          "fullParityVerified": false,
+          "gaps": [],
+          "rationale": "Generated room contract, live browser capture, workboard panel, telemetry/parity state, command proof, and source target label line up. This is a candidate source match only; missing source anchors and equivalence gates still prevent promotion."
+        },
+        {
+          "nodeId": "hapa-cu",
+          "roomIndex": 2,
+          "roomName": "Cargo Rack",
+          "panel": "Cargo Rack Source Scout Panel",
+          "socket": "cargo-rack-hapa-cu-card-socket",
+          "duty": "survey node: Cargo Rack",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / survey node: Cargo Rack",
+          "comparisonStates": {
+            "sourceCommandProofState": "passed_command_available_for_comparison",
+            "generatedRoomProofState": "requirements_ready_not_verified",
+            "commandProofState": "source_command_observed_not_equivalent",
+            "previousComparisonState": "comparison_ready_needs_capture_and_review",
+            "captureReviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review"
+          },
+          "evidenceChecks": {
+            "sourceTargetMatches": true,
+            "generatedContractMatches": true,
+            "commandProofPassed": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "captureDecisionMatches": true,
+            "hasPartialSourceAnchors": true,
+            "hasMissingSourceAnchors": true,
+            "sourceAnchorCoverage": {
+              "total": 10,
+              "verifiedOrObserved": 3,
+              "missing": 7,
+              "statusCounts": {
+                "verified": 1,
+                "missing": 7,
+                "observed_source": 2
+              }
+            },
+            "screenshotFileName": "hapa-cu.png",
+            "screenshotHash": "43cea5fc4399b9bb441af6eac03b2be3912d68387f1cb2c7ebf3c59c1540af8e"
+          },
+          "matchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+          "sourceMatchCandidate": true,
+          "sourceBehaviorEquivalenceVerified": false,
+          "physicalPhoneAccepted": false,
+          "unityBrowserPilotAccepted": false,
+          "fullParityVerified": false,
+          "gaps": [],
+          "rationale": "Generated room contract, live browser capture, workboard panel, telemetry/parity state, command proof, and source target label line up. This is a candidate source match only; missing source anchors and equivalence gates still prevent promotion."
+        },
+        {
+          "nodeId": "hapa-cu",
+          "roomIndex": 3,
+          "roomName": "Review Console",
+          "panel": "Review Console Source Scout Panel",
+          "socket": "review-console-hapa-cu-card-socket",
+          "duty": "survey node: Review Console",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / survey node: Review Console",
+          "comparisonStates": {
+            "sourceCommandProofState": "passed_command_available_for_comparison",
+            "generatedRoomProofState": "requirements_ready_not_verified",
+            "commandProofState": "source_command_observed_not_equivalent",
+            "previousComparisonState": "comparison_ready_needs_capture_and_review",
+            "captureReviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review"
+          },
+          "evidenceChecks": {
+            "sourceTargetMatches": true,
+            "generatedContractMatches": true,
+            "commandProofPassed": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "captureDecisionMatches": true,
+            "hasPartialSourceAnchors": true,
+            "hasMissingSourceAnchors": true,
+            "sourceAnchorCoverage": {
+              "total": 10,
+              "verifiedOrObserved": 3,
+              "missing": 7,
+              "statusCounts": {
+                "verified": 1,
+                "missing": 7,
+                "observed_source": 2
+              }
+            },
+            "screenshotFileName": "hapa-cu.png",
+            "screenshotHash": "43cea5fc4399b9bb441af6eac03b2be3912d68387f1cb2c7ebf3c59c1540af8e"
+          },
+          "matchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+          "sourceMatchCandidate": true,
+          "sourceBehaviorEquivalenceVerified": false,
+          "physicalPhoneAccepted": false,
+          "unityBrowserPilotAccepted": false,
+          "fullParityVerified": false,
+          "gaps": [],
+          "rationale": "Generated room contract, live browser capture, workboard panel, telemetry/parity state, command proof, and source target label line up. This is a candidate source match only; missing source anchors and equivalence gates still prevent promotion."
+        }
+      ],
+      "nodeDecision": "candidate_source_match_node_partial_anchors_pending_equivalence_gate",
+      "sourceMatchCandidateRoomCount": 4,
+      "sourceMatchGapRoomCount": 0,
+      "sourceAnchorGapCount": 7,
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    },
+    {
+      "nodeId": "hapa-engines",
+      "displayName": "hapa_engines",
+      "sourcePath": "$HOME/hapa_engines",
+      "parityTier": "browser_walkable_pilot",
+      "shipClass": "Utility Scout",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "behaviorHypothesis": {
+        "nodeRole": "Discovered local Hapa directory",
+        "nodeMeaning": "Detected by Quest Keeper directory scan; verify README/source before treating as canonical.",
+        "packageName": null,
+        "packageScripts": [],
+        "shipClass": "Utility Scout",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v12.json",
+        "proofTaskId": "phase13-runtime-browser-source-proof-runs-v12",
+        "generatedAt": "2026-06-03T23:58:04.527Z",
+        "command": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY",
+        "cwd": "$HOME/hapa_engines",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 148,
+        "stdoutTail": "OK\n",
+        "stderrTail": "",
+        "outputHash": "3443bb5b383ae23fa47b952f83bf263a199d274cde859b4402cd5d2f0f737bac",
+        "proofState": "source_command_observed_not_equivalent"
+      },
+      "sourceAnchorCoverage": {
+        "total": 10,
+        "verifiedOrObserved": 2,
+        "missing": 8,
+        "statusCounts": {
+          "verified": 2,
+          "missing": 8
+        }
+      },
+      "captureEvidence": {
+        "url": "http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-engines&v=phase13-batch9-capture-json-string",
+        "screenshotFileName": "hapa-engines.png",
+        "screenshotHash": "19bf2eebef955060c3486bff5c8ec0de3bb5b466f56dfb6440a21a6b624e16ee",
+        "captureChecks": {
+          "selectedNodeMatches": true,
+          "allNodeSelectedMatches": true,
+          "interiorMode": true,
+          "interiorWalkable": true,
+          "workboardReady": true,
+          "workboardNodePresent": true,
+          "workboardPanelVisible": true,
+          "telemetryDatasetPresent": true,
+          "browserCanvasPresent": true,
+          "screenshotCaptured": true,
+          "fullParityUnclaimed": true,
+          "browserPilotTier": true,
+          "routeMatches": true
+        },
+        "roomRowsCaptured": 4
+      },
+      "roomDecisions": [
+        {
+          "nodeId": "hapa-engines",
+          "roomIndex": 0,
+          "roomName": "Bridge",
+          "panel": "Bridge Source Scout Panel",
+          "socket": "bridge-hapa-engines-card-socket",
+          "duty": "survey node: Bridge",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / survey node: Bridge",
+          "comparisonStates": {
+            "sourceCommandProofState": "passed_command_available_for_comparison",
+            "generatedRoomProofState": "requirements_ready_not_verified",
+            "commandProofState": "source_command_observed_not_equivalent",
+            "previousComparisonState": "comparison_ready_needs_capture_and_review",
+            "captureReviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review"
+          },
+          "evidenceChecks": {
+            "sourceTargetMatches": true,
+            "generatedContractMatches": true,
+            "commandProofPassed": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "captureDecisionMatches": true,
+            "hasPartialSourceAnchors": true,
+            "hasMissingSourceAnchors": true,
+            "sourceAnchorCoverage": {
+              "total": 10,
+              "verifiedOrObserved": 2,
+              "missing": 8,
+              "statusCounts": {
+                "verified": 2,
+                "missing": 8
+              }
+            },
+            "screenshotFileName": "hapa-engines.png",
+            "screenshotHash": "19bf2eebef955060c3486bff5c8ec0de3bb5b466f56dfb6440a21a6b624e16ee"
+          },
+          "matchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+          "sourceMatchCandidate": true,
+          "sourceBehaviorEquivalenceVerified": false,
+          "physicalPhoneAccepted": false,
+          "unityBrowserPilotAccepted": false,
+          "fullParityVerified": false,
+          "gaps": [],
+          "rationale": "Generated room contract, live browser capture, workboard panel, telemetry/parity state, command proof, and source target label line up. This is a candidate source match only; missing source anchors and equivalence gates still prevent promotion."
+        },
+        {
+          "nodeId": "hapa-engines",
+          "roomIndex": 1,
+          "roomName": "Utility Bay",
+          "panel": "Utility Bay Source Scout Panel",
+          "socket": "utility-bay-hapa-engines-card-socket",
+          "duty": "survey node: Utility Bay",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / survey node: Utility Bay",
+          "comparisonStates": {
+            "sourceCommandProofState": "passed_command_available_for_comparison",
+            "generatedRoomProofState": "requirements_ready_not_verified",
+            "commandProofState": "source_command_observed_not_equivalent",
+            "previousComparisonState": "comparison_ready_needs_capture_and_review",
+            "captureReviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review"
+          },
+          "evidenceChecks": {
+            "sourceTargetMatches": true,
+            "generatedContractMatches": true,
+            "commandProofPassed": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "captureDecisionMatches": true,
+            "hasPartialSourceAnchors": true,
+            "hasMissingSourceAnchors": true,
+            "sourceAnchorCoverage": {
+              "total": 10,
+              "verifiedOrObserved": 2,
+              "missing": 8,
+              "statusCounts": {
+                "verified": 2,
+                "missing": 8
+              }
+            },
+            "screenshotFileName": "hapa-engines.png",
+            "screenshotHash": "19bf2eebef955060c3486bff5c8ec0de3bb5b466f56dfb6440a21a6b624e16ee"
+          },
+          "matchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+          "sourceMatchCandidate": true,
+          "sourceBehaviorEquivalenceVerified": false,
+          "physicalPhoneAccepted": false,
+          "unityBrowserPilotAccepted": false,
+          "fullParityVerified": false,
+          "gaps": [],
+          "rationale": "Generated room contract, live browser capture, workboard panel, telemetry/parity state, command proof, and source target label line up. This is a candidate source match only; missing source anchors and equivalence gates still prevent promotion."
+        },
+        {
+          "nodeId": "hapa-engines",
+          "roomIndex": 2,
+          "roomName": "Cargo Rack",
+          "panel": "Cargo Rack Source Scout Panel",
+          "socket": "cargo-rack-hapa-engines-card-socket",
+          "duty": "survey node: Cargo Rack",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / survey node: Cargo Rack",
+          "comparisonStates": {
+            "sourceCommandProofState": "passed_command_available_for_comparison",
+            "generatedRoomProofState": "requirements_ready_not_verified",
+            "commandProofState": "source_command_observed_not_equivalent",
+            "previousComparisonState": "comparison_ready_needs_capture_and_review",
+            "captureReviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review"
+          },
+          "evidenceChecks": {
+            "sourceTargetMatches": true,
+            "generatedContractMatches": true,
+            "commandProofPassed": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "captureDecisionMatches": true,
+            "hasPartialSourceAnchors": true,
+            "hasMissingSourceAnchors": true,
+            "sourceAnchorCoverage": {
+              "total": 10,
+              "verifiedOrObserved": 2,
+              "missing": 8,
+              "statusCounts": {
+                "verified": 2,
+                "missing": 8
+              }
+            },
+            "screenshotFileName": "hapa-engines.png",
+            "screenshotHash": "19bf2eebef955060c3486bff5c8ec0de3bb5b466f56dfb6440a21a6b624e16ee"
+          },
+          "matchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+          "sourceMatchCandidate": true,
+          "sourceBehaviorEquivalenceVerified": false,
+          "physicalPhoneAccepted": false,
+          "unityBrowserPilotAccepted": false,
+          "fullParityVerified": false,
+          "gaps": [],
+          "rationale": "Generated room contract, live browser capture, workboard panel, telemetry/parity state, command proof, and source target label line up. This is a candidate source match only; missing source anchors and equivalence gates still prevent promotion."
+        },
+        {
+          "nodeId": "hapa-engines",
+          "roomIndex": 3,
+          "roomName": "Review Console",
+          "panel": "Review Console Source Scout Panel",
+          "socket": "review-console-hapa-engines-card-socket",
+          "duty": "survey node: Review Console",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / survey node: Review Console",
+          "comparisonStates": {
+            "sourceCommandProofState": "passed_command_available_for_comparison",
+            "generatedRoomProofState": "requirements_ready_not_verified",
+            "commandProofState": "source_command_observed_not_equivalent",
+            "previousComparisonState": "comparison_ready_needs_capture_and_review",
+            "captureReviewDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review"
+          },
+          "evidenceChecks": {
+            "sourceTargetMatches": true,
+            "generatedContractMatches": true,
+            "commandProofPassed": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "captureDecisionMatches": true,
+            "hasPartialSourceAnchors": true,
+            "hasMissingSourceAnchors": true,
+            "sourceAnchorCoverage": {
+              "total": 10,
+              "verifiedOrObserved": 2,
+              "missing": 8,
+              "statusCounts": {
+                "verified": 2,
+                "missing": 8
+              }
+            },
+            "screenshotFileName": "hapa-engines.png",
+            "screenshotHash": "19bf2eebef955060c3486bff5c8ec0de3bb5b466f56dfb6440a21a6b624e16ee"
+          },
+          "matchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+          "sourceMatchCandidate": true,
+          "sourceBehaviorEquivalenceVerified": false,
+          "physicalPhoneAccepted": false,
+          "unityBrowserPilotAccepted": false,
+          "fullParityVerified": false,
+          "gaps": [],
+          "rationale": "Generated room contract, live browser capture, workboard panel, telemetry/parity state, command proof, and source target label line up. This is a candidate source match only; missing source anchors and equivalence gates still prevent promotion."
+        }
+      ],
+      "nodeDecision": "candidate_source_match_node_partial_anchors_pending_equivalence_gate",
+      "sourceMatchCandidateRoomCount": 4,
+      "sourceMatchGapRoomCount": 0,
+      "sourceAnchorGapCount": 8,
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    }
+  ],
+  "safety": {
+    "credentialAccessRequired": false,
+    "liveServiceCalls": false,
+    "datasetWrites": true,
+    "repoMutation": false,
+    "serviceMutation": false,
+    "prefabWrites": false,
+    "persistentSceneWrites": false,
+    "generatedAssetPromotion": false,
+    "canonPromotion": false
+  }
+}

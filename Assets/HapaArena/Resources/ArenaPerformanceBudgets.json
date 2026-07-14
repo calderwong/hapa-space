@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "hapa.arena-performance-budgets.v1",
+  "qualityDegradationContract": {
+    "scope": "presentation-only",
+    "mustPreserve": ["telegraph", "silhouette", "score", "why", "authoritative-event-order"],
+    "mayReduce": ["shadow", "resolution", "lod-detail", "secondary-vfx", "animation-density"],
+    "forbidden": ["simulation-change", "hidden-information-change", "score-removal", "why-removal", "telegraph-removal"]
+  },
+  "measurementSemantics": {
+    "cpuFrameTime": "FrameTiming.cpuFrameTime includes target-frame pacing wait in this standalone harness; its budget therefore follows the frame cadence envelope.",
+    "gpuFrameTime": "FrameTiming GPU samples are asynchronous and sparse; p99 is gated alongside observed frame pacing and must be re-run on intended hardware.",
+    "hardwareTruth": "A workload profile name is not evidence that the intended physical Apple Silicon model was measured."
+  },
+  "profiles": [
+    {
+      "id": "foundation-minimum-m1-16gb-1080p-low-accessible",
+      "hardwareIntent": "Apple M1 16 GB",
+      "milestone": "M6 Lovable Foundation",
+      "width": 1920,
+      "height": 1080,
+      "targetFps": 30,
+      "warmupFrames": 60,
+      "sampleFrames": 1800,
+      "lodBias": 0.6,
+      "shadows": false,
+      "budgets": {"frameP99Ms": 38.0, "cpuP99Ms": 38.0, "gpuP99Ms": 30.0, "gcP99Bytes": 2048, "rssMaxBytes": 2684354560, "loadP99Ms": 10000, "previewP99Ms": 4, "lockP99Ms": 8, "revealP99Ms": 20, "catchupP99Ms": 250, "hitchRatioMax": 0.02}
+    },
+    {
+      "id": "foundation-target-m2pro-32gb-1440p-high",
+      "hardwareIntent": "Apple M2 Pro or newer 32 GB",
+      "milestone": "M6 Lovable Foundation",
+      "width": 2560,
+      "height": 1440,
+      "targetFps": 60,
+      "warmupFrames": 90,
+      "sampleFrames": 3600,
+      "lodBias": 1.0,
+      "shadows": true,
+      "budgets": {"frameP99Ms": 22.0, "cpuP99Ms": 22.0, "gpuP99Ms": 22.0, "gcP99Bytes": 1024, "rssMaxBytes": 3221225472, "loadP99Ms": 8000, "previewP99Ms": 2, "lockP99Ms": 5, "revealP99Ms": 12, "catchupP99Ms": 150, "hitchRatioMax": 0.01}
+    }
+  ]
+}

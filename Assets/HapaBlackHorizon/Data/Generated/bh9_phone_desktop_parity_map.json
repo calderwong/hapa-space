@@ -1,0 +1,122 @@
+{
+  "id": "bh9-phone-desktop-parity-map",
+  "title": "BH9 Phone And Desktop Command Parity",
+  "version": "2026-06-23.1",
+  "scope": "Nine-location Black Horizon demo navigation, interior entry/exit, panel/camera view, board filters, and safe duty pulse.",
+  "nodes": [
+    "hapa-spaceship-desktop-hijack",
+    "hapa-overwatch-kanban",
+    "hapa-open-tasks-node",
+    "hapa-lore-node",
+    "hapa-avatar-node",
+    "hapa-aholo-viewer",
+    "hapa-media-node",
+    "hapa-mlx-station",
+    "hapa-luminastem-station"
+  ],
+  "commandMatrix": [
+    {
+      "capability": "select location",
+      "routerCommand": "SelectShip",
+      "phone": "Node card Select action and POST /api/commands targetId",
+      "desktop": "Hapa Flight Desk ship buttons",
+      "noPhoneFallback": "Desktop ship list and keyboard/mouse selection"
+    },
+    {
+      "capability": "next/previous location",
+      "routerCommand": "CycleShip",
+      "phone": "Prev/Next controls",
+      "desktop": "Flight Prev/Next buttons and P/N keys",
+      "noPhoneFallback": "Desktop buttons and keyboard"
+    },
+    {
+      "capability": "focus selected exterior",
+      "routerCommand": "FocusSelectedShip",
+      "phone": "Focus action",
+      "desktop": "Focus button and F key",
+      "noPhoneFallback": "Desktop Focus/Recenter controls"
+    },
+    {
+      "capability": "recenter exterior camera",
+      "routerCommand": "Recenter",
+      "phone": "Recenter action",
+      "desktop": "Recenter button and R key",
+      "noPhoneFallback": "Desktop Recenter control"
+    },
+    {
+      "capability": "enter interior",
+      "routerCommand": "EnterInterior",
+      "phone": "Interior action or Enter Cam",
+      "desktop": "Interior Enter button and I key",
+      "noPhoneFallback": "Desktop Enter button"
+    },
+    {
+      "capability": "exit interior",
+      "routerCommand": "ExitInterior",
+      "phone": "Exit action or Stop Cam",
+      "desktop": "Interior Exit button and O/Esc keys",
+      "noPhoneFallback": "Desktop Exit button"
+    },
+    {
+      "capability": "interior panel/camera look",
+      "routerCommand": "SetInteriorCameraPose",
+      "phone": "Motion Focus, Enter Cam streaming, and POST motion envelope",
+      "desktop": "Look L/Center/Look R/Up/Down controls",
+      "noPhoneFallback": "Desktop interior compact panel"
+    },
+    {
+      "capability": "safe duty pulse",
+      "routerCommand": "PlaySafeDutyCard",
+      "phone": "Pulse action defaults to hapa-overwatch-kanban / phone-overwatch-pulse / node-control-kanban-command",
+      "desktop": "Pulse action defaults to hapa-overwatch-kanban / desktop-overwatch-pulse / node-control-kanban-command",
+      "noPhoneFallback": "Desktop Pulse control"
+    },
+    {
+      "capability": "selected node duty",
+      "routerCommand": "PlayNodeDutyCard",
+      "phone": "Duty action on selected node",
+      "desktop": "Duty action on selected node and C key",
+      "noPhoneFallback": "Desktop Duty control"
+    },
+    {
+      "capability": "board filter cycle/apply/clear",
+      "routerCommand": "CycleOverwatchFilter / ApplyOverwatchFilter / ClearOverwatchFilter",
+      "phone": "Filter panel and node filter actions",
+      "desktop": "Board Actor/Type/Task/State/Clear controls and Y/U/J/K/L keys",
+      "noPhoneFallback": "Desktop board controls"
+    },
+    {
+      "capability": "connection health",
+      "routerCommand": "bridge status",
+      "phone": "/health, WebSocket bridge status, and pairing QR payload",
+      "desktop": "Hapa Flight Desk Phone status linked/not connected",
+      "noPhoneFallback": "Desktop remains fully usable when no phone or WebSocket client is present"
+    }
+  ],
+  "failureModes": [
+    {
+      "mode": "no phone",
+      "expectedBehavior": "Unity app remains controllable through the desktop command panel and keyboard."
+    },
+    {
+      "mode": "phone bridge disconnected",
+      "expectedBehavior": "Desktop panel reports not connected, WebSocket bridge reconnects, and phone commands can still be written to the file bridge when service returns."
+    },
+    {
+      "mode": "duplicate command delivery",
+      "expectedBehavior": "WebSocket and file delivery may both submit the same commandId; HapaInputRouter accepts the first and skips duplicates without repeating actions."
+    }
+  ],
+  "liveSmokeEvidence": {
+    "phoneBridgeUrl": "http://127.0.0.1:5192/",
+    "healthEndpoint": "http://127.0.0.1:5192/health",
+    "nodesEndpoint": "http://127.0.0.1:5192/api/nodes",
+    "unityStatusFile": "/tmp/hapa_websocket_bridge_status.json",
+    "playerLog": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_player_3.log",
+    "acceptedCommandSequences": [
+      "bh9_parity_*: Overwatch select/focus/enter/pose/exit and Luminastem select/focus",
+      "bh9_ui_parity_*: Media select/focus/default pulse/enter/pose/exit",
+      "bh9_default_target_*: default PlaySafeDutyCard resolves to hapa-overwatch-kanban"
+    ]
+  }
+}

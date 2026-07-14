@@ -149,6 +149,7 @@ namespace HapaBlackHorizon.Runtime
         [SerializeField] private string[] matchLoopSearchPaths = { GeneratedPath };
         [SerializeField] private Transform visualRootParent;
         [SerializeField] private Transform artifactCenter;
+        [SerializeField] private bool enableStandaloneSurface = true;
         [SerializeField] private bool autoCycleChoices = true;
         [SerializeField] private float cycleSeconds = 3.5f;
 
@@ -183,10 +184,24 @@ namespace HapaBlackHorizon.Runtime
 
         public void Configure(Transform parent, Transform artifact)
         {
+            if (!enableStandaloneSurface)
+            {
+                ClearExistingSurface();
+                return;
+            }
+
             visualRootParent = parent != null ? parent : visualRootParent;
             artifactCenter = artifact != null ? artifact : artifactCenter;
             EnsureLoaded();
             BuildVisuals();
+        }
+
+        public void DisableAndClearVisuals()
+        {
+            enableStandaloneSurface = false;
+            autoCycleChoices = false;
+            ClearExistingSurface();
+            enabled = false;
         }
 
         public void ApplyChoice(int index)
@@ -202,12 +217,22 @@ namespace HapaBlackHorizon.Runtime
 
         private void Start()
         {
+            if (!enableStandaloneSurface)
+            {
+                return;
+            }
+
             EnsureLoaded();
             BuildVisuals();
         }
 
         private void Update()
         {
+            if (!enableStandaloneSurface)
+            {
+                return;
+            }
+
             if (!Loaded || choiceVisuals.Count == 0)
             {
                 return;

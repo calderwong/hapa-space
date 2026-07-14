@@ -1,0 +1,60 @@
+{
+  "id": "bh9-interior-panel-design-system",
+  "title": "BH9 Interior Panel Design System",
+  "version": "2026-06-23.1",
+  "scope": "Diegetic runtime panels for all nine Hapa Black Horizon interiors.",
+  "componentStates": [
+    {
+      "state": "LIVE",
+      "meaning": "Current bridge/runtime data is available.",
+      "colorRole": "cyan"
+    },
+    {
+      "state": "CACHED",
+      "meaning": "Last-known generated or local manifest data is available.",
+      "colorRole": "pale violet"
+    },
+    {
+      "state": "READY",
+      "meaning": "Action or room surface can be opened safely.",
+      "colorRole": "green"
+    },
+    {
+      "state": "UNAVAILABLE",
+      "meaning": "Panel source is missing, blocked, or unavailable without redesign.",
+      "colorRole": "warm amber"
+    }
+  ],
+  "panelSlots": [
+    "title",
+    "metric",
+    "status",
+    "list",
+    "provenance",
+    "action"
+  ],
+  "runtimeRules": {
+    "maxPanelsPerFirstRoom": 4,
+    "textScale": "TextMesh character sizes are fixed between 0.0056 and 0.0078 with clipped/compacted labels.",
+    "noOverlap": "Each panel card is bounded to a 1.28 x 0.78 backplate with fixed vertical text bands.",
+    "cameraDistance": "Designed for the existing first-room interior camera pose and phone/desktop SetInteriorCameraPose offsets.",
+    "fallback": "If live or specific panel data is unavailable, cards render CACHED/UNAVAILABLE states instead of changing layout."
+  },
+  "implementation": {
+    "script": "Assets/HapaBlackHorizon/Scripts/Runtime/HapaShipKitScaffold.cs",
+    "builder": "CreatePanelBank / CreateInteriorPanelCard",
+    "uses": [
+      "FleetNode.panelIds",
+      "FleetNode.stats",
+      "FleetNode.phoneActions",
+      "FleetNode.rooms",
+      "FleetNode.truthStatus",
+      "FleetNode.status"
+    ]
+  },
+  "acceptanceNotes": {
+    "titleMetricStatusListProvenanceAction": true,
+    "readableNoOverlapIntent": "Panel cards use fixed geometry and compact text to avoid free-floating label collisions.",
+    "liveCachedUnavailable": "State resolver emits LIVE, CACHED, READY, or UNAVAILABLE without requiring a different prefab."
+  }
+}

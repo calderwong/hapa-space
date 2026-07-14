@@ -1,0 +1,94 @@
+{
+  "taskId": "bh9-ship-06-aholo-exterior-location",
+  "title": "Promote Aholo Observatory exterior location",
+  "acceptedAtUtc": "2026-06-24T04:46:00Z",
+  "node": "hapa-aholo-viewer",
+  "location": "Aholo Observatory",
+  "sourceLore": {
+    "nodeType": "splat viewer / dependency runtime node",
+    "sourcePath": "$HOME/Desktop/hapa-aholo-viewer",
+    "wikiPath": "$HOME/Desktop/Hapa_Worldbuilding_Wiki/Nodes/Existing/hapa-aholo-viewer.md",
+    "summary": "Local-first, source-safe Gaussian splat viewer for inspecting, registering, previewing, and embedding splat assets without copying heavy files into public source.",
+    "visualTranslation": [
+      "Walkyrie ship hull becomes an observatory carrier.",
+      "Holographic projection rings and point-cloud markers stand in for splat preview.",
+      "Manifest/session shards communicate hapa-splat-asset-v1 and viewer-session-v1 contracts.",
+      "Source-safe panel calls out splat manifest, session runtime, and dependency-display posture."
+    ],
+    "sourceSafeBoundary": "No heavy splat assets, local tokens, or proprietary upstream transform tooling are bundled into the Unity demo."
+  },
+  "build": {
+    "number": 56,
+    "unity": "6000.4.9f1",
+    "result": "Succeeded",
+    "errors": 0,
+    "warnings": 5,
+    "buildPath": "$HOME/Documents/Codex/2026-06-23/can-3/outputs/HapaBlackHorizon.app",
+    "reportPath": "/tmp/hapa_black_horizon_standalone_build_report.json",
+    "logPath": "$HOME/Documents/Codex/2026-06-23/can-3/work/unity-bh9-aholo-exterior-build-56.log",
+    "playerLogPath": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_player_aholo_exterior_build56.log"
+  },
+  "implementation": {
+    "runtimeScaffold": "$HOME/hapa-space/Assets/HapaBlackHorizon/Scripts/Runtime/HapaShipKitScaffold.cs",
+    "audioPolicy": "$HOME/hapa-space/Assets/HapaBlackHorizon/Scripts/Runtime/FleetBootstrap.cs",
+    "exteriorHull": "P_Spaceship_Walkyrie_Mark_1",
+    "promotedKitProps": [
+      "BH9_Aholo_ProjectionRing_Prime",
+      "BH9_Aholo_SplatLock_Target",
+      "BH9_Aholo_Source_Screen",
+      "BH9_Aholo_Port_ViewerWindow",
+      "BH9_Aholo_Starboard_ViewerWindow",
+      "BH9_Aholo_ObservatoryRig"
+    ],
+    "observatoryRigElements": [
+      "projection boom",
+      "viewer glass plane",
+      "three nested splat projection rings",
+      "twelve lightweight splat points",
+      "manifest and session shard rails",
+      "front Aholo Viewer session panel",
+      "two no-shadow colored point lights"
+    ],
+    "runtimeMutation": false
+  },
+  "verification": {
+    "buildReport": "Succeeded with 0 errors and 5 warnings.",
+    "phoneBridgeCommands": [
+      {
+        "command": "SelectShip",
+        "commandId": "bh9_build56_aholo_exterior_select",
+        "targetId": "hapa-aholo-viewer",
+        "broadcastCount": 1
+      },
+      {
+        "command": "FocusSelectedShip",
+        "commandId": "bh9_build56_aholo_exterior_focus",
+        "targetId": "hapa-aholo-viewer",
+        "broadcastCount": 1
+      }
+    ],
+    "bridgeHealth": "ok with one Unity client connected; lastUnityStatus accepted bh9_build56_aholo_exterior_focus.",
+    "screenshotPath": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_aholo_exterior_build56_window.png",
+    "screenshotPixels": {
+      "width": 1280,
+      "height": 748
+    },
+    "runtimeLogLines": [
+      "[BH9 Audio] Runtime audio muted in-app; 0 AudioSource component(s) silenced. System output volume is untouched.",
+      "Using kit exterior 'P_Spaceship_Walkyrie_Mark_1' for hapa-aholo-viewer; promoted accents: 6; renderers kept 80/130.",
+      "Using kit interior for hapa-aholo-viewer with 4 rooms and 11 kit prefabs.",
+      "Hapa node control telemetry received SelectShip for 'hapa-aholo-viewer'. Card '', socket ''. Visual-only; no repo or service mutation performed."
+    ],
+    "systemAudioMuted": false
+  },
+  "acceptance": {
+    "observatoryProjectorVisibleAtDemoDistance": true,
+    "distinctLightAccentsAndHolographicTreatment": true,
+    "selectionStateMakesAholoSpatialAssetViewerDestination": true,
+    "phoneBridgeCanSelectAndFocusAholo": true,
+    "standaloneBuildVerified": true,
+    "appAudioMutedWithoutMutingSystem": true,
+    "performanceBudgetPreserved": true
+  },
+  "review": "Accepted for the Aholo exterior card. The ship now reads as a source-safe splat observatory rather than a generic hologram node, with visible projection rings, point-cloud preview, manifest/session rails, and a front viewer panel. Remaining product polish belongs to the shared UI/overlay pass, not this exterior asset acceptance."
+}

@@ -1,0 +1,77 @@
+{
+  "taskId": "bh9-ship-07-media-exterior-location",
+  "title": "Build Media Beacon exterior",
+  "acceptedAtUtc": "2026-06-24T05:13:54Z",
+  "node": "hapa-media-node",
+  "location": "Media Beacon",
+  "build": {
+    "number": 61,
+    "unity": "6000.4.9f1",
+    "result": "Succeeded",
+    "errors": 0,
+    "warnings": 5,
+    "buildPath": "$HOME/Documents/Codex/2026-06-23/can-3/outputs/HapaBlackHorizon.app",
+    "reportPath": "/tmp/hapa_black_horizon_standalone_build_report.json",
+    "logPath": "$HOME/Documents/Codex/2026-06-23/can-3/work/unity-bh9-media-exterior-build-61.log"
+  },
+  "nodeContext": {
+    "sourceRoot": "$HOME/hapa-mlx-station",
+    "role": "Apple Silicon media-generation and local model operations station",
+    "visualContract": [
+      "Prompt queue",
+      "Preview wall",
+      "Publication state",
+      "Offline media fallback",
+      "Broadcast/media beacon silhouette"
+    ]
+  },
+  "implementation": {
+    "unityScaffold": "$HOME/hapa-space/Assets/HapaBlackHorizon/Scripts/Runtime/HapaShipKitScaffold.cs",
+    "baseHull": "P_Spaceship_Lullaby_Mark_1",
+    "promotedAccentCount": 10,
+    "rendererBudget": "96/3633 kept",
+    "addedExteriorElements": [
+      "Prime preview wall",
+      "Left and right articulated broadcast screens",
+      "Prompt queue holo screen",
+      "Broadcast carrier-wave ring",
+      "Media Beacon rig with projection fins",
+      "Preview tile grid",
+      "Queue packet rail",
+      "Broadcast mast and pulse rings",
+      "Exterior Media Beacon identity panel",
+      "Fuchsia, cyan, and amber point lights"
+    ],
+    "palette": "fuchsia-cyan-amber-green-charcoal"
+  },
+  "verification": {
+    "commands": [
+      "SelectShip",
+      "FocusSelectedShip"
+    ],
+    "commandResultsPath": "$HOME/Documents/Codex/2026-06-23/can-3/work/bh9_media_exterior_build61_command_results.jsonl",
+    "playerLogPath": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_player_media_exterior_build61.log",
+    "fullScreenshotPath": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_media_exterior_build61_window.png",
+    "detailScreenshotPath": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_media_exterior_build61_detail.png",
+    "fullScreenshotPixels": "1280x748",
+    "detailScreenshotPixels": "540x620",
+    "bridgeHealth": "ok with one Unity client connected",
+    "lastUnityCommandId": "bh9_build61_media_exterior_focus_1782277988494",
+    "runtimeLogLines": [
+      "Runtime audio muted in-app; 0 AudioSource component(s) silenced. System output volume is untouched.",
+      "Using kit exterior 'P_Spaceship_Lullaby_Mark_1' for hapa-media-node; promoted accents: 10; renderers kept 96/3633.",
+      "Focus camera snapped to hapa-media-node at distance 22.0 (raw bounds radius 467.9)."
+    ],
+    "macSystemAudio": "output muted:false, output volume:82"
+  },
+  "acceptance": {
+    "exteriorSilhouetteImpliesMediaBroadcast": true,
+    "animatedElementsRemainCheap": true,
+    "identityLegibleInNineLocationFormation": true,
+    "phoneBridgeSelectFocusVerified": true,
+    "standaloneBuildVerified": true,
+    "appOnlyAudioMuteVerified": true,
+    "runtimeMutation": false
+  },
+  "review": "Accepted. Media Beacon now reads as a media-generation and publication ship instead of a generic hull: preview screens, queue packets, carrier rings, projection fins, and a broadcast mast all show the prompt-to-preview-to-publish flow. The full-window proof still shows crowded side HUD panels, so the detail crop is the cleaner exterior asset proof; the later desktop UI polish card should reduce HUD occlusion."
+}

@@ -1,27 +1,27 @@
 {
   "schemaVersion": "0.1.0",
-  "generatedAt": "2026-06-03T23:07:11.882Z",
+  "generatedAt": "2026-06-04T18:01:48.622Z",
   "phase": "Phase 13 / Unity Browser Pilot Presenter Planning",
   "taskId": "phase13-unity-browser-pilot-presenter-plan",
   "truthStatus": "generated_unity_presenter_plan_not_runtime_proof",
   "source": {
-    "releaseMatrix": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase12_parity_release_matrix.json",
-    "parity": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase12_all_node_ship_functionality_parity.json",
-    "buildoutProfiles": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase11_node_buildout_profiles.json",
-    "dramaPlan": "/Users/calderwong/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase13_hapa_drama_unity_acceptance_plan.json",
-    "phase13UnityPresenterVerifier": "/Users/calderwong/hapa-space/Assets/HapaBlackHorizon/Data/Generated/phase13_unity_browser_pilot_presenter_verifier.json",
-    "unityProjectVersion": "/Users/calderwong/hapa-space/ProjectSettings/ProjectVersion.txt",
-    "unityPackageManifest": "/Users/calderwong/hapa-space/Packages/manifest.json",
+    "releaseMatrix": "$HOME/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase12_parity_release_matrix.json",
+    "parity": "$HOME/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase12_all_node_ship_functionality_parity.json",
+    "buildoutProfiles": "$HOME/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase11_node_buildout_profiles.json",
+    "dramaPlan": "$HOME/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-fleet-compiler/phase13_hapa_drama_unity_acceptance_plan.json",
+    "phase13UnityPresenterVerifier": "$HOME/hapa-space/Assets/HapaBlackHorizon/Data/Generated/phase13_unity_browser_pilot_presenter_verifier.json",
+    "unityProjectVersion": "$HOME/hapa-space/ProjectSettings/ProjectVersion.txt",
+    "unityPackageManifest": "$HOME/hapa-space/Packages/manifest.json",
     "sourceHashes": {
-      "releaseMatrix": "19603512378bb48e636fec176f2e92fe97d61f0b69a8763bc43b2f107538aa5b",
-      "parity": "e34c7b3376a2be9f138c93d7c203587af634b892bcbcc84d17ba2cfc24ae9b93",
-      "buildoutProfiles": "3edc7421b9a3838cc13d5b74cf907717c7fcf0e2a513d2cde1c272f5a7f3295b",
+      "releaseMatrix": "3bc70b7f3a01b2777c136de711328da684f19b0d78273cf0509d72145b8b8735",
+      "parity": "3e5cb65f584a47d5d3c598660912dfa53c76242d4144309aebf97d5b36bf8775",
+      "buildoutProfiles": "0bc716c9d1d639ffea5798c5cfc1fbf31a02e0341b8becfeaa45c92dfc7ca6a7",
       "dramaPlan": "8e4ffa8c5d0bee9a314f5daff8e7b9c566e6a80a18ea265075df0c54c6b52cb9",
       "phase13UnityPresenterVerifier": "c60e50a46e40d1784fda87d2f64742c72e95394d3c4f581eb3dee69456d35573"
     }
   },
   "projectScout": {
-    "projectRoot": "/Users/calderwong/hapa-space",
+    "projectRoot": "$HOME/hapa-space",
     "unityVersion": "6000.4.9f1",
     "renderPipeline": "URP",
     "packages": {
@@ -40,21 +40,21 @@
     ]
   },
   "summary": {
-    "browserPilotCount": 37,
+    "browserPilotCount": 42,
     "currentVerifierProbeCount": 39,
     "currentVerifierBrowserPilotProbeCount": 37,
-    "missingBrowserPilotPresenterRows": 0,
+    "missingBrowserPilotPresenterRows": 5,
     "seedPresenterRowCount": 2,
-    "requiredPresenterRowCount": 39,
+    "requiredPresenterRowCount": 44,
     "moduleCount": 6,
     "sceneObjectContractCount": 5,
     "verifierRequirementCount": 10,
     "acceptanceGateCount": 6,
-    "requiredRoomMarkerCount": 148,
+    "requiredRoomMarkerCount": 168,
     "totalNodeCount": 52,
-    "currentOperatorDemoReadyCount": 47,
-    "currentRuntimeShipCount": 47,
-    "currentPrototypeShipCount": 5,
+    "currentOperatorDemoReadyCount": 52,
+    "currentRuntimeShipCount": 52,
+    "currentPrototypeShipCount": 0,
     "currentUnityRuntimeSeedCount": 10,
     "currentUnityPendingCount": 42,
     "sourceBehaviorEquivalenceVerifiedCount": 0,
@@ -63,7 +63,7 @@
     "prefabWrites": false,
     "persistentSceneWrites": false,
     "readyForReviewGate": true,
-    "contractHash": "e860b6549d868347e872188b7548098d4914213e051f24aec97c66910ece63e2"
+    "contractHash": "7d98f178c56d42aaab4c983e5e0e3f74a44b2a14975403c19091b30bbf089e75"
   },
   "presenterBaseline": {
     "currentTitle": "unknown",
@@ -115,6 +115,7 @@
       "consul-node-proto",
       "cymatica",
       "hapa",
+      "hapa-ac",
       "hapa-agent-registry-node",
       "hapa-artifacts",
       "hapa-avatar-dashboard",
@@ -130,11 +131,15 @@
       "hapa-lito",
       "hapa-living-comic",
       "hapa-llada-node",
+      "hapa-lore-intro-video",
       "hapa-lore-node",
       "hapa-luminastem-station",
+      "hapa-media-snapshot-12-25-2025",
       "hapa-og",
       "hapa-opportunity-node",
       "hapa-overwatch-kanban",
+      "hapa-production-runs",
+      "hapa-proto-dev-alpha-oh-hi-m",
       "hapa-quest-keeper",
       "hapa-skills-app",
       "hapa-song-registry",
@@ -156,6 +161,7 @@
       "consul-node-proto | browser_walkable_pilot | score 67 | Unity acceptance_pending | gap Unity runtime parity not yet verified for promoted pilot",
       "cymatica | browser_walkable_pilot | score 67 | Unity acceptance_pending | gap Unity runtime parity not yet verified for promoted pilot",
       "hapa | browser_walkable_pilot | score 67 | Unity acceptance_pending | gap Unity runtime parity not yet verified for promoted pilot",
+      "hapa-ac | browser_walkable_pilot | score 67 | Unity acceptance_pending | gap Unity runtime parity not yet verified for promoted pilot",
       "hapa-agent-registry-node | browser_walkable_pilot | score 67 | Unity acceptance_pending | gap Unity runtime parity not yet verified for promoted pilot",
       "hapa-artifacts | browser_walkable_pilot | score 67 | Unity acceptance_pending | gap Unity runtime parity not yet verified for promoted pilot",
       "hapa-avatar-dashboard | browser_walkable_pilot | score 67 | Unity acceptance_pending | gap Unity runtime parity not yet verified for promoted pilot",
@@ -171,11 +177,15 @@
       "hapa-lito | browser_walkable_pilot | score 67 | Unity acceptance_pending | gap Unity runtime parity not yet verified for promoted pilot",
       "hapa-living-comic | browser_walkable_pilot | score 67 | Unity acceptance_pending | gap Unity runtime parity not yet verified for promoted pilot",
       "hapa-llada-node | browser_walkable_pilot | score 67 | Unity acceptance_pending | gap Unity runtime parity not yet verified for promoted pilot",
+      "hapa-lore-intro-video | browser_walkable_pilot | score 67 | Unity acceptance_pending | gap Unity runtime parity not yet verified for promoted pilot",
       "hapa-lore-node | browser_walkable_pilot | score 67 | Unity acceptance_pending | gap Unity runtime parity not yet verified for promoted pilot",
       "hapa-luminastem-station | browser_walkable_pilot | score 67 | Unity acceptance_pending | gap Unity runtime parity not yet verified for promoted pilot",
+      "hapa-media-snapshot-12-25-2025 | browser_walkable_pilot | score 67 | Unity acceptance_pending | gap Unity runtime parity not yet verified for promoted pilot",
       "hapa-og | browser_walkable_pilot | score 67 | Unity acceptance_pending | gap Unity runtime parity not yet verified for promoted pilot",
       "hapa-opportunity-node | browser_walkable_pilot | score 67 | Unity acceptance_pending | gap Unity runtime parity not yet verified for promoted pilot",
       "hapa-overwatch-kanban | browser_walkable_pilot | score 67 | Unity acceptance_pending | gap Unity runtime parity not yet verified for promoted pilot",
+      "hapa-production-runs | browser_walkable_pilot | score 67 | Unity acceptance_pending | gap Unity runtime parity not yet verified for promoted pilot",
+      "hapa-proto-dev-alpha-oh-hi-m | browser_walkable_pilot | score 67 | Unity acceptance_pending | gap Unity runtime parity not yet verified for promoted pilot",
       "hapa-quest-keeper | browser_walkable_pilot | score 67 | Unity acceptance_pending | gap Unity runtime parity not yet verified for promoted pilot",
       "hapa-skills-app | browser_walkable_pilot | score 67 | Unity acceptance_pending | gap Unity runtime parity not yet verified for promoted pilot",
       "hapa-song-registry | browser_walkable_pilot | score 67 | Unity acceptance_pending | gap Unity runtime parity not yet verified for promoted pilot",
@@ -446,6 +456,91 @@
         "Do not claim hapa has original/reference source behavior parity.",
         "Do not claim hapa has physical phone acceptance.",
         "Do not claim hapa has full all-node ship parity."
+      ]
+    },
+    {
+      "nodeId": "hapa-ac",
+      "displayName": "hapa-ac",
+      "releaseLane": "operator_demo_browser_pilot",
+      "currentParityTier": "browser_walkable_pilot",
+      "browserRuntimeStatus": "browser_runtime_pilot",
+      "unityRuntimeStatus": "acceptance_pending",
+      "phoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "currentPresenterStatus": "missing_from_current_phase12_probe_rows",
+      "requiredPresenterStatus": "phase13_browser_pilot_presenter_row_required",
+      "parityScore": 67,
+      "shipClass": "Utility Scout",
+      "cardId": "hapa-ship-card-hapa-ac",
+      "profileId": "phase11-buildout-hapa-ac",
+      "hull": {
+        "archetype": "Utility Scout",
+        "family": "Utility Scout",
+        "silhouette": "compact scout body with survey antennae and modular cargo rails",
+        "material": "Uncommon metallic frame / steel-cyan",
+        "lighting": "#8ba4ad + #39d9ff state lights",
+        "moduleTags": [
+          "utility-discovered-node",
+          "discovered_local_candidate",
+          "prototype_expanded",
+          "medium"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "roomCount": 4,
+      "rooms": [
+        {
+          "id": "hapa-ac-bridge",
+          "name": "Bridge",
+          "panel": "Bridge Source Scout Panel",
+          "socket": "bridge-hapa-ac-card-socket",
+          "duty": "survey node: Bridge"
+        },
+        {
+          "id": "hapa-ac-utility-bay",
+          "name": "Utility Bay",
+          "panel": "Utility Bay Source Scout Panel",
+          "socket": "utility-bay-hapa-ac-card-socket",
+          "duty": "survey node: Utility Bay"
+        },
+        {
+          "id": "hapa-ac-cargo-rack",
+          "name": "Cargo Rack",
+          "panel": "Cargo Rack Source Scout Panel",
+          "socket": "cargo-rack-hapa-ac-card-socket",
+          "duty": "survey node: Cargo Rack"
+        },
+        {
+          "id": "hapa-ac-review-console",
+          "name": "Review Console",
+          "panel": "Review Console Source Scout Panel",
+          "socket": "review-console-hapa-ac-card-socket",
+          "duty": "survey node: Review Console"
+        }
+      ],
+      "shipSystems": {
+        "interiorRooms": "web_functional",
+        "workboard": "web_functional",
+        "telemetry": "web_functional",
+        "phoneControls": "acceptance_pending",
+        "unityRuntime": "acceptance_pending"
+      },
+      "requiredUnityPresenter": [
+        "Render a runtime-only browser-pilot ship presenter under BH_Phase13_BrowserPilotPresenters.",
+        "Expose node id, card id, profile id, ship class, hull family, current parity tier, and Unity acceptance-pending state.",
+        "Render four room markers from the Phase 11 buildout profile with panel, socket, and duty labels.",
+        "Route safe input/phone commands by targetId without enabling writer, source, service, prefab, scene, canon, or generated asset mutation.",
+        "Keep Unity runtime status as acceptance_pending until an explicit verifier proves presenter, rooms, HUD, and commands."
+      ],
+      "blockingGaps": [
+        "Unity runtime parity not yet verified for promoted pilot",
+        "original/reference behavior parity proof not yet recorded",
+        "physical phone per-node acceptance not yet recorded"
+      ],
+      "noGoClaims": [
+        "Do not claim hapa-ac is Unity-runtime verified from this plan.",
+        "Do not claim hapa-ac has original/reference source behavior parity.",
+        "Do not claim hapa-ac has physical phone acceptance.",
+        "Do not claim hapa-ac has full all-node ship parity."
       ]
     },
     {
@@ -1724,6 +1819,91 @@
       ]
     },
     {
+      "nodeId": "hapa-lore-intro-video",
+      "displayName": "Hapa_Lore_Intro_Video",
+      "releaseLane": "operator_demo_browser_pilot",
+      "currentParityTier": "browser_walkable_pilot",
+      "browserRuntimeStatus": "browser_runtime_pilot",
+      "unityRuntimeStatus": "acceptance_pending",
+      "phoneAcceptanceStatus": "agent_local_acceptance_ready",
+      "currentPresenterStatus": "missing_from_current_phase12_probe_rows",
+      "requiredPresenterStatus": "phase13_browser_pilot_presenter_row_required",
+      "parityScore": 67,
+      "shipClass": "Lore Archive Ark",
+      "cardId": "hapa-ship-card-hapa-lore-intro-video",
+      "profileId": "phase11-buildout-hapa-lore-intro-video",
+      "hull": {
+        "archetype": "Canon Archive Frigate",
+        "family": "Lore Archive Ark",
+        "silhouette": "vaulted archive ark with canon shelves and memory antennae",
+        "material": "Uncommon metallic frame / violet-gold",
+        "lighting": "#9a76ff + #f1c96a state lights",
+        "moduleTags": [
+          "archive-lore",
+          "discovered_local_candidate",
+          "runtime_built_out",
+          "medium"
+        ],
+        "assemblyNote": "Use existing runtime ship and interior scaffold; this profile enriches readable panels."
+      },
+      "roomCount": 4,
+      "rooms": [
+        {
+          "id": "hapa-lore-intro-video-archive",
+          "name": "Archive",
+          "panel": "Archive Canon And Memory Archive Panel",
+          "socket": "archive-hapa-lore-intro-video-card-socket",
+          "duty": "archive context: Archive"
+        },
+        {
+          "id": "hapa-lore-intro-video-index-hall",
+          "name": "Index Hall",
+          "panel": "Index Hall Canon And Memory Archive Panel",
+          "socket": "index-hall-hapa-lore-intro-video-card-socket",
+          "duty": "archive context: Index Hall"
+        },
+        {
+          "id": "hapa-lore-intro-video-lore-bridge",
+          "name": "Lore Bridge",
+          "panel": "Lore Bridge Canon And Memory Archive Panel",
+          "socket": "lore-bridge-hapa-lore-intro-video-card-socket",
+          "duty": "archive context: Lore Bridge"
+        },
+        {
+          "id": "hapa-lore-intro-video-review-alcove",
+          "name": "Review Alcove",
+          "panel": "Review Alcove Canon And Memory Archive Panel",
+          "socket": "review-alcove-hapa-lore-intro-video-card-socket",
+          "duty": "archive context: Review Alcove"
+        }
+      ],
+      "shipSystems": {
+        "interiorRooms": "web_functional",
+        "workboard": "web_functional",
+        "telemetry": "web_functional",
+        "phoneControls": "acceptance_pending",
+        "unityRuntime": "acceptance_pending"
+      },
+      "requiredUnityPresenter": [
+        "Render a runtime-only browser-pilot ship presenter under BH_Phase13_BrowserPilotPresenters.",
+        "Expose node id, card id, profile id, ship class, hull family, current parity tier, and Unity acceptance-pending state.",
+        "Render four room markers from the Phase 11 buildout profile with panel, socket, and duty labels.",
+        "Route safe input/phone commands by targetId without enabling writer, source, service, prefab, scene, canon, or generated asset mutation.",
+        "Keep Unity runtime status as acceptance_pending until an explicit verifier proves presenter, rooms, HUD, and commands."
+      ],
+      "blockingGaps": [
+        "Unity runtime parity not yet verified for promoted pilot",
+        "original/reference behavior parity proof not yet recorded",
+        "physical phone per-node acceptance not yet recorded"
+      ],
+      "noGoClaims": [
+        "Do not claim hapa-lore-intro-video is Unity-runtime verified from this plan.",
+        "Do not claim hapa-lore-intro-video has original/reference source behavior parity.",
+        "Do not claim hapa-lore-intro-video has physical phone acceptance.",
+        "Do not claim hapa-lore-intro-video has full all-node ship parity."
+      ]
+    },
+    {
       "nodeId": "hapa-lore-node",
       "displayName": "hapa-lore-node",
       "releaseLane": "operator_demo_browser_pilot",
@@ -1891,6 +2071,91 @@
         "Do not claim hapa-luminastem-station has original/reference source behavior parity.",
         "Do not claim hapa-luminastem-station has physical phone acceptance.",
         "Do not claim hapa-luminastem-station has full all-node ship parity."
+      ]
+    },
+    {
+      "nodeId": "hapa-media-snapshot-12-25-2025",
+      "displayName": "hapa-media-snapshot-12-25-2025",
+      "releaseLane": "operator_demo_browser_pilot",
+      "currentParityTier": "browser_walkable_pilot",
+      "browserRuntimeStatus": "browser_runtime_pilot",
+      "unityRuntimeStatus": "acceptance_pending",
+      "phoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "currentPresenterStatus": "missing_from_current_phase12_probe_rows",
+      "requiredPresenterStatus": "phase13_browser_pilot_presenter_row_required",
+      "parityScore": 67,
+      "shipClass": "Media Foundry Carrier",
+      "cardId": "hapa-ship-card-hapa-media-snapshot-12-25-2025",
+      "profileId": "phase11-buildout-hapa-media-snapshot-12-25-2025",
+      "hull": {
+        "archetype": "Media Fabricator Carrier",
+        "family": "Media Foundry Carrier",
+        "silhouette": "wide carrier hull with render bays, capture crane, and asset magazines",
+        "material": "Uncommon metallic frame / magenta-cyan",
+        "lighting": "#e849d5 + #41d9ff state lights",
+        "moduleTags": [
+          "media-factory",
+          "discovered_local_candidate",
+          "prototype_expanded",
+          "medium"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "roomCount": 4,
+      "rooms": [
+        {
+          "id": "hapa-media-snapshot-12-25-2025-render-deck",
+          "name": "Render Deck",
+          "panel": "Render Deck Media Production Carrier Panel",
+          "socket": "render-deck-hapa-media-snapshot-12-25-2025-card-socket",
+          "duty": "stage media: Render Deck"
+        },
+        {
+          "id": "hapa-media-snapshot-12-25-2025-avatar-bay",
+          "name": "Avatar Bay",
+          "panel": "Avatar Bay Media Production Carrier Panel",
+          "socket": "avatar-bay-hapa-media-snapshot-12-25-2025-card-socket",
+          "duty": "stage media: Avatar Bay"
+        },
+        {
+          "id": "hapa-media-snapshot-12-25-2025-review-theater",
+          "name": "Review Theater",
+          "panel": "Review Theater Media Production Carrier Panel",
+          "socket": "review-theater-hapa-media-snapshot-12-25-2025-card-socket",
+          "duty": "stage media: Review Theater"
+        },
+        {
+          "id": "hapa-media-snapshot-12-25-2025-cargo-bay",
+          "name": "Cargo Bay",
+          "panel": "Cargo Bay Media Production Carrier Panel",
+          "socket": "cargo-bay-hapa-media-snapshot-12-25-2025-card-socket",
+          "duty": "stage media: Cargo Bay"
+        }
+      ],
+      "shipSystems": {
+        "interiorRooms": "web_functional",
+        "workboard": "web_functional",
+        "telemetry": "web_functional",
+        "phoneControls": "acceptance_pending",
+        "unityRuntime": "acceptance_pending"
+      },
+      "requiredUnityPresenter": [
+        "Render a runtime-only browser-pilot ship presenter under BH_Phase13_BrowserPilotPresenters.",
+        "Expose node id, card id, profile id, ship class, hull family, current parity tier, and Unity acceptance-pending state.",
+        "Render four room markers from the Phase 11 buildout profile with panel, socket, and duty labels.",
+        "Route safe input/phone commands by targetId without enabling writer, source, service, prefab, scene, canon, or generated asset mutation.",
+        "Keep Unity runtime status as acceptance_pending until an explicit verifier proves presenter, rooms, HUD, and commands."
+      ],
+      "blockingGaps": [
+        "Unity runtime parity not yet verified for promoted pilot",
+        "original/reference behavior parity proof not yet recorded",
+        "physical phone per-node acceptance not yet recorded"
+      ],
+      "noGoClaims": [
+        "Do not claim hapa-media-snapshot-12-25-2025 is Unity-runtime verified from this plan.",
+        "Do not claim hapa-media-snapshot-12-25-2025 has original/reference source behavior parity.",
+        "Do not claim hapa-media-snapshot-12-25-2025 has physical phone acceptance.",
+        "Do not claim hapa-media-snapshot-12-25-2025 has full all-node ship parity."
       ]
     },
     {
@@ -2146,6 +2411,176 @@
         "Do not claim hapa-overwatch-kanban has original/reference source behavior parity.",
         "Do not claim hapa-overwatch-kanban has physical phone acceptance.",
         "Do not claim hapa-overwatch-kanban has full all-node ship parity."
+      ]
+    },
+    {
+      "nodeId": "hapa-production-runs",
+      "displayName": "hapa-production-runs",
+      "releaseLane": "operator_demo_browser_pilot",
+      "currentParityTier": "browser_walkable_pilot",
+      "browserRuntimeStatus": "browser_runtime_pilot",
+      "unityRuntimeStatus": "acceptance_pending",
+      "phoneAcceptanceStatus": "agent_local_acceptance_ready",
+      "currentPresenterStatus": "missing_from_current_phase12_probe_rows",
+      "requiredPresenterStatus": "phase13_browser_pilot_presenter_row_required",
+      "parityScore": 67,
+      "shipClass": "Utility Scout",
+      "cardId": "hapa-ship-card-hapa-production-runs",
+      "profileId": "phase11-buildout-hapa-production-runs",
+      "hull": {
+        "archetype": "Utility Scout",
+        "family": "Utility Scout",
+        "silhouette": "compact scout body with survey antennae and modular cargo rails",
+        "material": "Uncommon metallic frame / steel-cyan",
+        "lighting": "#8ba4ad + #39d9ff state lights",
+        "moduleTags": [
+          "utility-discovered-node",
+          "discovered_local_candidate",
+          "runtime_built_out",
+          "medium"
+        ],
+        "assemblyNote": "Use existing runtime ship and interior scaffold; this profile enriches readable panels."
+      },
+      "roomCount": 4,
+      "rooms": [
+        {
+          "id": "hapa-production-runs-bridge",
+          "name": "Bridge",
+          "panel": "Bridge Source Scout Panel",
+          "socket": "bridge-hapa-production-runs-card-socket",
+          "duty": "survey node: Bridge"
+        },
+        {
+          "id": "hapa-production-runs-utility-bay",
+          "name": "Utility Bay",
+          "panel": "Utility Bay Source Scout Panel",
+          "socket": "utility-bay-hapa-production-runs-card-socket",
+          "duty": "survey node: Utility Bay"
+        },
+        {
+          "id": "hapa-production-runs-cargo-rack",
+          "name": "Cargo Rack",
+          "panel": "Cargo Rack Source Scout Panel",
+          "socket": "cargo-rack-hapa-production-runs-card-socket",
+          "duty": "survey node: Cargo Rack"
+        },
+        {
+          "id": "hapa-production-runs-review-console",
+          "name": "Review Console",
+          "panel": "Review Console Source Scout Panel",
+          "socket": "review-console-hapa-production-runs-card-socket",
+          "duty": "survey node: Review Console"
+        }
+      ],
+      "shipSystems": {
+        "interiorRooms": "web_functional",
+        "workboard": "web_functional",
+        "telemetry": "web_functional",
+        "phoneControls": "acceptance_pending",
+        "unityRuntime": "acceptance_pending"
+      },
+      "requiredUnityPresenter": [
+        "Render a runtime-only browser-pilot ship presenter under BH_Phase13_BrowserPilotPresenters.",
+        "Expose node id, card id, profile id, ship class, hull family, current parity tier, and Unity acceptance-pending state.",
+        "Render four room markers from the Phase 11 buildout profile with panel, socket, and duty labels.",
+        "Route safe input/phone commands by targetId without enabling writer, source, service, prefab, scene, canon, or generated asset mutation.",
+        "Keep Unity runtime status as acceptance_pending until an explicit verifier proves presenter, rooms, HUD, and commands."
+      ],
+      "blockingGaps": [
+        "Unity runtime parity not yet verified for promoted pilot",
+        "original/reference behavior parity proof not yet recorded",
+        "physical phone per-node acceptance not yet recorded"
+      ],
+      "noGoClaims": [
+        "Do not claim hapa-production-runs is Unity-runtime verified from this plan.",
+        "Do not claim hapa-production-runs has original/reference source behavior parity.",
+        "Do not claim hapa-production-runs has physical phone acceptance.",
+        "Do not claim hapa-production-runs has full all-node ship parity."
+      ]
+    },
+    {
+      "nodeId": "hapa-proto-dev-alpha-oh-hi-m",
+      "displayName": "hapa-proto-dev-alpha-oh-hi-m",
+      "releaseLane": "operator_demo_browser_pilot",
+      "currentParityTier": "browser_walkable_pilot",
+      "browserRuntimeStatus": "browser_runtime_pilot",
+      "unityRuntimeStatus": "acceptance_pending",
+      "phoneAcceptanceStatus": "prototype_phone_preview_ready",
+      "currentPresenterStatus": "missing_from_current_phase12_probe_rows",
+      "requiredPresenterStatus": "phase13_browser_pilot_presenter_row_required",
+      "parityScore": 67,
+      "shipClass": "Command App Cruiser",
+      "cardId": "hapa-ship-card-hapa-proto-dev-alpha-oh-hi-m",
+      "profileId": "phase11-buildout-hapa-proto-dev-alpha-oh-hi-m",
+      "hull": {
+        "archetype": "Command App Cruiser",
+        "family": "Command App Cruiser",
+        "silhouette": "broad command spine with recessed workspace hangars",
+        "material": "Uncommon metallic frame / cyan-white",
+        "lighting": "#6bd9ff + #f1d36d state lights",
+        "moduleTags": [
+          "operator-app",
+          "discovered_local_candidate",
+          "prototype_expanded",
+          "medium"
+        ],
+        "assemblyNote": "Use this profile as the first promotion-ready design scaffold before runtime asset promotion."
+      },
+      "roomCount": 4,
+      "rooms": [
+        {
+          "id": "hapa-proto-dev-alpha-oh-hi-m-operator-bridge",
+          "name": "Operator Bridge",
+          "panel": "Operator Bridge Command And Control Panel",
+          "socket": "operator-bridge-hapa-proto-dev-alpha-oh-hi-m-card-socket",
+          "duty": "route workflow: Operator Bridge"
+        },
+        {
+          "id": "hapa-proto-dev-alpha-oh-hi-m-workspace",
+          "name": "Workspace",
+          "panel": "Workspace Command And Control Panel",
+          "socket": "workspace-hapa-proto-dev-alpha-oh-hi-m-card-socket",
+          "duty": "route workflow: Workspace"
+        },
+        {
+          "id": "hapa-proto-dev-alpha-oh-hi-m-panel-bay",
+          "name": "Panel Bay",
+          "panel": "Panel Bay Command And Control Panel",
+          "socket": "panel-bay-hapa-proto-dev-alpha-oh-hi-m-card-socket",
+          "duty": "route workflow: Panel Bay"
+        },
+        {
+          "id": "hapa-proto-dev-alpha-oh-hi-m-comms",
+          "name": "Comms",
+          "panel": "Comms Command And Control Panel",
+          "socket": "comms-hapa-proto-dev-alpha-oh-hi-m-card-socket",
+          "duty": "route workflow: Comms"
+        }
+      ],
+      "shipSystems": {
+        "interiorRooms": "web_functional",
+        "workboard": "web_functional",
+        "telemetry": "web_functional",
+        "phoneControls": "acceptance_pending",
+        "unityRuntime": "acceptance_pending"
+      },
+      "requiredUnityPresenter": [
+        "Render a runtime-only browser-pilot ship presenter under BH_Phase13_BrowserPilotPresenters.",
+        "Expose node id, card id, profile id, ship class, hull family, current parity tier, and Unity acceptance-pending state.",
+        "Render four room markers from the Phase 11 buildout profile with panel, socket, and duty labels.",
+        "Route safe input/phone commands by targetId without enabling writer, source, service, prefab, scene, canon, or generated asset mutation.",
+        "Keep Unity runtime status as acceptance_pending until an explicit verifier proves presenter, rooms, HUD, and commands."
+      ],
+      "blockingGaps": [
+        "Unity runtime parity not yet verified for promoted pilot",
+        "original/reference behavior parity proof not yet recorded",
+        "physical phone per-node acceptance not yet recorded"
+      ],
+      "noGoClaims": [
+        "Do not claim hapa-proto-dev-alpha-oh-hi-m is Unity-runtime verified from this plan.",
+        "Do not claim hapa-proto-dev-alpha-oh-hi-m has original/reference source behavior parity.",
+        "Do not claim hapa-proto-dev-alpha-oh-hi-m has physical phone acceptance.",
+        "Do not claim hapa-proto-dev-alpha-oh-hi-m has full all-node ship parity."
       ]
     },
     {
@@ -3354,7 +3789,7 @@
         "BrowserPilotPresenterRecord[]"
       ],
       "acceptance": [
-        "Returns exactly 37 browser-pilot records.",
+        "Returns exactly 42 browser-pilot records.",
         "Preserves unityRuntimeStatus=acceptance_pending for each pilot.",
         "Does not mutate the current 10-node Unity seed fleet manifest."
       ]
@@ -3384,6 +3819,7 @@
         "consul-node-proto",
         "cymatica",
         "hapa",
+        "hapa-ac",
         "hapa-agent-registry-node",
         "hapa-artifacts",
         "hapa-avatar-dashboard",
@@ -3399,11 +3835,15 @@
         "hapa-lito",
         "hapa-living-comic",
         "hapa-llada-node",
+        "hapa-lore-intro-video",
         "hapa-lore-node",
         "hapa-luminastem-station",
+        "hapa-media-snapshot-12-25-2025",
         "hapa-og",
         "hapa-opportunity-node",
         "hapa-overwatch-kanban",
+        "hapa-production-runs",
+        "hapa-proto-dev-alpha-oh-hi-m",
         "hapa-quest-keeper",
         "hapa-skills-app",
         "hapa-song-registry",
@@ -3423,6 +3863,7 @@
         "BH_Phase13_BrowserPilot_consul-node-proto",
         "BH_Phase13_BrowserPilot_cymatica",
         "BH_Phase13_BrowserPilot_hapa",
+        "BH_Phase13_BrowserPilot_hapa-ac",
         "BH_Phase13_BrowserPilot_hapa-agent-registry-node",
         "BH_Phase13_BrowserPilot_hapa-artifacts",
         "BH_Phase13_BrowserPilot_hapa-avatar-dashboard",
@@ -3438,11 +3879,15 @@
         "BH_Phase13_BrowserPilot_hapa-lito",
         "BH_Phase13_BrowserPilot_hapa-living-comic",
         "BH_Phase13_BrowserPilot_hapa-llada-node",
+        "BH_Phase13_BrowserPilot_hapa-lore-intro-video",
         "BH_Phase13_BrowserPilot_hapa-lore-node",
         "BH_Phase13_BrowserPilot_hapa-luminastem-station",
+        "BH_Phase13_BrowserPilot_hapa-media-snapshot-12-25-2025",
         "BH_Phase13_BrowserPilot_hapa-og",
         "BH_Phase13_BrowserPilot_hapa-opportunity-node",
         "BH_Phase13_BrowserPilot_hapa-overwatch-kanban",
+        "BH_Phase13_BrowserPilot_hapa-production-runs",
+        "BH_Phase13_BrowserPilot_hapa-proto-dev-alpha-oh-hi-m",
         "BH_Phase13_BrowserPilot_hapa-quest-keeper",
         "BH_Phase13_BrowserPilot_hapa-skills-app",
         "BH_Phase13_BrowserPilot_hapa-song-registry",
@@ -3474,7 +3919,7 @@
         "Room marker labels and optional sockets"
       ],
       "acceptance": [
-        "Renders 148 room markers across 37 pilots.",
+        "Renders 168 room markers across 42 pilots.",
         "Markers are visible as acceptance targets, not production collision/level-design claims."
       ]
     },
@@ -3510,7 +3955,7 @@
         "phase13_unity_browser_pilot_presenter_verifier.json"
       ],
       "acceptance": [
-        "Asserts 39 presenter rows: 2 seed anchors plus 37 browser pilots.",
+        "Asserts 44 presenter rows: 2 seed anchors plus 42 browser pilots.",
         "Asserts all pilot rows show browser_walkable_pilot and Unity acceptance_pending.",
         "Asserts fullParity, source behavior equivalence, and physical phone acceptance remain zero/false."
       ]
@@ -3548,7 +3993,7 @@
         "NodeShipView-compatible selection target or adapter",
         "HapaNodeControlTelemetry-compatible read-only surface"
       ],
-      "wiringRule": "Spawn one presenter each for consul-node-proto, cymatica, hapa, hapa-agent-registry-node, hapa-artifacts, hapa-avatar-dashboard, hapa-avatar-node, hapa-avatar-skill-cms, hapa-avatars-pose-references, hapa-crypto-node, hapa-cu, hapa-cultivation-suite, hapa-dash, hapa-drama, hapa-engines, hapa-lito, hapa-living-comic, hapa-llada-node, hapa-lore-node, hapa-luminastem-station, hapa-og, hapa-opportunity-node, hapa-overwatch-kanban, hapa-quest-keeper, hapa-skills-app, hapa-song-registry, hapa-space, hapa-spaceship-desktop-hijack, hapa-spec-scaffold, hapa-sprite-development, hapa-trellis, hapa-video, hapa-wiki-growth-agent, hapa-wiki-viewer, help-fund-hapa-capsule, overwatch, qwen-creative-writer-agent.",
+      "wiringRule": "Spawn one presenter each for consul-node-proto, cymatica, hapa, hapa-ac, hapa-agent-registry-node, hapa-artifacts, hapa-avatar-dashboard, hapa-avatar-node, hapa-avatar-skill-cms, hapa-avatars-pose-references, hapa-crypto-node, hapa-cu, hapa-cultivation-suite, hapa-dash, hapa-drama, hapa-engines, hapa-lito, hapa-living-comic, hapa-llada-node, hapa-lore-intro-video, hapa-lore-node, hapa-luminastem-station, hapa-media-snapshot-12-25-2025, hapa-og, hapa-opportunity-node, hapa-overwatch-kanban, hapa-production-runs, hapa-proto-dev-alpha-oh-hi-m, hapa-quest-keeper, hapa-skills-app, hapa-song-registry, hapa-space, hapa-spaceship-desktop-hijack, hapa-spec-scaffold, hapa-sprite-development, hapa-trellis, hapa-video, hapa-wiki-growth-agent, hapa-wiki-viewer, help-fund-hapa-capsule, overwatch, qwen-creative-writer-agent.",
       "currentStatus": "planned_runtime_only"
     },
     {
@@ -3567,7 +4012,7 @@
         "Phase12ShipParityHud row expansion or dedicated Phase13BrowserPilotHud",
         "Selected node truth-state panel"
       ],
-      "wiringRule": "Present 39 rows: hapa-dev-proto, hapa-mlx-station plus all browser pilots.",
+      "wiringRule": "Present 44 rows: hapa-dev-proto, hapa-mlx-station plus all browser pilots.",
       "currentStatus": "current_hud_limited_to_three_rows"
     }
   ],
@@ -3586,7 +4031,7 @@
       "id": "browser-pilot-presenter-rows-expanded",
       "label": "All browser pilots appear in Unity presenter rows",
       "requiredProof": [
-        "Rows include hapa-dev-proto, hapa-mlx-station plus consul-node-proto, cymatica, hapa, hapa-agent-registry-node, hapa-artifacts, hapa-avatar-dashboard, hapa-avatar-node, hapa-avatar-skill-cms, hapa-avatars-pose-references, hapa-crypto-node, hapa-cu, hapa-cultivation-suite, hapa-dash, hapa-drama, hapa-engines, hapa-lito, hapa-living-comic, hapa-llada-node, hapa-lore-node, hapa-luminastem-station, hapa-og, hapa-opportunity-node, hapa-overwatch-kanban, hapa-quest-keeper, hapa-skills-app, hapa-song-registry, hapa-space, hapa-spaceship-desktop-hijack, hapa-spec-scaffold, hapa-sprite-development, hapa-trellis, hapa-video, hapa-wiki-growth-agent, hapa-wiki-viewer, help-fund-hapa-capsule, overwatch, qwen-creative-writer-agent.",
+        "Rows include hapa-dev-proto, hapa-mlx-station plus consul-node-proto, cymatica, hapa, hapa-ac, hapa-agent-registry-node, hapa-artifacts, hapa-avatar-dashboard, hapa-avatar-node, hapa-avatar-skill-cms, hapa-avatars-pose-references, hapa-crypto-node, hapa-cu, hapa-cultivation-suite, hapa-dash, hapa-drama, hapa-engines, hapa-lito, hapa-living-comic, hapa-llada-node, hapa-lore-intro-video, hapa-lore-node, hapa-luminastem-station, hapa-media-snapshot-12-25-2025, hapa-og, hapa-opportunity-node, hapa-overwatch-kanban, hapa-production-runs, hapa-proto-dev-alpha-oh-hi-m, hapa-quest-keeper, hapa-skills-app, hapa-song-registry, hapa-space, hapa-spaceship-desktop-hijack, hapa-spec-scaffold, hapa-sprite-development, hapa-trellis, hapa-video, hapa-wiki-growth-agent, hapa-wiki-viewer, help-fund-hapa-capsule, overwatch, qwen-creative-writer-agent.",
         "HUD row builder no longer truncates the requested pilot row set to three rows."
       ],
       "currentStatus": "requires_hud_or_phase13_presenter_change",
@@ -3599,6 +4044,7 @@
         "Runtime presenter exists for consul-node-proto with node id, ship class, card id, and acceptance-pending label.",
         "Runtime presenter exists for cymatica with node id, ship class, card id, and acceptance-pending label.",
         "Runtime presenter exists for hapa with node id, ship class, card id, and acceptance-pending label.",
+        "Runtime presenter exists for hapa-ac with node id, ship class, card id, and acceptance-pending label.",
         "Runtime presenter exists for hapa-agent-registry-node with node id, ship class, card id, and acceptance-pending label.",
         "Runtime presenter exists for hapa-artifacts with node id, ship class, card id, and acceptance-pending label.",
         "Runtime presenter exists for hapa-avatar-dashboard with node id, ship class, card id, and acceptance-pending label.",
@@ -3614,11 +4060,15 @@
         "Runtime presenter exists for hapa-lito with node id, ship class, card id, and acceptance-pending label.",
         "Runtime presenter exists for hapa-living-comic with node id, ship class, card id, and acceptance-pending label.",
         "Runtime presenter exists for hapa-llada-node with node id, ship class, card id, and acceptance-pending label.",
+        "Runtime presenter exists for hapa-lore-intro-video with node id, ship class, card id, and acceptance-pending label.",
         "Runtime presenter exists for hapa-lore-node with node id, ship class, card id, and acceptance-pending label.",
         "Runtime presenter exists for hapa-luminastem-station with node id, ship class, card id, and acceptance-pending label.",
+        "Runtime presenter exists for hapa-media-snapshot-12-25-2025 with node id, ship class, card id, and acceptance-pending label.",
         "Runtime presenter exists for hapa-og with node id, ship class, card id, and acceptance-pending label.",
         "Runtime presenter exists for hapa-opportunity-node with node id, ship class, card id, and acceptance-pending label.",
         "Runtime presenter exists for hapa-overwatch-kanban with node id, ship class, card id, and acceptance-pending label.",
+        "Runtime presenter exists for hapa-production-runs with node id, ship class, card id, and acceptance-pending label.",
+        "Runtime presenter exists for hapa-proto-dev-alpha-oh-hi-m with node id, ship class, card id, and acceptance-pending label.",
         "Runtime presenter exists for hapa-quest-keeper with node id, ship class, card id, and acceptance-pending label.",
         "Runtime presenter exists for hapa-skills-app with node id, ship class, card id, and acceptance-pending label.",
         "Runtime presenter exists for hapa-song-registry with node id, ship class, card id, and acceptance-pending label.",
@@ -3644,6 +4094,7 @@
         "consul-node-proto: four room markers from Phase 11 buildout profile.",
         "cymatica: four room markers from Phase 11 buildout profile.",
         "hapa: four room markers from Phase 11 buildout profile.",
+        "hapa-ac: four room markers from Phase 11 buildout profile.",
         "hapa-agent-registry-node: four room markers from Phase 11 buildout profile.",
         "hapa-artifacts: four room markers from Phase 11 buildout profile.",
         "hapa-avatar-dashboard: four room markers from Phase 11 buildout profile.",
@@ -3659,11 +4110,15 @@
         "hapa-lito: four room markers from Phase 11 buildout profile.",
         "hapa-living-comic: four room markers from Phase 11 buildout profile.",
         "hapa-llada-node: four room markers from Phase 11 buildout profile.",
+        "hapa-lore-intro-video: four room markers from Phase 11 buildout profile.",
         "hapa-lore-node: four room markers from Phase 11 buildout profile.",
         "hapa-luminastem-station: four room markers from Phase 11 buildout profile.",
+        "hapa-media-snapshot-12-25-2025: four room markers from Phase 11 buildout profile.",
         "hapa-og: four room markers from Phase 11 buildout profile.",
         "hapa-opportunity-node: four room markers from Phase 11 buildout profile.",
         "hapa-overwatch-kanban: four room markers from Phase 11 buildout profile.",
+        "hapa-production-runs: four room markers from Phase 11 buildout profile.",
+        "hapa-proto-dev-alpha-oh-hi-m: four room markers from Phase 11 buildout profile.",
         "hapa-quest-keeper: four room markers from Phase 11 buildout profile.",
         "hapa-skills-app: four room markers from Phase 11 buildout profile.",
         "hapa-song-registry: four room markers from Phase 11 buildout profile.",
@@ -3689,6 +4144,7 @@
         "Focus, Recenter, EnterInterior, ExitInterior, and RoomCycle can target consul-node-proto without mutation.",
         "Focus, Recenter, EnterInterior, ExitInterior, and RoomCycle can target cymatica without mutation.",
         "Focus, Recenter, EnterInterior, ExitInterior, and RoomCycle can target hapa without mutation.",
+        "Focus, Recenter, EnterInterior, ExitInterior, and RoomCycle can target hapa-ac without mutation.",
         "Focus, Recenter, EnterInterior, ExitInterior, and RoomCycle can target hapa-agent-registry-node without mutation.",
         "Focus, Recenter, EnterInterior, ExitInterior, and RoomCycle can target hapa-artifacts without mutation.",
         "Focus, Recenter, EnterInterior, ExitInterior, and RoomCycle can target hapa-avatar-dashboard without mutation.",
@@ -3704,11 +4160,15 @@
         "Focus, Recenter, EnterInterior, ExitInterior, and RoomCycle can target hapa-lito without mutation.",
         "Focus, Recenter, EnterInterior, ExitInterior, and RoomCycle can target hapa-living-comic without mutation.",
         "Focus, Recenter, EnterInterior, ExitInterior, and RoomCycle can target hapa-llada-node without mutation.",
+        "Focus, Recenter, EnterInterior, ExitInterior, and RoomCycle can target hapa-lore-intro-video without mutation.",
         "Focus, Recenter, EnterInterior, ExitInterior, and RoomCycle can target hapa-lore-node without mutation.",
         "Focus, Recenter, EnterInterior, ExitInterior, and RoomCycle can target hapa-luminastem-station without mutation.",
+        "Focus, Recenter, EnterInterior, ExitInterior, and RoomCycle can target hapa-media-snapshot-12-25-2025 without mutation.",
         "Focus, Recenter, EnterInterior, ExitInterior, and RoomCycle can target hapa-og without mutation.",
         "Focus, Recenter, EnterInterior, ExitInterior, and RoomCycle can target hapa-opportunity-node without mutation.",
         "Focus, Recenter, EnterInterior, ExitInterior, and RoomCycle can target hapa-overwatch-kanban without mutation.",
+        "Focus, Recenter, EnterInterior, ExitInterior, and RoomCycle can target hapa-production-runs without mutation.",
+        "Focus, Recenter, EnterInterior, ExitInterior, and RoomCycle can target hapa-proto-dev-alpha-oh-hi-m without mutation.",
         "Focus, Recenter, EnterInterior, ExitInterior, and RoomCycle can target hapa-quest-keeper without mutation.",
         "Focus, Recenter, EnterInterior, ExitInterior, and RoomCycle can target hapa-skills-app without mutation.",
         "Focus, Recenter, EnterInterior, ExitInterior, and RoomCycle can target hapa-song-registry without mutation.",
@@ -3742,12 +4202,12 @@
   ],
   "verifierRequirements": [
     "Data hub indexes phase13_unity_browser_pilot_presenter_plan and source/Unity hashes match.",
-    "Browser-pilot data source returns exactly 37 pilots: consul-node-proto, cymatica, hapa, hapa-agent-registry-node, hapa-artifacts, hapa-avatar-dashboard, hapa-avatar-node, hapa-avatar-skill-cms, hapa-avatars-pose-references, hapa-crypto-node, hapa-cu, hapa-cultivation-suite, hapa-dash, hapa-drama, hapa-engines, hapa-lito, hapa-living-comic, hapa-llada-node, hapa-lore-node, hapa-luminastem-station, hapa-og, hapa-opportunity-node, hapa-overwatch-kanban, hapa-quest-keeper, hapa-skills-app, hapa-song-registry, hapa-space, hapa-spaceship-desktop-hijack, hapa-spec-scaffold, hapa-sprite-development, hapa-trellis, hapa-video, hapa-wiki-growth-agent, hapa-wiki-viewer, help-fund-hapa-capsule, overwatch, qwen-creative-writer-agent.",
-    "Presenter rows expand from current browser-pilot probe count 37 to all 37 pilots, with 2 seed anchors for context.",
+    "Browser-pilot data source returns exactly 42 pilots: consul-node-proto, cymatica, hapa, hapa-ac, hapa-agent-registry-node, hapa-artifacts, hapa-avatar-dashboard, hapa-avatar-node, hapa-avatar-skill-cms, hapa-avatars-pose-references, hapa-crypto-node, hapa-cu, hapa-cultivation-suite, hapa-dash, hapa-drama, hapa-engines, hapa-lito, hapa-living-comic, hapa-llada-node, hapa-lore-intro-video, hapa-lore-node, hapa-luminastem-station, hapa-media-snapshot-12-25-2025, hapa-og, hapa-opportunity-node, hapa-overwatch-kanban, hapa-production-runs, hapa-proto-dev-alpha-oh-hi-m, hapa-quest-keeper, hapa-skills-app, hapa-song-registry, hapa-space, hapa-spaceship-desktop-hijack, hapa-spec-scaffold, hapa-sprite-development, hapa-trellis, hapa-video, hapa-wiki-growth-agent, hapa-wiki-viewer, help-fund-hapa-capsule, overwatch, qwen-creative-writer-agent.",
+    "Presenter rows expand from current browser-pilot probe count 37 to all 42 pilots, with 2 seed anchors for context.",
     "Every browser-pilot row displays browser_walkable_pilot.",
     "Every browser-pilot row displays Unity acceptance_pending.",
     "Every browser-pilot presenter exposes card id, profile id, ship class, and hull family.",
-    "Every browser-pilot presenter exposes four room markers, for 148 total pilot room markers.",
+    "Every browser-pilot presenter exposes four room markers, for 168 total pilot room markers.",
     "Safe commands target each pilot by node id and reject unsupported or authority-crossing actions.",
     "Current Unity seed fleet remains 10 verified runtime ships unless a separate promotion proof changes it.",
     "sourceBehaviorEquivalenceVerified, physicalPhoneAccepted, and fullParityClaims remain zero/false."

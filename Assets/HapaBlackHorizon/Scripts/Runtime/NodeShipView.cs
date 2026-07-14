@@ -10,7 +10,7 @@ namespace HapaBlackHorizon.Runtime
         private const string SelectionRingName = "_SelectionRing";
         private const string FocusAnchorName = "BH_GreenFocusAnchor";
         private const string InteriorRootName = "_WalkableInterior";
-        private const float NodeLabelCharacterSize = 0.028f;
+        private const float NodeLabelCharacterSize = 0.022f;
 
         [SerializeField] private string defaultShipClass = "Sensor Picket";
         [SerializeField] private Material bodyMaterial;
@@ -23,6 +23,7 @@ namespace HapaBlackHorizon.Runtime
         private TextMesh labelText;
         private bool selected;
         private bool worldLabelsSuppressed;
+        private bool exteriorVisible = true;
 
         public FleetNode Node { get; private set; }
         public NodeRuntimeStateEntry RuntimeState { get; private set; }
@@ -51,20 +52,12 @@ namespace HapaBlackHorizon.Runtime
             selected = isSelected;
             if (selectionRing != null)
             {
-                selectionRing.enabled = selected;
+                selectionRing.enabled = selected && exteriorVisible;
             }
 
             if (labelText != null)
             {
                 labelText.color = selected ? Color.white : ResolveStatusColor(Node, RuntimeState);
-            }
-        }
-
-        private void Awake()
-        {
-            if (Node == null && transform.Find(VisualRootName) == null)
-            {
-                BuildVisuals();
             }
         }
 
@@ -137,6 +130,7 @@ namespace HapaBlackHorizon.Runtime
             CreateFocusAnchor();
             ConfigureSelectionCollider();
             SetSelected(selected);
+            SetExteriorVisible(exteriorVisible);
         }
 
         private void BuildSensorPicket(Material body, Material accent, Material status, Material dark)
@@ -240,7 +234,7 @@ namespace HapaBlackHorizon.Runtime
             selectionRing.widthMultiplier = 0.055f;
             selectionRing.sharedMaterial = CreateRuntimeMaterial("Selection Ring", color, 0f, 0.1f);
 
-            const float radius = 3.25f;
+            const float radius = 4.8f;
             for (var i = 0; i < selectionRing.positionCount; i++)
             {
                 var angle = (Mathf.PI * 2f * i) / selectionRing.positionCount;
@@ -252,13 +246,13 @@ namespace HapaBlackHorizon.Runtime
         {
             labelRoot = new GameObject(LabelName).transform;
             labelRoot.SetParent(transform, false);
-            labelRoot.localPosition = new Vector3(0f, 3.4f, 0f);
+            labelRoot.localPosition = ResolveLabelLocalPosition(Node);
 
             labelText = labelRoot.gameObject.AddComponent<TextMesh>();
             labelText.anchor = TextAnchor.MiddleCenter;
             labelText.alignment = TextAlignment.Center;
             labelText.fontSize = 42;
-            labelText.characterSize = NodeLabelCharacterSize;
+            labelText.characterSize = ResolveLabelCharacterSize(Node);
             labelText.color = statusColor;
             RefreshLabel();
             ApplyWorldLabelVisibility();
@@ -277,6 +271,12 @@ namespace HapaBlackHorizon.Runtime
                 return;
             }
 
+            if (IsJanusGatewayNode(Node))
+            {
+                labelText.text = Node.DisplayLabel + "\nGateway flagship";
+                return;
+            }
+
             var live = RuntimeState?.liveState;
             if (live != null && !string.IsNullOrWhiteSpace(live.overall))
             {
@@ -285,6 +285,28 @@ namespace HapaBlackHorizon.Runtime
             }
 
             labelText.text = Node.DisplayLabel + "\n" + Node.shipClass + " | " + Node.status;
+        }
+
+        private static Vector3 ResolveLabelLocalPosition(FleetNode node)
+        {
+            if (IsJanusGatewayNode(node))
+            {
+                return new Vector3(-3.85f, 5.25f, -1.45f);
+            }
+
+            return new Vector3(0f, 4.4f, 0f);
+        }
+
+        private static float ResolveLabelCharacterSize(FleetNode node)
+        {
+            return IsJanusGatewayNode(node) ? NodeLabelCharacterSize * 1.12f : NodeLabelCharacterSize;
+        }
+
+        private static bool IsJanusGatewayNode(FleetNode node)
+        {
+            var nodeId = node?.id ?? string.Empty;
+            return nodeId.Equals("hapa-spaceship-desktop-hijack", System.StringComparison.OrdinalIgnoreCase) ||
+                   nodeId.IndexOf("janus", System.StringComparison.OrdinalIgnoreCase) >= 0;
         }
 
         private void CreateFocusAnchor()
@@ -303,7 +325,7 @@ namespace HapaBlackHorizon.Runtime
             }
 
             sphere.center = new Vector3(0f, 0.25f, 0f);
-            sphere.radius = 3.35f;
+            sphere.radius = 4.55f;
         }
 
         private void ClearGeneratedChildren()
@@ -330,6 +352,30 @@ namespace HapaBlackHorizon.Runtime
             }
         }
 
+        public void SetExteriorVisible(bool visible)
+        {
+            exteriorVisible = visible;
+
+            if (visualRoot != null)
+            {
+                visualRoot.gameObject.SetActive(visible);
+            }
+
+            if (selectionRing != null)
+            {
+                selectionRing.gameObject.SetActive(visible);
+                selectionRing.enabled = selected && visible;
+            }
+
+            var collider = GetComponent<Collider>();
+            if (collider != null)
+            {
+                collider.enabled = visible;
+            }
+
+            ApplyWorldLabelVisibility();
+        }
+
         public void SetWorldLabelsSuppressed(bool suppressed)
         {
             worldLabelsSuppressed = suppressed;
@@ -346,7 +392,7 @@ namespace HapaBlackHorizon.Runtime
         {
             if (labelRoot != null)
             {
-                labelRoot.gameObject.SetActive(!worldLabelsSuppressed);
+                labelRoot.gameObject.SetActive(exteriorVisible && !worldLabelsSuppressed);
             }
         }
 

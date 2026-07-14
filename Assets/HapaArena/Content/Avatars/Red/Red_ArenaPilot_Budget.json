@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "hapa.arena-avatar-pilot-budget.v1",
+  "status": "internal-pilot",
+  "targetProfile": "Apple Silicon development workstation / Foundation Rules Proof",
+  "scope": "one expressive Avatar presentation; simulation authority excluded",
+  "budgets": {
+    "riggedGlbBytesMax": 33554432,
+    "lod0TrianglesMax": 130000,
+    "lod1TrianglesMax": 70000,
+    "lod2TrianglesMax": 25000,
+    "totalTrianglesMax": 225000,
+    "deformBonesMax": 100,
+    "materialSlotsMax": 16,
+    "requiredAnimationClips": 5,
+    "unityImportSecondsMax": 120,
+    "unityEditorResidentBytesMax": 268435456
+  },
+  "requiredHooks": [
+    "idle",
+    "move",
+    "basic_attack",
+    "skill",
+    "disable_return",
+    "reduced_motion",
+    "skill_vfx_origin",
+    "voice_audio_source",
+    "scale_reference",
+    "capsule_collider",
+    "three_level_lod_group",
+    "same_identity_fallback"
+  ],
+  "interpretation": {
+    "pass": "The pilot is technically fit for the internal Rules Proof profile.",
+    "fail": "Revise the asset or this versioned profile with profiler-backed rationale; do not hide the overage.",
+    "notClaimed": [
+      "minimum supported hardware",
+      "full 5v5 worst-case frame time",
+      "published Foundation presentation quality",
+      "human-observed silhouette or emotional quality"
+    ]
+  }
+}

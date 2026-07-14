@@ -1,0 +1,94 @@
+{
+  "taskId": "bh9-ship-05-avatar-bridge-actions",
+  "title": "Wire Avatar Foundry bridge actions",
+  "acceptedAtUtc": "2026-06-24T04:36:48Z",
+  "node": "hapa-avatar-node",
+  "location": "Avatar Foundry",
+  "build": {
+    "number": 54,
+    "unity": "6000.4.9f1",
+    "result": "Succeeded",
+    "errors": 0,
+    "warnings": 3,
+    "buildPath": "$HOME/Documents/Codex/2026-06-23/can-3/outputs/HapaBlackHorizon.app",
+    "reportPath": "/tmp/hapa_black_horizon_standalone_build_report.json",
+    "logPath": "$HOME/Documents/Codex/2026-06-23/can-3/work/unity-bh9-avatar-interior-texture-build-54.log"
+  },
+  "commands": {
+    "phoneBridge": [
+      "avatar-identity",
+      "avatar-rigs",
+      "avatar-crew",
+      "avatar-portrait",
+      "next-avatar-panel",
+      "previous-avatar-panel",
+      "clear-avatar-focus",
+      "return-avatar-room"
+    ],
+    "desktopFallback": [
+      "Identity",
+      "Rigs",
+      "Crew",
+      "Portrait",
+      "Next",
+      "Prev",
+      "Clear",
+      "Room"
+    ],
+    "defaults": {
+      "targetId": "hapa-avatar-node",
+      "taskId": "bh9-ship-05-avatar-interior-panels",
+      "socketId": "node-control-avatar-command",
+      "filterKind": "task"
+    }
+  },
+  "implementation": {
+    "unityRouter": "$HOME/hapa-space/Assets/HapaBlackHorizon/Scripts/Input/HapaInputRouter.cs",
+    "desktopPanel": "$HOME/hapa-space/Assets/HapaBlackHorizon/Scripts/UI/HapaDesktopCommandPanel.cs",
+    "phoneServer": "$HOME/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-phone-deck-bridge/server.mjs",
+    "phoneClient": "$HOME/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-phone-deck-bridge/public/app.js",
+    "summary": "Avatar-specific phone bridge commands, desktop compact controls, and Unity parser defaults now share the same safe visual target, socket, and panel task."
+  },
+  "verification": {
+    "build53FullSequence": {
+      "commandResultsPath": "$HOME/Documents/Codex/2026-06-23/can-3/work/bh9_avatar_bridge_actions_build53_command_results.jsonl",
+      "playerLogPath": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_player_avatar_bridge_build53.log",
+      "screenshotPath": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_avatar_bridge_actions_build53_window.png",
+      "commands": [
+        "SelectShip",
+        "EnterInterior",
+        "avatar-identity",
+        "avatar-rigs",
+        "avatar-crew",
+        "avatar-portrait",
+        "next-avatar-panel",
+        "previous-avatar-panel",
+        "ExitInterior",
+        "EnterInterior",
+        "return-avatar-room"
+      ],
+      "broadcastCountPerCommand": 1
+    },
+    "build54TextureSequence": {
+      "commandResultsPath": "$HOME/Documents/Codex/2026-06-23/can-3/work/bh9_avatar_interior_texture_build54_command_results.jsonl",
+      "playerLogPath": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_player_avatar_interior_texture_build54.log",
+      "screenshotPath": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_avatar_interior_texture_build54_window.png",
+      "lastUnityCommandId": "bh9_build54_avatar_portrait",
+      "bridgeHealth": "ok with one Unity client connected"
+    },
+    "runtimeLogLines": [
+      "Using kit exterior 'P_Spaceship_Falabella_FlyMode' for hapa-avatar-node; promoted accents: 11; renderers kept 108/346.",
+      "Using kit interior for hapa-avatar-node with 4 rooms and 11 kit prefabs.",
+      "Hapa node control telemetry received ApplyOverwatchFilter for 'hapa-avatar-node'. Card 'avatar-portrait-assets', socket 'node-control-avatar-command'."
+    ]
+  },
+  "acceptance": {
+    "phoneCanCycleAvatarPanels": true,
+    "desktopControlsMirrorPhoneActions": true,
+    "panelStateSurvivesExitAndReenter": true,
+    "worksWithoutPhysicalPhone": true,
+    "standaloneBuildVerified": true,
+    "runtimeMutation": false
+  },
+  "review": "Accepted. Phone and desktop can drive Avatar panel focus against the built app, and the no-phone desktop fallback exposes the same identity, rig, crew, portrait, cycle, clear, and room commands. The Avatar interior texture follow-up in build 54 improves the visual target for the same bridge flow."
+}

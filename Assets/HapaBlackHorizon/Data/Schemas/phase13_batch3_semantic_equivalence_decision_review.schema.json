@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hapa.local/schemas/phase13_batch3_semantic_equivalence_decision_review.schema.json",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "taskId",
+    "phase",
+    "truthStatus",
+    "source",
+    "summary",
+    "nodes",
+    "safety"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "0.1.0"
+    },
+    "generatedAt": {
+      "type": "string"
+    },
+    "taskId": {
+      "const": "phase13-batch3-semantic-equivalence-decision-review"
+    },
+    "phase": {
+      "type": "string"
+    },
+    "truthStatus": {
+      "const": "semantic_equivalence_decision_review_no_promotion"
+    },
+    "source": {
+      "type": "object"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "nodes": {
+      "type": "array"
+    },
+    "safety": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": false
+}

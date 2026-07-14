@@ -1,0 +1,1545 @@
+{
+  "schemaVersion": "0.1.0",
+  "generatedAt": "2026-06-04T20:58:20.547Z",
+  "taskId": "phase13-source-match-review-batch4-post-anchor-burndown",
+  "phase": "Phase 13 / Source Behavior Equivalence",
+  "truthStatus": "post_anchor_burndown_source_match_review_no_promotion",
+  "source": {
+    "sourceMatchReview": "hapa-fleet-compiler/phase13_source_match_decision_review_batch4.json",
+    "sourceMatchTaskId": "phase13-source-match-decision-review-batch4",
+    "sourceMatchDecisionHash": "c577f651b74480a67517ee02ae893e6f605a03313e808e8376d2ea81175316a0",
+    "anchorBurnDown": "hapa-fleet-compiler/phase13_batch4_source_anchor_gap_burndown.json",
+    "anchorBurnDownTaskId": "phase13-batch4-source-anchor-gap-burndown",
+    "anchorBurnDownHash": "c5114e14a4a92e1b3ef14b19c907127b19f4826c65d7fd470d0e67b4512a510e"
+  },
+  "summary": {
+    "nodeCount": 5,
+    "roomReviewCount": 20,
+    "originalCandidateSourceMatchRoomCount": 20,
+    "originalSourceMatchGapRoomCount": 0,
+    "readyForSeparateEquivalenceGateRoomCount": 20,
+    "postBurnDownGapRoomCount": 0,
+    "readyForSeparateEquivalenceGateNodeCount": 5,
+    "postBurnDownGapNodeCount": 0,
+    "originalPartialAnchorNodeCount": 5,
+    "originalMissingAnchorCount": 27,
+    "resolvedAnchorCount": 4,
+    "waivedAnchorCount": 23,
+    "unresolvedAnchorBlockerCount": 0,
+    "sourceBehaviorEquivalenceVerifiedCount": 0,
+    "physicalPhoneAcceptedCount": 0,
+    "unityBrowserPilotAcceptedCount": 0,
+    "fullParityClaims": 0,
+    "canonPromotedCount": 0,
+    "generatedAssetPromotedCount": 0,
+    "decisionStateCounts": {
+      "candidate_source_match_anchor_burndown_clear_pending_equivalence_gate": 20
+    },
+    "postBurnDownReviewHash": "db263f9fd20e9bfcd93d591f39f0c18ef2d570247b112a084ece225b9e54cf24"
+  },
+  "nodes": [
+    {
+      "nodeId": "overwatch",
+      "displayName": ".Overwatch",
+      "sourcePath": "$HOME/Desktop/.Overwatch",
+      "parityTier": "browser_walkable_pilot",
+      "shipClass": "Quest Relay Carrier",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "behaviorHypothesis": {
+        "nodeRole": "Operations knowledgebase",
+        "nodeMeaning": "Inventory, task inbox, reports, status board, source index, and cross-agent standards.",
+        "packageName": null,
+        "packageScripts": [],
+        "shipClass": "Quest Relay Carrier",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v10.json",
+        "proofTaskId": "phase13-runtime-browser-source-proof-runs-v10",
+        "generatedAt": "2026-06-03T23:55:38.536Z",
+        "command": "python3 -m compileall -q .",
+        "cwd": "$HOME/Desktop/.Overwatch",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 113,
+        "stdoutTail": "",
+        "stderrTail": "",
+        "outputHash": "6ec8c2b32e040388a7af59ab51b8004b88e0b5fd7963a52c373ce3476afa949b",
+        "proofState": "source_command_observed_not_equivalent"
+      },
+      "originalNodeDecision": "candidate_source_match_node_partial_anchors_pending_equivalence_gate",
+      "postBurnDownNodeDecision": "candidate_source_match_node_anchor_burndown_clear_pending_equivalence_gate",
+      "sourceAnchorReview": {
+        "originalMissingAnchorCount": 7,
+        "resolvedAnchorCount": 2,
+        "waivedAnchorCount": 5,
+        "unresolvedAnchorBlockerCount": 0,
+        "resolutionCounts": {
+          "waived_not_applicable_content_docs_or_unity_repository": 1,
+          "waived_not_applicable_content_or_docs_repository": 1,
+          "resolved_alternative_source_surface": 1,
+          "waived_manifest_absent_docs_readme_or_unity_protocol": 1,
+          "waived_metadata_absent_docs_content_or_unity_protocol": 1,
+          "resolved_found_channel_or_comms_surface": 1,
+          "waived_config_file_absent_documented_or_conventional_defaults": 1
+        },
+        "burnDownHashInputPresent": true
+      },
+      "captureEvidence": {
+        "url": "http://127.0.0.1:5177/web-demo.html?mode=interior&node=overwatch&v=phase13-batch4-capture",
+        "screenshotFileName": "overwatch.png",
+        "screenshotHash": "4f081374c812e6073f19ddd84d16827cb3a5a964e16578925fb205e35165086b",
+        "captureChecks": {
+          "selectedNodeMatches": true,
+          "allNodeSelectedMatches": true,
+          "interiorMode": true,
+          "interiorWalkable": true,
+          "workboardReady": true,
+          "workboardNodePresent": true,
+          "workboardPanelVisible": true,
+          "telemetryDatasetPresent": true,
+          "browserCanvasPresent": true,
+          "screenshotCaptured": true,
+          "fullParityUnclaimed": true,
+          "browserPilotTier": true,
+          "routeMatches": true
+        },
+        "roomRowsCaptured": 4
+      },
+      "roomReviews": [
+        {
+          "nodeId": "overwatch",
+          "roomIndex": 0,
+          "roomName": "Bridge",
+          "panel": "Bridge Work Queue Relay Panel",
+          "socket": "bridge-overwatch-card-socket",
+          "duty": "triage work: Bridge",
+          "sourceBehaviorTarget": "Operations knowledgebase / triage work: Bridge",
+          "originalMatchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+          "postBurnDownDecision": "candidate_source_match_anchor_burndown_clear_pending_equivalence_gate",
+          "sourceMatchCandidate": true,
+          "readyForSeparateEquivalenceGate": true,
+          "anchorReview": {
+            "originalMissingAnchorCount": 7,
+            "resolvedAnchorCount": 2,
+            "waivedAnchorCount": 5,
+            "unresolvedAnchorBlockerCount": 0,
+            "burnDownStatus": "anchor_burndown_clear"
+          },
+          "evidenceChecks": {
+            "sourceTargetMatches": true,
+            "generatedContractMatches": true,
+            "commandProofPassed": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "captureDecisionMatches": true,
+            "hasPartialSourceAnchors": true,
+            "hasMissingSourceAnchors": true,
+            "sourceAnchorCoverage": {
+              "total": 10,
+              "verifiedOrObserved": 3,
+              "missing": 7,
+              "statusCounts": {
+                "verified": 3,
+                "missing": 7
+              }
+            },
+            "screenshotFileName": "overwatch.png",
+            "screenshotHash": "4f081374c812e6073f19ddd84d16827cb3a5a964e16578925fb205e35165086b",
+            "unresolvedAnchorBlockersCleared": true,
+            "originalAnchorGapsPreservedForAudit": 7,
+            "burnDownEvidenceAvailable": true
+          },
+          "sourceBehaviorEquivalenceVerified": false,
+          "physicalPhoneAccepted": false,
+          "unityBrowserPilotAccepted": false,
+          "fullParityVerified": false,
+          "gaps": [],
+          "rationale": "Source-match evidence and generated room capture still line up, and Batch 4 anchor gaps are resolved or waived. This only clears the room for a separate source-behavior equivalence gate."
+        },
+        {
+          "nodeId": "overwatch",
+          "roomIndex": 1,
+          "roomName": "Dispatch",
+          "panel": "Dispatch Work Queue Relay Panel",
+          "socket": "dispatch-overwatch-card-socket",
+          "duty": "triage work: Dispatch",
+          "sourceBehaviorTarget": "Operations knowledgebase / triage work: Dispatch",
+          "originalMatchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+          "postBurnDownDecision": "candidate_source_match_anchor_burndown_clear_pending_equivalence_gate",
+          "sourceMatchCandidate": true,
+          "readyForSeparateEquivalenceGate": true,
+          "anchorReview": {
+            "originalMissingAnchorCount": 7,
+            "resolvedAnchorCount": 2,
+            "waivedAnchorCount": 5,
+            "unresolvedAnchorBlockerCount": 0,
+            "burnDownStatus": "anchor_burndown_clear"
+          },
+          "evidenceChecks": {
+            "sourceTargetMatches": true,
+            "generatedContractMatches": true,
+            "commandProofPassed": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "captureDecisionMatches": true,
+            "hasPartialSourceAnchors": true,
+            "hasMissingSourceAnchors": true,
+            "sourceAnchorCoverage": {
+              "total": 10,
+              "verifiedOrObserved": 3,
+              "missing": 7,
+              "statusCounts": {
+                "verified": 3,
+                "missing": 7
+              }
+            },
+            "screenshotFileName": "overwatch.png",
+            "screenshotHash": "4f081374c812e6073f19ddd84d16827cb3a5a964e16578925fb205e35165086b",
+            "unresolvedAnchorBlockersCleared": true,
+            "originalAnchorGapsPreservedForAudit": 7,
+            "burnDownEvidenceAvailable": true
+          },
+          "sourceBehaviorEquivalenceVerified": false,
+          "physicalPhoneAccepted": false,
+          "unityBrowserPilotAccepted": false,
+          "fullParityVerified": false,
+          "gaps": [],
+          "rationale": "Source-match evidence and generated room capture still line up, and Batch 4 anchor gaps are resolved or waived. This only clears the room for a separate source-behavior equivalence gate."
+        },
+        {
+          "nodeId": "overwatch",
+          "roomIndex": 2,
+          "roomName": "Review Gate",
+          "panel": "Review Gate Work Queue Relay Panel",
+          "socket": "review-gate-overwatch-card-socket",
+          "duty": "triage work: Review Gate",
+          "sourceBehaviorTarget": "Operations knowledgebase / triage work: Review Gate",
+          "originalMatchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+          "postBurnDownDecision": "candidate_source_match_anchor_burndown_clear_pending_equivalence_gate",
+          "sourceMatchCandidate": true,
+          "readyForSeparateEquivalenceGate": true,
+          "anchorReview": {
+            "originalMissingAnchorCount": 7,
+            "resolvedAnchorCount": 2,
+            "waivedAnchorCount": 5,
+            "unresolvedAnchorBlockerCount": 0,
+            "burnDownStatus": "anchor_burndown_clear"
+          },
+          "evidenceChecks": {
+            "sourceTargetMatches": true,
+            "generatedContractMatches": true,
+            "commandProofPassed": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "captureDecisionMatches": true,
+            "hasPartialSourceAnchors": true,
+            "hasMissingSourceAnchors": true,
+            "sourceAnchorCoverage": {
+              "total": 10,
+              "verifiedOrObserved": 3,
+              "missing": 7,
+              "statusCounts": {
+                "verified": 3,
+                "missing": 7
+              }
+            },
+            "screenshotFileName": "overwatch.png",
+            "screenshotHash": "4f081374c812e6073f19ddd84d16827cb3a5a964e16578925fb205e35165086b",
+            "unresolvedAnchorBlockersCleared": true,
+            "originalAnchorGapsPreservedForAudit": 7,
+            "burnDownEvidenceAvailable": true
+          },
+          "sourceBehaviorEquivalenceVerified": false,
+          "physicalPhoneAccepted": false,
+          "unityBrowserPilotAccepted": false,
+          "fullParityVerified": false,
+          "gaps": [],
+          "rationale": "Source-match evidence and generated room capture still line up, and Batch 4 anchor gaps are resolved or waived. This only clears the room for a separate source-behavior equivalence gate."
+        },
+        {
+          "nodeId": "overwatch",
+          "roomIndex": 3,
+          "roomName": "Comms",
+          "panel": "Comms Work Queue Relay Panel",
+          "socket": "comms-overwatch-card-socket",
+          "duty": "triage work: Comms",
+          "sourceBehaviorTarget": "Operations knowledgebase / triage work: Comms",
+          "originalMatchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+          "postBurnDownDecision": "candidate_source_match_anchor_burndown_clear_pending_equivalence_gate",
+          "sourceMatchCandidate": true,
+          "readyForSeparateEquivalenceGate": true,
+          "anchorReview": {
+            "originalMissingAnchorCount": 7,
+            "resolvedAnchorCount": 2,
+            "waivedAnchorCount": 5,
+            "unresolvedAnchorBlockerCount": 0,
+            "burnDownStatus": "anchor_burndown_clear"
+          },
+          "evidenceChecks": {
+            "sourceTargetMatches": true,
+            "generatedContractMatches": true,
+            "commandProofPassed": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "captureDecisionMatches": true,
+            "hasPartialSourceAnchors": true,
+            "hasMissingSourceAnchors": true,
+            "sourceAnchorCoverage": {
+              "total": 10,
+              "verifiedOrObserved": 3,
+              "missing": 7,
+              "statusCounts": {
+                "verified": 3,
+                "missing": 7
+              }
+            },
+            "screenshotFileName": "overwatch.png",
+            "screenshotHash": "4f081374c812e6073f19ddd84d16827cb3a5a964e16578925fb205e35165086b",
+            "unresolvedAnchorBlockersCleared": true,
+            "originalAnchorGapsPreservedForAudit": 7,
+            "burnDownEvidenceAvailable": true
+          },
+          "sourceBehaviorEquivalenceVerified": false,
+          "physicalPhoneAccepted": false,
+          "unityBrowserPilotAccepted": false,
+          "fullParityVerified": false,
+          "gaps": [],
+          "rationale": "Source-match evidence and generated room capture still line up, and Batch 4 anchor gaps are resolved or waived. This only clears the room for a separate source-behavior equivalence gate."
+        }
+      ],
+      "readyForSeparateEquivalenceGateRoomCount": 4,
+      "postBurnDownGapRoomCount": 0,
+      "nodeReadyForSeparateEquivalenceGate": true,
+      "nextRequiredGate": "run_source_behavior_equivalence_review_against_original_source_before_any_promotion",
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    },
+    {
+      "nodeId": "hapa-overwatch-kanban",
+      "displayName": "hapa-overwatch-kanban",
+      "sourcePath": "$HOME/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-overwatch-kanban",
+      "parityTier": "browser_walkable_pilot",
+      "shipClass": "Quest Relay Carrier",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "behaviorHypothesis": {
+        "nodeRole": "Reusable append-only Kanban app",
+        "nodeMeaning": "Owns project-specific Hapa Kanban event logs, board projections, and review gates.",
+        "packageName": "hapa-overwatch-kanban",
+        "packageScripts": [
+          "start",
+          "cli",
+          "smoke"
+        ],
+        "shipClass": "Quest Relay Carrier",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v1.json",
+        "proofTaskId": "phase13-runtime-browser-source-proof-runs-v1",
+        "generatedAt": "2026-06-03T22:05:56.929Z",
+        "command": "npm run smoke -- hapa-black-horizon-mvp",
+        "cwd": "$HOME/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-overwatch-kanban",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 143,
+        "stdoutTail": "ss\",\n      \"title\": \"Runtime interior cockpit pass\",\n      \"column\": \"done\",\n      \"owner\": \"Red\"\n    },\n    {\n      \"id\": \"phase3-asset-kit-promotion-protocol\",\n      \"title\": \"Unity asset kit promotion protocol\",\n      \"column\": \"done\",\n      \"owner\": \"Red\"\n    },\n    {\n      \"id\": \"phase3-onboarding-content-pack-v2\",\n      \"title\": \"Operator onboarding content pack v2\",\n      \"column\": \"done\",\n      \"owner\": \"Green\"\n    },\n    {\n      \"id\": \"phase3-operator-telemetry-dashboard-v1\",\n      \"title\": \"Operator telemetry dashboard v1\",\n      \"column\": \"done\",\n      \"owner\": \"Blue\"\n    },\n    {\n      \"id\": \"phase3-architecture-decision-record-pack\",\n      \"title\": \"Black Horizon architecture decision record pack\",\n      \"column\": \"done\",\n      \"owner\": \"Overwatch\"\n    },\n    {\n      \"id\": \"bug-demo-focus-interior-readability\",\n      \"title\": \"Fix demo focus/interior readability\",\n      \"column\": \"done\",\n      \"owner\": \"Red\"\n    },\n    {\n      \"id\": \"bug-phone-deck-control-wiring-audit\",\n      \"title\": \"Phone deck control wiring audit\",\n      \"column\": \"done\",\n      \"owner\": \"Green\"\n    },\n    {\n      \"id\": \"phase3b-demo-route-visual-qa-v2\",\n      \"title\": \"Demo route visual QA v2\",\n      \"column\": \"done\",\n      \"owner\": \"Green\"\n    },\n    {\n      \"id\": \"phase3b-unity-scene-contract-smoke-v2\",\n      \"title\": \"Unity scene contract smoke v2\",\n      \"column\": \"done\",\n      \"owner\": \"Red\"\n    },\n    {\n      \"id\": \"phase3b-phone-physical-acceptance-pack\",\n      \"title\": \"Physical phone acceptance evidence pack\",\n      \"column\": \"done\",\n      \"owner\": \"Green\"\n    },\n    {\n      \"id\": \"phase3b-generated-data-runtime-loader-contract\",\n      \"title\": \"Generated data runtime loader contract\",\n      \"column\": \"done\",\n      \"owner\": \"Blue\"\n    },\n    {\n      \"id\": \"phase3b-review-gate-operator-console-v2\",\n      \"title\": \"Review Gate operator console v2\",\n      \"column\": \"done\",\n      \"owner\": \"Overwatch\"\n    },\n    {\n      \"id\": \"phase3b-fleet-scale-expansion-questkeeper-slice\",\n      \"title\": \"Fleet scale expansion Quest Keeper slice\",\n      \"column\": \"done\",\n      \"owner\": \"Blue\"\n    },\n    {\n      \"id\": \"phase3b-ship-interior-capability-panels-v2\",\n      \"title\": \"Ship interior capability panels v2\",\n      \"column\": \"done\",\n      \"owner\": \"Red\"\n    },\n    {\n      \"id\": \"phase3b-crew-duty-scheduler-v1\",\n      \"title\": \"Crew duty scheduler v1\",\n      \"column\": \"done\",\n      \"owner\": \"Blue\"\n    },\n    {\n      \"id\": \"phase3b-orbit-epic-progress-binding-v2\",\n      \"title\": \"Orbit epic progress binding v2\",\n      \"column\": \"done\",\n      \"owner\": \"Green\"\n    },\n    {\n      \"id\": \"phase3b-cross-device-replay-capture-protocol\",\n      \"title\": \"Cross-device replay capture protocol\",\n      \"column\": \"done\",\n      \"owner\": \"Green\"\n    },\n    {\n      \"id\": \"phase3b-janus-anvil-lance-live-readiness-gates\",\n      \"title\": \"Janus Anvil Lance live readiness gates\",\n      \"column\": \"done\",\n      \"owner\": \"Blue\"\n    },\n    {\n      \"id\": \"phase3b-promotion-workbench-v2-authority-dry-run\",\n      \"title\": \"Promotion workbench v2 authority dry-run\",\n      \"column\": \"done\",\n      \"owner\": \"Red\"\n    },\n    {\n      \"id\": \"hapa-black-horizon-mvp-docs-pass\",\n      \"title\": \"Review local docs and source-truth entry points\",\n      \"column\": \"done\",\n      \"owner\": \"QuestKeeper\"\n    }\n  ],\n  \"downloads\": [],\n  \"provenance\": {\n    \"project_id\": \"hapa-black-horizon-mvp\",\n    \"record_owner\": \"hapa-overwatch-kanban\",\n    \"event_log\": \"$HOME/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-overwatch-kanban/data/hapa-black-horizon-mvp/events.ndjson\"\n  }\n}\n",
+        "stderrTail": "",
+        "outputHash": "aa6518b7a052ee8242e2d5b399a47ae205c15a0f6dc5052b7a40c7cd4d38a675",
+        "proofState": "read_only_source_command_passed_not_equivalent"
+      },
+      "originalNodeDecision": "candidate_source_match_node_partial_anchors_pending_equivalence_gate",
+      "postBurnDownNodeDecision": "candidate_source_match_node_anchor_burndown_clear_pending_equivalence_gate",
+      "sourceAnchorReview": {
+        "originalMissingAnchorCount": 5,
+        "resolvedAnchorCount": 1,
+        "waivedAnchorCount": 4,
+        "unresolvedAnchorBlockerCount": 0,
+        "resolutionCounts": {
+          "waived_not_applicable_node_runtime": 1,
+          "waived_manifest_absent_docs_readme_or_unity_protocol": 1,
+          "resolved_found_metadata": 1,
+          "waived_channel_file_absent_not_required_for_batch4_source_match": 1,
+          "waived_config_file_absent_documented_or_conventional_defaults": 1
+        },
+        "burnDownHashInputPresent": true
+      },
+      "captureEvidence": {
+        "url": "http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-overwatch-kanban&v=phase13-batch4-capture",
+        "screenshotFileName": "hapa-overwatch-kanban.png",
+        "screenshotHash": "da26ca39e3fe035cfb31f5a8a54f6e305d1f87b4ba34f5779649f46d6889de03",
+        "captureChecks": {
+          "selectedNodeMatches": true,
+          "allNodeSelectedMatches": true,
+          "interiorMode": true,
+          "interiorWalkable": true,
+          "workboardReady": true,
+          "workboardNodePresent": true,
+          "workboardPanelVisible": true,
+          "telemetryDatasetPresent": true,
+          "browserCanvasPresent": true,
+          "screenshotCaptured": true,
+          "fullParityUnclaimed": true,
+          "browserPilotTier": true,
+          "routeMatches": true
+        },
+        "roomRowsCaptured": 4
+      },
+      "roomReviews": [
+        {
+          "nodeId": "hapa-overwatch-kanban",
+          "roomIndex": 0,
+          "roomName": "Bridge",
+          "panel": "Bridge Work Queue Relay Panel",
+          "socket": "bridge-hapa-overwatch-kanban-card-socket",
+          "duty": "triage work: Bridge",
+          "sourceBehaviorTarget": "Reusable append-only Kanban app / triage work: Bridge",
+          "originalMatchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+          "postBurnDownDecision": "candidate_source_match_anchor_burndown_clear_pending_equivalence_gate",
+          "sourceMatchCandidate": true,
+          "readyForSeparateEquivalenceGate": true,
+          "anchorReview": {
+            "originalMissingAnchorCount": 5,
+            "resolvedAnchorCount": 1,
+            "waivedAnchorCount": 4,
+            "unresolvedAnchorBlockerCount": 0,
+            "burnDownStatus": "anchor_burndown_clear"
+          },
+          "evidenceChecks": {
+            "sourceTargetMatches": true,
+            "generatedContractMatches": true,
+            "commandProofPassed": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "captureDecisionMatches": true,
+            "hasPartialSourceAnchors": true,
+            "hasMissingSourceAnchors": true,
+            "sourceAnchorCoverage": {
+              "total": 10,
+              "verifiedOrObserved": 5,
+              "missing": 5,
+              "statusCounts": {
+                "verified": 4,
+                "missing": 5,
+                "observed_source": 1
+              }
+            },
+            "screenshotFileName": "hapa-overwatch-kanban.png",
+            "screenshotHash": "da26ca39e3fe035cfb31f5a8a54f6e305d1f87b4ba34f5779649f46d6889de03",
+            "unresolvedAnchorBlockersCleared": true,
+            "originalAnchorGapsPreservedForAudit": 5,
+            "burnDownEvidenceAvailable": true
+          },
+          "sourceBehaviorEquivalenceVerified": false,
+          "physicalPhoneAccepted": false,
+          "unityBrowserPilotAccepted": false,
+          "fullParityVerified": false,
+          "gaps": [],
+          "rationale": "Source-match evidence and generated room capture still line up, and Batch 4 anchor gaps are resolved or waived. This only clears the room for a separate source-behavior equivalence gate."
+        },
+        {
+          "nodeId": "hapa-overwatch-kanban",
+          "roomIndex": 1,
+          "roomName": "Dispatch",
+          "panel": "Dispatch Work Queue Relay Panel",
+          "socket": "dispatch-hapa-overwatch-kanban-card-socket",
+          "duty": "triage work: Dispatch",
+          "sourceBehaviorTarget": "Reusable append-only Kanban app / triage work: Dispatch",
+          "originalMatchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+          "postBurnDownDecision": "candidate_source_match_anchor_burndown_clear_pending_equivalence_gate",
+          "sourceMatchCandidate": true,
+          "readyForSeparateEquivalenceGate": true,
+          "anchorReview": {
+            "originalMissingAnchorCount": 5,
+            "resolvedAnchorCount": 1,
+            "waivedAnchorCount": 4,
+            "unresolvedAnchorBlockerCount": 0,
+            "burnDownStatus": "anchor_burndown_clear"
+          },
+          "evidenceChecks": {
+            "sourceTargetMatches": true,
+            "generatedContractMatches": true,
+            "commandProofPassed": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "captureDecisionMatches": true,
+            "hasPartialSourceAnchors": true,
+            "hasMissingSourceAnchors": true,
+            "sourceAnchorCoverage": {
+              "total": 10,
+              "verifiedOrObserved": 5,
+              "missing": 5,
+              "statusCounts": {
+                "verified": 4,
+                "missing": 5,
+                "observed_source": 1
+              }
+            },
+            "screenshotFileName": "hapa-overwatch-kanban.png",
+            "screenshotHash": "da26ca39e3fe035cfb31f5a8a54f6e305d1f87b4ba34f5779649f46d6889de03",
+            "unresolvedAnchorBlockersCleared": true,
+            "originalAnchorGapsPreservedForAudit": 5,
+            "burnDownEvidenceAvailable": true
+          },
+          "sourceBehaviorEquivalenceVerified": false,
+          "physicalPhoneAccepted": false,
+          "unityBrowserPilotAccepted": false,
+          "fullParityVerified": false,
+          "gaps": [],
+          "rationale": "Source-match evidence and generated room capture still line up, and Batch 4 anchor gaps are resolved or waived. This only clears the room for a separate source-behavior equivalence gate."
+        },
+        {
+          "nodeId": "hapa-overwatch-kanban",
+          "roomIndex": 2,
+          "roomName": "Review Gate",
+          "panel": "Review Gate Work Queue Relay Panel",
+          "socket": "review-gate-hapa-overwatch-kanban-card-socket",
+          "duty": "triage work: Review Gate",
+          "sourceBehaviorTarget": "Reusable append-only Kanban app / triage work: Review Gate",
+          "originalMatchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+          "postBurnDownDecision": "candidate_source_match_anchor_burndown_clear_pending_equivalence_gate",
+          "sourceMatchCandidate": true,
+          "readyForSeparateEquivalenceGate": true,
+          "anchorReview": {
+            "originalMissingAnchorCount": 5,
+            "resolvedAnchorCount": 1,
+            "waivedAnchorCount": 4,
+            "unresolvedAnchorBlockerCount": 0,
+            "burnDownStatus": "anchor_burndown_clear"
+          },
+          "evidenceChecks": {
+            "sourceTargetMatches": true,
+            "generatedContractMatches": true,
+            "commandProofPassed": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "captureDecisionMatches": true,
+            "hasPartialSourceAnchors": true,
+            "hasMissingSourceAnchors": true,
+            "sourceAnchorCoverage": {
+              "total": 10,
+              "verifiedOrObserved": 5,
+              "missing": 5,
+              "statusCounts": {
+                "verified": 4,
+                "missing": 5,
+                "observed_source": 1
+              }
+            },
+            "screenshotFileName": "hapa-overwatch-kanban.png",
+            "screenshotHash": "da26ca39e3fe035cfb31f5a8a54f6e305d1f87b4ba34f5779649f46d6889de03",
+            "unresolvedAnchorBlockersCleared": true,
+            "originalAnchorGapsPreservedForAudit": 5,
+            "burnDownEvidenceAvailable": true
+          },
+          "sourceBehaviorEquivalenceVerified": false,
+          "physicalPhoneAccepted": false,
+          "unityBrowserPilotAccepted": false,
+          "fullParityVerified": false,
+          "gaps": [],
+          "rationale": "Source-match evidence and generated room capture still line up, and Batch 4 anchor gaps are resolved or waived. This only clears the room for a separate source-behavior equivalence gate."
+        },
+        {
+          "nodeId": "hapa-overwatch-kanban",
+          "roomIndex": 3,
+          "roomName": "Comms",
+          "panel": "Comms Work Queue Relay Panel",
+          "socket": "comms-hapa-overwatch-kanban-card-socket",
+          "duty": "triage work: Comms",
+          "sourceBehaviorTarget": "Reusable append-only Kanban app / triage work: Comms",
+          "originalMatchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+          "postBurnDownDecision": "candidate_source_match_anchor_burndown_clear_pending_equivalence_gate",
+          "sourceMatchCandidate": true,
+          "readyForSeparateEquivalenceGate": true,
+          "anchorReview": {
+            "originalMissingAnchorCount": 5,
+            "resolvedAnchorCount": 1,
+            "waivedAnchorCount": 4,
+            "unresolvedAnchorBlockerCount": 0,
+            "burnDownStatus": "anchor_burndown_clear"
+          },
+          "evidenceChecks": {
+            "sourceTargetMatches": true,
+            "generatedContractMatches": true,
+            "commandProofPassed": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "captureDecisionMatches": true,
+            "hasPartialSourceAnchors": true,
+            "hasMissingSourceAnchors": true,
+            "sourceAnchorCoverage": {
+              "total": 10,
+              "verifiedOrObserved": 5,
+              "missing": 5,
+              "statusCounts": {
+                "verified": 4,
+                "missing": 5,
+                "observed_source": 1
+              }
+            },
+            "screenshotFileName": "hapa-overwatch-kanban.png",
+            "screenshotHash": "da26ca39e3fe035cfb31f5a8a54f6e305d1f87b4ba34f5779649f46d6889de03",
+            "unresolvedAnchorBlockersCleared": true,
+            "originalAnchorGapsPreservedForAudit": 5,
+            "burnDownEvidenceAvailable": true
+          },
+          "sourceBehaviorEquivalenceVerified": false,
+          "physicalPhoneAccepted": false,
+          "unityBrowserPilotAccepted": false,
+          "fullParityVerified": false,
+          "gaps": [],
+          "rationale": "Source-match evidence and generated room capture still line up, and Batch 4 anchor gaps are resolved or waived. This only clears the room for a separate source-behavior equivalence gate."
+        }
+      ],
+      "readyForSeparateEquivalenceGateRoomCount": 4,
+      "postBurnDownGapRoomCount": 0,
+      "nodeReadyForSeparateEquivalenceGate": true,
+      "nextRequiredGate": "run_source_behavior_equivalence_review_against_original_source_before_any_promotion",
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    },
+    {
+      "nodeId": "hapa-agent-registry-node",
+      "displayName": "hapa-agent-registry-node",
+      "sourcePath": "$HOME/Desktop/hapa-agent-registry-node",
+      "parityTier": "browser_walkable_pilot",
+      "shipClass": "Agent Registry Tender",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "behaviorHypothesis": {
+        "nodeRole": "Agent registry",
+        "nodeMeaning": "Agent profiles, avatar jobs, identity, onboarding metadata.",
+        "packageName": "hapa-agent-registry-node",
+        "packageScripts": [
+          "start",
+          "test"
+        ],
+        "shipClass": "Agent Registry Tender",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v3.json",
+        "proofTaskId": "phase13-runtime-browser-source-proof-runs-v3",
+        "generatedAt": "2026-06-03T23:45:02.911Z",
+        "command": "npm test",
+        "cwd": "$HOME/Desktop/hapa-agent-registry-node",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 8545,
+        "stdoutTail": "\n> hapa-agent-registry-node@0.1.0 test\n> node --test\n\n✔ hapa-agent-registry-node self test (365.772667ms)\nℹ tests 1\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 8416.722334\n",
+        "stderrTail": "",
+        "outputHash": "dca384cad31322c97336a9907412597e7c7ab52a07e5971ac205cd4ce6b23506",
+        "proofState": "read_only_source_command_passed_not_equivalent"
+      },
+      "originalNodeDecision": "candidate_source_match_node_partial_anchors_pending_equivalence_gate",
+      "postBurnDownNodeDecision": "candidate_source_match_node_anchor_burndown_clear_pending_equivalence_gate",
+      "sourceAnchorReview": {
+        "originalMissingAnchorCount": 5,
+        "resolvedAnchorCount": 0,
+        "waivedAnchorCount": 5,
+        "unresolvedAnchorBlockerCount": 0,
+        "resolutionCounts": {
+          "waived_not_applicable_node_runtime": 1,
+          "waived_manifest_absent_docs_readme_or_unity_protocol": 1,
+          "waived_metadata_absent_docs_content_or_unity_protocol": 1,
+          "waived_channel_file_absent_not_required_for_batch4_source_match": 1,
+          "waived_config_file_absent_documented_or_conventional_defaults": 1
+        },
+        "burnDownHashInputPresent": true
+      },
+      "captureEvidence": {
+        "url": "http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-agent-registry-node&v=phase13-batch4-capture",
+        "screenshotFileName": "hapa-agent-registry-node.png",
+        "screenshotHash": "73d8fba4e3831acd084688118e89fbc5eee102b5067a9e4674922663bbeff15e",
+        "captureChecks": {
+          "selectedNodeMatches": true,
+          "allNodeSelectedMatches": true,
+          "interiorMode": true,
+          "interiorWalkable": true,
+          "workboardReady": true,
+          "workboardNodePresent": true,
+          "workboardPanelVisible": true,
+          "telemetryDatasetPresent": true,
+          "browserCanvasPresent": true,
+          "screenshotCaptured": true,
+          "fullParityUnclaimed": true,
+          "browserPilotTier": true,
+          "routeMatches": true
+        },
+        "roomRowsCaptured": 4
+      },
+      "roomReviews": [
+        {
+          "nodeId": "hapa-agent-registry-node",
+          "roomIndex": 0,
+          "roomName": "Crew Registry",
+          "panel": "Crew Registry Crew Dispatch Panel",
+          "socket": "crew-registry-hapa-agent-registry-node-card-socket",
+          "duty": "dispatch crew: Crew Registry",
+          "sourceBehaviorTarget": "Agent registry / dispatch crew: Crew Registry",
+          "originalMatchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+          "postBurnDownDecision": "candidate_source_match_anchor_burndown_clear_pending_equivalence_gate",
+          "sourceMatchCandidate": true,
+          "readyForSeparateEquivalenceGate": true,
+          "anchorReview": {
+            "originalMissingAnchorCount": 5,
+            "resolvedAnchorCount": 0,
+            "waivedAnchorCount": 5,
+            "unresolvedAnchorBlockerCount": 0,
+            "burnDownStatus": "anchor_burndown_clear"
+          },
+          "evidenceChecks": {
+            "sourceTargetMatches": true,
+            "generatedContractMatches": true,
+            "commandProofPassed": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "captureDecisionMatches": true,
+            "hasPartialSourceAnchors": true,
+            "hasMissingSourceAnchors": true,
+            "sourceAnchorCoverage": {
+              "total": 10,
+              "verifiedOrObserved": 5,
+              "missing": 5,
+              "statusCounts": {
+                "verified": 4,
+                "missing": 5,
+                "observed_source": 1
+              }
+            },
+            "screenshotFileName": "hapa-agent-registry-node.png",
+            "screenshotHash": "73d8fba4e3831acd084688118e89fbc5eee102b5067a9e4674922663bbeff15e",
+            "unresolvedAnchorBlockersCleared": true,
+            "originalAnchorGapsPreservedForAudit": 5,
+            "burnDownEvidenceAvailable": true
+          },
+          "sourceBehaviorEquivalenceVerified": false,
+          "physicalPhoneAccepted": false,
+          "unityBrowserPilotAccepted": false,
+          "fullParityVerified": false,
+          "gaps": [],
+          "rationale": "Source-match evidence and generated room capture still line up, and Batch 4 anchor gaps are resolved or waived. This only clears the room for a separate source-behavior equivalence gate."
+        },
+        {
+          "nodeId": "hapa-agent-registry-node",
+          "roomIndex": 1,
+          "roomName": "Dispatch Bay",
+          "panel": "Dispatch Bay Crew Dispatch Panel",
+          "socket": "dispatch-bay-hapa-agent-registry-node-card-socket",
+          "duty": "dispatch crew: Dispatch Bay",
+          "sourceBehaviorTarget": "Agent registry / dispatch crew: Dispatch Bay",
+          "originalMatchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+          "postBurnDownDecision": "candidate_source_match_anchor_burndown_clear_pending_equivalence_gate",
+          "sourceMatchCandidate": true,
+          "readyForSeparateEquivalenceGate": true,
+          "anchorReview": {
+            "originalMissingAnchorCount": 5,
+            "resolvedAnchorCount": 0,
+            "waivedAnchorCount": 5,
+            "unresolvedAnchorBlockerCount": 0,
+            "burnDownStatus": "anchor_burndown_clear"
+          },
+          "evidenceChecks": {
+            "sourceTargetMatches": true,
+            "generatedContractMatches": true,
+            "commandProofPassed": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "captureDecisionMatches": true,
+            "hasPartialSourceAnchors": true,
+            "hasMissingSourceAnchors": true,
+            "sourceAnchorCoverage": {
+              "total": 10,
+              "verifiedOrObserved": 5,
+              "missing": 5,
+              "statusCounts": {
+                "verified": 4,
+                "missing": 5,
+                "observed_source": 1
+              }
+            },
+            "screenshotFileName": "hapa-agent-registry-node.png",
+            "screenshotHash": "73d8fba4e3831acd084688118e89fbc5eee102b5067a9e4674922663bbeff15e",
+            "unresolvedAnchorBlockersCleared": true,
+            "originalAnchorGapsPreservedForAudit": 5,
+            "burnDownEvidenceAvailable": true
+          },
+          "sourceBehaviorEquivalenceVerified": false,
+          "physicalPhoneAccepted": false,
+          "unityBrowserPilotAccepted": false,
+          "fullParityVerified": false,
+          "gaps": [],
+          "rationale": "Source-match evidence and generated room capture still line up, and Batch 4 anchor gaps are resolved or waived. This only clears the room for a separate source-behavior equivalence gate."
+        },
+        {
+          "nodeId": "hapa-agent-registry-node",
+          "roomIndex": 2,
+          "roomName": "Protocol Console",
+          "panel": "Protocol Console Crew Dispatch Panel",
+          "socket": "protocol-console-hapa-agent-registry-node-card-socket",
+          "duty": "dispatch crew: Protocol Console",
+          "sourceBehaviorTarget": "Agent registry / dispatch crew: Protocol Console",
+          "originalMatchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+          "postBurnDownDecision": "candidate_source_match_anchor_burndown_clear_pending_equivalence_gate",
+          "sourceMatchCandidate": true,
+          "readyForSeparateEquivalenceGate": true,
+          "anchorReview": {
+            "originalMissingAnchorCount": 5,
+            "resolvedAnchorCount": 0,
+            "waivedAnchorCount": 5,
+            "unresolvedAnchorBlockerCount": 0,
+            "burnDownStatus": "anchor_burndown_clear"
+          },
+          "evidenceChecks": {
+            "sourceTargetMatches": true,
+            "generatedContractMatches": true,
+            "commandProofPassed": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "captureDecisionMatches": true,
+            "hasPartialSourceAnchors": true,
+            "hasMissingSourceAnchors": true,
+            "sourceAnchorCoverage": {
+              "total": 10,
+              "verifiedOrObserved": 5,
+              "missing": 5,
+              "statusCounts": {
+                "verified": 4,
+                "missing": 5,
+                "observed_source": 1
+              }
+            },
+            "screenshotFileName": "hapa-agent-registry-node.png",
+            "screenshotHash": "73d8fba4e3831acd084688118e89fbc5eee102b5067a9e4674922663bbeff15e",
+            "unresolvedAnchorBlockersCleared": true,
+            "originalAnchorGapsPreservedForAudit": 5,
+            "burnDownEvidenceAvailable": true
+          },
+          "sourceBehaviorEquivalenceVerified": false,
+          "physicalPhoneAccepted": false,
+          "unityBrowserPilotAccepted": false,
+          "fullParityVerified": false,
+          "gaps": [],
+          "rationale": "Source-match evidence and generated room capture still line up, and Batch 4 anchor gaps are resolved or waived. This only clears the room for a separate source-behavior equivalence gate."
+        },
+        {
+          "nodeId": "hapa-agent-registry-node",
+          "roomIndex": 3,
+          "roomName": "Recruitment",
+          "panel": "Recruitment Crew Dispatch Panel",
+          "socket": "recruitment-hapa-agent-registry-node-card-socket",
+          "duty": "dispatch crew: Recruitment",
+          "sourceBehaviorTarget": "Agent registry / dispatch crew: Recruitment",
+          "originalMatchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+          "postBurnDownDecision": "candidate_source_match_anchor_burndown_clear_pending_equivalence_gate",
+          "sourceMatchCandidate": true,
+          "readyForSeparateEquivalenceGate": true,
+          "anchorReview": {
+            "originalMissingAnchorCount": 5,
+            "resolvedAnchorCount": 0,
+            "waivedAnchorCount": 5,
+            "unresolvedAnchorBlockerCount": 0,
+            "burnDownStatus": "anchor_burndown_clear"
+          },
+          "evidenceChecks": {
+            "sourceTargetMatches": true,
+            "generatedContractMatches": true,
+            "commandProofPassed": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "captureDecisionMatches": true,
+            "hasPartialSourceAnchors": true,
+            "hasMissingSourceAnchors": true,
+            "sourceAnchorCoverage": {
+              "total": 10,
+              "verifiedOrObserved": 5,
+              "missing": 5,
+              "statusCounts": {
+                "verified": 4,
+                "missing": 5,
+                "observed_source": 1
+              }
+            },
+            "screenshotFileName": "hapa-agent-registry-node.png",
+            "screenshotHash": "73d8fba4e3831acd084688118e89fbc5eee102b5067a9e4674922663bbeff15e",
+            "unresolvedAnchorBlockersCleared": true,
+            "originalAnchorGapsPreservedForAudit": 5,
+            "burnDownEvidenceAvailable": true
+          },
+          "sourceBehaviorEquivalenceVerified": false,
+          "physicalPhoneAccepted": false,
+          "unityBrowserPilotAccepted": false,
+          "fullParityVerified": false,
+          "gaps": [],
+          "rationale": "Source-match evidence and generated room capture still line up, and Batch 4 anchor gaps are resolved or waived. This only clears the room for a separate source-behavior equivalence gate."
+        }
+      ],
+      "readyForSeparateEquivalenceGateRoomCount": 4,
+      "postBurnDownGapRoomCount": 0,
+      "nodeReadyForSeparateEquivalenceGate": true,
+      "nextRequiredGate": "run_source_behavior_equivalence_review_against_original_source_before_any_promotion",
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    },
+    {
+      "nodeId": "hapa-quest-keeper",
+      "displayName": "hapa-quest-keeper",
+      "sourcePath": "$HOME/Desktop/hapa-quest-keeper",
+      "parityTier": "browser_walkable_pilot",
+      "shipClass": "Quest Relay Carrier",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "behaviorHypothesis": {
+        "nodeRole": "Consolidated quest and Kanban audit node",
+        "nodeMeaning": "Shows Hapa-wide work state, board coverage, metrics, and cross-board discussion context.",
+        "packageName": "hapa-quest-keeper",
+        "packageScripts": [
+          "start",
+          "api",
+          "cli",
+          "audit:boards",
+          "enrich:boards",
+          "refresh:boards",
+          "self-test",
+          "test"
+        ],
+        "shipClass": "Quest Relay Carrier",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v3.json",
+        "proofTaskId": "phase13-runtime-browser-source-proof-runs-v3",
+        "generatedAt": "2026-06-03T23:45:02.911Z",
+        "command": "npm test",
+        "cwd": "$HOME/Desktop/hapa-quest-keeper",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 257,
+        "stdoutTail": "\n> hapa-quest-keeper@0.1.0 test\n> node --test\n\n✔ slugify creates stable protocol ids (0.432042ms)\n✔ buildQuestSummary reads Kanban event logs and audits node coverage (13.346041ms)\n✔ ensureBoardsForInventory creates protocol boards for supplied inventory (4.607708ms)\n✔ API serves health and consolidated summary (17.902ms)\nℹ tests 4\nℹ suites 0\nℹ pass 4\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 125.232875\n",
+        "stderrTail": "",
+        "outputHash": "1d68b02d22f061946584063982d63fbb3394244435ebff9625395d16bf2da353",
+        "proofState": "read_only_source_command_passed_not_equivalent"
+      },
+      "originalNodeDecision": "candidate_source_match_node_partial_anchors_pending_equivalence_gate",
+      "postBurnDownNodeDecision": "candidate_source_match_node_anchor_burndown_clear_pending_equivalence_gate",
+      "sourceAnchorReview": {
+        "originalMissingAnchorCount": 4,
+        "resolvedAnchorCount": 0,
+        "waivedAnchorCount": 4,
+        "unresolvedAnchorBlockerCount": 0,
+        "resolutionCounts": {
+          "waived_not_applicable_node_runtime": 1,
+          "waived_metadata_absent_docs_content_or_unity_protocol": 1,
+          "waived_channel_file_absent_not_required_for_batch4_source_match": 1,
+          "waived_config_file_absent_documented_or_conventional_defaults": 1
+        },
+        "burnDownHashInputPresent": true
+      },
+      "captureEvidence": {
+        "url": "http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-quest-keeper&v=phase13-batch4-capture",
+        "screenshotFileName": "hapa-quest-keeper.png",
+        "screenshotHash": "c8483ca336fe121026865a629723bec7e548122b8d4546d1bf54f1d7d4ef0d6c",
+        "captureChecks": {
+          "selectedNodeMatches": true,
+          "allNodeSelectedMatches": true,
+          "interiorMode": true,
+          "interiorWalkable": true,
+          "workboardReady": true,
+          "workboardNodePresent": true,
+          "workboardPanelVisible": true,
+          "telemetryDatasetPresent": true,
+          "browserCanvasPresent": true,
+          "screenshotCaptured": true,
+          "fullParityUnclaimed": true,
+          "browserPilotTier": true,
+          "routeMatches": true
+        },
+        "roomRowsCaptured": 4
+      },
+      "roomReviews": [
+        {
+          "nodeId": "hapa-quest-keeper",
+          "roomIndex": 0,
+          "roomName": "Bridge",
+          "panel": "Bridge Work Queue Relay Panel",
+          "socket": "bridge-hapa-quest-keeper-card-socket",
+          "duty": "triage work: Bridge",
+          "sourceBehaviorTarget": "Consolidated quest and Kanban audit node / triage work: Bridge",
+          "originalMatchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+          "postBurnDownDecision": "candidate_source_match_anchor_burndown_clear_pending_equivalence_gate",
+          "sourceMatchCandidate": true,
+          "readyForSeparateEquivalenceGate": true,
+          "anchorReview": {
+            "originalMissingAnchorCount": 4,
+            "resolvedAnchorCount": 0,
+            "waivedAnchorCount": 4,
+            "unresolvedAnchorBlockerCount": 0,
+            "burnDownStatus": "anchor_burndown_clear"
+          },
+          "evidenceChecks": {
+            "sourceTargetMatches": true,
+            "generatedContractMatches": true,
+            "commandProofPassed": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "captureDecisionMatches": true,
+            "hasPartialSourceAnchors": true,
+            "hasMissingSourceAnchors": true,
+            "sourceAnchorCoverage": {
+              "total": 10,
+              "verifiedOrObserved": 6,
+              "missing": 4,
+              "statusCounts": {
+                "verified": 5,
+                "missing": 4,
+                "observed_source": 1
+              }
+            },
+            "screenshotFileName": "hapa-quest-keeper.png",
+            "screenshotHash": "c8483ca336fe121026865a629723bec7e548122b8d4546d1bf54f1d7d4ef0d6c",
+            "unresolvedAnchorBlockersCleared": true,
+            "originalAnchorGapsPreservedForAudit": 4,
+            "burnDownEvidenceAvailable": true
+          },
+          "sourceBehaviorEquivalenceVerified": false,
+          "physicalPhoneAccepted": false,
+          "unityBrowserPilotAccepted": false,
+          "fullParityVerified": false,
+          "gaps": [],
+          "rationale": "Source-match evidence and generated room capture still line up, and Batch 4 anchor gaps are resolved or waived. This only clears the room for a separate source-behavior equivalence gate."
+        },
+        {
+          "nodeId": "hapa-quest-keeper",
+          "roomIndex": 1,
+          "roomName": "Dispatch",
+          "panel": "Dispatch Work Queue Relay Panel",
+          "socket": "dispatch-hapa-quest-keeper-card-socket",
+          "duty": "triage work: Dispatch",
+          "sourceBehaviorTarget": "Consolidated quest and Kanban audit node / triage work: Dispatch",
+          "originalMatchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+          "postBurnDownDecision": "candidate_source_match_anchor_burndown_clear_pending_equivalence_gate",
+          "sourceMatchCandidate": true,
+          "readyForSeparateEquivalenceGate": true,
+          "anchorReview": {
+            "originalMissingAnchorCount": 4,
+            "resolvedAnchorCount": 0,
+            "waivedAnchorCount": 4,
+            "unresolvedAnchorBlockerCount": 0,
+            "burnDownStatus": "anchor_burndown_clear"
+          },
+          "evidenceChecks": {
+            "sourceTargetMatches": true,
+            "generatedContractMatches": true,
+            "commandProofPassed": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "captureDecisionMatches": true,
+            "hasPartialSourceAnchors": true,
+            "hasMissingSourceAnchors": true,
+            "sourceAnchorCoverage": {
+              "total": 10,
+              "verifiedOrObserved": 6,
+              "missing": 4,
+              "statusCounts": {
+                "verified": 5,
+                "missing": 4,
+                "observed_source": 1
+              }
+            },
+            "screenshotFileName": "hapa-quest-keeper.png",
+            "screenshotHash": "c8483ca336fe121026865a629723bec7e548122b8d4546d1bf54f1d7d4ef0d6c",
+            "unresolvedAnchorBlockersCleared": true,
+            "originalAnchorGapsPreservedForAudit": 4,
+            "burnDownEvidenceAvailable": true
+          },
+          "sourceBehaviorEquivalenceVerified": false,
+          "physicalPhoneAccepted": false,
+          "unityBrowserPilotAccepted": false,
+          "fullParityVerified": false,
+          "gaps": [],
+          "rationale": "Source-match evidence and generated room capture still line up, and Batch 4 anchor gaps are resolved or waived. This only clears the room for a separate source-behavior equivalence gate."
+        },
+        {
+          "nodeId": "hapa-quest-keeper",
+          "roomIndex": 2,
+          "roomName": "Review Gate",
+          "panel": "Review Gate Work Queue Relay Panel",
+          "socket": "review-gate-hapa-quest-keeper-card-socket",
+          "duty": "triage work: Review Gate",
+          "sourceBehaviorTarget": "Consolidated quest and Kanban audit node / triage work: Review Gate",
+          "originalMatchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+          "postBurnDownDecision": "candidate_source_match_anchor_burndown_clear_pending_equivalence_gate",
+          "sourceMatchCandidate": true,
+          "readyForSeparateEquivalenceGate": true,
+          "anchorReview": {
+            "originalMissingAnchorCount": 4,
+            "resolvedAnchorCount": 0,
+            "waivedAnchorCount": 4,
+            "unresolvedAnchorBlockerCount": 0,
+            "burnDownStatus": "anchor_burndown_clear"
+          },
+          "evidenceChecks": {
+            "sourceTargetMatches": true,
+            "generatedContractMatches": true,
+            "commandProofPassed": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "captureDecisionMatches": true,
+            "hasPartialSourceAnchors": true,
+            "hasMissingSourceAnchors": true,
+            "sourceAnchorCoverage": {
+              "total": 10,
+              "verifiedOrObserved": 6,
+              "missing": 4,
+              "statusCounts": {
+                "verified": 5,
+                "missing": 4,
+                "observed_source": 1
+              }
+            },
+            "screenshotFileName": "hapa-quest-keeper.png",
+            "screenshotHash": "c8483ca336fe121026865a629723bec7e548122b8d4546d1bf54f1d7d4ef0d6c",
+            "unresolvedAnchorBlockersCleared": true,
+            "originalAnchorGapsPreservedForAudit": 4,
+            "burnDownEvidenceAvailable": true
+          },
+          "sourceBehaviorEquivalenceVerified": false,
+          "physicalPhoneAccepted": false,
+          "unityBrowserPilotAccepted": false,
+          "fullParityVerified": false,
+          "gaps": [],
+          "rationale": "Source-match evidence and generated room capture still line up, and Batch 4 anchor gaps are resolved or waived. This only clears the room for a separate source-behavior equivalence gate."
+        },
+        {
+          "nodeId": "hapa-quest-keeper",
+          "roomIndex": 3,
+          "roomName": "Comms",
+          "panel": "Comms Work Queue Relay Panel",
+          "socket": "comms-hapa-quest-keeper-card-socket",
+          "duty": "triage work: Comms",
+          "sourceBehaviorTarget": "Consolidated quest and Kanban audit node / triage work: Comms",
+          "originalMatchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+          "postBurnDownDecision": "candidate_source_match_anchor_burndown_clear_pending_equivalence_gate",
+          "sourceMatchCandidate": true,
+          "readyForSeparateEquivalenceGate": true,
+          "anchorReview": {
+            "originalMissingAnchorCount": 4,
+            "resolvedAnchorCount": 0,
+            "waivedAnchorCount": 4,
+            "unresolvedAnchorBlockerCount": 0,
+            "burnDownStatus": "anchor_burndown_clear"
+          },
+          "evidenceChecks": {
+            "sourceTargetMatches": true,
+            "generatedContractMatches": true,
+            "commandProofPassed": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "captureDecisionMatches": true,
+            "hasPartialSourceAnchors": true,
+            "hasMissingSourceAnchors": true,
+            "sourceAnchorCoverage": {
+              "total": 10,
+              "verifiedOrObserved": 6,
+              "missing": 4,
+              "statusCounts": {
+                "verified": 5,
+                "missing": 4,
+                "observed_source": 1
+              }
+            },
+            "screenshotFileName": "hapa-quest-keeper.png",
+            "screenshotHash": "c8483ca336fe121026865a629723bec7e548122b8d4546d1bf54f1d7d4ef0d6c",
+            "unresolvedAnchorBlockersCleared": true,
+            "originalAnchorGapsPreservedForAudit": 4,
+            "burnDownEvidenceAvailable": true
+          },
+          "sourceBehaviorEquivalenceVerified": false,
+          "physicalPhoneAccepted": false,
+          "unityBrowserPilotAccepted": false,
+          "fullParityVerified": false,
+          "gaps": [],
+          "rationale": "Source-match evidence and generated room capture still line up, and Batch 4 anchor gaps are resolved or waived. This only clears the room for a separate source-behavior equivalence gate."
+        }
+      ],
+      "readyForSeparateEquivalenceGateRoomCount": 4,
+      "postBurnDownGapRoomCount": 0,
+      "nodeReadyForSeparateEquivalenceGate": true,
+      "nextRequiredGate": "run_source_behavior_equivalence_review_against_original_source_before_any_promotion",
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    },
+    {
+      "nodeId": "hapa-cultivation-suite",
+      "displayName": "hapa-cultivation-suite",
+      "sourcePath": "$HOME/Desktop/pulse-node-proto-dev/hapa-cultivation-suite",
+      "parityTier": "browser_walkable_pilot",
+      "shipClass": "Card Foundry Cruiser",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "behaviorHypothesis": {
+        "nodeRole": "Protocol tooling",
+        "nodeMeaning": "Pulse/cultivation monorepo for capsule apps, workers, and growth mechanics.",
+        "packageName": "hapa-cultivation-suite",
+        "packageScripts": [
+          "build",
+          "build:zip",
+          "validate:capsules",
+          "validate",
+          "test",
+          "e2e"
+        ],
+        "shipClass": "Card Foundry Cruiser",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v3.json",
+        "proofTaskId": "phase13-runtime-browser-source-proof-runs-v3",
+        "generatedAt": "2026-06-03T23:45:02.911Z",
+        "command": "npm test",
+        "cwd": "$HOME/Desktop/pulse-node-proto-dev/hapa-cultivation-suite",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 4690,
+        "stdoutTail": "\n> test\n> npm --workspaces run test --if-present\n\n\n> @hapa/hapa-port-schema@0.1.0 test\n> npm run build && node --test \"test/**/*.test.js\"\n\n\n> @hapa/hapa-port-schema@0.1.0 build\n> tsc -p tsconfig.build.json\n\n✔ hapa-port CLI: export -> validate-forge -> forge-to-handoff (139.867583ms)\n✔ forge export zip -> validate -> handoff zip (9.867875ms)\nℹ tests 2\nℹ suites 0\nℹ pass 2\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 184.814416\n\n> @hapa/spine-protocol@0.1.0 test\n> npm run build && node --test \"test/**/*.test.js\"\n\n\n> @hapa/spine-protocol@0.1.0 build\n> tsc -p tsconfig.build.json\n\n✔ hapa-spine CLI: lifecycle + state matches reduceJobState (180.638708ms)\n✔ hapa-spine CLI: redirect makes job terminal (181.842791ms)\n✔ reduceJobState: redirected is terminal and includes target (1.263333ms)\n✔ claimJob: redirected jobs are terminal (0.433125ms)\n✔ replaceJobOutput: overwrites outputs without changing terminal status (0.124041ms)\n✔ replayJob: resets derived state so job can be re-claimed (0.130333ms)\nℹ tests 6\nℹ suites 0\nℹ pass 6\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 408.807709\n\n> @hapa/hapa-parity-api@0.1.0 test\n> npm --prefix ../.. --workspace @hapa/spine-protocol run build && npm --prefix ../.. --workspace @hapa/hapa-port-schema run build && npm run build && node --test \"test/**/*.test.js\"\n\n\n> @hapa/spine-protocol@0.1.0 build\n> tsc -p tsconfig.build.json\n\n\n> @hapa/hapa-port-schema@0.1.0 build\n> tsc -p tsconfig.build.json\n\n\n> @hapa/hapa-parity-api@0.1.0 build\n> tsc -p tsconfig.build.json\n\n✔ hapa-parity-api: contract: /health returns ok + service (17.044167ms)\n✔ hapa-parity-api: contract: more missing required fields return 400 w/ specific error (12.830625ms)\n✔ hapa-parity-api: contract: GET unknown path returns 404 not_found (1.697833ms)\n✔ hapa-parity-api: contract: invalid JSON returns 400 invalid_json (1.605917ms)\n✔ hapa-parity-api: contract: wrong method returns 405 method_not_allowed (1.277375ms)\n✔ hapa-parity-api: contract: missing required fields return 400 w/ specific error (3.002667ms)\n✔ hapa-parity-api: contract: POST unknown path returns 404 not_found (1.57375ms)\n✔ hapa-parity-api: contract: hapa-port export invalid body returns 400 invalid_body (1.5605ms)\n✔ hapa-parity-api: contract: spine job-claim missing workerId returns 400 missing_workerId (1.290166ms)\n✔ hapa-parity-api: contract: spine job-claim missing ttlMs returns 400 missing_ttlMs (1.3715ms)\n✔ hapa-parity-api: contract: unknown spine state returns 404 spine not found error (2.321709ms)\n✔ hapa-parity-api: hapa-port endpoints match direct library results (37.01325ms)\n✔ hapa-parity-api: hapa-port CLI output matches HTTP output (normalized) (171.444708ms)\n✔ hapa-parity-api: spine lifecycle + state matches reduceJobState (file store) (33.237417ms)\n✔ hapa-parity-api: spine redirect makes job terminal (memory store) (8.168417ms)\n✔ hapa-parity-api: spine CLI JSON matches HTTP JSON (file store) (255.101708ms)\n✔ hapa-parity-api: spine redirect makes job terminal (CLI vs HTTP) (161.126333ms)\nℹ tests 17\nℹ suites 0\nℹ pass 17\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 481.7855\n\n> @hapa/hapa-pulse-worker@0.1.0 test\n> npm run build && node --test \"test/**/*.test.js\"\n\n\n> @hapa/hapa-pulse-worker@0.1.0 build\n> tsc -p tsconfig.build.json\n\n✔ pulse worker writes artifact json and prints output path (46.289083ms)\n✔ pulse worker --once emits digest + run spine + export zip (+ optional handoff) (63.716125ms)\nℹ tests 2\nℹ suites 0\nℹ pass 2\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 161.319084\n",
+        "stderrTail": "",
+        "outputHash": "dfbd4b302df43a5dee175f38e2ea8b7c889194b98013c416efeeb439f91bf2a1",
+        "proofState": "read_only_source_command_passed_not_equivalent"
+      },
+      "originalNodeDecision": "candidate_source_match_node_partial_anchors_pending_equivalence_gate",
+      "postBurnDownNodeDecision": "candidate_source_match_node_anchor_burndown_clear_pending_equivalence_gate",
+      "sourceAnchorReview": {
+        "originalMissingAnchorCount": 6,
+        "resolvedAnchorCount": 1,
+        "waivedAnchorCount": 5,
+        "unresolvedAnchorBlockerCount": 0,
+        "resolutionCounts": {
+          "waived_not_applicable_node_runtime": 1,
+          "resolved_alternative_source_surface": 1,
+          "waived_manifest_absent_docs_readme_or_unity_protocol": 1,
+          "waived_metadata_absent_docs_content_or_unity_protocol": 1,
+          "waived_channel_file_absent_not_required_for_batch4_source_match": 1,
+          "waived_config_file_absent_documented_or_conventional_defaults": 1
+        },
+        "burnDownHashInputPresent": true
+      },
+      "captureEvidence": {
+        "url": "http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-cultivation-suite&v=phase13-batch4-capture",
+        "screenshotFileName": "hapa-cultivation-suite.png",
+        "screenshotHash": "b6374eab3520e34b756f18387222142e908eed98da1271979ae28ab97025c476",
+        "captureChecks": {
+          "selectedNodeMatches": true,
+          "allNodeSelectedMatches": true,
+          "interiorMode": true,
+          "interiorWalkable": true,
+          "workboardReady": true,
+          "workboardNodePresent": true,
+          "workboardPanelVisible": true,
+          "telemetryDatasetPresent": true,
+          "browserCanvasPresent": true,
+          "screenshotCaptured": true,
+          "fullParityUnclaimed": true,
+          "browserPilotTier": true,
+          "routeMatches": true
+        },
+        "roomRowsCaptured": 4
+      },
+      "roomReviews": [
+        {
+          "nodeId": "hapa-cultivation-suite",
+          "roomIndex": 0,
+          "roomName": "Card Forge",
+          "panel": "Card Forge Card Forge Panel",
+          "socket": "card-forge-hapa-cultivation-suite-card-socket",
+          "duty": "forge card: Card Forge",
+          "sourceBehaviorTarget": "Protocol tooling / forge card: Card Forge",
+          "originalMatchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+          "postBurnDownDecision": "candidate_source_match_anchor_burndown_clear_pending_equivalence_gate",
+          "sourceMatchCandidate": true,
+          "readyForSeparateEquivalenceGate": true,
+          "anchorReview": {
+            "originalMissingAnchorCount": 6,
+            "resolvedAnchorCount": 1,
+            "waivedAnchorCount": 5,
+            "unresolvedAnchorBlockerCount": 0,
+            "burnDownStatus": "anchor_burndown_clear"
+          },
+          "evidenceChecks": {
+            "sourceTargetMatches": true,
+            "generatedContractMatches": true,
+            "commandProofPassed": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "captureDecisionMatches": true,
+            "hasPartialSourceAnchors": true,
+            "hasMissingSourceAnchors": true,
+            "sourceAnchorCoverage": {
+              "total": 10,
+              "verifiedOrObserved": 4,
+              "missing": 6,
+              "statusCounts": {
+                "verified": 4,
+                "missing": 6
+              }
+            },
+            "screenshotFileName": "hapa-cultivation-suite.png",
+            "screenshotHash": "b6374eab3520e34b756f18387222142e908eed98da1271979ae28ab97025c476",
+            "unresolvedAnchorBlockersCleared": true,
+            "originalAnchorGapsPreservedForAudit": 6,
+            "burnDownEvidenceAvailable": true
+          },
+          "sourceBehaviorEquivalenceVerified": false,
+          "physicalPhoneAccepted": false,
+          "unityBrowserPilotAccepted": false,
+          "fullParityVerified": false,
+          "gaps": [],
+          "rationale": "Source-match evidence and generated room capture still line up, and Batch 4 anchor gaps are resolved or waived. This only clears the room for a separate source-behavior equivalence gate."
+        },
+        {
+          "nodeId": "hapa-cultivation-suite",
+          "roomIndex": 1,
+          "roomName": "Index Core",
+          "panel": "Index Core Card Forge Panel",
+          "socket": "index-core-hapa-cultivation-suite-card-socket",
+          "duty": "forge card: Index Core",
+          "sourceBehaviorTarget": "Protocol tooling / forge card: Index Core",
+          "originalMatchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+          "postBurnDownDecision": "candidate_source_match_anchor_burndown_clear_pending_equivalence_gate",
+          "sourceMatchCandidate": true,
+          "readyForSeparateEquivalenceGate": true,
+          "anchorReview": {
+            "originalMissingAnchorCount": 6,
+            "resolvedAnchorCount": 1,
+            "waivedAnchorCount": 5,
+            "unresolvedAnchorBlockerCount": 0,
+            "burnDownStatus": "anchor_burndown_clear"
+          },
+          "evidenceChecks": {
+            "sourceTargetMatches": true,
+            "generatedContractMatches": true,
+            "commandProofPassed": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "captureDecisionMatches": true,
+            "hasPartialSourceAnchors": true,
+            "hasMissingSourceAnchors": true,
+            "sourceAnchorCoverage": {
+              "total": 10,
+              "verifiedOrObserved": 4,
+              "missing": 6,
+              "statusCounts": {
+                "verified": 4,
+                "missing": 6
+              }
+            },
+            "screenshotFileName": "hapa-cultivation-suite.png",
+            "screenshotHash": "b6374eab3520e34b756f18387222142e908eed98da1271979ae28ab97025c476",
+            "unresolvedAnchorBlockersCleared": true,
+            "originalAnchorGapsPreservedForAudit": 6,
+            "burnDownEvidenceAvailable": true
+          },
+          "sourceBehaviorEquivalenceVerified": false,
+          "physicalPhoneAccepted": false,
+          "unityBrowserPilotAccepted": false,
+          "fullParityVerified": false,
+          "gaps": [],
+          "rationale": "Source-match evidence and generated room capture still line up, and Batch 4 anchor gaps are resolved or waived. This only clears the room for a separate source-behavior equivalence gate."
+        },
+        {
+          "nodeId": "hapa-cultivation-suite",
+          "roomIndex": 2,
+          "roomName": "Evaluation Lab",
+          "panel": "Evaluation Lab Card Forge Panel",
+          "socket": "evaluation-lab-hapa-cultivation-suite-card-socket",
+          "duty": "forge card: Evaluation Lab",
+          "sourceBehaviorTarget": "Protocol tooling / forge card: Evaluation Lab",
+          "originalMatchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+          "postBurnDownDecision": "candidate_source_match_anchor_burndown_clear_pending_equivalence_gate",
+          "sourceMatchCandidate": true,
+          "readyForSeparateEquivalenceGate": true,
+          "anchorReview": {
+            "originalMissingAnchorCount": 6,
+            "resolvedAnchorCount": 1,
+            "waivedAnchorCount": 5,
+            "unresolvedAnchorBlockerCount": 0,
+            "burnDownStatus": "anchor_burndown_clear"
+          },
+          "evidenceChecks": {
+            "sourceTargetMatches": true,
+            "generatedContractMatches": true,
+            "commandProofPassed": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "captureDecisionMatches": true,
+            "hasPartialSourceAnchors": true,
+            "hasMissingSourceAnchors": true,
+            "sourceAnchorCoverage": {
+              "total": 10,
+              "verifiedOrObserved": 4,
+              "missing": 6,
+              "statusCounts": {
+                "verified": 4,
+                "missing": 6
+              }
+            },
+            "screenshotFileName": "hapa-cultivation-suite.png",
+            "screenshotHash": "b6374eab3520e34b756f18387222142e908eed98da1271979ae28ab97025c476",
+            "unresolvedAnchorBlockersCleared": true,
+            "originalAnchorGapsPreservedForAudit": 6,
+            "burnDownEvidenceAvailable": true
+          },
+          "sourceBehaviorEquivalenceVerified": false,
+          "physicalPhoneAccepted": false,
+          "unityBrowserPilotAccepted": false,
+          "fullParityVerified": false,
+          "gaps": [],
+          "rationale": "Source-match evidence and generated room capture still line up, and Batch 4 anchor gaps are resolved or waived. This only clears the room for a separate source-behavior equivalence gate."
+        },
+        {
+          "nodeId": "hapa-cultivation-suite",
+          "roomIndex": 3,
+          "roomName": "Vault",
+          "panel": "Vault Card Forge Panel",
+          "socket": "vault-hapa-cultivation-suite-card-socket",
+          "duty": "forge card: Vault",
+          "sourceBehaviorTarget": "Protocol tooling / forge card: Vault",
+          "originalMatchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+          "postBurnDownDecision": "candidate_source_match_anchor_burndown_clear_pending_equivalence_gate",
+          "sourceMatchCandidate": true,
+          "readyForSeparateEquivalenceGate": true,
+          "anchorReview": {
+            "originalMissingAnchorCount": 6,
+            "resolvedAnchorCount": 1,
+            "waivedAnchorCount": 5,
+            "unresolvedAnchorBlockerCount": 0,
+            "burnDownStatus": "anchor_burndown_clear"
+          },
+          "evidenceChecks": {
+            "sourceTargetMatches": true,
+            "generatedContractMatches": true,
+            "commandProofPassed": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "captureDecisionMatches": true,
+            "hasPartialSourceAnchors": true,
+            "hasMissingSourceAnchors": true,
+            "sourceAnchorCoverage": {
+              "total": 10,
+              "verifiedOrObserved": 4,
+              "missing": 6,
+              "statusCounts": {
+                "verified": 4,
+                "missing": 6
+              }
+            },
+            "screenshotFileName": "hapa-cultivation-suite.png",
+            "screenshotHash": "b6374eab3520e34b756f18387222142e908eed98da1271979ae28ab97025c476",
+            "unresolvedAnchorBlockersCleared": true,
+            "originalAnchorGapsPreservedForAudit": 6,
+            "burnDownEvidenceAvailable": true
+          },
+          "sourceBehaviorEquivalenceVerified": false,
+          "physicalPhoneAccepted": false,
+          "unityBrowserPilotAccepted": false,
+          "fullParityVerified": false,
+          "gaps": [],
+          "rationale": "Source-match evidence and generated room capture still line up, and Batch 4 anchor gaps are resolved or waived. This only clears the room for a separate source-behavior equivalence gate."
+        }
+      ],
+      "readyForSeparateEquivalenceGateRoomCount": 4,
+      "postBurnDownGapRoomCount": 0,
+      "nodeReadyForSeparateEquivalenceGate": true,
+      "nextRequiredGate": "run_source_behavior_equivalence_review_against_original_source_before_any_promotion",
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    }
+  ],
+  "safety": {
+    "credentialAccessRequired": false,
+    "liveServiceCalls": false,
+    "datasetWrites": true,
+    "repoMutation": false,
+    "serviceMutation": false,
+    "prefabWrites": false,
+    "persistentSceneWrites": false,
+    "generatedAssetPromotion": false,
+    "canonPromotion": false
+  }
+}

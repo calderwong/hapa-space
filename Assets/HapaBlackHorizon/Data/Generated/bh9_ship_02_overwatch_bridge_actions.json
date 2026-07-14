@@ -1,0 +1,77 @@
+{
+  "cardId": "bh9-ship-02-overwatch-bridge-actions",
+  "title": "Wire Overwatch board navigation actions",
+  "status": "accepted",
+  "build": {
+    "buildNumber": 33,
+    "result": "Succeeded",
+    "errors": 0,
+    "warnings": 3,
+    "appPath": "$HOME/Documents/Codex/2026-06-23/can-3/outputs/HapaBlackHorizon.app",
+    "buildLog": "$HOME/Documents/Codex/2026-06-23/can-3/work/unity-bh9-standalone-build-33.log",
+    "playerLog": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_player_overwatch_bridge_actions_build33.log"
+  },
+  "bridgeProof": {
+    "url": "http://127.0.0.1:5192/",
+    "proof": "$HOME/Documents/Codex/2026-06-23/can-3/work/bh9_overwatch_bridge_actions_build33_command_results.json",
+    "acceptedCommands": 7,
+    "totalCommands": 7,
+    "commands": [
+      "select-ship",
+      "enter-interior",
+      "focus-lane",
+      "next-card",
+      "previous-card",
+      "clear-board-focus",
+      "return-room"
+    ],
+    "unityClients": 1
+  },
+  "telemetryProof": {
+    "playerLogLines": [
+      "ApplyOverwatchFilter for board-lane-focus / node-control-kanban-command",
+      "CycleOverwatchFilter for board-selected-card / node-control-kanban-command",
+      "ClearOverwatchFilter for board-lane-focus / node-control-kanban-command"
+    ],
+    "duplicateHandling": "File-poll copies of websocket commands were skipped by command id."
+  },
+  "phoneParity": {
+    "server": "$HOME/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-phone-deck-bridge/server.mjs",
+    "uiHtml": "$HOME/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-phone-deck-bridge/public/index.html",
+    "uiJs": "$HOME/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-phone-deck-bridge/public/app.js",
+    "actions": [
+      "Lane",
+      "Next Card",
+      "Prev Card",
+      "Room",
+      "Apply",
+      "Cycle",
+      "Clear"
+    ]
+  },
+  "desktopParity": {
+    "ui": "$HOME/hapa-space/Assets/HapaBlackHorizon/Scripts/UI/HapaDesktopCommandPanel.cs",
+    "actions": [
+      "Lane",
+      "Next Card",
+      "Prev Card",
+      "Room",
+      "Actor",
+      "Type",
+      "Task",
+      "State",
+      "Clear"
+    ]
+  },
+  "screenshots": {
+    "finalRoomState": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_overwatch_bridge_actions_build33_window.png"
+  },
+  "acceptance": [
+    "Phone bridge can cycle lane focus and selected-card preview using local HTTP commands, so no physical phone is required.",
+    "Desktop command panel exposes Lane, Next Card, Prev Card, and Room actions alongside existing Overwatch filters.",
+    "Telemetry records ApplyOverwatchFilter, CycleOverwatchFilter, and ClearOverwatchFilter events with lane/card socket ids."
+  ],
+  "residual": [
+    "The lane/card actions reuse the existing safe Overwatch filter telemetry path; a later pass can add animated panel highlighting per lane."
+  ]
+}

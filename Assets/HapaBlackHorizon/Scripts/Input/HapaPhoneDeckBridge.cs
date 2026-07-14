@@ -14,6 +14,7 @@ namespace HapaBlackHorizon.Interaction
         [SerializeField] private string commandFilePath = DefaultCommandFilePath;
         [SerializeField] private string statusFilePath = DefaultStatusFilePath;
         [SerializeField] private float pollIntervalSeconds = 0.35f;
+        [SerializeField] private bool ignoreExistingCommandOnAwake = true;
 
         private DateTime lastProcessedWriteUtc = DateTime.MinValue;
         private float nextPollAt;
@@ -27,6 +28,7 @@ namespace HapaBlackHorizon.Interaction
         private void Awake()
         {
             ResolveReferences();
+            MarkExistingCommandAsProcessed();
         }
 
         private void Update()
@@ -50,7 +52,7 @@ namespace HapaBlackHorizon.Interaction
         {
             ResolveReferences();
 
-            if (inputRouter == null || string.IsNullOrWhiteSpace(commandFilePath) || !File.Exists(commandFilePath))
+            if (string.IsNullOrWhiteSpace(commandFilePath) || !File.Exists(commandFilePath))
             {
                 return false;
             }
@@ -64,6 +66,14 @@ namespace HapaBlackHorizon.Interaction
             var json = File.ReadAllText(commandFilePath);
             lastProcessedWriteUtc = writeUtc;
             LastCommandJson = json;
+            if (inputRouter == null)
+            {
+                LastCommandAccepted = false;
+                LastStatusSummary = "rejected phone command: missing input router";
+                WriteStatus(writeUtc, LastCommandAccepted, LastStatusSummary, json);
+                return false;
+            }
+
             LastCommandAccepted = inputRouter.SubmitJsonCommand(json);
             LastStatusSummary = LastCommandAccepted ? "accepted phone command" : "rejected phone command";
             WriteStatus(writeUtc, LastCommandAccepted, LastStatusSummary, json);
@@ -73,6 +83,19 @@ namespace HapaBlackHorizon.Interaction
         private void ResolveReferences()
         {
             inputRouter ??= FindAnyObjectByType<HapaInputRouter>();
+        }
+
+        private void MarkExistingCommandAsProcessed()
+        {
+            if (!ignoreExistingCommandOnAwake ||
+                string.IsNullOrWhiteSpace(commandFilePath) ||
+                !File.Exists(commandFilePath))
+            {
+                return;
+            }
+
+            lastProcessedWriteUtc = File.GetLastWriteTimeUtc(commandFilePath);
+            LastStatusSummary = "ignoring pre-existing phone command";
         }
 
         private void WriteStatus(DateTime observedWriteUtc, bool accepted, string summary, string commandJson)

@@ -14,7 +14,9 @@ namespace HapaBlackHorizon.Runtime
         [SerializeField] private Key enterInteriorKey = Key.I;
         [SerializeField] private Key exitInteriorKey = Key.O;
         [SerializeField] private Vector3 entryOffset = new Vector3(0f, 0.12f, -0.65f);
-        [SerializeField] private float interiorFieldOfView = 66f;
+        [SerializeField] private Vector3 roomCameraLocalPosition = new Vector3(0f, 1.45f, 0.45f);
+        [SerializeField] private Vector3 roomLookLocalPosition = new Vector3(0f, 1.34f, -2.62f);
+        [SerializeField] private float interiorFieldOfView = 46f;
         [SerializeField] private float interiorNearClipPlane = 0.04f;
         [SerializeField] private float phoneYawLimitDegrees = 78f;
         [SerializeField] private float phonePitchLimitDegrees = 42f;
@@ -87,12 +89,26 @@ namespace HapaBlackHorizon.Runtime
                 return false;
             }
 
+            if (activeInteriorShip == ship)
+            {
+                activeInteriorShip.SetExteriorVisible(false);
+                activeInteriorShip.SetInteriorVisible(true);
+                SetGlobalWorldLabelsSuppressed(true);
+                SetNodeCardPanelsVisible(false);
+                ApplyInteriorReadabilityMode(activeInteriorShip);
+                SetInteriorReadabilityLights(activeInteriorShip, true);
+                PlaceInteriorCamera(activeInteriorShip);
+                return true;
+            }
+
+            var wasInsideInterior = activeInteriorShip != null;
             if (activeInteriorShip != null && activeInteriorShip != ship)
             {
                 activeInteriorShip.SetInteriorVisible(false);
+                activeInteriorShip.SetExteriorVisible(true);
             }
 
-            if (controlledCamera != null)
+            if (!wasInsideInterior && controlledCamera != null)
             {
                 previousCameraPosition = controlledCamera.transform.position;
                 previousCameraRotation = controlledCamera.transform.rotation;
@@ -101,33 +117,14 @@ namespace HapaBlackHorizon.Runtime
             }
 
             activeInteriorShip = ship;
+            activeInteriorShip.SetExteriorVisible(false);
             activeInteriorShip.SetInteriorVisible(true);
             focusCamera?.Clear();
             SetGlobalWorldLabelsSuppressed(true);
+            SetNodeCardPanelsVisible(false);
             ApplyInteriorReadabilityMode(activeInteriorShip);
             SetInteriorReadabilityLights(activeInteriorShip, true);
-
-            var anchor = activeInteriorShip.InteriorEntryAnchor;
-            if (controlledCamera != null && anchor != null)
-            {
-                controlledCamera.fieldOfView = Mathf.Clamp(interiorFieldOfView, 48f, 78f);
-                controlledCamera.nearClipPlane = Mathf.Min(previousNearClipPlane, interiorNearClipPlane);
-
-                var cameraPosition = anchor.TransformPoint(entryOffset);
-                var lookTarget = ResolveInteriorLookTarget(activeInteriorShip, anchor);
-                var lookDirection = lookTarget - cameraPosition;
-                if (lookDirection.sqrMagnitude < 0.01f)
-                {
-                    lookDirection = anchor.forward;
-                }
-
-                controlledCamera.transform.SetPositionAndRotation(
-                    cameraPosition,
-                    Quaternion.LookRotation(lookDirection, Vector3.up));
-                interiorCameraBasePosition = controlledCamera.transform.position;
-                interiorCameraBaseRotation = controlledCamera.transform.rotation;
-                hasInteriorCameraBasePose = true;
-            }
+            PlaceInteriorCamera(activeInteriorShip);
 
             Debug.Log($"Entered walkable Hapa interior for {activeInteriorShip.Node?.id ?? activeInteriorShip.name}. Press O or Esc to exit.", this);
             return true;
@@ -188,8 +185,10 @@ namespace HapaBlackHorizon.Runtime
             }
 
             activeInteriorShip.SetInteriorVisible(false);
+            activeInteriorShip.SetExteriorVisible(true);
             SetInteriorReadabilityLights(activeInteriorShip, false);
             SetGlobalWorldLabelsSuppressed(false);
+            SetNodeCardPanelsVisible(false);
 
             if (controlledCamera != null)
             {
@@ -197,6 +196,8 @@ namespace HapaBlackHorizon.Runtime
                 controlledCamera.fieldOfView = previousFieldOfView > 1f ? previousFieldOfView : controlledCamera.fieldOfView;
                 controlledCamera.nearClipPlane = previousNearClipPlane > 0.001f ? previousNearClipPlane : controlledCamera.nearClipPlane;
             }
+
+            focusCamera?.Focus(activeInteriorShip);
 
             Debug.Log($"Exited walkable Hapa interior for {activeInteriorShip.Node?.id ?? activeInteriorShip.name}.", this);
             activeInteriorShip = null;
@@ -221,14 +222,61 @@ namespace HapaBlackHorizon.Runtime
             focusCamera ??= FindAnyObjectByType<ShipFocusCamera>();
         }
 
+        private bool PlaceInteriorCamera(NodeShipView ship)
+        {
+            if (controlledCamera == null || ship == null)
+            {
+                return false;
+            }
+
+            var cameraPosition = ResolveInteriorCameraPosition(ship);
+            var lookTarget = ResolveInteriorLookTarget(ship, ship.InteriorEntryAnchor);
+            var lookDirection = lookTarget - cameraPosition;
+            if (lookDirection.sqrMagnitude < 0.01f)
+            {
+                lookDirection = ship.InteriorRoot != null ? ship.InteriorRoot.forward : Vector3.forward;
+            }
+
+            controlledCamera.fieldOfView = ResolveInteriorFieldOfView(ship);
+            controlledCamera.nearClipPlane = Mathf.Min(previousNearClipPlane > 0.001f ? previousNearClipPlane : controlledCamera.nearClipPlane, interiorNearClipPlane);
+            controlledCamera.transform.SetPositionAndRotation(
+                cameraPosition,
+                Quaternion.LookRotation(lookDirection, Vector3.up));
+            interiorCameraBasePosition = controlledCamera.transform.position;
+            interiorCameraBaseRotation = controlledCamera.transform.rotation;
+            hasInteriorCameraBasePose = true;
+            return true;
+        }
+
         private static void SetGlobalWorldLabelsSuppressed(bool suppressed)
         {
-            var ships = FindObjectsByType<NodeShipView>(FindObjectsInactive.Include, FindObjectsSortMode.None);
+            var ships = FindObjectsByType<NodeShipView>(FindObjectsInactive.Include);
             for (var i = 0; i < ships.Length; i++)
             {
                 if (ships[i] != null)
                 {
                     ships[i].SetWorldLabelsSuppressed(suppressed);
+                }
+            }
+        }
+
+        private static void SetNodeCardPanelsVisible(bool visible)
+        {
+            var panels = FindObjectsByType<NodeCardPanel>(FindObjectsInactive.Include);
+            for (var i = 0; i < panels.Length; i++)
+            {
+                if (panels[i] == null)
+                {
+                    continue;
+                }
+
+                if (visible)
+                {
+                    panels[i].Show(null);
+                }
+                else
+                {
+                    panels[i].Hide();
                 }
             }
         }
@@ -249,16 +297,9 @@ namespace HapaBlackHorizon.Runtime
                     continue;
                 }
 
-                if (text.name == "BH_InteriorNodeLabel")
+                if (!text.name.StartsWith("BH9_Panel"))
                 {
                     text.gameObject.SetActive(false);
-                    continue;
-                }
-
-                if (text.name == "BH_RoomLabel")
-                {
-                    text.characterSize = Mathf.Min(text.characterSize, 0.014f);
-                    text.fontSize = Mathf.Min(text.fontSize, 24);
                     continue;
                 }
 
@@ -270,20 +311,104 @@ namespace HapaBlackHorizon.Runtime
             }
         }
 
-        private static Vector3 ResolveInteriorLookTarget(NodeShipView ship, Transform fallbackAnchor)
+        private Vector3 ResolveInteriorCameraPosition(NodeShipView ship)
+        {
+            var firstRoom = ResolveFirstRoom(ship);
+            if (firstRoom != null)
+            {
+                if (IsJanusGatewayShip(ship))
+                {
+                    return firstRoom.transform.TransformPoint(new Vector3(0f, 1.42f, 1.72f));
+                }
+
+                if (IsOverwatchShip(ship))
+                {
+                    return firstRoom.transform.TransformPoint(new Vector3(0f, 1.38f, 1.78f));
+                }
+
+                if (IsQuestShip(ship))
+                {
+                    return firstRoom.transform.TransformPoint(new Vector3(0f, 1.36f, 1.76f));
+                }
+
+                return firstRoom.transform.TransformPoint(roomCameraLocalPosition);
+            }
+
+            var anchor = ship?.InteriorEntryAnchor;
+            return anchor != null ? anchor.TransformPoint(entryOffset) : ship.transform.position + ship.transform.up * 2f;
+        }
+
+        private Vector3 ResolveInteriorLookTarget(NodeShipView ship, Transform fallbackAnchor)
         {
             if (ship?.InteriorRoot == null)
             {
                 return fallbackAnchor.position + fallbackAnchor.forward * 5f;
             }
 
-            var rooms = ship.InteriorRoot.GetComponentsInChildren<HapaShipInteriorRoom>(true);
-            if (rooms.Length > 0 && rooms[0] != null)
+            var firstRoom = ResolveFirstRoom(ship);
+            if (firstRoom != null)
             {
-                return rooms[0].transform.position + Vector3.up * 1.2f + rooms[0].transform.forward * 1.8f;
+                if (IsJanusGatewayShip(ship))
+                {
+                    return firstRoom.transform.TransformPoint(new Vector3(0f, 1.18f, -2.72f));
+                }
+
+                if (IsOverwatchShip(ship))
+                {
+                    return firstRoom.transform.TransformPoint(new Vector3(0f, 1.16f, -2.72f));
+                }
+
+                if (IsQuestShip(ship))
+                {
+                    return firstRoom.transform.TransformPoint(new Vector3(0f, 1.14f, -2.72f));
+                }
+
+                return firstRoom.transform.TransformPoint(roomLookLocalPosition);
             }
 
             return ship.InteriorRoot.position + ship.InteriorRoot.forward * 4.5f + Vector3.up * 1.2f;
+        }
+
+        private float ResolveInteriorFieldOfView(NodeShipView ship)
+        {
+            if (IsQuestShip(ship))
+            {
+                return 50f;
+            }
+
+            return IsJanusGatewayShip(ship) || IsOverwatchShip(ship) ? 56f : Mathf.Clamp(interiorFieldOfView, 48f, 72f);
+        }
+
+        private static bool IsJanusGatewayShip(NodeShipView ship)
+        {
+            var nodeId = ship?.Node?.id ?? string.Empty;
+            return nodeId.Equals("hapa-spaceship-desktop-hijack", System.StringComparison.OrdinalIgnoreCase) ||
+                   nodeId.IndexOf("janus", System.StringComparison.OrdinalIgnoreCase) >= 0;
+        }
+
+        private static bool IsOverwatchShip(NodeShipView ship)
+        {
+            var nodeId = ship?.Node?.id ?? string.Empty;
+            return nodeId.Equals("hapa-overwatch-kanban", System.StringComparison.OrdinalIgnoreCase) ||
+                   nodeId.IndexOf("overwatch", System.StringComparison.OrdinalIgnoreCase) >= 0;
+        }
+
+        private static bool IsQuestShip(NodeShipView ship)
+        {
+            var nodeId = ship?.Node?.id ?? string.Empty;
+            return nodeId.Equals("hapa-open-tasks-node", System.StringComparison.OrdinalIgnoreCase) ||
+                   nodeId.IndexOf("open-tasks", System.StringComparison.OrdinalIgnoreCase) >= 0;
+        }
+
+        private static HapaShipInteriorRoom ResolveFirstRoom(NodeShipView ship)
+        {
+            if (ship?.InteriorRoot == null)
+            {
+                return null;
+            }
+
+            var rooms = ship.InteriorRoot.GetComponentsInChildren<HapaShipInteriorRoom>(true);
+            return rooms.Length > 0 ? rooms[0] : null;
         }
 
         private static Transform FindInteriorReadabilityLights(NodeShipView ship)

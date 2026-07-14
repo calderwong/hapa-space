@@ -150,7 +150,7 @@ First-party Unity EditMode tests can be run with:
 
 ## Related Hapa nodes
 
-- [Hapa](https://github.com/calderwong/hapa) — Front-door map of the Hapa repos and node families represented as the Black Horizon fleet.
+- [Hapa](https://github.com/calderwong/hapa) (local path often `~/Desktop/hapa`) — **Primary front-door and onboarding hub** for the entire ecosystem. Humans and agents entering from any direction (including this Unity fleet project) should start here for the node map, quickstart commands, architecture overview, glossary of terms, and how the Black Horizon fleet visualization fits the larger picture. See especially `README.md`, the new `docs/NEW_AGENT_QUICKSTART.md`, `docs/ECOSYSTEM_ARCHITECTURE.md`, `docs/GLOSSARY.md`, and `docs/BLACK_HORIZON_FLEET_OPERATOR_GUIDE.md`.
 - [Overwatch](https://github.com/calderwong/overwatch) — Operations source for inventory, runbooks, task state, and review evidence shown in the MVP loop.
 - [Hapa Overwatch Kanban](https://github.com/calderwong/hapa-overwatch-kanban) — Per-project board engine backing Black Horizon task panels and evidence flows.
 - [Hapa Telemetry Node](https://github.com/calderwong/hapa-telemetry-node) — Runtime discovery and health source for node ship status.

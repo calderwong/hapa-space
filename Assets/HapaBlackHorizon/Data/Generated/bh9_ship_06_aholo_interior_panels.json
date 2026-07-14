@@ -1,0 +1,102 @@
+{
+  "taskId": "bh9-ship-06-aholo-interior-panels",
+  "title": "Build Aholo Observatory interior panels",
+  "acceptedAtUtc": "2026-06-24T04:55:00Z",
+  "node": "hapa-aholo-viewer",
+  "location": "Aholo Observatory",
+  "build": {
+    "number": 58,
+    "unity": "6000.4.9f1",
+    "result": "Succeeded",
+    "errors": 0,
+    "warnings": 5,
+    "buildPath": "$HOME/Documents/Codex/2026-06-23/can-3/outputs/HapaBlackHorizon.app",
+    "reportPath": "/tmp/hapa_black_horizon_standalone_build_report.json",
+    "logPath": "$HOME/Documents/Codex/2026-06-23/can-3/work/unity-bh9-aholo-interior-build-58.log",
+    "playerLogPath": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_player_aholo_interior_build58.log"
+  },
+  "implementation": {
+    "runtimeScaffold": "$HOME/hapa-space/Assets/HapaBlackHorizon/Scripts/Runtime/HapaShipKitScaffold.cs",
+    "audioPolicy": "$HOME/hapa-space/Assets/HapaBlackHorizon/Scripts/Runtime/FleetBootstrap.cs",
+    "roomCount": 4,
+    "rooms": [
+      "Holo Table",
+      "Viewer Console",
+      "LOD Rack",
+      "Publication Gate"
+    ],
+    "interiorKitDressing": [
+      "BH9_Aholo_Kit_CenteredSplatTable_Textured",
+      "BH9_Aholo_Kit_ProjectionRing_Textured",
+      "BH9_Aholo_Kit_SplatTarget_Textured",
+      "BH9_Aholo_Kit_ViewerCanvas_Textured",
+      "BH9_Aholo_Kit_SourceManifestScreen_Textured",
+      "BH9_Aholo_Kit_LodRoundel_Textured",
+      "BH9_Aholo_Kit_PublicationGate_Textured",
+      "BH9_Aholo_Kit_ViewerConsole_Textured",
+      "BH9_Aholo_Kit_EmbedWall_Textured",
+      "BH9_Aholo_Kit_SourceVaultConduit_Textured"
+    ],
+    "heroStageElements": [
+      "centered holo table deck",
+      "source, LOD, and publication rails",
+      "nested projection rings",
+      "lightweight splat point cloud",
+      "no-shadow cyan and amber interior lights"
+    ],
+    "panelCards": [
+      "SOURCE ASSET / SPLAT ASSET V1",
+      "VIEWER CTRL / ROTATE ZOOM",
+      "LOD STATUS / SPLAT PLY OK",
+      "PUBLICATION / SESSION RUNTIME"
+    ],
+    "layoutFix": "Build 57 showed left/right card clipping in the proof screenshot; build 58 moved Aholo cards inward and scaled them to 0.74."
+  },
+  "verification": {
+    "buildReport": "Succeeded with 0 errors and 5 warnings.",
+    "phoneBridgeCommands": [
+      {
+        "command": "SelectShip",
+        "commandId": "bh9_build58_aholo_interior_select",
+        "targetId": "hapa-aholo-viewer",
+        "broadcastCount": 1
+      },
+      {
+        "command": "FocusSelectedShip",
+        "commandId": "bh9_build58_aholo_interior_focus",
+        "targetId": "hapa-aholo-viewer",
+        "broadcastCount": 1
+      },
+      {
+        "command": "EnterInterior",
+        "commandId": "bh9_build58_aholo_interior_enter",
+        "targetId": "hapa-aholo-viewer",
+        "broadcastCount": 1
+      }
+    ],
+    "bridgeHealth": "ok with one Unity client connected; lastUnityStatus accepted bh9_build58_aholo_interior_enter.",
+    "screenshotPath": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_aholo_interior_build58_window.png",
+    "screenshotPixels": {
+      "width": 1280,
+      "height": 748
+    },
+    "runtimeLogLines": [
+      "[BH9 Audio] Runtime audio muted in-app; 0 AudioSource component(s) silenced. System output volume is untouched.",
+      "Using kit interior for hapa-aholo-viewer with 4 rooms and 10 kit prefabs.",
+      "Hapa node control telemetry received SelectShip for 'hapa-aholo-viewer'. Card '', socket ''. Visual-only; no repo or service mutation performed.",
+      "Entered walkable Hapa interior for hapa-aholo-viewer. Press O or Esc to exit."
+    ],
+    "systemAudioMuted": false
+  },
+  "acceptance": {
+    "centeredHoloTableOrProjectionStageWithNonblankContent": true,
+    "panelsCoverSourceAssetTransformLodAndPublicationState": true,
+    "cameraFramingAvoidsCardClippingAfterBuild58": true,
+    "hologramBrightnessDoesNotWashOutPanelText": true,
+    "phoneBridgeCanEnterAholoInterior": true,
+    "standaloneBuildVerified": true,
+    "appAudioMutedWithoutMutingSystem": true,
+    "runtimeMutation": false
+  },
+  "review": "Accepted. The Aholo interior now has a readable source-safe splat-viewer room: centered projection stage, point-cloud hologram, source/LOD/publication rails, and four compact status cards. Build 58 corrected the build-57 card clipping issue. The remaining overlay polish is shared desktop UI work, not a blocker for this interior card."
+}

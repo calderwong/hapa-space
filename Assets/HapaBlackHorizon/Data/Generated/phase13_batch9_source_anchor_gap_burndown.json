@@ -1,0 +1,1292 @@
+{
+  "schemaVersion": "0.1.0",
+  "generatedAt": "2026-06-05T00:17:34.045Z",
+  "taskId": "phase13-batch9-source-anchor-gap-burndown",
+  "phase": "Phase 13 / Source Behavior Equivalence",
+  "truthStatus": "source_anchor_gap_burndown_no_equivalence_promotion",
+  "source": {
+    "reviewPackets": "hapa-fleet-compiler/phase13_source_behavior_equivalence_review_packets_v1.json",
+    "sourceMatchReview": "hapa-fleet-compiler/phase13_source_match_decision_review_batch9.json",
+    "sourceMatchDecisionHash": "dbbef443d618780a88c9d5b6df74be3180b49affb1c3aa1edc6f378f50465c80"
+  },
+  "summary": {
+    "nodeCount": 5,
+    "originalMissingAnchorCount": 36,
+    "resolvedAnchorCount": 11,
+    "waivedAnchorCount": 25,
+    "unresolvedAnchorCount": 0,
+    "resolutionCounts": {
+      "waived_agents_absent_readme_package_content_or_unity_protocol": 4,
+      "waived_not_applicable_content_docs_or_unity_repository": 4,
+      "waived_not_applicable_content_or_docs_repository": 3,
+      "resolved_alternative_source_surface": 5,
+      "waived_manifest_absent_docs_readme_or_unity_protocol": 2,
+      "waived_metadata_absent_docs_content_or_unity_protocol": 4,
+      "waived_channel_file_absent_not_required_for_batch9_source_match": 2,
+      "waived_config_file_absent_documented_or_conventional_defaults": 3,
+      "resolved_found_markdown_documentation": 1,
+      "waived_manifest_absent_content_or_model_store_surface": 2,
+      "resolved_found_channel_or_comms_surface": 2,
+      "waived_readme_absent_content_or_command_surface": 1,
+      "resolved_found_python_entrypoint": 1,
+      "resolved_found_metadata": 1,
+      "resolved_found_config": 1
+    },
+    "sourceBehaviorEquivalenceVerifiedCount": 0,
+    "physicalPhoneAcceptedCount": 0,
+    "unityBrowserPilotAcceptedCount": 0,
+    "fullParityClaims": 0,
+    "canonPromotedCount": 0,
+    "generatedAssetPromotedCount": 0,
+    "burnDownHash": "1b007f9f9e72fd22d82f23b52c06a67218109134b34e814632c9563212afe3a6"
+  },
+  "nodes": [
+    {
+      "nodeId": "hapa-sprite-development",
+      "displayName": "Hapa_Sprite_Development",
+      "sourcePath": "$HOME/Desktop/Hapa_Sprite_Development",
+      "parityTier": "browser_walkable_pilot",
+      "shipClass": "Command App Cruiser",
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v12.json",
+        "proofTaskId": "phase13-runtime-browser-source-proof-runs-v12",
+        "generatedAt": "2026-06-03T23:58:04.527Z",
+        "command": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git', 'dist', 'build'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY",
+        "cwd": "$HOME/Desktop/Hapa_Sprite_Development",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 44,
+        "stdoutTail": "OK\n",
+        "stderrTail": "",
+        "outputHash": "3443bb5b383ae23fa47b952f83bf263a199d274cde859b4402cd5d2f0f737bac",
+        "proofState": "source_command_observed_not_equivalent"
+      },
+      "sourceShapeEvidence": {
+        "directories": [
+          "Generated_Sprites",
+          "Hapa_Sprite_Viewer"
+        ],
+        "packagePath": null,
+        "packageScripts": [],
+        "readmePath": "$HOME/Desktop/Hapa_Sprite_Development/Hapa_Sprite_Viewer/README.md",
+        "agentsPath": null,
+        "moduleDirs": [
+          "Generated_Sprites",
+          "Hapa_Sprite_Viewer"
+        ],
+        "appFiles": [],
+        "configFiles": [],
+        "manifestPath": null,
+        "metadataFiles": [],
+        "channelFiles": [],
+        "commsDirs": [],
+        "assetFiles": [
+          "$HOME/Desktop/Hapa_Sprite_Development/Generated_Sprites/Bella/Animations/Bella_Idle_All_Angles_MasterSheet.png",
+          "$HOME/Desktop/Hapa_Sprite_Development/Generated_Sprites/Bella/Animations/Bella_Idle_Back3Q_Left_Preview.gif",
+          "$HOME/Desktop/Hapa_Sprite_Development/Generated_Sprites/Bella/Animations/Bella_Idle_Back3Q_Left_SpriteSheet.png",
+          "$HOME/Desktop/Hapa_Sprite_Development/Generated_Sprites/Bella/Animations/Bella_Idle_Back3Q_Right_Preview.gif",
+          "$HOME/Desktop/Hapa_Sprite_Development/Generated_Sprites/Bella/Animations/Bella_Idle_Back3Q_Right_SpriteSheet.png",
+          "$HOME/Desktop/Hapa_Sprite_Development/Generated_Sprites/Bella/Animations/Bella_Idle_Back_Preview.gif",
+          "$HOME/Desktop/Hapa_Sprite_Development/Generated_Sprites/Bella/Animations/Bella_Idle_Back_SpriteSheet.png",
+          "$HOME/Desktop/Hapa_Sprite_Development/Generated_Sprites/Bella/Animations/Bella_Idle_Front3Q_Left_Preview.gif",
+          "$HOME/Desktop/Hapa_Sprite_Development/Generated_Sprites/Bella/Animations/Bella_Idle_Front3Q_Left_SpriteSheet.png",
+          "$HOME/Desktop/Hapa_Sprite_Development/Generated_Sprites/Bella/Animations/Bella_Idle_Front3Q_Right_Preview.gif",
+          "$HOME/Desktop/Hapa_Sprite_Development/Generated_Sprites/Bella/Animations/Bella_Idle_Front3Q_Right_SpriteSheet.png",
+          "$HOME/Desktop/Hapa_Sprite_Development/Generated_Sprites/Bella/Animations/Bella_Idle_Front_Preview.gif",
+          "$HOME/Desktop/Hapa_Sprite_Development/Generated_Sprites/Bella/Animations/Bella_Idle_Front_SpriteSheet.png",
+          "$HOME/Desktop/Hapa_Sprite_Development/Generated_Sprites/Bella/Animations/Bella_Idle_Left_Preview.gif",
+          "$HOME/Desktop/Hapa_Sprite_Development/Generated_Sprites/Bella/Animations/Bella_Idle_Left_SpriteSheet.png",
+          "$HOME/Desktop/Hapa_Sprite_Development/Generated_Sprites/Bella/Animations/Bella_Idle_Right_Preview.gif",
+          "$HOME/Desktop/Hapa_Sprite_Development/Generated_Sprites/Bella/Animations/Bella_Idle_Right_SpriteSheet.png",
+          "$HOME/Desktop/Hapa_Sprite_Development/Generated_Sprites/Bella/Animations/Combat/Bella_Combat_Front_MasterSheet.png",
+          "$HOME/Desktop/Hapa_Sprite_Development/Generated_Sprites/Bella/Animations/Idle/Bella_Idle_Front3Q_Left_01.png",
+          "$HOME/Desktop/Hapa_Sprite_Development/Generated_Sprites/Bella/Animations/Idle/Bella_Idle_Front3Q_Left_03.png"
+        ],
+        "webExists": false,
+        "testsExists": false,
+        "docsExists": false,
+        "unityProjectSurface": false
+      },
+      "originalMissingAnchorCount": 8,
+      "resolvedAnchorCount": 1,
+      "waivedAnchorCount": 7,
+      "unresolvedAnchorCount": 0,
+      "anchorDecisions": [
+        {
+          "anchorId": "agents",
+          "kind": "agent_protocol",
+          "originalStatus": "missing",
+          "originalSummary": "AGENTS.md not detected",
+          "resolution": "waived_agents_absent_readme_package_content_or_unity_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "$HOME/Desktop/Hapa_Sprite_Development/Hapa_Sprite_Viewer/README.md",
+              "summary": "README describes node purpose and operating surface"
+            },
+            {
+              "label": "package/source surface",
+              "href": "$HOME/Desktop/Hapa_Sprite_Development/Generated_Sprites/Bella/Animations/Bella_Idle_All_Angles_MasterSheet.png",
+              "summary": "No AGENTS.md present; source-match gate uses available README/package/content/Unity surface"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "package-scripts",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "package scripts not detected",
+          "resolution": "waived_not_applicable_content_docs_or_unity_repository",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "source surface",
+              "href": "$HOME/Desktop/Hapa_Sprite_Development/Generated_Sprites/Bella/Animations/Bella_Idle_All_Angles_MasterSheet.png",
+              "summary": "Generated_Sprites, Hapa_Sprite_Viewer"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "python-entrypoint",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "Python entrypoint not detected",
+          "resolution": "waived_not_applicable_content_or_docs_repository",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "content/docs source",
+              "href": "$HOME/Desktop/Hapa_Sprite_Development/Generated_Sprites/Bella/Animations/Bella_Idle_All_Angles_MasterSheet.png",
+              "summary": "Python entrypoint not required for this Batch 9 source-match gate"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "source-tree",
+          "kind": "source_surface",
+          "originalStatus": "missing",
+          "originalSummary": "src directory not detected",
+          "resolution": "resolved_alternative_source_surface",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "alternative source surface",
+              "href": "$HOME/Desktop/Hapa_Sprite_Development/Generated_Sprites/Bella/Animations/Bella_Idle_All_Angles_MasterSheet.png",
+              "summary": "Generated_Sprites, Hapa_Sprite_Viewer"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "manifest",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "manifest not detected",
+          "resolution": "waived_manifest_absent_docs_readme_or_unity_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "$HOME/Desktop/Hapa_Sprite_Development/Hapa_Sprite_Viewer/README.md",
+              "summary": "README describes node purpose"
+            },
+            {
+              "label": "AGENTS",
+              "href": null,
+              "summary": "AGENTS absent; README/source evidence used for this gate"
+            },
+            {
+              "label": "Unity surface",
+              "href": null,
+              "summary": null
+            },
+            {
+              "label": "content/source surface",
+              "href": "$HOME/Desktop/Hapa_Sprite_Development/Generated_Sprites/Bella/Animations/Bella_Idle_All_Angles_MasterSheet.png",
+              "summary": "Artifact/model/runtime content present; manifest remains a later hardening gap"
+            },
+            {
+              "label": "latest command proof",
+              "href": "phase13_runtime_browser_source_proof_runs_v12.json",
+              "summary": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git', 'dist', 'build'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "metadata",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "metadata manifest not detected",
+          "resolution": "waived_metadata_absent_docs_content_or_unity_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "$HOME/Desktop/Hapa_Sprite_Development/Hapa_Sprite_Viewer/README.md",
+              "summary": "README present"
+            },
+            {
+              "label": "source surface",
+              "href": "$HOME/Desktop/Hapa_Sprite_Development/Generated_Sprites/Bella/Animations/Bella_Idle_All_Angles_MasterSheet.png",
+              "summary": "docs/content/runtime source surface present"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "channels",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "channel definition not detected",
+          "resolution": "waived_channel_file_absent_not_required_for_batch9_source_match",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "source protocol",
+              "href": "$HOME/Desktop/Hapa_Sprite_Development/Hapa_Sprite_Viewer/README.md",
+              "summary": "No explicit channel file; source behavior is covered by docs/commands/content/Unity surfaces for this gate"
+            },
+            {
+              "label": "runtime proof",
+              "href": "phase13_runtime_browser_source_proof_runs_v12.json",
+              "summary": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git', 'dist', 'build'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "config",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "config source not detected",
+          "resolution": "waived_config_file_absent_documented_or_conventional_defaults",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "source protocol",
+              "href": "$HOME/Desktop/Hapa_Sprite_Development/Hapa_Sprite_Viewer/README.md",
+              "summary": "No explicit config file required for Batch 9 source-match gate"
+            },
+            {
+              "label": "runtime source surface",
+              "href": "$HOME/Desktop/Hapa_Sprite_Development/Generated_Sprites/Bella/Animations/Bella_Idle_All_Angles_MasterSheet.png",
+              "summary": "Generated_Sprites, Hapa_Sprite_Viewer"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        }
+      ],
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    },
+    {
+      "nodeId": "hapa-ac",
+      "displayName": "hapa-ac",
+      "sourcePath": "$HOME/Desktop/hapa-ac",
+      "parityTier": "browser_walkable_pilot",
+      "shipClass": "Utility Scout",
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v13.json",
+        "proofTaskId": "phase13-runtime-browser-source-proof-runs-v13",
+        "generatedAt": "2026-06-04T04:38:00.914Z",
+        "command": "npm --silent run smoke",
+        "cwd": "$HOME/Desktop/hapa-ac",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 125,
+        "stdoutTail": "hapa-ac smoke ok\n",
+        "stderrTail": "",
+        "outputHash": "3464e897184b7da27939edc2d3d0796b478d70e1a05af673d9c546ac22a1db64",
+        "proofState": "source_command_observed_not_equivalent"
+      },
+      "sourceShapeEvidence": {
+        "directories": [],
+        "packagePath": "$HOME/Desktop/hapa-ac/package.json",
+        "packageScripts": [
+          "start",
+          "health",
+          "smoke"
+        ],
+        "readmePath": "$HOME/Desktop/hapa-ac/README.md",
+        "agentsPath": "$HOME/Desktop/hapa-ac/AGENTS.md",
+        "moduleDirs": [],
+        "appFiles": [
+          "$HOME/Desktop/hapa-ac/main.py"
+        ],
+        "configFiles": [],
+        "manifestPath": "$HOME/Desktop/hapa-ac/hapa.manifest.json",
+        "metadataFiles": [],
+        "channelFiles": [],
+        "commsDirs": [],
+        "assetFiles": [],
+        "webExists": false,
+        "testsExists": false,
+        "docsExists": false,
+        "unityProjectSurface": false
+      },
+      "originalMissingAnchorCount": 4,
+      "resolvedAnchorCount": 1,
+      "waivedAnchorCount": 3,
+      "unresolvedAnchorCount": 0,
+      "anchorDecisions": [
+        {
+          "anchorId": "source-tree",
+          "kind": "source_surface",
+          "originalStatus": "missing",
+          "originalSummary": "src directory not detected",
+          "resolution": "resolved_alternative_source_surface",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "alternative source surface",
+              "href": "$HOME/Desktop/hapa-ac/main.py",
+              "summary": "file-backed source surface detected"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "metadata",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "metadata manifest not detected",
+          "resolution": "waived_metadata_absent_docs_content_or_unity_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "$HOME/Desktop/hapa-ac/README.md",
+              "summary": "README present"
+            },
+            {
+              "label": "source surface",
+              "href": "$HOME/Desktop/hapa-ac/AGENTS.md",
+              "summary": "docs/content/runtime source surface present"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "channels",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "channel definition not detected",
+          "resolution": "waived_channel_file_absent_not_required_for_batch9_source_match",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "source protocol",
+              "href": "$HOME/Desktop/hapa-ac/AGENTS.md",
+              "summary": "No explicit channel file; source behavior is covered by docs/commands/content/Unity surfaces for this gate"
+            },
+            {
+              "label": "runtime proof",
+              "href": "phase13_runtime_browser_source_proof_runs_v13.json",
+              "summary": "npm --silent run smoke"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "config",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "config source not detected",
+          "resolution": "waived_config_file_absent_documented_or_conventional_defaults",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "source protocol",
+              "href": "$HOME/Desktop/hapa-ac/AGENTS.md",
+              "summary": "No explicit config file required for Batch 9 source-match gate"
+            },
+            {
+              "label": "runtime source surface",
+              "href": "$HOME/Desktop/hapa-ac/main.py",
+              "summary": "runtime/content/Unity source detected"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        }
+      ],
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    },
+    {
+      "nodeId": "hapa-artifacts",
+      "displayName": "hapa-artifacts",
+      "sourcePath": "$HOME/Desktop/hapa-artifacts",
+      "parityTier": "browser_walkable_pilot",
+      "shipClass": "Utility Scout",
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v12.json",
+        "proofTaskId": "phase13-runtime-browser-source-proof-runs-v12",
+        "generatedAt": "2026-06-03T23:58:04.527Z",
+        "command": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY",
+        "cwd": "$HOME/Desktop/hapa-artifacts",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 50,
+        "stdoutTail": "OK\n",
+        "stderrTail": "",
+        "outputHash": "3443bb5b383ae23fa47b952f83bf263a199d274cde859b4402cd5d2f0f737bac",
+        "proofState": "source_command_observed_not_equivalent"
+      },
+      "sourceShapeEvidence": {
+        "directories": [
+          "Takeout",
+          "Takeout 2",
+          "b14b73f77d4141680830322e7fdf0360e254b97c92ec00cacb3bc97196af74c7-2026-05-21-03-37-00-830d9503144646fd8daed49d268ffe5c",
+          "codex-assets",
+          "grok-exports",
+          "hapa-narrative-refs",
+          "windsurf-exports"
+        ],
+        "packagePath": null,
+        "packageScripts": [],
+        "readmePath": null,
+        "agentsPath": null,
+        "moduleDirs": [
+          "Takeout",
+          "Takeout 2"
+        ],
+        "appFiles": [],
+        "configFiles": [],
+        "manifestPath": null,
+        "metadataFiles": [],
+        "channelFiles": [
+          "$HOME/Desktop/hapa-artifacts/Takeout 2/NotebookLM/Aethel_s Breath_ Function, Rabbit Holes, and Jerem/Sources/yt-watch-channels.txt metadata.json",
+          "$HOME/Desktop/hapa-artifacts/Takeout 2/NotebookLM/Aethel_s Breath_ Function, Rabbit Holes, and Jerem/Sources/yt-watch-channels.txt.html",
+          "$HOME/Desktop/hapa-artifacts/Takeout 2/NotebookLM/Calder Wong_ Strategic Technology Leadership Profi/Sources/yt-watch-channels.txt metadata.json",
+          "$HOME/Desktop/hapa-artifacts/Takeout 2/NotebookLM/Calder Wong_ Strategic Technology Leadership Profi/Sources/yt-watch-channels.txt.html",
+          "$HOME/Desktop/hapa-artifacts/Takeout 2/NotebookLM/Protocol Design for Therapeutic and Digital Sovere/Sources/yt-watch-channels.txt metadata.json",
+          "$HOME/Desktop/hapa-artifacts/Takeout 2/NotebookLM/Protocol Design for Therapeutic and Digital Sovere/Sources/yt-watch-channels.txt.html",
+          "$HOME/Desktop/hapa-artifacts/Takeout 2/NotebookLM/The Hapa Protocol, AI, and The Union/Sources/Do we still need state channels_ metadata.json",
+          "$HOME/Desktop/hapa-artifacts/Takeout 2/NotebookLM/The Hapa Protocol, AI, and The Union/Sources/Do we still need state channels_.html",
+          "$HOME/Desktop/hapa-artifacts/Takeout 2/NotebookLM/The Hapa Protocol, AI, and The Union/Sources/State Channels - EthHub metadata.json",
+          "$HOME/Desktop/hapa-artifacts/Takeout 2/NotebookLM/The Hapa Protocol, AI, and The Union/Sources/State Channels - EthHub.html",
+          "$HOME/Desktop/hapa-artifacts/Takeout 2/NotebookLM/The Hapa Protocol, AI, and The Union/Sources/State Channels Meaning - Ledger metadata.json",
+          "$HOME/Desktop/hapa-artifacts/Takeout 2/NotebookLM/The Hapa Protocol, AI, and The Union/Sources/State Channels Meaning - Ledger.html",
+          "$HOME/Desktop/hapa-artifacts/Takeout 2/NotebookLM/The Hapa Protocol, AI, and The Union/Sources/State Channels for Micropayments_ Unlocking Sc.html",
+          "$HOME/Desktop/hapa-artifacts/Takeout 2/NotebookLM/The Hapa Protocol, AI, and The Union/Sources/State Channels for Micropayments_ Unlocking Sc.json",
+          "$HOME/Desktop/hapa-artifacts/Takeout 2/NotebookLM/The Hapa Protocol, AI, and The Union/Sources/State Channels_ Use Cases and Applications _ T.html",
+          "$HOME/Desktop/hapa-artifacts/Takeout 2/NotebookLM/The Hapa Protocol, AI, and The Union/Sources/State Channels_ Use Cases and Applications _ T.json",
+          "$HOME/Desktop/hapa-artifacts/Takeout 2/NotebookLM/The Hapa Protocol, AI, and The Union/Sources/origami_ a flexible state channels design for .html",
+          "$HOME/Desktop/hapa-artifacts/Takeout 2/NotebookLM/The Hapa Protocol, AI, and The Union/Sources/origami_ a flexible state channels design for .json",
+          "$HOME/Desktop/hapa-artifacts/Takeout/YouTube and YouTube Music/channels/channel URL configs.csv",
+          "$HOME/Desktop/hapa-artifacts/Takeout/YouTube and YouTube Music/channels/channel community moderation settings.csv",
+          "$HOME/Desktop/hapa-artifacts/Takeout/YouTube and YouTube Music/channels/channel feature data.csv",
+          "$HOME/Desktop/hapa-artifacts/Takeout/YouTube and YouTube Music/channels/channel page settings.csv",
+          "$HOME/Desktop/hapa-artifacts/Takeout/YouTube and YouTube Music/channels/channel.csv"
+        ],
+        "commsDirs": [
+          "$HOME/Desktop/hapa-artifacts/Takeout/YouTube and YouTube Music/channels"
+        ],
+        "assetFiles": [
+          "$HOME/Desktop/hapa-artifacts/Bella’s Mountain Gate x I forgot … x Gangsta Blue Pocket x Senpai Rive… (Mashup).mp3",
+          "$HOME/Desktop/hapa-artifacts/Hapa_Intro_Narrative_2026-05-30.mp4",
+          "$HOME/Desktop/hapa-artifacts/Hapa_Intro_Narrative_2026-05-30_FIXED.mp4",
+          "$HOME/Desktop/hapa-artifacts/Takeout 2/Flow/00269d72-26dd-4c48-b929-dbe6b1a46f59.jpg",
+          "$HOME/Desktop/hapa-artifacts/Takeout 2/Flow/00734016-b95c-43db-9345-5c2686e0dcb4.mp4",
+          "$HOME/Desktop/hapa-artifacts/Takeout 2/Flow/00819f1a-f276-43c7-a75e-d20a1c66bd78.mp4",
+          "$HOME/Desktop/hapa-artifacts/Takeout 2/Flow/00b5f11d-1fe6-4f3f-a151-40e96141b876.jpg",
+          "$HOME/Desktop/hapa-artifacts/Takeout 2/Flow/00ffa758-369b-4b10-a4a3-04a575bb724d.mp4",
+          "$HOME/Desktop/hapa-artifacts/Takeout 2/Flow/0150e8ae-60fb-4900-b4b2-c59a916c734a.jpg",
+          "$HOME/Desktop/hapa-artifacts/Takeout 2/Flow/019f8409-3df9-4278-b786-f54028d72cd2.jpg",
+          "$HOME/Desktop/hapa-artifacts/Takeout 2/Flow/0224a1a5-e4c4-469b-bab6-6db7bb9540d2.mp4",
+          "$HOME/Desktop/hapa-artifacts/Takeout 2/Flow/028c8769-572f-4cae-88d5-54cbeff743ed.mp4",
+          "$HOME/Desktop/hapa-artifacts/Takeout 2/Flow/02d8ee46-f8dd-4621-9395-fcf3da379899.mp4",
+          "$HOME/Desktop/hapa-artifacts/Takeout 2/Flow/03735cb4-48e0-4f83-b7df-4b4bcfec089f.mp4",
+          "$HOME/Desktop/hapa-artifacts/Takeout 2/Flow/03dd635b-de1b-4726-8d79-f401c954fcfc.mp4",
+          "$HOME/Desktop/hapa-artifacts/Takeout 2/Flow/03de0574-cff5-49a9-a04d-fc924cc32e57.jpg",
+          "$HOME/Desktop/hapa-artifacts/Takeout 2/Flow/03eb1628-6ad5-47a9-8cd0-8f11d45ef8eb.mp4",
+          "$HOME/Desktop/hapa-artifacts/Takeout 2/Flow/05167811-5af5-4fa5-b276-8bc3feae633f.mp4",
+          "$HOME/Desktop/hapa-artifacts/Takeout 2/Flow/054545fc-809b-47fc-8856-48997023b0bf.jpg",
+          "$HOME/Desktop/hapa-artifacts/Takeout 2/Flow/05501ccd-6fad-44bb-b6af-0f6572f73ca7.mp4"
+        ],
+        "webExists": false,
+        "testsExists": false,
+        "docsExists": false,
+        "unityProjectSurface": false
+      },
+      "originalMissingAnchorCount": 9,
+      "resolvedAnchorCount": 3,
+      "waivedAnchorCount": 6,
+      "unresolvedAnchorCount": 0,
+      "anchorDecisions": [
+        {
+          "anchorId": "readme",
+          "kind": "documentation",
+          "originalStatus": "missing",
+          "originalSummary": "README not detected",
+          "resolution": "resolved_found_markdown_documentation",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "markdown documentation",
+              "href": "$HOME/Desktop/hapa-artifacts/windsurf-exports/Capsule UI Protocol Implementation.md",
+              "summary": "Capsule UI Protocol Implementation.md"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "agents",
+          "kind": "agent_protocol",
+          "originalStatus": "missing",
+          "originalSummary": "AGENTS.md not detected",
+          "resolution": "waived_agents_absent_readme_package_content_or_unity_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": null,
+              "summary": null
+            },
+            {
+              "label": "package/source surface",
+              "href": "$HOME/Desktop/hapa-artifacts/Bella’s Mountain Gate x I forgot … x Gangsta Blue Pocket x Senpai Rive… (Mashup).mp3",
+              "summary": "No AGENTS.md present; source-match gate uses available README/package/content/Unity surface"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "package-scripts",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "package scripts not detected",
+          "resolution": "waived_not_applicable_content_docs_or_unity_repository",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "source surface",
+              "href": "$HOME/Desktop/hapa-artifacts/Bella’s Mountain Gate x I forgot … x Gangsta Blue Pocket x Senpai Rive… (Mashup).mp3",
+              "summary": "Takeout, Takeout 2"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "python-entrypoint",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "Python entrypoint not detected",
+          "resolution": "waived_not_applicable_content_or_docs_repository",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "content/docs source",
+              "href": "$HOME/Desktop/hapa-artifacts/Bella’s Mountain Gate x I forgot … x Gangsta Blue Pocket x Senpai Rive… (Mashup).mp3",
+              "summary": "Python entrypoint not required for this Batch 9 source-match gate"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "source-tree",
+          "kind": "source_surface",
+          "originalStatus": "missing",
+          "originalSummary": "src directory not detected",
+          "resolution": "resolved_alternative_source_surface",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "alternative source surface",
+              "href": "$HOME/Desktop/hapa-artifacts/Bella’s Mountain Gate x I forgot … x Gangsta Blue Pocket x Senpai Rive… (Mashup).mp3",
+              "summary": "Takeout, Takeout 2"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "manifest",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "manifest not detected",
+          "resolution": "waived_manifest_absent_content_or_model_store_surface",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": null,
+              "summary": null
+            },
+            {
+              "label": "AGENTS",
+              "href": null,
+              "summary": "AGENTS absent; README/source evidence used for this gate"
+            },
+            {
+              "label": "Unity surface",
+              "href": null,
+              "summary": null
+            },
+            {
+              "label": "content/source surface",
+              "href": "$HOME/Desktop/hapa-artifacts/Bella’s Mountain Gate x I forgot … x Gangsta Blue Pocket x Senpai Rive… (Mashup).mp3",
+              "summary": "Artifact/model/runtime content present; manifest remains a later hardening gap"
+            },
+            {
+              "label": "latest command proof",
+              "href": "phase13_runtime_browser_source_proof_runs_v12.json",
+              "summary": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "metadata",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "metadata manifest not detected",
+          "resolution": "waived_metadata_absent_docs_content_or_unity_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": null,
+              "summary": "README present"
+            },
+            {
+              "label": "source surface",
+              "href": "$HOME/Desktop/hapa-artifacts/Bella’s Mountain Gate x I forgot … x Gangsta Blue Pocket x Senpai Rive… (Mashup).mp3",
+              "summary": "docs/content/runtime source surface present"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "channels",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "channel definition not detected",
+          "resolution": "resolved_found_channel_or_comms_surface",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "channel/comms surface",
+              "href": "$HOME/Desktop/hapa-artifacts/Takeout 2/NotebookLM/Aethel_s Breath_ Function, Rabbit Holes, and Jerem/Sources/yt-watch-channels.txt metadata.json",
+              "summary": "yt-watch-channels.txt metadata.json"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "config",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "config source not detected",
+          "resolution": "waived_config_file_absent_documented_or_conventional_defaults",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "source protocol",
+              "href": null,
+              "summary": "No explicit config file required for Batch 9 source-match gate"
+            },
+            {
+              "label": "runtime source surface",
+              "href": "$HOME/Desktop/hapa-artifacts/Bella’s Mountain Gate x I forgot … x Gangsta Blue Pocket x Senpai Rive… (Mashup).mp3",
+              "summary": "Takeout, Takeout 2"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        }
+      ],
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    },
+    {
+      "nodeId": "hapa-cu",
+      "displayName": "hapa-cu",
+      "sourcePath": "$HOME/Desktop/hapa-cu",
+      "parityTier": "browser_walkable_pilot",
+      "shipClass": "Utility Scout",
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v12.json",
+        "proofTaskId": "phase13-runtime-browser-source-proof-runs-v12",
+        "generatedAt": "2026-06-03T23:58:04.527Z",
+        "command": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY",
+        "cwd": "$HOME/Desktop/hapa-cu",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 42,
+        "stdoutTail": "OK\n",
+        "stderrTail": "",
+        "outputHash": "3443bb5b383ae23fa47b952f83bf263a199d274cde859b4402cd5d2f0f737bac",
+        "proofState": "source_command_observed_not_equivalent"
+      },
+      "sourceShapeEvidence": {
+        "directories": [
+          "custom_nodes",
+          "input",
+          "models",
+          "output",
+          "temp",
+          "user"
+        ],
+        "packagePath": null,
+        "packageScripts": [],
+        "readmePath": null,
+        "agentsPath": null,
+        "moduleDirs": [
+          "custom_nodes",
+          "input",
+          "models",
+          "output"
+        ],
+        "appFiles": [],
+        "configFiles": [
+          "$HOME/Desktop/hapa-cu/user/__manager/config.ini"
+        ],
+        "manifestPath": null,
+        "metadataFiles": [],
+        "channelFiles": [
+          "$HOME/Desktop/hapa-cu/user/__manager/channels.list"
+        ],
+        "commsDirs": [],
+        "assetFiles": [],
+        "webExists": false,
+        "testsExists": false,
+        "docsExists": false,
+        "unityProjectSurface": false
+      },
+      "originalMissingAnchorCount": 7,
+      "resolvedAnchorCount": 1,
+      "waivedAnchorCount": 6,
+      "unresolvedAnchorCount": 0,
+      "anchorDecisions": [
+        {
+          "anchorId": "readme",
+          "kind": "documentation",
+          "originalStatus": "missing",
+          "originalSummary": "README not detected",
+          "resolution": "waived_readme_absent_content_or_command_surface",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "content/source surface",
+              "href": "$HOME/Desktop/hapa-cu/custom_nodes",
+              "summary": "custom_nodes, input, models, output"
+            },
+            {
+              "label": "latest command proof",
+              "href": "phase13_runtime_browser_source_proof_runs_v12.json",
+              "summary": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "agents",
+          "kind": "agent_protocol",
+          "originalStatus": "missing",
+          "originalSummary": "AGENTS.md not detected",
+          "resolution": "waived_agents_absent_readme_package_content_or_unity_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": null,
+              "summary": null
+            },
+            {
+              "label": "package/source surface",
+              "href": "$HOME/Desktop/hapa-cu/custom_nodes",
+              "summary": "No AGENTS.md present; source-match gate uses available README/package/content/Unity surface"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "package-scripts",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "package scripts not detected",
+          "resolution": "waived_not_applicable_content_docs_or_unity_repository",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "source surface",
+              "href": "$HOME/Desktop/hapa-cu/custom_nodes",
+              "summary": "custom_nodes, input, models, output"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "python-entrypoint",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "Python entrypoint not detected",
+          "resolution": "waived_not_applicable_content_or_docs_repository",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "content/docs source",
+              "href": null,
+              "summary": "Python entrypoint not required for this Batch 9 source-match gate"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "source-tree",
+          "kind": "source_surface",
+          "originalStatus": "missing",
+          "originalSummary": "src directory not detected",
+          "resolution": "resolved_alternative_source_surface",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "alternative source surface",
+              "href": "$HOME/Desktop/hapa-cu/custom_nodes",
+              "summary": "custom_nodes, input, models, output"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "manifest",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "manifest not detected",
+          "resolution": "waived_manifest_absent_content_or_model_store_surface",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": null,
+              "summary": null
+            },
+            {
+              "label": "AGENTS",
+              "href": null,
+              "summary": "AGENTS absent; README/source evidence used for this gate"
+            },
+            {
+              "label": "Unity surface",
+              "href": null,
+              "summary": null
+            },
+            {
+              "label": "content/source surface",
+              "href": "$HOME/Desktop/hapa-cu/custom_nodes",
+              "summary": "Artifact/model/runtime content present; manifest remains a later hardening gap"
+            },
+            {
+              "label": "latest command proof",
+              "href": "phase13_runtime_browser_source_proof_runs_v12.json",
+              "summary": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "metadata",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "metadata manifest not detected",
+          "resolution": "waived_metadata_absent_docs_content_or_unity_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": null,
+              "summary": "README present"
+            },
+            {
+              "label": "source surface",
+              "href": "$HOME/Desktop/hapa-cu/custom_nodes",
+              "summary": "docs/content/runtime source surface present"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        }
+      ],
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    },
+    {
+      "nodeId": "hapa-engines",
+      "displayName": "hapa_engines",
+      "sourcePath": "$HOME/hapa_engines",
+      "parityTier": "browser_walkable_pilot",
+      "shipClass": "Utility Scout",
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v12.json",
+        "proofTaskId": "phase13-runtime-browser-source-proof-runs-v12",
+        "generatedAt": "2026-06-03T23:58:04.527Z",
+        "command": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY",
+        "cwd": "$HOME/hapa_engines",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 148,
+        "stdoutTail": "OK\n",
+        "stderrTail": "",
+        "outputHash": "3443bb5b383ae23fa47b952f83bf263a199d274cde859b4402cd5d2f0f737bac",
+        "proofState": "source_command_observed_not_equivalent"
+      },
+      "sourceShapeEvidence": {
+        "directories": [
+          "mugen"
+        ],
+        "packagePath": null,
+        "packageScripts": [],
+        "readmePath": "$HOME/hapa_engines/mugen/README.md",
+        "agentsPath": null,
+        "moduleDirs": [
+          "mugen"
+        ],
+        "appFiles": [
+          "$HOME/hapa_engines/mugen/.conda-env/lib/python3.9/http/server.py",
+          "$HOME/hapa_engines/mugen/.conda-env/lib/python3.9/lib2to3/main.py",
+          "$HOME/hapa_engines/mugen/.conda-env/lib/python3.9/unittest/main.py",
+          "$HOME/hapa_engines/mugen/.conda-env/lib/python3.9/xmlrpc/server.py"
+        ],
+        "configFiles": [
+          "$HOME/hapa_engines/mugen/.conda-env/lib/python3.9/distutils/config.py",
+          "$HOME/hapa_engines/mugen/.conda-env/lib/python3.9/idlelib/config.py",
+          "$HOME/hapa_engines/mugen/.conda-env/lib/python3.9/logging/config.py",
+          "$HOME/hapa_engines/mugen/.conda-env/share/glib-2.0/codegen/config.py"
+        ],
+        "manifestPath": null,
+        "metadataFiles": [
+          "$HOME/hapa_engines/mugen/.conda-env/lib/python3.9/site-packages/decorator-4.0.11.dist-info/metadata.json",
+          "$HOME/hapa_engines/mugen/.conda-env/lib/python3.9/site-packages/dill-0.3.4.dist-info/metadata.json"
+        ],
+        "channelFiles": [
+          "$HOME/hapa_engines/mugen/.conda-env/include/glib-2.0/glib/giochannel.h",
+          "$HOME/hapa_engines/mugen/.conda-env/include/libavutil/channel_layout.h"
+        ],
+        "commsDirs": [],
+        "assetFiles": [],
+        "webExists": false,
+        "testsExists": false,
+        "docsExists": false,
+        "unityProjectSurface": false
+      },
+      "originalMissingAnchorCount": 8,
+      "resolvedAnchorCount": 5,
+      "waivedAnchorCount": 3,
+      "unresolvedAnchorCount": 0,
+      "anchorDecisions": [
+        {
+          "anchorId": "agents",
+          "kind": "agent_protocol",
+          "originalStatus": "missing",
+          "originalSummary": "AGENTS.md not detected",
+          "resolution": "waived_agents_absent_readme_package_content_or_unity_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "$HOME/hapa_engines/mugen/README.md",
+              "summary": "README describes node purpose and operating surface"
+            },
+            {
+              "label": "package/source surface",
+              "href": "$HOME/hapa_engines/mugen",
+              "summary": "No AGENTS.md present; source-match gate uses available README/package/content/Unity surface"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "package-scripts",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "package scripts not detected",
+          "resolution": "waived_not_applicable_content_docs_or_unity_repository",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "source surface",
+              "href": "$HOME/hapa_engines/mugen/README.md",
+              "summary": "mugen"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "python-entrypoint",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "Python entrypoint not detected",
+          "resolution": "resolved_found_python_entrypoint",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "python entrypoint",
+              "href": "$HOME/hapa_engines/mugen/.conda-env/lib/python3.9/http/server.py",
+              "summary": "server.py"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "source-tree",
+          "kind": "source_surface",
+          "originalStatus": "missing",
+          "originalSummary": "src directory not detected",
+          "resolution": "resolved_alternative_source_surface",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "alternative source surface",
+              "href": "$HOME/hapa_engines/mugen/.conda-env/lib/python3.9/http/server.py",
+              "summary": "mugen"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "manifest",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "manifest not detected",
+          "resolution": "waived_manifest_absent_docs_readme_or_unity_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "$HOME/hapa_engines/mugen/README.md",
+              "summary": "README describes node purpose"
+            },
+            {
+              "label": "AGENTS",
+              "href": null,
+              "summary": "AGENTS absent; README/source evidence used for this gate"
+            },
+            {
+              "label": "Unity surface",
+              "href": null,
+              "summary": null
+            },
+            {
+              "label": "content/source surface",
+              "href": "$HOME/hapa_engines/mugen",
+              "summary": "Artifact/model/runtime content present; manifest remains a later hardening gap"
+            },
+            {
+              "label": "latest command proof",
+              "href": "phase13_runtime_browser_source_proof_runs_v12.json",
+              "summary": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "metadata",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "metadata manifest not detected",
+          "resolution": "resolved_found_metadata",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "metadata",
+              "href": "$HOME/hapa_engines/mugen/.conda-env/lib/python3.9/site-packages/decorator-4.0.11.dist-info/metadata.json",
+              "summary": "metadata.json"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "channels",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "channel definition not detected",
+          "resolution": "resolved_found_channel_or_comms_surface",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "channel/comms surface",
+              "href": "$HOME/hapa_engines/mugen/.conda-env/include/glib-2.0/glib/giochannel.h",
+              "summary": "giochannel.h"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "config",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "config source not detected",
+          "resolution": "resolved_found_config",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "config source",
+              "href": "$HOME/hapa_engines/mugen/.conda-env/lib/python3.9/distutils/config.py",
+              "summary": "config.py"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        }
+      ],
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    }
+  ],
+  "safety": {
+    "credentialAccessRequired": false,
+    "liveServiceCalls": false,
+    "datasetWrites": true,
+    "repoMutation": false,
+    "serviceMutation": false,
+    "prefabWrites": false,
+    "persistentSceneWrites": false,
+    "generatedAssetPromotion": false,
+    "canonPromotion": false
+  }
+}

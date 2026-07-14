@@ -1,0 +1,109 @@
+{
+  "schema": "hapa.black-horizon.bh9.current-build-regression-baseline.v1",
+  "generatedAtUtc": "2026-06-24T01:33:00Z",
+  "project": "hapa-black-horizon-mvp",
+  "boardUrl": "http://127.0.0.1:5181/?project=hapa-black-horizon-mvp",
+  "bridgeUrl": "http://127.0.0.1:5192/",
+  "healthUrl": "http://127.0.0.1:5192/health",
+  "unityProject": "$HOME/hapa-space",
+  "builtApp": "$HOME/Documents/Codex/2026-06-23/can-3/outputs/HapaBlackHorizon.app",
+  "buildReport": "/tmp/hapa_black_horizon_standalone_build_report.json",
+  "buildLog": "$HOME/Documents/Codex/2026-06-23/can-3/work/unity-bh9-standalone-build-17.log",
+  "playerLog": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_player_perf_budget_renderertrim24.log",
+  "runtimeProcess": {
+    "pid": 66066,
+    "launchArgs": "-screen-width 1280 -screen-height 720 -screen-fullscreen 0",
+    "sampleAfterRoute": {
+      "cpuPercentRange": "45.5-48.1",
+      "rssKbRange": "2832896-2832944"
+    },
+    "settledTopSampleCpuPercent": 25.9
+  },
+  "buildResult": {
+    "result": "Succeeded",
+    "errors": 0,
+    "warnings": 3,
+    "knownWarnings": [
+      "Existing obsolete FindObjectsByType/FindObjectsSortMode warnings in ShipFocusCamera.",
+      "Editor log also echoes obsolete verifier warnings during script compilation.",
+      "Five imported kit meshes still emit convex mesh partial-hull warnings on player startup."
+    ]
+  },
+  "manifestAndBridge": {
+    "nodeCount": 9,
+    "nodeIds": [
+      "hapa-spaceship-desktop-hijack",
+      "hapa-overwatch-kanban",
+      "hapa-open-tasks-node",
+      "hapa-lore-node",
+      "hapa-avatar-node",
+      "hapa-aholo-viewer",
+      "hapa-media-node",
+      "hapa-mlx-station",
+      "hapa-luminastem-station"
+    ],
+    "healthUnityClients": 1,
+    "lastRoutePrefix": "bh9_perf_renderertrim_route_1782264552993",
+    "lastAcceptedRouteCommand": "bh9_perf_renderertrim_route_1782264552993_18",
+    "routeCommandAcceptance": "19/19",
+    "baselineInteriorCommandPrefix": "bh9_baseline_overwatch_interior_1782264746347",
+    "baselineInteriorCommandAcceptance": "3/3",
+    "baselineExitCommand": "bh9_baseline_exit_1782264763958",
+    "duplicateHandling": "Unity log shows duplicate command ids skipped after the visual command path executes, which is expected for the bridge/file-poll parity path."
+  },
+  "screenshots": {
+    "exteriorNoPhoneFallback": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_perf_renderertrim_unity_window_only.png",
+    "overwatchInterior": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_baseline_overwatch_interior.png"
+  },
+  "whatWorksNow": [
+    "Built app launches outside the Unity Editor and connects as one Unity WebSocket client to the local phone bridge.",
+    "Phone bridge API exposes the nine BH9 nodes and accepts safe visual commands without repo/service mutation authority.",
+    "Desktop fallback exists in the Unity app: exterior Flight Desk offers ship selection, focus/recenter, previous/next, and interior entry controls; interior Flight Desk offers exit, center, and look left/right.",
+    "The scripted route proves SelectShip, EnterInterior, SetInteriorCameraPose, ExitInterior, and Recenter across Overwatch, Media, and Lore.",
+    "The focused build loads nine BH9 exteriors/interiors, one Ptolemy-class Luminastem station, Stargate/Holo showcase pieces, procedural background silhouettes, and renderer budgets for imported kit assets.",
+    "Interior swap state is stable enough for the route: entering Overwatch, Media, and Lore exits the previous interior before moving on."
+  ],
+  "knownRegressionsOrDesignDebt": [
+    {
+      "area": "Exterior framing",
+      "severity": "P1",
+      "status": "linked-to-next-acceptance",
+      "notes": "The exterior is functional but the first camera view reads more like a control/debug surface than a nine-location showroom. Other ships are not strongly first-read from the reset camera.",
+      "linkedCards": [
+        "bh9-acceptance-gates-v1",
+        "bh9-ship-01-janus-exterior-location",
+        "bh9-ship-02-overwatch-exterior-location"
+      ]
+    },
+    {
+      "area": "Desktop fallback UI",
+      "severity": "P1",
+      "status": "linked-to-next-acceptance",
+      "notes": "The fallback works, but the grey IMGUI buttons, heavy scrollbars, and large panels still feel prototype-grade and partially obscure the showroom.",
+      "linkedCards": [
+        "bh9-acceptance-gates-v1",
+        "bh9-phone-desktop-parity-map"
+      ]
+    },
+    {
+      "area": "Interior visual quality",
+      "severity": "P0",
+      "status": "linked-to-ready-interior-cards",
+      "notes": "Overwatch interior is operable, but side panels are cropped, panel contrast is low, labels can be too small, and the room still reads as a blockout rather than a lovable ship interior.",
+      "linkedCards": [
+        "bh9-ship-01-janus-interior-panels",
+        "bh9-ship-02-overwatch-interior-panels"
+      ]
+    },
+    {
+      "area": "Asset package weight",
+      "severity": "P2",
+      "status": "future-stretch",
+      "notes": "Renderer trimming stabilizes runtime CPU, but the app bundle is still about 2.0G with sharedassets0.assets.resS around 1.7G.",
+      "linkedCards": [
+        "bh9-performance-budget-contract"
+      ]
+    }
+  ],
+  "baselineDecision": "Proceed to acceptance gates and per-ship slices. Treat current bridge/performance as usable, but do not treat current exterior framing or interior panel presentation as final."
+}

@@ -1,0 +1,1020 @@
+{
+  "schemaVersion": "0.1.0",
+  "generatedAt": "2026-06-04T21:30:03.364Z",
+  "taskId": "phase13-batch6-source-anchor-gap-burndown",
+  "phase": "Phase 13 / Source Behavior Equivalence",
+  "truthStatus": "source_anchor_gap_burndown_no_equivalence_promotion",
+  "source": {
+    "reviewPackets": "hapa-fleet-compiler/phase13_source_behavior_equivalence_review_packets_v1.json",
+    "sourceMatchReview": "hapa-fleet-compiler/phase13_source_match_decision_review_batch6.json",
+    "sourceMatchDecisionHash": "3e1936573bc0feab0b61c20d8c0e433542e7225224824c7b3be22eb397ae95dc"
+  },
+  "summary": {
+    "nodeCount": 5,
+    "originalMissingAnchorCount": 25,
+    "resolvedAnchorCount": 7,
+    "waivedAnchorCount": 18,
+    "unresolvedAnchorCount": 0,
+    "resolutionCounts": {
+      "waived_not_applicable_python_runtime": 3,
+      "resolved_alternative_source_surface": 2,
+      "waived_manifest_absent_docs_readme_or_unity_protocol": 3,
+      "waived_metadata_absent_docs_content_or_unity_protocol": 5,
+      "waived_channel_file_absent_not_required_for_batch6_source_match": 4,
+      "resolved_found_config": 2,
+      "waived_not_applicable_node_runtime": 1,
+      "resolved_unity_project_source_surface": 2,
+      "waived_config_file_absent_documented_or_conventional_defaults": 2,
+      "resolved_found_channel_or_comms_surface": 1
+    },
+    "sourceBehaviorEquivalenceVerifiedCount": 0,
+    "physicalPhoneAcceptedCount": 0,
+    "unityBrowserPilotAcceptedCount": 0,
+    "fullParityClaims": 0,
+    "canonPromotedCount": 0,
+    "generatedAssetPromotedCount": 0,
+    "burnDownHash": "2662f177cd70b169d1cf6471970e9da8d80a60c51e483b97ec923cb54cf52510"
+  },
+  "nodes": [
+    {
+      "nodeId": "hapa-avatar-node",
+      "displayName": "hapa-avatar-node",
+      "sourcePath": "$HOME/Desktop/hapa-avatar-node",
+      "parityTier": "browser_walkable_pilot",
+      "shipClass": "Media Foundry Carrier",
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v7.json",
+        "proofTaskId": "phase13-runtime-browser-source-proof-runs-v7",
+        "generatedAt": "2026-06-03T23:52:18.018Z",
+        "command": "python3 -m py_compile hapa_avatar_node/app.py",
+        "cwd": "$HOME/Desktop/hapa-avatar-node",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 36,
+        "stdoutTail": "",
+        "stderrTail": "",
+        "outputHash": "6ec8c2b32e040388a7af59ab51b8004b88e0b5fd7963a52c373ce3476afa949b",
+        "proofState": "source_command_observed_not_equivalent"
+      },
+      "sourceShapeEvidence": {
+        "directories": [
+          "artifacts",
+          "docs",
+          "hapa_avatar_node",
+          "media"
+        ],
+        "packagePath": null,
+        "packageScripts": [],
+        "readmePath": "$HOME/Desktop/hapa-avatar-node/README.md",
+        "agentsPath": "$HOME/Desktop/hapa-avatar-node/AGENTS.md",
+        "moduleDirs": [
+          "hapa_avatar_node"
+        ],
+        "appFiles": [
+          "$HOME/Desktop/hapa-avatar-node/hapa_avatar_node/app.py"
+        ],
+        "configFiles": [
+          "$HOME/Desktop/hapa-avatar-node/hapa_avatar_node/config.py"
+        ],
+        "manifestPath": null,
+        "metadataFiles": [],
+        "channelFiles": [],
+        "commsDirs": [],
+        "assetFiles": [
+          "$HOME/Desktop/hapa-avatar-node/Consul Node - fodder.mp4",
+          "$HOME/Desktop/hapa-avatar-node/MooMoo learns logisticcs.mp4",
+          "$HOME/Desktop/hapa-avatar-node/media/avatars/selftest_9c551c8c/base.png",
+          "$HOME/Desktop/hapa-avatar-node/media/avatars/selftest_9c551c8c/variant_0_p_0_p0.png",
+          "$HOME/Desktop/hapa-avatar-node/media/avatars/selftest_9c551c8c/variant_0_p_1_p1.png",
+          "$HOME/Desktop/hapa-avatar-node/media/avatars/selftest_9c551c8c/variant_0_v0.png",
+          "$HOME/Desktop/hapa-avatar-node/media/avatars/selftest_9c551c8c/variant_1_p_0_p0.png",
+          "$HOME/Desktop/hapa-avatar-node/media/avatars/selftest_9c551c8c/variant_1_p_1_p1.png",
+          "$HOME/Desktop/hapa-avatar-node/media/avatars/selftest_9c551c8c/variant_1_v1.png"
+        ],
+        "webExists": false,
+        "testsExists": false,
+        "docsExists": true,
+        "unityProjectSurface": false
+      },
+      "originalMissingAnchorCount": 6,
+      "resolvedAnchorCount": 2,
+      "waivedAnchorCount": 4,
+      "unresolvedAnchorCount": 0,
+      "anchorDecisions": [
+        {
+          "anchorId": "package-scripts",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "package scripts not detected",
+          "resolution": "waived_not_applicable_python_runtime",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "latest command proof",
+              "href": "phase13_runtime_browser_source_proof_runs_v7.json",
+              "summary": "python3 -m py_compile hapa_avatar_node/app.py"
+            },
+            {
+              "label": "python source surface",
+              "href": "$HOME/Desktop/hapa-avatar-node/hapa_avatar_node/app.py",
+              "summary": "hapa_avatar_node"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "source-tree",
+          "kind": "source_surface",
+          "originalStatus": "missing",
+          "originalSummary": "src directory not detected",
+          "resolution": "resolved_alternative_source_surface",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "alternative source surface",
+              "href": "$HOME/Desktop/hapa-avatar-node/hapa_avatar_node/app.py",
+              "summary": "hapa_avatar_node"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "manifest",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "manifest not detected",
+          "resolution": "waived_manifest_absent_docs_readme_or_unity_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "$HOME/Desktop/hapa-avatar-node/README.md",
+              "summary": "README describes node purpose"
+            },
+            {
+              "label": "AGENTS",
+              "href": "$HOME/Desktop/hapa-avatar-node/AGENTS.md",
+              "summary": "AGENTS protocol is present"
+            },
+            {
+              "label": "Unity surface",
+              "href": null,
+              "summary": null
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "metadata",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "metadata manifest not detected",
+          "resolution": "waived_metadata_absent_docs_content_or_unity_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "$HOME/Desktop/hapa-avatar-node/README.md",
+              "summary": "README present"
+            },
+            {
+              "label": "source surface",
+              "href": "$HOME/Desktop/hapa-avatar-node/AGENTS.md",
+              "summary": "docs/content/runtime source surface present"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "channels",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "channel definition not detected",
+          "resolution": "waived_channel_file_absent_not_required_for_batch6_source_match",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "source protocol",
+              "href": "$HOME/Desktop/hapa-avatar-node/AGENTS.md",
+              "summary": "No explicit channel file; source behavior is covered by docs/commands/content/Unity surfaces for this gate"
+            },
+            {
+              "label": "runtime proof",
+              "href": "phase13_runtime_browser_source_proof_runs_v7.json",
+              "summary": "python3 -m py_compile hapa_avatar_node/app.py"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "config",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "config source not detected",
+          "resolution": "resolved_found_config",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "config source",
+              "href": "$HOME/Desktop/hapa-avatar-node/hapa_avatar_node/config.py",
+              "summary": "config.py"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        }
+      ],
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    },
+    {
+      "nodeId": "hapa-llada-node",
+      "displayName": "hapa-llada-node",
+      "sourcePath": "$HOME/Desktop/hapa-llada-node",
+      "parityTier": "browser_walkable_pilot",
+      "shipClass": "Media Foundry Carrier",
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v7.json",
+        "proofTaskId": "phase13-runtime-browser-source-proof-runs-v7",
+        "generatedAt": "2026-06-03T23:52:18.018Z",
+        "command": "python3 -m py_compile src/server.py",
+        "cwd": "$HOME/Desktop/hapa-llada-node",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 34,
+        "stdoutTail": "",
+        "stderrTail": "",
+        "outputHash": "6ec8c2b32e040388a7af59ab51b8004b88e0b5fd7963a52c373ce3476afa949b",
+        "proofState": "source_command_observed_not_equivalent"
+      },
+      "sourceShapeEvidence": {
+        "directories": [
+          "artifacts",
+          "docs",
+          "models",
+          "scripts",
+          "src",
+          "static"
+        ],
+        "packagePath": null,
+        "packageScripts": [],
+        "readmePath": "$HOME/Desktop/hapa-llada-node/README.md",
+        "agentsPath": "$HOME/Desktop/hapa-llada-node/AGENTS.md",
+        "moduleDirs": [
+          "scripts"
+        ],
+        "appFiles": [
+          "$HOME/Desktop/hapa-llada-node/src/server.py"
+        ],
+        "configFiles": [
+          "$HOME/Desktop/hapa-llada-node/models/LLaDA2.0-mini-4bit/config.json"
+        ],
+        "manifestPath": null,
+        "metadataFiles": [],
+        "channelFiles": [],
+        "commsDirs": [],
+        "assetFiles": [
+          "$HOME/Desktop/hapa-llada-node/docs/assets/screenshots/readme-hapa-llada-node.png"
+        ],
+        "webExists": false,
+        "testsExists": false,
+        "docsExists": true,
+        "unityProjectSurface": false
+      },
+      "originalMissingAnchorCount": 4,
+      "resolvedAnchorCount": 0,
+      "waivedAnchorCount": 4,
+      "unresolvedAnchorCount": 0,
+      "anchorDecisions": [
+        {
+          "anchorId": "package-scripts",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "package scripts not detected",
+          "resolution": "waived_not_applicable_python_runtime",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "latest command proof",
+              "href": "phase13_runtime_browser_source_proof_runs_v7.json",
+              "summary": "python3 -m py_compile src/server.py"
+            },
+            {
+              "label": "python source surface",
+              "href": "$HOME/Desktop/hapa-llada-node/src/server.py",
+              "summary": "scripts"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "manifest",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "manifest not detected",
+          "resolution": "waived_manifest_absent_docs_readme_or_unity_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "$HOME/Desktop/hapa-llada-node/README.md",
+              "summary": "README describes node purpose"
+            },
+            {
+              "label": "AGENTS",
+              "href": "$HOME/Desktop/hapa-llada-node/AGENTS.md",
+              "summary": "AGENTS protocol is present"
+            },
+            {
+              "label": "Unity surface",
+              "href": null,
+              "summary": null
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "metadata",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "metadata manifest not detected",
+          "resolution": "waived_metadata_absent_docs_content_or_unity_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "$HOME/Desktop/hapa-llada-node/README.md",
+              "summary": "README present"
+            },
+            {
+              "label": "source surface",
+              "href": "$HOME/Desktop/hapa-llada-node/AGENTS.md",
+              "summary": "docs/content/runtime source surface present"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "channels",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "channel definition not detected",
+          "resolution": "waived_channel_file_absent_not_required_for_batch6_source_match",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "source protocol",
+              "href": "$HOME/Desktop/hapa-llada-node/AGENTS.md",
+              "summary": "No explicit channel file; source behavior is covered by docs/commands/content/Unity surfaces for this gate"
+            },
+            {
+              "label": "runtime proof",
+              "href": "phase13_runtime_browser_source_proof_runs_v7.json",
+              "summary": "python3 -m py_compile src/server.py"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        }
+      ],
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    },
+    {
+      "nodeId": "hapa-spaceship-desktop-hijack",
+      "displayName": "hapa-spaceship-desktop-hijack",
+      "sourcePath": "$HOME/Desktop/hapa-spaceship-desktop-hijack",
+      "parityTier": "browser_walkable_pilot",
+      "shipClass": "Scene Runtime Station",
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v14.json",
+        "proofTaskId": "phase13-hapa-spaceship-desktop-hijack-command-proof-repair",
+        "generatedAt": "2026-06-04T04:48:09.740Z",
+        "command": "npm --prefix $HOME/Desktop/hapa-spaceship-desktop-hijack/web run lint",
+        "cwd": "$HOME/Desktop/hapa-spaceship-desktop-hijack",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 835,
+        "stdoutTail": "\n> web@0.0.0 lint\n> eslint .\n\n",
+        "stderrTail": "",
+        "outputHash": "e0f34b26c77d13c8da16bc62b72be72228f9f22adb3ec6543d18cdaf22ba5bf7",
+        "proofState": "source_command_observed_not_equivalent"
+      },
+      "sourceShapeEvidence": {
+        "directories": [
+          ".overMind",
+          "Apps",
+          "Packages",
+          "build",
+          "docs",
+          "ecosystem",
+          "electron",
+          "scripts",
+          "sources",
+          "web"
+        ],
+        "packagePath": "$HOME/Desktop/hapa-spaceship-desktop-hijack/package.json",
+        "packageScripts": [
+          "start",
+          "dev",
+          "build"
+        ],
+        "readmePath": "$HOME/Desktop/hapa-spaceship-desktop-hijack/README.md",
+        "agentsPath": "$HOME/Desktop/hapa-spaceship-desktop-hijack/AGENTS.md",
+        "moduleDirs": [
+          "Packages",
+          "scripts"
+        ],
+        "appFiles": [],
+        "configFiles": [],
+        "manifestPath": null,
+        "metadataFiles": [],
+        "channelFiles": [],
+        "commsDirs": [],
+        "assetFiles": [],
+        "webExists": true,
+        "testsExists": false,
+        "docsExists": true,
+        "unityProjectSurface": false
+      },
+      "originalMissingAnchorCount": 6,
+      "resolvedAnchorCount": 1,
+      "waivedAnchorCount": 5,
+      "unresolvedAnchorCount": 0,
+      "anchorDecisions": [
+        {
+          "anchorId": "python-entrypoint",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "Python entrypoint not detected",
+          "resolution": "waived_not_applicable_node_runtime",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "node package scripts",
+              "href": "$HOME/Desktop/hapa-spaceship-desktop-hijack/package.json",
+              "summary": "start, dev, build"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "source-tree",
+          "kind": "source_surface",
+          "originalStatus": "missing",
+          "originalSummary": "src directory not detected",
+          "resolution": "resolved_unity_project_source_surface",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "Unity Assets directory",
+              "href": "$HOME/Desktop/hapa-spaceship-desktop-hijack/Assets",
+              "summary": "Unity Assets/ProjectSettings source tree detected"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "manifest",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "manifest not detected",
+          "resolution": "waived_manifest_absent_docs_readme_or_unity_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "$HOME/Desktop/hapa-spaceship-desktop-hijack/README.md",
+              "summary": "README describes node purpose"
+            },
+            {
+              "label": "AGENTS",
+              "href": "$HOME/Desktop/hapa-spaceship-desktop-hijack/AGENTS.md",
+              "summary": "AGENTS protocol is present"
+            },
+            {
+              "label": "Unity surface",
+              "href": "$HOME/Desktop/hapa-spaceship-desktop-hijack/ProjectSettings",
+              "summary": "Unity ProjectSettings present"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "metadata",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "metadata manifest not detected",
+          "resolution": "waived_metadata_absent_docs_content_or_unity_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "$HOME/Desktop/hapa-spaceship-desktop-hijack/README.md",
+              "summary": "README present"
+            },
+            {
+              "label": "source surface",
+              "href": "$HOME/Desktop/hapa-spaceship-desktop-hijack/AGENTS.md",
+              "summary": "docs/content/runtime source surface present"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "channels",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "channel definition not detected",
+          "resolution": "waived_channel_file_absent_not_required_for_batch6_source_match",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "source protocol",
+              "href": "$HOME/Desktop/hapa-spaceship-desktop-hijack/AGENTS.md",
+              "summary": "No explicit channel file; source behavior is covered by docs/commands/content/Unity surfaces for this gate"
+            },
+            {
+              "label": "runtime proof",
+              "href": "phase13_runtime_browser_source_proof_runs_v14.json",
+              "summary": "npm --prefix $HOME/Desktop/hapa-spaceship-desktop-hijack/web run lint"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "config",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "config source not detected",
+          "resolution": "waived_config_file_absent_documented_or_conventional_defaults",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "source protocol",
+              "href": "$HOME/Desktop/hapa-spaceship-desktop-hijack/AGENTS.md",
+              "summary": "No explicit config file required for Batch 6 source-match gate"
+            },
+            {
+              "label": "runtime source surface",
+              "href": "$HOME/Desktop/hapa-spaceship-desktop-hijack/Assets",
+              "summary": "Packages, scripts"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        }
+      ],
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    },
+    {
+      "nodeId": "hapa-lito",
+      "displayName": "hapa-lito",
+      "sourcePath": "$HOME/Desktop/hapa-lito",
+      "parityTier": "browser_walkable_pilot",
+      "shipClass": "Utility Scout",
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v8.json",
+        "proofTaskId": "phase13-runtime-browser-source-proof-runs-v8",
+        "generatedAt": "2026-06-03T23:53:44.019Z",
+        "command": "python3 -m py_compile python/hapa_lito_node/app.py",
+        "cwd": "$HOME/Desktop/hapa-lito",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 38,
+        "stdoutTail": "",
+        "stderrTail": "",
+        "outputHash": "6ec8c2b32e040388a7af59ab51b8004b88e0b5fd7963a52c373ce3476afa949b",
+        "proofState": "source_command_observed_not_equivalent"
+      },
+      "sourceShapeEvidence": {
+        "directories": [
+          "Apps",
+          "DerivedData",
+          "HapaLiTo.xcodeproj",
+          "Packages",
+          "artifacts",
+          "benchmarks",
+          "contracts",
+          "data",
+          "docs",
+          "python",
+          "scripts",
+          "tests"
+        ],
+        "packagePath": null,
+        "packageScripts": [],
+        "readmePath": "$HOME/Desktop/hapa-lito/README.md",
+        "agentsPath": "$HOME/Desktop/hapa-lito/AGENTS.md",
+        "moduleDirs": [
+          "Packages",
+          "scripts"
+        ],
+        "appFiles": [
+          "$HOME/Desktop/hapa-lito/python/hapa_lito_node/app.py"
+        ],
+        "configFiles": [
+          "$HOME/Desktop/hapa-lito/python/hapa_lito_node/config.py"
+        ],
+        "manifestPath": "$HOME/Desktop/hapa-lito/hapa-node.json",
+        "metadataFiles": [],
+        "channelFiles": [
+          "$HOME/Desktop/hapa-lito/DerivedData/Index.noindex/DataStore/v5/records/ZT/sidechannel.h-3PAWYAKISL4ZT"
+        ],
+        "commsDirs": [],
+        "assetFiles": [
+          "$HOME/Desktop/hapa-lito/data/benchmarks/20260527-102407/inputs/alpha-ring.png",
+          "$HOME/Desktop/hapa-lito/data/benchmarks/20260527-102407/inputs/faceted-block.png",
+          "$HOME/Desktop/hapa-lito/data/benchmarks/20260527-102407/inputs/shoe-reference.png",
+          "$HOME/Desktop/hapa-lito/data/benchmarks/20260527-103102/inputs/alpha-ring.png",
+          "$HOME/Desktop/hapa-lito/data/benchmarks/20260527-103102/inputs/faceted-block.png",
+          "$HOME/Desktop/hapa-lito/data/benchmarks/20260527-103102/inputs/shoe-reference.png",
+          "$HOME/Desktop/hapa-lito/data/benchmarks/20260527-103110/inputs/alpha-ring.png",
+          "$HOME/Desktop/hapa-lito/data/benchmarks/20260527-103110/inputs/faceted-block.png",
+          "$HOME/Desktop/hapa-lito/data/benchmarks/20260527-103110/inputs/shoe-reference.png",
+          "$HOME/Desktop/hapa-lito/data/benchmarks/20260527-103818/inputs/alpha-ring.png",
+          "$HOME/Desktop/hapa-lito/data/benchmarks/20260527-103818/inputs/faceted-block.png",
+          "$HOME/Desktop/hapa-lito/data/benchmarks/20260527-103818/inputs/shoe-reference.png",
+          "$HOME/Desktop/hapa-lito/data/real-smoke-input.png"
+        ],
+        "webExists": false,
+        "testsExists": true,
+        "docsExists": true,
+        "unityProjectSurface": false
+      },
+      "originalMissingAnchorCount": 5,
+      "resolvedAnchorCount": 3,
+      "waivedAnchorCount": 2,
+      "unresolvedAnchorCount": 0,
+      "anchorDecisions": [
+        {
+          "anchorId": "package-scripts",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "package scripts not detected",
+          "resolution": "waived_not_applicable_python_runtime",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "latest command proof",
+              "href": "phase13_runtime_browser_source_proof_runs_v8.json",
+              "summary": "python3 -m py_compile python/hapa_lito_node/app.py"
+            },
+            {
+              "label": "python source surface",
+              "href": "$HOME/Desktop/hapa-lito/python/hapa_lito_node/app.py",
+              "summary": "Packages, scripts"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "source-tree",
+          "kind": "source_surface",
+          "originalStatus": "missing",
+          "originalSummary": "src directory not detected",
+          "resolution": "resolved_unity_project_source_surface",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "Unity Assets directory",
+              "href": "$HOME/Desktop/hapa-lito/Assets",
+              "summary": "Unity Assets/ProjectSettings source tree detected"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "metadata",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "metadata manifest not detected",
+          "resolution": "waived_metadata_absent_docs_content_or_unity_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "$HOME/Desktop/hapa-lito/README.md",
+              "summary": "README present"
+            },
+            {
+              "label": "source surface",
+              "href": "$HOME/Desktop/hapa-lito/AGENTS.md",
+              "summary": "docs/content/runtime source surface present"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "channels",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "channel definition not detected",
+          "resolution": "resolved_found_channel_or_comms_surface",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "channel/comms surface",
+              "href": "$HOME/Desktop/hapa-lito/DerivedData/Index.noindex/DataStore/v5/records/ZT/sidechannel.h-3PAWYAKISL4ZT",
+              "summary": "sidechannel.h-3PAWYAKISL4ZT"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "config",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "config source not detected",
+          "resolution": "resolved_found_config",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "config source",
+              "href": "$HOME/Desktop/hapa-lito/python/hapa_lito_node/config.py",
+              "summary": "config.py"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        }
+      ],
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    },
+    {
+      "nodeId": "hapa-dash",
+      "displayName": "hapa-dash",
+      "sourcePath": "$HOME/Desktop/hapa-dash",
+      "parityTier": "browser_walkable_pilot",
+      "shipClass": "Utility Scout",
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v4.json",
+        "proofTaskId": "phase13-runtime-browser-source-proof-runs-v4",
+        "generatedAt": "2026-06-03T23:47:04.516Z",
+        "command": "npm run check",
+        "cwd": "$HOME/Desktop/hapa-dash",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 155,
+        "stdoutTail": "\n> hapa-dash-desktop@0.1.0 check\n> node --check electron/main.cjs && node --check electron/preload.cjs\n\n",
+        "stderrTail": "",
+        "outputHash": "a0cc68e6464ca63a40586e0d024dc4e985780b6d9419e0b484542d309875012b",
+        "proofState": "read_only_source_command_passed_not_equivalent"
+      },
+      "sourceShapeEvidence": {
+        "directories": [
+          "artifacts",
+          "docs",
+          "electron",
+          "hapa_dash_node",
+          "hapa_dash_node.egg-info",
+          "schemas",
+          "scripts",
+          "tests",
+          "web"
+        ],
+        "packagePath": "$HOME/Desktop/hapa-dash/package.json",
+        "packageScripts": [
+          "electron",
+          "check"
+        ],
+        "readmePath": "$HOME/Desktop/hapa-dash/README.md",
+        "agentsPath": "$HOME/Desktop/hapa-dash/AGENTS.md",
+        "moduleDirs": [
+          "hapa_dash_node",
+          "hapa_dash_node.egg-info",
+          "scripts"
+        ],
+        "appFiles": [
+          "$HOME/Desktop/hapa-dash/hapa_dash_node/app.py"
+        ],
+        "configFiles": [],
+        "manifestPath": "$HOME/Desktop/hapa-dash/hapa-node.json",
+        "metadataFiles": [],
+        "channelFiles": [],
+        "commsDirs": [],
+        "assetFiles": [
+          "$HOME/Desktop/hapa-dash/artifacts/hapadash-flow-playback.png",
+          "$HOME/Desktop/hapa-dash/artifacts/hapadash-hover-explainers.png",
+          "$HOME/Desktop/hapa-dash/artifacts/hapadash-pathways-active.png",
+          "$HOME/Desktop/hapa-dash/artifacts/hapadash-swarm-fixed.png",
+          "$HOME/Desktop/hapa-dash/artifacts/hapadash-widget-mode.png",
+          "$HOME/Desktop/hapa-dash/web/generated-node-icons/hapa-motion-controller-agent.png",
+          "$HOME/Desktop/hapa-dash/web/generated-node-icons/hapa-transcribe-desktop.png",
+          "$HOME/Desktop/hapa-dash/web/generated-node-icons/live-port-service.png",
+          "$HOME/Desktop/hapa-dash/web/generated-node-icons/loopback-service.png"
+        ],
+        "webExists": true,
+        "testsExists": true,
+        "docsExists": true,
+        "unityProjectSurface": false
+      },
+      "originalMissingAnchorCount": 4,
+      "resolvedAnchorCount": 1,
+      "waivedAnchorCount": 3,
+      "unresolvedAnchorCount": 0,
+      "anchorDecisions": [
+        {
+          "anchorId": "source-tree",
+          "kind": "source_surface",
+          "originalStatus": "missing",
+          "originalSummary": "src directory not detected",
+          "resolution": "resolved_alternative_source_surface",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "alternative source surface",
+              "href": "$HOME/Desktop/hapa-dash/hapa_dash_node/app.py",
+              "summary": "hapa_dash_node, hapa_dash_node.egg-info, scripts"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "metadata",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "metadata manifest not detected",
+          "resolution": "waived_metadata_absent_docs_content_or_unity_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "$HOME/Desktop/hapa-dash/README.md",
+              "summary": "README present"
+            },
+            {
+              "label": "source surface",
+              "href": "$HOME/Desktop/hapa-dash/AGENTS.md",
+              "summary": "docs/content/runtime source surface present"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "channels",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "channel definition not detected",
+          "resolution": "waived_channel_file_absent_not_required_for_batch6_source_match",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "source protocol",
+              "href": "$HOME/Desktop/hapa-dash/AGENTS.md",
+              "summary": "No explicit channel file; source behavior is covered by docs/commands/content/Unity surfaces for this gate"
+            },
+            {
+              "label": "runtime proof",
+              "href": "phase13_runtime_browser_source_proof_runs_v4.json",
+              "summary": "npm run check"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "config",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "config source not detected",
+          "resolution": "waived_config_file_absent_documented_or_conventional_defaults",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "source protocol",
+              "href": "$HOME/Desktop/hapa-dash/AGENTS.md",
+              "summary": "No explicit config file required for Batch 6 source-match gate"
+            },
+            {
+              "label": "runtime source surface",
+              "href": "$HOME/Desktop/hapa-dash/hapa_dash_node/app.py",
+              "summary": "hapa_dash_node, hapa_dash_node.egg-info, scripts"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        }
+      ],
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    }
+  ],
+  "safety": {
+    "credentialAccessRequired": false,
+    "liveServiceCalls": false,
+    "datasetWrites": true,
+    "repoMutation": false,
+    "serviceMutation": false,
+    "prefabWrites": false,
+    "persistentSceneWrites": false,
+    "generatedAssetPromotion": false,
+    "canonPromotion": false
+  }
+}

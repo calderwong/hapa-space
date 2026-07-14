@@ -48,6 +48,20 @@ namespace HapaBlackHorizon.Runtime
         public bool IsInsideInterior => interiorNavigator != null && interiorNavigator.IsInsideInterior;
         public float FleetBoundaryRadius => fleetBoundaryRadius;
 
+        public void SetBoundaryVisualsEnabled(bool enabled)
+        {
+            drawBoundaryVolume = enabled;
+            if (boundaryRoot != null)
+            {
+                boundaryRoot.gameObject.SetActive(enabled);
+            }
+
+            if (enabled)
+            {
+                EnsureBoundaryVisuals();
+            }
+        }
+
         private void Awake()
         {
             ResolveReferences();

@@ -1,0 +1,58 @@
+{
+  "cardId": "bh9-ship-03-quest-exterior-location",
+  "title": "Build Quest Keeper Relay exterior",
+  "status": "accepted",
+  "build": {
+    "buildNumber": 34,
+    "result": "Succeeded",
+    "errors": 0,
+    "warnings": 3,
+    "appPath": "$HOME/Documents/Codex/2026-06-23/can-3/outputs/HapaBlackHorizon.app",
+    "buildLog": "$HOME/Documents/Codex/2026-06-23/can-3/work/unity-bh9-standalone-build-34.log",
+    "playerLog": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_player_quest_exterior_build34.log"
+  },
+  "node": {
+    "id": "hapa-open-tasks-node",
+    "displayName": "Quest Relay",
+    "role": "Task logistics support craft",
+    "shipClass": "Coordinator Relay",
+    "nodeType": "Task Logistics"
+  },
+  "exterior": {
+    "baseAsset": "P_Spaceship_Constellation_Mark_1_FlyMode",
+    "promotedAccents": [
+      "BH9_Quest_Relay_Cargo_Left",
+      "BH9_Quest_Relay_Cargo_Right",
+      "BH9_Quest_RelayTenderRig"
+    ],
+    "proceduralMotifs": [
+      "dispatch mast",
+      "relay boom spine",
+      "ready/active/blocked task capsules",
+      "QUEST RELAY / OPEN TASKS TENDER beacon panel"
+    ],
+    "focusCamera": "Quest-specific focus distance and height keep the support tender in a nearby formation frame."
+  },
+  "bridgeProof": {
+    "url": "http://127.0.0.1:5192/",
+    "proof": "$HOME/Documents/Codex/2026-06-23/can-3/work/bh9_quest_exterior_build34_command_results.json",
+    "acceptedCommands": 2,
+    "totalCommands": 2,
+    "commands": [
+      "select-ship",
+      "FocusSelectedShip"
+    ],
+    "unityClients": 1
+  },
+  "screenshots": {
+    "final": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_quest_exterior_build34_window.png"
+  },
+  "acceptance": [
+    "Exterior has relay booms, task capsules, and a dispatch beacon distinct from the Overwatch command ark.",
+    "Quest Relay and Open Tasks Tender iconography explain task coordination quickly.",
+    "Focused framing presents the craft as a nearby support relay rather than a command center."
+  ],
+  "residual": [
+    "The beacon text is readable in the selected view, but a later premium pass could make the support-craft hull larger relative to the HUD."
+  ]
+}

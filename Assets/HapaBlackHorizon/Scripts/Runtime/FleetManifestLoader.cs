@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using System.IO;
 using UnityEngine;
 
@@ -9,6 +10,9 @@ namespace HapaBlackHorizon.Runtime
     {
         public string schemaVersion;
         public string compilerVersion;
+        public string manifestId;
+        public string demoWave;
+        public string demoGoal;
         public string generatedAt;
         public FleetManifestSource source = new FleetManifestSource();
         public FleetNode[] nodes = Array.Empty<FleetNode>();
@@ -19,6 +23,10 @@ namespace HapaBlackHorizon.Runtime
     public sealed class FleetManifestSource
     {
         public string nodeMapPath;
+        public string designPassPath;
+        public string boardProjectId;
+        public string boardCheckpointSource;
+        public string truthRule;
         public string note;
         public string manifestOwner;
     }
@@ -35,6 +43,15 @@ namespace HapaBlackHorizon.Runtime
         public string shipClass;
         public string rarity;
         public string status;
+        public string locationId;
+        public string locationRole;
+        public string locationKind;
+        public string exteriorAssetKey;
+        public string interiorTheme;
+        public string desktopFallback;
+        public string truthStatus;
+        public string[] panelIds = Array.Empty<string>();
+        public string[] phoneActions = Array.Empty<string>();
         public FleetRepoHealth repoHealth = new FleetRepoHealth();
         public FleetStats stats = new FleetStats();
         public FleetStatProfile statProfile;
@@ -175,12 +192,14 @@ namespace HapaBlackHorizon.Runtime
     [DisallowMultipleComponent]
     public sealed class FleetManifestLoader : MonoBehaviour
     {
+        private const string Bh9LovableDemoManifestPath = "Assets/HapaBlackHorizon/Data/Generated/bh9_lovable_demo_manifest.json";
         private const string BlueGeneratedManifestPath = "Assets/HapaBlackHorizon/Data/Generated/fleet_manifest.json";
         private const string RedTemporaryManifestPath = "Assets/HapaBlackHorizon/Data/RedTemporary/temporary_fleet_manifest.json";
 
         [SerializeField] private TextAsset manifestAsset;
         [SerializeField] private string[] manifestSearchPaths =
         {
+            Bh9LovableDemoManifestPath,
             BlueGeneratedManifestPath,
             RedTemporaryManifestPath
         };
@@ -215,6 +234,7 @@ namespace HapaBlackHorizon.Runtime
             CurrentManifest = JsonUtility.FromJson<FleetManifest>(json);
             NormalizeManifest(CurrentManifest);
             LoadedTemporaryManifest = IsTemporaryManifest(LoadedManifestPath, CurrentManifest);
+            Debug.Log($"[Hapa Black Horizon] Loaded fleet manifest '{LoadedManifestPath}' with {CurrentManifest.nodes.Length} nodes.");
             return CurrentManifest;
         }
 
@@ -245,16 +265,38 @@ namespace HapaBlackHorizon.Runtime
 
         private void EnsureSearchPaths()
         {
-            if (manifestSearchPaths != null && manifestSearchPaths.Length > 0)
+            var merged = new List<string>();
+            AddManifestSearchPath(merged, Bh9LovableDemoManifestPath);
+            AddManifestSearchPath(merged, BlueGeneratedManifestPath);
+            AddManifestSearchPath(merged, RedTemporaryManifestPath);
+
+            if (manifestSearchPaths != null)
+            {
+                for (var i = 0; i < manifestSearchPaths.Length; i++)
+                {
+                    AddManifestSearchPath(merged, manifestSearchPaths[i]);
+                }
+            }
+
+            manifestSearchPaths = merged.ToArray();
+        }
+
+        private static void AddManifestSearchPath(List<string> paths, string candidate)
+        {
+            if (paths == null || string.IsNullOrWhiteSpace(candidate))
             {
                 return;
             }
 
-            manifestSearchPaths = new[]
+            for (var i = 0; i < paths.Count; i++)
             {
-                BlueGeneratedManifestPath,
-                RedTemporaryManifestPath
-            };
+                if (string.Equals(paths[i], candidate, StringComparison.OrdinalIgnoreCase))
+                {
+                    return;
+                }
+            }
+
+            paths.Add(candidate);
         }
 
         private static string ToAbsoluteProjectPath(string assetOrAbsolutePath)
@@ -310,6 +352,8 @@ namespace HapaBlackHorizon.Runtime
                 node.repoHealth.statusSample ??= Array.Empty<string>();
                 node.stats ??= new FleetStats();
                 NormalizeStatProfile(node.statProfile);
+                node.panelIds ??= Array.Empty<string>();
+                node.phoneActions ??= Array.Empty<string>();
                 node.rooms ??= Array.Empty<string>();
                 node.duties ??= Array.Empty<string>();
                 node.orbit ??= new FleetOrbit();

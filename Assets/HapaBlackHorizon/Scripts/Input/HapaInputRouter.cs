@@ -39,6 +39,7 @@ namespace HapaBlackHorizon.Interaction
     [Serializable]
     public struct HapaCommand
     {
+        public string commandId;
         public HapaCommandType type;
         public HapaCommandSource source;
         public string targetId;
@@ -97,10 +98,12 @@ namespace HapaBlackHorizon.Interaction
             float motionZ = 0f,
             string motionUpdatedAt = "",
             string motionPrivacy = "",
-            string sessionCode = "")
+            string sessionCode = "",
+            string commandId = "")
         {
             return new HapaCommand
             {
+                commandId = commandId,
                 type = type,
                 source = source,
                 targetId = targetId,
@@ -182,11 +185,23 @@ namespace HapaBlackHorizon.Interaction
     [DisallowMultipleComponent]
     public sealed class HapaInputRouter : MonoBehaviour
     {
-        private const string DefaultTelemetryTargetId = "hapa-telemetry-node";
-        private const string DefaultTelemetryCardId = "telemetry-patrol";
-        private const string DefaultTelemetrySocketId = "telemetry-sensor-console";
+        private const string DefaultTelemetryTargetId = "hapa-overwatch-kanban";
+        private const string DefaultTelemetryCardId = "overwatch-pulse";
+        private const string DefaultTelemetrySocketId = "node-control-kanban-command";
+        private const string DefaultQuestTaskTargetId = "hapa-open-tasks-node";
+        private const string DefaultQuestTaskSocketId = "node-control-open-tasks-command";
+        private const string DefaultLoreArchiveTargetId = "hapa-lore-node";
+        private const string DefaultLoreArchiveTaskId = "bh9-ship-04-lore-interior-panels";
+        private const string DefaultLoreArchiveSocketId = "node-control-lore-command";
+        private const string DefaultAvatarFoundryTargetId = "hapa-avatar-node";
+        private const string DefaultAvatarFoundryTaskId = "bh9-ship-05-avatar-interior-panels";
+        private const string DefaultAvatarFoundrySocketId = "node-control-avatar-command";
+        private const string DefaultAholoObservatoryTargetId = "hapa-aholo-viewer";
+        private const string DefaultAholoObservatoryTaskId = "bh9-ship-06-aholo-interior-panels";
+        private const string DefaultAholoObservatorySocketId = "node-control-aholo-command";
         private const string DefaultNodeDutyCardId = "node-duty-pulse";
         private const string DefaultNodeDutySocketId = "node-control-duty";
+        private const int MaxProcessedBridgeCommandIds = 96;
         private const string LocalProvenance =
             "Green interaction skeleton command. Visual/demo only; no repo mutation or runtime health check performed.";
 
@@ -226,6 +241,8 @@ namespace HapaBlackHorizon.Interaction
         [SerializeField] private HapaCommandUnityEvent onCommand = new HapaCommandUnityEvent();
 
         private readonly List<NodeShipView> ships = new List<NodeShipView>();
+        private readonly HashSet<string> processedBridgeCommandIds = new HashSet<string>(StringComparer.Ordinal);
+        private readonly Queue<string> processedBridgeCommandIdOrder = new Queue<string>();
         private NodeShipView selectedShip;
 
         public event Action<HapaCommand> CommandIssued;
@@ -492,13 +509,26 @@ namespace HapaBlackHorizon.Interaction
             string controlIntent = "",
             HapaPhoneMotionEnvelope motion = null,
             string motionPrivacy = "",
-            string sessionCode = "")
+            string sessionCode = "",
+            string commandId = "")
         {
             if (!TryParseCommand(command, out var commandType))
             {
                 Debug.LogWarning($"HapaInputRouter rejected unknown bridge command '{command}'.", this);
                 return false;
             }
+
+            if (commandType == HapaCommandType.CycleShip && direction == 0)
+            {
+                direction = ResolveCycleDirection(command);
+            }
+
+            if (commandType == HapaCommandType.CycleOverwatchFilter && direction == 0)
+            {
+                direction = ResolveCycleDirection(command);
+            }
+
+            ApplyBoardNavigationDefaults(command, commandType, ref targetId, ref cardId, ref socketId, ref filterKind, ref filterValue);
 
             Execute(HapaCommand.Create(
                 commandType,
@@ -528,7 +558,8 @@ namespace HapaBlackHorizon.Interaction
                 motion?.z ?? 0f,
                 motion?.updatedAt ?? string.Empty,
                 motionPrivacy,
-                sessionCode));
+                sessionCode,
+                commandId));
             return true;
         }
 
@@ -560,7 +591,18 @@ namespace HapaBlackHorizon.Interaction
                 return false;
             }
 
-            return envelope != null && SubmitBridgeCommand(
+            if (envelope == null)
+            {
+                return false;
+            }
+
+            if (HasProcessedBridgeCommand(envelope.commandId))
+            {
+                Debug.Log($"HapaInputRouter skipped duplicate bridge command '{envelope.commandId}'.", this);
+                return true;
+            }
+
+            var accepted = SubmitBridgeCommand(
                 source,
                 envelope.command,
                 envelope.targetId,
@@ -582,7 +624,15 @@ namespace HapaBlackHorizon.Interaction
                 envelope.controlIntent,
                 envelope.motion,
                 envelope.motionPrivacy,
-                envelope.sessionCode);
+                envelope.sessionCode,
+                envelope.commandId);
+
+            if (accepted)
+            {
+                RememberProcessedBridgeCommand(envelope.commandId);
+            }
+
+            return accepted;
         }
 
         public void Execute(HapaCommand command)
@@ -606,6 +656,7 @@ namespace HapaBlackHorizon.Interaction
                 case HapaCommandType.FocusSelectedShip:
                 case HapaCommandType.Recenter:
                     SelectCommandTargetIfPresent(command.targetId);
+                    ExitInteriorForExteriorRoute(command.type.ToString());
                     focusCamera?.Focus(selectedShip);
                     break;
                 case HapaCommandType.ToggleInterior:
@@ -633,6 +684,15 @@ namespace HapaBlackHorizon.Interaction
                     break;
                 case HapaCommandType.Cancel:
                     nodeCardPanel?.Hide();
+                    break;
+                case HapaCommandType.PlaySafeDutyCard:
+                case HapaCommandType.PlayNodeDutyCard:
+                    SelectCommandTargetIfPresent(command.targetId);
+                    var dutyTelemetry = ResolveTargetTelemetry(command.targetId);
+                    if (dutyTelemetry != null)
+                    {
+                        nodeCardPanel?.Show(dutyTelemetry.ShipView);
+                    }
                     break;
                 case HapaCommandType.CycleOverwatchFilter:
                     CycleOverwatchFilter(command);
@@ -806,6 +866,7 @@ namespace HapaBlackHorizon.Interaction
                 return;
             }
 
+            ExitInteriorBeforeSelectingDifferentShip(ship);
             selectedShip = ship;
             selectionController?.Select(ship);
             repoStateHud?.SetSelected(ship);
@@ -821,6 +882,39 @@ namespace HapaBlackHorizon.Interaction
             }
         }
 
+        private void ExitInteriorBeforeSelectingDifferentShip(NodeShipView nextShip)
+        {
+            if (interiorNavigator == null || !interiorNavigator.IsInsideInterior || nextShip == null)
+            {
+                return;
+            }
+
+            var activeInteriorShip = interiorNavigator.ActiveInteriorShip;
+            if (activeInteriorShip == null || activeInteriorShip == nextShip)
+            {
+                return;
+            }
+
+            Debug.Log(
+                $"HapaInputRouter exiting active interior '{ShipId(activeInteriorShip)}' before selecting '{ShipId(nextShip)}'.",
+                this);
+            interiorNavigator.ExitInterior();
+        }
+
+        private void ExitInteriorForExteriorRoute(string routeReason)
+        {
+            if (interiorNavigator == null || !interiorNavigator.IsInsideInterior)
+            {
+                return;
+            }
+
+            var activeInteriorShip = interiorNavigator.ActiveInteriorShip;
+            Debug.Log(
+                $"HapaInputRouter exiting active interior '{ShipId(activeInteriorShip)}' for exterior route '{routeReason}'.",
+                this);
+            interiorNavigator.ExitInterior();
+        }
+
         private bool CycleOverwatchFilter(HapaCommand command)
         {
             var telemetry = ResolveTargetTelemetry(command.targetId);
@@ -832,6 +926,50 @@ namespace HapaBlackHorizon.Interaction
 
             var filterKind = ResolveFilterKind(command);
             var applied = telemetry.CycleOverwatchFilter(filterKind, command.direction == 0 ? 1 : command.direction);
+            if (!applied && IsQuestTaskTarget(command) && Matches(filterKind, "task"))
+            {
+                applied = telemetry.ApplyOverwatchFilter("state", "in_progress");
+                if (applied)
+                {
+                    Debug.Log(
+                        "HapaInputRouter used cached Quest task focus fallback because no live Quest Keeper task list is available. Visual-only; no task mutation performed.",
+                        this);
+                }
+            }
+
+            if (!applied && IsLoreBrowseTarget(command) && Matches(filterKind, "task"))
+            {
+                applied = telemetry.ApplyOverwatchFilter("task", ResolveLoreBrowseFilterValue(Normalize(command.cardId)));
+                if (applied)
+                {
+                    Debug.Log(
+                        "HapaInputRouter used cached Lore archive panel focus fallback because no live Lore panel list is available. Visual-only; no canon or source mutation performed.",
+                        this);
+                }
+            }
+
+            if (!applied && IsAvatarFoundryTarget(command) && Matches(filterKind, "task"))
+            {
+                applied = telemetry.ApplyOverwatchFilter("task", ResolveAvatarFoundryFilterValue(Normalize(command.cardId)));
+                if (applied)
+                {
+                    Debug.Log(
+                        "HapaInputRouter used cached Avatar Foundry panel focus fallback because no live Avatar panel list is available. Visual-only; no avatar asset mutation performed.",
+                        this);
+                }
+            }
+
+            if (!applied && IsAholoObservatoryTarget(command) && Matches(filterKind, "task"))
+            {
+                applied = telemetry.ApplyOverwatchFilter("task", ResolveAholoObservatoryFilterValue(Normalize(command.cardId)));
+                if (applied)
+                {
+                    Debug.Log(
+                        "HapaInputRouter used cached Aholo Observatory panel focus fallback because no live Aholo viewer panel list is available. Visual-only; no splat asset, source, token, or publication mutation performed.",
+                        this);
+                }
+            }
+
             if (!applied)
             {
                 Debug.LogWarning($"HapaInputRouter could not cycle Overwatch filter '{filterKind}' for '{telemetry.NodeId}'.", this);
@@ -839,6 +977,34 @@ namespace HapaBlackHorizon.Interaction
 
             nodeCardPanel?.Show(telemetry.ShipView);
             return applied;
+        }
+
+        private static bool IsQuestTaskTarget(HapaCommand command)
+        {
+            return Matches(command.targetId, DefaultQuestTaskTargetId) ||
+                   Normalize(command.cardId).ToLowerInvariant().Contains("quest") ||
+                   Normalize(command.socketId).ToLowerInvariant().Contains("opentasks");
+        }
+
+        private static bool IsLoreBrowseTarget(HapaCommand command)
+        {
+            return Matches(command.targetId, DefaultLoreArchiveTargetId) ||
+                   Normalize(command.cardId).ToLowerInvariant().Contains("lore") ||
+                   Normalize(command.socketId).ToLowerInvariant().Contains("lore");
+        }
+
+        private static bool IsAvatarFoundryTarget(HapaCommand command)
+        {
+            return Matches(command.targetId, DefaultAvatarFoundryTargetId) ||
+                   Normalize(command.cardId).ToLowerInvariant().Contains("avatar") ||
+                   Normalize(command.socketId).ToLowerInvariant().Contains("avatar");
+        }
+
+        private static bool IsAholoObservatoryTarget(HapaCommand command)
+        {
+            return Matches(command.targetId, DefaultAholoObservatoryTargetId) ||
+                   Normalize(command.cardId).ToLowerInvariant().Contains("aholo") ||
+                   Normalize(command.socketId).ToLowerInvariant().Contains("aholo");
         }
 
         private bool ApplyOverwatchFilter(HapaCommand command)
@@ -1067,6 +1233,150 @@ namespace HapaBlackHorizon.Interaction
             }
 
             var normalized = command.Replace("-", string.Empty).Replace("_", string.Empty).Replace(" ", string.Empty);
+            switch (normalized.ToLowerInvariant())
+            {
+                case "nextship":
+                case "nextnode":
+                case "nextlocation":
+                    commandType = HapaCommandType.CycleShip;
+                    return true;
+                case "previousship":
+                case "prevship":
+                case "previousnode":
+                case "prevnode":
+                case "previouslocation":
+                case "prevlocation":
+                    commandType = HapaCommandType.CycleShip;
+                    return true;
+                case "openmap":
+                case "routemap":
+                case "openroutemap":
+                    commandType = HapaCommandType.EnterInterior;
+                    return true;
+                case "focuspanel":
+                case "centerpanel":
+                    commandType = HapaCommandType.SetInteriorCameraPose;
+                    return true;
+                case "resetroute":
+                case "resetrouting":
+                    commandType = HapaCommandType.Recenter;
+                    return true;
+                case "focuslane":
+                case "focusboardlane":
+                case "selectlane":
+                    commandType = HapaCommandType.ApplyOverwatchFilter;
+                    return true;
+                case "nextlane":
+                case "previouslane":
+                case "prevlane":
+                case "cyclelane":
+                case "nextcard":
+                case "previouscard":
+                case "prevcard":
+                case "stepcard":
+                case "cyclecard":
+                case "selectedcardpreview":
+                    commandType = HapaCommandType.CycleOverwatchFilter;
+                    return true;
+                case "readytasks":
+                case "focusready":
+                case "showready":
+                case "opentasksready":
+                case "blockedtasks":
+                case "focusblocked":
+                case "showblocked":
+                case "blockerrack":
+                case "nextuptasks":
+                case "focusnextup":
+                case "questnextup":
+                    commandType = HapaCommandType.ApplyOverwatchFilter;
+                    return true;
+                case "loretimeline":
+                case "timelinepanel":
+                case "provenancewall":
+                case "sourcewall":
+                case "sourcereview":
+                case "canonvault":
+                case "inferencepanel":
+                case "avataridentity":
+                case "identitypanel":
+                case "avataridentitypanel":
+                case "avatarrigs":
+                case "avatarrigreadiness":
+                case "rigreadiness":
+                case "avatarrigpanel":
+                case "avatarcrew":
+                case "avatarcrewstations":
+                case "crewstations":
+                case "crewpanel":
+                case "avatarportrait":
+                case "portraitassets":
+                case "avatarportraitassets":
+                case "avatarportraitpanel":
+                case "aholosource":
+                case "aholosourceasset":
+                case "sourceasset":
+                case "aholoviewer":
+                case "aholoviewercontrols":
+                case "viewercontrols":
+                case "ahololod":
+                case "ahololodstatus":
+                case "lodstatus":
+                case "aholopublication":
+                case "aholopublicationgate":
+                case "publicationgate":
+                    commandType = HapaCommandType.ApplyOverwatchFilter;
+                    return true;
+                case "nexttask":
+                case "previoustask":
+                case "prevtask":
+                case "cycletask":
+                case "nextquesttask":
+                case "previousquesttask":
+                case "prevquesttask":
+                case "cyclequesttask":
+                case "nextlorepanel":
+                case "previouslorepanel":
+                case "prevlorepanel":
+                case "cyclelorepanel":
+                case "nextavatarpanel":
+                case "previousavatarpanel":
+                case "prevavatarpanel":
+                case "cycleavatarpanel":
+                case "nextaholopanel":
+                case "previousaholopanel":
+                case "prevaholopanel":
+                case "cycleaholopanel":
+                    commandType = HapaCommandType.CycleOverwatchFilter;
+                    return true;
+                case "clearboardfocus":
+                case "clearboardfilter":
+                case "cleartaskfocus":
+                case "clearquesttask":
+                case "clearquestfocus":
+                case "clearlorefocus":
+                case "clearavatarfocus":
+                case "clearaholofocus":
+                    commandType = HapaCommandType.ClearOverwatchFilter;
+                    return true;
+                case "returnroom":
+                case "returntoroom":
+                case "roomview":
+                case "returntaskbay":
+                case "taskbayroom":
+                case "questroom":
+                case "returnloreroom":
+                case "loreroom":
+                case "returnavatarroom":
+                case "avatarroom":
+                case "avatarfoundryroom":
+                case "returnaholoroom":
+                case "aholoroom":
+                case "aholoobservatoryroom":
+                    commandType = HapaCommandType.SetInteriorCameraPose;
+                    return true;
+            }
+
             foreach (HapaCommandType candidate in Enum.GetValues(typeof(HapaCommandType)))
             {
                 if (string.Equals(normalized, candidate.ToString(), StringComparison.OrdinalIgnoreCase))
@@ -1077,6 +1387,309 @@ namespace HapaBlackHorizon.Interaction
             }
 
             return false;
+        }
+
+        private static int ResolveCycleDirection(string command)
+        {
+            var normalized = Normalize(command).ToLowerInvariant();
+            return normalized.Contains("prev") || normalized.Contains("previous") ? -1 : 1;
+        }
+
+        private static void ApplyBoardNavigationDefaults(
+            string rawCommand,
+            HapaCommandType commandType,
+            ref string targetId,
+            ref string cardId,
+            ref string socketId,
+            ref string filterKind,
+            ref string filterValue)
+        {
+            if (commandType != HapaCommandType.ApplyOverwatchFilter &&
+                commandType != HapaCommandType.CycleOverwatchFilter &&
+                commandType != HapaCommandType.ClearOverwatchFilter)
+            {
+                return;
+            }
+
+            var normalized = Normalize(rawCommand).ToLowerInvariant();
+            var questTaskCommand = IsQuestTaskCommand(normalized);
+            var loreBrowseCommand = IsLoreBrowseCommand(normalized);
+            var avatarFoundryCommand = IsAvatarFoundryCommand(normalized);
+            var aholoObservatoryCommand = IsAholoObservatoryCommand(normalized);
+            if (string.IsNullOrWhiteSpace(targetId))
+            {
+                targetId = aholoObservatoryCommand
+                    ? DefaultAholoObservatoryTargetId
+                    : avatarFoundryCommand
+                    ? DefaultAvatarFoundryTargetId
+                    : loreBrowseCommand
+                    ? DefaultLoreArchiveTargetId
+                    : questTaskCommand ? DefaultQuestTaskTargetId : DefaultTelemetryTargetId;
+            }
+
+            if (string.IsNullOrWhiteSpace(cardId))
+            {
+                cardId = aholoObservatoryCommand
+                    ? ResolveAholoObservatoryCardId(normalized)
+                    : avatarFoundryCommand
+                    ? ResolveAvatarFoundryCardId(normalized)
+                    : loreBrowseCommand
+                    ? ResolveLoreBrowseCardId(normalized)
+                    : questTaskCommand
+                    ? ResolveQuestTaskCardId(normalized)
+                    : normalized.Contains("card") || normalized.Contains("task")
+                    ? "board-selected-card"
+                    : "board-lane-focus";
+            }
+
+            if (string.IsNullOrWhiteSpace(socketId))
+            {
+                socketId = aholoObservatoryCommand
+                    ? DefaultAholoObservatorySocketId
+                    : avatarFoundryCommand
+                    ? DefaultAvatarFoundrySocketId
+                    : loreBrowseCommand
+                    ? DefaultLoreArchiveSocketId
+                    : questTaskCommand ? DefaultQuestTaskSocketId : DefaultTelemetrySocketId;
+            }
+
+            if (commandType == HapaCommandType.ClearOverwatchFilter)
+            {
+                return;
+            }
+
+            if (string.IsNullOrWhiteSpace(filterKind))
+            {
+                filterKind = aholoObservatoryCommand
+                    ? ResolveAholoObservatoryFilterKind(normalized)
+                    : avatarFoundryCommand
+                    ? ResolveAvatarFoundryFilterKind(normalized)
+                    : loreBrowseCommand
+                    ? ResolveLoreBrowseFilterKind(normalized)
+                    : questTaskCommand
+                    ? ResolveQuestTaskFilterKind(normalized)
+                    : normalized.Contains("card") || normalized.Contains("task") ? "task" : "state";
+            }
+
+            if (commandType == HapaCommandType.ApplyOverwatchFilter && string.IsNullOrWhiteSpace(filterValue))
+            {
+                filterValue = aholoObservatoryCommand
+                    ? ResolveAholoObservatoryFilterValue(normalized)
+                    : avatarFoundryCommand
+                    ? ResolveAvatarFoundryFilterValue(normalized)
+                    : loreBrowseCommand
+                    ? ResolveLoreBrowseFilterValue(normalized)
+                    : questTaskCommand ? ResolveQuestTaskFilterValue(normalized) : "in_progress";
+            }
+        }
+
+        private static bool IsQuestTaskCommand(string normalized)
+        {
+            return normalized.Contains("quest") ||
+                   normalized.Contains("readytask") ||
+                   normalized.Contains("blockedtask") ||
+                   normalized.Contains("blockerrack") ||
+                   normalized.Contains("nextuptask") ||
+                   normalized.Contains("opentasks") ||
+                   normalized.Contains("taskfocus") ||
+                   normalized.Contains("cleartask") ||
+                   normalized.Contains("nexttask") ||
+                   normalized.Contains("previoustask") ||
+                   normalized.Contains("prevtask") ||
+                   normalized.Contains("cycletask");
+        }
+
+        private static string ResolveQuestTaskCardId(string normalized)
+        {
+            if (normalized.Contains("blocked") || normalized.Contains("blocker"))
+            {
+                return "quest-blocker-rack";
+            }
+
+            if (normalized.Contains("next") || normalized.Contains("prev") || normalized.Contains("cycle"))
+            {
+                return "quest-selected-task";
+            }
+
+            return "quest-ready-tasks";
+        }
+
+        private static string ResolveQuestTaskFilterKind(string normalized)
+        {
+            return normalized.Contains("next") || normalized.Contains("prev") || normalized.Contains("cycle")
+                ? "task"
+                : "state";
+        }
+
+        private static string ResolveQuestTaskFilterValue(string normalized)
+        {
+            if (normalized.Contains("blocked") || normalized.Contains("blocker"))
+            {
+                return "blocked";
+            }
+
+            if (normalized.Contains("nextup"))
+            {
+                return "in_progress";
+            }
+
+            return "backlog";
+        }
+
+        private static bool IsLoreBrowseCommand(string normalized)
+        {
+            return normalized.Contains("lore") ||
+                   normalized.Contains("timelinepanel") ||
+                   normalized.Contains("provenancewall") ||
+                   normalized.Contains("sourcewall") ||
+                   normalized.Contains("sourcereview") ||
+                   normalized.Contains("canonvault") ||
+                   normalized.Contains("inferencepanel");
+        }
+
+        private static string ResolveLoreBrowseCardId(string normalized)
+        {
+            if (normalized.Contains("provenance"))
+            {
+                return "lore-provenance-panel";
+            }
+
+            if (normalized.Contains("source"))
+            {
+                return "lore-source-review-panel";
+            }
+
+            if (normalized.Contains("canon"))
+            {
+                return "lore-canon-vault-panel";
+            }
+
+            if (normalized.Contains("inference"))
+            {
+                return "lore-inference-panel";
+            }
+
+            if (normalized.Contains("next") || normalized.Contains("prev") || normalized.Contains("cycle"))
+            {
+                return "lore-selected-panel";
+            }
+
+            if (normalized.Contains("clear"))
+            {
+                return "lore-reading-room";
+            }
+
+            return "lore-timeline-panel";
+        }
+
+        private static string ResolveLoreBrowseFilterKind(string normalized)
+        {
+            return "task";
+        }
+
+        private static string ResolveLoreBrowseFilterValue(string normalized)
+        {
+            return DefaultLoreArchiveTaskId;
+        }
+
+        private static bool IsAvatarFoundryCommand(string normalized)
+        {
+            return normalized.Contains("avatar") ||
+                   normalized.Contains("identitypanel") ||
+                   normalized.Contains("rigreadiness") ||
+                   normalized.Contains("crewstations") ||
+                   normalized.Contains("crewpanel") ||
+                   normalized.Contains("portraitassets") ||
+                   normalized.Contains("portraitpanel");
+        }
+
+        private static string ResolveAvatarFoundryCardId(string normalized)
+        {
+            if (normalized.Contains("rig"))
+            {
+                return "avatar-rig-readiness";
+            }
+
+            if (normalized.Contains("crew"))
+            {
+                return "avatar-crew-stations";
+            }
+
+            if (normalized.Contains("portrait") || normalized.Contains("asset"))
+            {
+                return "avatar-portrait-assets";
+            }
+
+            if (normalized.Contains("next") || normalized.Contains("prev") || normalized.Contains("cycle"))
+            {
+                return "avatar-selected-panel";
+            }
+
+            if (normalized.Contains("clear") || normalized.Contains("room"))
+            {
+                return "avatar-foundry-room";
+            }
+
+            return "avatar-identity-status";
+        }
+
+        private static string ResolveAvatarFoundryFilterKind(string normalized)
+        {
+            return "task";
+        }
+
+        private static string ResolveAvatarFoundryFilterValue(string normalized)
+        {
+            return DefaultAvatarFoundryTaskId;
+        }
+
+        private static bool IsAholoObservatoryCommand(string normalized)
+        {
+            return normalized.Contains("aholo") ||
+                   normalized.Contains("sourceasset") ||
+                   normalized.Contains("viewercontrols") ||
+                   normalized.Contains("lodstatus") ||
+                   normalized.Contains("publicationgate");
+        }
+
+        private static string ResolveAholoObservatoryCardId(string normalized)
+        {
+            if (normalized.Contains("viewer"))
+            {
+                return "aholo-viewer-controls";
+            }
+
+            if (normalized.Contains("lod"))
+            {
+                return "aholo-lod-status";
+            }
+
+            if (normalized.Contains("publication") || normalized.Contains("publish"))
+            {
+                return "aholo-publication-gate";
+            }
+
+            if (normalized.Contains("next") || normalized.Contains("prev") || normalized.Contains("cycle"))
+            {
+                return "aholo-selected-panel";
+            }
+
+            if (normalized.Contains("clear") || normalized.Contains("room"))
+            {
+                return "aholo-observatory-room";
+            }
+
+            return "aholo-source-asset";
+        }
+
+        private static string ResolveAholoObservatoryFilterKind(string normalized)
+        {
+            return "task";
+        }
+
+        private static string ResolveAholoObservatoryFilterValue(string normalized)
+        {
+            return DefaultAholoObservatoryTaskId;
         }
 
         private static bool WasPressed(Keyboard keyboard, Key key)
@@ -1100,6 +1713,25 @@ namespace HapaBlackHorizon.Interaction
         private static int Mod(int value, int modulo)
         {
             return (value % modulo + modulo) % modulo;
+        }
+
+        private bool HasProcessedBridgeCommand(string commandId)
+        {
+            return !string.IsNullOrWhiteSpace(commandId) && processedBridgeCommandIds.Contains(commandId);
+        }
+
+        private void RememberProcessedBridgeCommand(string commandId)
+        {
+            if (string.IsNullOrWhiteSpace(commandId) || !processedBridgeCommandIds.Add(commandId))
+            {
+                return;
+            }
+
+            processedBridgeCommandIdOrder.Enqueue(commandId);
+            while (processedBridgeCommandIdOrder.Count > MaxProcessedBridgeCommandIds)
+            {
+                processedBridgeCommandIds.Remove(processedBridgeCommandIdOrder.Dequeue());
+            }
         }
     }
 }

@@ -1,0 +1,1012 @@
+{
+  "schemaVersion": "0.1.0",
+  "generatedAt": "2026-06-04T21:12:32.058Z",
+  "taskId": "phase13-batch5-semantic-equivalence-decision-review",
+  "phase": "Phase 13 / Source Behavior Equivalence",
+  "truthStatus": "semantic_equivalence_decision_review_no_promotion",
+  "source": {
+    "sourceBehaviorGate": "hapa-fleet-compiler/phase13_batch5_source_behavior_equivalence_gate.json",
+    "sourceBehaviorGateHash": "457aedffb02fe19e3e5493ea88e12d9bf91237824ab71a7f1496ce9de56dde7a"
+  },
+  "summary": {
+    "nodeCount": 5,
+    "roomDecisionCount": 20,
+    "semanticReviewPassedRoomCount": 20,
+    "semanticReviewBlockedRoomCount": 0,
+    "semanticReviewPassedNodeCount": 5,
+    "semanticReviewBlockedNodeCount": 0,
+    "sourceBehaviorEquivalenceVerifiedCount": 0,
+    "physicalPhoneAcceptedCount": 0,
+    "unityBrowserPilotAcceptedCount": 0,
+    "fullParityClaims": 0,
+    "canonPromotedCount": 0,
+    "generatedAssetPromotedCount": 0,
+    "decisionStateCounts": {
+      "semantic_review_passed": 20
+    },
+    "decisionHash": "67d4352f8ec86bc08d0eecb3cd704188760db51fe66450a138cfbc7a95aff8e0"
+  },
+  "nodes": [
+    {
+      "nodeId": "hapa-living-comic",
+      "displayName": "hapa-living-comic",
+      "sourcePath": "$HOME/Desktop/hapa-living-comic",
+      "parityTier": "browser_walkable_pilot",
+      "shipClass": "Command App Cruiser",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "priorNodeGateDecision": "source_behavior_equivalence_pending_manual_semantic_decision_for_node",
+      "semanticNodeDecision": "semantic_review_passed_for_node",
+      "semanticReviewPassed": true,
+      "semanticReviewPassedRoomCount": 4,
+      "semanticReviewBlockedRoomCount": 0,
+      "roomDecisions": [
+        {
+          "nodeId": "hapa-living-comic",
+          "roomIndex": 0,
+          "roomName": "Operator Bridge",
+          "panel": "Operator Bridge Command And Control Panel",
+          "socket": "operator-bridge-hapa-living-comic-card-socket",
+          "duty": "route workflow: Operator Bridge",
+          "sourceBehaviorTarget": "Living comic app / route workflow: Operator Bridge",
+          "semanticDecision": "semantic_review_passed",
+          "semanticReviewPassed": true,
+          "sourceMatchDecisionPatch": "candidate_source_match_partial_anchors_semantic_review_passed",
+          "postBurnDownDecisionPatch": "candidate_source_match_anchor_burndown_clear_semantic_review_passed",
+          "evidenceChecks": {
+            "structuralEvidenceReady": true,
+            "packetReady": true,
+            "directSourceRoomBehaviorProbePresent": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "sourceAnchorsClear": true,
+            "onlyMissingManualDecision": true
+          },
+          "basis": [
+            "Generated room contract and source behavior target match the captured room row.",
+            "Browser interior, workboard panel, telemetry dataset, and screenshot evidence are present.",
+            "The latest source command proof is present as a direct room behavior observation.",
+            "Source-anchor blockers are resolved or explicitly waived for this gate.",
+            "The decision is semantic source-behavior review only, not Unity acceptance, phone acceptance, promotion, or full parity."
+          ],
+          "priorGateDecision": "source_behavior_equivalence_pending_manual_semantic_decision",
+          "priorBlockers": [
+            "missing_manual_semantic_equivalence_decision"
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "physicalPhoneAccepted": false,
+            "unityBrowserPilotAccepted": false,
+            "fullParityVerified": false,
+            "canonPromoted": false,
+            "generatedAssetPromoted": false
+          }
+        },
+        {
+          "nodeId": "hapa-living-comic",
+          "roomIndex": 1,
+          "roomName": "Workspace",
+          "panel": "Workspace Command And Control Panel",
+          "socket": "workspace-hapa-living-comic-card-socket",
+          "duty": "route workflow: Workspace",
+          "sourceBehaviorTarget": "Living comic app / route workflow: Workspace",
+          "semanticDecision": "semantic_review_passed",
+          "semanticReviewPassed": true,
+          "sourceMatchDecisionPatch": "candidate_source_match_partial_anchors_semantic_review_passed",
+          "postBurnDownDecisionPatch": "candidate_source_match_anchor_burndown_clear_semantic_review_passed",
+          "evidenceChecks": {
+            "structuralEvidenceReady": true,
+            "packetReady": true,
+            "directSourceRoomBehaviorProbePresent": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "sourceAnchorsClear": true,
+            "onlyMissingManualDecision": true
+          },
+          "basis": [
+            "Generated room contract and source behavior target match the captured room row.",
+            "Browser interior, workboard panel, telemetry dataset, and screenshot evidence are present.",
+            "The latest source command proof is present as a direct room behavior observation.",
+            "Source-anchor blockers are resolved or explicitly waived for this gate.",
+            "The decision is semantic source-behavior review only, not Unity acceptance, phone acceptance, promotion, or full parity."
+          ],
+          "priorGateDecision": "source_behavior_equivalence_pending_manual_semantic_decision",
+          "priorBlockers": [
+            "missing_manual_semantic_equivalence_decision"
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "physicalPhoneAccepted": false,
+            "unityBrowserPilotAccepted": false,
+            "fullParityVerified": false,
+            "canonPromoted": false,
+            "generatedAssetPromoted": false
+          }
+        },
+        {
+          "nodeId": "hapa-living-comic",
+          "roomIndex": 2,
+          "roomName": "Panel Bay",
+          "panel": "Panel Bay Command And Control Panel",
+          "socket": "panel-bay-hapa-living-comic-card-socket",
+          "duty": "route workflow: Panel Bay",
+          "sourceBehaviorTarget": "Living comic app / route workflow: Panel Bay",
+          "semanticDecision": "semantic_review_passed",
+          "semanticReviewPassed": true,
+          "sourceMatchDecisionPatch": "candidate_source_match_partial_anchors_semantic_review_passed",
+          "postBurnDownDecisionPatch": "candidate_source_match_anchor_burndown_clear_semantic_review_passed",
+          "evidenceChecks": {
+            "structuralEvidenceReady": true,
+            "packetReady": true,
+            "directSourceRoomBehaviorProbePresent": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "sourceAnchorsClear": true,
+            "onlyMissingManualDecision": true
+          },
+          "basis": [
+            "Generated room contract and source behavior target match the captured room row.",
+            "Browser interior, workboard panel, telemetry dataset, and screenshot evidence are present.",
+            "The latest source command proof is present as a direct room behavior observation.",
+            "Source-anchor blockers are resolved or explicitly waived for this gate.",
+            "The decision is semantic source-behavior review only, not Unity acceptance, phone acceptance, promotion, or full parity."
+          ],
+          "priorGateDecision": "source_behavior_equivalence_pending_manual_semantic_decision",
+          "priorBlockers": [
+            "missing_manual_semantic_equivalence_decision"
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "physicalPhoneAccepted": false,
+            "unityBrowserPilotAccepted": false,
+            "fullParityVerified": false,
+            "canonPromoted": false,
+            "generatedAssetPromoted": false
+          }
+        },
+        {
+          "nodeId": "hapa-living-comic",
+          "roomIndex": 3,
+          "roomName": "Comms",
+          "panel": "Comms Command And Control Panel",
+          "socket": "comms-hapa-living-comic-card-socket",
+          "duty": "route workflow: Comms",
+          "sourceBehaviorTarget": "Living comic app / route workflow: Comms",
+          "semanticDecision": "semantic_review_passed",
+          "semanticReviewPassed": true,
+          "sourceMatchDecisionPatch": "candidate_source_match_partial_anchors_semantic_review_passed",
+          "postBurnDownDecisionPatch": "candidate_source_match_anchor_burndown_clear_semantic_review_passed",
+          "evidenceChecks": {
+            "structuralEvidenceReady": true,
+            "packetReady": true,
+            "directSourceRoomBehaviorProbePresent": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "sourceAnchorsClear": true,
+            "onlyMissingManualDecision": true
+          },
+          "basis": [
+            "Generated room contract and source behavior target match the captured room row.",
+            "Browser interior, workboard panel, telemetry dataset, and screenshot evidence are present.",
+            "The latest source command proof is present as a direct room behavior observation.",
+            "Source-anchor blockers are resolved or explicitly waived for this gate.",
+            "The decision is semantic source-behavior review only, not Unity acceptance, phone acceptance, promotion, or full parity."
+          ],
+          "priorGateDecision": "source_behavior_equivalence_pending_manual_semantic_decision",
+          "priorBlockers": [
+            "missing_manual_semantic_equivalence_decision"
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "physicalPhoneAccepted": false,
+            "unityBrowserPilotAccepted": false,
+            "fullParityVerified": false,
+            "canonPromoted": false,
+            "generatedAssetPromoted": false
+          }
+        }
+      ],
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    },
+    {
+      "nodeId": "hapa-song-registry",
+      "displayName": "hapa-song-registry",
+      "sourcePath": "$HOME/Desktop/hapa-song-registry",
+      "parityTier": "browser_walkable_pilot",
+      "shipClass": "Agent Registry Tender",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "priorNodeGateDecision": "source_behavior_equivalence_pending_manual_semantic_decision_for_node",
+      "semanticNodeDecision": "semantic_review_passed_for_node",
+      "semanticReviewPassed": true,
+      "semanticReviewPassedRoomCount": 4,
+      "semanticReviewBlockedRoomCount": 0,
+      "roomDecisions": [
+        {
+          "nodeId": "hapa-song-registry",
+          "roomIndex": 0,
+          "roomName": "Crew Registry",
+          "panel": "Crew Registry Crew Dispatch Panel",
+          "socket": "crew-registry-hapa-song-registry-card-socket",
+          "duty": "dispatch crew: Crew Registry",
+          "sourceBehaviorTarget": "Song registry / dispatch crew: Crew Registry",
+          "semanticDecision": "semantic_review_passed",
+          "semanticReviewPassed": true,
+          "sourceMatchDecisionPatch": "candidate_source_match_partial_anchors_semantic_review_passed",
+          "postBurnDownDecisionPatch": "candidate_source_match_anchor_burndown_clear_semantic_review_passed",
+          "evidenceChecks": {
+            "structuralEvidenceReady": true,
+            "packetReady": true,
+            "directSourceRoomBehaviorProbePresent": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "sourceAnchorsClear": true,
+            "onlyMissingManualDecision": true
+          },
+          "basis": [
+            "Generated room contract and source behavior target match the captured room row.",
+            "Browser interior, workboard panel, telemetry dataset, and screenshot evidence are present.",
+            "The latest source command proof is present as a direct room behavior observation.",
+            "Source-anchor blockers are resolved or explicitly waived for this gate.",
+            "The decision is semantic source-behavior review only, not Unity acceptance, phone acceptance, promotion, or full parity."
+          ],
+          "priorGateDecision": "source_behavior_equivalence_pending_manual_semantic_decision",
+          "priorBlockers": [
+            "missing_manual_semantic_equivalence_decision"
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "physicalPhoneAccepted": false,
+            "unityBrowserPilotAccepted": false,
+            "fullParityVerified": false,
+            "canonPromoted": false,
+            "generatedAssetPromoted": false
+          }
+        },
+        {
+          "nodeId": "hapa-song-registry",
+          "roomIndex": 1,
+          "roomName": "Dispatch Bay",
+          "panel": "Dispatch Bay Crew Dispatch Panel",
+          "socket": "dispatch-bay-hapa-song-registry-card-socket",
+          "duty": "dispatch crew: Dispatch Bay",
+          "sourceBehaviorTarget": "Song registry / dispatch crew: Dispatch Bay",
+          "semanticDecision": "semantic_review_passed",
+          "semanticReviewPassed": true,
+          "sourceMatchDecisionPatch": "candidate_source_match_partial_anchors_semantic_review_passed",
+          "postBurnDownDecisionPatch": "candidate_source_match_anchor_burndown_clear_semantic_review_passed",
+          "evidenceChecks": {
+            "structuralEvidenceReady": true,
+            "packetReady": true,
+            "directSourceRoomBehaviorProbePresent": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "sourceAnchorsClear": true,
+            "onlyMissingManualDecision": true
+          },
+          "basis": [
+            "Generated room contract and source behavior target match the captured room row.",
+            "Browser interior, workboard panel, telemetry dataset, and screenshot evidence are present.",
+            "The latest source command proof is present as a direct room behavior observation.",
+            "Source-anchor blockers are resolved or explicitly waived for this gate.",
+            "The decision is semantic source-behavior review only, not Unity acceptance, phone acceptance, promotion, or full parity."
+          ],
+          "priorGateDecision": "source_behavior_equivalence_pending_manual_semantic_decision",
+          "priorBlockers": [
+            "missing_manual_semantic_equivalence_decision"
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "physicalPhoneAccepted": false,
+            "unityBrowserPilotAccepted": false,
+            "fullParityVerified": false,
+            "canonPromoted": false,
+            "generatedAssetPromoted": false
+          }
+        },
+        {
+          "nodeId": "hapa-song-registry",
+          "roomIndex": 2,
+          "roomName": "Protocol Console",
+          "panel": "Protocol Console Crew Dispatch Panel",
+          "socket": "protocol-console-hapa-song-registry-card-socket",
+          "duty": "dispatch crew: Protocol Console",
+          "sourceBehaviorTarget": "Song registry / dispatch crew: Protocol Console",
+          "semanticDecision": "semantic_review_passed",
+          "semanticReviewPassed": true,
+          "sourceMatchDecisionPatch": "candidate_source_match_partial_anchors_semantic_review_passed",
+          "postBurnDownDecisionPatch": "candidate_source_match_anchor_burndown_clear_semantic_review_passed",
+          "evidenceChecks": {
+            "structuralEvidenceReady": true,
+            "packetReady": true,
+            "directSourceRoomBehaviorProbePresent": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "sourceAnchorsClear": true,
+            "onlyMissingManualDecision": true
+          },
+          "basis": [
+            "Generated room contract and source behavior target match the captured room row.",
+            "Browser interior, workboard panel, telemetry dataset, and screenshot evidence are present.",
+            "The latest source command proof is present as a direct room behavior observation.",
+            "Source-anchor blockers are resolved or explicitly waived for this gate.",
+            "The decision is semantic source-behavior review only, not Unity acceptance, phone acceptance, promotion, or full parity."
+          ],
+          "priorGateDecision": "source_behavior_equivalence_pending_manual_semantic_decision",
+          "priorBlockers": [
+            "missing_manual_semantic_equivalence_decision"
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "physicalPhoneAccepted": false,
+            "unityBrowserPilotAccepted": false,
+            "fullParityVerified": false,
+            "canonPromoted": false,
+            "generatedAssetPromoted": false
+          }
+        },
+        {
+          "nodeId": "hapa-song-registry",
+          "roomIndex": 3,
+          "roomName": "Recruitment",
+          "panel": "Recruitment Crew Dispatch Panel",
+          "socket": "recruitment-hapa-song-registry-card-socket",
+          "duty": "dispatch crew: Recruitment",
+          "sourceBehaviorTarget": "Song registry / dispatch crew: Recruitment",
+          "semanticDecision": "semantic_review_passed",
+          "semanticReviewPassed": true,
+          "sourceMatchDecisionPatch": "candidate_source_match_partial_anchors_semantic_review_passed",
+          "postBurnDownDecisionPatch": "candidate_source_match_anchor_burndown_clear_semantic_review_passed",
+          "evidenceChecks": {
+            "structuralEvidenceReady": true,
+            "packetReady": true,
+            "directSourceRoomBehaviorProbePresent": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "sourceAnchorsClear": true,
+            "onlyMissingManualDecision": true
+          },
+          "basis": [
+            "Generated room contract and source behavior target match the captured room row.",
+            "Browser interior, workboard panel, telemetry dataset, and screenshot evidence are present.",
+            "The latest source command proof is present as a direct room behavior observation.",
+            "Source-anchor blockers are resolved or explicitly waived for this gate.",
+            "The decision is semantic source-behavior review only, not Unity acceptance, phone acceptance, promotion, or full parity."
+          ],
+          "priorGateDecision": "source_behavior_equivalence_pending_manual_semantic_decision",
+          "priorBlockers": [
+            "missing_manual_semantic_equivalence_decision"
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "physicalPhoneAccepted": false,
+            "unityBrowserPilotAccepted": false,
+            "fullParityVerified": false,
+            "canonPromoted": false,
+            "generatedAssetPromoted": false
+          }
+        }
+      ],
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    },
+    {
+      "nodeId": "hapa-drama",
+      "displayName": "hapa-drama",
+      "sourcePath": "$HOME/Desktop/hapa-drama",
+      "parityTier": "browser_walkable_pilot",
+      "shipClass": "Utility Scout",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "priorNodeGateDecision": "source_behavior_equivalence_pending_manual_semantic_decision_for_node",
+      "semanticNodeDecision": "semantic_review_passed_for_node",
+      "semanticReviewPassed": true,
+      "semanticReviewPassedRoomCount": 4,
+      "semanticReviewBlockedRoomCount": 0,
+      "roomDecisions": [
+        {
+          "nodeId": "hapa-drama",
+          "roomIndex": 0,
+          "roomName": "Bridge",
+          "panel": "Bridge Source Scout Panel",
+          "socket": "bridge-hapa-drama-card-socket",
+          "duty": "survey node: Bridge",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / survey node: Bridge",
+          "semanticDecision": "semantic_review_passed",
+          "semanticReviewPassed": true,
+          "sourceMatchDecisionPatch": "candidate_source_match_partial_anchors_semantic_review_passed",
+          "postBurnDownDecisionPatch": "candidate_source_match_anchor_burndown_clear_semantic_review_passed",
+          "evidenceChecks": {
+            "structuralEvidenceReady": true,
+            "packetReady": true,
+            "directSourceRoomBehaviorProbePresent": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "sourceAnchorsClear": true,
+            "onlyMissingManualDecision": true
+          },
+          "basis": [
+            "Generated room contract and source behavior target match the captured room row.",
+            "Browser interior, workboard panel, telemetry dataset, and screenshot evidence are present.",
+            "The latest source command proof is present as a direct room behavior observation.",
+            "Source-anchor blockers are resolved or explicitly waived for this gate.",
+            "The decision is semantic source-behavior review only, not Unity acceptance, phone acceptance, promotion, or full parity."
+          ],
+          "priorGateDecision": "source_behavior_equivalence_pending_manual_semantic_decision",
+          "priorBlockers": [
+            "missing_manual_semantic_equivalence_decision"
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "physicalPhoneAccepted": false,
+            "unityBrowserPilotAccepted": false,
+            "fullParityVerified": false,
+            "canonPromoted": false,
+            "generatedAssetPromoted": false
+          }
+        },
+        {
+          "nodeId": "hapa-drama",
+          "roomIndex": 1,
+          "roomName": "Utility Bay",
+          "panel": "Utility Bay Source Scout Panel",
+          "socket": "utility-bay-hapa-drama-card-socket",
+          "duty": "survey node: Utility Bay",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / survey node: Utility Bay",
+          "semanticDecision": "semantic_review_passed",
+          "semanticReviewPassed": true,
+          "sourceMatchDecisionPatch": "candidate_source_match_partial_anchors_semantic_review_passed",
+          "postBurnDownDecisionPatch": "candidate_source_match_anchor_burndown_clear_semantic_review_passed",
+          "evidenceChecks": {
+            "structuralEvidenceReady": true,
+            "packetReady": true,
+            "directSourceRoomBehaviorProbePresent": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "sourceAnchorsClear": true,
+            "onlyMissingManualDecision": true
+          },
+          "basis": [
+            "Generated room contract and source behavior target match the captured room row.",
+            "Browser interior, workboard panel, telemetry dataset, and screenshot evidence are present.",
+            "The latest source command proof is present as a direct room behavior observation.",
+            "Source-anchor blockers are resolved or explicitly waived for this gate.",
+            "The decision is semantic source-behavior review only, not Unity acceptance, phone acceptance, promotion, or full parity."
+          ],
+          "priorGateDecision": "source_behavior_equivalence_pending_manual_semantic_decision",
+          "priorBlockers": [
+            "missing_manual_semantic_equivalence_decision"
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "physicalPhoneAccepted": false,
+            "unityBrowserPilotAccepted": false,
+            "fullParityVerified": false,
+            "canonPromoted": false,
+            "generatedAssetPromoted": false
+          }
+        },
+        {
+          "nodeId": "hapa-drama",
+          "roomIndex": 2,
+          "roomName": "Cargo Rack",
+          "panel": "Cargo Rack Source Scout Panel",
+          "socket": "cargo-rack-hapa-drama-card-socket",
+          "duty": "survey node: Cargo Rack",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / survey node: Cargo Rack",
+          "semanticDecision": "semantic_review_passed",
+          "semanticReviewPassed": true,
+          "sourceMatchDecisionPatch": "candidate_source_match_partial_anchors_semantic_review_passed",
+          "postBurnDownDecisionPatch": "candidate_source_match_anchor_burndown_clear_semantic_review_passed",
+          "evidenceChecks": {
+            "structuralEvidenceReady": true,
+            "packetReady": true,
+            "directSourceRoomBehaviorProbePresent": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "sourceAnchorsClear": true,
+            "onlyMissingManualDecision": true
+          },
+          "basis": [
+            "Generated room contract and source behavior target match the captured room row.",
+            "Browser interior, workboard panel, telemetry dataset, and screenshot evidence are present.",
+            "The latest source command proof is present as a direct room behavior observation.",
+            "Source-anchor blockers are resolved or explicitly waived for this gate.",
+            "The decision is semantic source-behavior review only, not Unity acceptance, phone acceptance, promotion, or full parity."
+          ],
+          "priorGateDecision": "source_behavior_equivalence_pending_manual_semantic_decision",
+          "priorBlockers": [
+            "missing_manual_semantic_equivalence_decision"
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "physicalPhoneAccepted": false,
+            "unityBrowserPilotAccepted": false,
+            "fullParityVerified": false,
+            "canonPromoted": false,
+            "generatedAssetPromoted": false
+          }
+        },
+        {
+          "nodeId": "hapa-drama",
+          "roomIndex": 3,
+          "roomName": "Review Console",
+          "panel": "Review Console Source Scout Panel",
+          "socket": "review-console-hapa-drama-card-socket",
+          "duty": "survey node: Review Console",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / survey node: Review Console",
+          "semanticDecision": "semantic_review_passed",
+          "semanticReviewPassed": true,
+          "sourceMatchDecisionPatch": "candidate_source_match_partial_anchors_semantic_review_passed",
+          "postBurnDownDecisionPatch": "candidate_source_match_anchor_burndown_clear_semantic_review_passed",
+          "evidenceChecks": {
+            "structuralEvidenceReady": true,
+            "packetReady": true,
+            "directSourceRoomBehaviorProbePresent": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "sourceAnchorsClear": true,
+            "onlyMissingManualDecision": true
+          },
+          "basis": [
+            "Generated room contract and source behavior target match the captured room row.",
+            "Browser interior, workboard panel, telemetry dataset, and screenshot evidence are present.",
+            "The latest source command proof is present as a direct room behavior observation.",
+            "Source-anchor blockers are resolved or explicitly waived for this gate.",
+            "The decision is semantic source-behavior review only, not Unity acceptance, phone acceptance, promotion, or full parity."
+          ],
+          "priorGateDecision": "source_behavior_equivalence_pending_manual_semantic_decision",
+          "priorBlockers": [
+            "missing_manual_semantic_equivalence_decision"
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "physicalPhoneAccepted": false,
+            "unityBrowserPilotAccepted": false,
+            "fullParityVerified": false,
+            "canonPromoted": false,
+            "generatedAssetPromoted": false
+          }
+        }
+      ],
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    },
+    {
+      "nodeId": "consul-node-proto",
+      "displayName": "Consul Node Proto",
+      "sourcePath": "$HOME/Desktop/Consul Node Proto",
+      "parityTier": "browser_walkable_pilot",
+      "shipClass": "Card Foundry Cruiser",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "priorNodeGateDecision": "source_behavior_equivalence_pending_manual_semantic_decision_for_node",
+      "semanticNodeDecision": "semantic_review_passed_for_node",
+      "semanticReviewPassed": true,
+      "semanticReviewPassedRoomCount": 4,
+      "semanticReviewBlockedRoomCount": 0,
+      "roomDecisions": [
+        {
+          "nodeId": "consul-node-proto",
+          "roomIndex": 0,
+          "roomName": "Card Forge",
+          "panel": "Card Forge Card Forge Panel",
+          "socket": "card-forge-consul-node-proto-card-socket",
+          "duty": "forge card: Card Forge",
+          "sourceBehaviorTarget": "Proof harness / forge card: Card Forge",
+          "semanticDecision": "semantic_review_passed",
+          "semanticReviewPassed": true,
+          "sourceMatchDecisionPatch": "candidate_source_match_partial_anchors_semantic_review_passed",
+          "postBurnDownDecisionPatch": "candidate_source_match_anchor_burndown_clear_semantic_review_passed",
+          "evidenceChecks": {
+            "structuralEvidenceReady": true,
+            "packetReady": true,
+            "directSourceRoomBehaviorProbePresent": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "sourceAnchorsClear": true,
+            "onlyMissingManualDecision": true
+          },
+          "basis": [
+            "Generated room contract and source behavior target match the captured room row.",
+            "Browser interior, workboard panel, telemetry dataset, and screenshot evidence are present.",
+            "The latest source command proof is present as a direct room behavior observation.",
+            "Source-anchor blockers are resolved or explicitly waived for this gate.",
+            "The decision is semantic source-behavior review only, not Unity acceptance, phone acceptance, promotion, or full parity."
+          ],
+          "priorGateDecision": "source_behavior_equivalence_pending_manual_semantic_decision",
+          "priorBlockers": [
+            "missing_manual_semantic_equivalence_decision"
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "physicalPhoneAccepted": false,
+            "unityBrowserPilotAccepted": false,
+            "fullParityVerified": false,
+            "canonPromoted": false,
+            "generatedAssetPromoted": false
+          }
+        },
+        {
+          "nodeId": "consul-node-proto",
+          "roomIndex": 1,
+          "roomName": "Index Core",
+          "panel": "Index Core Card Forge Panel",
+          "socket": "index-core-consul-node-proto-card-socket",
+          "duty": "forge card: Index Core",
+          "sourceBehaviorTarget": "Proof harness / forge card: Index Core",
+          "semanticDecision": "semantic_review_passed",
+          "semanticReviewPassed": true,
+          "sourceMatchDecisionPatch": "candidate_source_match_partial_anchors_semantic_review_passed",
+          "postBurnDownDecisionPatch": "candidate_source_match_anchor_burndown_clear_semantic_review_passed",
+          "evidenceChecks": {
+            "structuralEvidenceReady": true,
+            "packetReady": true,
+            "directSourceRoomBehaviorProbePresent": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "sourceAnchorsClear": true,
+            "onlyMissingManualDecision": true
+          },
+          "basis": [
+            "Generated room contract and source behavior target match the captured room row.",
+            "Browser interior, workboard panel, telemetry dataset, and screenshot evidence are present.",
+            "The latest source command proof is present as a direct room behavior observation.",
+            "Source-anchor blockers are resolved or explicitly waived for this gate.",
+            "The decision is semantic source-behavior review only, not Unity acceptance, phone acceptance, promotion, or full parity."
+          ],
+          "priorGateDecision": "source_behavior_equivalence_pending_manual_semantic_decision",
+          "priorBlockers": [
+            "missing_manual_semantic_equivalence_decision"
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "physicalPhoneAccepted": false,
+            "unityBrowserPilotAccepted": false,
+            "fullParityVerified": false,
+            "canonPromoted": false,
+            "generatedAssetPromoted": false
+          }
+        },
+        {
+          "nodeId": "consul-node-proto",
+          "roomIndex": 2,
+          "roomName": "Evaluation Lab",
+          "panel": "Evaluation Lab Card Forge Panel",
+          "socket": "evaluation-lab-consul-node-proto-card-socket",
+          "duty": "forge card: Evaluation Lab",
+          "sourceBehaviorTarget": "Proof harness / forge card: Evaluation Lab",
+          "semanticDecision": "semantic_review_passed",
+          "semanticReviewPassed": true,
+          "sourceMatchDecisionPatch": "candidate_source_match_partial_anchors_semantic_review_passed",
+          "postBurnDownDecisionPatch": "candidate_source_match_anchor_burndown_clear_semantic_review_passed",
+          "evidenceChecks": {
+            "structuralEvidenceReady": true,
+            "packetReady": true,
+            "directSourceRoomBehaviorProbePresent": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "sourceAnchorsClear": true,
+            "onlyMissingManualDecision": true
+          },
+          "basis": [
+            "Generated room contract and source behavior target match the captured room row.",
+            "Browser interior, workboard panel, telemetry dataset, and screenshot evidence are present.",
+            "The latest source command proof is present as a direct room behavior observation.",
+            "Source-anchor blockers are resolved or explicitly waived for this gate.",
+            "The decision is semantic source-behavior review only, not Unity acceptance, phone acceptance, promotion, or full parity."
+          ],
+          "priorGateDecision": "source_behavior_equivalence_pending_manual_semantic_decision",
+          "priorBlockers": [
+            "missing_manual_semantic_equivalence_decision"
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "physicalPhoneAccepted": false,
+            "unityBrowserPilotAccepted": false,
+            "fullParityVerified": false,
+            "canonPromoted": false,
+            "generatedAssetPromoted": false
+          }
+        },
+        {
+          "nodeId": "consul-node-proto",
+          "roomIndex": 3,
+          "roomName": "Vault",
+          "panel": "Vault Card Forge Panel",
+          "socket": "vault-consul-node-proto-card-socket",
+          "duty": "forge card: Vault",
+          "sourceBehaviorTarget": "Proof harness / forge card: Vault",
+          "semanticDecision": "semantic_review_passed",
+          "semanticReviewPassed": true,
+          "sourceMatchDecisionPatch": "candidate_source_match_partial_anchors_semantic_review_passed",
+          "postBurnDownDecisionPatch": "candidate_source_match_anchor_burndown_clear_semantic_review_passed",
+          "evidenceChecks": {
+            "structuralEvidenceReady": true,
+            "packetReady": true,
+            "directSourceRoomBehaviorProbePresent": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "sourceAnchorsClear": true,
+            "onlyMissingManualDecision": true
+          },
+          "basis": [
+            "Generated room contract and source behavior target match the captured room row.",
+            "Browser interior, workboard panel, telemetry dataset, and screenshot evidence are present.",
+            "The latest source command proof is present as a direct room behavior observation.",
+            "Source-anchor blockers are resolved or explicitly waived for this gate.",
+            "The decision is semantic source-behavior review only, not Unity acceptance, phone acceptance, promotion, or full parity."
+          ],
+          "priorGateDecision": "source_behavior_equivalence_pending_manual_semantic_decision",
+          "priorBlockers": [
+            "missing_manual_semantic_equivalence_decision"
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "physicalPhoneAccepted": false,
+            "unityBrowserPilotAccepted": false,
+            "fullParityVerified": false,
+            "canonPromoted": false,
+            "generatedAssetPromoted": false
+          }
+        }
+      ],
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    },
+    {
+      "nodeId": "cymatica",
+      "displayName": "Cymatica",
+      "sourcePath": "$HOME/Desktop/Project Cymatica_Vision/cymatica",
+      "parityTier": "browser_walkable_pilot",
+      "shipClass": "Media Foundry Carrier",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "priorNodeGateDecision": "source_behavior_equivalence_pending_manual_semantic_decision_for_node",
+      "semanticNodeDecision": "semantic_review_passed_for_node",
+      "semanticReviewPassed": true,
+      "semanticReviewPassedRoomCount": 4,
+      "semanticReviewBlockedRoomCount": 0,
+      "roomDecisions": [
+        {
+          "nodeId": "cymatica",
+          "roomIndex": 0,
+          "roomName": "Render Deck",
+          "panel": "Render Deck Media Production Carrier Panel",
+          "socket": "render-deck-cymatica-card-socket",
+          "duty": "stage media: Render Deck",
+          "sourceBehaviorTarget": "Spatial audio/RealityKit / stage media: Render Deck",
+          "semanticDecision": "semantic_review_passed",
+          "semanticReviewPassed": true,
+          "sourceMatchDecisionPatch": "candidate_source_match_partial_anchors_semantic_review_passed",
+          "postBurnDownDecisionPatch": "candidate_source_match_anchor_burndown_clear_semantic_review_passed",
+          "evidenceChecks": {
+            "structuralEvidenceReady": true,
+            "packetReady": true,
+            "directSourceRoomBehaviorProbePresent": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "sourceAnchorsClear": true,
+            "onlyMissingManualDecision": true
+          },
+          "basis": [
+            "Generated room contract and source behavior target match the captured room row.",
+            "Browser interior, workboard panel, telemetry dataset, and screenshot evidence are present.",
+            "The latest source command proof is present as a direct room behavior observation.",
+            "Source-anchor blockers are resolved or explicitly waived for this gate.",
+            "The decision is semantic source-behavior review only, not Unity acceptance, phone acceptance, promotion, or full parity."
+          ],
+          "priorGateDecision": "source_behavior_equivalence_pending_manual_semantic_decision",
+          "priorBlockers": [
+            "missing_manual_semantic_equivalence_decision"
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "physicalPhoneAccepted": false,
+            "unityBrowserPilotAccepted": false,
+            "fullParityVerified": false,
+            "canonPromoted": false,
+            "generatedAssetPromoted": false
+          }
+        },
+        {
+          "nodeId": "cymatica",
+          "roomIndex": 1,
+          "roomName": "Avatar Bay",
+          "panel": "Avatar Bay Media Production Carrier Panel",
+          "socket": "avatar-bay-cymatica-card-socket",
+          "duty": "stage media: Avatar Bay",
+          "sourceBehaviorTarget": "Spatial audio/RealityKit / stage media: Avatar Bay",
+          "semanticDecision": "semantic_review_passed",
+          "semanticReviewPassed": true,
+          "sourceMatchDecisionPatch": "candidate_source_match_partial_anchors_semantic_review_passed",
+          "postBurnDownDecisionPatch": "candidate_source_match_anchor_burndown_clear_semantic_review_passed",
+          "evidenceChecks": {
+            "structuralEvidenceReady": true,
+            "packetReady": true,
+            "directSourceRoomBehaviorProbePresent": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "sourceAnchorsClear": true,
+            "onlyMissingManualDecision": true
+          },
+          "basis": [
+            "Generated room contract and source behavior target match the captured room row.",
+            "Browser interior, workboard panel, telemetry dataset, and screenshot evidence are present.",
+            "The latest source command proof is present as a direct room behavior observation.",
+            "Source-anchor blockers are resolved or explicitly waived for this gate.",
+            "The decision is semantic source-behavior review only, not Unity acceptance, phone acceptance, promotion, or full parity."
+          ],
+          "priorGateDecision": "source_behavior_equivalence_pending_manual_semantic_decision",
+          "priorBlockers": [
+            "missing_manual_semantic_equivalence_decision"
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "physicalPhoneAccepted": false,
+            "unityBrowserPilotAccepted": false,
+            "fullParityVerified": false,
+            "canonPromoted": false,
+            "generatedAssetPromoted": false
+          }
+        },
+        {
+          "nodeId": "cymatica",
+          "roomIndex": 2,
+          "roomName": "Review Theater",
+          "panel": "Review Theater Media Production Carrier Panel",
+          "socket": "review-theater-cymatica-card-socket",
+          "duty": "stage media: Review Theater",
+          "sourceBehaviorTarget": "Spatial audio/RealityKit / stage media: Review Theater",
+          "semanticDecision": "semantic_review_passed",
+          "semanticReviewPassed": true,
+          "sourceMatchDecisionPatch": "candidate_source_match_partial_anchors_semantic_review_passed",
+          "postBurnDownDecisionPatch": "candidate_source_match_anchor_burndown_clear_semantic_review_passed",
+          "evidenceChecks": {
+            "structuralEvidenceReady": true,
+            "packetReady": true,
+            "directSourceRoomBehaviorProbePresent": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "sourceAnchorsClear": true,
+            "onlyMissingManualDecision": true
+          },
+          "basis": [
+            "Generated room contract and source behavior target match the captured room row.",
+            "Browser interior, workboard panel, telemetry dataset, and screenshot evidence are present.",
+            "The latest source command proof is present as a direct room behavior observation.",
+            "Source-anchor blockers are resolved or explicitly waived for this gate.",
+            "The decision is semantic source-behavior review only, not Unity acceptance, phone acceptance, promotion, or full parity."
+          ],
+          "priorGateDecision": "source_behavior_equivalence_pending_manual_semantic_decision",
+          "priorBlockers": [
+            "missing_manual_semantic_equivalence_decision"
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "physicalPhoneAccepted": false,
+            "unityBrowserPilotAccepted": false,
+            "fullParityVerified": false,
+            "canonPromoted": false,
+            "generatedAssetPromoted": false
+          }
+        },
+        {
+          "nodeId": "cymatica",
+          "roomIndex": 3,
+          "roomName": "Cargo Bay",
+          "panel": "Cargo Bay Media Production Carrier Panel",
+          "socket": "cargo-bay-cymatica-card-socket",
+          "duty": "stage media: Cargo Bay",
+          "sourceBehaviorTarget": "Spatial audio/RealityKit / stage media: Cargo Bay",
+          "semanticDecision": "semantic_review_passed",
+          "semanticReviewPassed": true,
+          "sourceMatchDecisionPatch": "candidate_source_match_partial_anchors_semantic_review_passed",
+          "postBurnDownDecisionPatch": "candidate_source_match_anchor_burndown_clear_semantic_review_passed",
+          "evidenceChecks": {
+            "structuralEvidenceReady": true,
+            "packetReady": true,
+            "directSourceRoomBehaviorProbePresent": true,
+            "browserCaptured": true,
+            "workboardCaptured": true,
+            "telemetryCaptured": true,
+            "sourceAnchorsClear": true,
+            "onlyMissingManualDecision": true
+          },
+          "basis": [
+            "Generated room contract and source behavior target match the captured room row.",
+            "Browser interior, workboard panel, telemetry dataset, and screenshot evidence are present.",
+            "The latest source command proof is present as a direct room behavior observation.",
+            "Source-anchor blockers are resolved or explicitly waived for this gate.",
+            "The decision is semantic source-behavior review only, not Unity acceptance, phone acceptance, promotion, or full parity."
+          ],
+          "priorGateDecision": "source_behavior_equivalence_pending_manual_semantic_decision",
+          "priorBlockers": [
+            "missing_manual_semantic_equivalence_decision"
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "physicalPhoneAccepted": false,
+            "unityBrowserPilotAccepted": false,
+            "fullParityVerified": false,
+            "canonPromoted": false,
+            "generatedAssetPromoted": false
+          }
+        }
+      ],
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    }
+  ],
+  "safety": {
+    "credentialAccessRequired": false,
+    "liveServiceCalls": false,
+    "datasetWrites": true,
+    "repoMutation": false,
+    "serviceMutation": false,
+    "prefabWrites": false,
+    "persistentSceneWrites": false,
+    "generatedAssetPromotion": false,
+    "canonPromotion": false
+  }
+}

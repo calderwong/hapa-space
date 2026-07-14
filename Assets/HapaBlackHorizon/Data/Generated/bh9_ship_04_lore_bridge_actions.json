@@ -1,0 +1,74 @@
+{
+  "taskId": "bh9-ship-04-lore-bridge-actions",
+  "title": "Wire Lore Archive browsing actions",
+  "acceptedAtUtc": "2026-06-24T03:48:30Z",
+  "build": {
+    "number": 46,
+    "unity": "6000.4.9f1",
+    "result": "Succeeded",
+    "errors": 0,
+    "warnings": 3,
+    "buildPath": "$HOME/Documents/Codex/2026-06-23/can-3/outputs/HapaBlackHorizon.app",
+    "reportPath": "/tmp/hapa_black_horizon_standalone_build_report.json",
+    "logPath": "$HOME/Documents/Codex/2026-06-23/can-3/work/unity-bh9-standalone-build-46.log"
+  },
+  "unityChanges": [
+    "Added Lore Archive command aliases for timeline, provenance, canon, source review, inference, panel cycling, focus clearing, and room return.",
+    "Routed Lore command defaults to hapa-lore-node, lore panel card ids, node-control-lore-command, and the accepted Lore interior panel task.",
+    "Added read-only cached Lore task fallback for panel cycling when no live Lore panel list is present.",
+    "Added desktop fallback Lore Browse controls in the exterior board UI and the compact interior flight desk.",
+    "Increased compact interior panel height to prevent the phone/desktop status text from clipping."
+  ],
+  "phoneBridgeChanges": [
+    "Allowed the same Lore command aliases through /api/commands and websocket command validation.",
+    "Added default Lore target, card, socket, filter kind, and filter value resolution for phone commands.",
+    "Added Lore touch actions to the phone node card and selected-node action strip."
+  ],
+  "verifiedCommands": [
+    "SelectShip",
+    "FocusSelectedShip",
+    "EnterInterior",
+    "lore-timeline",
+    "provenance-wall",
+    "canon-vault",
+    "source-review",
+    "inference-panel",
+    "next-lore-panel",
+    "previous-lore-panel",
+    "clear-lore-focus",
+    "return-lore-room"
+  ],
+  "verification": {
+    "acceptedCommands": 12,
+    "totalCommands": 12,
+    "unityClients": 1,
+    "lastUnityCommandId": "bh9_lore_bridge_build46_room",
+    "commandResultsPath": "$HOME/Documents/Codex/2026-06-23/can-3/work/bh9_lore_bridge_actions_build46_command_results.json",
+    "playerLogPath": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_player_lore_bridge_build46.log",
+    "screenshotPath": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_lore_bridge_actions_build46_window.png"
+  },
+  "assetProof": {
+    "runtimeShipKitPrefabsBound": 83,
+    "loreInteriorLog": "Using kit interior for hapa-lore-node with 4 rooms and 11 kit prefabs.",
+    "includedInteriorAssets": [
+      "Interior_Wall_Computer_01.FBX",
+      "Interior_Wall_Case_01.FBX",
+      "Interior_Wall_Pipes_01.FBX",
+      "Interior_Wall_Pipes_02.FBX",
+      "Interior_Wall_Tv_01.FBX",
+      "Computer_Server_01.FBX",
+      "Computer_Server_02.FBX",
+      "Computer_Server_03.FBX",
+      "Computer_Server_04.FBX",
+      "Panel_Circular_Screen_02.FBX"
+    ]
+  },
+  "safety": {
+    "mutationPolicy": "visual/runtime demo path only",
+    "canonMutation": false,
+    "sourceMutation": false,
+    "repoMutation": false,
+    "sceneMutationAtRuntime": false,
+    "serviceMutation": false
+  }
+}

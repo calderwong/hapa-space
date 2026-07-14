@@ -1,0 +1,431 @@
+{
+  "schemaVersion": "0.1.0",
+  "generatedAt": "2026-06-05T00:37:51.062Z",
+  "taskId": "phase13-batch10-source-anchor-gap-burndown",
+  "phase": "Phase 13 / Source Behavior Equivalence",
+  "truthStatus": "source_anchor_gap_burndown_no_equivalence_promotion",
+  "source": {
+    "reviewPackets": "hapa-fleet-compiler/phase13_source_behavior_equivalence_review_packets_v1.json",
+    "sourceMatchReview": "hapa-fleet-compiler/phase13_source_match_decision_review_batch10.json",
+    "sourceMatchDecisionHash": "6b91c176928710c1d49c020fa4aff20e9feabd00e329918a76e40dedaca0fab3"
+  },
+  "summary": {
+    "nodeCount": 2,
+    "originalMissingAnchorCount": 10,
+    "resolvedAnchorCount": 1,
+    "waivedAnchorCount": 9,
+    "unresolvedAnchorCount": 0,
+    "resolutionCounts": {
+      "waived_metadata_absent_docs_content_or_unity_protocol": 2,
+      "waived_channel_file_absent_not_required_for_batch10_source_match": 2,
+      "waived_config_file_absent_documented_or_conventional_defaults": 2,
+      "waived_not_applicable_content_docs_or_unity_repository": 1,
+      "resolved_found_python_source_file": 1,
+      "waived_source_tree_absent_readme_only_repository": 1,
+      "waived_manifest_absent_docs_readme_or_unity_protocol": 1
+    },
+    "sourceBehaviorEquivalenceVerifiedCount": 0,
+    "physicalPhoneAcceptedCount": 0,
+    "unityBrowserPilotAcceptedCount": 0,
+    "fullParityClaims": 0,
+    "canonPromotedCount": 0,
+    "generatedAssetPromotedCount": 0,
+    "burnDownHash": "97914da68e83856a9b102589befa684c5db81bffb1aab3ed53965e79fbc089f7"
+  },
+  "nodes": [
+    {
+      "nodeId": "hapa-media-snapshot-12-25-2025",
+      "displayName": "hapa-media-snapshot-12-25-2025",
+      "sourcePath": "$HOME/Desktop/hapa-media-snapshot-12-25-2025",
+      "parityTier": "browser_walkable_pilot",
+      "shipClass": "Media Foundry Carrier",
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v13.json",
+        "proofTaskId": "phase13-runtime-browser-source-proof-runs-v13",
+        "generatedAt": "2026-06-04T04:38:00.914Z",
+        "command": "npm --silent run start",
+        "cwd": "$HOME/Desktop/hapa-media-snapshot-12-25-2025",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 127,
+        "stdoutTail": "hapa-media-snapshot-12-25-2025 behavior anchor stub\n",
+        "stderrTail": "",
+        "outputHash": "55626c9ea5ba3a5d9324f0f068e892ffe8fd4575a87d6e397198ae708cb028ee",
+        "proofState": "source_command_observed_not_equivalent"
+      },
+      "sourceShapeEvidence": {
+        "directories": [
+          "HapaExports",
+          "assets",
+          "src"
+        ],
+        "packagePath": "$HOME/Desktop/hapa-media-snapshot-12-25-2025/package.json",
+        "packageScripts": [
+          "start",
+          "status",
+          "build"
+        ],
+        "readmePath": "$HOME/Desktop/hapa-media-snapshot-12-25-2025/README.md",
+        "agentsPath": "$HOME/Desktop/hapa-media-snapshot-12-25-2025/AGENTS.md",
+        "moduleDirs": [],
+        "appFiles": [
+          "$HOME/Desktop/hapa-media-snapshot-12-25-2025/main.py"
+        ],
+        "configFiles": [],
+        "manifestPath": "$HOME/Desktop/hapa-media-snapshot-12-25-2025/hapa.manifest.json",
+        "metadataFiles": [],
+        "channelFiles": [],
+        "commsDirs": [],
+        "assetFiles": [
+          "$HOME/Desktop/hapa-media-snapshot-12-25-2025/HapaExports/0__platform_fee__anti_rent_seeking_mandate_2025-12-25T13-43-36_card-1764986506534-wekh61_no-did.png",
+          "$HOME/Desktop/hapa-media-snapshot-12-25-2025/HapaExports/0__platform_fee_mandate_2025-12-25T13-43-36_card-1764986506571-ry99tx_no-did.png",
+          "$HOME/Desktop/hapa-media-snapshot-12-25-2025/HapaExports/13__becoming_2025-12-25T13-45-50_card-1765110040391-0sa71d_no-did.png",
+          "$HOME/Desktop/hapa-media-snapshot-12-25-2025/HapaExports/204_harmonic_geometry_2025-12-25T13-45-44_card-1765086297306-g2kltv_no-did.png",
+          "$HOME/Desktop/hapa-media-snapshot-12-25-2025/HapaExports/204_harmonic_lock_2025-12-25T13-45-44_card-1765086296980-aiuttt_no-did.png",
+          "$HOME/Desktop/hapa-media-snapshot-12-25-2025/HapaExports/204_harmonic_lock_2025-12-25T13-46-10_card-1765110047554-t98myg_no-did.png",
+          "$HOME/Desktop/hapa-media-snapshot-12-25-2025/HapaExports/204_sync_node_2025-12-25T13-45-44_card-1765086297096-inxusz_no-did.png",
+          "$HOME/Desktop/hapa-media-snapshot-12-25-2025/HapaExports/204_sync_node_2025-12-25T13-46-10_card-1765110047594-zuq674_no-did.png",
+          "$HOME/Desktop/hapa-media-snapshot-12-25-2025/HapaExports/__tta_vodex_framework_2025-12-25T13-46-09_card-1765110042472-anigl0_no-did.png",
+          "$HOME/Desktop/hapa-media-snapshot-12-25-2025/HapaExports/_boat_h_____2025-12-25T13-46-33_card-1765873658073-tktb1e_no-did.png",
+          "$HOME/Desktop/hapa-media-snapshot-12-25-2025/HapaExports/_chailighting____meanspillthethehoes_2025-12-25T13-46-12_card-1765110049599-fuf4bz_no-did.png",
+          "$HOME/Desktop/hapa-media-snapshot-12-25-2025/HapaExports/_credit__compressed_emotional_memory__2025-12-25T13-43-36_card-1764986506237-5e7oxf_no-did.png",
+          "$HOME/Desktop/hapa-media-snapshot-12-25-2025/HapaExports/_credits_______memory_condensation_droplets_2025-12-25T13-43-36_card-1764986506147-0bvapw_no-did.png",
+          "$HOME/Desktop/hapa-media-snapshot-12-25-2025/HapaExports/_credits__micro_credits_____2025-12-25T13-43-36_card-1764986506108-rutn8q_no-did.png",
+          "$HOME/Desktop/hapa-media-snapshot-12-25-2025/HapaExports/_mountthe___2025-12-25T13-46-33_card-1765873658122-2wt1dl_no-did.png",
+          "$HOME/Desktop/hapa-media-snapshot-12-25-2025/HapaExports/_now__test_invocation___2025-12-25T13-46-33_card-1765873658158-0i3ear_no-did.png",
+          "$HOME/Desktop/hapa-media-snapshot-12-25-2025/HapaExports/_respawn____prime_seed_compression_2025-12-25T13-44-34_card-1765031160756-y13i10_no-did.png",
+          "$HOME/Desktop/hapa-media-snapshot-12-25-2025/HapaExports/_spillcast___2025-12-25T13-46-12_card-1765110049986-5mq7v5_no-did.png",
+          "$HOME/Desktop/hapa-media-snapshot-12-25-2025/HapaExports/_testloopoop_____2025-12-25T13-46-33_card-1765873658194-jl3dwi_no-did.png",
+          "$HOME/Desktop/hapa-media-snapshot-12-25-2025/HapaExports/a_thousand_breathings_forward_2025-12-25T13-44-32_card-1765031160285-482tvw_no-did.png"
+        ],
+        "webExists": false,
+        "testsExists": false,
+        "docsExists": false,
+        "unityProjectSurface": false
+      },
+      "originalMissingAnchorCount": 3,
+      "resolvedAnchorCount": 0,
+      "waivedAnchorCount": 3,
+      "unresolvedAnchorCount": 0,
+      "anchorDecisions": [
+        {
+          "anchorId": "metadata",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "metadata manifest not detected",
+          "resolution": "waived_metadata_absent_docs_content_or_unity_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "$HOME/Desktop/hapa-media-snapshot-12-25-2025/README.md",
+              "summary": "README present"
+            },
+            {
+              "label": "source surface",
+              "href": "$HOME/Desktop/hapa-media-snapshot-12-25-2025/AGENTS.md",
+              "summary": "docs/content/runtime source surface present"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "channels",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "channel definition not detected",
+          "resolution": "waived_channel_file_absent_not_required_for_batch10_source_match",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "source protocol",
+              "href": "$HOME/Desktop/hapa-media-snapshot-12-25-2025/AGENTS.md",
+              "summary": "No explicit channel file; source behavior is covered by docs/commands/content/Unity surfaces for this gate"
+            },
+            {
+              "label": "runtime proof",
+              "href": "phase13_runtime_browser_source_proof_runs_v13.json",
+              "summary": "npm --silent run start"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "config",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "config source not detected",
+          "resolution": "waived_config_file_absent_documented_or_conventional_defaults",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "source protocol",
+              "href": "$HOME/Desktop/hapa-media-snapshot-12-25-2025/AGENTS.md",
+              "summary": "No explicit config file required for Batch 10 source-match gate"
+            },
+            {
+              "label": "runtime source surface",
+              "href": "$HOME/Desktop/hapa-media-snapshot-12-25-2025/main.py",
+              "summary": "runtime/content/Unity source detected"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        }
+      ],
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    },
+    {
+      "nodeId": "hapa-production-runs",
+      "displayName": "hapa-production-runs",
+      "sourcePath": "$HOME/Desktop/hapa-production-runs",
+      "parityTier": "browser_walkable_pilot",
+      "shipClass": "Utility Scout",
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v12.json",
+        "proofTaskId": "phase13-runtime-browser-source-proof-runs-v12",
+        "generatedAt": "2026-06-03T23:58:04.527Z",
+        "command": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY",
+        "cwd": "$HOME/Desktop/hapa-production-runs",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 42,
+        "stdoutTail": "OK\n",
+        "stderrTail": "",
+        "outputHash": "3443bb5b383ae23fa47b952f83bf263a199d274cde859b4402cd5d2f0f737bac",
+        "proofState": "source_command_observed_not_equivalent"
+      },
+      "sourceShapeEvidence": {
+        "directories": [
+          "2026-05-21-huemon-trainer-thor"
+        ],
+        "packagePath": null,
+        "packageScripts": [],
+        "readmePath": "$HOME/Desktop/hapa-production-runs/2026-05-21-huemon-trainer-thor/README.md",
+        "agentsPath": null,
+        "moduleDirs": [],
+        "appFiles": [],
+        "configFiles": [],
+        "manifestPath": null,
+        "metadataFiles": [],
+        "channelFiles": [],
+        "commsDirs": [],
+        "assetFiles": [],
+        "webExists": false,
+        "testsExists": false,
+        "docsExists": false,
+        "unityProjectSurface": false
+      },
+      "originalMissingAnchorCount": 7,
+      "resolvedAnchorCount": 1,
+      "waivedAnchorCount": 6,
+      "unresolvedAnchorCount": 0,
+      "anchorDecisions": [
+        {
+          "anchorId": "package-scripts",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "package scripts not detected",
+          "resolution": "waived_not_applicable_content_docs_or_unity_repository",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "source surface",
+              "href": "$HOME/Desktop/hapa-production-runs/2026-05-21-huemon-trainer-thor/README.md",
+              "summary": "README/content/Unity source surface present"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "python-entrypoint",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "Python entrypoint not detected",
+          "resolution": "resolved_found_python_source_file",
+          "statusAfterBurnDown": "resolved",
+          "evidence": [
+            {
+              "label": "python source file",
+              "href": "$HOME/Desktop/hapa-production-runs/2026-05-21-huemon-trainer-thor/app/scripts/update_status.py",
+              "summary": "update_status.py"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "source-tree",
+          "kind": "source_surface",
+          "originalStatus": "missing",
+          "originalSummary": "src directory not detected",
+          "resolution": "waived_source_tree_absent_readme_only_repository",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "$HOME/Desktop/hapa-production-runs/2026-05-21-huemon-trainer-thor/README.md",
+              "summary": "README-only source surface accepted for this Batch 10 source-match gate"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "manifest",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "manifest not detected",
+          "resolution": "waived_manifest_absent_docs_readme_or_unity_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "$HOME/Desktop/hapa-production-runs/2026-05-21-huemon-trainer-thor/README.md",
+              "summary": "README describes node purpose"
+            },
+            {
+              "label": "AGENTS",
+              "href": null,
+              "summary": "AGENTS absent; README/source evidence used for this gate"
+            },
+            {
+              "label": "Unity surface",
+              "href": null,
+              "summary": null
+            },
+            {
+              "label": "content/source surface",
+              "href": "$HOME/Desktop/hapa-production-runs",
+              "summary": null
+            },
+            {
+              "label": "latest command proof",
+              "href": "phase13_runtime_browser_source_proof_runs_v12.json",
+              "summary": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "metadata",
+          "kind": "node_manifest",
+          "originalStatus": "missing",
+          "originalSummary": "metadata manifest not detected",
+          "resolution": "waived_metadata_absent_docs_content_or_unity_protocol",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "README",
+              "href": "$HOME/Desktop/hapa-production-runs/2026-05-21-huemon-trainer-thor/README.md",
+              "summary": "README present"
+            },
+            {
+              "label": "source surface",
+              "href": "$HOME/Desktop/hapa-production-runs",
+              "summary": "docs/content/runtime source surface present"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "channels",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "channel definition not detected",
+          "resolution": "waived_channel_file_absent_not_required_for_batch10_source_match",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "source protocol",
+              "href": "$HOME/Desktop/hapa-production-runs/2026-05-21-huemon-trainer-thor/README.md",
+              "summary": "No explicit channel file; source behavior is covered by docs/commands/content/Unity surfaces for this gate"
+            },
+            {
+              "label": "runtime proof",
+              "href": "phase13_runtime_browser_source_proof_runs_v12.json",
+              "summary": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "anchorId": "config",
+          "kind": "runtime_commands",
+          "originalStatus": "missing",
+          "originalSummary": "config source not detected",
+          "resolution": "waived_config_file_absent_documented_or_conventional_defaults",
+          "statusAfterBurnDown": "waived",
+          "evidence": [
+            {
+              "label": "source protocol",
+              "href": "$HOME/Desktop/hapa-production-runs/2026-05-21-huemon-trainer-thor/README.md",
+              "summary": "No explicit config file required for Batch 10 source-match gate"
+            },
+            {
+              "label": "runtime source surface",
+              "href": "$HOME/Desktop/hapa-production-runs",
+              "summary": "runtime/content/Unity source detected"
+            }
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "fullParityVerified": false
+          }
+        }
+      ],
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    }
+  ],
+  "safety": {
+    "credentialAccessRequired": false,
+    "liveServiceCalls": false,
+    "datasetWrites": true,
+    "repoMutation": false,
+    "serviceMutation": false,
+    "prefabWrites": false,
+    "persistentSceneWrites": false,
+    "generatedAssetPromotion": false,
+    "canonPromotion": false
+  }
+}

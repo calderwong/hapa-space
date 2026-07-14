@@ -1,0 +1,70 @@
+{
+  "taskId": "bh9-ship-05-avatar-interior-panels",
+  "title": "Build Avatar Foundry interior panels",
+  "acceptedAtUtc": "2026-06-24T04:13:00Z",
+  "node": "hapa-avatar-node",
+  "location": "Avatar Foundry",
+  "build": {
+    "number": 50,
+    "unity": "6000.4.9f1",
+    "result": "Succeeded",
+    "errors": 0,
+    "warnings": 3,
+    "buildPath": "$HOME/Documents/Codex/2026-06-23/can-3/outputs/HapaBlackHorizon.app",
+    "reportPath": "/tmp/hapa_black_horizon_standalone_build_report.json",
+    "logPath": "$HOME/Documents/Codex/2026-06-23/can-3/work/unity-bh9-standalone-build-50.log"
+  },
+  "assetInventory": {
+    "promotedInteriorAssets": [
+      "P_Tube_Glass_01.prefab",
+      "P_Cryo_Pod_01.prefab",
+      "P_Cryo_Pod_02.prefab",
+      "P_Cryo_Pod_03.prefab",
+      "P_Cryo_Pod_Base_01.prefab",
+      "P_Health_Pod_01.prefab",
+      "P_Holo_Circle_01.prefab",
+      "P_Holo_Window_01.prefab",
+      "P_Holo_Table_03.prefab",
+      "P_Interior_Wall_Case_01.prefab",
+      "P_Interior_Wall_Pipes_02.prefab",
+      "P_Panel_Rectangular_Screen_03.prefab",
+      "P_Panel_Circular_Screen_02.prefab",
+      "P_Desktop_Computer_01.prefab"
+    ],
+    "kitMaterialSources": [
+      "P_Interior_Grid_01.prefab",
+      "P_Tube_Glass_01.prefab",
+      "P_Cryo_Pod_01.prefab",
+      "P_Interior_Wall_Computer_01.prefab",
+      "P_Interior_Wall_Pipes_02.prefab",
+      "P_Panel_Rectangular_Screen_03.prefab"
+    ],
+    "runtimePrefabsBound": 91
+  },
+  "implementation": {
+    "interiorTreatment": "Textured Avatar Foundry bay with kit-sourced deck, glass, pod cradle, side conduits, roof/wall modules, cryo pods, health pod, holo table, portrait window, and scaled fallback silhouette.",
+    "panelTreatment": "Four Avatar-specific interior cards show identity status, rig asset readiness, crew stations, and portrait asset review. Avatar cards use a smaller local scale and wider side placement to keep the center hero bay clear.",
+    "fallbackTreatment": "Procedural fallback avatar silhouette remains visible inside the portrait ring if final avatar assets are unavailable.",
+    "runtimeLogLine": "Using kit interior for hapa-avatar-node with 4 rooms and 11 kit prefabs."
+  },
+  "verification": {
+    "phoneBridgeCommandsAccepted": 4,
+    "unityClients": 1,
+    "lastUnityCommandId": "bh9_avatar_interior_build50_center_panel",
+    "commandResultsPath": "$HOME/Documents/Codex/2026-06-23/can-3/work/bh9_avatar_interior_build50_command_results.json",
+    "playerLogPath": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_player_avatar_interior_build50.log",
+    "screenshotPath": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_avatar_interior_build50_window.png",
+    "visualReview": "Build 50 screenshot shows the textured scifi interior shell, side kit props, central avatar bay, and four readable Avatar cards without the build 49 center rail cutting through panel text."
+  },
+  "acceptance": {
+    "heroAvatarBayOrDisplayColumn": true,
+    "goodLighting": true,
+    "identityStatusPanel": true,
+    "assetReadinessPanel": true,
+    "crewStationRolePanel": true,
+    "fallbackSilhouette": true,
+    "builtAppVerified": true,
+    "phoneBridgeVerified": true,
+    "runtimeMutation": false
+  }
+}

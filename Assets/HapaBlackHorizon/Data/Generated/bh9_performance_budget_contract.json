@@ -1,0 +1,129 @@
+{
+  "schema": "hapa.black-horizon.bh9.performance-budget-contract.v1",
+  "generatedAtUtc": "2026-06-24T01:08:00Z",
+  "project": "hapa-black-horizon-mvp",
+  "targetRuntime": "macOS standalone Unity app with local phone bridge traffic active",
+  "currentBaseline": {
+    "buildPath": "$HOME/Documents/Codex/2026-06-23/can-3/outputs/HapaBlackHorizon.app",
+    "buildSize": "2.0G",
+    "largestAssetBlob": "sharedassets0.assets.resS 1.7G",
+    "observedProcessBeforeFrameCap": {
+      "pid": 17516,
+      "elapsed": "08:26",
+      "cpuPercentSample": 422.2,
+      "rssKb": 3210880,
+      "rssApprox": "3.1G"
+    },
+    "observedProcessWithVSyncGuard": {
+      "cpuPercentSample": 308.4,
+      "rssKb": 3188928,
+      "rssApprox": "3.0G",
+      "note": "vSyncCount=1 still sampled too high on the high-refresh display, so the guard was changed to vSyncCount=0 with Application.targetFrameRate=60."
+    },
+    "observedProcessWithSerializedSceneOverride": {
+      "cpuPercentSampleRange": "267.6-286.6",
+      "rssApprox": "3.0G",
+      "note": "A first light-capped build still booted at targetFrameRate=60 and vSyncCount=1 because scene serialization overrode source defaults. The runtime guard now forces focused demo values regardless of stale serialized fields."
+    },
+    "observedProcessWithLean24Showcase": {
+      "cpuPercentSampleRange": "125.0-247.1",
+      "rssApprox": "3.1G ps RSS / 4.3G top resident including shared mappings",
+      "note": "Forced 24 fps and removed asteroid/deep-base showcase prefabs, but duplicate Ptolemy-class stations still exceeded the sustained CPU target. The backline decorative station is now procedural and Lore uses the lighter station-core module."
+    },
+    "observedProcessWithRendererBudget": {
+      "buildLog": "$HOME/Documents/Codex/2026-06-23/can-3/work/unity-bh9-standalone-build-17.log",
+      "playerLog": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_player_perf_budget_renderertrim24.log",
+      "screenshot": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_perf_renderertrim_unity_window_only.png",
+      "routePrefix": "bh9_perf_renderertrim_route_1782264552993",
+      "routeCommandCount": 19,
+      "routeAcceptedCount": 19,
+      "bridgeBroadcastCountPerCommand": 1,
+      "postRoutePsCpuPercentRange": "45.5-48.1",
+      "postRouteTopCpuPercentSample": 25.9,
+      "postRouteRssKbRange": "2832896-2832944",
+      "runtimeBudgetLog": "targetFrameRate=24, vSyncCount=0, renderFrameInterval=1, shadows=Disable, pixelLightCount=2",
+      "rendererBudgetLog": "Nine exteriors trimmed to 72-120 kept renderers from source counts ranging 130-6562.",
+      "note": "Renderer budgets brought the settled post-route process under the 180 percent CPU trigger while keeping all nine BH9 nodes and the Luminastem Ptolemy station visible."
+    },
+    "bridgeHealth": {
+      "url": "http://127.0.0.1:5192/health",
+      "unityClients": 1,
+      "lastAcceptedCommandPrefix": "bh9_demo_loop_1782263003714"
+    },
+    "knownRuntimeWarnings": [
+      "Five imported kit meshes produce Unity convex mesh partial-hull warnings: Hemisphere_01, Reactor_04_Left, Light_Ring_01, Reactor_04_Right, Stargate_Part_C.",
+      "Standalone build reports three existing obsolete ShipFocusCamera FindObjectsByType warnings."
+    ]
+  },
+  "runtimeGuardPatch": {
+    "file": "$HOME/hapa-space/Assets/HapaBlackHorizon/Scripts/Runtime/FleetBootstrap.cs",
+    "settings": {
+      "Application.runInBackground": true,
+      "Application.targetFrameRate": 24,
+      "QualitySettings.vSyncCount": 0,
+      "QualitySettings.shadows": "Disable",
+      "QualitySettings.pixelLightCount": 2,
+      "OnDemandRendering.renderFrameInterval": 1
+    },
+    "purpose": "Keep phone bridge traffic alive while preventing the standalone renderer from running at the display's high-refresh v-sync rate."
+  },
+  "budgets": {
+    "frame": {
+      "targetFps": 24,
+      "minimumCaptureFps": 20,
+      "stutterRule": "No visible hitch longer than 150 ms during SelectShip, EnterInterior, ExitInterior, Recenter, or SetInteriorCameraPose commands.",
+      "phoneCommandResponse": "A phone/browser command should be accepted by the bridge and reflected in Unity within 1 second on localhost."
+    },
+    "memory": {
+      "currentRssCeiling": "3.5G during BH9 focused demo with one active interior",
+      "stretchRssTarget": "2.5G after asset triage/addressables pass",
+      "rule": "Only one interior may be active at a time; inactive interiors and exteriors must be hidden rather than duplicated."
+    },
+    "buildSize": {
+      "currentCeiling": "2.2G app bundle",
+      "stretchTarget": "1.2G after asset-pack pruning",
+      "rule": "Any new large station/interior asset must replace an existing asset or be explicitly justified in the asset promotion cutline."
+    },
+    "lights": {
+      "rule": "Runtime imported prefab lights must be disabled; the focused exterior uses the purpose-built key/fill/rim rig and emissive pad/showcase markers.",
+      "focusedSceneTarget": "No more than 3 active realtime lights in the exterior showcase and no more than 2 active readability lights in one interior."
+    },
+    "drawAndMesh": {
+      "rule": "Prefer one showcase instance per role; duplicate/deep background stations should be procedural silhouettes unless they are an active node. Imported kit exteriors should apply runtime renderer budgets and log kept/total counts.",
+      "colliderRule": "Disable decorative colliders and avoid new convex mesh warnings from kit props."
+    },
+    "phoneBridge": {
+      "focusedPumpIntervalSeconds": 0.15,
+      "duplicateCommandRule": "WebSocket/file-poll duplicate command IDs must be skipped, not executed twice.",
+      "noPhoneFallback": "Desktop command panel must expose equivalent ship select, focus/recenter, enter/exit, and look left/center/right controls."
+    },
+    "overlays": {
+      "rule": "Exterior node card and flight desk can be visible together; interior mode must suppress unrelated node cards and non-panel world text."
+    }
+  },
+  "degradeRules": [
+    {
+      "trigger": "RSS above 3.5G or sustained CPU above 180 percent after frame cap",
+      "action": "Disable asteroid-depth showcase first, then replace deep-space base modules with procedural silhouettes, then reduce duplicate station exteriors or non-selected ship accent props."
+    },
+    {
+      "trigger": "Interior entry stutters above 150 ms",
+      "action": "Keep only first-room panels active until the active ship is selected; delay far-room props."
+    },
+    {
+      "trigger": "Convex mesh warnings increase beyond the current five imported kit warnings",
+      "action": "Disable or replace decorative colliders on the newly promoted asset before closing its card."
+    },
+    {
+      "trigger": "Phone command reflection exceeds 1 second on localhost",
+      "action": "Prefer WebSocket path, increase diagnostics around file polling, and reduce bridge pump interval only after render/frame budget is stable."
+    }
+  ],
+  "verificationPlan": [
+    "Rebuild standalone after the frame-cap patch.",
+    "Launch built app with the phone bridge connected.",
+    "Run the BH9 operator demo loop route.",
+    "Sample process RSS/CPU after the route returns to Janus Gate.",
+    "Record bridge health, player log, screenshot, and build report on the Kanban card."
+  ]
+}

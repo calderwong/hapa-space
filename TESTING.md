@@ -59,7 +59,7 @@ Purpose: prove key Hapa generated-data contracts through Unity Test Framework wi
   -logFile /tmp/hapa_black_horizon_editmode_tests.log
 ```
 
-Expected result: `/tmp/hapa_black_horizon_editmode_tests.xml` reports `result="Passed"`, `total="4"`, `passed="4"`, and `failed="0"`.
+Expected result: `/tmp/hapa_black_horizon_editmode_tests.xml` reports `result="Passed"`, `total="7"`, `passed="7"`, and `failed="0"`.
 
 ### Tier 2: Unity Batch Runtime Smoke
 
@@ -103,7 +103,7 @@ This docs pass verified Tier 0 and Tier 1 locally:
 - `generate_operator_telemetry_dashboard_v1.py --check` passes.
 - `generate_phase5_unity_docs_viewer_surface.py --check --sync-wiki` passes when the Unity docs HUD, bootstrap wiring, verifier fields, and required docs are current.
 - `generate_phase5_first_party_unity_tests.py --check --sync-wiki` passes when EditMode test results and first-party test files are current.
-- Unity EditMode Test Runner passes `4/4` first-party Hapa tests in `HapaGeneratedDataContractTests`.
+- Unity EditMode Test Runner passes `7/7` first-party Hapa tests in `HapaGeneratedDataContractTests`.
 - `operator_alpha_launch.py` passes `15/15` readiness checks after helper services are reachable; `--start-services` starts the local phone bridge when needed.
 - `operator_alpha_launch.py --start-services --open-unity` now verifies the UnitySkills server, opens `Assets/HapaBlackHorizon/Scenes/HapaBlackHorizonFleetMVP.unity`, and enters Play Mode so the editor does not remain in the default blank `Untitled` scene.
 - `Hapa > Black Horizon > Verify MVP Demo Launch Guard` validates the target scene and build-settings pin before Play Mode.

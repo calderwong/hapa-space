@@ -21,6 +21,7 @@ namespace HapaBlackHorizon.Demo
         [Header("Runtime Wiring")]
         [SerializeField] private CardSocketController cardSocket;
         [SerializeField] private HapaInputRouter inputRouter;
+        [SerializeField] private HapaShipInteriorNavigator interiorNavigator;
         [SerializeField] private Transform sweepOrigin;
 
         [Header("Visual Proof")]
@@ -33,6 +34,7 @@ namespace HapaBlackHorizon.Demo
         [SerializeField] private float durationSeconds = 4f;
         [SerializeField] private int ringSegments = 96;
         [SerializeField] private bool runFallbackWhenTargetMissing = true;
+        [SerializeField] private bool suppressVisualsInsideInterior = true;
         [SerializeField] private Color sweepColor = new Color(0.18f, 1f, 0.85f, 1f);
         [SerializeField] private Color standbyColor = new Color(0.62f, 0.82f, 1f, 0.95f);
         [SerializeField] private Color missingTargetColor = new Color(1f, 0.68f, 0.24f, 1f);
@@ -65,6 +67,7 @@ namespace HapaBlackHorizon.Demo
             }
 
             EnsureVisuals();
+            ApplyStatusLabelVisibility();
         }
 
         private void OnDisable()
@@ -84,6 +87,11 @@ namespace HapaBlackHorizon.Demo
 
         private void LateUpdate()
         {
+            if (ApplyInteriorSuppression())
+            {
+                return;
+            }
+
             if (statusLabel == null)
             {
                 return;
@@ -230,6 +238,7 @@ namespace HapaBlackHorizon.Demo
             cardSocket ??= GetComponentInChildren<CardSocketController>(true);
             cardSocket ??= FindAnyObjectByType<CardSocketController>();
             inputRouter ??= FindAnyObjectByType<HapaInputRouter>();
+            interiorNavigator ??= FindAnyObjectByType<HapaShipInteriorNavigator>();
         }
 
         private void ApplyRuntimeDefaults()
@@ -459,6 +468,7 @@ namespace HapaBlackHorizon.Demo
             statusLabel.text = text;
             statusLabel.color = color;
             PositionStatusLabel(origin);
+            ApplyStatusLabelVisibility();
         }
 
         private void PositionStatusLabel(Vector3 origin)
@@ -499,6 +509,64 @@ namespace HapaBlackHorizon.Demo
             return string.IsNullOrWhiteSpace(value)
                 ? string.Empty
                 : value.Replace("-", string.Empty).Replace("_", string.Empty).Replace(" ", string.Empty).Trim();
+        }
+
+        private bool ApplyInteriorSuppression()
+        {
+            if (!ShouldSuppressForInterior())
+            {
+                ApplyStatusLabelVisibility();
+
+                return false;
+            }
+
+            if (statusLabel != null)
+            {
+                statusLabel.gameObject.SetActive(false);
+            }
+
+            if (sweepLine != null)
+            {
+                sweepLine.enabled = false;
+            }
+
+            if (sweepRing != null)
+            {
+                sweepRing.enabled = false;
+            }
+
+            if (sweepLight != null)
+            {
+                sweepLight.enabled = false;
+            }
+
+            return true;
+        }
+
+        private void ApplyStatusLabelVisibility()
+        {
+            if (statusLabel == null)
+            {
+                return;
+            }
+
+            statusLabel.gameObject.SetActive(!ShouldSuppressForInterior() && !ShouldHideStandbyStatus());
+        }
+
+        private bool ShouldHideStandbyStatus()
+        {
+            return activeSweep == null && FindTelemetryShip() == null;
+        }
+
+        private bool ShouldSuppressForInterior()
+        {
+            if (!suppressVisualsInsideInterior)
+            {
+                return false;
+            }
+
+            ResolveReferences();
+            return interiorNavigator != null && interiorNavigator.IsInsideInterior;
         }
     }
 }

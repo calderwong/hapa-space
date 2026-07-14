@@ -1,0 +1,109 @@
+{
+  "id": "bh9-visual-direction-board",
+  "title": "BH9 Black Horizon Visual Direction",
+  "version": "2026-06-23.1",
+  "demoFrame": "A premium Black Horizon orbital concourse where nine Hapa nodes read as distinct ships or locations, with the Janus gate as the front operator anchor and Luminastem/MLX as the deep station spine.",
+  "mood": {
+    "exterior": "High-contrast orbital dockyard, not a flat dark-blue void. The scene uses graphite hull/deck mass, cyan navigation light, warm amber station light, pale violet identity accents, emerald task/quest accents, and white-blue star depth.",
+    "interior": "Readable functional ship rooms: dark structural shells, brighter panel banks, warm utility columns, and node-colored panel washes so every interior feels like an operating space instead of a prop showroom.",
+    "scaleLanguage": "Foreground pads are operator-accessible; midground ships are navigable locations; background gate/station/asteroid assets imply a larger Black Horizon route."
+  },
+  "materialFamilies": {
+    "dockyardDeck": {
+      "base": "deep graphite metal",
+      "finish": "moderate metallic, high smoothness",
+      "emission": "subtle cyan linework"
+    },
+    "shipHulls": {
+      "base": "promoted kit prefab materials preserved",
+      "finish": "scaled by runtime bounds for readable silhouette",
+      "emission": "node accent props and light washes"
+    },
+    "stationAndBackdrop": {
+      "base": "large Ptolemy and space-base kit assets",
+      "finish": "behind the ship layer, larger than ships, lower text density",
+      "emission": "warm rim and station beacons"
+    },
+    "interiorPanels": {
+      "base": "kit screen and console prefabs",
+      "finish": "panel banks limited to four readable panel IDs",
+      "emission": "node accent color blended with white"
+    },
+    "labels": {
+      "base": "small TextMesh labels only where needed",
+      "finish": "avoid exterior text clutter in the focused build; rely on phone/desktop UI for selection labels"
+    }
+  },
+  "promotedAssetPriorities": [
+    {
+      "node": "hapa-spaceship-desktop-hijack",
+      "role": "Janus Gate flagship",
+      "primaryExterior": "P_Spaceship_Infinity_Mark_1_FlyMode",
+      "accentAssets": ["P_Stargate_04", "P_Holo_Window_01"]
+    },
+    {
+      "node": "hapa-overwatch-kanban",
+      "role": "Kanban command carrier",
+      "primaryExterior": "P_Spaceship_Aquila_Mark_1",
+      "accentAssets": ["P_Big_Radar_01", "P_Holo_Screen_01"]
+    },
+    {
+      "node": "hapa-open-tasks-node",
+      "role": "Quest relay",
+      "primaryExterior": "P_Spaceship_Constellation_Mark_1_FlyMode",
+      "accentAssets": ["P_Space_Base_Module_01_B", "P_Space_Base_Module_01_C"]
+    },
+    {
+      "node": "hapa-lore-node",
+      "role": "Archive station",
+      "primaryExterior": "P_Station UNC Ptolemy",
+      "accentAssets": ["BH_KitModule_station_core_ptolemy", "P_Holo_Target_04"]
+    },
+    {
+      "node": "hapa-avatar-node",
+      "role": "Identity lab",
+      "primaryExterior": "P_Spaceship_Isabella_Mark_1",
+      "accentAssets": ["P_Cryo_Pod_01"]
+    },
+    {
+      "node": "hapa-aholo-viewer",
+      "role": "Hologram/source viewer",
+      "primaryExterior": "P_Spaceship_Walkyrie_Mark_1",
+      "accentAssets": ["P_Holo_Ring_01", "P_Holo_Screen_01"]
+    },
+    {
+      "node": "hapa-media-node",
+      "role": "Media broadcast ship",
+      "primaryExterior": "P_Spaceship_Lullaby_Mark_1",
+      "accentAssets": ["P_Articulated_TV_Screen_01", "P_Articulated_TV_Screen_02"]
+    },
+    {
+      "node": "hapa-mlx-station",
+      "role": "Local inference reactor",
+      "primaryExterior": "P_Spaceship_Isabella_Mark_1",
+      "accentAssets": ["P_Reactor_ColdFusion_01"]
+    },
+    {
+      "node": "hapa-luminastem-station",
+      "role": "Deep stem station",
+      "primaryExterior": "P_Station UNC Ptolemy",
+      "accentAssets": ["P_Space_Base_Module_01", "P_Space_Base_Module_01_B", "P_Space_Base_Module_01_C"]
+    }
+  ],
+  "runtimeImplementation": {
+    "scene": "Assets/HapaBlackHorizon/Scenes/HapaBlackHorizonFleetMVP.unity",
+    "environmentBuilder": "Assets/HapaBlackHorizon/Scripts/Runtime/FleetBootstrap.cs",
+    "assetResolver": "Assets/HapaBlackHorizon/Scripts/Runtime/HapaShipKitScaffold.cs",
+    "assetLibrary": "Assets/HapaBlackHorizon/Scripts/Runtime/HapaShipKitRuntimeLibrary.cs",
+    "currentPass": [
+      "Replaced the focused three-pad dockyard language with nine BH9 pads.",
+      "Added deep station, Janus gate, Aholo ring, Overwatch screen, asteroid depth, orbital arcs, and starfield backdrop.",
+      "Kept exterior labels suppressed in focused mode to reduce text overlap and use phone/desktop command surfaces for location names."
+    ]
+  },
+  "acceptanceNotes": {
+    "notOneHue": "Cyan is the navigation accent, but amber, emerald, violet, white-blue, and graphite carry distinct roles.",
+    "performance": "Runtime pass uses a bounded number of simple primitives, no shadows on added lights, and pre-bound kit prefabs.",
+    "nextCards": ["bh9-environment-orbital-composition", "bh9-interior-style-contract", "bh9-phone-desktop-parity-map"]
+  }
+}

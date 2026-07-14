@@ -1,0 +1,335 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 58cd0b3d6e71a4da5ac40d0672340b1e, type: 3}
+  m_Name: FoundationAudioIdentityCatalog
+  m_EditorClassIdentifier: Hapa.Arena.Presentation::Hapa.Arena.Presentation.ArenaAudioIdentityCatalog
+  entries:
+  - id: audio:avatar:1:motif
+    sourceCardId: red-reaper
+    group: identity
+    trigger: AVATAR_ENTRANCE | ULTIMATE_READY | DEBRIEF_SIGNATURE
+    caption: arena:avatar:red:pilot:1 identity motif
+    loop: 0
+    cooldownSeconds: 4
+    clip: {fileID: 8300000, guid: 9f21843f7654340afa6fd8b4b2e15c93, type: 3}
+  - id: audio:avatar:2:motif
+    sourceCardId: avatar-2
+    group: identity
+    trigger: AVATAR_ENTRANCE | ULTIMATE_READY | DEBRIEF_SIGNATURE
+    caption: arena:avatar:blue:pilot:1 identity motif
+    loop: 0
+    cooldownSeconds: 4
+    clip: {fileID: 8300000, guid: 49284afb1437743738f71a0346363e2a, type: 3}
+  - id: audio:avatar:3:motif
+    sourceCardId: avatar-3
+    group: identity
+    trigger: AVATAR_ENTRANCE | ULTIMATE_READY | DEBRIEF_SIGNATURE
+    caption: arena:avatar:green:pilot:1 identity motif
+    loop: 0
+    cooldownSeconds: 4
+    clip: {fileID: 8300000, guid: 27678b7b8946e4b96b71105c155a4942, type: 3}
+  - id: audio:avatar:4:motif
+    sourceCardId: avatar-8
+    group: identity
+    trigger: AVATAR_ENTRANCE | ULTIMATE_READY | DEBRIEF_SIGNATURE
+    caption: arena:avatar:falka:pilot:1 identity motif
+    loop: 0
+    cooldownSeconds: 4
+    clip: {fileID: 8300000, guid: 34c145f07e44248b3af03e4dfa991197, type: 3}
+  - id: audio:avatar:5:motif
+    sourceCardId: avatar-9
+    group: identity
+    trigger: AVATAR_ENTRANCE | ULTIMATE_READY | DEBRIEF_SIGNATURE
+    caption: arena:avatar:cc:pilot:1 identity motif
+    loop: 0
+    cooldownSeconds: 4
+    clip: {fileID: 8300000, guid: e5700809489104c53b119791606c9543, type: 3}
+  - id: audio:avatar:6:motif
+    sourceCardId: avatar-dashboard:thorson
+    group: identity
+    trigger: AVATAR_ENTRANCE | ULTIMATE_READY | DEBRIEF_SIGNATURE
+    caption: arena:avatar:thorson:wave2:1 identity motif
+    loop: 0
+    cooldownSeconds: 4
+    clip: {fileID: 8300000, guid: 0d2853fb957c5419692fa2f113ccc3ca, type: 3}
+  - id: audio:avatar:7:motif
+    sourceCardId: avatar-dashboard:aruelia
+    group: identity
+    trigger: AVATAR_ENTRANCE | ULTIMATE_READY | DEBRIEF_SIGNATURE
+    caption: arena:avatar:aruelia:wave2:1 identity motif
+    loop: 0
+    cooldownSeconds: 4
+    clip: {fileID: 8300000, guid: 5bd6859f706064483a9308c2d3e0edce, type: 3}
+  - id: audio:avatar:8:motif
+    sourceCardId: avatar-dashboard:umi
+    group: identity
+    trigger: AVATAR_ENTRANCE | ULTIMATE_READY | DEBRIEF_SIGNATURE
+    caption: arena:avatar:umi:wave2:1 identity motif
+    loop: 0
+    cooldownSeconds: 4
+    clip: {fileID: 8300000, guid: 40b4d0ea0c0f948d4b2fdaf28518b360, type: 3}
+  - id: audio:avatar:9:motif
+    sourceCardId: avatar-dashboard:wulan
+    group: identity
+    trigger: AVATAR_ENTRANCE | ULTIMATE_READY | DEBRIEF_SIGNATURE
+    caption: arena:avatar:wulan:wave2:1 identity motif
+    loop: 0
+    cooldownSeconds: 4
+    clip: {fileID: 8300000, guid: 4362093eb209c415f9f487f9b96a1b7d, type: 3}
+  - id: audio:avatar:10:motif
+    sourceCardId: avatar-dashboard:bella
+    group: identity
+    trigger: AVATAR_ENTRANCE | ULTIMATE_READY | DEBRIEF_SIGNATURE
+    caption: arena:avatar:bella:wave2:1 identity motif
+    loop: 0
+    cooldownSeconds: 4
+    clip: {fileID: 8300000, guid: ee7a5c563ada6426184ea7ab334fdb46, type: 3}
+  - id: audio:avatar:11:motif
+    sourceCardId: avatar-dashboard:bo
+    group: identity
+    trigger: AVATAR_ENTRANCE | ULTIMATE_READY | DEBRIEF_SIGNATURE
+    caption: arena:avatar:bo:wave3:1 identity motif
+    loop: 0
+    cooldownSeconds: 4
+    clip: {fileID: 8300000, guid: 6d468966416aa4fcbb552674168f8650, type: 3}
+  - id: audio:avatar:12:motif
+    sourceCardId: avatar-dashboard:domina
+    group: identity
+    trigger: AVATAR_ENTRANCE | ULTIMATE_READY | DEBRIEF_SIGNATURE
+    caption: arena:avatar:domina:wave3:1 identity motif
+    loop: 0
+    cooldownSeconds: 4
+    clip: {fileID: 8300000, guid: aad5281e27bcd4d33814243eec2b8f4c, type: 3}
+  - id: audio:avatar:13:motif
+    sourceCardId: avatar-dashboard:chessy
+    group: identity
+    trigger: AVATAR_ENTRANCE | ULTIMATE_READY | DEBRIEF_SIGNATURE
+    caption: arena:avatar:chessy:wave3:1 identity motif
+    loop: 0
+    cooldownSeconds: 4
+    clip: {fileID: 8300000, guid: 28a10935c39dd426483f7c20cb13f159, type: 3}
+  - id: audio:avatar:14:motif
+    sourceCardId: avatar-dashboard:lumi
+    group: identity
+    trigger: AVATAR_ENTRANCE | ULTIMATE_READY | DEBRIEF_SIGNATURE
+    caption: arena:avatar:lumi:wave3:1 identity motif
+    loop: 0
+    cooldownSeconds: 4
+    clip: {fileID: 8300000, guid: a4b3d836b8a064c07b0c77a033d87f7a, type: 3}
+  - id: audio:avatar:15:motif
+    sourceCardId: avatar-dashboard:m-o-t-h-e-r
+    group: identity
+    trigger: AVATAR_ENTRANCE | ULTIMATE_READY | DEBRIEF_SIGNATURE
+    caption: arena:avatar:m-o-t-h-e-r:wave3:1 identity motif
+    loop: 0
+    cooldownSeconds: 4
+    clip: {fileID: 8300000, guid: 62a40c1e58f7b4e9e950de3410f59416, type: 3}
+  - id: audio:ship:1:motif
+    sourceCardId: hapa-ship-card-hapa-anvil-node
+    group: ships
+    trigger: SHIP_LAUNCH | SHIP_CLUTCH | SHIP_RETURN
+    caption: Anvil Gunship launch/return motif
+    loop: 0
+    cooldownSeconds: 3
+    clip: {fileID: 8300000, guid: ccc9a55f23d63407cba8c8719bc3b5bc, type: 3}
+  - id: audio:ship:2:motif
+    sourceCardId: hapa-ship-card-hapa-telemetry-node
+    group: ships
+    trigger: SHIP_LAUNCH | SHIP_CLUTCH | SHIP_RETURN
+    caption: Telemetry Picket launch/return motif
+    loop: 0
+    cooldownSeconds: 3
+    clip: {fileID: 8300000, guid: 4174d2e580f0c498b9ff02cdae812f06, type: 3}
+  - id: audio:ship:3:motif
+    sourceCardId: hapa-ship-card-hapa-worldbuilding-wiki
+    group: ships
+    trigger: SHIP_LAUNCH | SHIP_CLUTCH | SHIP_RETURN
+    caption: Canon Archive Ark launch/return motif
+    loop: 0
+    cooldownSeconds: 3
+    clip: {fileID: 8300000, guid: 4ef2ca94c776242e8bbaa133a79a3ae1, type: 3}
+  - id: audio:ship:4:motif
+    sourceCardId: hapa-ship-card-hapa-mlx-station
+    group: ships
+    trigger: SHIP_LAUNCH | SHIP_CLUTCH | SHIP_RETURN
+    caption: Media Foundry Carrier launch/return motif
+    loop: 0
+    cooldownSeconds: 3
+    clip: {fileID: 8300000, guid: d1b599c24893e46a09952b4e7012c229, type: 3}
+  - id: audio:ship:5:motif
+    sourceCardId: hapa-ship-card-hapa-chat-app
+    group: ships
+    trigger: SHIP_LAUNCH | SHIP_CLUTCH | SHIP_RETURN
+    caption: Comms Cruiser launch/return motif
+    loop: 0
+    cooldownSeconds: 3
+    clip: {fileID: 8300000, guid: e14221a138cdf40f683c42fc22f55e02, type: 3}
+  - id: audio:ship:6:motif
+    sourceCardId: hapa-ship-card-hapa-crypto-node
+    group: ships
+    trigger: SHIP_LAUNCH | SHIP_CLUTCH | SHIP_RETURN
+    caption: Cipher Storm Interceptor launch/return motif
+    loop: 0
+    cooldownSeconds: 3
+    clip: {fileID: 8300000, guid: 4dc9cf1890529427587f9a781fe07e76, type: 3}
+  - id: audio:ship:7:motif
+    sourceCardId: hapa-ship-card-hapa-lore-node
+    group: ships
+    trigger: SHIP_LAUNCH | SHIP_CLUTCH | SHIP_RETURN
+    caption: Lumen Lore Prism launch/return motif
+    loop: 0
+    cooldownSeconds: 3
+    clip: {fileID: 8300000, guid: 0ba10e25a2b064aa0aca0e156b4611d2, type: 3}
+  - id: audio:ship:8:motif
+    sourceCardId: hapa-ship-card-hapa-cymatica
+    group: ships
+    trigger: SHIP_LAUNCH | SHIP_CLUTCH | SHIP_RETURN
+    caption: Resonance Array launch/return motif
+    loop: 0
+    cooldownSeconds: 3
+    clip: {fileID: 8300000, guid: ac0719a6b05dc4589a35b720dbe53d5f, type: 3}
+  - id: audio:ship:9:motif
+    sourceCardId: hapa-ship-card-consul-node-proto
+    group: ships
+    trigger: SHIP_LAUNCH | SHIP_CLUTCH | SHIP_RETURN
+    caption: Consensus Relay launch/return motif
+    loop: 0
+    cooldownSeconds: 3
+    clip: {fileID: 8300000, guid: ff6205534b4c64b999993e0b97ebb80d, type: 3}
+  - id: audio:ship:10:motif
+    sourceCardId: hapa-ship-card-hapa-agent-registry-node
+    group: ships
+    trigger: SHIP_LAUNCH | SHIP_CLUTCH | SHIP_RETURN
+    caption: Muster Frigate launch/return motif
+    loop: 0
+    cooldownSeconds: 3
+    clip: {fileID: 8300000, guid: 8a94c2510c6204abc97ebf4c91fa1025, type: 3}
+  - id: audio:ship:11:motif
+    sourceCardId: hapa-ship-card-hapa-spec-scaffold
+    group: ships
+    trigger: SHIP_LAUNCH | SHIP_CLUTCH | SHIP_RETURN
+    caption: Spec Bastion launch/return motif
+    loop: 0
+    cooldownSeconds: 3
+    clip: {fileID: 8300000, guid: 853e21190e1a946c5a5142acf8616a5c, type: 3}
+  - id: audio:ship:12:motif
+    sourceCardId: hapa-ship-card-hapa-wiki-viewer
+    group: ships
+    trigger: SHIP_LAUNCH | SHIP_CLUTCH | SHIP_RETURN
+    caption: Perspective Observatory launch/return motif
+    loop: 0
+    cooldownSeconds: 3
+    clip: {fileID: 8300000, guid: ad2f02600b97949ae9126d1a7ac2aaab, type: 3}
+  - id: audio:ship:13:motif
+    sourceCardId: hapa-ship-card-hapa-trellis
+    group: ships
+    trigger: SHIP_LAUNCH | SHIP_CLUTCH | SHIP_RETURN
+    caption: Form Foundry launch/return motif
+    loop: 0
+    cooldownSeconds: 3
+    clip: {fileID: 8300000, guid: 9d6be3ca58d3740acb791ca2f92f50c6, type: 3}
+  - id: audio:ship:14:motif
+    sourceCardId: hapa-ship-card-hapa-media-hub
+    group: ships
+    trigger: SHIP_LAUNCH | SHIP_CLUTCH | SHIP_RETURN
+    caption: Media Relief Ark launch/return motif
+    loop: 0
+    cooldownSeconds: 3
+    clip: {fileID: 8300000, guid: f4eb1163a435a4586b9410942b7d4df0, type: 3}
+  - id: audio:ship:15:motif
+    sourceCardId: hapa-ship-card-overwatch
+    group: ships
+    trigger: SHIP_LAUNCH | SHIP_CLUTCH | SHIP_RETURN
+    caption: Overwatch Command Dreadnought launch/return motif
+    loop: 0
+    cooldownSeconds: 3
+    clip: {fileID: 8300000, guid: 3bfe402419553422aa581cba35c3597e, type: 3}
+  - id: audio:front:forge:ambience
+    sourceCardId: system:front:forge
+    group: ambience
+    trigger: FRONT_FOCUS:forge
+    caption: forge Front ambience
+    loop: 1
+    cooldownSeconds: 0
+    clip: {fileID: 8300000, guid: 71086081df9614e4f95579a343ba6114, type: 3}
+  - id: audio:front:artifact:ambience
+    sourceCardId: system:front:artifact
+    group: ambience
+    trigger: FRONT_FOCUS:artifact
+    caption: artifact Front ambience
+    loop: 1
+    cooldownSeconds: 0
+    clip: {fileID: 8300000, guid: 1a9d792db03e0490ab3b53783fd1efd1, type: 3}
+  - id: audio:front:archive:ambience
+    sourceCardId: system:front:archive
+    group: ambience
+    trigger: FRONT_FOCUS:archive
+    caption: archive Front ambience
+    loop: 1
+    cooldownSeconds: 0
+    clip: {fileID: 8300000, guid: 71deda6a4c74640948d6e711df56af54, type: 3}
+  - id: audio:orbit:1:stinger
+    sourceCardId: system:orbit:1
+    group: music
+    trigger: ORBIT_STARTED:1
+    caption: Orbit 1 transition
+    loop: 0
+    cooldownSeconds: 10
+    clip: {fileID: 8300000, guid: 748f1c569bbd94b77835fc94e7a61158, type: 3}
+  - id: audio:orbit:2:stinger
+    sourceCardId: system:orbit:2
+    group: music
+    trigger: ORBIT_STARTED:2
+    caption: Orbit 2 transition
+    loop: 0
+    cooldownSeconds: 10
+    clip: {fileID: 8300000, guid: e368967040eb64c3abea4669ee60976e, type: 3}
+  - id: audio:orbit:3:stinger
+    sourceCardId: system:orbit:3
+    group: music
+    trigger: ORBIT_STARTED:3
+    caption: Orbit 3 transition
+    loop: 0
+    cooldownSeconds: 10
+    clip: {fileID: 8300000, guid: 4c24873be7ffb4a4391a7ee15935f4b0, type: 3}
+  - id: audio:warning:compute
+    sourceCardId: system:resource:compute
+    group: warnings
+    trigger: RESOURCE_FAILURE:compute
+    caption: COMPUTE constrained
+    loop: 0
+    cooldownSeconds: 8
+    clip: {fileID: 8300000, guid: 879d934ead5504db8bfde1bbc171c2bc, type: 3}
+  - id: audio:warning:storage
+    sourceCardId: system:resource:storage
+    group: warnings
+    trigger: RESOURCE_FAILURE:storage
+    caption: STORAGE constrained
+    loop: 0
+    cooldownSeconds: 8
+    clip: {fileID: 8300000, guid: 3b32e1aba5f374a7897978130de2f5cc, type: 3}
+  - id: audio:warning:energy
+    sourceCardId: system:resource:energy
+    group: warnings
+    trigger: RESOURCE_FAILURE:energy
+    caption: ENERGY constrained
+    loop: 0
+    cooldownSeconds: 8
+    clip: {fileID: 8300000, guid: 4d3b9b32ec2854b93aff50f2a97e437b, type: 3}
+  - id: audio:warning:bandwidth
+    sourceCardId: system:resource:bandwidth
+    group: warnings
+    trigger: RESOURCE_FAILURE:bandwidth
+    caption: BANDWIDTH constrained
+    loop: 0
+    cooldownSeconds: 8
+    clip: {fileID: 8300000, guid: cf36c23928b8346b0a4df619c13d4079, type: 3}

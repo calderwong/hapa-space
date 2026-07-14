@@ -97,3 +97,11 @@ python3 hapa-fleet-compiler/generate_unity_generated_data_hub.py --check
 python3 hapa-fleet-compiler/generate_operator_telemetry_dashboard_v1.py --check
 node hapa-overwatch-kanban/bin/overwatch-kanban.mjs smoke hapa-black-horizon-mvp
 ```
+
+## Completion Commit Protocol
+
+- Source or documentation work is not complete until relevant checks pass and the intended changes are captured in a focused commit.
+- Inspect `git status` and the staged diff; stage only task files and reviewed generated sidecars that belong to Hapa Space.
+- Never commit credentials, runtime databases, logs, captures, raw vendor kits, build output, private payloads, `graphify-out/`, or workstation-specific absolute paths.
+- Preserve the configured Git identity; never rewrite global identity. A commit does not authorize a push, merge, release, or deployment beyond explicit task authority.
+- If required verification fails, record the exact blocker and leave the repository reviewable instead of calling the work complete.

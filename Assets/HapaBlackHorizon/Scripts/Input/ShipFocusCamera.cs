@@ -13,6 +13,7 @@ namespace HapaBlackHorizon.Interaction
         [SerializeField] private float minimumDistance = 8f;
         [SerializeField] private float positionSmoothTime = 0.18f;
         [SerializeField] private float rotationLerpSpeed = 10f;
+        [SerializeField] private float rendererOutlierAxisLimit = 90f;
 
         private NodeShipView targetShip;
         private Vector3 positionVelocity;
@@ -48,10 +49,10 @@ namespace HapaBlackHorizon.Interaction
                 return;
             }
 
-            var bounds = BuildBounds(targetShip.transform);
+            var bounds = BuildBounds(targetShip.transform, rendererOutlierAxisLimit);
             var targetPoint = targetShip.FocusAnchor == null ? bounds.center : targetShip.FocusAnchor.position;
-            var radius = Mathf.Max(1f, bounds.extents.magnitude);
-            var distance = Mathf.Max(minimumDistance, focusDistance + radius);
+            var radius = Mathf.Clamp(bounds.extents.magnitude, 1.5f, 6f);
+            var distance = ResolveFocusDistance(targetShip, radius);
             var direction = -targetShip.transform.forward;
             direction.y = 0f;
 
@@ -63,7 +64,7 @@ namespace HapaBlackHorizon.Interaction
 
             direction.Normalize();
 
-            var desiredPosition = targetPoint + direction * distance + Vector3.up * focusHeight;
+            var desiredPosition = targetPoint + direction * distance + Vector3.up * ResolveFocusHeight(targetShip);
             var lookTarget = targetPoint;
             var desiredRotation = Quaternion.LookRotation(lookTarget - desiredPosition, Vector3.up);
 
@@ -72,6 +73,7 @@ namespace HapaBlackHorizon.Interaction
                 controlledCamera.transform.SetPositionAndRotation(desiredPosition, desiredRotation);
                 positionVelocity = Vector3.zero;
                 snapNextFrame = false;
+                Debug.Log($"[Hapa Black Horizon] Focus camera snapped to {targetShip.Node?.id ?? targetShip.name} at distance {distance:0.0} (raw bounds radius {bounds.extents.magnitude:0.0}).", this);
                 return;
             }
 
@@ -144,33 +146,114 @@ namespace HapaBlackHorizon.Interaction
             }
         }
 
-        private static Bounds BuildBounds(Transform root)
+        private float ResolveFocusHeight(NodeShipView ship)
+        {
+            var nodeId = ship?.Node?.id ?? string.Empty;
+            if (nodeId.Equals("hapa-spaceship-desktop-hijack", System.StringComparison.OrdinalIgnoreCase) ||
+                nodeId.IndexOf("janus", System.StringComparison.OrdinalIgnoreCase) >= 0)
+            {
+                return 4.65f;
+            }
+
+            if (nodeId.Equals("hapa-overwatch-kanban", System.StringComparison.OrdinalIgnoreCase) ||
+                nodeId.IndexOf("overwatch", System.StringComparison.OrdinalIgnoreCase) >= 0)
+            {
+                return 5.15f;
+            }
+
+            if (nodeId.Equals("hapa-open-tasks-node", System.StringComparison.OrdinalIgnoreCase) ||
+                nodeId.IndexOf("open-tasks", System.StringComparison.OrdinalIgnoreCase) >= 0)
+            {
+                return 4.85f;
+            }
+
+            if (nodeId.Equals("hapa-lore-node", System.StringComparison.OrdinalIgnoreCase) ||
+                nodeId.IndexOf("lore", System.StringComparison.OrdinalIgnoreCase) >= 0)
+            {
+                return 5.25f;
+            }
+
+            return Mathf.Clamp(focusHeight, 4f, 8f);
+        }
+
+        private float ResolveFocusDistance(NodeShipView ship, float radius)
+        {
+            var nodeId = ship?.Node?.id ?? string.Empty;
+            if (nodeId.Equals("hapa-overwatch-kanban", System.StringComparison.OrdinalIgnoreCase) ||
+                nodeId.IndexOf("overwatch", System.StringComparison.OrdinalIgnoreCase) >= 0)
+            {
+                return Mathf.Clamp(10.8f + radius * 0.45f, minimumDistance, 15.2f);
+            }
+
+            if (nodeId.Equals("hapa-open-tasks-node", System.StringComparison.OrdinalIgnoreCase) ||
+                nodeId.IndexOf("open-tasks", System.StringComparison.OrdinalIgnoreCase) >= 0)
+            {
+                return Mathf.Clamp(11.2f + radius * 0.42f, minimumDistance, 15.6f);
+            }
+
+            if (nodeId.Equals("hapa-lore-node", System.StringComparison.OrdinalIgnoreCase) ||
+                nodeId.IndexOf("lore", System.StringComparison.OrdinalIgnoreCase) >= 0)
+            {
+                return Mathf.Clamp(11.8f + radius * 0.48f, minimumDistance, 16.8f);
+            }
+
+            return Mathf.Clamp(focusDistance + radius, minimumDistance, 22f);
+        }
+
+        private static Bounds BuildBounds(Transform root, float rendererOutlierAxisLimit)
         {
             var renderers = root.GetComponentsInChildren<Renderer>();
             var foundRenderer = false;
             var bounds = new Bounds(root.position, Vector3.one);
+            var foundFallbackRenderer = false;
+            var fallbackBounds = new Bounds(root.position, Vector3.one);
             if (renderers.Length > 0)
             {
                 for (var i = 0; i < renderers.Length; i++)
                 {
-                    if (renderers[i] == null || renderers[i].GetComponent<TextMesh>() != null)
+                    if (renderers[i] == null ||
+                        !renderers[i].enabled ||
+                        !renderers[i].gameObject.activeInHierarchy ||
+                        renderers[i].GetComponent<TextMesh>() != null)
+                    {
+                        continue;
+                    }
+
+                    var rendererBounds = renderers[i].bounds;
+                    if (!foundFallbackRenderer)
+                    {
+                        fallbackBounds = rendererBounds;
+                        foundFallbackRenderer = true;
+                    }
+                    else
+                    {
+                        fallbackBounds.Encapsulate(rendererBounds);
+                    }
+
+                    var largestAxis = Mathf.Max(rendererBounds.size.x, Mathf.Max(rendererBounds.size.y, rendererBounds.size.z));
+                    if (largestAxis > Mathf.Max(10f, rendererOutlierAxisLimit))
                     {
                         continue;
                     }
 
                     if (!foundRenderer)
                     {
-                        bounds = renderers[i].bounds;
+                        bounds = rendererBounds;
                         foundRenderer = true;
                         continue;
                     }
 
-                    bounds.Encapsulate(renderers[i].bounds);
+                    bounds.Encapsulate(rendererBounds);
                 }
 
                 if (foundRenderer)
                 {
                     return bounds;
+                }
+
+                if (foundFallbackRenderer)
+                {
+                    return fallbackBounds;
                 }
             }
 

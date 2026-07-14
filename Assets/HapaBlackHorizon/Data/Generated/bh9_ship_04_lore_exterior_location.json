@@ -1,0 +1,60 @@
+{
+  "id": "bh9_ship_04_lore_exterior_location",
+  "taskId": "bh9-ship-04-lore-exterior-location",
+  "nodeId": "hapa-lore-node",
+  "displayName": "Lore Archive",
+  "shipRole": "Archive Ark / Lore / Provenance",
+  "acceptedBuild": {
+    "buildNumber": 43,
+    "generatedAtUtc": "2026-06-24T03:22:19.1862470Z",
+    "result": "Succeeded",
+    "errors": 0,
+    "warnings": 3,
+    "buildPath": "$HOME/Documents/Codex/2026-06-23/can-3/outputs/HapaBlackHorizon.app"
+  },
+  "sourceBasis": {
+    "repo": "$HOME/Desktop/hapa-lore-node",
+    "role": "Local-first lore, canon, and memory service for Hapa. The exterior represents archive storage, provenance review, timeline/source windows, and canon/inference separation.",
+    "boardProject": "hapa-black-horizon-mvp"
+  },
+  "visualAcceptance": {
+    "baseExterior": "BH_KitModule_station_core_ptolemy",
+    "promotedAccents": [
+      "BH9_Lore_Archive_Core",
+      "BH9_Lore_Crystal_Keystone",
+      "BH9_Lore_Truth_Beacon",
+      "BH9_Lore_Source_Window_Port",
+      "BH9_Lore_Source_Window_Starboard",
+      "BH9_Lore_ArchiveArk"
+    ],
+    "proceduralMotifs": [
+      "library rings",
+      "archive spine runway",
+      "warm archive stacks",
+      "source tiles",
+      "Lore Archive identity panel",
+      "provenance-first status text"
+    ],
+    "cameraProof": "Focused exterior screenshot shows the Lore Archive station centered with rings, archive stacks, source panel, and right-side node information pane."
+  },
+  "phoneBridgeProof": {
+    "bridgeUrl": "http://127.0.0.1:5192/",
+    "commandsAccepted": [
+      "ExitInterior",
+      "select-ship",
+      "FocusSelectedShip",
+      "Recenter"
+    ],
+    "unityClients": 1,
+    "authority": "safe_visual_command",
+    "mutationScope": "Visual-only phone bridge commands; no repo, service, prefab, scene, or asset mutation authority."
+  },
+  "evidence": {
+    "screenshot": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_lore_exterior_build43_window.png",
+    "commandProof": "$HOME/Documents/Codex/2026-06-23/can-3/work/bh9_lore_exterior_build43_command_results.json",
+    "playerLog": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_player_lore_interior_assets_build43.log",
+    "buildLog": "$HOME/Documents/Codex/2026-06-23/can-3/work/unity-bh9-standalone-build-43.log",
+    "buildReport": "/tmp/hapa_black_horizon_standalone_build_report.json"
+  },
+  "residualRisk": "Desktop side panels partially frame the screenshot, but the exterior station and identity pane are visible. Later camera/UI polish can provide a cleaner cinematic exterior capture."
+}

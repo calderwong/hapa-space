@@ -45,7 +45,7 @@ namespace HapaBlackHorizon.Interaction
 
         private void OnGUI()
         {
-            if (!visible)
+            if (!visible || IsInteriorActive())
             {
                 return;
             }
@@ -365,6 +365,12 @@ namespace HapaBlackHorizon.Interaction
                 normal = { textColor = new Color(0.68f, 0.82f, 0.88f) },
                 wordWrap = true
             };
+        }
+
+        private static bool IsInteriorActive()
+        {
+            var navigator = Object.FindAnyObjectByType<HapaShipInteriorNavigator>();
+            return navigator != null && navigator.IsInsideInterior;
         }
     }
 }

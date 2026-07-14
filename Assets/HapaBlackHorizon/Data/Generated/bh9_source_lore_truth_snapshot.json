@@ -1,0 +1,170 @@
+{
+  "schema": "hapa.black-horizon.bh9.source-lore-truth-snapshot.v1",
+  "generatedAtUtc": "2026-06-24T01:01:00Z",
+  "project": "hapa-black-horizon-mvp",
+  "purpose": "Separate source-backed Hapa node truth from BH9 presentation interpretation for the nine-ship Unity demo cast.",
+  "truthLegend": {
+    "verified_node_page": "A Hapa wiki node page or local README establishes the node's existence, source path, purpose, and status.",
+    "verified_capability_profile": "A Hapa capability page or per-node capability profile establishes the capability route.",
+    "verified_local_artifact": "A generated Unity/Black Horizon artifact or local Kanban source establishes the runtime/demo mapping.",
+    "verified_lore_entry": "A Lore Node entry establishes a historical/canon signal.",
+    "presentation_interpretation": "A ship name, room, visual metaphor, or panel composition chosen for the demo; useful, but not a runtime claim.",
+    "documented_inference": "A reasonable bridge between sourced node facts and demo language; must remain labeled until promoted by source review."
+  },
+  "globalSources": [
+    {
+      "label": "BH9 lovable demo manifest",
+      "path": "$HOME/hapa-space/Assets/HapaBlackHorizon/Data/Generated/bh9_lovable_demo_manifest.json",
+      "truth": "verified_local_artifact"
+    },
+    {
+      "label": "Memory / Lore / Provenance capability page",
+      "path": "$HOME/Desktop/Hapa_Worldbuilding_Wiki/Capabilities/Capability Pages/memory-lore-provenance.md",
+      "truth": "verified_capability_profile"
+    },
+    {
+      "label": "Phase 12 source behavior adapter audit",
+      "path": "$HOME/hapa-space/Assets/HapaBlackHorizon/Data/Generated/phase12_source_behavior_adapter_audit.json",
+      "truth": "verified_local_artifact"
+    },
+    {
+      "label": "Operator onboarding Black Horizon lore",
+      "path": "$HOME/hapa-space/Assets/HapaBlackHorizon/Data/Generated/operator_onboarding_ten_minute_lore_v1.json",
+      "truth": "verified_local_artifact"
+    }
+  ],
+  "nodes": [
+    {
+      "nodeId": "hapa-spaceship-desktop-hijack",
+      "shipName": "Janus Gate",
+      "nodePurpose": "Desktop manifold and spatial interface layer for navigating Hapa as a world-state surface.",
+      "operatorPromise": "The operator can treat BH9 ship selection, route reset, and local phone bridge control as one spatial command desk.",
+      "interiorPanelTheme": "Route map, phone bridge health, command log, selected node.",
+      "truth": "verified_node_page + verified_capability_profile + presentation_interpretation",
+      "sources": [
+        "$HOME/Desktop/Hapa_Worldbuilding_Wiki/Nodes/Existing/hapa-spaceship-desktop-hijack.md",
+        "$HOME/Desktop/Hapa_Worldbuilding_Wiki/Capabilities/By Node/hapa-spaceship-desktop-hijack/game-spatial-interface.md",
+        "$HOME/hapa-space/Assets/HapaBlackHorizon/Data/Generated/phase12_source_behavior_adapter_audit.json"
+      ],
+      "presentationInterpretation": "Janus Gate and flagship command carrier visuals are demo metaphors for the desktop manifold."
+    },
+    {
+      "nodeId": "hapa-overwatch-kanban",
+      "shipName": "Overwatch Ark",
+      "nodePurpose": "Append-only Kanban and review evidence surface for coordinating the BH9 drain.",
+      "operatorPromise": "The operator can see work state, active card, review gates, and event history as the demo's command board.",
+      "interiorPanelTheme": "Lane counts, active card, review gate, event stream.",
+      "truth": "verified_local_artifact + documented_inference",
+      "sources": [
+        "$HOME/Documents/Codex/2026-05-27/can-you-generate-me-some-concept/hapa-overwatch-kanban",
+        "$HOME/hapa-space/Assets/HapaBlackHorizon/Data/Generated/phase12_source_behavior_adapter_audit.json",
+        "http://127.0.0.1:5181/?project=hapa-black-horizon-mvp"
+      ],
+      "presentationInterpretation": "Overwatch Ark name and command-carrier framing are product language for the local Kanban source."
+    },
+    {
+      "nodeId": "hapa-open-tasks-node",
+      "shipName": "Quest Relay",
+      "nodePurpose": "Task graph node backed by local task operations, references, status movement, and coordination records.",
+      "operatorPromise": "The operator can understand ready, blocked, and handoff work as a relay rather than a flat list.",
+      "interiorPanelTheme": "Ready tasks, blocked tasks, handoff, quest summary.",
+      "truth": "verified_node_page + verified_capability_profile + presentation_interpretation",
+      "sources": [
+        "$HOME/Desktop/Hapa_Worldbuilding_Wiki/Nodes/Existing/hapa-open-tasks-node.md",
+        "$HOME/Desktop/Hapa_Worldbuilding_Wiki/Capabilities/By Node/hapa-open-tasks-node/tasks-coordination.md",
+        "$HOME/hapa-space/Assets/HapaBlackHorizon/Data/Generated/phase12_source_behavior_adapter_audit.json"
+      ],
+      "presentationInterpretation": "Quest Relay and cargo/relay visuals are demo metaphors for task logistics."
+    },
+    {
+      "nodeId": "hapa-lore-node",
+      "shipName": "Lore Archive",
+      "nodePurpose": "Canon, memory, provenance, source traceability, and evidence for why things changed.",
+      "operatorPromise": "The operator can distinguish canon, inference, sources, and open lore questions while moving through the fleet.",
+      "interiorPanelTheme": "Canon, inference, timeline, sources.",
+      "truth": "verified_node_page + verified_capability_profile",
+      "sources": [
+        "$HOME/Desktop/Hapa_Worldbuilding_Wiki/Nodes/Existing/hapa-lore-node.md",
+        "$HOME/Desktop/Hapa_Worldbuilding_Wiki/Capabilities/By Node/hapa-lore-node/memory-lore-provenance.md",
+        "$HOME/Desktop/hapa-lore-node/data/lore/daily/2025-12-29.md"
+      ],
+      "presentationInterpretation": "Archive Ark visuals are a direct mnemonic for the sourced archive/canon role."
+    },
+    {
+      "nodeId": "hapa-avatar-node",
+      "shipName": "Avatar Foundry",
+      "nodePurpose": "Avatar and Phamiliar lineage node for identity, generated variants, pose derivatives, lineage metadata, and card-compatible export records.",
+      "operatorPromise": "The operator can inspect avatar identity state, rig readiness, portrait slot, and crew station mapping.",
+      "interiorPanelTheme": "Identity, rig readiness, portrait slot, crew station.",
+      "truth": "verified_node_page + verified_capability_profile + presentation_interpretation",
+      "sources": [
+        "$HOME/Desktop/Hapa_Worldbuilding_Wiki/Nodes/Existing/hapa-avatar-node.md",
+        "$HOME/Desktop/Hapa_Worldbuilding_Wiki/Capabilities/By Node/hapa-avatar-node/name-identity.md",
+        "$HOME/Desktop/Hapa_Worldbuilding_Wiki/Capabilities/By Node/hapa-avatar-node/media-embodiment.md"
+      ],
+      "presentationInterpretation": "Foundry/forge visuals are demo metaphors for incarnation and lineage generation."
+    },
+    {
+      "nodeId": "hapa-aholo-viewer",
+      "shipName": "Aholo Observatory",
+      "nodePurpose": "Source-safe local viewer, registrar, API, CLI, runtime, and desktop shell for Gaussian splat assets.",
+      "operatorPromise": "The operator can inspect 3D asset source, transform/LOD status, publication gate, and viewer controls.",
+      "interiorPanelTheme": "Asset source, transform LOD, publication, viewer controls.",
+      "truth": "verified_node_page + verified_local_readme + presentation_interpretation",
+      "sources": [
+        "$HOME/Desktop/Hapa_Worldbuilding_Wiki/Nodes/Existing/hapa-aholo-viewer.md",
+        "$HOME/Desktop/hapa-aholo-viewer/README.md",
+        "$HOME/Desktop/hapa-aholo-viewer/AGENTS.md"
+      ],
+      "presentationInterpretation": "Observatory and holo-ring visuals are demo metaphors for local 3D viewing."
+    },
+    {
+      "nodeId": "hapa-media-node",
+      "shipName": "Media Beacon",
+      "nodePurpose": "Media-generation control plane signal: FastAPI API, MLX/mflux worker, prompt-to-PNG pipeline, and persistent artifact pattern.",
+      "operatorPromise": "The operator can understand clip queue, stem/capture state, and publication readiness without claiming live generation health.",
+      "interiorPanelTheme": "Clip queue, stem state, capture route, publication status.",
+      "truth": "verified_lore_entry + proposed_media_generation_page + presentation_interpretation",
+      "sources": [
+        "$HOME/Desktop/hapa-lore-node/data/lore/daily/2025-12-29.md",
+        "$HOME/Desktop/Hapa_Worldbuilding_Wiki/Nodes/Proposed/Media-Generation-Node.md",
+        "$HOME/hapa-space/Assets/HapaBlackHorizon/Data/Generated/node_metrics_snapshot.json"
+      ],
+      "presentationInterpretation": "Media Beacon is a BH9 presentation role. Source evidence supports media-node history, but no current dedicated wiki node page or repo root was found in this pass."
+    },
+    {
+      "nodeId": "hapa-mlx-station",
+      "shipName": "MLX Engine",
+      "nodePurpose": "Apple Silicon media-generation and local model operations station with FastAPI media node/hub, queue, artifact registry, MLX/mflux integration, and keys-node surface.",
+      "operatorPromise": "The operator can see model readiness, inference queue, and thermal/power posture as local compute truth labels.",
+      "interiorPanelTheme": "Model status, inference readiness, job queue, power thermal.",
+      "truth": "verified_node_page + verified_local_artifact + presentation_interpretation",
+      "sources": [
+        "$HOME/Desktop/Hapa_Worldbuilding_Wiki/Nodes/Existing/hapa-mlx-station.md",
+        "$HOME/hapa-space/Assets/HapaBlackHorizon/Data/Generated/phase13_runtime_browser_source_proof_runs_v10.json",
+        "$HOME/hapa-space/Assets/HapaBlackHorizon/Data/Generated/phase12_source_behavior_adapter_audit.json"
+      ],
+      "presentationInterpretation": "MLX Engine is the demo's direct ship metaphor for local inference and generation compute."
+    },
+    {
+      "nodeId": "hapa-luminastem-station",
+      "shipName": "Luminastem Station",
+      "nodePurpose": "Audio/visual generation station with Vite/React/Three.js frontend and FastAPI backend for LuminaStem media workflows.",
+      "operatorPromise": "The operator can use this as a station hub for destination selection, route reset, and environmental anchoring.",
+      "interiorPanelTheme": "Hub map, vitality, destination select, route reset.",
+      "truth": "verified_node_page + verified_capability_profile + documented_inference",
+      "sources": [
+        "$HOME/Desktop/Hapa_Worldbuilding_Wiki/Nodes/Existing/hapa-luminastem-station.md",
+        "$HOME/Desktop/Hapa_Worldbuilding_Wiki/Capabilities/By Node/hapa-luminastem-station/media-embodiment.md",
+        "$HOME/Desktop/Hapa_Worldbuilding_Wiki/Capabilities/By Node/hapa-luminastem-station/local-inference-compute.md"
+      ],
+      "presentationInterpretation": "Station hub/environmental anchor is BH9 demo composition language; the source truth is audio/visual generation and media embodiment."
+    }
+  ],
+  "reviewNotes": [
+    "All nine nodes have either a wiki/source artifact or an explicit documented inference label.",
+    "Ship names, room names, panel groupings, and exterior visual roles are presentation interpretation unless the node source directly names them.",
+    "Media Beacon remains the thinnest source case: keep it as source-informed presentation until a current dedicated media-node repo/wiki profile is restored or promoted.",
+    "Overwatch Ark is source-backed by the active local Kanban repo and board URL, but no matching wiki node page was found during this pass."
+  ]
+}

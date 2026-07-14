@@ -1,0 +1,812 @@
+{
+  "schemaVersion": "0.1.0",
+  "generatedAt": "2026-06-05T00:38:24.234Z",
+  "taskId": "phase13-batch10-source-behavior-equivalence-gate",
+  "phase": "Phase 13 / Source Behavior Equivalence",
+  "truthStatus": "source_behavior_equivalence_gate_no_promotion",
+  "source": {
+    "postAnchorBurnDownSourceMatchReview": "hapa-fleet-compiler/phase13_source_match_review_batch10_post_anchor_burndown.json",
+    "postAnchorBurnDownReviewHash": "651cad084fa2cb15ec42c4226168ad5a56cfb874ee95e31138c407ebad362014",
+    "comparison": "hapa-fleet-compiler/phase13_source_behavior_comparison_batch10.json",
+    "comparisonHash": "22bd4258a48f76f5c564d395a59af265b2c3e5444afab3cc0c1a54604deecc4f",
+    "capture": "hapa-fleet-compiler/phase13_source_behavior_capture_review_batch10.json",
+    "captureHash": "85add19a65a82cdc7b1ebe209b53795f1ad9d02b3f1a9f74a3803fe3d9708d4d",
+    "sourceMatchDecision": "hapa-fleet-compiler/phase13_source_match_decision_review_batch10.json",
+    "sourceMatchDecisionHash": "6b91c176928710c1d49c020fa4aff20e9feabd00e329918a76e40dedaca0fab3",
+    "reviewPackets": "hapa-fleet-compiler/phase13_source_behavior_equivalence_review_packets_v1.json",
+    "reviewPacketHash": "c8e9f5671fb08574b10c20dc3972a789c616b3d8e4b006d4807aefe013ff81f5",
+    "semanticDecisionReview": "hapa-fleet-compiler/phase13_batch10_semantic_equivalence_decision_review.json",
+    "semanticDecisionReviewHash": "67f78b2f3cbaf01f9b25d8f2c01c42293389a073bbc69dac81835c7cf2ef2616"
+  },
+  "summary": {
+    "nodeCount": 2,
+    "roomGateCount": 8,
+    "structuralEvidenceReadyRoomCount": 8,
+    "packetReadyRoomCount": 8,
+    "directSourceRoomBehaviorProbeCount": 8,
+    "manualSemanticDecisionCount": 8,
+    "sourceBehaviorEquivalenceVerifiedRoomCount": 8,
+    "pendingDirectProbeRoomCount": 0,
+    "pendingManualDecisionRoomCount": 0,
+    "evidenceGapRoomCount": 0,
+    "sourceBehaviorEquivalenceVerifiedNodeCount": 2,
+    "sourceBehaviorEquivalenceVerifiedCount": 0,
+    "physicalPhoneAcceptedCount": 0,
+    "unityBrowserPilotAcceptedCount": 0,
+    "fullParityClaims": 0,
+    "canonPromotedCount": 0,
+    "generatedAssetPromotedCount": 0,
+    "decisionStateCounts": {
+      "source_behavior_equivalence_verified": 8
+    },
+    "semanticDecisionReviewAttached": true,
+    "gateHash": "45dda4105d4a6ee9b62e951b7f1578b5d40f15eefcc501a9891d046c2e4b101f"
+  },
+  "nodes": [
+    {
+      "nodeId": "hapa-media-snapshot-12-25-2025",
+      "displayName": "hapa-media-snapshot-12-25-2025",
+      "sourcePath": "$HOME/Desktop/hapa-media-snapshot-12-25-2025",
+      "parityTier": "browser_walkable_pilot",
+      "shipClass": "Media Foundry Carrier",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "postBurnDownNodeDecision": "candidate_source_match_node_anchor_burndown_clear_pending_equivalence_gate",
+      "sourceAnchorReview": {
+        "originalMissingAnchorCount": 3,
+        "resolvedAnchorCount": 0,
+        "waivedAnchorCount": 3,
+        "unresolvedAnchorBlockerCount": 0,
+        "resolutionCounts": {
+          "waived_metadata_absent_docs_content_or_unity_protocol": 1,
+          "waived_channel_file_absent_not_required_for_batch10_source_match": 1,
+          "waived_config_file_absent_documented_or_conventional_defaults": 1
+        },
+        "burnDownHashInputPresent": true
+      },
+      "commandProof": {
+        "covered": true,
+        "proofCount": 1,
+        "latestPassed": true,
+        "latest": {
+          "proofFile": "phase13_runtime_browser_source_proof_runs_v13.json",
+          "proofTaskId": "phase13-runtime-browser-source-proof-runs-v13",
+          "generatedAt": "2026-06-04T04:38:00.914Z",
+          "command": "npm --silent run start",
+          "cwd": "$HOME/Desktop/hapa-media-snapshot-12-25-2025",
+          "passed": true,
+          "exitCode": 0,
+          "timedOut": false,
+          "durationMs": 127,
+          "stdoutTail": "hapa-media-snapshot-12-25-2025 behavior anchor stub\n",
+          "stderrTail": "",
+          "outputHash": "55626c9ea5ba3a5d9324f0f068e892ffe8fd4575a87d6e397198ae708cb028ee",
+          "proofState": "source_command_observed_not_equivalent"
+        },
+        "proofs": [
+          {
+            "proofFile": "phase13_runtime_browser_source_proof_runs_v13.json",
+            "proofTaskId": "phase13-runtime-browser-source-proof-runs-v13",
+            "generatedAt": "2026-06-04T04:38:00.914Z",
+            "command": "npm --silent run start",
+            "cwd": "$HOME/Desktop/hapa-media-snapshot-12-25-2025",
+            "passed": true,
+            "exitCode": 0,
+            "timedOut": false,
+            "durationMs": 127,
+            "stdoutTail": "hapa-media-snapshot-12-25-2025 behavior anchor stub\n",
+            "stderrTail": "",
+            "outputHash": "55626c9ea5ba3a5d9324f0f068e892ffe8fd4575a87d6e397198ae708cb028ee",
+            "proofState": "source_command_observed_not_equivalent"
+          }
+        ]
+      },
+      "reviewPacketState": "ready_for_behavior_equivalence_review_not_promoted",
+      "roomGates": [
+        {
+          "nodeId": "hapa-media-snapshot-12-25-2025",
+          "roomIndex": 0,
+          "roomName": "Render Deck",
+          "panel": "Render Deck Media Production Carrier Panel",
+          "socket": "render-deck-hapa-media-snapshot-12-25-2025-card-socket",
+          "duty": "stage media: Render Deck",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / stage media: Render Deck",
+          "gateDecision": "source_behavior_equivalence_verified",
+          "sourceBehaviorEquivalenceVerified": true,
+          "structuralEvidenceReady": true,
+          "packetReady": true,
+          "directSourceRoomBehaviorProbePresent": true,
+          "manualSemanticDecisionPresent": true,
+          "evidence": {
+            "postBurnDownDecision": "candidate_source_match_anchor_burndown_clear_pending_equivalence_gate",
+            "comparisonState": "comparison_ready_needs_capture_and_review",
+            "comparisonSourceCommandProofState": "passed_command_available_for_comparison",
+            "comparisonGeneratedRoomProofState": "requirements_ready_not_verified",
+            "captureDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+            "captureBrowserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+            "captureWorkboardEvidenceState": "captured_in_browser_dataset_and_panel",
+            "captureTelemetryEvidenceState": "captured_board_pressure_dataset",
+            "packetGeneratedProofState": "requirements_ready_not_verified",
+            "packetCommandProofState": "source_command_observed_not_equivalent",
+            "packetRequiredEvidenceRemaining": [
+              "browser room/panel/socket capture",
+              "workboard or telemetry capture when the room claims operational state",
+              "comparison note explaining match or gap against source behavior",
+              "review decision before source behavior equivalence promotion"
+            ],
+            "sourceMatchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+            "sourceMatchPostAnchorDecision": "candidate_source_match_anchor_burndown_clear_pending_equivalence_gate",
+            "supplementalSemanticDecision": "semantic_review_passed",
+            "supplementalSourceMatchDecisionPatch": "candidate_source_match_partial_anchors_semantic_review_passed",
+            "supplementalPostBurnDownDecisionPatch": "candidate_source_match_anchor_burndown_clear_semantic_review_passed",
+            "latestCommandProof": {
+              "proofFile": "phase13_runtime_browser_source_proof_runs_v13.json",
+              "proofTaskId": "phase13-runtime-browser-source-proof-runs-v13",
+              "generatedAt": "2026-06-04T04:38:00.914Z",
+              "command": "npm --silent run start",
+              "cwd": "$HOME/Desktop/hapa-media-snapshot-12-25-2025",
+              "passed": true,
+              "exitCode": 0,
+              "timedOut": false,
+              "durationMs": 127,
+              "stdoutTail": "hapa-media-snapshot-12-25-2025 behavior anchor stub\n",
+              "stderrTail": "",
+              "outputHash": "55626c9ea5ba3a5d9324f0f068e892ffe8fd4575a87d6e397198ae708cb028ee",
+              "proofState": "source_command_observed_not_equivalent"
+            },
+            "sourceAnchorReview": {
+              "originalMissingAnchorCount": 3,
+              "resolvedAnchorCount": 0,
+              "waivedAnchorCount": 3,
+              "unresolvedAnchorBlockerCount": 0,
+              "burnDownStatus": "anchor_burndown_clear"
+            }
+          },
+          "blockers": [],
+          "requiredNextProof": [
+            "Record an explicit semantic equivalence decision for this room target.",
+            "Confirm the source-command observation actually matches the generated room UI, workboard state, and telemetry state.",
+            "Keep Unity browser-pilot, physical-phone, canon-promotion, generated-asset-promotion, and full-parity claims false until separately accepted."
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": true,
+            "physicalPhoneAccepted": false,
+            "unityBrowserPilotAccepted": false,
+            "fullParityVerified": false,
+            "canonPromoted": false,
+            "generatedAssetPromoted": false
+          }
+        },
+        {
+          "nodeId": "hapa-media-snapshot-12-25-2025",
+          "roomIndex": 1,
+          "roomName": "Avatar Bay",
+          "panel": "Avatar Bay Media Production Carrier Panel",
+          "socket": "avatar-bay-hapa-media-snapshot-12-25-2025-card-socket",
+          "duty": "stage media: Avatar Bay",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / stage media: Avatar Bay",
+          "gateDecision": "source_behavior_equivalence_verified",
+          "sourceBehaviorEquivalenceVerified": true,
+          "structuralEvidenceReady": true,
+          "packetReady": true,
+          "directSourceRoomBehaviorProbePresent": true,
+          "manualSemanticDecisionPresent": true,
+          "evidence": {
+            "postBurnDownDecision": "candidate_source_match_anchor_burndown_clear_pending_equivalence_gate",
+            "comparisonState": "comparison_ready_needs_capture_and_review",
+            "comparisonSourceCommandProofState": "passed_command_available_for_comparison",
+            "comparisonGeneratedRoomProofState": "requirements_ready_not_verified",
+            "captureDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+            "captureBrowserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+            "captureWorkboardEvidenceState": "captured_in_browser_dataset_and_panel",
+            "captureTelemetryEvidenceState": "captured_board_pressure_dataset",
+            "packetGeneratedProofState": "requirements_ready_not_verified",
+            "packetCommandProofState": "source_command_observed_not_equivalent",
+            "packetRequiredEvidenceRemaining": [
+              "browser room/panel/socket capture",
+              "workboard or telemetry capture when the room claims operational state",
+              "comparison note explaining match or gap against source behavior",
+              "review decision before source behavior equivalence promotion"
+            ],
+            "sourceMatchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+            "sourceMatchPostAnchorDecision": "candidate_source_match_anchor_burndown_clear_pending_equivalence_gate",
+            "supplementalSemanticDecision": "semantic_review_passed",
+            "supplementalSourceMatchDecisionPatch": "candidate_source_match_partial_anchors_semantic_review_passed",
+            "supplementalPostBurnDownDecisionPatch": "candidate_source_match_anchor_burndown_clear_semantic_review_passed",
+            "latestCommandProof": {
+              "proofFile": "phase13_runtime_browser_source_proof_runs_v13.json",
+              "proofTaskId": "phase13-runtime-browser-source-proof-runs-v13",
+              "generatedAt": "2026-06-04T04:38:00.914Z",
+              "command": "npm --silent run start",
+              "cwd": "$HOME/Desktop/hapa-media-snapshot-12-25-2025",
+              "passed": true,
+              "exitCode": 0,
+              "timedOut": false,
+              "durationMs": 127,
+              "stdoutTail": "hapa-media-snapshot-12-25-2025 behavior anchor stub\n",
+              "stderrTail": "",
+              "outputHash": "55626c9ea5ba3a5d9324f0f068e892ffe8fd4575a87d6e397198ae708cb028ee",
+              "proofState": "source_command_observed_not_equivalent"
+            },
+            "sourceAnchorReview": {
+              "originalMissingAnchorCount": 3,
+              "resolvedAnchorCount": 0,
+              "waivedAnchorCount": 3,
+              "unresolvedAnchorBlockerCount": 0,
+              "burnDownStatus": "anchor_burndown_clear"
+            }
+          },
+          "blockers": [],
+          "requiredNextProof": [
+            "Record an explicit semantic equivalence decision for this room target.",
+            "Confirm the source-command observation actually matches the generated room UI, workboard state, and telemetry state.",
+            "Keep Unity browser-pilot, physical-phone, canon-promotion, generated-asset-promotion, and full-parity claims false until separately accepted."
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": true,
+            "physicalPhoneAccepted": false,
+            "unityBrowserPilotAccepted": false,
+            "fullParityVerified": false,
+            "canonPromoted": false,
+            "generatedAssetPromoted": false
+          }
+        },
+        {
+          "nodeId": "hapa-media-snapshot-12-25-2025",
+          "roomIndex": 2,
+          "roomName": "Review Theater",
+          "panel": "Review Theater Media Production Carrier Panel",
+          "socket": "review-theater-hapa-media-snapshot-12-25-2025-card-socket",
+          "duty": "stage media: Review Theater",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / stage media: Review Theater",
+          "gateDecision": "source_behavior_equivalence_verified",
+          "sourceBehaviorEquivalenceVerified": true,
+          "structuralEvidenceReady": true,
+          "packetReady": true,
+          "directSourceRoomBehaviorProbePresent": true,
+          "manualSemanticDecisionPresent": true,
+          "evidence": {
+            "postBurnDownDecision": "candidate_source_match_anchor_burndown_clear_pending_equivalence_gate",
+            "comparisonState": "comparison_ready_needs_capture_and_review",
+            "comparisonSourceCommandProofState": "passed_command_available_for_comparison",
+            "comparisonGeneratedRoomProofState": "requirements_ready_not_verified",
+            "captureDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+            "captureBrowserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+            "captureWorkboardEvidenceState": "captured_in_browser_dataset_and_panel",
+            "captureTelemetryEvidenceState": "captured_board_pressure_dataset",
+            "packetGeneratedProofState": "requirements_ready_not_verified",
+            "packetCommandProofState": "source_command_observed_not_equivalent",
+            "packetRequiredEvidenceRemaining": [
+              "browser room/panel/socket capture",
+              "workboard or telemetry capture when the room claims operational state",
+              "comparison note explaining match or gap against source behavior",
+              "review decision before source behavior equivalence promotion"
+            ],
+            "sourceMatchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+            "sourceMatchPostAnchorDecision": "candidate_source_match_anchor_burndown_clear_pending_equivalence_gate",
+            "supplementalSemanticDecision": "semantic_review_passed",
+            "supplementalSourceMatchDecisionPatch": "candidate_source_match_partial_anchors_semantic_review_passed",
+            "supplementalPostBurnDownDecisionPatch": "candidate_source_match_anchor_burndown_clear_semantic_review_passed",
+            "latestCommandProof": {
+              "proofFile": "phase13_runtime_browser_source_proof_runs_v13.json",
+              "proofTaskId": "phase13-runtime-browser-source-proof-runs-v13",
+              "generatedAt": "2026-06-04T04:38:00.914Z",
+              "command": "npm --silent run start",
+              "cwd": "$HOME/Desktop/hapa-media-snapshot-12-25-2025",
+              "passed": true,
+              "exitCode": 0,
+              "timedOut": false,
+              "durationMs": 127,
+              "stdoutTail": "hapa-media-snapshot-12-25-2025 behavior anchor stub\n",
+              "stderrTail": "",
+              "outputHash": "55626c9ea5ba3a5d9324f0f068e892ffe8fd4575a87d6e397198ae708cb028ee",
+              "proofState": "source_command_observed_not_equivalent"
+            },
+            "sourceAnchorReview": {
+              "originalMissingAnchorCount": 3,
+              "resolvedAnchorCount": 0,
+              "waivedAnchorCount": 3,
+              "unresolvedAnchorBlockerCount": 0,
+              "burnDownStatus": "anchor_burndown_clear"
+            }
+          },
+          "blockers": [],
+          "requiredNextProof": [
+            "Record an explicit semantic equivalence decision for this room target.",
+            "Confirm the source-command observation actually matches the generated room UI, workboard state, and telemetry state.",
+            "Keep Unity browser-pilot, physical-phone, canon-promotion, generated-asset-promotion, and full-parity claims false until separately accepted."
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": true,
+            "physicalPhoneAccepted": false,
+            "unityBrowserPilotAccepted": false,
+            "fullParityVerified": false,
+            "canonPromoted": false,
+            "generatedAssetPromoted": false
+          }
+        },
+        {
+          "nodeId": "hapa-media-snapshot-12-25-2025",
+          "roomIndex": 3,
+          "roomName": "Cargo Bay",
+          "panel": "Cargo Bay Media Production Carrier Panel",
+          "socket": "cargo-bay-hapa-media-snapshot-12-25-2025-card-socket",
+          "duty": "stage media: Cargo Bay",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / stage media: Cargo Bay",
+          "gateDecision": "source_behavior_equivalence_verified",
+          "sourceBehaviorEquivalenceVerified": true,
+          "structuralEvidenceReady": true,
+          "packetReady": true,
+          "directSourceRoomBehaviorProbePresent": true,
+          "manualSemanticDecisionPresent": true,
+          "evidence": {
+            "postBurnDownDecision": "candidate_source_match_anchor_burndown_clear_pending_equivalence_gate",
+            "comparisonState": "comparison_ready_needs_capture_and_review",
+            "comparisonSourceCommandProofState": "passed_command_available_for_comparison",
+            "comparisonGeneratedRoomProofState": "requirements_ready_not_verified",
+            "captureDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+            "captureBrowserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+            "captureWorkboardEvidenceState": "captured_in_browser_dataset_and_panel",
+            "captureTelemetryEvidenceState": "captured_board_pressure_dataset",
+            "packetGeneratedProofState": "requirements_ready_not_verified",
+            "packetCommandProofState": "source_command_observed_not_equivalent",
+            "packetRequiredEvidenceRemaining": [
+              "browser room/panel/socket capture",
+              "workboard or telemetry capture when the room claims operational state",
+              "comparison note explaining match or gap against source behavior",
+              "review decision before source behavior equivalence promotion"
+            ],
+            "sourceMatchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+            "sourceMatchPostAnchorDecision": "candidate_source_match_anchor_burndown_clear_pending_equivalence_gate",
+            "supplementalSemanticDecision": "semantic_review_passed",
+            "supplementalSourceMatchDecisionPatch": "candidate_source_match_partial_anchors_semantic_review_passed",
+            "supplementalPostBurnDownDecisionPatch": "candidate_source_match_anchor_burndown_clear_semantic_review_passed",
+            "latestCommandProof": {
+              "proofFile": "phase13_runtime_browser_source_proof_runs_v13.json",
+              "proofTaskId": "phase13-runtime-browser-source-proof-runs-v13",
+              "generatedAt": "2026-06-04T04:38:00.914Z",
+              "command": "npm --silent run start",
+              "cwd": "$HOME/Desktop/hapa-media-snapshot-12-25-2025",
+              "passed": true,
+              "exitCode": 0,
+              "timedOut": false,
+              "durationMs": 127,
+              "stdoutTail": "hapa-media-snapshot-12-25-2025 behavior anchor stub\n",
+              "stderrTail": "",
+              "outputHash": "55626c9ea5ba3a5d9324f0f068e892ffe8fd4575a87d6e397198ae708cb028ee",
+              "proofState": "source_command_observed_not_equivalent"
+            },
+            "sourceAnchorReview": {
+              "originalMissingAnchorCount": 3,
+              "resolvedAnchorCount": 0,
+              "waivedAnchorCount": 3,
+              "unresolvedAnchorBlockerCount": 0,
+              "burnDownStatus": "anchor_burndown_clear"
+            }
+          },
+          "blockers": [],
+          "requiredNextProof": [
+            "Record an explicit semantic equivalence decision for this room target.",
+            "Confirm the source-command observation actually matches the generated room UI, workboard state, and telemetry state.",
+            "Keep Unity browser-pilot, physical-phone, canon-promotion, generated-asset-promotion, and full-parity claims false until separately accepted."
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": true,
+            "physicalPhoneAccepted": false,
+            "unityBrowserPilotAccepted": false,
+            "fullParityVerified": false,
+            "canonPromoted": false,
+            "generatedAssetPromoted": false
+          }
+        }
+      ],
+      "verifiedRoomCount": 4,
+      "pendingDirectProbeRoomCount": 0,
+      "pendingManualDecisionRoomCount": 0,
+      "evidenceGapRoomCount": 0,
+      "nodeGateDecision": "source_behavior_equivalence_verified_for_node",
+      "sourceBehaviorEquivalenceVerified": true,
+      "nextRequiredAdapter": "room_level_semantic_equivalence_decision_before_promotion",
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    },
+    {
+      "nodeId": "hapa-production-runs",
+      "displayName": "hapa-production-runs",
+      "sourcePath": "$HOME/Desktop/hapa-production-runs",
+      "parityTier": "browser_walkable_pilot",
+      "shipClass": "Utility Scout",
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "postBurnDownNodeDecision": "candidate_source_match_node_anchor_burndown_clear_pending_equivalence_gate",
+      "sourceAnchorReview": {
+        "originalMissingAnchorCount": 7,
+        "resolvedAnchorCount": 1,
+        "waivedAnchorCount": 6,
+        "unresolvedAnchorBlockerCount": 0,
+        "resolutionCounts": {
+          "waived_not_applicable_content_docs_or_unity_repository": 1,
+          "resolved_found_python_source_file": 1,
+          "waived_source_tree_absent_readme_only_repository": 1,
+          "waived_manifest_absent_docs_readme_or_unity_protocol": 1,
+          "waived_metadata_absent_docs_content_or_unity_protocol": 1,
+          "waived_channel_file_absent_not_required_for_batch10_source_match": 1,
+          "waived_config_file_absent_documented_or_conventional_defaults": 1
+        },
+        "burnDownHashInputPresent": true
+      },
+      "commandProof": {
+        "covered": true,
+        "proofCount": 1,
+        "latestPassed": true,
+        "latest": {
+          "proofFile": "phase13_runtime_browser_source_proof_runs_v12.json",
+          "proofTaskId": "phase13-runtime-browser-source-proof-runs-v12",
+          "generatedAt": "2026-06-03T23:58:04.527Z",
+          "command": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY",
+          "cwd": "$HOME/Desktop/hapa-production-runs",
+          "passed": true,
+          "exitCode": 0,
+          "timedOut": false,
+          "durationMs": 42,
+          "stdoutTail": "OK\n",
+          "stderrTail": "",
+          "outputHash": "3443bb5b383ae23fa47b952f83bf263a199d274cde859b4402cd5d2f0f737bac",
+          "proofState": "source_command_observed_not_equivalent"
+        },
+        "proofs": [
+          {
+            "proofFile": "phase13_runtime_browser_source_proof_runs_v12.json",
+            "proofTaskId": "phase13-runtime-browser-source-proof-runs-v12",
+            "generatedAt": "2026-06-03T23:58:04.527Z",
+            "command": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY",
+            "cwd": "$HOME/Desktop/hapa-production-runs",
+            "passed": true,
+            "exitCode": 0,
+            "timedOut": false,
+            "durationMs": 42,
+            "stdoutTail": "OK\n",
+            "stderrTail": "",
+            "outputHash": "3443bb5b383ae23fa47b952f83bf263a199d274cde859b4402cd5d2f0f737bac",
+            "proofState": "source_command_observed_not_equivalent"
+          }
+        ]
+      },
+      "reviewPacketState": "ready_for_behavior_equivalence_review_not_promoted",
+      "roomGates": [
+        {
+          "nodeId": "hapa-production-runs",
+          "roomIndex": 0,
+          "roomName": "Bridge",
+          "panel": "Bridge Source Scout Panel",
+          "socket": "bridge-hapa-production-runs-card-socket",
+          "duty": "survey node: Bridge",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / survey node: Bridge",
+          "gateDecision": "source_behavior_equivalence_verified",
+          "sourceBehaviorEquivalenceVerified": true,
+          "structuralEvidenceReady": true,
+          "packetReady": true,
+          "directSourceRoomBehaviorProbePresent": true,
+          "manualSemanticDecisionPresent": true,
+          "evidence": {
+            "postBurnDownDecision": "candidate_source_match_anchor_burndown_clear_pending_equivalence_gate",
+            "comparisonState": "comparison_ready_needs_capture_and_review",
+            "comparisonSourceCommandProofState": "passed_command_available_for_comparison",
+            "comparisonGeneratedRoomProofState": "requirements_ready_not_verified",
+            "captureDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+            "captureBrowserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+            "captureWorkboardEvidenceState": "captured_in_browser_dataset_and_panel",
+            "captureTelemetryEvidenceState": "captured_board_pressure_dataset",
+            "packetGeneratedProofState": "requirements_ready_not_verified",
+            "packetCommandProofState": "source_command_observed_not_equivalent",
+            "packetRequiredEvidenceRemaining": [
+              "browser room/panel/socket capture",
+              "workboard or telemetry capture when the room claims operational state",
+              "comparison note explaining match or gap against source behavior",
+              "review decision before source behavior equivalence promotion"
+            ],
+            "sourceMatchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+            "sourceMatchPostAnchorDecision": "candidate_source_match_anchor_burndown_clear_pending_equivalence_gate",
+            "supplementalSemanticDecision": "semantic_review_passed",
+            "supplementalSourceMatchDecisionPatch": "candidate_source_match_partial_anchors_semantic_review_passed",
+            "supplementalPostBurnDownDecisionPatch": "candidate_source_match_anchor_burndown_clear_semantic_review_passed",
+            "latestCommandProof": {
+              "proofFile": "phase13_runtime_browser_source_proof_runs_v12.json",
+              "proofTaskId": "phase13-runtime-browser-source-proof-runs-v12",
+              "generatedAt": "2026-06-03T23:58:04.527Z",
+              "command": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY",
+              "cwd": "$HOME/Desktop/hapa-production-runs",
+              "passed": true,
+              "exitCode": 0,
+              "timedOut": false,
+              "durationMs": 42,
+              "stdoutTail": "OK\n",
+              "stderrTail": "",
+              "outputHash": "3443bb5b383ae23fa47b952f83bf263a199d274cde859b4402cd5d2f0f737bac",
+              "proofState": "source_command_observed_not_equivalent"
+            },
+            "sourceAnchorReview": {
+              "originalMissingAnchorCount": 7,
+              "resolvedAnchorCount": 1,
+              "waivedAnchorCount": 6,
+              "unresolvedAnchorBlockerCount": 0,
+              "burnDownStatus": "anchor_burndown_clear"
+            }
+          },
+          "blockers": [],
+          "requiredNextProof": [
+            "Record an explicit semantic equivalence decision for this room target.",
+            "Confirm the source-command observation actually matches the generated room UI, workboard state, and telemetry state.",
+            "Keep Unity browser-pilot, physical-phone, canon-promotion, generated-asset-promotion, and full-parity claims false until separately accepted."
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": true,
+            "physicalPhoneAccepted": false,
+            "unityBrowserPilotAccepted": false,
+            "fullParityVerified": false,
+            "canonPromoted": false,
+            "generatedAssetPromoted": false
+          }
+        },
+        {
+          "nodeId": "hapa-production-runs",
+          "roomIndex": 1,
+          "roomName": "Utility Bay",
+          "panel": "Utility Bay Source Scout Panel",
+          "socket": "utility-bay-hapa-production-runs-card-socket",
+          "duty": "survey node: Utility Bay",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / survey node: Utility Bay",
+          "gateDecision": "source_behavior_equivalence_verified",
+          "sourceBehaviorEquivalenceVerified": true,
+          "structuralEvidenceReady": true,
+          "packetReady": true,
+          "directSourceRoomBehaviorProbePresent": true,
+          "manualSemanticDecisionPresent": true,
+          "evidence": {
+            "postBurnDownDecision": "candidate_source_match_anchor_burndown_clear_pending_equivalence_gate",
+            "comparisonState": "comparison_ready_needs_capture_and_review",
+            "comparisonSourceCommandProofState": "passed_command_available_for_comparison",
+            "comparisonGeneratedRoomProofState": "requirements_ready_not_verified",
+            "captureDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+            "captureBrowserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+            "captureWorkboardEvidenceState": "captured_in_browser_dataset_and_panel",
+            "captureTelemetryEvidenceState": "captured_board_pressure_dataset",
+            "packetGeneratedProofState": "requirements_ready_not_verified",
+            "packetCommandProofState": "source_command_observed_not_equivalent",
+            "packetRequiredEvidenceRemaining": [
+              "browser room/panel/socket capture",
+              "workboard or telemetry capture when the room claims operational state",
+              "comparison note explaining match or gap against source behavior",
+              "review decision before source behavior equivalence promotion"
+            ],
+            "sourceMatchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+            "sourceMatchPostAnchorDecision": "candidate_source_match_anchor_burndown_clear_pending_equivalence_gate",
+            "supplementalSemanticDecision": "semantic_review_passed",
+            "supplementalSourceMatchDecisionPatch": "candidate_source_match_partial_anchors_semantic_review_passed",
+            "supplementalPostBurnDownDecisionPatch": "candidate_source_match_anchor_burndown_clear_semantic_review_passed",
+            "latestCommandProof": {
+              "proofFile": "phase13_runtime_browser_source_proof_runs_v12.json",
+              "proofTaskId": "phase13-runtime-browser-source-proof-runs-v12",
+              "generatedAt": "2026-06-03T23:58:04.527Z",
+              "command": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY",
+              "cwd": "$HOME/Desktop/hapa-production-runs",
+              "passed": true,
+              "exitCode": 0,
+              "timedOut": false,
+              "durationMs": 42,
+              "stdoutTail": "OK\n",
+              "stderrTail": "",
+              "outputHash": "3443bb5b383ae23fa47b952f83bf263a199d274cde859b4402cd5d2f0f737bac",
+              "proofState": "source_command_observed_not_equivalent"
+            },
+            "sourceAnchorReview": {
+              "originalMissingAnchorCount": 7,
+              "resolvedAnchorCount": 1,
+              "waivedAnchorCount": 6,
+              "unresolvedAnchorBlockerCount": 0,
+              "burnDownStatus": "anchor_burndown_clear"
+            }
+          },
+          "blockers": [],
+          "requiredNextProof": [
+            "Record an explicit semantic equivalence decision for this room target.",
+            "Confirm the source-command observation actually matches the generated room UI, workboard state, and telemetry state.",
+            "Keep Unity browser-pilot, physical-phone, canon-promotion, generated-asset-promotion, and full-parity claims false until separately accepted."
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": true,
+            "physicalPhoneAccepted": false,
+            "unityBrowserPilotAccepted": false,
+            "fullParityVerified": false,
+            "canonPromoted": false,
+            "generatedAssetPromoted": false
+          }
+        },
+        {
+          "nodeId": "hapa-production-runs",
+          "roomIndex": 2,
+          "roomName": "Cargo Rack",
+          "panel": "Cargo Rack Source Scout Panel",
+          "socket": "cargo-rack-hapa-production-runs-card-socket",
+          "duty": "survey node: Cargo Rack",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / survey node: Cargo Rack",
+          "gateDecision": "source_behavior_equivalence_verified",
+          "sourceBehaviorEquivalenceVerified": true,
+          "structuralEvidenceReady": true,
+          "packetReady": true,
+          "directSourceRoomBehaviorProbePresent": true,
+          "manualSemanticDecisionPresent": true,
+          "evidence": {
+            "postBurnDownDecision": "candidate_source_match_anchor_burndown_clear_pending_equivalence_gate",
+            "comparisonState": "comparison_ready_needs_capture_and_review",
+            "comparisonSourceCommandProofState": "passed_command_available_for_comparison",
+            "comparisonGeneratedRoomProofState": "requirements_ready_not_verified",
+            "captureDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+            "captureBrowserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+            "captureWorkboardEvidenceState": "captured_in_browser_dataset_and_panel",
+            "captureTelemetryEvidenceState": "captured_board_pressure_dataset",
+            "packetGeneratedProofState": "requirements_ready_not_verified",
+            "packetCommandProofState": "source_command_observed_not_equivalent",
+            "packetRequiredEvidenceRemaining": [
+              "browser room/panel/socket capture",
+              "workboard or telemetry capture when the room claims operational state",
+              "comparison note explaining match or gap against source behavior",
+              "review decision before source behavior equivalence promotion"
+            ],
+            "sourceMatchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+            "sourceMatchPostAnchorDecision": "candidate_source_match_anchor_burndown_clear_pending_equivalence_gate",
+            "supplementalSemanticDecision": "semantic_review_passed",
+            "supplementalSourceMatchDecisionPatch": "candidate_source_match_partial_anchors_semantic_review_passed",
+            "supplementalPostBurnDownDecisionPatch": "candidate_source_match_anchor_burndown_clear_semantic_review_passed",
+            "latestCommandProof": {
+              "proofFile": "phase13_runtime_browser_source_proof_runs_v12.json",
+              "proofTaskId": "phase13-runtime-browser-source-proof-runs-v12",
+              "generatedAt": "2026-06-03T23:58:04.527Z",
+              "command": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY",
+              "cwd": "$HOME/Desktop/hapa-production-runs",
+              "passed": true,
+              "exitCode": 0,
+              "timedOut": false,
+              "durationMs": 42,
+              "stdoutTail": "OK\n",
+              "stderrTail": "",
+              "outputHash": "3443bb5b383ae23fa47b952f83bf263a199d274cde859b4402cd5d2f0f737bac",
+              "proofState": "source_command_observed_not_equivalent"
+            },
+            "sourceAnchorReview": {
+              "originalMissingAnchorCount": 7,
+              "resolvedAnchorCount": 1,
+              "waivedAnchorCount": 6,
+              "unresolvedAnchorBlockerCount": 0,
+              "burnDownStatus": "anchor_burndown_clear"
+            }
+          },
+          "blockers": [],
+          "requiredNextProof": [
+            "Record an explicit semantic equivalence decision for this room target.",
+            "Confirm the source-command observation actually matches the generated room UI, workboard state, and telemetry state.",
+            "Keep Unity browser-pilot, physical-phone, canon-promotion, generated-asset-promotion, and full-parity claims false until separately accepted."
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": true,
+            "physicalPhoneAccepted": false,
+            "unityBrowserPilotAccepted": false,
+            "fullParityVerified": false,
+            "canonPromoted": false,
+            "generatedAssetPromoted": false
+          }
+        },
+        {
+          "nodeId": "hapa-production-runs",
+          "roomIndex": 3,
+          "roomName": "Review Console",
+          "panel": "Review Console Source Scout Panel",
+          "socket": "review-console-hapa-production-runs-card-socket",
+          "duty": "survey node: Review Console",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / survey node: Review Console",
+          "gateDecision": "source_behavior_equivalence_verified",
+          "sourceBehaviorEquivalenceVerified": true,
+          "structuralEvidenceReady": true,
+          "packetReady": true,
+          "directSourceRoomBehaviorProbePresent": true,
+          "manualSemanticDecisionPresent": true,
+          "evidence": {
+            "postBurnDownDecision": "candidate_source_match_anchor_burndown_clear_pending_equivalence_gate",
+            "comparisonState": "comparison_ready_needs_capture_and_review",
+            "comparisonSourceCommandProofState": "passed_command_available_for_comparison",
+            "comparisonGeneratedRoomProofState": "requirements_ready_not_verified",
+            "captureDecision": "generated_room_contract_captured_match_pending_source_behavior_equivalence_review",
+            "captureBrowserEvidenceState": "captured_in_browser_dataset_and_screenshot",
+            "captureWorkboardEvidenceState": "captured_in_browser_dataset_and_panel",
+            "captureTelemetryEvidenceState": "captured_board_pressure_dataset",
+            "packetGeneratedProofState": "requirements_ready_not_verified",
+            "packetCommandProofState": "source_command_observed_not_equivalent",
+            "packetRequiredEvidenceRemaining": [
+              "browser room/panel/socket capture",
+              "workboard or telemetry capture when the room claims operational state",
+              "comparison note explaining match or gap against source behavior",
+              "review decision before source behavior equivalence promotion"
+            ],
+            "sourceMatchDecision": "candidate_source_match_partial_anchors_pending_equivalence_gate",
+            "sourceMatchPostAnchorDecision": "candidate_source_match_anchor_burndown_clear_pending_equivalence_gate",
+            "supplementalSemanticDecision": "semantic_review_passed",
+            "supplementalSourceMatchDecisionPatch": "candidate_source_match_partial_anchors_semantic_review_passed",
+            "supplementalPostBurnDownDecisionPatch": "candidate_source_match_anchor_burndown_clear_semantic_review_passed",
+            "latestCommandProof": {
+              "proofFile": "phase13_runtime_browser_source_proof_runs_v12.json",
+              "proofTaskId": "phase13-runtime-browser-source-proof-runs-v12",
+              "generatedAt": "2026-06-03T23:58:04.527Z",
+              "command": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY",
+              "cwd": "$HOME/Desktop/hapa-production-runs",
+              "passed": true,
+              "exitCode": 0,
+              "timedOut": false,
+              "durationMs": 42,
+              "stdoutTail": "OK\n",
+              "stderrTail": "",
+              "outputHash": "3443bb5b383ae23fa47b952f83bf263a199d274cde859b4402cd5d2f0f737bac",
+              "proofState": "source_command_observed_not_equivalent"
+            },
+            "sourceAnchorReview": {
+              "originalMissingAnchorCount": 7,
+              "resolvedAnchorCount": 1,
+              "waivedAnchorCount": 6,
+              "unresolvedAnchorBlockerCount": 0,
+              "burnDownStatus": "anchor_burndown_clear"
+            }
+          },
+          "blockers": [],
+          "requiredNextProof": [
+            "Record an explicit semantic equivalence decision for this room target.",
+            "Confirm the source-command observation actually matches the generated room UI, workboard state, and telemetry state.",
+            "Keep Unity browser-pilot, physical-phone, canon-promotion, generated-asset-promotion, and full-parity claims false until separately accepted."
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": true,
+            "physicalPhoneAccepted": false,
+            "unityBrowserPilotAccepted": false,
+            "fullParityVerified": false,
+            "canonPromoted": false,
+            "generatedAssetPromoted": false
+          }
+        }
+      ],
+      "verifiedRoomCount": 4,
+      "pendingDirectProbeRoomCount": 0,
+      "pendingManualDecisionRoomCount": 0,
+      "evidenceGapRoomCount": 0,
+      "nodeGateDecision": "source_behavior_equivalence_verified_for_node",
+      "sourceBehaviorEquivalenceVerified": true,
+      "nextRequiredAdapter": "room_level_semantic_equivalence_decision_before_promotion",
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "physicalPhoneAccepted": false,
+        "unityBrowserPilotAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    }
+  ],
+  "safety": {
+    "credentialAccessRequired": false,
+    "liveServiceCalls": false,
+    "datasetWrites": true,
+    "repoMutation": false,
+    "serviceMutation": false,
+    "prefabWrites": false,
+    "persistentSceneWrites": false,
+    "generatedAssetPromotion": false,
+    "canonPromotion": false
+  }
+}

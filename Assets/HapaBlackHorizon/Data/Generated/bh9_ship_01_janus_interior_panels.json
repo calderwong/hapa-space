@@ -1,0 +1,70 @@
+{
+  "id": "bh9-ship-01-janus-interior-panels",
+  "title": "Design Janus Gate interior bridge panels",
+  "generatedAtUtc": "2026-06-24T02:14:30Z",
+  "status": "accepted",
+  "nodeId": "hapa-spaceship-desktop-hijack",
+  "displayName": "Janus Gate",
+  "build": {
+    "app": "$HOME/Documents/Codex/2026-06-23/can-3/outputs/HapaBlackHorizon.app",
+    "buildLog": "$HOME/Documents/Codex/2026-06-23/can-3/work/unity-bh9-standalone-build-27.log",
+    "playerLog": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_player_janus_interior_build27.log",
+    "result": "Succeeded",
+    "errors": 0,
+    "warnings": 3
+  },
+  "runtimeProof": {
+    "manifest": "Assets/HapaBlackHorizon/Data/Generated/bh9_lovable_demo_manifest.json",
+    "nodeCount": 9,
+    "janusInteriorRooms": 4,
+    "janusInteriorKitPrefabs": 10,
+    "phoneBridgeEnterCommandId": "bh9_janus_final_enter_build27_1782267235941",
+    "phoneBridgeSwapPrefix": "bh9_janus_swap_build27_1782267179354",
+    "phoneBridgeBroadcastCount": 1,
+    "unityClients": 1,
+    "interiorScreenshot": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_janus_interior_build27_final.png",
+    "exitScreenshot": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_janus_swap_build27_exit.png"
+  },
+  "panelWall": [
+    {
+      "id": "phone-bridge-health",
+      "title": "PHONE BRIDGE",
+      "lines": ["LINKED", "1 UNITY CLIENT", "WS ACK + FILE GUARD", "SAFE VISUAL PATH"]
+    },
+    {
+      "id": "route-map",
+      "title": "ROUTE MAP",
+      "lines": ["JANUS -> OVERWATCH", "NEXT QUEST RELAY", "PREV LUMINA", "RESET ROUTE READY"]
+    },
+    {
+      "id": "selected-node",
+      "title": "SELECTED NODE",
+      "lines": ["JANUS GATE", "GAME SPATIAL INTERFACE", "4 ROOMS / 4 PANELS", "INTERIOR ACTIVE"]
+    },
+    {
+      "id": "command-log",
+      "title": "COMMAND LOG",
+      "lines": ["FOCUS OK", "ENTER INTERIOR OK", "DUPLICATE POLL IGNORED", "NO MUTATION AUTHORITY"]
+    }
+  ],
+  "changes": [
+    "Replaced Janus generic single-row panel layout with a dedicated 2x2 bridge panel wall.",
+    "Added route map, phone bridge health, command log, and selected-node panel content.",
+    "Increased Janus panel typography for the built-app interior view.",
+    "Tuned Janus interior camera position and field of view for panel readability.",
+    "Removed the first-room Janus decorative kit prop and moved procedural columns outward so panels are not blocked.",
+    "Changed ExitInterior to refocus the ship after swapping back to exterior, preventing unrelated world labels from dominating the return view."
+  ],
+  "acceptance": {
+    "clearBridgeFocalPoint": true,
+    "noTextOverlapOnCorePanelContent": true,
+    "navigationMapPanelVisible": true,
+    "phoneBridgeStatePanelVisible": true,
+    "commandLogPanelVisible": true,
+    "selectedNodePanelVisible": true,
+    "enterInteriorAccepted": true,
+    "exitInteriorAccepted": true,
+    "duplicateBridgeEventsIgnored": true,
+    "knownResidual": "A right-side interior structural piece remains visible near the route/command panel edge, but the core panel titles and text lanes remain readable."
+  }
+}

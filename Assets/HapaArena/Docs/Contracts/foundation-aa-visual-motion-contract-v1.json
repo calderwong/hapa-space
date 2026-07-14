@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "hapa.arena.visual-motion-contract.v1",
+  "id": "stem-fleet-arena.foundation-aa.v1",
+  "status": "frozen_foundation_contract",
+  "designStandard": "hapa-neoblade-v1.3",
+  "authority": {
+    "simulationOwnsTruth": true,
+    "presentationMayMutateAuthority": false,
+    "skipMustLandOnStableAuthoritativeState": true
+  },
+  "layers": ["BACKGROUND", "TERRAIN", "OBJECTIVES", "ACTORS", "STATE", "INTENT", "CONSEQUENCE", "OPERATOR_UI"],
+  "criticalRedundancyChannels": 3,
+  "maximumDensity": {
+    "avatars": 10,
+    "ships": 20,
+    "fronts": 3,
+    "paths": 10,
+    "targetAreas": 10,
+    "openInspectors": 1,
+    "highSalienceEffectsPerFront": 2,
+    "mediumSalienceEffectsPerFront": 4,
+    "impactAggregationWindowMs": 180
+  },
+  "protectedCenterWidthRatio": 0.45,
+  "minimumControlHeightPx": 38,
+  "camera": {
+    "minimumCutIntervalSeconds": 1.2,
+    "requiredRigs": ["TACTICAL_OVERVIEW", "FRONT_FOCUS", "ACTOR_INSPECT", "REVEAL", "MUSTER", "DEBRIEF"],
+    "userOverrideImmediate": true,
+    "reducedMotionDisallows": ["shake", "roll", "orbit", "forced_zoom"]
+  },
+  "motionMs": {
+    "hover": 180,
+    "select": 240,
+    "commit": 280,
+    "launch": 550,
+    "disable": 450,
+    "recall": 550,
+    "sceneMinimum": 400,
+    "sceneMaximum": 700
+  },
+  "assetTiers": ["PLAYABLE", "EXPRESSIVE", "LOVABLE", "BLOCKED"],
+  "accessibility": {
+    "colorOnlyCriticalStateAllowed": false,
+    "reducedMotionComplete": true,
+    "reducedEffectsPreserveTacticalTruth": true,
+    "maximumFlashesPerSecond": 3,
+    "captionsRequired": true,
+    "keyboardAndControllerRequired": true
+  },
+  "requiredEvidence": [
+    "before_after_1600x900",
+    "maximum_density_capture",
+    "reduced_motion_or_effects_capture_when_relevant",
+    "automated_deterministic_binding_validation",
+    "performance_delta_or_explicit_deferral",
+    "canonical_source_ids",
+    "known_limitations_and_not_observed_claims"
+  ],
+  "forbidden": [
+    "color_only_critical_state",
+    "gameplay_logic_in_presentation",
+    "random_replay_interpretation",
+    "blank_or_silently_substituted_identity",
+    "unbounded_effects_or_motion",
+    "hidden_selection_consequence",
+    "unauthorized_manifestation_death_claim",
+    "rarity_as_raw_power"
+  ]
+}

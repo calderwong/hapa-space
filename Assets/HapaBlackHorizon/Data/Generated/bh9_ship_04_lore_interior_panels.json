@@ -1,0 +1,64 @@
+{
+  "id": "bh9_ship_04_lore_interior_panels",
+  "taskId": "bh9-ship-04-lore-interior-panels",
+  "nodeId": "hapa-lore-node",
+  "displayName": "Lore Archive",
+  "interiorRole": "Reading Room / Provenance Wall / Timeline Alcove / Canon Vault",
+  "acceptedBuild": {
+    "buildNumber": 43,
+    "generatedAtUtc": "2026-06-24T03:22:19.1862470Z",
+    "result": "Succeeded",
+    "errors": 0,
+    "warnings": 3,
+    "buildPath": "$HOME/Documents/Codex/2026-06-23/can-3/outputs/HapaBlackHorizon.app"
+  },
+  "roomAcceptance": {
+    "runtimeLog": "Using kit interior for hapa-lore-node with 4 rooms and 11 kit prefabs.",
+    "roomsRepresented": [
+      "Reading Room",
+      "Provenance Wall",
+      "Timeline Alcove",
+      "Canon Vault"
+    ],
+    "panelMotifs": [
+      "Timeline",
+      "Inference",
+      "source/citation review",
+      "provenance-first display",
+      "canon-vs-inference language"
+    ],
+    "assetPromotions": [
+      "P_Interior_Roof_Light_01",
+      "P_Panel_Full_01",
+      "P_Cockpit_Tech_02_Panels_01",
+      "P_Computer_Server_01",
+      "P_Tube_Glass_01",
+      "P_Holo_Table_03",
+      "P_Panel_Rectangular_Screen_03",
+      "P_Panel_Button_Code_01"
+    ],
+    "materialPass": "Interior shell and utility pieces clone/sample kit materials instead of relying on flat fallback colors, with dimmed opaque tinting for readability.",
+    "cameraProof": "Built-app screenshot shows textured kit wall/ceiling detail, archive shelves, provenance core, readable Lore panels, and desktop/phone-ready UI state."
+  },
+  "phoneBridgeProof": {
+    "bridgeUrl": "http://127.0.0.1:5192/",
+    "commandsAccepted": [
+      "select-ship",
+      "FocusSelectedShip",
+      "EnterInterior",
+      "focus-panel"
+    ],
+    "unityClients": 1,
+    "authority": "safe_visual_command",
+    "mutationScope": "Visual-only phone bridge commands; no repo, service, prefab, scene, or asset mutation authority."
+  },
+  "evidence": {
+    "screenshot": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_lore_interior_assets_build43_window.png",
+    "roomViewScreenshot": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_lore_interior_assets_build43_roomview_window.png",
+    "commandProof": "$HOME/Documents/Codex/2026-06-23/can-3/work/bh9_lore_interior_assets_build43_command_results.json",
+    "playerLog": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_player_lore_interior_assets_build43.log",
+    "buildLog": "$HOME/Documents/Codex/2026-06-23/can-3/work/unity-bh9-standalone-build-43.log",
+    "buildReport": "/tmp/hapa_black_horizon_standalone_build_report.json"
+  },
+  "residualRisk": "Current interior camera is panel-forward and intentionally tight. It proves room asset loading and panel readability, but a later cinematic capture mode should widen the first interior shot."
+}

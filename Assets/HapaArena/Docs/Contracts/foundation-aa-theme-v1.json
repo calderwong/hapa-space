@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "hapa.arena.theme.v1",
+  "id": "stem-fleet-arena.foundation-aa-theme.v1",
+  "visualContract": "stem-fleet-arena.foundation-aa.v1",
+  "source": "hapa-neoblade-v1.3",
+  "surfaces": {
+    "void": "#02040a",
+    "panel": "rgba(10,18,33,0.94)",
+    "raised": "#09111f",
+    "textPrimary": "#f8f3e7",
+    "textSecondary": "#aeb9ca"
+  },
+  "teams": {
+    "standard": {"A": "#05d1ff", "B": "#ff296e", "shapeA": "left-chevron-continuous", "shapeB": "right-chevron-dashed"},
+    "highContrast": {"A": "#1abfff", "B": "#ffd11a"},
+    "colorVisionSafe": {"A": "#1a85ff", "B": "#ff9e14"}
+  },
+  "fronts": {
+    "forge": {"color": "#ff571f", "shape": "angular-vent"},
+    "artifact": {"color": "#ba61ff", "shape": "radial-concentric"},
+    "archive": {"color": "#0fd6f0", "shape": "layered-stack"}
+  },
+  "resources": {
+    "compute": {"color": "#4facfe", "icon": "processor", "failureGlyph": "C!"},
+    "storage": {"color": "#9d74ff", "icon": "archive", "failureGlyph": "S!"},
+    "energy": {"color": "#f6c96d", "icon": "bolt", "failureGlyph": "E!"},
+    "bandwidth": {"color": "#00f3ff", "icon": "relay", "failureGlyph": "B!"}
+  },
+  "states": {
+    "preview": {"line": "dotted", "glyph": "..."},
+    "publicIntent": {"line": "segmented", "glyph": "///"},
+    "locked": {"line": "solid", "glyph": "LOCK"},
+    "confirmed": {"line": "solid", "glyph": "CHECK"},
+    "warning": {"line": "double", "glyph": "!"},
+    "danger": {"line": "pulsed-boundary", "glyph": "!!"},
+    "disabled": {"line": "broken", "glyph": "X"}
+  },
+  "typography": {
+    "display": "Inter/system UI",
+    "operator": "SFMono/Menlo/monospace uppercase",
+    "operatorTrackingEm": 0.12,
+    "numeric": "tabular"
+  },
+  "spacingPx": [4, 8, 12, 16, 24, 32, 48],
+  "minimumControlHeightPx": 38,
+  "modes": ["standard", "highContrast", "colorVisionSafe", "grayscaleProof"]
+}

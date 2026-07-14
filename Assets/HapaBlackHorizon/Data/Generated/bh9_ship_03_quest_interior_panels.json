@@ -1,0 +1,90 @@
+{
+  "id": "bh9-ship-03-quest-interior-panels",
+  "project": "hapa-black-horizon-mvp",
+  "nodeId": "hapa-open-tasks-node",
+  "ship": {
+    "ordinal": 3,
+    "displayName": "Quest Relay",
+    "role": "Open Tasks tender and task logistics bay",
+    "exteriorKit": "P_Spaceship_Constellation_Mark_1_FlyMode",
+    "interiorRooms": 4,
+    "kitInteriorPrefabCount": 10
+  },
+  "implementedPanels": [
+    {
+      "id": "ready-tasks",
+      "title": "READY TASKS",
+      "metric": "44 BACKLOG",
+      "status": "1 ACTIVE / 20 DONE",
+      "detail": "NEXT UP QUEUE",
+      "action": "PHONE FOCUS OK"
+    },
+    {
+      "id": "blocked-tasks",
+      "title": "BLOCKER RACK",
+      "metric": "NO HARD BLOCK",
+      "status": "WATCH LIST CLEAR",
+      "detail": "REVIEW BEFORE DONE",
+      "action": "AMBER CAPSULES"
+    },
+    {
+      "id": "handoff",
+      "title": "HANDOFF",
+      "metric": "QUEST -> LORE",
+      "status": "NEXT SHIP ROUTE",
+      "detail": "RELAY AIRLOCK",
+      "action": "PHONE READY"
+    },
+    {
+      "id": "quest-summary",
+      "title": "TASK LOGISTICS",
+      "metric": "CACHED SNAPSHOT",
+      "status": "READY / BLOCKED",
+      "detail": "DRAIN BOARD WAVE",
+      "action": "PANEL SWAP OK"
+    }
+  ],
+  "runtimeChanges": [
+    "Added a Quest-specific panel card renderer with wider backplates, larger headings, and shorter text lines.",
+    "Moved first-room showcase utility columns to wall edges for Janus, Overwatch, and Quest interiors.",
+    "Skipped the generic first-room control prop for showcase interiors so it does not occlude custom panels.",
+    "Adjusted Quest interior FOV to 50 degrees for better panel readability in the built player."
+  ],
+  "bridgeProof": {
+    "build": 37,
+    "commands": [
+      "select-ship",
+      "enter-interior",
+      "focus-panel"
+    ],
+    "targetId": "hapa-open-tasks-node",
+    "acceptedCount": 3,
+    "commandCount": 3,
+    "proofPath": "$HOME/Documents/Codex/2026-06-23/can-3/work/bh9_quest_interior_build37_command_results.json"
+  },
+  "buildProof": {
+    "build": 37,
+    "reportPath": "/tmp/hapa_black_horizon_standalone_build_report.json",
+    "buildLog": "$HOME/Documents/Codex/2026-06-23/can-3/work/unity-bh9-standalone-build-37.log",
+    "playerLog": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_player_quest_interior_build37.log",
+    "screenshot": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_quest_interior_build37_window.png",
+    "result": "Succeeded",
+    "errors": 0,
+    "warnings": 3
+  },
+  "visualReview": {
+    "status": "accepted_for_card",
+    "notes": [
+      "Quest interior now presents four readable task-bay panels from the default interior camera.",
+      "The built app shows phone-linked desktop fallback controls and a clear interior/exterior swap state.",
+      "Remaining product polish belongs in later global interior-art pass: richer lighting/material treatment and less utilitarian placeholder geometry."
+    ]
+  },
+  "boardSnapshot": {
+    "backlog": 44,
+    "inProgress": 1,
+    "done": 20,
+    "total": 65
+  },
+  "generatedAtUtc": "2026-06-24T02:59:30Z"
+}

@@ -1,0 +1,64 @@
+{
+  "cardId": "bh9-ship-02-overwatch-exterior-location",
+  "title": "Build Overwatch Command Ark exterior",
+  "status": "accepted",
+  "build": {
+    "buildNumber": 31,
+    "result": "Succeeded",
+    "errors": 0,
+    "warnings": 3,
+    "appPath": "$HOME/Documents/Codex/2026-06-23/can-3/outputs/HapaBlackHorizon.app",
+    "buildLog": "$HOME/Documents/Codex/2026-06-23/can-3/work/unity-bh9-standalone-build-31.log",
+    "playerLog": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_player_overwatch_exterior_build31.log"
+  },
+  "node": {
+    "id": "hapa-overwatch-kanban",
+    "displayName": "Overwatch Ark",
+    "role": "Kanban command ark and board telemetry proof",
+    "shipClass": "Command Carrier",
+    "nodeType": "Task Coordination"
+  },
+  "exterior": {
+    "baseAsset": "P_Spaceship_Aquila_Mark_1",
+    "promotedAccents": [
+      "BH9_Overwatch_Radar_Crown",
+      "BH9_Overwatch_Holo_Board_Projector",
+      "BH9_Overwatch_CommandArkBeacon"
+    ],
+    "boardMotif": {
+      "title": "OVERWATCH ARK",
+      "subtitle": "BH9 BOARD",
+      "laneCounts": {
+        "backlog": 47,
+        "ready": 1,
+        "active": 1,
+        "done": 16
+      },
+      "activeMarker": "ACTIVE CARD 1"
+    },
+    "focusCamera": "Overwatch-specific focus distance and height tuned in ShipFocusCamera so the exterior board beacon is readable from selected view."
+  },
+  "bridgeProof": {
+    "url": "http://127.0.0.1:5192/",
+    "proof": "$HOME/Documents/Codex/2026-06-23/can-3/work/bh9_overwatch_exterior_build31_command_results.json",
+    "acceptedCommands": 2,
+    "totalCommands": 2,
+    "commands": [
+      "select-ship",
+      "FocusSelectedShip"
+    ],
+    "unityClients": 1
+  },
+  "screenshots": {
+    "baseline": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_overwatch_exterior_baseline_build28.png",
+    "final": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_overwatch_exterior_build31_window.png"
+  },
+  "acceptance": [
+    "Exterior now implies command/coordination through a radar crown, holo projector, and large procedural Kanban board beacon.",
+    "Board telemetry motif is visible from exterior view with lane counts and an active-card marker rather than tiny side-HUD-only text.",
+    "Ship selection highlights Overwatch ownership in the desktop HUD and through the selected board beacon while phone bridge commands remain linked."
+  ],
+  "residual": [
+    "The exterior board is proof-grade and readable, but a later full art pass could replace the procedural board with a richer shader or mesh asset."
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "schemaVersion": "0.1.0",
+  "cutlineId": "bh9-asset-promotion-cutline-20260623",
+  "generatedAt": "2026-06-23T23:59:00Z",
+  "status": "runtime-promoted-with-fallbacks",
+  "truthRule": "Only existing local Unity assets are promoted. Missing or heavy assets must fall back to procedural shell geometry and remain marked as unverified until a built-app visual proof exists.",
+  "runtimeBindings": {
+    "library": "Assets/HapaBlackHorizon/Scripts/Runtime/HapaShipKitRuntimeLibrary.cs",
+    "scaffold": "Assets/HapaBlackHorizon/Scripts/Runtime/HapaShipKitScaffold.cs",
+    "binder": "Assets/HapaBlackHorizon/Scripts/Editor/HapaShipKitRuntimeBinder.cs",
+    "manifest": "Assets/HapaBlackHorizon/Data/Generated/bh9_lovable_demo_manifest.json"
+  },
+  "locations": [
+    {
+      "id": "janus-gate",
+      "nodeId": "hapa-spaceship-desktop-hijack",
+      "primaryExterior": "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.08-Spaceship Infinity_R1/Spaceship/P_Spaceship_Infinity_Mark_1_FlyMode.prefab",
+      "exteriorAccents": [
+        "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Machines & Computers/P_Stargate_04.prefab",
+        "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.09-Spaceship Infinity_R2/Fx/P_Holo_Window_01.prefab"
+      ],
+      "interiorFamily": "command-center",
+      "panelProps": ["P_Panel_Screen_01", "P_Panel_Screen_02", "P_Panel_Screen_Angle_01"],
+      "rollback": "Falls back to procedural Command Carrier geometry and playable room shell."
+    },
+    {
+      "id": "overwatch-ark",
+      "nodeId": "hapa-overwatch-kanban",
+      "primaryExterior": "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.16-Spaceship Aquila/Spaceship/P_Spaceship_Aquila_Mark_1.prefab",
+      "exteriorAccents": [
+        "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Machines & Computers/P_Big_Radar_01.prefab",
+        "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.09-Spaceship Infinity_R2/Fx/P_Holo_Screen_01.prefab"
+      ],
+      "interiorFamily": "command-center",
+      "panelProps": ["P_Console_Group_01", "P_Panel_Screen_01"],
+      "rollback": "Falls back to procedural command carrier and generated board labels."
+    },
+    {
+      "id": "quest-relay",
+      "nodeId": "hapa-open-tasks-node",
+      "primaryExterior": "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.11-Spaceship Constellation_R1/P_Spaceship_Constellation_Mark_1_FlyMode.prefab",
+      "exteriorAccents": [
+        "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.06-Station Ptolemy/Props/P_Space_Base_Module_01_B.prefab",
+        "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.06-Station Ptolemy/Props/P_Space_Base_Module_01_C.prefab"
+      ],
+      "interiorFamily": "task-bay",
+      "panelProps": ["P_Console_Group_01", "P_Panel_Screen_Angle_01"],
+      "rollback": "Falls back to procedural Coordinator Relay hull and task bay shell."
+    },
+    {
+      "id": "lore-archive",
+      "nodeId": "hapa-lore-node",
+      "primaryExterior": "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.06-Station Ptolemy/Spaceship/P_Station UNC Ptolemy.prefab",
+      "exteriorAccents": [
+        "Assets/HapaBlackHorizon/Prefabs/KitLibrary/hull/BH_KitModule_station_core_ptolemy.prefab",
+        "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.09-Spaceship Infinity_R2/Fx/P_Holo_Target_04.prefab"
+      ],
+      "interiorFamily": "station-room",
+      "panelProps": ["P_Panel_Screen_01", "P_Panel_Screen_02"],
+      "rollback": "Falls back to procedural Archive Ark geometry and provenance labels."
+    },
+    {
+      "id": "avatar-foundry",
+      "nodeId": "hapa-avatar-node",
+      "primaryExterior": "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.13-Spaceships Kit 1.0/Spaceship/P_Spaceship_Isabella_Mark_1.prefab",
+      "exteriorAccents": [
+        "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.10-Spaceship Infinity_R3/Props/P_Cryo_Pod_01.prefab"
+      ],
+      "interiorFamily": "avatar-bay",
+      "panelProps": ["P_Cryo_Pod_01", "P_Panel_Screen_Angle_01"],
+      "rollback": "Falls back to procedural forge cruiser and silhouette panels."
+    },
+    {
+      "id": "aholo-observatory",
+      "nodeId": "hapa-aholo-viewer",
+      "primaryExterior": "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.07-Spaceship Walkyrie/Spaceship/P_Spaceship_Walkyrie_Mark_1.prefab",
+      "exteriorAccents": [
+        "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.09-Spaceship Infinity_R2/Fx/P_Holo_Ring_01.prefab",
+        "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.09-Spaceship Infinity_R2/Fx/P_Holo_Screen_01.prefab"
+      ],
+      "interiorFamily": "hologram-room",
+      "panelProps": ["P_Holo_Table_01", "P_Holo_Ring_01"],
+      "rollback": "Falls back to procedural sensor picket and holo labels."
+    },
+    {
+      "id": "media-beacon",
+      "nodeId": "hapa-media-node",
+      "primaryExterior": "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.13-Spaceships Kit 1.0/Spaceship/P_Spaceship_Lullaby_Mark_1.prefab",
+      "exteriorAccents": [
+        "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.09-Spaceship Infinity_R2/Props/P_Articulated_TV_Screen_01.prefab",
+        "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.09-Spaceship Infinity_R2/Props/P_Articulated_TV_Screen_02.prefab"
+      ],
+      "interiorFamily": "studio-control-room",
+      "panelProps": ["P_Articulated_TV_Screen_01", "P_Panel_Screen_02"],
+      "rollback": "Falls back to procedural media foundry and offline media panels."
+    },
+    {
+      "id": "mlx-engine",
+      "nodeId": "hapa-mlx-station",
+      "primaryExterior": "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.13-Spaceships Kit 1.0/Spaceship/P_Spaceship_Isabella_Mark_1.prefab",
+      "exteriorAccents": [
+        "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.10-Spaceship Infinity_R3/Props/P_Reactor_ColdFusion_01.prefab"
+      ],
+      "interiorFamily": "engine-lab",
+      "panelProps": ["P_Reactor_ColdFusion_01", "P_Panel_Screen_Angle_01"],
+      "rollback": "Falls back to procedural forge cruiser and offline compute labels."
+    },
+    {
+      "id": "luminastem-station",
+      "nodeId": "hapa-luminastem-station",
+      "primaryExterior": "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.06-Station Ptolemy/Spaceship/P_Station UNC Ptolemy.prefab",
+      "exteriorAccents": [
+        "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.06-Station Ptolemy/Props/P_Space_Base_Module_01.prefab",
+        "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.06-Station Ptolemy/Props/P_Space_Base_Module_01_B.prefab",
+        "Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.06-Station Ptolemy/Props/P_Space_Base_Module_01_C.prefab"
+      ],
+      "interiorFamily": "station-promenade",
+      "panelProps": ["P_Room_Space_Station_01", "P_Panel_Screen_02"],
+      "rollback": "Falls back to procedural station hub and hub-map panels."
+    }
+  ],
+  "acceptance": [
+    "Every BH9 location has a primary exterior asset path and a rollback path.",
+    "Runtime prefab library includes the promoted assets so built app resolution does not depend on AssetDatabase.",
+    "HapaShipKitScaffold maps BH9 nodes to the promoted assets and semantic interior panel props.",
+    "Unity batchmode import/compile and runtime binder verification must pass before this card is done."
+  ]
+}

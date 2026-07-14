@@ -130,11 +130,14 @@ namespace HapaBlackHorizon.Tests.EditMode
                 Assert.That(pilot.FindSystem("unity_runtime")?.status, Is.EqualTo("acceptance_pending"));
                 Assert.That(pilot.blockingGaps[0], Does.Contain("Unity runtime parity"));
 
-                var prototype = parity.FindNode("hapa-space");
-                Assert.That(prototype, Is.Not.Null);
-                Assert.That(prototype.currentParityTier, Is.EqualTo("functional_prototype_spec"));
-                Assert.That(prototype.FindSystem("unity_runtime")?.status, Is.EqualTo("unity_pending"));
-                Assert.That(prototype.blockingGaps[0], Does.Contain("runtime ship"));
+                var hapaSpacePilot = parity.FindNode("hapa-space");
+                Assert.That(hapaSpacePilot, Is.Not.Null);
+                Assert.That(hapaSpacePilot.currentParityTier, Is.EqualTo("browser_walkable_pilot"));
+                Assert.That(hapaSpacePilot.runtimeBacked, Is.True);
+                Assert.That(hapaSpacePilot.buildableCard, Is.True);
+                Assert.That(hapaSpacePilot.walkableInterior, Is.True);
+                Assert.That(hapaSpacePilot.FindSystem("unity_runtime")?.status, Is.EqualTo("acceptance_pending"));
+                Assert.That(hapaSpacePilot.blockingGaps[0], Does.Contain("Unity runtime parity"));
             }
             finally
             {

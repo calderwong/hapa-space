@@ -1,0 +1,66 @@
+{
+  "taskId": "bh9-ship-05-avatar-exterior-location",
+  "title": "Build Avatar Foundry exterior",
+  "acceptedAtUtc": "2026-06-24T03:56:00Z",
+  "node": "hapa-avatar-node",
+  "location": "Avatar Foundry",
+  "build": {
+    "number": 47,
+    "unity": "6000.4.9f1",
+    "result": "Succeeded",
+    "errors": 0,
+    "warnings": 3,
+    "buildPath": "$HOME/Documents/Codex/2026-06-23/can-3/outputs/HapaBlackHorizon.app",
+    "reportPath": "/tmp/hapa_black_horizon_standalone_build_report.json",
+    "logPath": "$HOME/Documents/Codex/2026-06-23/can-3/work/unity-bh9-standalone-build-47.log"
+  },
+  "assetInventory": {
+    "inspectedCandidateFamilies": [
+      "Falabella ship hull",
+      "Isabella ship hull",
+      "crane base/top/full rig pieces",
+      "cryo pod 01/02/03 and cryo base",
+      "health pod",
+      "tube glass and tube pods",
+      "holo circle, ring, target, window, and screen props",
+      "reactor parts",
+      "avatar/identity/crew manifest fields"
+    ],
+    "promotedExteriorAssets": [
+      "P_Spaceship_Falabella_FlyMode.prefab",
+      "P_Crane_Full_01.prefab",
+      "P_Crane_Base_01.prefab",
+      "P_Crane_Top_01.prefab",
+      "P_Cryo_Pod_01.prefab",
+      "P_Cryo_Pod_02.prefab",
+      "P_Cryo_Pod_03.prefab",
+      "P_Health_Pod_01.prefab",
+      "P_Holo_Circle_01.prefab",
+      "P_Holo_Window_01.prefab"
+    ],
+    "runtimePrefabsBound": 91
+  },
+  "implementation": {
+    "exteriorHull": "P_Spaceship_Falabella_FlyMode",
+    "visualTreatment": "Rose/cyan/violet Avatar Foundry rig with identity silhouette window, portrait ring, crane bay, pod docks, crew role chips, and foundry status panel.",
+    "formationTreatment": "Avatar target size increased to 8.1 and renderer budget raised to 108 so it reads as a showpiece without sharing MLX's Isabella silhouette.",
+    "runtimeLogLine": "Using kit exterior 'P_Spaceship_Falabella_FlyMode' for hapa-avatar-node; promoted accents: 11; renderers kept 108/346."
+  },
+  "verification": {
+    "phoneBridgeCommandsAccepted": 3,
+    "unityClients": 1,
+    "lastUnityCommandId": "bh9_avatar_exterior_build47_pulse",
+    "commandResultsPath": "$HOME/Documents/Codex/2026-06-23/can-3/work/bh9_avatar_exterior_build47_command_results.json",
+    "playerLogPath": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_player_avatar_exterior_build47.log",
+    "screenshotPath": "$HOME/Documents/Codex/2026-06-23/can-3/work/hapa_black_horizon_bh9_avatar_exterior_build47_window.png",
+    "visualReview": "Screenshot shows Avatar Foundry as a distinct central rose/cyan foundry ship with rig bay rails, portrait/silhouette ring, crane/pod accents, and readable right-side node card."
+  },
+  "acceptance": {
+    "readsAsIdentityCraft": true,
+    "showpieceFormation": true,
+    "existingAssetCandidatesInventoried": true,
+    "builtAppVerified": true,
+    "phoneBridgeVerified": true,
+    "runtimeMutation": false
+  }
+}

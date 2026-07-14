@@ -170,6 +170,7 @@ MonoBehaviour:
   minimumDistance: 8
   positionSmoothTime: 0.18
   rotationLerpSpeed: 10
+  rendererOutlierAxisLimit: 90
 --- !u!1 &130749166
 GameObject:
   m_ObjectHideFlags: 0
@@ -219,6 +220,7 @@ MonoBehaviour:
   repoStateHud: {fileID: 910000003}
   nodeCardPanel: {fileID: 1693210180}
   focusCamera: {fileID: 32959553}
+  interiorNavigator: {fileID: 0}
   enableKeyboardMouse: 1
   selectableLayers:
     serializedVersion: 2
@@ -230,8 +232,17 @@ MonoBehaviour:
   recenterKey: 32
   cancelKey: 60
   safeDutyKey: 34
+  selectedNodeDutyKey: 17
+  cycleActorFilterKey: 39
+  cycleTypeFilterKey: 35
+  cycleTaskFilterKey: 24
+  cycleStateFilterKey: 25
+  clearFilterKey: 26
+  defaultDutyTargetId: hapa-telemetry-node
   defaultDutyCardId: telemetry-patrol
   defaultDutySocketId: telemetry-sensor-console
+  defaultNodeDutyCardId: node-duty-pulse
+  defaultNodeDutySocketId: node-control-duty
   onCommand:
     m_PersistentCalls:
       m_Calls: []
@@ -667,12 +678,27 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c126c115279a84c2da280d5a45fa566c, type: 3}
   m_Name:
   m_EditorClassIdentifier: Assembly-CSharp::HapaBlackHorizon.Demo.TelemetryPatrolDemo
+  telemetryNodeId: hapa-telemetry-node
+  telemetryCardId: telemetry-patrol
+  telemetrySocketId: telemetry-sensor-console
   cardSocket: {fileID: 524125082}
+  inputRouter: {fileID: 0}
+  interiorNavigator: {fileID: 0}
   sweepOrigin: {fileID: 524125081}
   sweepLine: {fileID: 0}
+  sweepRing: {fileID: 0}
+  statusLabel: {fileID: 0}
+  sweepLight: {fileID: 0}
   sweepRadius: 28
+  verticalOffset: 2.25
   durationSeconds: 4
+  ringSegments: 96
+  runFallbackWhenTargetMissing: 1
+  suppressVisualsInsideInterior: 1
   sweepColor: {r: 0.18, g: 1, b: 0.85, a: 1}
+  standbyColor: {r: 0.62, g: 0.82, b: 1, a: 0.95}
+  missingTargetColor: {r: 1, g: 0.68, b: 0.24, a: 1}
+  runtimeDefaultsMigrated: 0
 --- !u!1 &910000000
 GameObject:
   m_ObjectHideFlags: 0
@@ -685,6 +711,7 @@ GameObject:
   - component: {fileID: 910000002}
   - component: {fileID: 910000003}
   - component: {fileID: 910000004}
+  - component: {fileID: 910000005}
   m_Layer: 0
   m_Name: BH_Runtime_FleetBootstrap
   m_TagString: Untagged
@@ -748,14 +775,373 @@ MonoBehaviour:
   m_Name:
   m_EditorClassIdentifier:
   manifestLoader: {fileID: 910000002}
+  runtimeStateLoader: {fileID: 0}
+  roomPanelManifestLoader: {fileID: 0}
+  overwatchEventLogLoader: {fileID: 0}
+  orbitEpicClockLoader: {fileID: 0}
+  buildRecipeValidationLoader: {fileID: 0}
+  buildRecipePromotionProtocolLoader: {fileID: 0}
+  buildRecipePromotionDryRunLoader: {fileID: 0}
+  buildRecipePreviewAssembler: {fileID: 0}
+  gameMatchLayerLoader: {fileID: 0}
+  playableMatchLoopV3Controller: {fileID: 0}
+  crewDutyReplayLoader: {fileID: 0}
+  unityGeneratedDataHubLoader: {fileID: 0}
+  phase12ShipParityLoader: {fileID: 0}
+  phase13BrowserPilotPresenterPlanLoader: {fileID: 0}
+  phase13BrowserPilotPresenterRoot: {fileID: 0}
+  demoScenePolishController: {fileID: 0}
   selectionController: {fileID: 330585548}
   repoStateHud: {fileID: 910000003}
+  dataHubOperatorHud: {fileID: 0}
+  phase12ShipParityHud: {fileID: 0}
+  docsViewerHud: {fileID: 0}
   inputRouter: {fileID: 130749168}
+  phoneDeckBridge: {fileID: 0}
+  webSocketCommandBridge: {fileID: 0}
+  desktopCommandPanel: {fileID: 0}
+  focusCamera: {fileID: 0}
+  interiorNavigator: {fileID: 0}
+  gravityBoundaryController: {fileID: 0}
   orbitCenter: {fileID: 0}
   spawnOnStart: 1
   clearExistingOnSpawn: 1
+  threeShipFocusMode: 1
+  focusedShipLimit: 9
+  focusNodeIds:
+  - hapa-dev-proto
+  - hapa-telemetry-node
+  - hapa-anvil-node
+  skipAuxiliarySurfacesInFocusMode: 1
+  useFocusedOrbitLayout: 1
+  focusedBridgePumpIntervalSeconds: 0.15
+  focusedTargetFrameRate: 60
+  focusedVSyncCount: 1
+  focusedRenderFrameInterval: 1
+  muteRuntimeAudio: 1
+  spawnBrowserPilotPresenters: 1
   laneHeight: 2.5
   fleetScale: 1.15
+  positionCameraOnSpawn: 1
+  startupCameraOffset: {x: 0, y: 125, z: -260}
+  startupLookOffset: {x: 0, y: 1.8, z: 0}
+--- !u!114 &910000005
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 910000000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13af2dbaa6b4149a890bdd88cb4d228d, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::HapaBlackHorizon.Runtime.HapaShipKitRuntimeLibrary
+  prefabEntries:
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.05-Spaceship
+      Akorn/Spaceship/P_Spaceship_Akorn_Mark_2.prefab
+    prefab: {fileID: 1087809396189828, guid: eb0726e49cdce47c290e5f2edc65eef5, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.06-Station
+      Ptolemy/Spaceship/P_Station UNC Ptolemy.prefab
+    prefab: {fileID: 1115977525567128, guid: e0049c0621a134d6caa140a0c5b0a3d8, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.07-Spaceship
+      Walkyrie/Spaceship/P_Spaceship_Walkyrie_Mark_1.prefab
+    prefab: {fileID: 1060114547383532, guid: 498abeb36266c4adeacfda1a50a64e46, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.11-Spaceship
+      Constellation_R1/P_Spaceship_Constellation_Mark_1_FlyMode.prefab
+    prefab: {fileID: 1380381222627793556, guid: d8a7a2ba4a7d6e743ac1e6fdae3eca72, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.12-Spaceship
+      Falabella & Magellan R1/Spaceship/P_Spaceship_Falabella_FlyMode.prefab
+    prefab: {fileID: 7329739098333866875, guid: adf50a27a79fa594ea226a8e18f33a7c, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.13-Spaceships
+      Kit 1.0/Spaceship/P_Spaceship_Isabella_Mark_1.prefab
+    prefab: {fileID: 2861030711686963904, guid: db255c128f1a3d44092acf2f12e048bd, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.13-Spaceships
+      Kit 1.0/Spaceship/P_Spaceship_Lullaby_Mark_1.prefab
+    prefab: {fileID: 6546610455828713519, guid: bf15ab5e62b02f04f8d6b3cd3ef94915, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.16-Spaceship
+      Aquila/Spaceship/P_Spaceship_Aquila_Mark_1.prefab
+    prefab: {fileID: 182524826784619611, guid: c90c6501915213f49bc289929876871f, type: 3}
+  - assetPath: Assets/HapaBlackHorizon/Prefabs/Generated/BH_GeneratedShip_hapa_telemetry_node_AWACS.prefab
+    prefab: {fileID: 7955811868767516328, guid: 45b27c8d04ea14a7ab0bd9f982ac952a, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.06-Station
+      Ptolemy/Props/P_Space_Base_Module_01.prefab
+    prefab: {fileID: 1028831414450942, guid: d0a6b91e0ade2420b9a1760ad82a1b09, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.06-Station
+      Ptolemy/Props/P_Space_Base_Module_01_B.prefab
+    prefab: {fileID: 1668519376271466, guid: cc15c4f52168649bc9c5766bc738dd1d, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.06-Station
+      Ptolemy/Props/P_Space_Base_Module_01_C.prefab
+    prefab: {fileID: 1423612226367996, guid: afabd9393d90e43388e3be05e5d71f63, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Legos examples/For
+      Pros/P_Base_ComStation_A.prefab
+    prefab: {fileID: 1313689620232638, guid: 56c1e24f4e71745c5a305903280708c6, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Legos examples/For
+      Pros/P_Base_RadarStation_A.prefab
+    prefab: {fileID: 1236705573466254, guid: b48ea81868e01451a934f37bc48f5f75, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.16-Spaceship
+      Aquila/Props/P_Big_Base_Military_01.prefab
+    prefab: {fileID: 4817383950132384607, guid: 962b17589053fb546901bd9845e46736, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.12-Spaceship
+      Falabella & Magellan R1/Spaceship/P_Stargate_01.prefab
+    prefab: {fileID: 6899111296863505173, guid: 3d36805d88d0748418f3d1eac453080b, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Machines & Computers/P_Stargate_04.prefab
+    prefab: {fileID: 1215346827902270, guid: 8d282acf2990a40a49a6661dcab780cd, type: 3}
+  - assetPath: Assets/HapaBlackHorizon/Prefabs/KitLibrary/hull/BH_KitModule_ship_frigate_walkyrie.prefab
+    prefab: {fileID: 8701190706513613415, guid: 1280bafe25e3c4ff485452e3fa0a4081, type: 3}
+  - assetPath: Assets/HapaBlackHorizon/Prefabs/KitLibrary/hull/BH_KitModule_ship_runner_akorn.prefab
+    prefab: {fileID: 7646639511003019706, guid: d3c19ed2507ee4f08aeb1213aec97636, type: 3}
+  - assetPath: Assets/HapaBlackHorizon/Prefabs/KitLibrary/hull/BH_KitModule_ship_scout_oblivion_drone.prefab
+    prefab: {fileID: 8425375919111131424, guid: 93dc6b1ea4f024fe2ac31b3896e62646, type: 3}
+  - assetPath: Assets/HapaBlackHorizon/Prefabs/KitLibrary/hull/BH_KitModule_station_core_ptolemy.prefab
+    prefab: {fileID: 6218237165643582299, guid: 1840d9a50f78540dab6985e80589efea, type: 3}
+  - assetPath: Assets/HapaBlackHorizon/Prefabs/KitLibrary/district/BH_KitModule_station_module_space_base.prefab
+    prefab: {fileID: 3546729867865421112, guid: bcabfd5c1f78e4f749b852951b4886c7, type: 3}
+  - assetPath: Assets/HapaBlackHorizon/Prefabs/KitLibrary/artifact/BH_KitModule_artifact_crystal_keystone.prefab
+    prefab: {fileID: 7117351814474627041, guid: dd1262697464448a7bb9dbbda7902922, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.13-Spaceships
+      Kit 1.0/Interiors/P_Command_Center_01.prefab
+    prefab: {fileID: 8941997840785885974, guid: 5a8d5286fda917b4bb9cc8e20df2d69a, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.10-Spaceship
+      Infinity_R3/Interiors/P_Infinity_interior_01.prefab
+    prefab: {fileID: 7996298027951282590, guid: 855ba86f347d8f74d910242ddd94ca7e, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.10-Spaceship
+      Infinity_R3/Interiors/P_Interior_Room_01.prefab
+    prefab: {fileID: 9144141722045706965, guid: ff5a3d85f8fff604b894b35fac749c9d, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.10-Spaceship
+      Infinity_R3/Interiors/P_Interior_Module_01.prefab
+    prefab: {fileID: 7508589409655462139, guid: dbd6d530bbbb95043a7c12df0ac6db6f, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.10-Spaceship
+      Infinity_R3/Interiors/P_Interior_Module_01_B.prefab
+    prefab: {fileID: 8865991092386832455, guid: bf28c30a9586fc040b152e8c69ba2034, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.10-Spaceship
+      Infinity_R3/Interiors/P_Interior_Module_02.prefab
+    prefab: {fileID: 4105770189478629239, guid: 1ad2eda461199cd48a8d8d04413ce9ff, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.10-Spaceship
+      Infinity_R3/Interiors/P_Interior_Module_02_B.prefab
+    prefab: {fileID: 4302100546998920425, guid: b71862e075ddd1d469782b87f4e6ebda, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.10-Spaceship
+      Infinity_R3/Interiors/P_Interior_Module_03.prefab
+    prefab: {fileID: 4465612871193559764, guid: 66baf9c12cbb65c4cbfcead13209f393, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.10-Spaceship
+      Infinity_R3/Interiors/P_Interior_Module_03_B.prefab
+    prefab: {fileID: 7422705013978388357, guid: a7e49d4abcc1ebd45810155afb7500d3, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.10-Spaceship
+      Infinity_R3/Interiors/P_Interior_Module_04.prefab
+    prefab: {fileID: 5401860633889475002, guid: a924d1ea91d896c4e93dd30d25aae119, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.06-Station
+      Ptolemy/Props/P_Room_Space_Station_01.prefab
+    prefab: {fileID: 1609168219465416, guid: 16a5b875e142d4344bff30899eb54894, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Legos examples/For
+      Noobs/P_Corridor_Large_01.prefab
+    prefab: {fileID: 1579901384559076, guid: f3f4c4447c82643c89c4556daa8475e8, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Machines & Computers/P_Console_Group_01.prefab
+    prefab: {fileID: 1803124481760484, guid: 75f2ed46ca11647f5992d8770ef93546, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Machines & Computers/P_Big_Radar_01.prefab
+    prefab: {fileID: 1337478999662700, guid: 7015945b4ecf74ae897ee79b0a6e2d1c, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Machines & Computers/P_Computer_Server_01.prefab
+    prefab: {fileID: 1223165474404764, guid: e45aff520a5c541298346695d3bb1bf2, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Machines & Computers/P_Computer_Server_02.prefab
+    prefab: {fileID: 1277384828539752, guid: f871b5918e187439e9c509614d8f941d, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Machines & Computers/P_Computer_Server_03.prefab
+    prefab: {fileID: 1448550530604490, guid: 1db5d3c1b81194cd48839c0c592e3994, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Machines & Computers/P_Computer_Server_04.prefab
+    prefab: {fileID: 1076096553350540, guid: 6168dd6d514204c7cb32d5c2f219a63f, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Machines & Computers/P_Desktop_Complex_01.prefab
+    prefab: {fileID: 1880139295512498, guid: 53f54bb4a237e4a9da3c69e14653eae5, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Machines & Computers/P_Desktop_Computer_01.prefab
+    prefab: {fileID: 1746196557326694, guid: d1aad38dc5a1a48218aa78c463a28f02, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Machines & Computers/P_TV_Big_Screen_01.prefab
+    prefab: {fileID: 1931228683036380, guid: 8871baca13d514e799df4068c15602e9, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Machines & Computers/P_Tube_Glass_01.prefab
+    prefab: {fileID: 7283675683362196697, guid: 1f93a83b72308b84ca0de966e5e7195b, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Machines & Computers/P_Health_Pod_01.prefab
+    prefab: {fileID: 1157066677533642, guid: f39dbaa35e6554a8ab45a0823c3e4c80, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Machines & Computers/P_Tube_Pod_01.prefab
+    prefab: {fileID: 1621214975482434, guid: f603abd3732724d9586b03421420b2d0, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Machines & Computers/P_Tube_Pod_02.prefab
+    prefab: {fileID: 1344819682241040, guid: 1b0997ab6bd01496fa1a1e74586f2cea, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.09-Spaceship
+      Infinity_R2/Props/P_Holo_Table_01.prefab
+    prefab: {fileID: 8188553511383226368, guid: c1aa8cf965ad8ad4b94072cf8fbc06b8, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.09-Spaceship
+      Infinity_R2/Props/P_Holo_Table_03.prefab
+    prefab: {fileID: 860437987276856876, guid: d9c7287dc0bc5f54f997daa78a99c9be, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.09-Spaceship
+      Infinity_R2/Props/P_Cockpit_Tech_03_Rev_D.prefab
+    prefab: {fileID: 5049613592824482211, guid: c826ec84ca7c5744c90b0e5e193b9b0e, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.09-Spaceship
+      Infinity_R2/Fx/P_Holo_Circle_01.prefab
+    prefab: {fileID: 8335778958167122076, guid: 76c3360367b28784887da89d80a763fc, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.10-Spaceship
+      Infinity_R3/Build/P_Interior_Arch_01.prefab
+    prefab: {fileID: 5543070205766113470, guid: be5b7942a12f5824bbdeb4e2a8c88478, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.10-Spaceship
+      Infinity_R3/Build/P_Interior_Grid_01.prefab
+    prefab: {fileID: 8252709406213628199, guid: 0804131211ae6f54e9e571f63bf42c72, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.10-Spaceship
+      Infinity_R3/Build/P_Interior_Roof_01.prefab
+    prefab: {fileID: 3820396338598603777, guid: cd6a2923992cd6d4aaa350c57236acc8, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.10-Spaceship
+      Infinity_R3/Build/P_Interior_Roof_02.prefab
+    prefab: {fileID: 7558560452453713379, guid: 2446da9b0a4392f468f0eb02c7ec13ca, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.10-Spaceship
+      Infinity_R3/Build/P_Interior_Wall_Case_01.prefab
+    prefab: {fileID: 5810883703776580387, guid: 195c96f1b18f64846a43391959bf25be, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.10-Spaceship
+      Infinity_R3/Build/P_Interior_Wall_Computer_01.prefab
+    prefab: {fileID: 8564671092380423197, guid: a6a3efbcf087e684896b4fe3875bd91d, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.10-Spaceship
+      Infinity_R3/Build/P_Interior_Wall_Pipes_01.prefab
+    prefab: {fileID: 3060889216459972735, guid: 98c8d98c4b564294d906d1a8310d4dac, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.10-Spaceship
+      Infinity_R3/Build/P_Interior_Wall_Pipes_02.prefab
+    prefab: {fileID: 8656889781091697700, guid: 3cfac0b2a1cb994458b453e14f9b794e, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.10-Spaceship
+      Infinity_R3/Build/P_Interior_Wall_Tv_01.prefab
+    prefab: {fileID: 3914135637227377028, guid: e8e65414f67aaff48a8e82442110f2a7, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.10-Spaceship
+      Infinity_R3/Props/P_Reactor_ColdFusion_01.prefab
+    prefab: {fileID: 5894015178137925874, guid: 319eac72ffa8aad498449665eaab544b, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.10-Spaceship
+      Infinity_R3/Props/P_Cryo_Pod_01.prefab
+    prefab: {fileID: 3254075424379694160, guid: 5bcec2f7b94cd9f42be47e1792b53c66, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.10-Spaceship
+      Infinity_R3/Props/P_Cryo_Pod_02.prefab
+    prefab: {fileID: 1841365253838929891, guid: 7dbb27f53e1c737448d606f919556fed, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.10-Spaceship
+      Infinity_R3/Props/P_Cryo_Pod_03.prefab
+    prefab: {fileID: 708521847816819327, guid: 1683341be39d6c642b95c5fa9e9b5c0e, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.10-Spaceship
+      Infinity_R3/Props/P_Cryo_Pod_Base_01.prefab
+    prefab: {fileID: 8053128659007021203, guid: 98ca02d569fda4548b68d395f6b91b3f, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.10-Spaceship
+      Infinity_R3/Props/P_Interior_Roof_Light_01.prefab
+    prefab: {fileID: 8865115163889241433, guid: 097836b4f48106648a6988a124a83edd, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.10-Spaceship
+      Infinity_R3/Props/P_Interior_Stair_Circular_01.prefab
+    prefab: {fileID: 6223814418396781497, guid: 3c14e9ba747fe26429278b9c0370b8b1, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.10-Spaceship
+      Infinity_R3/Props/P_Meta_Beam_Circle_01.prefab
+    prefab: {fileID: 3603224466883438478, guid: 54b1f7e3db0be1a45941bc66e6e8bac4, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.15-New
+      Mars Terrain/Props/P_Crane_Base_01.prefab
+    prefab: {fileID: 7316987363205028915, guid: 076e3c8e169d1b641a24ac5b324634d0, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.15-New
+      Mars Terrain/Props/P_Crane_Full_01.prefab
+    prefab: {fileID: 631466571624159633, guid: 02b79ad5d45a2284f87ece2afe4f40a8, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.15-New
+      Mars Terrain/Props/P_Crane_Top_01.prefab
+    prefab: {fileID: 1456273762481814769, guid: 15b63162f2f4756429ce0199692e6963, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.05-Spaceship
+      Akorn/Props/P_Cockpit_Tech_02_Panels_01.prefab
+    prefab: {fileID: 1934629004742412, guid: 6a8d3d05c0d064a109a5437a6ecca412, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Panels/P_Panel_Screen_01.prefab
+    prefab: {fileID: 1978729810639842, guid: 495d2bee92ba34cb7929116861f659e1, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Panels/P_Panel_Screen_02.prefab
+    prefab: {fileID: 1735047714131998, guid: 4f0592feaf54447a2969006b4ebfd62d, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Panels/P_Panel_Screen_Angle_01.prefab
+    prefab: {fileID: 1206597592226303651, guid: c03fcb4a0046d4140b640d9b3b1bf58a, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Panels/P_Panel_Full_01.prefab
+    prefab: {fileID: 3961872104374518664, guid: dc9de401ce408704487822ef97b8529b, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Panels/P_Panel_Circular_Screen_02.prefab
+    prefab: {fileID: 6528064532134027051, guid: bd6c87a8ab5b8ea4f8c6495e7ae0e0c3, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Panels/P_Panel_Interior_Sign_03.prefab
+    prefab: {fileID: 4933026872691513685, guid: 32ae909420bbd1746b0fafb421f85abb, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Panels/P_Panel_Interior_Sign_05.prefab
+    prefab: {fileID: 3320062114450395333, guid: 199159b2c37aa214e84a6c58375c6074, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Panels/P_Panel_Rectangular_Screen_03.prefab
+    prefab: {fileID: 2873618074524825020, guid: 7c6770ed8bb5ccb4ab336f0adddc4e93, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Panels/P_Panel_Button_Code_01.prefab
+    prefab: {fileID: 1530390092551270, guid: 92f5c3c3c0aea4e8f902762df9894a47, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.08-Spaceship
+      Infinity_R1/Spaceship/P_Spaceship_Infinity_Mark_1_FlyMode.prefab
+    prefab: {fileID: 3071745058363859322, guid: a302ee205cbff4076857864e6290e0ca, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.09-Spaceship
+      Infinity_R2/Fx/P_Holo_Ring_01.prefab
+    prefab: {fileID: 582857607909014877, guid: f952a1dc52d0041459a0fd9964a9b0bb, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.09-Spaceship
+      Infinity_R2/Fx/P_Holo_Screen_01.prefab
+    prefab: {fileID: 1251900167987193993, guid: cca8c70f7663a064490533432a44b04a, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.09-Spaceship
+      Infinity_R2/Fx/P_Holo_Target_04.prefab
+    prefab: {fileID: 1491935377447274843, guid: 9e009e2edfd0d5948a4f62c6c051a6a6, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.09-Spaceship
+      Infinity_R2/Fx/P_Holo_Window_01.prefab
+    prefab: {fileID: 2882722876418300132, guid: 5dcdacc6f459f7844897dc50b89fa700, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.09-Spaceship
+      Infinity_R2/Props/P_Articulated_TV_Screen_01.prefab
+    prefab: {fileID: 6579554241319049305, guid: 67419a432f0590341ad35616d2053418, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.09-Spaceship
+      Infinity_R2/Props/P_Articulated_TV_Screen_02.prefab
+    prefab: {fileID: 1470135922066373616, guid: f8fca7c4ee8446041a701de3caf889c4, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.10-Spaceship
+      Infinity_R3/Spaceship/P_Spaceship_Infinity_Mark_1_OrbitMode.prefab
+    prefab: {fileID: 5709697607728341140, guid: 914497fb9f2eceb49a0b4924703dc15c, type: 3}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Prefabs/Props/Update 1.10-Spaceship
+      Infinity_R3/Space_Stuff/P_Asteroid_Field_Small.prefab
+    prefab: {fileID: 8958651524610068426, guid: 19399ef16835a5f4b898f5495c2110ff, type: 3}
+  materialEntries:
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Meshes/Materials/Floor.mat
+    material: {fileID: 2100000, guid: 4d721c7ede5374cc4adebc1a4f6ba224, type: 2}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Meshes/Materials/Wall_Atlas_03_ID.mat
+    material: {fileID: 2100000, guid: 7a9fc8b9600194f6ab2d5d7e7f7c815c, type: 2}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Meshes/Materials/Wall_Atlas_03_ID_LightBlue.mat
+    material: {fileID: 2100000, guid: 913d1b533493840aa9a987a75346f53c, type: 2}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Meshes/Materials/Wall_Atlas_03_ID_LightGreen.mat
+    material: {fileID: 2100000, guid: 87c4ffca4c69d43feb6d875c8eafa030, type: 2}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Meshes/Materials/Wall_Atlas_03_ID_LightRed.mat
+    material: {fileID: 2100000, guid: 361049982fa1745c5a8557b3df45ff11, type: 2}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Meshes/Materials/Wall_Atlas_07_ID.mat
+    material: {fileID: 2100000, guid: d2b126f2189474420aeb39780ff5ead5, type: 2}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Meshes/Materials/Wall_Atlas_07_ID_HalfLight.mat
+    material: {fileID: 2100000, guid: c90fd7f4c4e464f9fad7864155fec14a, type: 2}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Meshes/Materials/Wall_Atlas_13_ID.mat
+    material: {fileID: 2100000, guid: 69b59ff49f42f432497a52108bacfd6f, type: 2}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Meshes/Materials/Wall_Atlas_13_ID_LightGreen.mat
+    material: {fileID: 2100000, guid: 55c8752bfa079734e9c6c2612d8fb703, type: 2}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Meshes/Materials/Wall_Atlas_13_ID_LightRed.mat
+    material: {fileID: 2100000, guid: f15a2abc9e583fd4d901b1dd9ee9d8da, type: 2}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Meshes/Materials/Wall_Atlas_18_ID.mat
+    material: {fileID: 2100000, guid: 2a3738557299040c9a00fc6a524b7265, type: 2}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Meshes/Materials/Wall_Atlas_20_ID.mat
+    material: {fileID: 2100000, guid: 4701a35c41b3336429fbae5fc352f477, type: 2}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Meshes/Materials/Wall_Atlas_20_ID_Decals_White.mat
+    material: {fileID: 2100000, guid: c4b278aed1b3db741b0bed6d97f2ef4e, type: 2}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Meshes/Materials/Glass.mat
+    material: {fileID: 2100000, guid: 6681088b5e4d4418f8dffbc5dc0ac435, type: 2}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Meshes/Materials/Glass_Blue.mat
+    material: {fileID: 2100000, guid: 5393c208936b5427f9660b7c1f3550da, type: 2}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Meshes/Materials/ForceField_01.mat
+    material: {fileID: 2100000, guid: deea651df3a2845cc9b27441fba755c0, type: 2}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Meshes/Materials/ForceField_02.mat
+    material: {fileID: 2100000, guid: 6b7a37ed3ba7eb242a7baabaccf6ec39, type: 2}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Meshes/Materials/HUD_Visor_01.mat
+    material: {fileID: 2100000, guid: 98c1913852c7d4581a385544db2fb1d1, type: 2}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Meshes/Materials/Rectangular_Screen_A.mat
+    material: {fileID: 2100000, guid: 19d46ac2024fbb3489274cf76fa72762, type: 2}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Meshes/Materials/Rectangular_Screen_B.mat
+    material: {fileID: 2100000, guid: 06a55a5eac788104295feb6d36b57a66, type: 2}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Meshes/Materials/Rectangular_Screen_C.mat
+    material: {fileID: 2100000, guid: 5b18c0b4cb13f9647b9a0b72319c88d8, type: 2}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Meshes/Materials/Circular_Screen_A.mat
+    material: {fileID: 2100000, guid: 92f73440ff679dd44856ae9d0de7afa2, type: 2}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Meshes/Materials/Circular_Screen_B.mat
+    material: {fileID: 2100000, guid: 056962124370f33419888aa023dad50b, type: 2}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Meshes/Materials/Computer_01.mat
+    material: {fileID: 2100000, guid: e13a37e9a62e74538b14e665a4469c09, type: 2}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Meshes/Materials/Computer_03.mat
+    material: {fileID: 2100000, guid: 6318fefa0496641d99772f0ab37c0873, type: 2}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Meshes/Materials/Computer_Target_01_Blue.mat
+    material: {fileID: 2100000, guid: 171acc42c093a334985ac8a62cdcc6c7, type: 2}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Meshes/Materials/Computer_Target_01_Orange.mat
+    material: {fileID: 2100000, guid: 1c394d5ed888c4e4e98c8ad88c45fce6, type: 2}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Meshes/Materials/Computer_Target_01_Yellow.mat
+    material: {fileID: 2100000, guid: c9acff64391d632419f6d2221a27344b, type: 2}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Meshes/Materials/Stargate_Warp.mat
+    material: {fileID: 2100000, guid: c415b2149b58187409b1b758687ed654, type: 2}
+  - assetPath: Assets/Creepy_Cat/3D Scifi Kit Vol 3/Meshes/Materials/Stargate_Warp_Green.mat
+    material: {fileID: 2100000, guid: c0199a1723a1ccc41bb7d81ab1969c95, type: 2}
 --- !u!1 &1693210178
 GameObject:
   m_ObjectHideFlags: 0

@@ -1,0 +1,1730 @@
+{
+  "schemaVersion": "0.1.0",
+  "generatedAt": "2026-06-04T23:47:53.967Z",
+  "taskId": "phase13-source-behavior-comparison-batch9",
+  "phase": "Phase 13 / Source Behavior Equivalence",
+  "truthStatus": "source_behavior_comparison_batch_no_promotion",
+  "source": {
+    "releaseMatrixPath": "hapa-fleet-compiler/phase12_parity_release_matrix.json",
+    "releaseMatrixTaskId": "phase12-parity-release-matrix",
+    "releaseMatrixContractHash": "a19e3d86d5dcc2e4cadb3e6dbafe32378c48e7783b7fb80f03191f004edd3e77",
+    "reviewPacketsPath": "hapa-fleet-compiler/phase13_source_behavior_equivalence_review_packets_v1.json",
+    "reviewPacketsTaskId": "phase13-source-behavior-equivalence-review-packets-v1",
+    "reviewPacketsContractHash": "c8e9f5671fb08574b10c20dc3972a789c616b3d8e4b006d4807aefe013ff81f5",
+    "batch1GatePath": "hapa-fleet-compiler/phase13_batch1_source_behavior_equivalence_gate.json",
+    "batch1GateTaskId": "phase13-batch1-source-behavior-equivalence-gate",
+    "batch1GateHash": "70f22777fa41feb10efa3b6492b0b480182b60aec9b7a5d1c68582db24df9d87",
+    "batch2GatePath": "hapa-fleet-compiler/phase13_batch2_source_behavior_equivalence_gate.json",
+    "batch2GateTaskId": "phase13-batch2-source-behavior-equivalence-gate",
+    "batch2GateHash": "22caf231e2353ed20484081d7ec4c7e34297211cc38be261289c04860e629faf",
+    "batch3GatePath": "hapa-fleet-compiler/phase13_batch3_source_behavior_equivalence_gate.json",
+    "batch3GateTaskId": "phase13-batch3-source-behavior-equivalence-gate",
+    "batch3GateHash": "efeb97c5b9b8054850ffabb925badc01b024635d1aee1d2cee267ceb79396a16",
+    "batch4GatePath": "hapa-fleet-compiler/phase13_batch4_source_behavior_equivalence_gate.json",
+    "batch4GateTaskId": "phase13-batch4-source-behavior-equivalence-gate",
+    "batch4GateHash": "5875b572cd7521ac9be63d6d76fd805303d5d3c5b63256d7cb9843356d05c89f",
+    "batch5GatePath": "hapa-fleet-compiler/phase13_batch5_source_behavior_equivalence_gate.json",
+    "batch5GateTaskId": "phase13-batch5-source-behavior-equivalence-gate",
+    "batch5GateHash": "6bb99ae8cd5f8d22db938417ddcb1f0f6afd46d0a6aba1b28d62c51538230916",
+    "batch6GatePath": "hapa-fleet-compiler/phase13_batch6_source_behavior_equivalence_gate.json",
+    "batch6GateTaskId": "phase13-batch6-source-behavior-equivalence-gate",
+    "batch6GateHash": "d885ee190c54caf0c19a1e0484730abf978a35792b3d6c8875f672c2aefaf855",
+    "batch7GatePath": "hapa-fleet-compiler/phase13_batch7_source_behavior_equivalence_gate.json",
+    "batch7GateTaskId": "phase13-batch7-source-behavior-equivalence-gate",
+    "batch7GateHash": "7cec5f7b79e48b7429b1da5c8677dca1edbc5bffe21da95e75fd5db5b3cfd8f3",
+    "batch8GatePath": "hapa-fleet-compiler/phase13_batch8_source_behavior_equivalence_gate.json",
+    "batch8GateTaskId": "phase13-batch8-source-behavior-equivalence-gate",
+    "batch8GateHash": "164814970d56f56ff7ab6dd473b6b4698abfc74d4dd667f69ef332d6eb14825c",
+    "selectedBatch": "source_behavior_batch_9_next_uncovered_browser_pilots",
+    "selectedNodeIds": [
+      "hapa-sprite-development",
+      "hapa-ac",
+      "hapa-artifacts",
+      "hapa-cu",
+      "hapa-engines"
+    ],
+    "verifiedSourceBehaviorNodeIdsBeforeBatch": [
+      "hapa-dev-proto",
+      "hapa-telemetry-node",
+      "hapa-anvil-node",
+      "hapa-lance-node",
+      "hapa-worldbuilding-wiki",
+      "hapa-open-tasks-node",
+      "hapa-chat-app",
+      "hapa-janus-world-node",
+      "hapa-keys-node",
+      "hapa-mlx-station",
+      "hapa-lore-node",
+      "hapa-crypto-node",
+      "hapa-luminastem-station",
+      "hapa-spec-scaffold",
+      "hapa-avatars-pose-references",
+      "hapa-space",
+      "hapa",
+      "qwen-creative-writer-agent",
+      "hapa-wiki-growth-agent",
+      "hapa-wiki-viewer",
+      "overwatch",
+      "hapa-overwatch-kanban",
+      "hapa-agent-registry-node",
+      "hapa-quest-keeper",
+      "hapa-cultivation-suite",
+      "hapa-living-comic",
+      "hapa-song-registry",
+      "hapa-drama",
+      "consul-node-proto",
+      "cymatica",
+      "hapa-avatar-node",
+      "hapa-llada-node",
+      "hapa-spaceship-desktop-hijack",
+      "hapa-lito",
+      "hapa-dash",
+      "hapa-og",
+      "help-fund-hapa-capsule",
+      "hapa-opportunity-node",
+      "hapa-skills-app",
+      "hapa-trellis",
+      "hapa-video",
+      "hapa-avatar-skill-cms",
+      "hapa-avatar-dashboard",
+      "hapa-lore-intro-video",
+      "hapa-proto-dev-alpha-oh-hi-m"
+    ],
+    "selectedPolicy": "Select the first five operator_demo_browser_pilot rows in the Phase 12 release matrix that are not already room-gate source-behavior verified by Batch 1, Batch 2, Batch 3, Batch 4, Batch 5, Batch 6, Batch 7, or Batch 8."
+  },
+  "summary": {
+    "nodeCount": 5,
+    "roomComparisonCount": 20,
+    "commandProofPassNodeCount": 5,
+    "commandProofFailNodeCount": 0,
+    "sourceAnchorCount": 50,
+    "verifiedOrObservedAnchorCount": 14,
+    "missingSourceAnchorCount": 36,
+    "browserProofRequiredCount": 5,
+    "workboardProofRequiredCount": 5,
+    "telemetryProofRequiredCount": 5,
+    "readyForReviewCount": 5,
+    "manualReviewRequiredCount": 5,
+    "roomReadyForCaptureCount": 20,
+    "verifiedSourceBehaviorNodeCountBeforeBatch": 45,
+    "selectedUncoveredBrowserPilotCount": 5,
+    "uncoveredBrowserPilotRemainingAfterBatchCount": 2,
+    "sourceBehaviorEquivalenceVerifiedCount": 0,
+    "physicalPhoneAcceptedCount": 0,
+    "unityBrowserPilotAcceptedCount": 0,
+    "fullParityClaims": 0,
+    "canonPromotedCount": 0,
+    "generatedAssetPromotedCount": 0,
+    "comparisonStateCounts": {
+      "comparison_ready_needs_browser_workboard_telemetry_capture": 5
+    },
+    "roomComparisonStateCounts": {
+      "comparison_ready_needs_capture_and_review": 20
+    },
+    "contractHash": "52f110e618bb388e6ce203777340226b680dff8f29de7b329f27e1c243985b85"
+  },
+  "nodes": [
+    {
+      "nodeId": "hapa-sprite-development",
+      "displayName": "Hapa_Sprite_Development",
+      "sourcePath": "$HOME/Desktop/Hapa_Sprite_Development",
+      "parityTier": "browser_walkable_pilot",
+      "shipClass": "Command App Cruiser",
+      "promotionBatch": "source_behavior_batch_9_next_uncovered_browser_pilots",
+      "selectionIndex": 0,
+      "selectionReason": "deterministic_next_uncovered_release_matrix_browser_pilot_after_batch1_batch2_batch3_batch4_batch5_batch6_batch7_batch8_source_gates",
+      "releaseMatrixRow": {
+        "releaseLane": "operator_demo_browser_pilot",
+        "browserRuntimeStatus": "browser_runtime_pilot",
+        "unityRuntimeStatus": "acceptance_pending",
+        "sourceBehaviorStatus": "browser_walkable_pilot_source_pending",
+        "phoneAcceptanceStatus": "agent_local_acceptance_ready",
+        "contentEvidenceStatus": "not_captured",
+        "buildoutStage": "runtime_built_out",
+        "roomCount": 4,
+        "parityScore": 67,
+        "nextGate": "verify Unity runtime/presenter parity",
+        "blockingGaps": [
+          "Unity runtime parity not yet verified for promoted pilot",
+          "original/reference behavior parity proof not yet recorded",
+          "physical phone per-node acceptance not yet recorded"
+        ]
+      },
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "behaviorHypothesis": {
+        "nodeRole": "Discovered local Hapa directory",
+        "nodeMeaning": "Detected by Quest Keeper directory scan; verify README/source before treating as canonical.",
+        "packageName": null,
+        "packageScripts": [],
+        "shipClass": "Command App Cruiser",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v12.json",
+        "proofTaskId": "phase13-runtime-browser-source-proof-runs-v12",
+        "generatedAt": "2026-06-03T23:58:04.527Z",
+        "command": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git', 'dist', 'build'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY",
+        "cwd": "$HOME/Desktop/Hapa_Sprite_Development",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 44,
+        "stdoutTail": "OK\n",
+        "stderrTail": "",
+        "outputHash": "3443bb5b383ae23fa47b952f83bf263a199d274cde859b4402cd5d2f0f737bac",
+        "proofState": "source_command_observed_not_equivalent"
+      },
+      "sourceAnchorCoverage": {
+        "total": 10,
+        "verifiedOrObserved": 2,
+        "missing": 8,
+        "statusCounts": {
+          "verified": 2,
+          "missing": 8
+        }
+      },
+      "evidenceCoverage": {
+        "commandProofPassed": true,
+        "browserRouteDeclared": true,
+        "workboardRouteDeclared": true,
+        "telemetryAdapterDeclared": true,
+        "roomContractsDeclared": 4,
+        "sourceBehaviorTargetsDeclared": 4
+      },
+      "browserProof": {
+        "route": "http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-sprite-development&v=phase13-source-equivalence-v7",
+        "expectedEvidence": "Interior route renders selected ship, room labels, node console, workboard surface, and truth boundary labels.",
+        "proofState": "requirements_ready_not_verified"
+      },
+      "workboardProof": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-sprite-development",
+        "expectedEvidence": "Open node workboard in the ship interior and verify task state matches the append-only board projection.",
+        "proofState": "requirements_ready_not_verified"
+      },
+      "telemetryProof": {
+        "adapterStatus": "source_and_board_only",
+        "repoDirtyCount": 0,
+        "boardPressureBand": "medium",
+        "expectedEvidence": "Record node-specific telemetry refresh and compare it to repo/runtime source data.",
+        "proofState": "requirements_ready_not_verified"
+      },
+      "readOnlyChecks": [
+        {
+          "id": "source-doc-contract",
+          "type": "source_inspection",
+          "command": "inspect README/AGENTS/manifest without mutation",
+          "expectedEvidence": "Source purpose, supported commands, and operating boundaries are quoted or summarized with file links.",
+          "mutationAllowed": false,
+          "reviewState": "evidence_required"
+        },
+        {
+          "id": "board-projection-check",
+          "type": "board_read",
+          "command": "read Overwatch/Quest Keeper projection for this node",
+          "expectedEvidence": "Ship workboard counts match append-only board projection.",
+          "mutationAllowed": false,
+          "reviewState": "evidence_required"
+        },
+        {
+          "id": "ship-room-route-check",
+          "type": "browser_read",
+          "command": "open browser interior for hapa-sprite-development and verify room/panel/socket labels",
+          "expectedEvidence": "Browser route shows the expected ship rooms and source-behavior panel labels.",
+          "mutationAllowed": false,
+          "reviewState": "evidence_required"
+        },
+        {
+          "id": "telemetry-refresh-check",
+          "type": "telemetry_read",
+          "command": "run/read safe telemetry snapshot",
+          "expectedEvidence": "Telemetry panel reports repo/runtime signal from the same source path.",
+          "mutationAllowed": false,
+          "reviewState": "evidence_required"
+        },
+        {
+          "id": "ship-truth-boundary-check",
+          "type": "contract_read",
+          "command": "compare hapa-sprite-development generated ship state against current parity contract",
+          "expectedEvidence": "Parity tier remains browser_walkable_pilot; no source/full parity claim is made by generated representation alone.",
+          "mutationAllowed": false,
+          "reviewState": "evidence_required"
+        },
+        {
+          "id": "source-entrypoint-gap",
+          "type": "gap",
+          "command": "define a read-only source behavior check before equivalence can be claimed",
+          "expectedEvidence": "A source-specific command/API/CLI/doc check is selected and added to the adapter.",
+          "mutationAllowed": false,
+          "reviewState": "evidence_required"
+        }
+      ],
+      "comparisonState": "comparison_ready_needs_browser_workboard_telemetry_capture",
+      "manualReviewRequired": true,
+      "roomComparisons": [
+        {
+          "roomIndex": 0,
+          "roomName": "Operator Bridge",
+          "panel": "Operator Bridge Command And Control Panel",
+          "socket": "operator-bridge-hapa-sprite-development-card-socket",
+          "duty": "route workflow: Operator Bridge",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / route workflow: Operator Bridge",
+          "sourceCommandProofState": "passed_command_available_for_comparison",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "commandProofState": "source_command_observed_not_equivalent",
+          "browserEvidenceState": "required_not_captured",
+          "workboardEvidenceState": "required_not_captured",
+          "telemetryEvidenceState": "required_not_captured",
+          "comparisonState": "comparison_ready_needs_capture_and_review",
+          "missingEvidence": [
+            "browser room capture comparison",
+            "workboard projection comparison",
+            "telemetry snapshot comparison"
+          ],
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "workboard or telemetry capture when the room claims operational state",
+            "comparison note explaining match or gap against source behavior",
+            "review decision before source behavior equivalence promotion",
+            "browser interior screenshot or state capture",
+            "workboard panel state capture",
+            "telemetry panel state capture",
+            "source behavior note tied to latest command proof",
+            "source-anchor gap burn-down or explicit waiver",
+            "review decision recorded before any source-equivalence promotion"
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "unityBrowserPilotAccepted": false,
+            "physicalPhoneAccepted": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "roomIndex": 1,
+          "roomName": "Workspace",
+          "panel": "Workspace Command And Control Panel",
+          "socket": "workspace-hapa-sprite-development-card-socket",
+          "duty": "route workflow: Workspace",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / route workflow: Workspace",
+          "sourceCommandProofState": "passed_command_available_for_comparison",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "commandProofState": "source_command_observed_not_equivalent",
+          "browserEvidenceState": "required_not_captured",
+          "workboardEvidenceState": "required_not_captured",
+          "telemetryEvidenceState": "required_not_captured",
+          "comparisonState": "comparison_ready_needs_capture_and_review",
+          "missingEvidence": [
+            "browser room capture comparison",
+            "workboard projection comparison",
+            "telemetry snapshot comparison"
+          ],
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "workboard or telemetry capture when the room claims operational state",
+            "comparison note explaining match or gap against source behavior",
+            "review decision before source behavior equivalence promotion",
+            "browser interior screenshot or state capture",
+            "workboard panel state capture",
+            "telemetry panel state capture",
+            "source behavior note tied to latest command proof",
+            "source-anchor gap burn-down or explicit waiver",
+            "review decision recorded before any source-equivalence promotion"
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "unityBrowserPilotAccepted": false,
+            "physicalPhoneAccepted": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "roomIndex": 2,
+          "roomName": "Panel Bay",
+          "panel": "Panel Bay Command And Control Panel",
+          "socket": "panel-bay-hapa-sprite-development-card-socket",
+          "duty": "route workflow: Panel Bay",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / route workflow: Panel Bay",
+          "sourceCommandProofState": "passed_command_available_for_comparison",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "commandProofState": "source_command_observed_not_equivalent",
+          "browserEvidenceState": "required_not_captured",
+          "workboardEvidenceState": "required_not_captured",
+          "telemetryEvidenceState": "required_not_captured",
+          "comparisonState": "comparison_ready_needs_capture_and_review",
+          "missingEvidence": [
+            "browser room capture comparison",
+            "workboard projection comparison",
+            "telemetry snapshot comparison"
+          ],
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "workboard or telemetry capture when the room claims operational state",
+            "comparison note explaining match or gap against source behavior",
+            "review decision before source behavior equivalence promotion",
+            "browser interior screenshot or state capture",
+            "workboard panel state capture",
+            "telemetry panel state capture",
+            "source behavior note tied to latest command proof",
+            "source-anchor gap burn-down or explicit waiver",
+            "review decision recorded before any source-equivalence promotion"
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "unityBrowserPilotAccepted": false,
+            "physicalPhoneAccepted": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "roomIndex": 3,
+          "roomName": "Comms",
+          "panel": "Comms Command And Control Panel",
+          "socket": "comms-hapa-sprite-development-card-socket",
+          "duty": "route workflow: Comms",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / route workflow: Comms",
+          "sourceCommandProofState": "passed_command_available_for_comparison",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "commandProofState": "source_command_observed_not_equivalent",
+          "browserEvidenceState": "required_not_captured",
+          "workboardEvidenceState": "required_not_captured",
+          "telemetryEvidenceState": "required_not_captured",
+          "comparisonState": "comparison_ready_needs_capture_and_review",
+          "missingEvidence": [
+            "browser room capture comparison",
+            "workboard projection comparison",
+            "telemetry snapshot comparison"
+          ],
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "workboard or telemetry capture when the room claims operational state",
+            "comparison note explaining match or gap against source behavior",
+            "review decision before source behavior equivalence promotion",
+            "browser interior screenshot or state capture",
+            "workboard panel state capture",
+            "telemetry panel state capture",
+            "source behavior note tied to latest command proof",
+            "source-anchor gap burn-down or explicit waiver",
+            "review decision recorded before any source-equivalence promotion"
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "unityBrowserPilotAccepted": false,
+            "physicalPhoneAccepted": false,
+            "fullParityVerified": false
+          }
+        }
+      ],
+      "nextReviewActions": [
+        "open http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-sprite-development&v=phase13-source-equivalence-v7",
+        "capture browser interior room labels, sockets, workboard panel, telemetry panel, and truth labels",
+        "compare captured generated behavior against source anchors and latest command proof output",
+        "burn down or explicitly waive missing source anchors before any equivalence gate",
+        "record per-room match/gap decisions before any source-equivalence promotion"
+      ],
+      "noGoClaims": [
+        "This Batch 9 comparison does not verify source behavior equivalence.",
+        "This Batch 9 comparison does not verify Unity runtime acceptance.",
+        "This Batch 9 comparison does not verify physical phone acceptance.",
+        "This Batch 9 comparison does not verify full parity."
+      ],
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "unityBrowserPilotAccepted": false,
+        "physicalPhoneAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    },
+    {
+      "nodeId": "hapa-ac",
+      "displayName": "hapa-ac",
+      "sourcePath": "$HOME/Desktop/hapa-ac",
+      "parityTier": "browser_walkable_pilot",
+      "shipClass": "Utility Scout",
+      "promotionBatch": "source_behavior_batch_9_next_uncovered_browser_pilots",
+      "selectionIndex": 1,
+      "selectionReason": "deterministic_next_uncovered_release_matrix_browser_pilot_after_batch1_batch2_batch3_batch4_batch5_batch6_batch7_batch8_source_gates",
+      "releaseMatrixRow": {
+        "releaseLane": "operator_demo_browser_pilot",
+        "browserRuntimeStatus": "browser_runtime_pilot",
+        "unityRuntimeStatus": "acceptance_pending",
+        "sourceBehaviorStatus": "generated_source_spec_pending_runtime",
+        "phoneAcceptanceStatus": "prototype_phone_preview_ready",
+        "contentEvidenceStatus": "not_captured",
+        "buildoutStage": "prototype_expanded",
+        "roomCount": 4,
+        "parityScore": 67,
+        "nextGate": "verify Unity runtime/presenter parity",
+        "blockingGaps": [
+          "Unity runtime parity not yet verified for promoted pilot",
+          "original/reference behavior parity proof not yet recorded",
+          "physical phone per-node acceptance not yet recorded"
+        ]
+      },
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "behaviorHypothesis": {
+        "nodeRole": "Discovered local Hapa directory",
+        "nodeMeaning": "Detected by Quest Keeper directory scan; verify README/source before treating as canonical.",
+        "packageName": null,
+        "packageScripts": [
+          "start",
+          "health",
+          "smoke"
+        ],
+        "shipClass": "Utility Scout",
+        "runtimeBacked": false,
+        "buildableCard": false,
+        "walkableInterior": false
+      },
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v13.json",
+        "proofTaskId": "phase13-runtime-browser-source-proof-runs-v13",
+        "generatedAt": "2026-06-04T04:38:00.914Z",
+        "command": "npm --silent run smoke",
+        "cwd": "$HOME/Desktop/hapa-ac",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 125,
+        "stdoutTail": "hapa-ac smoke ok\n",
+        "stderrTail": "",
+        "outputHash": "3464e897184b7da27939edc2d3d0796b478d70e1a05af673d9c546ac22a1db64",
+        "proofState": "source_command_observed_not_equivalent"
+      },
+      "sourceAnchorCoverage": {
+        "total": 10,
+        "verifiedOrObserved": 6,
+        "missing": 4,
+        "statusCounts": {
+          "verified": 5,
+          "observed_source": 1,
+          "missing": 4
+        }
+      },
+      "evidenceCoverage": {
+        "commandProofPassed": true,
+        "browserRouteDeclared": true,
+        "workboardRouteDeclared": true,
+        "telemetryAdapterDeclared": true,
+        "roomContractsDeclared": 4,
+        "sourceBehaviorTargetsDeclared": 4
+      },
+      "browserProof": {
+        "route": "http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-ac&v=phase13-source-equivalence-v7",
+        "expectedEvidence": "Interior route renders selected ship, room labels, node console, workboard surface, and truth boundary labels.",
+        "proofState": "requirements_ready_not_verified"
+      },
+      "workboardProof": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-ac",
+        "expectedEvidence": "Open node workboard in the ship interior and verify task state matches the append-only board projection.",
+        "proofState": "requirements_ready_not_verified"
+      },
+      "telemetryProof": {
+        "adapterStatus": "source_and_board_only",
+        "repoDirtyCount": 0,
+        "boardPressureBand": "medium",
+        "expectedEvidence": "Record node-specific telemetry refresh and compare it to repo/runtime source data.",
+        "proofState": "requirements_ready_not_verified"
+      },
+      "readOnlyChecks": [
+        {
+          "id": "source-doc-contract",
+          "type": "source_inspection",
+          "command": "inspect README/AGENTS/manifest without mutation",
+          "expectedEvidence": "Source purpose, supported commands, and operating boundaries are quoted or summarized with file links.",
+          "mutationAllowed": false,
+          "reviewState": "evidence_required"
+        },
+        {
+          "id": "board-projection-check",
+          "type": "board_read",
+          "command": "read Overwatch/Quest Keeper projection for this node",
+          "expectedEvidence": "Ship workboard counts match append-only board projection.",
+          "mutationAllowed": false,
+          "reviewState": "evidence_required"
+        },
+        {
+          "id": "ship-room-route-check",
+          "type": "browser_read",
+          "command": "open browser interior for hapa-ac and verify room/panel/socket labels",
+          "expectedEvidence": "Browser route shows the expected ship rooms and source-behavior panel labels.",
+          "mutationAllowed": false,
+          "reviewState": "evidence_required"
+        },
+        {
+          "id": "telemetry-refresh-check",
+          "type": "telemetry_read",
+          "command": "run/read safe telemetry snapshot",
+          "expectedEvidence": "Telemetry panel reports repo/runtime signal from the same source path.",
+          "mutationAllowed": false,
+          "reviewState": "evidence_required"
+        },
+        {
+          "id": "ship-truth-boundary-check",
+          "type": "contract_read",
+          "command": "compare hapa-ac generated ship state against current parity contract",
+          "expectedEvidence": "Parity tier remains browser_walkable_pilot; no source/full parity claim is made by generated representation alone.",
+          "mutationAllowed": false,
+          "reviewState": "evidence_required"
+        },
+        {
+          "id": "source-entrypoint-gap",
+          "type": "gap",
+          "command": "define a read-only source behavior check before equivalence can be claimed",
+          "expectedEvidence": "A source-specific command/API/CLI/doc check is selected and added to the adapter.",
+          "mutationAllowed": false,
+          "reviewState": "evidence_required"
+        }
+      ],
+      "comparisonState": "comparison_ready_needs_browser_workboard_telemetry_capture",
+      "manualReviewRequired": true,
+      "roomComparisons": [
+        {
+          "roomIndex": 0,
+          "roomName": "Bridge",
+          "panel": "Bridge Source Scout Panel",
+          "socket": "bridge-hapa-ac-card-socket",
+          "duty": "survey node: Bridge",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / survey node: Bridge",
+          "sourceCommandProofState": "passed_command_available_for_comparison",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "commandProofState": "source_command_observed_not_equivalent",
+          "browserEvidenceState": "required_not_captured",
+          "workboardEvidenceState": "required_not_captured",
+          "telemetryEvidenceState": "required_not_captured",
+          "comparisonState": "comparison_ready_needs_capture_and_review",
+          "missingEvidence": [
+            "browser room capture comparison",
+            "workboard projection comparison",
+            "telemetry snapshot comparison"
+          ],
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "workboard or telemetry capture when the room claims operational state",
+            "comparison note explaining match or gap against source behavior",
+            "review decision before source behavior equivalence promotion",
+            "browser interior screenshot or state capture",
+            "workboard panel state capture",
+            "telemetry panel state capture",
+            "source behavior note tied to latest command proof",
+            "source-anchor gap burn-down or explicit waiver",
+            "review decision recorded before any source-equivalence promotion"
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "unityBrowserPilotAccepted": false,
+            "physicalPhoneAccepted": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "roomIndex": 1,
+          "roomName": "Utility Bay",
+          "panel": "Utility Bay Source Scout Panel",
+          "socket": "utility-bay-hapa-ac-card-socket",
+          "duty": "survey node: Utility Bay",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / survey node: Utility Bay",
+          "sourceCommandProofState": "passed_command_available_for_comparison",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "commandProofState": "source_command_observed_not_equivalent",
+          "browserEvidenceState": "required_not_captured",
+          "workboardEvidenceState": "required_not_captured",
+          "telemetryEvidenceState": "required_not_captured",
+          "comparisonState": "comparison_ready_needs_capture_and_review",
+          "missingEvidence": [
+            "browser room capture comparison",
+            "workboard projection comparison",
+            "telemetry snapshot comparison"
+          ],
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "workboard or telemetry capture when the room claims operational state",
+            "comparison note explaining match or gap against source behavior",
+            "review decision before source behavior equivalence promotion",
+            "browser interior screenshot or state capture",
+            "workboard panel state capture",
+            "telemetry panel state capture",
+            "source behavior note tied to latest command proof",
+            "source-anchor gap burn-down or explicit waiver",
+            "review decision recorded before any source-equivalence promotion"
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "unityBrowserPilotAccepted": false,
+            "physicalPhoneAccepted": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "roomIndex": 2,
+          "roomName": "Cargo Rack",
+          "panel": "Cargo Rack Source Scout Panel",
+          "socket": "cargo-rack-hapa-ac-card-socket",
+          "duty": "survey node: Cargo Rack",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / survey node: Cargo Rack",
+          "sourceCommandProofState": "passed_command_available_for_comparison",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "commandProofState": "source_command_observed_not_equivalent",
+          "browserEvidenceState": "required_not_captured",
+          "workboardEvidenceState": "required_not_captured",
+          "telemetryEvidenceState": "required_not_captured",
+          "comparisonState": "comparison_ready_needs_capture_and_review",
+          "missingEvidence": [
+            "browser room capture comparison",
+            "workboard projection comparison",
+            "telemetry snapshot comparison"
+          ],
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "workboard or telemetry capture when the room claims operational state",
+            "comparison note explaining match or gap against source behavior",
+            "review decision before source behavior equivalence promotion",
+            "browser interior screenshot or state capture",
+            "workboard panel state capture",
+            "telemetry panel state capture",
+            "source behavior note tied to latest command proof",
+            "source-anchor gap burn-down or explicit waiver",
+            "review decision recorded before any source-equivalence promotion"
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "unityBrowserPilotAccepted": false,
+            "physicalPhoneAccepted": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "roomIndex": 3,
+          "roomName": "Review Console",
+          "panel": "Review Console Source Scout Panel",
+          "socket": "review-console-hapa-ac-card-socket",
+          "duty": "survey node: Review Console",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / survey node: Review Console",
+          "sourceCommandProofState": "passed_command_available_for_comparison",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "commandProofState": "source_command_observed_not_equivalent",
+          "browserEvidenceState": "required_not_captured",
+          "workboardEvidenceState": "required_not_captured",
+          "telemetryEvidenceState": "required_not_captured",
+          "comparisonState": "comparison_ready_needs_capture_and_review",
+          "missingEvidence": [
+            "browser room capture comparison",
+            "workboard projection comparison",
+            "telemetry snapshot comparison"
+          ],
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "workboard or telemetry capture when the room claims operational state",
+            "comparison note explaining match or gap against source behavior",
+            "review decision before source behavior equivalence promotion",
+            "browser interior screenshot or state capture",
+            "workboard panel state capture",
+            "telemetry panel state capture",
+            "source behavior note tied to latest command proof",
+            "source-anchor gap burn-down or explicit waiver",
+            "review decision recorded before any source-equivalence promotion"
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "unityBrowserPilotAccepted": false,
+            "physicalPhoneAccepted": false,
+            "fullParityVerified": false
+          }
+        }
+      ],
+      "nextReviewActions": [
+        "open http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-ac&v=phase13-source-equivalence-v7",
+        "capture browser interior room labels, sockets, workboard panel, telemetry panel, and truth labels",
+        "compare captured generated behavior against source anchors and latest command proof output",
+        "burn down or explicitly waive missing source anchors before any equivalence gate",
+        "record per-room match/gap decisions before any source-equivalence promotion"
+      ],
+      "noGoClaims": [
+        "This Batch 9 comparison does not verify source behavior equivalence.",
+        "This Batch 9 comparison does not verify Unity runtime acceptance.",
+        "This Batch 9 comparison does not verify physical phone acceptance.",
+        "This Batch 9 comparison does not verify full parity."
+      ],
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "unityBrowserPilotAccepted": false,
+        "physicalPhoneAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    },
+    {
+      "nodeId": "hapa-artifacts",
+      "displayName": "hapa-artifacts",
+      "sourcePath": "$HOME/Desktop/hapa-artifacts",
+      "parityTier": "browser_walkable_pilot",
+      "shipClass": "Utility Scout",
+      "promotionBatch": "source_behavior_batch_9_next_uncovered_browser_pilots",
+      "selectionIndex": 2,
+      "selectionReason": "deterministic_next_uncovered_release_matrix_browser_pilot_after_batch1_batch2_batch3_batch4_batch5_batch6_batch7_batch8_source_gates",
+      "releaseMatrixRow": {
+        "releaseLane": "operator_demo_browser_pilot",
+        "browserRuntimeStatus": "browser_runtime_pilot",
+        "unityRuntimeStatus": "acceptance_pending",
+        "sourceBehaviorStatus": "browser_walkable_pilot_source_pending",
+        "phoneAcceptanceStatus": "agent_local_acceptance_ready",
+        "contentEvidenceStatus": "not_captured",
+        "buildoutStage": "runtime_built_out",
+        "roomCount": 4,
+        "parityScore": 67,
+        "nextGate": "verify Unity runtime/presenter parity",
+        "blockingGaps": [
+          "Unity runtime parity not yet verified for promoted pilot",
+          "original/reference behavior parity proof not yet recorded",
+          "physical phone per-node acceptance not yet recorded"
+        ]
+      },
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "behaviorHypothesis": {
+        "nodeRole": "Discovered local Hapa directory",
+        "nodeMeaning": "Detected by Quest Keeper directory scan; verify README/source before treating as canonical.",
+        "packageName": null,
+        "packageScripts": [],
+        "shipClass": "Utility Scout",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v12.json",
+        "proofTaskId": "phase13-runtime-browser-source-proof-runs-v12",
+        "generatedAt": "2026-06-03T23:58:04.527Z",
+        "command": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY",
+        "cwd": "$HOME/Desktop/hapa-artifacts",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 50,
+        "stdoutTail": "OK\n",
+        "stderrTail": "",
+        "outputHash": "3443bb5b383ae23fa47b952f83bf263a199d274cde859b4402cd5d2f0f737bac",
+        "proofState": "source_command_observed_not_equivalent"
+      },
+      "sourceAnchorCoverage": {
+        "total": 10,
+        "verifiedOrObserved": 1,
+        "missing": 9,
+        "statusCounts": {
+          "verified": 1,
+          "missing": 9
+        }
+      },
+      "evidenceCoverage": {
+        "commandProofPassed": true,
+        "browserRouteDeclared": true,
+        "workboardRouteDeclared": true,
+        "telemetryAdapterDeclared": true,
+        "roomContractsDeclared": 4,
+        "sourceBehaviorTargetsDeclared": 4
+      },
+      "browserProof": {
+        "route": "http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-artifacts&v=phase13-source-equivalence-v7",
+        "expectedEvidence": "Interior route renders selected ship, room labels, node console, workboard surface, and truth boundary labels.",
+        "proofState": "requirements_ready_not_verified"
+      },
+      "workboardProof": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-artifacts",
+        "expectedEvidence": "Open node workboard in the ship interior and verify task state matches the append-only board projection.",
+        "proofState": "requirements_ready_not_verified"
+      },
+      "telemetryProof": {
+        "adapterStatus": "source_and_board_only",
+        "repoDirtyCount": 0,
+        "boardPressureBand": "medium",
+        "expectedEvidence": "Record node-specific telemetry refresh and compare it to repo/runtime source data.",
+        "proofState": "requirements_ready_not_verified"
+      },
+      "readOnlyChecks": [
+        {
+          "id": "source-doc-contract",
+          "type": "source_inspection",
+          "command": "inspect README/AGENTS/manifest without mutation",
+          "expectedEvidence": "Source purpose, supported commands, and operating boundaries are quoted or summarized with file links.",
+          "mutationAllowed": false,
+          "reviewState": "evidence_required"
+        },
+        {
+          "id": "board-projection-check",
+          "type": "board_read",
+          "command": "read Overwatch/Quest Keeper projection for this node",
+          "expectedEvidence": "Ship workboard counts match append-only board projection.",
+          "mutationAllowed": false,
+          "reviewState": "evidence_required"
+        },
+        {
+          "id": "ship-room-route-check",
+          "type": "browser_read",
+          "command": "open browser interior for hapa-artifacts and verify room/panel/socket labels",
+          "expectedEvidence": "Browser route shows the expected ship rooms and source-behavior panel labels.",
+          "mutationAllowed": false,
+          "reviewState": "evidence_required"
+        },
+        {
+          "id": "telemetry-refresh-check",
+          "type": "telemetry_read",
+          "command": "run/read safe telemetry snapshot",
+          "expectedEvidence": "Telemetry panel reports repo/runtime signal from the same source path.",
+          "mutationAllowed": false,
+          "reviewState": "evidence_required"
+        },
+        {
+          "id": "ship-truth-boundary-check",
+          "type": "contract_read",
+          "command": "compare hapa-artifacts generated ship state against current parity contract",
+          "expectedEvidence": "Parity tier remains browser_walkable_pilot; no source/full parity claim is made by generated representation alone.",
+          "mutationAllowed": false,
+          "reviewState": "evidence_required"
+        },
+        {
+          "id": "source-entrypoint-gap",
+          "type": "gap",
+          "command": "define a read-only source behavior check before equivalence can be claimed",
+          "expectedEvidence": "A source-specific command/API/CLI/doc check is selected and added to the adapter.",
+          "mutationAllowed": false,
+          "reviewState": "evidence_required"
+        }
+      ],
+      "comparisonState": "comparison_ready_needs_browser_workboard_telemetry_capture",
+      "manualReviewRequired": true,
+      "roomComparisons": [
+        {
+          "roomIndex": 0,
+          "roomName": "Bridge",
+          "panel": "Bridge Source Scout Panel",
+          "socket": "bridge-hapa-artifacts-card-socket",
+          "duty": "survey node: Bridge",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / survey node: Bridge",
+          "sourceCommandProofState": "passed_command_available_for_comparison",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "commandProofState": "source_command_observed_not_equivalent",
+          "browserEvidenceState": "required_not_captured",
+          "workboardEvidenceState": "required_not_captured",
+          "telemetryEvidenceState": "required_not_captured",
+          "comparisonState": "comparison_ready_needs_capture_and_review",
+          "missingEvidence": [
+            "browser room capture comparison",
+            "workboard projection comparison",
+            "telemetry snapshot comparison"
+          ],
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "workboard or telemetry capture when the room claims operational state",
+            "comparison note explaining match or gap against source behavior",
+            "review decision before source behavior equivalence promotion",
+            "browser interior screenshot or state capture",
+            "workboard panel state capture",
+            "telemetry panel state capture",
+            "source behavior note tied to latest command proof",
+            "source-anchor gap burn-down or explicit waiver",
+            "review decision recorded before any source-equivalence promotion"
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "unityBrowserPilotAccepted": false,
+            "physicalPhoneAccepted": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "roomIndex": 1,
+          "roomName": "Utility Bay",
+          "panel": "Utility Bay Source Scout Panel",
+          "socket": "utility-bay-hapa-artifacts-card-socket",
+          "duty": "survey node: Utility Bay",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / survey node: Utility Bay",
+          "sourceCommandProofState": "passed_command_available_for_comparison",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "commandProofState": "source_command_observed_not_equivalent",
+          "browserEvidenceState": "required_not_captured",
+          "workboardEvidenceState": "required_not_captured",
+          "telemetryEvidenceState": "required_not_captured",
+          "comparisonState": "comparison_ready_needs_capture_and_review",
+          "missingEvidence": [
+            "browser room capture comparison",
+            "workboard projection comparison",
+            "telemetry snapshot comparison"
+          ],
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "workboard or telemetry capture when the room claims operational state",
+            "comparison note explaining match or gap against source behavior",
+            "review decision before source behavior equivalence promotion",
+            "browser interior screenshot or state capture",
+            "workboard panel state capture",
+            "telemetry panel state capture",
+            "source behavior note tied to latest command proof",
+            "source-anchor gap burn-down or explicit waiver",
+            "review decision recorded before any source-equivalence promotion"
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "unityBrowserPilotAccepted": false,
+            "physicalPhoneAccepted": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "roomIndex": 2,
+          "roomName": "Cargo Rack",
+          "panel": "Cargo Rack Source Scout Panel",
+          "socket": "cargo-rack-hapa-artifacts-card-socket",
+          "duty": "survey node: Cargo Rack",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / survey node: Cargo Rack",
+          "sourceCommandProofState": "passed_command_available_for_comparison",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "commandProofState": "source_command_observed_not_equivalent",
+          "browserEvidenceState": "required_not_captured",
+          "workboardEvidenceState": "required_not_captured",
+          "telemetryEvidenceState": "required_not_captured",
+          "comparisonState": "comparison_ready_needs_capture_and_review",
+          "missingEvidence": [
+            "browser room capture comparison",
+            "workboard projection comparison",
+            "telemetry snapshot comparison"
+          ],
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "workboard or telemetry capture when the room claims operational state",
+            "comparison note explaining match or gap against source behavior",
+            "review decision before source behavior equivalence promotion",
+            "browser interior screenshot or state capture",
+            "workboard panel state capture",
+            "telemetry panel state capture",
+            "source behavior note tied to latest command proof",
+            "source-anchor gap burn-down or explicit waiver",
+            "review decision recorded before any source-equivalence promotion"
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "unityBrowserPilotAccepted": false,
+            "physicalPhoneAccepted": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "roomIndex": 3,
+          "roomName": "Review Console",
+          "panel": "Review Console Source Scout Panel",
+          "socket": "review-console-hapa-artifacts-card-socket",
+          "duty": "survey node: Review Console",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / survey node: Review Console",
+          "sourceCommandProofState": "passed_command_available_for_comparison",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "commandProofState": "source_command_observed_not_equivalent",
+          "browserEvidenceState": "required_not_captured",
+          "workboardEvidenceState": "required_not_captured",
+          "telemetryEvidenceState": "required_not_captured",
+          "comparisonState": "comparison_ready_needs_capture_and_review",
+          "missingEvidence": [
+            "browser room capture comparison",
+            "workboard projection comparison",
+            "telemetry snapshot comparison"
+          ],
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "workboard or telemetry capture when the room claims operational state",
+            "comparison note explaining match or gap against source behavior",
+            "review decision before source behavior equivalence promotion",
+            "browser interior screenshot or state capture",
+            "workboard panel state capture",
+            "telemetry panel state capture",
+            "source behavior note tied to latest command proof",
+            "source-anchor gap burn-down or explicit waiver",
+            "review decision recorded before any source-equivalence promotion"
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "unityBrowserPilotAccepted": false,
+            "physicalPhoneAccepted": false,
+            "fullParityVerified": false
+          }
+        }
+      ],
+      "nextReviewActions": [
+        "open http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-artifacts&v=phase13-source-equivalence-v7",
+        "capture browser interior room labels, sockets, workboard panel, telemetry panel, and truth labels",
+        "compare captured generated behavior against source anchors and latest command proof output",
+        "burn down or explicitly waive missing source anchors before any equivalence gate",
+        "record per-room match/gap decisions before any source-equivalence promotion"
+      ],
+      "noGoClaims": [
+        "This Batch 9 comparison does not verify source behavior equivalence.",
+        "This Batch 9 comparison does not verify Unity runtime acceptance.",
+        "This Batch 9 comparison does not verify physical phone acceptance.",
+        "This Batch 9 comparison does not verify full parity."
+      ],
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "unityBrowserPilotAccepted": false,
+        "physicalPhoneAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    },
+    {
+      "nodeId": "hapa-cu",
+      "displayName": "hapa-cu",
+      "sourcePath": "$HOME/Desktop/hapa-cu",
+      "parityTier": "browser_walkable_pilot",
+      "shipClass": "Utility Scout",
+      "promotionBatch": "source_behavior_batch_9_next_uncovered_browser_pilots",
+      "selectionIndex": 3,
+      "selectionReason": "deterministic_next_uncovered_release_matrix_browser_pilot_after_batch1_batch2_batch3_batch4_batch5_batch6_batch7_batch8_source_gates",
+      "releaseMatrixRow": {
+        "releaseLane": "operator_demo_browser_pilot",
+        "browserRuntimeStatus": "browser_runtime_pilot",
+        "unityRuntimeStatus": "acceptance_pending",
+        "sourceBehaviorStatus": "browser_walkable_pilot_source_pending",
+        "phoneAcceptanceStatus": "agent_local_acceptance_ready",
+        "contentEvidenceStatus": "not_captured",
+        "buildoutStage": "runtime_built_out",
+        "roomCount": 4,
+        "parityScore": 67,
+        "nextGate": "verify Unity runtime/presenter parity",
+        "blockingGaps": [
+          "Unity runtime parity not yet verified for promoted pilot",
+          "original/reference behavior parity proof not yet recorded",
+          "physical phone per-node acceptance not yet recorded"
+        ]
+      },
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "behaviorHypothesis": {
+        "nodeRole": "Discovered local Hapa directory",
+        "nodeMeaning": "Detected by Quest Keeper directory scan; verify README/source before treating as canonical.",
+        "packageName": null,
+        "packageScripts": [],
+        "shipClass": "Utility Scout",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v12.json",
+        "proofTaskId": "phase13-runtime-browser-source-proof-runs-v12",
+        "generatedAt": "2026-06-03T23:58:04.527Z",
+        "command": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY",
+        "cwd": "$HOME/Desktop/hapa-cu",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 42,
+        "stdoutTail": "OK\n",
+        "stderrTail": "",
+        "outputHash": "3443bb5b383ae23fa47b952f83bf263a199d274cde859b4402cd5d2f0f737bac",
+        "proofState": "source_command_observed_not_equivalent"
+      },
+      "sourceAnchorCoverage": {
+        "total": 10,
+        "verifiedOrObserved": 3,
+        "missing": 7,
+        "statusCounts": {
+          "verified": 1,
+          "missing": 7,
+          "observed_source": 2
+        }
+      },
+      "evidenceCoverage": {
+        "commandProofPassed": true,
+        "browserRouteDeclared": true,
+        "workboardRouteDeclared": true,
+        "telemetryAdapterDeclared": true,
+        "roomContractsDeclared": 4,
+        "sourceBehaviorTargetsDeclared": 4
+      },
+      "browserProof": {
+        "route": "http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-cu&v=phase13-source-equivalence-v7",
+        "expectedEvidence": "Interior route renders selected ship, room labels, node console, workboard surface, and truth boundary labels.",
+        "proofState": "requirements_ready_not_verified"
+      },
+      "workboardProof": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-cu",
+        "expectedEvidence": "Open node workboard in the ship interior and verify task state matches the append-only board projection.",
+        "proofState": "requirements_ready_not_verified"
+      },
+      "telemetryProof": {
+        "adapterStatus": "source_and_board_only",
+        "repoDirtyCount": 0,
+        "boardPressureBand": "medium",
+        "expectedEvidence": "Record node-specific telemetry refresh and compare it to repo/runtime source data.",
+        "proofState": "requirements_ready_not_verified"
+      },
+      "readOnlyChecks": [
+        {
+          "id": "source-doc-contract",
+          "type": "source_inspection",
+          "command": "inspect README/AGENTS/manifest without mutation",
+          "expectedEvidence": "Source purpose, supported commands, and operating boundaries are quoted or summarized with file links.",
+          "mutationAllowed": false,
+          "reviewState": "evidence_required"
+        },
+        {
+          "id": "board-projection-check",
+          "type": "board_read",
+          "command": "read Overwatch/Quest Keeper projection for this node",
+          "expectedEvidence": "Ship workboard counts match append-only board projection.",
+          "mutationAllowed": false,
+          "reviewState": "evidence_required"
+        },
+        {
+          "id": "ship-room-route-check",
+          "type": "browser_read",
+          "command": "open browser interior for hapa-cu and verify room/panel/socket labels",
+          "expectedEvidence": "Browser route shows the expected ship rooms and source-behavior panel labels.",
+          "mutationAllowed": false,
+          "reviewState": "evidence_required"
+        },
+        {
+          "id": "telemetry-refresh-check",
+          "type": "telemetry_read",
+          "command": "run/read safe telemetry snapshot",
+          "expectedEvidence": "Telemetry panel reports repo/runtime signal from the same source path.",
+          "mutationAllowed": false,
+          "reviewState": "evidence_required"
+        },
+        {
+          "id": "ship-truth-boundary-check",
+          "type": "contract_read",
+          "command": "compare hapa-cu generated ship state against current parity contract",
+          "expectedEvidence": "Parity tier remains browser_walkable_pilot; no source/full parity claim is made by generated representation alone.",
+          "mutationAllowed": false,
+          "reviewState": "evidence_required"
+        },
+        {
+          "id": "source-entrypoint-gap",
+          "type": "gap",
+          "command": "define a read-only source behavior check before equivalence can be claimed",
+          "expectedEvidence": "A source-specific command/API/CLI/doc check is selected and added to the adapter.",
+          "mutationAllowed": false,
+          "reviewState": "evidence_required"
+        }
+      ],
+      "comparisonState": "comparison_ready_needs_browser_workboard_telemetry_capture",
+      "manualReviewRequired": true,
+      "roomComparisons": [
+        {
+          "roomIndex": 0,
+          "roomName": "Bridge",
+          "panel": "Bridge Source Scout Panel",
+          "socket": "bridge-hapa-cu-card-socket",
+          "duty": "survey node: Bridge",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / survey node: Bridge",
+          "sourceCommandProofState": "passed_command_available_for_comparison",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "commandProofState": "source_command_observed_not_equivalent",
+          "browserEvidenceState": "required_not_captured",
+          "workboardEvidenceState": "required_not_captured",
+          "telemetryEvidenceState": "required_not_captured",
+          "comparisonState": "comparison_ready_needs_capture_and_review",
+          "missingEvidence": [
+            "browser room capture comparison",
+            "workboard projection comparison",
+            "telemetry snapshot comparison"
+          ],
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "workboard or telemetry capture when the room claims operational state",
+            "comparison note explaining match or gap against source behavior",
+            "review decision before source behavior equivalence promotion",
+            "browser interior screenshot or state capture",
+            "workboard panel state capture",
+            "telemetry panel state capture",
+            "source behavior note tied to latest command proof",
+            "source-anchor gap burn-down or explicit waiver",
+            "review decision recorded before any source-equivalence promotion"
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "unityBrowserPilotAccepted": false,
+            "physicalPhoneAccepted": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "roomIndex": 1,
+          "roomName": "Utility Bay",
+          "panel": "Utility Bay Source Scout Panel",
+          "socket": "utility-bay-hapa-cu-card-socket",
+          "duty": "survey node: Utility Bay",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / survey node: Utility Bay",
+          "sourceCommandProofState": "passed_command_available_for_comparison",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "commandProofState": "source_command_observed_not_equivalent",
+          "browserEvidenceState": "required_not_captured",
+          "workboardEvidenceState": "required_not_captured",
+          "telemetryEvidenceState": "required_not_captured",
+          "comparisonState": "comparison_ready_needs_capture_and_review",
+          "missingEvidence": [
+            "browser room capture comparison",
+            "workboard projection comparison",
+            "telemetry snapshot comparison"
+          ],
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "workboard or telemetry capture when the room claims operational state",
+            "comparison note explaining match or gap against source behavior",
+            "review decision before source behavior equivalence promotion",
+            "browser interior screenshot or state capture",
+            "workboard panel state capture",
+            "telemetry panel state capture",
+            "source behavior note tied to latest command proof",
+            "source-anchor gap burn-down or explicit waiver",
+            "review decision recorded before any source-equivalence promotion"
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "unityBrowserPilotAccepted": false,
+            "physicalPhoneAccepted": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "roomIndex": 2,
+          "roomName": "Cargo Rack",
+          "panel": "Cargo Rack Source Scout Panel",
+          "socket": "cargo-rack-hapa-cu-card-socket",
+          "duty": "survey node: Cargo Rack",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / survey node: Cargo Rack",
+          "sourceCommandProofState": "passed_command_available_for_comparison",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "commandProofState": "source_command_observed_not_equivalent",
+          "browserEvidenceState": "required_not_captured",
+          "workboardEvidenceState": "required_not_captured",
+          "telemetryEvidenceState": "required_not_captured",
+          "comparisonState": "comparison_ready_needs_capture_and_review",
+          "missingEvidence": [
+            "browser room capture comparison",
+            "workboard projection comparison",
+            "telemetry snapshot comparison"
+          ],
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "workboard or telemetry capture when the room claims operational state",
+            "comparison note explaining match or gap against source behavior",
+            "review decision before source behavior equivalence promotion",
+            "browser interior screenshot or state capture",
+            "workboard panel state capture",
+            "telemetry panel state capture",
+            "source behavior note tied to latest command proof",
+            "source-anchor gap burn-down or explicit waiver",
+            "review decision recorded before any source-equivalence promotion"
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "unityBrowserPilotAccepted": false,
+            "physicalPhoneAccepted": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "roomIndex": 3,
+          "roomName": "Review Console",
+          "panel": "Review Console Source Scout Panel",
+          "socket": "review-console-hapa-cu-card-socket",
+          "duty": "survey node: Review Console",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / survey node: Review Console",
+          "sourceCommandProofState": "passed_command_available_for_comparison",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "commandProofState": "source_command_observed_not_equivalent",
+          "browserEvidenceState": "required_not_captured",
+          "workboardEvidenceState": "required_not_captured",
+          "telemetryEvidenceState": "required_not_captured",
+          "comparisonState": "comparison_ready_needs_capture_and_review",
+          "missingEvidence": [
+            "browser room capture comparison",
+            "workboard projection comparison",
+            "telemetry snapshot comparison"
+          ],
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "workboard or telemetry capture when the room claims operational state",
+            "comparison note explaining match or gap against source behavior",
+            "review decision before source behavior equivalence promotion",
+            "browser interior screenshot or state capture",
+            "workboard panel state capture",
+            "telemetry panel state capture",
+            "source behavior note tied to latest command proof",
+            "source-anchor gap burn-down or explicit waiver",
+            "review decision recorded before any source-equivalence promotion"
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "unityBrowserPilotAccepted": false,
+            "physicalPhoneAccepted": false,
+            "fullParityVerified": false
+          }
+        }
+      ],
+      "nextReviewActions": [
+        "open http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-cu&v=phase13-source-equivalence-v7",
+        "capture browser interior room labels, sockets, workboard panel, telemetry panel, and truth labels",
+        "compare captured generated behavior against source anchors and latest command proof output",
+        "burn down or explicitly waive missing source anchors before any equivalence gate",
+        "record per-room match/gap decisions before any source-equivalence promotion"
+      ],
+      "noGoClaims": [
+        "This Batch 9 comparison does not verify source behavior equivalence.",
+        "This Batch 9 comparison does not verify Unity runtime acceptance.",
+        "This Batch 9 comparison does not verify physical phone acceptance.",
+        "This Batch 9 comparison does not verify full parity."
+      ],
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "unityBrowserPilotAccepted": false,
+        "physicalPhoneAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    },
+    {
+      "nodeId": "hapa-engines",
+      "displayName": "hapa_engines",
+      "sourcePath": "$HOME/hapa_engines",
+      "parityTier": "browser_walkable_pilot",
+      "shipClass": "Utility Scout",
+      "promotionBatch": "source_behavior_batch_9_next_uncovered_browser_pilots",
+      "selectionIndex": 4,
+      "selectionReason": "deterministic_next_uncovered_release_matrix_browser_pilot_after_batch1_batch2_batch3_batch4_batch5_batch6_batch7_batch8_source_gates",
+      "releaseMatrixRow": {
+        "releaseLane": "operator_demo_browser_pilot",
+        "browserRuntimeStatus": "browser_runtime_pilot",
+        "unityRuntimeStatus": "acceptance_pending",
+        "sourceBehaviorStatus": "browser_walkable_pilot_source_pending",
+        "phoneAcceptanceStatus": "agent_local_acceptance_ready",
+        "contentEvidenceStatus": "not_captured",
+        "buildoutStage": "runtime_built_out",
+        "roomCount": 4,
+        "parityScore": 67,
+        "nextGate": "verify Unity runtime/presenter parity",
+        "blockingGaps": [
+          "Unity runtime parity not yet verified for promoted pilot",
+          "original/reference behavior parity proof not yet recorded",
+          "physical phone per-node acceptance not yet recorded"
+        ]
+      },
+      "runtimeBacked": true,
+      "buildableCard": true,
+      "walkableInterior": true,
+      "unityRuntimeVerified": false,
+      "behaviorHypothesis": {
+        "nodeRole": "Discovered local Hapa directory",
+        "nodeMeaning": "Detected by Quest Keeper directory scan; verify README/source before treating as canonical.",
+        "packageName": null,
+        "packageScripts": [],
+        "shipClass": "Utility Scout",
+        "runtimeBacked": true,
+        "buildableCard": true,
+        "walkableInterior": true
+      },
+      "latestCommandProof": {
+        "proofFile": "phase13_runtime_browser_source_proof_runs_v12.json",
+        "proofTaskId": "phase13-runtime-browser-source-proof-runs-v12",
+        "generatedAt": "2026-06-03T23:58:04.527Z",
+        "command": "bash -lc python3 - <<'PY'\nimport os\nimport py_compile\nfor root, dirs, files in os.walk('.'):\n    dirs[:] = [d for d in dirs if d not in {'.venv', '.conda-env', 'venv', 'node_modules', '.git'}]\n    for fn in files:\n        if fn.endswith('.py'):\n            py_compile.compile(os.path.join(root, fn), doraise=True)\nprint('OK')\nPY",
+        "cwd": "$HOME/hapa_engines",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 148,
+        "stdoutTail": "OK\n",
+        "stderrTail": "",
+        "outputHash": "3443bb5b383ae23fa47b952f83bf263a199d274cde859b4402cd5d2f0f737bac",
+        "proofState": "source_command_observed_not_equivalent"
+      },
+      "sourceAnchorCoverage": {
+        "total": 10,
+        "verifiedOrObserved": 2,
+        "missing": 8,
+        "statusCounts": {
+          "verified": 2,
+          "missing": 8
+        }
+      },
+      "evidenceCoverage": {
+        "commandProofPassed": true,
+        "browserRouteDeclared": true,
+        "workboardRouteDeclared": true,
+        "telemetryAdapterDeclared": true,
+        "roomContractsDeclared": 4,
+        "sourceBehaviorTargetsDeclared": 4
+      },
+      "browserProof": {
+        "route": "http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-engines&v=phase13-source-equivalence-v7",
+        "expectedEvidence": "Interior route renders selected ship, room labels, node console, workboard surface, and truth boundary labels.",
+        "proofState": "requirements_ready_not_verified"
+      },
+      "workboardProof": {
+        "boardUrl": "http://127.0.0.1:5181/?project=hapa-app-hapa-engines",
+        "expectedEvidence": "Open node workboard in the ship interior and verify task state matches the append-only board projection.",
+        "proofState": "requirements_ready_not_verified"
+      },
+      "telemetryProof": {
+        "adapterStatus": "source_and_board_only",
+        "repoDirtyCount": 0,
+        "boardPressureBand": "medium",
+        "expectedEvidence": "Record node-specific telemetry refresh and compare it to repo/runtime source data.",
+        "proofState": "requirements_ready_not_verified"
+      },
+      "readOnlyChecks": [
+        {
+          "id": "source-doc-contract",
+          "type": "source_inspection",
+          "command": "inspect README/AGENTS/manifest without mutation",
+          "expectedEvidence": "Source purpose, supported commands, and operating boundaries are quoted or summarized with file links.",
+          "mutationAllowed": false,
+          "reviewState": "evidence_required"
+        },
+        {
+          "id": "board-projection-check",
+          "type": "board_read",
+          "command": "read Overwatch/Quest Keeper projection for this node",
+          "expectedEvidence": "Ship workboard counts match append-only board projection.",
+          "mutationAllowed": false,
+          "reviewState": "evidence_required"
+        },
+        {
+          "id": "ship-room-route-check",
+          "type": "browser_read",
+          "command": "open browser interior for hapa-engines and verify room/panel/socket labels",
+          "expectedEvidence": "Browser route shows the expected ship rooms and source-behavior panel labels.",
+          "mutationAllowed": false,
+          "reviewState": "evidence_required"
+        },
+        {
+          "id": "telemetry-refresh-check",
+          "type": "telemetry_read",
+          "command": "run/read safe telemetry snapshot",
+          "expectedEvidence": "Telemetry panel reports repo/runtime signal from the same source path.",
+          "mutationAllowed": false,
+          "reviewState": "evidence_required"
+        },
+        {
+          "id": "ship-truth-boundary-check",
+          "type": "contract_read",
+          "command": "compare hapa-engines generated ship state against current parity contract",
+          "expectedEvidence": "Parity tier remains browser_walkable_pilot; no source/full parity claim is made by generated representation alone.",
+          "mutationAllowed": false,
+          "reviewState": "evidence_required"
+        },
+        {
+          "id": "source-entrypoint-gap",
+          "type": "gap",
+          "command": "define a read-only source behavior check before equivalence can be claimed",
+          "expectedEvidence": "A source-specific command/API/CLI/doc check is selected and added to the adapter.",
+          "mutationAllowed": false,
+          "reviewState": "evidence_required"
+        }
+      ],
+      "comparisonState": "comparison_ready_needs_browser_workboard_telemetry_capture",
+      "manualReviewRequired": true,
+      "roomComparisons": [
+        {
+          "roomIndex": 0,
+          "roomName": "Bridge",
+          "panel": "Bridge Source Scout Panel",
+          "socket": "bridge-hapa-engines-card-socket",
+          "duty": "survey node: Bridge",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / survey node: Bridge",
+          "sourceCommandProofState": "passed_command_available_for_comparison",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "commandProofState": "source_command_observed_not_equivalent",
+          "browserEvidenceState": "required_not_captured",
+          "workboardEvidenceState": "required_not_captured",
+          "telemetryEvidenceState": "required_not_captured",
+          "comparisonState": "comparison_ready_needs_capture_and_review",
+          "missingEvidence": [
+            "browser room capture comparison",
+            "workboard projection comparison",
+            "telemetry snapshot comparison"
+          ],
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "workboard or telemetry capture when the room claims operational state",
+            "comparison note explaining match or gap against source behavior",
+            "review decision before source behavior equivalence promotion",
+            "browser interior screenshot or state capture",
+            "workboard panel state capture",
+            "telemetry panel state capture",
+            "source behavior note tied to latest command proof",
+            "source-anchor gap burn-down or explicit waiver",
+            "review decision recorded before any source-equivalence promotion"
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "unityBrowserPilotAccepted": false,
+            "physicalPhoneAccepted": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "roomIndex": 1,
+          "roomName": "Utility Bay",
+          "panel": "Utility Bay Source Scout Panel",
+          "socket": "utility-bay-hapa-engines-card-socket",
+          "duty": "survey node: Utility Bay",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / survey node: Utility Bay",
+          "sourceCommandProofState": "passed_command_available_for_comparison",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "commandProofState": "source_command_observed_not_equivalent",
+          "browserEvidenceState": "required_not_captured",
+          "workboardEvidenceState": "required_not_captured",
+          "telemetryEvidenceState": "required_not_captured",
+          "comparisonState": "comparison_ready_needs_capture_and_review",
+          "missingEvidence": [
+            "browser room capture comparison",
+            "workboard projection comparison",
+            "telemetry snapshot comparison"
+          ],
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "workboard or telemetry capture when the room claims operational state",
+            "comparison note explaining match or gap against source behavior",
+            "review decision before source behavior equivalence promotion",
+            "browser interior screenshot or state capture",
+            "workboard panel state capture",
+            "telemetry panel state capture",
+            "source behavior note tied to latest command proof",
+            "source-anchor gap burn-down or explicit waiver",
+            "review decision recorded before any source-equivalence promotion"
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "unityBrowserPilotAccepted": false,
+            "physicalPhoneAccepted": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "roomIndex": 2,
+          "roomName": "Cargo Rack",
+          "panel": "Cargo Rack Source Scout Panel",
+          "socket": "cargo-rack-hapa-engines-card-socket",
+          "duty": "survey node: Cargo Rack",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / survey node: Cargo Rack",
+          "sourceCommandProofState": "passed_command_available_for_comparison",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "commandProofState": "source_command_observed_not_equivalent",
+          "browserEvidenceState": "required_not_captured",
+          "workboardEvidenceState": "required_not_captured",
+          "telemetryEvidenceState": "required_not_captured",
+          "comparisonState": "comparison_ready_needs_capture_and_review",
+          "missingEvidence": [
+            "browser room capture comparison",
+            "workboard projection comparison",
+            "telemetry snapshot comparison"
+          ],
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "workboard or telemetry capture when the room claims operational state",
+            "comparison note explaining match or gap against source behavior",
+            "review decision before source behavior equivalence promotion",
+            "browser interior screenshot or state capture",
+            "workboard panel state capture",
+            "telemetry panel state capture",
+            "source behavior note tied to latest command proof",
+            "source-anchor gap burn-down or explicit waiver",
+            "review decision recorded before any source-equivalence promotion"
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "unityBrowserPilotAccepted": false,
+            "physicalPhoneAccepted": false,
+            "fullParityVerified": false
+          }
+        },
+        {
+          "roomIndex": 3,
+          "roomName": "Review Console",
+          "panel": "Review Console Source Scout Panel",
+          "socket": "review-console-hapa-engines-card-socket",
+          "duty": "survey node: Review Console",
+          "sourceBehaviorTarget": "Discovered local Hapa directory / survey node: Review Console",
+          "sourceCommandProofState": "passed_command_available_for_comparison",
+          "generatedRoomProofState": "requirements_ready_not_verified",
+          "commandProofState": "source_command_observed_not_equivalent",
+          "browserEvidenceState": "required_not_captured",
+          "workboardEvidenceState": "required_not_captured",
+          "telemetryEvidenceState": "required_not_captured",
+          "comparisonState": "comparison_ready_needs_capture_and_review",
+          "missingEvidence": [
+            "browser room capture comparison",
+            "workboard projection comparison",
+            "telemetry snapshot comparison"
+          ],
+          "requiredEvidenceRemaining": [
+            "browser room/panel/socket capture",
+            "workboard or telemetry capture when the room claims operational state",
+            "comparison note explaining match or gap against source behavior",
+            "review decision before source behavior equivalence promotion",
+            "browser interior screenshot or state capture",
+            "workboard panel state capture",
+            "telemetry panel state capture",
+            "source behavior note tied to latest command proof",
+            "source-anchor gap burn-down or explicit waiver",
+            "review decision recorded before any source-equivalence promotion"
+          ],
+          "promotionClaims": {
+            "sourceBehaviorEquivalenceVerified": false,
+            "unityBrowserPilotAccepted": false,
+            "physicalPhoneAccepted": false,
+            "fullParityVerified": false
+          }
+        }
+      ],
+      "nextReviewActions": [
+        "open http://127.0.0.1:5177/web-demo.html?mode=interior&node=hapa-engines&v=phase13-source-equivalence-v7",
+        "capture browser interior room labels, sockets, workboard panel, telemetry panel, and truth labels",
+        "compare captured generated behavior against source anchors and latest command proof output",
+        "burn down or explicitly waive missing source anchors before any equivalence gate",
+        "record per-room match/gap decisions before any source-equivalence promotion"
+      ],
+      "noGoClaims": [
+        "This Batch 9 comparison does not verify source behavior equivalence.",
+        "This Batch 9 comparison does not verify Unity runtime acceptance.",
+        "This Batch 9 comparison does not verify physical phone acceptance.",
+        "This Batch 9 comparison does not verify full parity."
+      ],
+      "promotionClaims": {
+        "sourceBehaviorEquivalenceVerified": false,
+        "unityBrowserPilotAccepted": false,
+        "physicalPhoneAccepted": false,
+        "fullParityVerified": false,
+        "canonPromoted": false,
+        "generatedAssetPromoted": false
+      }
+    }
+  ],
+  "safety": {
+    "credentialAccessRequired": false,
+    "liveServiceCalls": false,
+    "datasetWrites": false,
+    "repoMutation": false,
+    "serviceMutation": false,
+    "prefabWrites": false,
+    "persistentSceneWrites": false,
+    "generatedAssetPromotion": false,
+    "canonPromotion": false
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "schema": "hapa.black-horizon.bh9.acceptance-gates.v1",
+  "generatedAtUtc": "2026-06-24T01:34:00Z",
+  "project": "hapa-black-horizon-mvp",
+  "target": "Lovable BH9 Unity standalone demo with phone/desktop bridge parity",
+  "minimumDemoScope": {
+    "locations": 9,
+    "polishedInteriors": 5,
+    "requiredRouteStops": [
+      "Janus Gate",
+      "Overwatch Ark",
+      "Media Beacon",
+      "Lore Archive",
+      "Luminastem Station"
+    ],
+    "requiredInputModes": [
+      "phone bridge",
+      "desktop/no-phone fallback"
+    ],
+    "runtime": "built macOS standalone app, not Unity Editor play mode"
+  },
+  "reviewLabels": [
+    {
+      "label": "PASS",
+      "meaning": "Meets the gate with current evidence and may move to done."
+    },
+    {
+      "label": "PROTOTYPE",
+      "meaning": "Functional but visibly rough; allowed only when the card is a baseline/spike, not a final ship/location slice."
+    },
+    {
+      "label": "NEEDS_LOVE",
+      "meaning": "Works mechanically but fails the visual clarity or delight bar."
+    },
+    {
+      "label": "PERF_RISK",
+      "meaning": "Runtime or route proof exceeds CPU/RSS/build-size thresholds or lacks measurement."
+    },
+    {
+      "label": "TRUTH_RISK",
+      "meaning": "Lore or node claims are unsourced, overstated, or not clearly marked as interpretation."
+    },
+    {
+      "label": "BLOCK",
+      "meaning": "Breaks phone/desktop control, interior swapping, build launch, or route completion."
+    }
+  ],
+  "gates": [
+    {
+      "id": "gate-build-launch",
+      "name": "Standalone Build Launch",
+      "mustPassFor": [
+        "all implementation cards"
+      ],
+      "criteria": [
+        "Build report has result Succeeded and zero errors.",
+        "Built app launches from $HOME/Documents/Codex/2026-06-23/can-3/outputs/HapaBlackHorizon.app.",
+        "Player log confirms BH9 manifest loaded with 9 nodes.",
+        "No Unity Editor play-mode-only proof is accepted."
+      ],
+      "evidence": [
+        "build report path",
+        "build log path",
+        "player log path"
+      ]
+    },
+    {
+      "id": "gate-nine-location-read",
+      "name": "Nine Location First Read",
+      "mustPassFor": [
+        "environment",
+        "exterior",
+        "final-review"
+      ],
+      "criteria": [
+        "All nine locations are accessible by phone and desktop controls.",
+        "Reset/exterior view visually communicates a designed fleet/showroom rather than a debug test scene.",
+        "Janus, Overwatch, Quest, Lore, Avatar, Aholo, Media, MLX, and Luminastem have distinct silhouettes or station reads.",
+        "The first screenshot must show depth, lighting, and environmental context without UI hiding the subject."
+      ],
+      "evidence": [
+        "exterior screenshot",
+        "node list from /api/nodes",
+        "player log exterior asset lines"
+      ]
+    },
+    {
+      "id": "gate-interior-polish",
+      "name": "Interior Polish",
+      "mustPassFor": [
+        "interior cards",
+        "final-review"
+      ],
+      "criteria": [
+        "At least five interiors are demo-polished before final review.",
+        "A polished interior has readable panels, purposeful lighting, strong room composition, and no incoherent text overlap.",
+        "Side panels are not cropped by default camera pose.",
+        "Panel text is legible in a 1280x720 capture.",
+        "Interior can enter, look left/center/right, and exit without leaving stale rooms visible."
+      ],
+      "evidence": [
+        "interior screenshot",
+        "phone command ids for enter/look/exit",
+        "player log entered/exited interior lines"
+      ]
+    },
+    {
+      "id": "gate-phone-desktop-parity",
+      "name": "Phone/Desktop Parity",
+      "mustPassFor": [
+        "bridge",
+        "ship action",
+        "final-review"
+      ],
+      "criteria": [
+        "Phone bridge can select ship, enter interior, adjust interior look, exit interior, and recenter.",
+        "Desktop fallback exposes equivalent controls when no phone is present.",
+        "Duplicate command ids are skipped rather than double-executed.",
+        "Bridge command response is accepted and reflected in Unity within 1 second on localhost."
+      ],
+      "evidence": [
+        "bridge health JSON",
+        "command response log",
+        "Unity status file or player log"
+      ]
+    },
+    {
+      "id": "gate-performance",
+      "name": "Performance Budget",
+      "mustPassFor": [
+        "environment",
+        "asset promotion",
+        "final-review"
+      ],
+      "criteria": [
+        "Focused standalone runtime applies targetFrameRate=24, vSyncCount=0, shadows disabled, pixelLightCount=2.",
+        "Post-route CPU remains under 180 percent in ps samples after settling.",
+        "Post-route RSS remains under 3.5G in ps samples.",
+        "Large imported kit exteriors use renderer budgets or have an explicit exception.",
+        "Any new large asset replaces an existing asset or includes a documented reason."
+      ],
+      "evidence": [
+        "performance contract",
+        "ps/top samples",
+        "renderer kept/total logs"
+      ]
+    },
+    {
+      "id": "gate-lore-truth",
+      "name": "Lore Truth Labels",
+      "mustPassFor": [
+        "node identity",
+        "interior panel",
+        "final-review"
+      ],
+      "criteria": [
+        "Node/source claims distinguish verified repo facts from presentation interpretation.",
+        "Every ship/location panel uses source/provenance language when it describes capability or lore.",
+        "No panel implies live service mutation, credential access, or repo control from safe visual phone commands."
+      ],
+      "evidence": [
+        "source lore truth snapshot",
+        "manifest node entry",
+        "panel screenshot or text dump"
+      ]
+    },
+    {
+      "id": "gate-love-pass",
+      "name": "Human Love Pass",
+      "mustPassFor": [
+        "final-review"
+      ],
+      "criteria": [
+        "A human can understand the premise in under 10 seconds: nine Hapa nodes as ships/locations controlled by phone or desktop.",
+        "The scene feels intentionally lit and composed.",
+        "The route has at least one delightful exterior moment and one delightful interior panel moment.",
+        "No visible UI text overlaps, crops, or fights the primary subject in required screenshots.",
+        "Anything still prototype-grade is explicitly labeled and assigned to a follow-up card."
+      ],
+      "evidence": [
+        "final exterior screenshot",
+        "five interior screenshots",
+        "demo route result",
+        "review notes"
+      ]
+    }
+  ],
+  "currentBaselineAssessment": {
+    "passes": [
+      "gate-build-launch",
+      "gate-phone-desktop-parity",
+      "gate-performance",
+      "gate-lore-truth"
+    ],
+    "prototypeOnly": [
+      "gate-nine-location-read",
+      "gate-interior-polish"
+    ],
+    "notYetReady": [
+      "gate-love-pass"
+    ],
+    "reason": "Current build is operational and performant after renderer budgets, but exterior framing and interior polish still read as prototype."
+  }
+}
