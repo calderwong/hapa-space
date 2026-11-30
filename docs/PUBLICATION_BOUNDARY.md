@@ -35,6 +35,24 @@ Portable docs and manifests use tokens instead of private machine paths:
 
 `scripts/operator_alpha_launch.py` resolves the project from `HAPA_SPACE_ROOT` or its own location. `OverwatchEventLogLoader` resolves `$HAPA_OVERWATCH_KANBAN_ROOT` or `HAPA_BLACK_HORIZON_EVENT_LOG` when local board event replay is needed.
 
+## Reviewed source packages
+
+The public `source/arena-client-20261130` branch at `40402ac` carries the
+Arena Client and wire contracts. The native feature checkpoint `b242338`
+also has source packages in local custody:
+
+| Package | Source commit | Verification |
+| --- | --- | --- |
+| Arena runtime, Editor and test source | `30563a2` | All seven assemblies compiled |
+| Black Horizon runtime, Editor and test source | `8bf8a5d` | All three source groups compiled |
+| Black Horizon authored JSON schemas | `6906c5a` | Changed JSON parsed and source scan passed |
+
+Use the local repository onboarding handoff to recover the corresponding
+Git bundles and exact Second Brain guide receipts. The three packages
+remain candidates. Keep generated project data, companion assets and
+operator artifacts in the owning checkout. Resolve scene and package
+references there before claiming a usable Unity project or runtime acceptance.
+
 ## Pre-Publish Gate
 
 Before pushing or assembling this repo into the Hapa source package:
