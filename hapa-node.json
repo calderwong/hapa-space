@@ -1,0 +1,45 @@
+{
+  "schema": "hapa.node.manifest.v1",
+  "id": "hapa-space",
+  "name": "Hapa Black Horizon Fleet MVP",
+  "owner_id": "hapa-space",
+  "kind": "node",
+  "stage": "active_prototype",
+  "intention": "Explore the Black Horizon fleet simulation and its operator controls in Unity.",
+  "use_cases": [
+    "Use the authored scene and editor verification route in the Unity manifest to inspect fleet wiring."
+  ],
+  "non_goals": [
+    "Generated fleet data, companion assets and live operator connections require their separate owner checks."
+  ],
+  "source_ref": ".",
+  "source_revision": "85a78477c24c545ec2e128f19e27ee7913c0aaec",
+  "docs": {
+    "readme": "README.md",
+    "agents": "AGENTS.md",
+    "unity": "hapa.manifest.json",
+    "parity": "docs/FEATURE_PARITY.md",
+    "custody": "docs/PUBLICATION_BOUNDARY.md"
+  },
+  "interfaces": {
+    "unity": "hapa.manifest.json"
+  },
+  "activation": "Only as described in the owner guide. Registration starts nothing.",
+  "dependencies": [
+    "Unity 6000.4.9f1",
+    "Universal Render Pipeline 17.4.0"
+  ],
+  "write_owner": "hapa-space",
+  "privacy": "Source metadata only. Runtime and private evidence stay with their owners.",
+  "launch_eligibility": "Manual owner route only. No fleet launcher request.",
+  "verification": {
+    "date": "2026-12-11",
+    "scope": "Verified identity, board and source routes against the Unity manifest and feature guide",
+    "result": "Passed the stated source checks. Runtime and human acceptance unassessed."
+  },
+  "limitations": [
+    "Generated fleet data, companion assets and live operator connections require their separate owner checks."
+  ],
+  "supersedes": null,
+  "board_ref": "hapa-black-horizon-mvp"
+}
