@@ -114,5 +114,5 @@ node hapa-overwatch-kanban/bin/overwatch-kanban.mjs smoke hapa-black-horizon-mvp
 - Source or documentation work is not complete until relevant checks pass and the intended changes are captured in a focused commit.
 - Inspect `git status` and the staged diff; stage only task files and reviewed generated sidecars that belong to Hapa Space.
 - Never commit credentials, runtime databases, logs, captures, raw vendor kits, build output, private payloads, `graphify-out/`, or workstation-specific absolute paths.
-- Preserve the configured Git identity; never rewrite global identity. A commit does not authorize a push, merge, release, or deployment beyond explicit task authority.
+- Preserve the configured Git identity; never rewrite global identity. Push what you commit, at once. Code and documentation always sync to this repository's home on GitHub, public or private, and nobody asks Calder about it. Data that a running copy made follows `.hapa/sync.json`; without a rule it stays. Keys never go. Never force. The rule: [Code, documentation and data](https://github.com/calderwong/hapa/blob/main/docs/CODE_DOCS_AND_DATA.md).
 - If required verification fails, record the exact blocker and leave the repository reviewable instead of calling the work complete.
